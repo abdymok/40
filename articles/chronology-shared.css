@@ -146,6 +146,8 @@ body.infrastructure-page #chronology .entry-meta{margin:0 0 13px;color:var(--mut
 body.infrastructure-page #chronology .entry-meta .evidence-category{font-weight:500;text-transform:uppercase;letter-spacing:var(--track)}
 body.infrastructure-page #chronology .entry-meta .meta-separator{padding:0 2px;color:var(--muted)}
 body.infrastructure-page .day-jump{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;margin:0 0 24px;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:13px;color:var(--muted);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+body.infrastructure-page .soundcloud-player{display:block;width:100%;max-width:100%;margin:-8px 0 24px;padding:0}
+body.infrastructure-page .soundcloud-player iframe{display:block;width:100%;height:166px;border:0}
 body.infrastructure-page .day-jump a{text-decoration:none;border-bottom:1px solid var(--rule);padding:4px 12px;min-height:36px}
 body.infrastructure-page .day-jump .month-label{flex:0 0 auto;padding:0 3px 0 8px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 body.infrastructure-page .day-jump a:hover,

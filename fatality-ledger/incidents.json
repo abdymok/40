@@ -12769,5 +12769,76 @@
         "ledger_effective_at": null
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE",
+    "incident_date": "2026-11-29",
+    "location": {
+      "settlement": "Dnipro",
+      "district": "Central Dnipro",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck a 24-storey apartment building on Polia Avenue in central Dnipro on Nov. 29. One person was killed and two were injured, including a six-year-old boy.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official",
+    "sources": [
+      {
+        "source_id": "DNIPRO-POLIA-2026-11-29-DNIPROPETROVSK-POLICE",
+        "publisher": "Dnipropetrovsk Regional Police",
+        "source_type": "official_statement",
+        "published_at": "2026-11-29T20:00:00+02:00",
+        "url": "https://npu.gov.ua/news/voroh-atakuvav-zhytlovu-bahatopoverkhivku-politseiski-dnipra-pratsiuiut-na-mistsi-udaru",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one person killed and two injured, including a six-year-old child, in the strike on a multi-storey residential building in Dnipro."
+      },
+      {
+        "source_id": "DNIPRO-POLIA-2026-11-29-HANZHA-TELEGRAM",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-29T20:40:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33677",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Confirms one person killed in the strike on an apartment building in central Dnipro."
+      },
+      {
+        "source_id": "DNIPRO-POLIA-2026-11-29-UKRINFORM",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha and Dnipro Mayor Borys Filatov",
+        "source_type": "news_report",
+        "published_at": "2026-11-29T22:00:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and two injured, and documents damage to the residential building."
+      }
+    ],
+    "last_verified_date": "2026-11-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE-REV-001",
+        "recorded_at": "2026-11-30T06:59:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the public working minimum on Nov. 30 after Dnipropetrovsk Regional Police and Regional Military Administration head Oleksandr Hanzha reported one person killed. The incident is distinct from the two other Nov. 29 fatalities already counted in Zaporizhia and Odesa.",
+        "source_ids": [
+          "DNIPRO-POLIA-2026-11-29-DNIPROPETROVSK-POLICE",
+          "DNIPRO-POLIA-2026-11-29-HANZHA-TELEGRAM",
+          "DNIPRO-POLIA-2026-11-29-UKRINFORM"
+        ],
+        "ledger_effective_at": "2026-11-30"
+      }
+    ]
   }
 ]

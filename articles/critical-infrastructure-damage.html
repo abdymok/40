@@ -152,9 +152,6 @@ body.infrastructure-page .scope-filter button[aria-pressed="true"]{border-bottom
 body.infrastructure-page .scope-filter button:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
 body.infrastructure-page .chronology-entry[hidden],body.infrastructure-page .day-heading[hidden],body.infrastructure-page .day-jump a[hidden]{display:none!important}
 
-body.infrastructure-page .audio-archive-image{display:block;width:100%;max-width:720px;margin:18px 0 22px}
-body.infrastructure-page .audio-archive-image a{display:block;width:100%}
-body.infrastructure-page .audio-archive-image img{display:block;width:100%;max-width:100%;height:auto}
 body.infrastructure-page .audio-edition-banner{
   display:grid;
   grid-template-columns:38px minmax(0,1fr) auto;
@@ -199,18 +196,6 @@ body.infrastructure-page .audio-edition-link:focus-visible{outline:1px solid var
 <button type="button" data-theme-choice="white" aria-pressed="false">White</button>
 <button type="button" data-theme-choice="black" aria-pressed="false">Black</button>
 </div>
-<div class="audio-edition-banner" aria-label="Audio edition">
-  <svg class="audio-mark" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false">
-    <circle cx="22" cy="25" r="16"/><circle cx="22" cy="25" r="11"/><circle cx="22" cy="25" r="3"/>
-    <path d="M34 8 L40 14 L30 24"/><path d="M27.5 26.5 L30 24"/>
-  </svg>
-  <div class="audio-edition-copy">
-    <span class="audio-edition-title">A record of days</span>
-    <span class="audio-edition-description">The ukraine@war archive, in nine spoken parts.</span>
-  </div>
-  <a class="audio-edition-link" href="https://abdymok.github.io/audio_archive/?utm_source=chronology&amp;utm_medium=referral&amp;utm_campaign=audio_edition#s0">Listen to the edition &rarr;</a>
-</div>
-
 <div class="updated-row"><details class="updated-collapse"><summary>Reporting update through <time datetime="2026-11-30">Nov.&nbsp;30</time>, 16:36 Kyiv time. <span class="updated-expand-label">Read full update</span></summary><p class="updated">Updated <time datetime="2026-11-30">Nov.&nbsp;30</time>. The chronology was rechecked through 16:36 Kyiv time. Added four Nov. 30 reports: the strike on Kamianske that injured three people, strikes in Sumy and Krolevets that injured three, a drone attack that damaged four houses in Bila Tserkva district, and attacks on energy facilities in six regions. Added the Nov. 30 Chuhuiv strike after Kharkiv Regional Military Administration head Oleh Synehubov reported one person killed and another injured. Chuhuiv City Military Administration head Halyna Minaieva had earlier reported two people affected, a woman hospitalized and a man believed trapped under rubble. Synehubov’s later update confirms one death and one injured person. The fatality is a new Nov. 30 incident and is distinct from the one death in the Nov. 16 Balakliia strike, which is already counted in the archive. This raises the provisional documented minimum from at least 450 through Nov. 29 to at least 451 through Nov. 30. Added the Nov. 29 Vinnytsia-region attack after Regional Military Administration head Natalia Zabolotna reported that a man and a woman were killed. A residential building was damaged and two minibuses caught fire nearby; another person sustained minor injuries. The two deaths are distinct from the Nov. 10 and Nov. 17 Vinnytsia incidents already counted, raising the provisional documented fatality minimum from at least 448 to at least 450 through Nov.&nbsp;29. The latest Kyiv Metro operator update, at 07:28, said the left-bank Green Line section remained suspended between Osokorky and Chervony Khutir. Kyiv Digital’s official history was rechecked at 08:24 and showed no later completed Kyiv citywide interval after 03:37–06:05. The alerts.in.ua SITREP at 08:17 listed 33 active warning areas in five oblasts but did not list Kyiv city among them. The working total therefore remains 415 completed Kyiv citywide alerts and 323 hours, 38 minutes, 46 seconds through the 06:05 all-clear on Nov.&nbsp;30. The Nov.&nbsp;29 interval from 06:27 to 07:13 and the Nov.&nbsp;28 intervals were already included in the previous baselines and are not counted again. Bridge-impact working count: at least 12 reported impacts, nine on the Southern Bridge and three on the Northern Bridge. Two casualty reports remain pending overlap clarification. Incident-level changes and alert arithmetic are documented in the <a href="../method/#fatality-reconciliation">fatality ledger</a> and <a href="../method/#alert-statistics-audit">alert audit</a>.</p></details><button class="refresh" type="button" aria-label="Refresh page" title="Refresh page" onclick="if('serviceWorker' in navigator){navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{});}location.reload();"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M4.9 9a7.5 7.5 0 0 1 12.4-2L20 12M4 17v-5h5"/><path d="M19.1 15a7.5 7.5 0 0 1-12.4 2L4 12"/></svg></button></div>
 
 
@@ -284,7 +269,17 @@ body.infrastructure-page .audio-edition-link:focus-visible{outline:1px solid var
 <a href="#day-nov-17" data-date="2026-11-17">17</a>
 <a href="critical-infrastructure-archive.html#archive-day-nov-16">Earlier</a>
 </nav>
-<div class="audio-archive-image"><a href="https://abdymok.github.io/audio_archive/#s0" aria-label="Listen to A record of days, the ukraine@war audio archive"><img src="https://raw.githubusercontent.com/abdymok/audio_archive/main/A%20Record%20of%20Days%20Archive%20Banner%20(1).png" alt="A record of days — the ukraine@war audio archive"></a></div>
+<div class="audio-edition-banner" aria-label="Audio edition">
+  <svg class="audio-mark" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true" focusable="false">
+    <circle cx="22" cy="25" r="16"/><circle cx="22" cy="25" r="11"/><circle cx="22" cy="25" r="3"/>
+    <path d="M34 8 L40 14 L30 24"/><path d="M27.5 26.5 L30 24"/>
+  </svg>
+  <div class="audio-edition-copy">
+    <span class="audio-edition-title">A record of days</span>
+    <span class="audio-edition-description">The ukraine@war archive, in nine spoken parts.</span>
+  </div>
+  <a class="audio-edition-link" href="https://abdymok.github.io/audio_archive/?utm_source=chronology&amp;utm_medium=referral&amp;utm_campaign=audio_edition#s0">Listen to the edition &rarr;</a>
+</div>
 <p class="scope-note">There is a longer story behind these entries. It has accumulated one day at a time, as stories sometimes do when nobody sets out to write one. You can read it, and the archive from which it grew, at <a href="https://abdymok.substack.com">abdymok.substack.com</a>.</p>
 <div class="scope-filter" role="group" aria-label="Filter chronology by scope"><span class="scope-filter-label">Show</span><button type="button" data-scope-filter="all" aria-pressed="true">All</button><button type="button" data-scope-filter="kyiv" aria-pressed="false">Kyiv</button><button type="button" data-scope-filter="regions" aria-pressed="false">Regions</button><button type="button" data-scope-filter="national" aria-pressed="false">National</button><button type="button" data-scope-filter="context" aria-pressed="false">Context</button></div>
 

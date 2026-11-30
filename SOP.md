@@ -12,7 +12,7 @@
 - Headlines must be short enough to fit on one line in the intended layout. If a headline wraps onto a second line, shorten it; never accept a two-line headline.
 
 
-- For Ukrainian place names, use the project's preferred transliteration: write `-y`, not `-yi`. Examples: `Solomiansky`, `Darnytsky`, `Sviatoshynsky`, `Holosiivsky`. Retain the established exception `Kryvyi Rih`. Do not “correct” preferred forms to mechanical `-yi` endings.
+- For Ukrainian place names, do not use `-yi` endings. Use the project's preferred `-y` forms: `Shevchenkivsky`, `Solomiansky`, `Darnytsky`, `Sviatoshynsky`, `Holosiivsky`. The sole established exception is `Kryvyi Rih`. Apply the preferred spelling in all visible text, including headlines, entries, captions and update history. Preserve existing anchor IDs and fragment links when correcting visible text.
 - For Ukrainian personal names, use the project's preferred spelling rather than mechanical `-ii` or `-yi` transliteration. Write `Andriy Sadovy`, not `Andriy Sadovyi`. Preserve established exceptions such as `Andrii Tkachov`.
 - Always write `Zaporizhia`, never `Zaporizhzhia`, in all English-language project text, including headlines, chronology entries, captions, dashboard text, and update history. This is a fixed project spelling and must not be changed to match a source's transliteration.
 

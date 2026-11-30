@@ -12782,7 +12782,7 @@
     "incident_description": "Russian forces struck a 24-storey apartment building on Polia Avenue in central Dnipro on Nov. 29. One person was killed and two were injured, including a six-year-old boy.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official",
+    "evidence_classification": "official_only",
     "sources": [
       {
         "source_id": "DNIPRO-POLIA-2026-11-29-DNIPROPETROVSK-POLICE",

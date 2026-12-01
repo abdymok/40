@@ -192,7 +192,7 @@ body.infrastructure-page .dek+.dashboard{margin-top:18px}
 body.infrastructure-page .dashboard+.scope-note{margin-top:22px}
 body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse>summary.dashboard-detail{display:inline-block!important;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible!important;text-decoration:underline;text-underline-offset:3px}
 /* Notes row: Recent changes and Ballistic warning on one line */
-body.infrastructure-page .notes-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;margin:10px 0 16px}
+body.infrastructure-page .notes-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 28px;margin:10px 0 16px}
 body.infrastructure-page .notes-row>details{width:auto;max-width:100%;margin:0;padding:0;border:0;flex:0 0 auto;font-size:13px;line-height:1.5;color:var(--muted)}
 body.infrastructure-page .notes-row>details>summary{display:inline-block;width:auto;min-height:0;padding:4px 20px 4px 0;line-height:1.5}
 body.infrastructure-page .notes-row>details.update-history>summary::after{top:9px;right:4px}
@@ -205,6 +205,8 @@ body.infrastructure-page .notes-row>details.ballistic-warning[open]>summary::aft
 body.infrastructure-page .chrono-bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);padding:6px 0}
 body.infrastructure-page .chrono-bar .day-jump{position:static;border-bottom:0;padding:2px 0}
 body.infrastructure-page .chrono-bar .scope-filter{margin:4px 0 0}
+/* Less space between the sticky bar and the first day */
+body.infrastructure-page #chronology>.day-heading:first-child{margin-top:24px}
 /* Audio banner at the foot of the page */
 body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 </style>

@@ -283,6 +283,20 @@ body.infrastructure-page .evidence-key-footer{margin-top:12px;border-top:0;paddi
   body.infrastructure-page .dashboard-leads .dashboard-ballistic>summary{font-size:12px}
 }
 
+/* Keep the six-item navigation on one line on narrow phones */
+@media screen and (max-width:400px){
+  body.infrastructure-page .page-top .tracker-pages{
+    flex-wrap:nowrap;
+    justify-content:space-between;
+    gap:0;
+    font-size:13px;
+    letter-spacing:-.02em;
+  }
+  body.infrastructure-page .page-top .tracker-pages a{
+    white-space:nowrap;
+  }
+}
+
 /* Phone override: stack dashboard measures at the existing mobile breakpoint */
 @media screen and (max-width:680px){
   body.infrastructure-page .dashboard-grid.dashboard-leads{

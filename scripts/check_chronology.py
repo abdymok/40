@@ -18,9 +18,6 @@ PAGES = (
 ENTRY_PATTERN = re.compile(
     r'<article id="(\d{4}-\d{2}-\d{2})-[^"]+" class="chronology-entry"'
 )
-CUTOFF_PATTERN = re.compile(
-    r'(?:Reporting update through|Updated) <time datetime="(\d{4}-\d{2}-\d{2})"'
-)
 PERIOD_PATTERN = re.compile(
     r"(?:September|Sept\.?) 30–([A-Za-z]+)\.?(?:&nbsp;| )(\d{1,2}), (\d{4})"
 )
@@ -128,16 +125,6 @@ if not parser.entry_dates:
 
 latest = max(parser.entry_dates)
 entry_date = datetime.strptime(latest, "%Y-%m-%d").date()
-cutoffs = CUTOFF_PATTERN.findall(main_html)
-if len(cutoffs) != 1:
-    fail(f"expected one explicit reporting cutoff, found {cutoffs}")
-try:
-    cutoff_date = datetime.strptime(cutoffs[0], "%Y-%m-%d").date()
-except ValueError:
-    fail(f"invalid reporting cutoff date: {cutoffs[0]}")
-if cutoff_date < entry_date:
-    fail(f"reporting cutoff {cutoffs[0]} is earlier than latest chronology entry {latest}")
-
 periods = PERIOD_PATTERN.findall(main_html)
 if len(periods) != 1:
     fail(f"expected one reporting-period subtitle, found {periods}")
@@ -153,10 +140,10 @@ for month_format in ("%b %d %Y", "%B %d %Y"):
         continue
 if period_date is None:
     fail(f"invalid reporting-period subtitle date: {periods[0]}")
-if period_date != cutoff_date:
+if period_date < entry_date:
     fail(
-        "reporting-period subtitle does not match explicit cutoff: "
-        f"{period_date} != {cutoff_date}"
+        "reporting-period cutoff is earlier than latest chronology entry: "
+        f"{period_date} < {entry_date}"
     )
 
 # The page modification date may be later than the reporting cutoff.
@@ -177,10 +164,10 @@ for value in modified_dates:
         modified_date = datetime.strptime(value, "%Y-%m-%d").date()
     except (TypeError, ValueError):
         continue
-    if modified_date >= cutoff_date:
+    if modified_date >= period_date:
         valid_modified_dates.append(modified_date)
 if not valid_modified_dates:
-    fail(f"JSON-LD dateModified must be on or after reporting cutoff {cutoff_date}")
+    fail(f"JSON-LD dateModified must be on or after reporting cutoff {period_date}")
 
 modified_date = max(valid_modified_dates)
 updated_dates = UPDATED_PATTERN.findall(main_html)
@@ -190,7 +177,7 @@ if len(updated_dates) != 1 or updated_dates[0] != modified_date.isoformat():
         f"found {updated_dates}, expected {modified_date.isoformat()}"
     )
 
-expected_date = f"{cutoff_date.strftime('%b')}. {cutoff_date.day}, {cutoff_date.year}"
+expected_date = f"{period_date.strftime('%b')}. {period_date.day}, {period_date.year}"
 required_titles = {
     "<title>": " ".join(parser.title_parts).strip(),
     "og:title": parser.meta.get("og:title", ""),

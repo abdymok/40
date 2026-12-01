@@ -182,43 +182,15 @@ body.infrastructure-page .audio-edition-link:focus-visible{outline:1px solid var
   body.infrastructure-page .audio-edition-banner .audio-mark{width:30px;height:30px}
   body.infrastructure-page .audio-edition-link{grid-column:2;justify-self:start;margin-top:2px}
 }
-/* Dec. 1 layout: nav on top in one row, dashboard under the title */
-body.infrastructure-page .page-top{margin:0 0 26px}
-body.infrastructure-page .page-top .tracker-nav{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px 12px;margin:0}
-body.infrastructure-page .page-top .tracker-pages{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:6px 12px}
-body.infrastructure-page .page-top .tracker-pages>a:first-child svg{transform:translateY(6px)}
-body.infrastructure-page .page-top .tracker-sections{margin-top:0;border-left:0;padding-left:0}
-body.infrastructure-page .page-top .appearance-control{margin:0 0 0 auto}
-body.infrastructure-page .dek+.dashboard{margin-top:18px}
-body.infrastructure-page .dashboard+.scope-note{margin-top:22px}
-body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse>summary.dashboard-detail{display:inline-block!important;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible!important;text-decoration:underline;text-underline-offset:3px}
-/* Notes row: Recent changes and Ballistic warning on one line */
-body.infrastructure-page .notes-row{display:flex;flex-wrap:wrap;align-items:flex-start;gap:4px 28px;margin:10px 0 16px}
-body.infrastructure-page .notes-row>details{width:auto;max-width:100%;margin:0;padding:0;border:0;flex:0 0 auto;font-size:13px;line-height:1.5;color:var(--muted)}
-body.infrastructure-page .notes-row>details>summary{display:inline-block;width:auto;min-height:0;padding:4px 20px 4px 0;line-height:1.5}
-body.infrastructure-page .notes-row>details.update-history>summary::after{top:9px;right:4px}
-body.infrastructure-page .notes-row>details[open]{flex:0 0 100%;order:2}
-body.infrastructure-page .notes-row>details.ballistic-warning>summary{position:relative;list-style:none;color:var(--muted)}
-body.infrastructure-page .notes-row>details.ballistic-warning>summary::-webkit-details-marker{display:none}
-body.infrastructure-page .notes-row>details.ballistic-warning>summary::after{content:"";position:absolute;right:4px;top:9px;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
-body.infrastructure-page .notes-row>details.ballistic-warning[open]>summary::after{transform:rotate(225deg);top:12px}
-/* One sticky bar: day jumps, then scope filter */
-body.infrastructure-page .chrono-bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);padding:6px 0}
-body.infrastructure-page .chrono-bar .day-jump{position:static;border-bottom:0;padding:2px 0}
-body.infrastructure-page .chrono-bar .scope-filter{margin:4px 0 0}
-/* Less space between the sticky bar and the first day */
-body.infrastructure-page #chronology>.day-heading:first-child{margin-top:24px}
-/* Audio banner at the foot of the page */
-body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
-
-/* Simplified chronology header and controls */
+/* Chronology header, dashboard and controls */
 body.infrastructure-page .page-top{margin:0 0 22px}
 body.infrastructure-page .page-top .tracker-nav{display:block;margin:0}
 body.infrastructure-page .page-top .tracker-pages{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+body.infrastructure-page .page-top .tracker-pages>a:first-child svg{transform:translateY(6px)}
 body.infrastructure-page .page-top .tracker-pages a{white-space:nowrap}
 body.infrastructure-page .dek{max-width:720px;margin:0 0 20px;color:var(--ink);font-size:16px;line-height:1.55}
 body.infrastructure-page .dashboard{margin:0 0 22px}
-body.infrastructure-page .dashboard-grid.dashboard-leads{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0}
+body.infrastructure-page .dashboard-grid.dashboard-leads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0}
 body.infrastructure-page .dashboard-leads .dashboard-item{min-width:0;overflow:visible;padding:0 14px;border-left:1px solid var(--rule)}
 body.infrastructure-page .dashboard-leads .dashboard-item:first-child{padding-left:0;border-left:0}
 body.infrastructure-page .dashboard-leads .dashboard-item:last-child{padding-right:0}
@@ -234,84 +206,35 @@ body.infrastructure-page .dashboard-ballistic p{margin:6px 0 0}
 body.infrastructure-page .updated-row{display:block;margin:8px 0 16px;font-size:13px}
 body.infrastructure-page .updated-collapse>summary{cursor:pointer}
 body.infrastructure-page .updated-collapse .updated{margin:8px 0 0}
-body.infrastructure-page .chrono-bar{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:5px 0}
-body.infrastructure-page .chrono-bar .day-jump{display:flex;flex-wrap:nowrap;gap:0 13px;width:100%;overflow-x:auto;padding:2px 0;border:0}
+body.infrastructure-page .chrono-bar{position:sticky;top:0;z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--paper);border-bottom:1px solid var(--rule);padding:5px 0}
+body.infrastructure-page .chrono-bar .day-jump{position:static;display:flex;flex-wrap:nowrap;gap:0 13px;width:100%;overflow-x:auto;padding:2px 0;border:0}
 body.infrastructure-page .chrono-bar .day-jump a{min-height:0;padding:1px 0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none}
 body.infrastructure-page .chrono-bar .day-jump a[aria-current="location"]{border-bottom-color:var(--ink);color:var(--ink)}
 body.infrastructure-page .chrono-bar .day-jump .month-label{padding:0 4px 0 0}
 body.infrastructure-page .chrono-bar .scope-filter{margin:0;gap:4px 13px;color:var(--ink);opacity:.82}
 body.infrastructure-page .chrono-bar .scope-filter button{padding:1px 0}
+body.infrastructure-page #chronology>.day-heading:first-child{margin-top:24px}
 body.infrastructure-page .page-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin:34px 0 0;padding:14px 0;border-top:1px solid var(--rule)}
 body.infrastructure-page .footer-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12px}
 body.infrastructure-page .page-footer .appearance-control{display:flex;align-items:center;justify-content:flex-start;gap:12px;margin:0;min-height:0;width:auto;font-size:12px}
 body.infrastructure-page .page-footer .theme-label{color:var(--muted);font-size:12px}
 body.infrastructure-page .page-footer .appearance-control button{font-size:12px}
 body.infrastructure-page .evidence-key-footer{margin-top:12px;border-top:0;padding-top:0}
+body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 @media(max-width:680px){
- body.infrastructure-page .dashboard-grid.dashboard-leads{grid-template-columns:repeat(3,minmax(0,1fr))}
- body.infrastructure-page .dashboard-leads .dashboard-item{padding-left:8px;padding-right:8px}
- body.infrastructure-page .dashboard-value{font-size:clamp(22px,6vw,30px)}
- body.infrastructure-page .dashboard-label{font-size:10px;letter-spacing:.04em}
- body.infrastructure-page .dashboard-caption,body.infrastructure-page .dashboard-audit,body.infrastructure-page .dashboard-method-note>summary,body.infrastructure-page .dashboard-ballistic>summary{font-size:11px}
  body.infrastructure-page .page-top .tracker-pages{gap:6px 12px}
+ body.infrastructure-page .dashboard-grid.dashboard-leads{grid-template-columns:minmax(0,1fr)}
+ body.infrastructure-page .dashboard-leads .dashboard-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:12px;row-gap:2px;padding:10px 0 11px;border-left:0;border-bottom:1px solid var(--rule)}
+ body.infrastructure-page .dashboard-leads .dashboard-item:last-child{border-bottom:0}
+ body.infrastructure-page .dashboard-leads .dashboard-label{grid-column:1;grid-row:1;margin:0;font-size:12px;line-height:1.35;letter-spacing:.02em;white-space:normal}
+ body.infrastructure-page .dashboard-leads .dashboard-value{grid-column:2;grid-row:1;margin:0;font-size:27px;line-height:1.1;white-space:nowrap;text-align:right}
+ body.infrastructure-page .dashboard-leads .dashboard-caption{grid-column:1 / -1;grid-row:2;margin:2px 0 3px;font-size:12px;line-height:1.4}
+ body.infrastructure-page .dashboard-leads .dashboard-audit,body.infrastructure-page .dashboard-leads .dashboard-method-note,body.infrastructure-page .dashboard-leads .dashboard-ballistic{grid-column:1 / -1;grid-row:auto;justify-self:start;max-width:100%}
+ body.infrastructure-page .dashboard-leads .dashboard-audit{font-size:12px;margin:0 0 2px}
+ body.infrastructure-page .dashboard-leads .dashboard-method-note>summary,body.infrastructure-page .dashboard-leads .dashboard-ballistic>summary{font-size:12px}
 }
-
-
-/* Phone dashboard: give each measure its own full-width row */
-@media(max-width:600px){
-  body.infrastructure-page .dashboard-grid.dashboard-leads{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-  body.infrastructure-page .dashboard-leads .dashboard-item{
-    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;
-    column-gap:12px;row-gap:2px;padding:10px 0 11px;
-    border-left:0;border-bottom:1px solid var(--rule);min-width:0
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-item:first-child{padding-left:0}
-  body.infrastructure-page .dashboard-leads .dashboard-item:last-child{padding-right:0;border-bottom:0}
-  body.infrastructure-page .dashboard-leads .dashboard-label{
-    grid-column:1;grid-row:1;margin:0;font-size:12px;line-height:1.35;letter-spacing:.02em;white-space:normal
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-value{
-    grid-column:2;grid-row:1;margin:0;font-size:27px;line-height:1.1;white-space:nowrap;text-align:right
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-caption{
-    grid-column:1 / -1;grid-row:2;margin:2px 0 3px;font-size:12px;line-height:1.4
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-audit,
-  body.infrastructure-page .dashboard-leads .dashboard-method-note,
-  body.infrastructure-page .dashboard-leads .dashboard-ballistic{grid-column:1 / -1;grid-row:auto;justify-self:start;max-width:100%}
-  body.infrastructure-page .dashboard-leads .dashboard-audit{font-size:12px;margin:0 0 2px}
-  body.infrastructure-page .dashboard-leads .dashboard-method-note>summary,
-  body.infrastructure-page .dashboard-leads .dashboard-ballistic>summary{font-size:12px}
-}
-
-/* Keep the six-item navigation on one line on narrow phones */
 @media screen and (max-width:400px){
-  body.infrastructure-page .page-top .tracker-pages{
-    flex-wrap:nowrap;
-    justify-content:space-between;
-    gap:0;
-    font-size:13px;
-    letter-spacing:-.02em;
-  }
-  body.infrastructure-page .page-top .tracker-pages a{
-    white-space:nowrap;
-  }
-}
-
-/* Phone override: stack dashboard measures at the existing mobile breakpoint */
-@media screen and (max-width:680px){
-  body.infrastructure-page .dashboard-grid.dashboard-leads{
-    display:grid!important;
-    grid-template-columns:minmax(0,1fr)!important;
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-item{
-    display:grid!important;
-    grid-template-columns:minmax(0,1fr) auto!important;
-    border-left:0!important;
-    border-bottom:1px solid var(--rule)!important;
-    padding:10px 0 11px!important;
-  }
-  body.infrastructure-page .dashboard-leads .dashboard-item:last-child{border-bottom:0!important}
+ body.infrastructure-page .page-top .tracker-pages{flex-wrap:nowrap;justify-content:space-between;gap:0;font-size:13px;letter-spacing:-.02em}
 }
 </style>
 <script>(function(){try{var s=localStorage.getItem('ukraine-at-war-theme'),d=s==='black'||(s!=='white'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('chrono-dark')}catch(e){}})();</script>

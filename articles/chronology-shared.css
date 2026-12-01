@@ -91,6 +91,7 @@ body.infrastructure-page #chronology .entry-body>.status,
 body.infrastructure-page #chronology .entry-body>.source-note{max-width:var(--measure)}
 body.infrastructure-page #chronology .entry-body h3{margin:5px 0 12px;font-family:inherit;font-size:23px;font-weight:500;line-height:1.22;letter-spacing:-.01em}
 body.infrastructure-page #chronology .entry-body p{margin:0 0 13px}
+body.infrastructure-page #chronology .timeline-update{width:100%;max-width:38rem;box-sizing:border-box}
 body.infrastructure-page #chronology .entry-body details{max-width:var(--measure)}
 body.infrastructure-page #chronology .entry-body .source{max-width:38rem}
 body.infrastructure-page #chronology .entry-body p:last-child{margin-bottom:0}

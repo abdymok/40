@@ -615,7 +615,7 @@ body.infrastructure-page #chronology .entry-meta .evidence-category.is-unverifie
 body.archive-page .entry-meta .evidence-category.is-attributed,
 body.archive-page .entry-meta .evidence-category.is-eyewitness,
 body.archive-page .entry-meta .evidence-category.is-unverified{font-style:italic;font-weight:400}
-body.infrastructure-page .timeline-update{grid-template-columns:6.5rem minmax(0,1fr)}
+body.infrastructure-page .timeline-update{grid-template-columns:4.25rem minmax(0,1fr);gap:8px}
 body.infrastructure-page .timeline-update .entry-time{white-space:normal;overflow-wrap:normal;font-size:13px}
 body.infrastructure-page .entry-times .entry-time{font-size:13px}
 body.infrastructure-page .source{font-size:13px}

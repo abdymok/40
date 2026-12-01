@@ -1065,3 +1065,6 @@ body.infrastructure-page .dashboard-row-detail{display:none}
     padding-bottom: clamp(120px, 18vh, 180px);
   }
 }
+
+/* Align timeline update text with its timestamp. */
+body.infrastructure-page .timeline-update>div{position:relative;top:-2px}

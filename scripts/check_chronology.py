@@ -19,7 +19,7 @@ ENTRY_PATTERN = re.compile(
     r'<article id="(\d{4}-\d{2}-\d{2})-[^"]+" class="chronology-entry"'
 )
 CUTOFF_PATTERN = re.compile(
-    r'Chronology checked through <time datetime="(\d{4}-\d{2}-\d{2})"'
+    r'Reporting update through <time datetime="(\d{4}-\d{2}-\d{2})"'
 )
 PERIOD_PATTERN = re.compile(
     r"September 30–([A-Za-z]+)\.?&nbsp;(\d{1,2}), (\d{4})"

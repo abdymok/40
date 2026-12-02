@@ -32,3 +32,5 @@ jobs:
           python-version: '3.x'
       - name: Validate ledger and revision history
         run: python scripts/validate_fatality_ledger.py
+      - name: Check incident CSV matches ledger
+        run: python scripts/export_fatality_ledger.py --check

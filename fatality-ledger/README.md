@@ -8,7 +8,7 @@ This directory contains the working incident-level dataset for the provisional n
 - Current inventory: **201 incident records**, **510 source records**, **504 final documented deaths** and **264 revision entries**.
 - Of the revision entries, **217 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **483 through Dec. 2, 2026**.
-- The raw incident-ledger sum exceeds the public subtotal by **21**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 21 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 502 ledger sum as the 481 public running minimum.
+- The raw incident-ledger sum exceeds the public subtotal by **21**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 21 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 504 ledger sum as the 483 public running minimum.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 
@@ -35,7 +35,7 @@ The current figures are **483 in the public running minimum** and **504 when the
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 
 - Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
-- Dec. 2: 502 ledger deaths and a public minimum of 481, a difference of 21.
+- Dec. 2: 504 ledger deaths and a public minimum of 483, a difference of 21.
 - Since Nov. 27, the public minimum rose by 54. The ledger gained nine records and 21 deaths, plus an eight-death final-toll revision for the Nov. 22 Sloviansk strike. The Sloviansk incident's final toll changed from two to ten.
 
 The method-page additions from 427 to 481 contain **25 deaths for which this audit found no distinct incident-level match in the current ledger**. The other 29 additions comprise 21 deaths across nine new ledger records added since Nov. 27 and the eight-death final-toll revision for the Nov. 22 Sloviansk strike. The nine new records cover Dnipro (Nov. 29), Kherson and Kyiv (Dec. 1), Dnipro and Nikopol district, Kharkiv and Kyiv (Dec. 2), and the separate Holosiivsky district incident (Dec. 2).

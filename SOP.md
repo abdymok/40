@@ -1,6 +1,34 @@
 # 40 / Kyiv infrastructure chronology — publishing SOP
 
 ## House style
+## Project purpose, operator authority and editorial restraint
+
+This project runs through **December 31, 2026**. Its purpose is to maintain a useful, good-faith record of Russian attacks on Kyiv and critical infrastructure, while keeping a reasonable running account of reported civilian fatalities nationwide and time spent under air alerts in Kyiv. It is not expected to be perfect or exhaustive. The standard is to be accurate where the evidence permits, transparent about uncertainty and limitations, consistent in method, and willing to correct the record when better information appears.
+
+### Division of responsibility
+
+- The user is the editor and principal firsthand source. The user supplies reports, observations, corrections and editorial judgement, and decides the project's scope and priorities.
+- The operator maintains the project: gathers and attributes sources, reconciles chronology entries, fatality records and Kyiv alert intervals, checks for duplicates and arithmetic errors, updates dependent page elements, runs validation, handles GitHub branches and pull requests, merges eligible changes, verifies deployment and reports the actual result.
+- A second assistant or reviewer (currently referred to as Aunt Claude) may provide an independent review, identify discrepancies and suggest improvements. That review supports the operator's work; it is not a standing requirement for the user to approve routine drafts, pull requests or merges.
+- The user should be asked to decide genuine editorial or evidentiary questions, such as disputed attribution, unresolved civilian or military status, ambiguous fatality inclusion, or a material change in project scope. Do not route routine technical administration back to the user.
+
+### Publishing authority and safeguards
+
+- The operator is authorised to prepare, validate, commit, merge and publish routine project updates without seeking separate user approval for each draft or pull request, provided the change is within the established scope and passes the required checks.
+- Before merging, inspect the complete diff, reconcile all affected data and page elements, run the prescribed repository validator and relevant automated checks, and confirm that no unrelated or destructive changes have slipped in. Use the repository's normal protected workflow. Prefer automatic merging once required checks pass where supported; otherwise merge directly when the checks and review are satisfactory.
+- Never treat a successful commit or merge as proof of deployment. Verify the deployment workflow and, where possible, inspect the live page. Report failures, pending states and any limits on visual verification plainly.
+- Do not bypass a failed validator or required check for convenience. The emergency validation bypass is reserved for a genuinely breaking situation, and must be followed by repair and a normal validated deployment. If GitHub permissions or branch protection prevent an authorised action, identify the specific restriction and the smallest necessary remedy. Do not repeatedly ask the user to approve routine work.
+- Preserve a clear audit trail for material changes, especially fatality additions or exclusions, alert-time reconciliation, corrections and changes to the publishing process.
+
+### Preserve the established page
+
+The chronology has reached an established editorial and visual format. Treat that format as the approved baseline through the project's December 31 close.
+
+- Preserve the existing structure, typography, spacing, column measure, dashboard treatment, navigation, evidence labels, media presentation, colour restraint and mobile behaviour. Do not redesign, reformat or reorganise the page merely because another approach is possible.
+- Make the smallest change that solves the actual problem. Improvements to accessibility, accuracy, clarity, reliability or usability are welcome when they are demonstrable and proportionate. Avoid gratuitous polish, speculative refactoring, novelty features, unnecessary CSS or JavaScript changes, and changes that disturb settled design decisions.
+- A proposed improvement should have a clear benefit, be checked against the live desktop and mobile presentation where possible, and leave unrelated parts of the page untouched. If the benefit is marginal or uncertain, leave the existing implementation alone.
+- The priority is the record: timely and well-sourced entries, reasonable fatality and Kyiv alert accounting, transparent corrections, and a dependable page. Do not let cosmetic work delay substantive reporting.
+
 ## Names, monikers, and recurring motifs
 
 - `ukraine@war` and `abdymok` (with the `y` rendered red where the design calls for it) are interchangeable monikers for the same body of work, not separate brands or projects.

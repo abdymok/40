@@ -10168,10 +10168,10 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian aerial-bomb attack on several streets in Sloviansk. The National Police reported two people killed, a man and a woman, and five injured.",
-    "documented_deaths": 2,
+    "incident_description": "A Russian FAB-500 aerial bomb struck a five-storey residential building in Sloviansk on Nov. 22. The building partially collapsed. Two people were initially reported killed. Rescue workers recovered three further bodies by Nov. 26, bringing the toll to five, and five more bodies by Nov. 28, when the six-day search-and-rescue operation ended. The final toll was ten, including a child.",
+    "documented_deaths": 10,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SLOVIANSK-NPU-2026-11-22",
@@ -10197,9 +10197,47 @@
           "corroboration"
         ],
         "notes": "Next-day regional roundup confirms the two deaths in Sloviansk and distinguishes the Stepaniivka death."
+      },
+      {
+        "source_id": "SLOVIANSK-SUSPILNE-2026-11-26",
+        "publisher": "Suspilne Donbas",
+        "source_type": "news_report",
+        "published_at": "2026-11-26",
+        "url": "https://suspilne.media/donbas/1457733-tila-12-ricnogo-hlopcika-ta-jogo-mami-distali-z-pid-zavaliv-budinku-v-slovansku-kilkist-zertv-zrosla-do-pati/",
+        "supports": [
+          "death_count",
+          "count_revision"
+        ],
+        "notes": "Reports the recovery of the body of a man born in 1967 on Nov. 25 and the bodies of a 12-year-old boy and his mother on Nov. 26, raising the toll from two to five."
+      },
+      {
+        "source_id": "SLOVIANSK-LIAKH-2026-11-26-RECOVERY",
+        "publisher": "Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "official_statement",
+        "published_at": "2026-11-26",
+        "url": "https://www.facebook.com/Vadymlyakh/posts/pfbid0t3oHRjLMhEFeQDrE6VvSq2rgKivQFipM7WNaoabuS8ZhwfW3NmrBvu1v4ZoteAXjl",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Official city-administration update on the recoveries that brought the toll to five."
+      },
+      {
+        "source_id": "SLOVIANSK-DSNS-2026-11-28",
+        "publisher": "Ukrinform, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T14:08:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4189556-sixday-search-operation-in-sloviansk-concludes-ten-bodies-recovered-from-rubble.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports the State Emergency Service's confirmation that the six-day rescue operation ended on Nov. 28 after ten bodies, including one child, had been recovered from the building."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-02",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE-REV-001",
@@ -10212,6 +10250,29 @@
           "SLOVIANSK-NPU-2026-11-23"
         ],
         "ledger_effective_at": "2026-11-23"
+      },
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE-REV-002",
+        "recorded_at": "2026-11-26",
+        "old_value": 2,
+        "new_value": 5,
+        "reason": "Three further bodies were recovered from the Nov. 22 residential-building strike by Nov. 26. These three deaths were added to the public running minimum on Nov. 26. The initial two deaths remain counted once.",
+        "source_ids": [
+          "SLOVIANSK-SUSPILNE-2026-11-26",
+          "SLOVIANSK-LIAKH-2026-11-26-RECOVERY"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      },
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE-REV-003",
+        "recorded_at": "2026-11-28T14:08:00+02:00",
+        "old_value": 5,
+        "new_value": 10,
+        "reason": "The State Emergency Service reported that the six-day search-and-rescue operation ended on Nov. 28 with ten bodies recovered. Five further deaths beyond the five already included in the public minimum were confirmed. They are added to the public running minimum in the Dec. 2 reconciliation; the final incident toll is ten.",
+        "source_ids": [
+          "SLOVIANSK-DSNS-2026-11-28"
+        ],
+        "ledger_effective_at": "2026-12-02"
       }
     ]
   },
@@ -13113,6 +13174,105 @@
         "reason": "The mayor revised the toll to six people killed. Added once as a single incident to the public working minimum on Dec. 2. The victims were not identified as military in the supplied report and are included under the project's counting rule. No independent media corroboration had been located at the time of entry.",
         "source_ids": [
           "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1017"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Sviatoshynsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attack debris struck a nine-storey residential building in Kyiv's Sviatoshynsky district on Dec. 2, starting fires on balconies. One person who had been hospitalized in serious condition later died, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T13:49:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported debris striking a nine-storey residential building and balcony fires. The exact post URL was not recovered."
+      },
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:25:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "Klitschko reported that one person hospitalized in serious condition after the attack had died. The preceding updates identify the seriously injured patient as one of those hospitalized after the Sviatoshynsky incident. The exact post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T15:25:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added once to the public working minimum on Dec. 2 after the mayor confirmed that a person hospitalized in serious condition after this Sviatoshynsky district incident had died. The earlier injury reports are not counted separately. The death is linked to the original incident, not recorded as a new hospital incident.",
+        "source_ids": [
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Dniprovsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian UAV struck an infrastructure facility in Kyiv's Dniprovsky district on Dec. 2, killing three people and injuring five, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DNIPROVSKY-2026-12-02-KCSA-23202",
+        "publisher": "Kyiv City State Administration, relaying Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:14:00+02:00",
+        "url": "https://t.me/KyivCityOfficial/23202",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official post reports a UAV strike on an infrastructure facility in Dniprovsky district, with three people killed and five injured."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T15:14:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added three deaths to the public working minimum on Dec. 2 following the mayor's official report. The facility strike is a distinct incident from the Sviatoshynsky residential-building strike and from the separate Dnipropetrovsk region incidents recorded earlier that morning.",
+        "source_ids": [
+          "KYIV-DNIPROVSKY-2026-12-02-KCSA-23202"
         ],
         "ledger_effective_at": "2026-12-02"
       }

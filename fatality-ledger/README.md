@@ -5,10 +5,10 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **191 incident records**, **488 source records**, **473 final documented deaths** and **251 revision entries**.
-- Of the revision entries, **205 have a confirmed `ledger_effective_at` date** and **46 remain null**.
-- The current public method-page and chronology subtotal is **427 through Nov. 26, 2026**.
-- The raw incident-ledger sum exceeds the public subtotal by **46**. This is a disclosed reconciliation difference, not an additional batch to add to the public count and not a reason to alter either figure by balancing arithmetic.
+- Current inventory: **195 incident records**, **495 source records**, **477 final documented deaths** and **255 revision entries**.
+- Of the revision entries, **209 have a confirmed `ledger_effective_at` date** and **46 remain null**.
+- The current public method-page and chronology subtotal is **464 through Dec. 2, 2026**.
+- The raw incident-ledger sum exceeds the public subtotal by **13**. This is a disclosed reconciliation difference, not an additional batch to add to the public count and not a reason to alter either figure by balancing arithmetic.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established.
 
@@ -18,7 +18,7 @@ The public 421 subtotal was reconstructed as:
 
 `148 + 19 + 25 + 229 = 421`
 
-The Nov. 26 updates then raised the public minimum from 421 to 427. The detailed dated mappings are retained in the stage checkpoints, including Stages 44–52 and 103–130.
+The Nov. 26 updates then raised the public minimum from 421 to 433. The detailed dated mappings are retained in the stage checkpoints, including Stages 44–52 and 103–130.
 
 The 46 null `ledger_effective_at` values do **not** represent 46 unresolved incidents or 90 additional deaths:
 

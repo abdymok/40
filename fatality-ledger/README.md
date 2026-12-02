@@ -8,7 +8,7 @@ This directory contains the working incident-level dataset for the provisional n
 - Current inventory: **197 incident records**, **500 source records**, **488 final documented deaths** and **258 revision entries**.
 - Of the revision entries, **211 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **470 through Dec. 2, 2026**.
-- The raw incident-ledger sum exceeds the public subtotal by **18**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 13 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 483 ledger sum as the 470 public running minimum.
+- The raw incident-ledger sum exceeds the public subtotal by **18**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 18 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 488 ledger sum as the 470 public running minimum.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 
@@ -35,14 +35,14 @@ The current figures are **470 in the public running minimum** and **488 when the
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 
 - Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
-- Dec. 2: 483 ledger deaths and a public minimum of 470, a difference of 13.
+- Dec. 2: 488 ledger deaths and a public minimum of 470, a difference of 18.
 - Since Nov. 27, the public minimum rose by 43. The ledger gained six records and 15 deaths. No existing incident's final death toll changed.
 
 The method-page additions from 427 to 470 contain **28 deaths for which this audit found no distinct incident-level match in the current ledger**. The remaining 15 public additions correspond to six new ledger records added since Nov. 27: Dnipro (Nov. 29), Kherson and Kyiv (Dec. 1), Dnipro and Nikopol district (Dec. 2), and the Kharkiv bus-station strike (Dec. 2).
 
-The 33 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
+The 28 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
 
-**Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate a CSV purporting to reproduce the public subtotal. The 13-death net difference is not a sufficient reconciliation. The next audit must match each of the 33 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
+**Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate a CSV purporting to reproduce the public subtotal. The 18-death net difference is not a sufficient reconciliation. The next audit must match each of the 28 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
 
 ## Public incident-level CSV and licence
 

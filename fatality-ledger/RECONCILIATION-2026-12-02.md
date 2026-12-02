@@ -89,4 +89,4 @@ The published method page now carries an explicit warning beside the running rec
 4. Recalculate the difference only after those two directions have been checked independently.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
-**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 481 through Dec. 2.**
+**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 483 through Dec. 2.**

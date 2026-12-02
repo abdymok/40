@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate the chronology pages before the GitHub Pages build."""
 
-from datetime import datetime
+from datetime import datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 import json
@@ -157,39 +157,50 @@ for parts in parser.jsonld_parts:
     if isinstance(value, dict):
         jsonld_objects.append(value)
 
-modified_dates = [obj.get("dateModified") for obj in jsonld_objects if "dateModified" in obj]
-valid_modified_dates = []
-for value in modified_dates:
+modified_values = [obj.get("dateModified") for obj in jsonld_objects if "dateModified" in obj]
+valid_modified_values = []
+for value in modified_values:
     try:
-        modified_date = datetime.strptime(value, "%Y-%m-%d").date()
-    except (TypeError, ValueError):
+        modified_datetime = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError):
         continue
-    if modified_date >= period_date:
-        valid_modified_dates.append(modified_date)
-if not valid_modified_dates:
-    fail(f"JSON-LD dateModified must be on or after reporting cutoff {period_date}")
+    if modified_datetime.tzinfo is None:
+        continue
+    if modified_datetime.utcoffset() not in (
+        timedelta(hours=2),
+        timedelta(hours=3),
+    ):
+        continue
+    if modified_datetime.date() >= period_date:
+        valid_modified_values.append(modified_datetime)
+if not valid_modified_values:
+    fail(
+        "JSON-LD dateModified must be an ISO 8601 timestamp with a Kyiv UTC offset "
+        f"on or after reporting cutoff {period_date}"
+    )
 
-modified_date = max(valid_modified_dates)
+modified_datetime = max(valid_modified_values)
+modified_date = modified_datetime.date()
 updated_dates = UPDATED_PATTERN.findall(main_html)
 if len(updated_dates) != 1 or updated_dates[0] != modified_date.isoformat():
     fail(
-        "Updated stamp must match JSON-LD dateModified: "
+        "Updated stamp date must match JSON-LD dateModified: "
         f"found {updated_dates}, expected {modified_date.isoformat()}"
     )
 
-expected_date = f"{period_date.strftime('%b')}. {period_date.day}, {period_date.year}"
+stable_title = "Kyiv infrastructure chronology · ukraine@war"
 required_titles = {
     "<title>": " ".join(parser.title_parts).strip(),
     "og:title": parser.meta.get("og:title", ""),
     "twitter:title": parser.meta.get("twitter:title", ""),
 }
 for label, value in required_titles.items():
-    if not value or f"through {expected_date}" not in value:
-        fail(f"{label} must include 'through {expected_date}'")
+    if value != stable_title:
+        fail(f"{label} must be the stable title {stable_title!r}")
 
 headlines = [obj.get("headline", "") for obj in jsonld_objects if "headline" in obj]
-if not any(f"through {expected_date}" in headline for headline in headlines):
-    fail(f"JSON-LD headline must include 'through {expected_date}'")
+if not any(headline == stable_title for headline in headlines):
+    fail(f"JSON-LD headline must be the stable title {stable_title!r}")
 
 print(
     "Chronology validation passed: "

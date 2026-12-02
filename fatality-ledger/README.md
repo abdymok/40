@@ -10,7 +10,7 @@ This directory contains the working incident-level dataset for the provisional n
 - The current public method-page and chronology subtotal is **470 through Dec. 2, 2026**.
 - The raw incident-ledger sum exceeds the public subtotal by **13**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 13 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 483 ledger sum as the 470 public running minimum.
 
-The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. No CSV claiming to reproduce the public subtotal may be published from the current ledger.
+The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 
 ### Historical reconciliation status
 
@@ -43,6 +43,23 @@ The method-page additions from 427 to 470 contain **33 deaths for which this aud
 The 33 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
 
 **Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate the public CSV yet. The 13-death net difference is not a sufficient reconciliation. The next audit must match each of the 33 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
+
+## Public incident-level CSV and licence
+
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **196 current incident records** and exports their final documented tolls, which sum to **483** as of Dec. 2, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 470. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+
+The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates and no victim-level personal data.
+
+Regenerate the export after changing the ledger:
+
+```bash
+python scripts/export_fatality_ledger.py
+python scripts/export_fatality_ledger.py --check
+```
+
+The CI check fails if the committed CSV is not an exact deterministic export of `incidents.json`.
+
+**Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0). Attribute the dataset to **Stefaniia Byrne, compiler and maintainer of ukraine@war**, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and indicate any changes. The licence applies to this compilation and its original arrangement. Third-party source material and linked reporting remain subject to their respective rights and terms.
 
 ## Scope rules
 

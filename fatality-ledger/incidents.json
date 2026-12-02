@@ -13277,5 +13277,48 @@
         "ledger_effective_at": "2026-12-02"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Holosiivsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attack debris fell onto a roadway in Kyiv's Holosiivsky district on Dec. 2, starting fires in cars and a non-residential building. Two people were found dead and two injured, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-HOLOSIIVSKY-2026-12-02-KLITSCHKO-1709",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T17:09:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported that debris fell onto a roadway in Holosiivsky district, causing fires in cars and a non-residential building. Two people were found dead and two injured. The exact post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T17:09:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two deaths to the public working minimum on Dec. 2 after Kyiv Mayor Vitali Klitschko reported two bodies found at the Holosiivsky district roadway and fire incident. This is distinct from the earlier Sviatoshynsky residential-building and Dniprovsky infrastructure-facility incidents. Klitschko's 16:31 citywide total of four predates this 17:09 report, so these are additional deaths, not a duplicate of the earlier four.",
+        "source_ids": [
+          "KYIV-HOLOSIIVSKY-2026-12-02-KLITSCHKO-1709"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
   }
 ]

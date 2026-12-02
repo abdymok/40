@@ -36,9 +36,9 @@ The comparison with the Nov. 27 checkpoint shows why the net figure is potential
 
 - Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
 - Dec. 2: 504 ledger deaths and a public minimum of 483, a difference of 21.
-- Since Nov. 27, the public minimum rose by 54. The ledger gained nine records and 21 deaths, plus an eight-death final-toll revision for the Nov. 22 Sloviansk strike. The Sloviansk incident's final toll changed from two to ten.
+- Since Nov. 27, the public minimum rose by 56. The ledger gained ten records and 23 deaths, plus an eight-death final-toll revision for the Nov. 22 Sloviansk strike. The Sloviansk incident's final toll changed from two to ten.
 
-The method-page additions from 427 to 481 contain **25 deaths for which this audit found no distinct incident-level match in the current ledger**. The other 29 additions comprise 21 deaths across nine new ledger records added since Nov. 27 and the eight-death final-toll revision for the Nov. 22 Sloviansk strike. The nine new records cover Dnipro (Nov. 29), Kherson and Kyiv (Dec. 1), Dnipro and Nikopol district, Kharkiv and Kyiv (Dec. 2), and the separate Holosiivsky district incident (Dec. 2).
+The method-page additions from 427 to 483 contain **25 deaths for which this audit found no distinct incident-level match in the current ledger**. The other 31 additions comprise 21 deaths across nine new ledger records added since Nov. 27 and the eight-death final-toll revision for the Nov. 22 Sloviansk strike. The ten new records cover Dnipro (Nov. 29), Kherson and Kyiv (Dec. 1), Dnipro and Nikopol district, Kharkiv and Kyiv (Dec. 2), and Zaporizhia (Dec. 2), and the separate Holosiivsky district incident (Dec. 2).
 
 The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
 

@@ -20,11 +20,11 @@ The arithmetic is exact:
 
 `(473 - 427) + 31 - 56 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 481 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
 
 ## Public additions without a distinct ledger match
 
-The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the nine new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
+The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the ten new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|
@@ -75,7 +75,7 @@ The ten new records are present in the current `incidents.json` and total 23 dea
 3. The nine new ledger records account for 21 public additions, and the Sloviansk revision accounts for eight more.
 4. Some of the 25 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
-6. No death should be added, removed, or assigned an effective date solely to make 502 equal 481.
+6. No death should be added, removed, or assigned an effective date solely to make 504 equal 483.
 
 ## Public-facing disposition
 

@@ -14,13 +14,13 @@ At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and 
 - The public minimum increased by 43, from 427 to 470.
 - The ledger increased by 15, from 473 to 488, through six new incident records.
 - No existing incident's final `documented_deaths` value changed.
-- The net difference therefore narrowed by 33, from 46 to 18.
+- The net difference therefore narrowed by 28, from 46 to 18.
 
 The arithmetic is exact:
 
 `(473 - 427) + 15 - 43 = 18`
 
-But this does not prove that the same 33 deaths were transferred from the ledger into the public count. A source-to-record comparison found 28 deaths in the public additions from 427 to 470 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 13 therefore masks possible differences in both directions.
+A source-to-record comparison found 28 deaths in the public additions from 427 to 470 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 18 therefore masks possible differences in both directions.
 
 ## Public additions without a distinct ledger match
 
@@ -66,10 +66,10 @@ These records are present in the current `incidents.json`. Their combined final 
 
 ## What this establishes — and what it does not
 
-1. The current 18 is a net aggregate difference, not a list of 13 cases.
+1. The current 18 is a net aggregate difference, not a list of 18 cases.
 2. The public count has 28 deaths added since Nov. 27 for which this pass found no distinct ledger record.
 3. The six new ledger records account for the other 15 public additions.
-4. Some of the 33 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
+4. Some of the 28 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
 6. No death should be added, removed, or assigned an effective date solely to make 488 equal 470.
 

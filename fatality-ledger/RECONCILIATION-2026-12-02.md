@@ -70,10 +70,10 @@ The eight new records are present in the current `incidents.json` and total 19 d
 
 1. The current 21 is a net aggregate difference, not a list of 21 cases.
 2. The public count has 25 deaths added since Nov. 27 for which this pass found no distinct ledger record.
-3. The six new ledger records account for 15 public additions, and the Sloviansk revision accounts for eight more.
+3. The eight new ledger records account for 19 public additions, and the Sloviansk revision accounts for eight more.
 4. Some of the 25 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
-6. No death should be added, removed, or assigned an effective date solely to make 496 equal 475.
+6. No death should be added, removed, or assigned an effective date solely to make 500 equal 479.
 
 ## Public-facing disposition
 

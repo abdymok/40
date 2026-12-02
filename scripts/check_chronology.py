@@ -38,6 +38,7 @@ class PageParser(HTMLParser):
         self.meta = {}
         self.title_parts = []
         self.jsonld_parts = []
+        self.archive_days = []
         self.in_title = False
         self.in_jsonld = False
 
@@ -47,6 +48,13 @@ class PageParser(HTMLParser):
             self.ids.append(attrs["id"])
         if tag == "a" and attrs.get("href"):
             self.links.append(attrs["href"])
+        if tag == "h2" and "day-heading" in attrs.get("class", "").split():
+            self.archive_days.append({
+                "id": attrs.get("id"),
+                "archive_day": attrs.get("data-archive-day"),
+                "archive_count": int(attrs["data-archive-count"]) if attrs.get("data-archive-count", "").isdigit() else 0,
+                "archive_index": attrs.get("data-archive-index"),
+            })
         if tag == "article":
             classes = attrs.get("class", "").split()
             match = re.match(r"(\d{4}-\d{2}-\d{2})-", attrs.get("id", ""))
@@ -127,12 +135,53 @@ if not parser.entry_dates:
     fail("no dated chronology entries found")
 
 main_bytes = len(main_html.encode("utf-8"))
-if main_bytes > 150_000:
-    print(
-        "Warning: main chronology is "
-        f"{main_bytes:,} bytes. The 150 KB target remains an optimization goal "
-        "while the latest seven full days are retained."
-    )
+if main_bytes > 165_000:
+    fail(f"main chronology exceeds 165,000-byte limit: {main_bytes:,} bytes")
+
+# Validate lazy-loaded archive pointer indexes and their destinations.
+index_files = (
+    "articles/critical-infrastructure-archive-index-2026-10.json",
+    "articles/critical-infrastructure-archive-index-2026-11.json",
+)
+archive_headings = {item["archive_day"]: item for item in parser.archive_days if item.get("archive_day")}
+indexed_pointer_ids = set()
+indexed_pointer_count = 0
+index_days = set()
+for index_filename in index_files:
+    index_path = Path(index_filename)
+    if not index_path.is_file():
+        fail(f"required archive index is missing: {index_filename}")
+    try:
+        index_data = json.loads(index_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        fail(f"invalid JSON in {index_filename}: {exc}")
+    if not isinstance(index_data, dict):
+        fail(f"archive index must be an object: {index_filename}")
+    for archive_day, items in index_data.items():
+        index_days.add(archive_day)
+        heading = archive_headings.get(archive_day)
+        if not heading:
+            fail(f"archive index date has no main-page heading: {archive_day}")
+        if heading.get("archive_index") != Path(index_filename).name:
+            fail(f"wrong index filename on heading {archive_day}")
+        if not isinstance(items, list) or not items or len(items) != heading.get("archive_count"):
+            fail(f"archive pointer count mismatch for {archive_day}")
+        for item in items:
+            if not isinstance(item, dict) or not all(item.get(key) for key in ("id", "href", "title_html", "day")):
+                fail(f"malformed archive pointer in {index_filename}: {archive_day}")
+            pointer_id = item["id"]
+            if item["day"] != archive_day or pointer_id in indexed_pointer_ids or pointer_id in known_ids[PAGES[0]]:
+                fail(f"duplicate or incorrectly indexed archive pointer ID: {pointer_id}")
+            indexed_pointer_ids.add(pointer_id)
+            parsed_href = urlsplit(item["href"])
+            if parsed_href.scheme or parsed_href.netloc or not parsed_href.fragment:
+                fail(f"archive pointer must use a local fragment URL: {item['href']}")
+            target_path = posixpath.normpath(posixpath.join("articles", unquote(parsed_href.path)))
+            if target_path not in known_ids or unquote(parsed_href.fragment) not in known_ids[target_path]:
+                fail(f"archive pointer destination does not resolve: {item['href']}")
+            indexed_pointer_count += 1
+if index_days != set(archive_headings):
+    fail("main-page lazy archive headings and JSON index dates do not match")
 
 latest = max(parser.entry_dates)
 entry_date = datetime.strptime(latest, "%Y-%m-%d").date()
@@ -217,6 +266,6 @@ print(
     "Chronology validation passed: "
     f"{sum(len(parser.ids) for parser in parsers.values())} unique page IDs, "
     f"{sum(len(parser.links) for parser in parsers.values())} links inspected, "
-    f"{len(parser.entry_dates)} main-page entries, latest {latest}, "
+    f"{len(parser.entry_dates)} main-page entries, {indexed_pointer_count} lazy archive pointers, latest {latest}, "
     f"{main_bytes:,} main-page bytes."
 )

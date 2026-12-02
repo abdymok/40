@@ -88,3 +88,8 @@ python scripts/validate_fatality_ledger.py fatality-ledger/incidents.json
 ```
 
 The validator checks unique incident and source IDs, required fields, location structure, evidence and scope classifications, source types and support labels, URL and date formats, revision continuity, effective-date formats, final count consistency and source references. It prints the calculated incident-level total.
+
+
+## Branch protection
+
+For the `main` branch, enable a branch protection rule in GitHub settings. Require pull requests before merging and require the repository's validation status checks to pass before merging. Include the chronology validation and fatality-ledger validation workflows as required checks once GitHub exposes their check names. Do not allow bypassing these requirements for routine changes. Keep the final merge decision with the repository maintainer.

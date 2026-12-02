@@ -1,8 +1,8 @@
 # Public-to-ledger reconciliation — Dec. 2, 2026
 
-**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date. A separate Holosiivsky district incident reported by the Kyiv mayor at 17:09 on Dec. 2 adds two further deaths.  
-**Public method-page minimum:** 481 through Dec. 2, 2026.  
-**Current incident ledger:** 200 records, 507 source records, 502 final documented deaths.  
+**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date. Separate Holosiivsky district and Zaporizhia incidents reported by the respective regional/city authorities at 17:09 and 17:10 on Dec. 2 add four further deaths.  
+**Public method-page minimum:** 483 through Dec. 2, 2026.  
+**Current incident ledger:** 201 records, 510 source records, 504 final documented deaths.  
 **Net arithmetic difference:** 21.
 
 ## Finding
@@ -11,14 +11,14 @@ The 21-death difference is not a reconciled list of 21 incidents. It is only the
 
 At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum was 427, a difference of 46. Since then:
 
-- The public minimum increased by 54, from 427 to 481.
-- The ledger increased by 29, from 473 to 502: 21 deaths across nine new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
+- The public minimum increased by 56, from 427 to 483.
+- The ledger increased by 31, from 473 to 504: 23 deaths across ten new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
 - One existing incident's final `documented_deaths` value changed: Sloviansk, Nov. 22, from two to ten.
 - The net difference therefore narrowed by 25, from 46 to 21.
 
 The arithmetic is exact:
 
-`(473 - 427) + 29 - 54 = 21`
+`(473 - 427) + 31 - 56 = 21`
 
 A source-to-record comparison found 25 deaths in the public additions from 427 to 481 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
 
@@ -49,7 +49,7 @@ The incident details and source links for these public additions are in the [pub
 
 ## Public additions matched to new ledger records
 
-The 29 matched deaths in the 427→481 public increase correspond to nine records added to the ledger after the Nov. 27 snapshot (21 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
+The 31 matched deaths in the 427→483 public increase correspond to ten records added to the ledger after the Nov. 27 snapshot (23 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
 
 | Incident | Deaths |
 |---|---:|
@@ -62,10 +62,11 @@ The 29 matched deaths in the 427→481 public increase correspond to nine record
 | Kyiv, Dec. 2, Sviatoshynsky residential-building strike | 1 |
 | Kyiv, Dec. 2, Dniprovsky infrastructure UAV strike | 3 |
 | Kyiv, Dec. 2, Holosiivsky roadway debris strike | 2 |
+| Zaporizhia, Dec. 2, Russian attack | 2 |
 | Sloviansk, Nov. 22, residential-building strike (2→10 final toll) | 8 |
 | **Total** | **29** |
 
-The nine new records are present in the current `incidents.json` and total 21 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 29. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
+The ten new records are present in the current `incidents.json` and total 23 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 29. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
 
 ## What this establishes — and what it does not
 
@@ -78,7 +79,7 @@ The nine new records are present in the current `incidents.json` and total 21 de
 
 ## Public-facing disposition
 
-The published method page now carries an explicit warning beside the running reconciliation: 481 is the dated public minimum, 502 is the sum of final tolls in the 200-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
+The published method page now carries an explicit warning beside the running reconciliation: 483 is the dated public minimum, 504 is the sum of final tolls in the 201-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
 
 ## Next audit steps
 

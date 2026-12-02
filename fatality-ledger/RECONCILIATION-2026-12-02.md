@@ -7,7 +7,7 @@
 
 ## Finding
 
-The 18-death difference is not a reconciled list of 13 incidents. It is only the difference between two aggregate figures.
+The 18-death difference is not a reconciled list of 18 incidents. It is only the difference between two aggregate figures.
 
 At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum was 427, a difference of 46. Since then:
 

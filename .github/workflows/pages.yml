@@ -37,14 +37,16 @@ jobs:
 
           path = Path("articles/critical-infrastructure-damage.html")
           html = path.read_text(encoding="utf-8")
-          today = datetime.now(ZoneInfo("Europe/Kyiv")).date()
+          now = datetime.now(ZoneInfo("Europe/Kyiv"))
+          today = now.date()
           iso = today.isoformat()
+          date_modified = now.isoformat(timespec="seconds")
           month = today.strftime("%b")
           label = f"{month}.&nbsp;{today.day}"
 
           html, date_count = re.subn(
-              r'"dateModified"\s*:\s*"\d{4}-\d{2}-\d{2}"',
-              f'"dateModified": "{iso}"',
+              r'"dateModified"\s*:\s*"[^"]+"',
+              f'"dateModified": "{date_modified}"',
               html,
               count=1,
           )

@@ -24,7 +24,7 @@ A source-to-record comparison found 25 deaths in the public additions from 427 t
 
 ## Public additions without a distinct ledger match
 
-The method page records the following additions after the 427 baseline. These sum to 25 deaths. After the Dec. 1 Kyiv record was added, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
+The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the six new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|

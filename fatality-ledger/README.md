@@ -8,9 +8,9 @@ This directory contains the working incident-level dataset for the provisional n
 - Current inventory: **196 incident records**, **498 source records**, **483 final documented deaths** and **257 revision entries**.
 - Of the revision entries, **210 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **470 through Dec. 2, 2026**.
-- The raw incident-ledger sum exceeds the public subtotal by **13**. This is a disclosed reconciliation difference, not an additional batch to add to the public count and not a reason to alter either figure by balancing arithmetic.
+- The raw incident-ledger sum exceeds the public subtotal by **13**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 13 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 483 ledger sum as the 470 public running minimum.
 
-The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established.
+The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. No CSV claiming to reproduce the public subtotal may be published from the current ledger.
 
 ### Historical reconciliation status
 

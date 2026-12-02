@@ -42,13 +42,13 @@ The method-page additions from 427 to 470 contain **33 deaths for which this aud
 
 The 33 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
 
-**Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate the public CSV yet. The 13-death net difference is not a sufficient reconciliation. The next audit must match each of the 33 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
+**Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate a CSV purporting to reproduce the public subtotal. The 13-death net difference is not a sufficient reconciliation. The next audit must match each of the 33 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
 
 ## Public incident-level CSV and licence
 
 [Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **196 current incident records** and exports their final documented tolls, which sum to **483** as of Dec. 2, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 470. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
-The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates and no victim-level personal data.
+The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 
 Regenerate the export after changing the ledger:
 

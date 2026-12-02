@@ -121,6 +121,12 @@ body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse:not([o
 body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse[open]>summary.dashboard-detail{display:block!important;-webkit-line-clamp:unset;line-clamp:unset;overflow:visible!important}
 }
 body.infrastructure-page .dashboard-detail-expanded{margin:6px 0 0;font-size:12px;line-height:1.35;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+body.infrastructure-page .dashboard-method-note .dashboard-detail-preview{display:none}
+@media(max-width:600px){
+body.infrastructure-page .dashboard-method-note .dashboard-detail-label{display:none}
+body.infrastructure-page .dashboard-method-note .dashboard-detail-preview{display:inline}
+body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse[open] .dashboard-detail-expanded-description{display:none}
+}
 @media(max-width:600px){body.infrastructure-page .front-matter-item{padding:15px 0 18px}body.infrastructure-page .front-matter-item h2,body.infrastructure-page .fun-fact-summary-title{font-size:22px}body.infrastructure-page .front-matter-item p{font-size:15px}}
 body.infrastructure-page .outage-clock-feature{display:block;width:100%;max-width:560px;margin:24px auto 34px}
 body.infrastructure-page .outage-clock-feature img{display:block;width:76%;max-width:420px;height:auto;margin:0 auto}
@@ -263,9 +269,9 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 <p class="dashboard-caption">since Oct. 1,<br>through Dec. 1</p>
 <a class="dashboard-audit" href="../method/#fatality-reconciliation">Fatality audit</a>
 <details class="dashboard-method-note dashboard-detail-collapse">
-<summary class="dashboard-detail">What this count includes</summary>
+<summary class="dashboard-detail"><span class="dashboard-detail-label">What this count includes</span><span class="dashboard-detail-preview">A provisional documented minimum of deaths reported in selected incidents recorded in this project since October 1. It is not a complete national count. Police officers, rescuers and other emergency personnel are included unless identified as military personnel. Injuries and people listed as missing are excluded. Overlapping reports are checked before additions, and coverage is uneven, especially in frontline and occupied areas.</span></summary>
 <div class="dashboard-detail-expanded">
-<p>A provisional documented minimum of deaths reported in selected incidents recorded in this project since October 1. It is not a complete national count. Police officers, rescuers and other emergency personnel are included unless identified as military personnel. Injuries and people listed as missing are excluded. Overlapping reports are checked before additions, and coverage is uneven, especially in frontline and occupied areas.</p>
+<p class="dashboard-detail-expanded-description">A provisional documented minimum of deaths reported in selected incidents recorded in this project since October 1. It is not a complete national count. Police officers, rescuers and other emergency personnel are included unless identified as military personnel. Injuries and people listed as missing are excluded. Overlapping reports are checked before additions, and coverage is uneven, especially in frontline and occupied areas.</p>
 <p>The full verification and reconciliation procedure is documented on the <a href="../method/">Method page</a>.</p>
 <p>See the <a href="../method/#fatality-reconciliation">running fatality ledger</a> for source links and calculations.</p>
 </div>
@@ -273,19 +279,19 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 </div>
 <div class="dashboard-item" data-measure="alerts">
 <p class="dashboard-label">Kyiv air alerts</p>
-<p class="dashboard-value">422</p>
-<p class="dashboard-caption">since Oct. 10,<br>through Dec. 1, 12:08</p>
+<p class="dashboard-value">424</p>
+<p class="dashboard-caption">since Oct. 10,<br>through Dec. 1, 16:12</p>
 <a class="dashboard-audit" href="../method/#alert-statistics-audit">Alert interval audit</a>
 <details class="dashboard-ballistic" id="ballistic-warning-note"><summary>Ballistic warning timing</summary><p>A general Kyiv air alert does not establish that a ballistic threat was identified with useful lead time. On October 18–19, the Air Force said partners gave no warning before the first ballistic strike. Information for the second arrived with roughly one minute to react, according to <a href="https://www.pravda.com.ua/eng/news/2026/10/19/8058700/index.amp" target="_blank" rel="noopener">Ukrainska Pravda, Oct. 19</a>. Follow official <a href="https://t.me/kpszsu/86369" target="_blank" rel="noopener">Air Force alerts</a>. The tracker records alert intervals, not a guarantee of advance ballistic warning.</p></details>
 </div>
 <div class="dashboard-item" data-measure="alert-hours">
 <p class="dashboard-label">Alert duration</p>
-<p class="dashboard-value">13<span class="u">d</span> 20<span class="u">h</span> 6<span class="u">m</span></p>
-<p class="dashboard-caption">total through<br>Dec. 1, 12:08</p>
+<p class="dashboard-value">13<span class="u">d</span> 22<span class="u">h</span> 34<span class="u">m</span></p>
+<p class="dashboard-caption">total through<br>Dec. 1, 16:12</p>
 </div>
 </div>
 </section>
-<div class="updated-row"><details class="updated-collapse"><summary>Updated <time datetime="2026-12-02">Dec.&nbsp;2</time>, 06:56 Kyiv time · What changed</summary><p class="updated">Added a Dec. 2 eyewitness report on the impassable Cherkasy bridge crossing after the Dec. 1 Russian attack, with road diversions and replacement rail and bus services. The chronology also records Ukrenergo's scheduled power restrictions for Dec. 2 and the operator's report of damage to energy infrastructure in Kyiv and Kyiv region. The Kyiv alert history remains reconciled through the Dec. 1, 12:08 all-clear at 422 alerts and 332 hours, 5 minutes, 46 seconds (13 days, 20 hours and 6 minutes). The fatality dashboard records a provisional minimum of 462 through Dec. 1. See the full <a href="changes.html">change log</a>.</p></details></div>
+<div class="updated-row"><details class="updated-collapse"><summary>Updated <time datetime="2026-12-02">Dec.&nbsp;2</time>, 08:35 Kyiv time · What changed</summary><p class="updated">Reconciled two completed Kyiv citywide alert intervals after the Dec. 1, 12:08 all-clear: 12:25–12:42 (17 minutes) and 14:01–16:12 (2 hours, 11 minutes). The dashboard now records 424 alerts and 334 hours, 33 minutes, 46 seconds through the Dec. 1, 16:12 all-clear. The alerts.in.ua SITREP at 08:21 on Dec. 2 reports eight Kyiv alerts and 10 hours, 21 minutes for Dec. 1, and does not list Kyiv city among current warning areas. After allocating the 96-minute tail of the Nov. 30 cross-midnight alert to Dec. 1, the tracker aggregate is three minutes longer than the Kyiv Digital interval sum. The full two-hour interval remains counted once under its Nov. 30 start date. The fatality minimum remains 462 through Dec. 1. No additional eligible death was established in this check. The Dec. 2 section remains current and ready for new incident entries. See the full <a href="changes.html">change log</a>.</p></details></div>
 
 
 

@@ -12983,5 +12983,83 @@
         "ledger_effective_at": "2026-12-02"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike hit Kharkiv's bus station on Dec. 2. Mayor Ihor Terekhov reported six people killed, revising an earlier interim toll of three.",
+    "documented_deaths": 6,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1014",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T10:14:00+02:00",
+        "url": "https://t.me/ihor_terekhov",
+        "supports": [
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Terekhov reported a strike on the bus station. The specific post URL was not recovered; the channel URL is provided without guessing a message ID."
+      },
+      {
+        "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1016",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T10:16:00+02:00",
+        "url": "https://t.me/ihor_terekhov",
+        "supports": [
+          "death_count",
+          "count_revision"
+        ],
+        "notes": "Interim update reporting three people killed. Superseded by the 10:17 update; not counted as a separate death batch. The specific post URL was not recovered."
+      },
+      {
+        "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1017",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T10:17:00+02:00",
+        "url": "https://t.me/ihor_terekhov",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "Updated toll of six people killed. This is the final reported count used for the incident. The specific post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T10:16:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Interim official update from the mayor reported three people killed. The report was superseded one minute later and was not added separately to the public running subtotal.",
+        "source_ids": [
+          "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1016"
+        ],
+        "ledger_effective_at": null
+      },
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE-REV-002",
+        "recorded_at": "2026-12-02T10:17:00+02:00",
+        "old_value": 3,
+        "new_value": 6,
+        "reason": "The mayor revised the toll to six people killed. Added once as a single incident to the public working minimum on Dec. 2. The victims were not identified as military in the supplied report and are included under the project's counting rule. No independent media corroboration had been located at the time of entry.",
+        "source_ids": [
+          "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1017"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
   }
 ]

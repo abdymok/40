@@ -1,8 +1,8 @@
 # Public-to-ledger reconciliation — Dec. 2, 2026
 
-**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date.  
-**Public method-page minimum:** 479 through Dec. 2, 2026.  
-**Current incident ledger:** 199 records, 506 source records, 500 final documented deaths.  
+**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date. A separate Holosiivsky district incident reported by the Kyiv mayor at 17:09 on Dec. 2 adds two further deaths.  
+**Public method-page minimum:** 481 through Dec. 2, 2026.  
+**Current incident ledger:** 200 records, 507 source records, 502 final documented deaths.  
 **Net arithmetic difference:** 21.
 
 ## Finding
@@ -11,20 +11,20 @@ The 21-death difference is not a reconciled list of 21 incidents. It is only the
 
 At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum was 427, a difference of 46. Since then:
 
-- The public minimum increased by 52, from 427 to 479.
-- The ledger increased by 27, from 473 to 500: 19 deaths across eight new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
+- The public minimum increased by 54, from 427 to 481.
+- The ledger increased by 29, from 473 to 502: 21 deaths across nine new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
 - One existing incident's final `documented_deaths` value changed: Sloviansk, Nov. 22, from two to ten.
 - The net difference therefore narrowed by 25, from 46 to 21.
 
 The arithmetic is exact:
 
-`(473 - 427) + 27 - 52 = 21`
+`(473 - 427) + 29 - 54 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 479 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 481 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
 
 ## Public additions without a distinct ledger match
 
-The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the six new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
+The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the nine new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|

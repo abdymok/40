@@ -12,6 +12,9 @@ from urllib.parse import unquote, urlsplit
 PAGES = (
     "articles/critical-infrastructure-damage.html",
     "articles/critical-infrastructure-archive.html",
+    "articles/critical-infrastructure-archive-2026-10.html",
+    "articles/critical-infrastructure-archive-2026-11.html",
+    "articles/critical-infrastructure-archive-2026-12.html",
     "method/index.html",
     "articles/changes.html",
 )
@@ -123,6 +126,14 @@ if len(matched_entries) != len(parser.entry_dates):
 if not parser.entry_dates:
     fail("no dated chronology entries found")
 
+main_bytes = len(main_html.encode("utf-8"))
+if main_bytes > 150_000:
+    print(
+        "Warning: main chronology is "
+        f"{main_bytes:,} bytes. The 150 KB target remains an optimization goal "
+        "while the latest seven full days are retained."
+    )
+
 latest = max(parser.entry_dates)
 entry_date = datetime.strptime(latest, "%Y-%m-%d").date()
 periods = PERIOD_PATTERN.findall(main_html)
@@ -195,5 +206,6 @@ print(
     "Chronology validation passed: "
     f"{sum(len(parser.ids) for parser in parsers.values())} unique page IDs, "
     f"{sum(len(parser.links) for parser in parsers.values())} links inspected, "
-    f"{len(parser.entry_dates)} main-page entries, latest {latest}."
+    f"{len(parser.entry_dates)} main-page entries, latest {latest}, "
+    f"{main_bytes:,} main-page bytes."
 )

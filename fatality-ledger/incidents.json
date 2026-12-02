@@ -12899,6 +12899,62 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian combined missile and drone attack on Kyiv on Dec. 1 killed five people. Kyiv Mayor Vitali Klitschko confirmed the final toll of five; earlier interim reports of four were superseded.",
+    "documented_deaths": 5,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC1-UKRINFORM-2026-12-01",
+        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko",
+        "source_type": "news_report",
+        "published_at": "2026-12-01T18:49:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports five people killed in the Dec. 1 attack, citing Kyiv Mayor Vitali Klitschko. The mayor's later update raised the injury toll to 62; the death toll remained five."
+      },
+      {
+        "source_id": "KYIV-DEC1-INTERFAX-2026-12-01",
+        "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
+        "source_type": "news_report",
+        "published_at": "2026-12-01T15:25:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1245299-amp.html",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports that five deaths had been confirmed in the Dec. 1 attack, with 50 people injured at the time of publication."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK-REV-001",
+        "recorded_at": "2026-12-01T18:49:00+02:00",
+        "old_value": null,
+        "new_value": 5,
+        "reason": "Kyiv Mayor Vitali Klitschko confirmed five people killed in the Dec. 1 combined attack. Earlier interim reports of four were superseded and are not counted separately. The Dec. 1 public fatality reconciliation already includes these five deaths; this incident-level record fills the ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KYIV-DEC1-UKRINFORM-2026-12-01",
+          "KYIV-DEC1-INTERFAX-2026-12-01"
+        ],
+        "ledger_effective_at": "2026-12-01"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
     "incident_date": "2026-12-02",
     "location": {

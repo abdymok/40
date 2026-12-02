@@ -12889,12 +12889,98 @@
         "recorded_at": "2026-12-02",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added to the working incident ledger during the Dec. 2 reconciliation of the Dec. 1 overnight fatality roundup. Whether this incident was already represented in the historical published subtotal has not been established. Keep ledger_effective_at null and do not add it again to the public dashboard on the basis of this ledger entry.",
+        "reason": "The Dec. 1 fatality reconciliation on the Method page explicitly adds this death to the public working minimum, raising it from at least 461 to at least 462 through Dec. 1. Set the effective date to Dec. 1. No further dashboard increment is made for this already-counted incident.",
         "source_ids": [
           "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
           "KHERSON-KORABELNY-2026-12-01-UP"
         ],
-        "ledger_effective_at": null
+        "ledger_effective_at": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian drone attacks on Dnipro on Dec. 2 damaged an office building and killed one person, according to the regional military administration’s 07:30 report.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNE-DNIPRO-2026-12-02-HANZHA-33704",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T07:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33704",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one person killed and damage to an office building in Dnipro. The person’s identity and military status were not specified."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T09:17:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the public working minimum on Dec. 2 following the regional administration’s 07:30 official report. The death is reported separately from the fatality in the other location. The person was not identified as military and is included under the project’s counting rule.",
+        "source_ids": [
+          "DNE-DNIPRO-2026-12-02-HANZHA-33704"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": null,
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian drone attacks on Nikopol, Marhanets and Pokrovske communities on Dec. 2 killed one person and damaged an apartment building, according to the regional military administration’s 07:30 report.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNE-NIKOPOL-2026-12-02-HANZHA-33704",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T07:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33704",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one person killed and damage to an apartment building in Nikopol district. The person’s identity and military status were not specified."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS-REV-001",
+        "recorded_at": "2026-12-02T09:17:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the public working minimum on Dec. 2 following the regional administration’s 07:30 official report. The death is reported separately from the fatality in the other location. The person was not identified as military and is included under the project’s counting rule.",
+        "source_ids": [
+          "DNE-NIKOPOL-2026-12-02-HANZHA-33704"
+        ],
+        "ledger_effective_at": "2026-12-02"
       }
     ]
   }

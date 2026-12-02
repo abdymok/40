@@ -2884,7 +2884,7 @@ document.querySelectorAll(".archive-day").forEach(function(day){var summary=day.
     caption.innerHTML=next.caption;
     hint.textContent=next.hint;
     button.setAttribute('aria-label',next.next);
-    button.setAttribute('aria-pressed',String(!showingMap));
+    button.setAttribute('aria-pressed',String(showingMap));
     showingMap=!showingMap;
   });
 })();

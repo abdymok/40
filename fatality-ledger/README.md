@@ -6,7 +6,7 @@ This directory contains the working incident-level dataset for the provisional n
 
 - `incidents.json` is the authoritative incident-level dataset.
 - Current inventory: **199 incident records**, **506 source records**, **500 final documented deaths** and **262 revision entries**.
-- Of the revision entries, **213 have a confirmed `ledger_effective_at` date** and **47 remain null**.
+- Of the revision entries, **215 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **479 through Dec. 2, 2026**.
 - The raw incident-ledger sum exceeds the public subtotal by **21**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 18 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 500 ledger sum as the 479 public running minimum.
 

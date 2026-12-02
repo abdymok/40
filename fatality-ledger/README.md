@@ -30,7 +30,7 @@ Do not add the net arithmetic of null revisions to the public subtotal. Do not i
 
 ## Current public-to-ledger cross-check — Dec. 2, 2026
 
-The current figures are **470 in the public running minimum** and **488 when the final death tolls in all 197 incident records are summed**, a net difference of 18. This is not yet a one-to-one reconciliation and must not be interpreted as 13 identifiable missing or surplus deaths.
+The current figures are **470 in the public running minimum** and **488 when the final death tolls in all 197 incident records are summed**, a net difference of 18. This is not yet a one-to-one reconciliation and must not be interpreted as 18 identifiable missing or surplus deaths.
 
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 

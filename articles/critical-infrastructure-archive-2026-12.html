@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-12.html">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="https://abdymok.github.io/40/evidence/chronology-favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://abdymok.github.io/40/evidence/chronology-touch.png">
+<title>Kyiv infrastructure chronology archive · December 2026</title>
+<meta property="og:title" content="Kyiv infrastructure chronology archive · December 2026">
+<meta property="og:description" content="December 2026 archive page for entries moved from the current chronology.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://abdymok.github.io/40/articles/critical-infrastructure-archive-2026-12.html">
+<meta property="og:site_name" content="abdymok / 40">
+<meta property="og:image" content="https://abdymok.github.io/40/images/kyiv-infrastructure-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kyiv infrastructure chronology archive · December 2026">
+
+<meta name="description" content="December 2026 archive page for entries moved from the current chronology.">
+<link rel="stylesheet" href="chronology-shared.css?v=20261125q">
+<script>(function(){try{var s=localStorage.getItem('ukraine-at-war-theme'),d=s==='black'||(s!=='white'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('chrono-dark')}catch(e){}})();</script>
+</head>
+<body class="archive-page"><main id="top">
+<h1>Infrastructure chronology archive · December 2026</h1>
+<div class="appearance-control" role="group" aria-label="Colour theme">
+<button type="button" data-theme-choice="auto" aria-pressed="true">Auto</button>
+<button type="button" data-theme-choice="white" aria-pressed="false">Light</button>
+<button type="button" data-theme-choice="black" aria-pressed="false">Dark</button>
+</div>
+<p>December 2026. No entries have yet been moved here. Entries and supporting material are grouped by date and collapsed by default. The current chronology retains the latest eight calendar days. Original entry IDs are preserved.</p>
+<p class="scope-note timezone-note">All times are Kyiv local time. Clocks change from summer to standard time on Oct. 25, 2026. Entries retain local clock times.</p>
+<p class="scope-note alert-tally-note">Kyiv alert entries in this archive are selected records, not an exhaustive interval tally.</p>
+<nav class="nav" aria-label="Archive navigation"><a href="critical-infrastructure-damage.html">Current chronology</a> · <a href="critical-infrastructure-archive-2026-10.html">October 2026</a> · <a href="critical-infrastructure-archive-2026-11.html">November 2026</a> · <a href="critical-infrastructure-archive-2026-12.html">December 2026</a></nav>
+<h2 class="day-heading" id="month-december-2026">December 2026</h2>
+<p class="day-summary">No December entries have yet been moved out of the current chronology.</p>
+<p>The latest eight calendar days remain on the current chronology. This page will hold December entries when they leave the current chronology.</p>
+</main>
+<script>
+document.querySelectorAll(".archive-day").forEach(function(day){var summary=day.querySelector(":scope > summary");if(!summary)return;var count=day.querySelectorAll("article.chronology-entry, article.archive-pointer").length;summary.textContent=count?count+" entr"+(count===1?"y":"ies"):"Show notes and evidence";});
+</script>
+<script>
+(function(){
+  function revealHashTarget(){
+    if(!location.hash)return;
+    var id;
+    try{id=decodeURIComponent(location.hash.slice(1));}catch(e){id=location.hash.slice(1);}
+    var target=document.getElementById(id);
+    if(!target)return;
+    if(target.tagName==="DETAILS")target.open=true;
+    if(target.classList&&target.classList.contains("day-heading")){var next=target.nextElementSibling;while(next&&next.tagName!=="DETAILS")next=next.nextElementSibling;if(next&&next.classList.contains("archive-day"))next.open=true;}
+    var parent=target.parentElement;
+    while(parent){if(parent.tagName==="DETAILS")parent.open=true;parent=parent.parentElement;}
+    target.scrollIntoView({block:"start"});
+  }
+  window.addEventListener("hashchange",revealHashTarget);
+  if(location.hash)requestAnimationFrame(revealHashTarget);
+})();
+</script>
+<script>
+(function(){
+  var key='ukraine-at-war-theme',root=document.documentElement,body=document.body;
+  var buttons=document.querySelectorAll('[data-theme-choice]');
+  var media=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+  var choice='auto';
+  try{var saved=localStorage.getItem(key);if(saved==='white'||saved==='black')choice=saved;}catch(e){}
+  function apply(){
+    var dark=choice==='black'||(choice==='auto'&&media&&media.matches);
+    root.classList.toggle('chrono-dark',!!dark);body.classList.toggle('chrono-dark',!!dark);
+    buttons.forEach(function(button){button.setAttribute('aria-pressed',String(button.getAttribute('data-theme-choice')===choice));});
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function(meta){meta.setAttribute('content',dark?'#111111':'#ffffff');meta.removeAttribute('media');});
+  }
+  buttons.forEach(function(button){button.addEventListener('click',function(){choice=button.getAttribute('data-theme-choice');try{if(choice==='auto')localStorage.removeItem(key);else localStorage.setItem(key,choice);}catch(e){}apply();});});
+  if(media&&media.addEventListener)media.addEventListener('change',function(){if(choice==='auto')apply();});
+  apply();
+})();
+</script>
+</body></html>

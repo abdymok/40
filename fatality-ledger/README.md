@@ -35,7 +35,7 @@ The current figures are **481 in the public running minimum** and **502 when the
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 
 - Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
-- Dec. 2: 500 ledger deaths and a public minimum of 479, a difference of 21.
+- Dec. 2: 502 ledger deaths and a public minimum of 481, a difference of 21.
 - Since Nov. 27, the public minimum rose by 54. The ledger gained nine records and 21 deaths, plus an eight-death final-toll revision for the Nov. 22 Sloviansk strike. The Sloviansk incident's final toll changed from two to ten.
 
 The method-page additions from 427 to 481 contain **25 deaths for which this audit found no distinct incident-level match in the current ledger**. The other 29 additions comprise 21 deaths across nine new ledger records added since Nov. 27 and the eight-death final-toll revision for the Nov. 22 Sloviansk strike. The nine new records cover Dnipro (Nov. 29), Kherson and Kyiv (Dec. 1), Dnipro and Nikopol district, Kharkiv and Kyiv (Dec. 2), and the separate Holosiivsky district incident (Dec. 2).
@@ -46,7 +46,7 @@ The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md]
 
 ## Public incident-level CSV and licence
 
-[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **200 current incident records** and exports their final documented tolls, which sum to **502** as of Dec. 2, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 479. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **200 current incident records** and exports their final documented tolls, which sum to **502** as of Dec. 2, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 481. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
 The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 

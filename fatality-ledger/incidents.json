@@ -13178,5 +13178,104 @@
         "ledger_effective_at": "2026-12-02"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Sviatoshynsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attack debris struck a nine-storey residential building in Kyiv's Sviatoshynsky district on Dec. 2, starting fires on balconies. One person who had been hospitalized in serious condition later died, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T13:49:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported debris striking a nine-storey residential building and balcony fires. The exact post URL was not recovered."
+      },
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:25:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "Klitschko reported that one person hospitalized in serious condition after the attack had died. The preceding updates identify the seriously injured patient as one of those hospitalized after the Sviatoshynsky incident. The exact post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T15:25:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added once to the public working minimum on Dec. 2 after the mayor confirmed that a person hospitalized in serious condition after this Sviatoshynsky district incident had died. The earlier injury reports are not counted separately. The death is linked to the original incident, not recorded as a new hospital incident.",
+        "source_ids": [
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Dniprovsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian UAV struck an infrastructure facility in Kyiv's Dniprovsky district on Dec. 2, killing three people and injuring five, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DNIPROVSKY-2026-12-02-KCSA-23202",
+        "publisher": "Kyiv City State Administration, relaying Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:14:00+02:00",
+        "url": "https://t.me/KyivCityOfficial/23202",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official post reports a UAV strike on an infrastructure facility in Dniprovsky district, with three people killed and five injured."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T15:14:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added three deaths to the public working minimum on Dec. 2 following the mayor's official report. The facility strike is a distinct incident from the Sviatoshynsky residential-building strike and from the separate Dnipropetrovsk region incidents recorded earlier that morning.",
+        "source_ids": [
+          "KYIV-DNIPROVSKY-2026-12-02-KCSA-23202"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
   }
 ]

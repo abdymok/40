@@ -49,7 +49,7 @@ The incident details and source links for these public additions are in the [pub
 
 ## Public additions matched to new ledger records
 
-The 27 matched deaths in the 427→479 public increase correspond to eight records added to the ledger after the Nov. 27 snapshot (19 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
+The 29 matched deaths in the 427→481 public increase correspond to nine records added to the ledger after the Nov. 27 snapshot (21 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
 
 | Incident | Deaths |
 |---|---:|
@@ -61,23 +61,24 @@ The 27 matched deaths in the 427→479 public increase correspond to eight recor
 | Kharkiv, Dec. 2, bus-station strike | 6 |
 | Kyiv, Dec. 2, Sviatoshynsky residential-building strike | 1 |
 | Kyiv, Dec. 2, Dniprovsky infrastructure UAV strike | 3 |
+| Kyiv, Dec. 2, Holosiivsky roadway debris strike | 2 |
 | Sloviansk, Nov. 22, residential-building strike (2→10 final toll) | 8 |
-| **Total** | **27** |
+| **Total** | **29** |
 
-The eight new records are present in the current `incidents.json` and total 19 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 27. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
+The nine new records are present in the current `incidents.json` and total 21 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 29. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
 
 ## What this establishes — and what it does not
 
 1. The current 21 is a net aggregate difference, not a list of 21 cases.
 2. The public count has 25 deaths added since Nov. 27 for which this pass found no distinct ledger record.
-3. The eight new ledger records account for 19 public additions, and the Sloviansk revision accounts for eight more.
+3. The nine new ledger records account for 21 public additions, and the Sloviansk revision accounts for eight more.
 4. Some of the 25 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
-6. No death should be added, removed, or assigned an effective date solely to make 500 equal 479.
+6. No death should be added, removed, or assigned an effective date solely to make 502 equal 481.
 
 ## Public-facing disposition
 
-The published method page now carries an explicit warning beside the running reconciliation: 479 is the dated public minimum, 500 is the sum of final tolls in the 199-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
+The published method page now carries an explicit warning beside the running reconciliation: 481 is the dated public minimum, 502 is the sum of final tolls in the 200-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
 
 ## Next audit steps
 
@@ -87,4 +88,4 @@ The published method page now carries an explicit warning beside the running rec
 4. Recalculate the difference only after those two directions have been checked independently.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
-**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 479 through Dec. 2.**
+**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 481 through Dec. 2.**

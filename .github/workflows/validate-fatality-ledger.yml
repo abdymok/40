@@ -11,17 +11,13 @@ on:
   pull_request:
     branches:
       - main
-    paths:
-      - 'fatality-ledger/**'
-      - 'scripts/validate_fatality_ledger.py'
-      - '.github/workflows/validate-fatality-ledger.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: fatality-ledger-validation
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:

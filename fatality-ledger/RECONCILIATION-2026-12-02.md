@@ -1,8 +1,8 @@
 # Public-to-ledger reconciliation — Dec. 2, 2026
 
-**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation.  
-**Public method-page minimum:** 475 through Dec. 2, 2026.  
-**Current incident ledger:** 197 records, 503 source records, 496 final documented deaths.  
+**Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date.  
+**Public method-page minimum:** 479 through Dec. 2, 2026.  
+**Current incident ledger:** 199 records, 506 source records, 500 final documented deaths.  
 **Net arithmetic difference:** 21.
 
 ## Finding
@@ -11,16 +11,16 @@ The 21-death difference is not a reconciled list of 21 incidents. It is only the
 
 At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum was 427, a difference of 46. Since then:
 
-- The public minimum increased by 48, from 427 to 475.
-- The ledger increased by 23, from 473 to 496: 15 deaths across six new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
+- The public minimum increased by 52, from 427 to 479.
+- The ledger increased by 27, from 473 to 500: 19 deaths across eight new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
 - One existing incident's final `documented_deaths` value changed: Sloviansk, Nov. 22, from two to ten.
 - The net difference therefore narrowed by 25, from 46 to 21.
 
 The arithmetic is exact:
 
-`(473 - 427) + 23 - 48 = 21`
+`(473 - 427) + 27 - 52 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 475 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 479 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
 
 ## Public additions without a distinct ledger match
 
@@ -49,7 +49,7 @@ The incident details and source links for these public additions are in the [pub
 
 ## Public additions matched to new ledger records
 
-The 23 matched deaths in the 427→475 public increase correspond to six records added to the ledger after the Nov. 27 snapshot (15 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
+The 27 matched deaths in the 427→479 public increase correspond to eight records added to the ledger after the Nov. 27 snapshot (19 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
 
 | Incident | Deaths |
 |---|---:|
@@ -59,10 +59,12 @@ The 23 matched deaths in the 427→475 public increase correspond to six records
 | Dnipro, Dec. 2, office-building strike | 1 |
 | Nikopol district, Dec. 2, drone attacks | 1 |
 | Kharkiv, Dec. 2, bus-station strike | 6 |
+| Kyiv, Dec. 2, Sviatoshynsky residential-building strike | 1 |
+| Kyiv, Dec. 2, Dniprovsky infrastructure UAV strike | 3 |
 | Sloviansk, Nov. 22, residential-building strike (2→10 final toll) | 8 |
-| **Total** | **23** |
+| **Total** | **27** |
 
-The six new records are present in the current `incidents.json` and total 15 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 23. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
+The eight new records are present in the current `incidents.json` and total 19 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 27. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
 
 ## What this establishes — and what it does not
 
@@ -75,7 +77,7 @@ The six new records are present in the current `incidents.json` and total 15 dea
 
 ## Public-facing disposition
 
-The published method page now carries an explicit warning beside the running reconciliation: 475 is the dated public minimum, 496 is the sum of final tolls in the 197-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
+The published method page now carries an explicit warning beside the running reconciliation: 479 is the dated public minimum, 500 is the sum of final tolls in the 199-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
 
 ## Next audit steps
 
@@ -85,4 +87,4 @@ The published method page now carries an explicit warning beside the running rec
 4. Recalculate the difference only after those two directions have been checked independently.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
-**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 475 through Dec. 2.**
+**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 479 through Dec. 2.**

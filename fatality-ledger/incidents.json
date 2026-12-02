@@ -12840,5 +12840,119 @@
         "ledger_effective_at": "2026-11-30"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-01-VOZNESENIVSKY-RESIDENTIAL-STRIKE",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck a three-storey residential building in Voznesenivsky district at about 05:00 on Dec. 1, partially destroying it and collapsing structural elements and floors between storeys. One man was killed.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAPORIZHIA-VOZNESENIVSKY-2026-12-01-ZODA",
+        "publisher": "Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/zoda_gov_ua/69472",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one man killed in the strike on a three-storey residential building in Voznesenivsky district."
+      },
+      {
+        "source_id": "ZAPORIZHIA-VOZNESENIVSKY-2026-12-01-UKRINFORM",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Corroborates one man killed in the residential-building strike."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-01-VOZNESENIVSKY-RESIDENTIAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-02",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the working incident ledger during the Dec. 2 reconciliation of the Dec. 1 overnight fatality roundup. Whether this incident was already represented in the historical published subtotal has not been established. Keep ledger_effective_at null and do not add it again to the public dashboard on the basis of this ledger entry.",
+        "source_ids": [
+          "ZAPORIZHIA-VOZNESENIVSKY-2026-12-01-ZODA",
+          "ZAPORIZHIA-VOZNESENIVSKY-2026-12-01-UKRINFORM"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Kherson",
+      "district": "Korabelny district",
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "At about 02:00 on Dec. 1, a Russian drone struck a residential building in Korabelny district, causing a fire. A 61-year-old woman was killed inside her home.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
+        "publisher": "Kherson Oblast Prosecutor's Office",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/phogovua/11948",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports a 61-year-old woman killed inside her home in the drone strike."
+      },
+      {
+        "source_id": "KHERSON-KORABELNY-2026-12-01-UP",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the drone strike at about 02:00 and the death of a 61-year-old woman, citing the regional prosecutor's office."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-02",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the working incident ledger during the Dec. 2 reconciliation of the Dec. 1 overnight fatality roundup. Whether this incident was already represented in the historical published subtotal has not been established. Keep ledger_effective_at null and do not add it again to the public dashboard on the basis of this ledger entry.",
+        "source_ids": [
+          "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
+          "KHERSON-KORABELNY-2026-12-01-UP"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
   }
 ]

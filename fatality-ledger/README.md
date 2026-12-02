@@ -5,9 +5,9 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **195 incident records**, **495 source records**, **477 final documented deaths** and **255 revision entries**.
-- Of the revision entries, **209 have a confirmed `ledger_effective_at` date** and **46 remain null**.
-- The current public method-page and chronology subtotal is **464 through Dec. 2, 2026**.
+- Current inventory: **196 incident records**, **498 source records**, **483 final documented deaths** and **257 revision entries**.
+- Of the revision entries, **210 have a confirmed `ledger_effective_at` date** and **47 remain null**.
+- The current public method-page and chronology subtotal is **470 through Dec. 2, 2026**.
 - The raw incident-ledger sum exceeds the public subtotal by **13**. This is a disclosed reconciliation difference, not an additional batch to add to the public count and not a reason to alter either figure by balancing arithmetic.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established.

@@ -28,6 +28,22 @@ The 46 null `ledger_effective_at` values do **not** represent 46 unresolved inci
 
 Do not add the net arithmetic of null revisions to the public subtotal. Do not infer inclusion from incident date, source-publication date, chronology appearance or a later aggregate whose incident membership is incomplete. Do not impose a balancing adjustment.
 
+## Current public-to-ledger cross-check — Dec. 2, 2026
+
+The current figures are **470 in the public running minimum** and **483 when the final death tolls in all 196 incident records are summed**, a net difference of 13. This is not yet a one-to-one reconciliation and must not be interpreted as 13 identifiable missing or surplus deaths.
+
+The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
+
+- Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
+- Dec. 2: 483 ledger deaths and a public minimum of 470, a difference of 13.
+- Since Nov. 27, the public minimum rose by 43. The ledger gained five records and 10 deaths. No existing incident's final death toll changed.
+
+The method-page additions from 427 to 470 contain **33 deaths for which this audit found no distinct incident-level match in the current ledger**. The remaining 10 public additions correspond to the five new ledger records added since Nov. 27: Dnipro (Nov. 29), Kherson (Dec. 1), Dnipro and Nikopol district (Dec. 2), and the Kharkiv bus-station strike (Dec. 2).
+
+The 33 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md](RECONCILIATION-2026-12-02.md). They may be absent incident records, or some may already be represented inside broader ledger records. The latter possibility must be checked before adding anything, to avoid duplication. Conversely, the ledger contains documented incident tolls whose inclusion in the public subtotal is unresolved or explicitly excluded. These opposing differences can cancel in the headline arithmetic.
+
+**Disposition:** Do not change the public figure, alter existing incident tolls, assign effective dates by inference, or generate the public CSV yet. The 13-death net difference is not a sufficient reconciliation. The next audit must match each of the 33 public additions to an incident-level record or document why it is absent, then separately classify ledger-only deaths against the dated public history.
+
 ## Scope rules
 
 - The ledger records the documented final death toll for each incident, not injuries or people merely listed as missing.

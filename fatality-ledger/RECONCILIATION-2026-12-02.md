@@ -47,7 +47,7 @@ The method page records the following additions after the 427 baseline. These su
 | Dec. 1, Kyiv: morning attack, final toll five | 5 | No distinct matching record or revision found |
 | **Total without a distinct ledger match** | **33** | |
 
-The incident details and source links for these public additions are in the [method page's running fatality reconciliation](../method/#fatality-reconciliation). "No distinct matching record" is deliberately narrower than "definitely absent": an existing aggregate record could contain one or more of these deaths. That possibility has not yet been ruled out.
+The incident details and source links for these public additions are in the [published method page's running fatality reconciliation](https://abdymok.github.io/40/method/#fatality-reconciliation). "No distinct matching record" is deliberately narrower than "definitely absent": an existing aggregate record could contain one or more of these deaths. That possibility has not yet been ruled out.
 
 ## Public additions matched to new ledger records
 
@@ -72,6 +72,10 @@ These records are present in the current `incidents.json`. Their combined final 
 4. Some of the 33 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
 6. No death should be added, removed, or assigned an effective date solely to make 483 equal 470.
+
+## Public-facing disposition
+
+The published method page now carries an explicit warning beside the running reconciliation: 470 is the dated public minimum, 483 is the sum of final tolls in the 196-record ledger, and the two figures are not interchangeable. The 13 is a net difference only. Neither figure has been adjusted to force agreement. The public CSV remains withheld until the record-level scope and public subtotal can be reconciled or the CSV is deliberately defined as a separate ledger dataset with its own clearly labelled total and no claim that it reproduces the dashboard.
 
 ## Next audit steps
 

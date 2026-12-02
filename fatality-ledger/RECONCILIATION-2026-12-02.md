@@ -83,6 +83,6 @@ The published method page now carries an explicit warning beside the running rec
 2. Add a separate incident record or count revision only where the existing ledger does not already represent the death and the source trail supports the incident identity, date, place and final toll.
 3. Reconcile the ledger-only records against the dated public method history, retaining unresolved and established-exclusion classifications.
 4. Recalculate the difference only after those two directions have been checked independently.
-5. Generate the public CSV only after the public-to-ledger comparison is reproducible and the README, method page and CSV state the same scope.
+5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
 **The incident-level CSV has been regenerated from `incidents.json`. The public subtotal remains 470.**

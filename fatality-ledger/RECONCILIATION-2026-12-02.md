@@ -64,9 +64,9 @@ The 31 matched deaths in the 427→483 public increase correspond to ten records
 | Kyiv, Dec. 2, Holosiivsky roadway debris strike | 2 |
 | Zaporizhia, Dec. 2, Russian attack | 2 |
 | Sloviansk, Nov. 22, residential-building strike (2→10 final toll) | 8 |
-| **Total** | **29** |
+| **Total** | **31** |
 
-The ten new records are present in the current `incidents.json` and total 23 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 29. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
+The ten new records are present in the current `incidents.json` and total 23 deaths. The Sloviansk record now carries its full final toll of ten, with the Nov. 26 and Nov. 28 revisions separately dated. Together these matched additions total 31. The Kharkiv record preserves the initial three-death report as a superseded interim toll and the final six-death toll; it does not add the first three twice.
 
 ## What this establishes — and what it does not
 

@@ -14102,7 +14102,7 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Independent report identifies the Kharkiv bus station as the strike site and reports the final toll of six killed."
       }
@@ -14231,7 +14231,7 @@
     "incident_description": "A Russian drone strike near the National Opera damaged the theatre's windows and walls and killed an 80-year-old orchestra member, double bassist Oleksandr Melnyk. Several other theatre employees were injured. The German Embassy's facade and windows were also damaged in the same attack; no embassy staff were injured.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official",
+    "evidence_classification": "official_and_media",
     "last_verified_date": "2026-12-03",
     "sources": [
       {
@@ -14244,7 +14244,7 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Confirms damage to the National Opera and one death near the site."
       },
@@ -14258,7 +14258,7 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Reports damage to the Opera's walls and windows and confirms one employee was killed."
       },
@@ -14272,13 +14272,27 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_identity"
+          "corroboration",
+          "corroboration"
         ],
         "notes": "Identifies the victim as 80-year-old double bassist Oleksandr Melnyk and reports damage to the Opera."
       }
     ],
-    "revision_history": []
+    "revision_history": [
+      {
+        "revision_id": "REV-UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE-001",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Initial source-backed ledger entry for one civilian orchestra member killed in the Dec. 2 strike near the National Opera. Ministry of Culture, Interfax-Ukraine and Reuters confirm the death. No matching incident record was present in the ledger or public subtotal before this correction.",
+        "recorded_at": "2026-12-03",
+        "ledger_effective_at": "2026-12-03",
+        "source_ids": [
+          "KYI-KYIV-2026-12-02-MINCULT-OPERA-STRIKE",
+          "KYI-KYIV-2026-12-02-INTERFAX-OPERA-EMPLOYEE",
+          "KYI-KYIV-2026-12-02-REUTERS-OPERA-EMPLOYEE"
+        ]
+      }
+    ]
   },
   {
     "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
@@ -14452,7 +14466,7 @@
           "death_count",
           "incident_identity",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Identifies one man killed in a separate strike on the private housing sector in Oleksandrivsky district."
       }
@@ -14611,7 +14625,7 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Direct regional-administration post recovered for the one death in Novooleksandrivka."
       },
@@ -14625,7 +14639,7 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "corroboration"
         ],
         "notes": "Independent report confirms one man killed in Novooleksandrivka."
       }

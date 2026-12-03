@@ -14220,6 +14220,67 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Shevchenkivsky district",
+      "region": "Kyiv",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone strike near the National Opera damaged the theatre's windows and walls and killed an 80-year-old orchestra member, double bassist Oleksandr Melnyk. Several other theatre employees were injured. The German Embassy's facade and windows were also damaged in the same attack; no embassy staff were injured.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official",
+    "last_verified_date": "2026-12-03",
+    "sources": [
+      {
+        "source_id": "KYI-KYIV-2026-12-02-MINCULT-OPERA-STRIKE",
+        "publisher": "Ministry of Culture of Ukraine",
+        "source_type": "official_statement",
+        "published_at": "2026-12-02T19:18:00+02:00",
+        "url": "https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Confirms damage to the National Opera and one death near the site."
+      },
+      {
+        "source_id": "KYI-KYIV-2026-12-02-INTERFAX-OPERA-EMPLOYEE",
+        "publisher": "Interfax-Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T19:13:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1246208.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports damage to the Opera's walls and windows and confirms one employee was killed."
+      },
+      {
+        "source_id": "KYI-KYIV-2026-12-02-REUTERS-OPERA-EMPLOYEE",
+        "publisher": "Reuters",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T22:16:50+02:00",
+        "url": "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_identity"
+        ],
+        "notes": "Identifies the victim as 80-year-old double bassist Oleksandr Melnyk and reports damage to the Opera."
+      }
+    ],
+    "revision_history": []
+  },
+  {
     "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
     "incident_date": "2026-12-02",
     "location": {

@@ -1,3 +1,5 @@
+> **Stage 133 correction — Dec. 3:** Stage 132 used 427 as the Nov. 27 public baseline. That was stale: the method page had already reached 435 by Nov. 27. The Nov. 27 ledger snapshot was 473, so the actual gap was 38. The Dec. 2 snapshot was 483 public / 504 ledger (gap 21); Dec. 3 before the backfill was 492 / 513 (gap 21); after adding the 25 already-counted deaths as 16 distinct incident records, the current position is 492 / 538 (gap 46). From Nov. 27 to Dec. 3, the public rose by 57 and the ledger by 65. The eight-death widening is explained by five deaths already in the 435 public baseline but added as distinct ledger records only on Dec. 3 (Odesa region, Horodnia, Kramatorsk off-duty rescuer, Izium and Kryvyi Rih), plus three further deaths in the Nov. 22 Sloviansk strike already included in 435 but not yet present in the 473-death ledger snapshot. The earlier Stage 132 claim that the gap was unchanged at 46 is withdrawn. See `STAGE-133-CHECKPOINT.md`.
+
 # Stage 132 checkpoint — restore the current ledger/public comparison
 
 Date: Dec. 3, 2026

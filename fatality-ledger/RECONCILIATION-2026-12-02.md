@@ -1,8 +1,12 @@
-# Public-to-ledger reconciliation — Dec. 2, 2026
+# Public-to-ledger reconciliation — Dec. 2–3, 2026
+
+**Dec. 3 audit update:** The public minimum is 492 through Dec. 3. The incident ledger now contains 219 records, 550 source records and 538 final documented deaths. The Dec. 3 audit added 16 distinct incident records representing all 25 deaths listed below as previously unmatched public additions. Those deaths were already included in the public running minimum, so this ledger work does not change 492. The 46-death difference between 538 and 492 is the same net difference as at the Nov. 27 checkpoint (473 ledger deaths versus a public minimum of 427). Both series have increased by 65 since that checkpoint. The 46 is not a list of 46 identifiable cases. The historical-membership audit of ledger-only records remains open.
+
+**Historical snapshot below:** The reconciliation detail that follows records the position before the Dec. 3 additions. References to 483, 504 and 21 describe the Dec. 2 snapshot, not the current figures.
 
 **Status:** Updated after reconciling the Nov. 22 Sloviansk strike's final ten-death toll. Five recoveries reported by Nov. 26 were already in the public subtotal; five further recoveries confirmed on Nov. 28 are added in the Dec. 2 reconciliation, matching the ledger's effective date. Separate Holosiivsky district and Zaporizhia incidents reported by the respective regional/city authorities at 17:09 and 17:10 on Dec. 2 add four further deaths.  
 **Public method-page minimum:** 483 through Dec. 2, 2026.  
-**Current incident ledger:** 201 records, 510 source records, 504 final documented deaths.  
+**Dec. 2 incident ledger snapshot:** 201 records, 510 source records, 504 final documented deaths.  
 **Net arithmetic difference:** 21.
 
 ## Finding
@@ -20,32 +24,32 @@ The arithmetic is exact:
 
 `(473 - 427) + 31 - 56 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. The current 21 therefore masks possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. At that Dec. 2 snapshot, the net difference of 21 masked possible differences in both directions.
 
-## Public additions without a distinct ledger match
+## Public additions without a distinct ledger match in the Dec. 2 snapshot
 
-The method page records the following additions after the 427 baseline. These sum to 25 deaths. After matching the Sloviansk revision and the ten new records, no distinct incident-level record or matching final-toll revision was found for the remaining items in `incidents.json`.
+The method page records the following additions after the 427 baseline. These sum to 25 deaths. The Dec. 2 snapshot had no distinct incident-level records for them. The Dec. 3 audit added 16 records covering all 25 deaths, as described above.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|
-| Nov. 26, Odesa region: 70-year-old man killed in an attack | 1 | No distinct matching record found |
+| Nov. 26, Odesa region: 70-year-old man killed in an attack | 1 | Added in the Dec. 3 audit |
 | Nov. 24, Horodnia: man killed at a woodworking enterprise | 1 | No distinct matching record found |
 | Nov. 24, Kramatorsk: off-duty rescuer killed | 1 | No distinct matching record found |
 | Nov. 27, Izium: woman killed in overnight attack | 1 | No distinct matching record found |
-| Nov. 26–27, Kryvyi Rih: one person killed in drone attacks | 1 | Existing Kryvyi Rih record is the separate Nov. 20 strike |
+| Nov. 26–27, Kryvyi Rih: one person killed in drone attacks | 1 | Added in the Dec. 3 audit; separate from the Nov. 20 strike |
 | Nov. 27, Nizhyn enterprise strike | 7 | No distinct matching record found |
 | Nov. 27, Chernihiv: man who later died in hospital | 1 | No distinct matching record found |
-| Nov. 28, Kyiv: separate deaths in Solomiansky and Sviatoshynsky districts | 2 | No distinct matching records found |
+| Nov. 28, Kyiv: separate deaths in Solomiansky and Sviatoshynsky districts | 2 | Added in the Dec. 3 audit |
 | Nov. 27, Krasnopillia community, Sumy region | 1 | No distinct matching record found |
 | Nov. 29, Zaporizhia: overnight residential strike | 1 | No distinct matching record found |
 | Nov. 29, Odesa: overnight residential strike | 1 | No distinct matching record found |
-| Nov. 29, Vinnytsia region: two people killed | 2 | No distinct matching records found |
+| Nov. 29, Vinnytsia region: two people killed | 2 | Added in the Dec. 3 audit |
 | Nov. 29, Kramatorsk: woman killed in shop strike | 1 | No distinct matching record found |
 | Nov. 30, Chuhuiv: enterprise strike | 1 | No distinct matching record found |
 | Nov. 30, Krasnotorka: three civilians killed in a car | 3 | No distinct matching record found |
-| **Total without a distinct ledger match** | **25** | |
+| **Total added as distinct ledger records** | **25** | **16 incident records** |
 
-The incident details and source links for these public additions are in the [published method page's running fatality reconciliation](https://abdymok.github.io/40/method/#fatality-reconciliation). "No distinct matching record" is deliberately narrower than "definitely absent": an existing aggregate record could contain one or more of these deaths. That possibility has not yet been ruled out.
+The incident details and source links for these public additions are in the [published method page's running fatality reconciliation](https://abdymok.github.io/40/method/#fatality-reconciliation). The Dec. 3 audit compared the date, place and incident descriptions against all 203 pre-audit records and found no distinct matching record. The 16 new records preserve the source trail and do not add deaths to the public subtotal a second time.
 
 ## Public additions matched to new ledger records
 
@@ -79,7 +83,7 @@ The ten new records are present in the current `incidents.json` and total 23 dea
 
 ## Public-facing disposition
 
-The published method page now carries an explicit warning beside the running reconciliation: 483 is the dated public minimum, 504 is the sum of final tolls in the 201-record ledger, and the two figures are not interchangeable. The 21 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
+The published method page now distinguishes the 492 public minimum from the 538 sum of final tolls in the 219-record ledger. The 46 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
 
 ## Next audit steps
 
@@ -89,4 +93,4 @@ The published method page now carries an explicit warning beside the running rec
 4. Recalculate the difference only after those two directions have been checked independently.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
-**The incident-level CSV has been regenerated from `incidents.json`. The public subtotal is 483 through Dec. 2.**
+**The incident-level CSV has been regenerated from `incidents.json`: 219 records and 538 final documented deaths. The public subtotal remains 492 through Dec. 3.**

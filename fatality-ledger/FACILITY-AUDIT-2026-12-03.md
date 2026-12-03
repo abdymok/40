@@ -4,7 +4,7 @@
 
 This audit checks the working facility list against the chronology and primary or operator sources. The count is a count of grouped site entries, not a count of individual structures. A single group may include multiple facilities or several buildings in one reported attack. Repeated strikes on the same facility do not automatically create another entry.
 
-The working list now contains 112 grouped entries through Nov. 26, up from 76. Eight omitted Nov. 22 site groups, 19 Nov. 23–24 groups and nine Nov. 25–26 groups were recovered and added. The list is not a claim that 112 physical structures were hit. Remaining Nov. 23–26 reports and all reports from Nov. 27 onward remain under site-by-site review.
+The working list now contains 120 grouped entries through Nov. 28, up from 76. Eight omitted Nov. 22 site groups, 19 Nov. 23–24 groups, nine Nov. 25–26 groups and eight Nov. 27–28 groups were recovered and added. The list is not a claim that 120 physical structures were hit. Remaining Nov. 23–28 reports and all reports from Nov. 29 onward remain under site-by-site review.
 
 ## Eight recovered Nov. 22 groups
 
@@ -19,7 +19,7 @@ The working list now contains 112 grouped entries through Nov. 26, up from 76. E
 | Nov. 22 | Private house in Lupareve | Add one group. Mykolaiv Regional Military Administration reports damage to a private house in Lupareve. [Mykolaiv Regional Military Administration](https://www.facebook.com/mykoda/posts/pfbid0KgoYrmnYHYmjMiBkWf94GSWQ8wCrKKfEBnyGQMtH89vGXP4HieUnepMJLW5C78ESl) |
 | Nov. 22 | Dnipro electric-transport depot and workshops | Add one group. The municipal electric-transport company confirmed damage to 26 trolleybuses and depot workshops in the Nov. 22 attack. The Nov. 23 article is a follow-up to the Nov. 22 event, not a second site. [Suspilne](https://suspilne.media/dnipro/1456332-u-dnipri-cerez-rosijsku-ataku-poskodzeni-26-trolejbusiv-cim-ih-zaminat-na-marsrutah/) · [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/22/8064098/index.amp) |
 
-These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 bring the current count to 112 through Nov. 26.
+These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 raised it to 112. Eight Nov. 27–28 groups bring the current count to 120 through Nov. 28.
 
 ## Nov. 22 reports not added
 
@@ -71,7 +71,22 @@ The Nov. 24 Kyiv high-rise and Holosiivsky warehouse are separate sites and have
 
 The Chernihiv-region group includes a sawmill in Horodnia, a house and outbuildings in Olyshivka, a hospital and school in Semenivka, an enterprise in Koriukivka and a residential house in Novhorod-Siversky. The Horodnia sawmill may be the same woodworking enterprise recorded on Nov. 24. It is not counted as a second physical facility unless the site can be distinguished. The group is retained because the report also identifies damage at other locations.
 
-## Remaining Nov. 23–26 reports and later dates — pending
+## Eight grouped entries added for Nov. 27–28
+
+| Date | Group added | Primary or direct source |
+|---|---|---|
+| Nov. 27 | Enterprise and nearby infrastructure site in Nizhyn | [Chernihiv Regional Administration head](https://t.me/chernigivskaODA/24876), [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1243877-amp.html) |
+| Nov. 27 | Enterprise in Chernihiv | [Chernihiv Police](https://cn.npu.gov.ua/news/politsiia-dokumentuie-naslidky-rosiiskoho-udaru-po-chernihovu-zahynuv-cholovik-ta-poranena-zhinka) |
+| Nov. 27 | Petrol station and other strike sites in Kharkiv | [Kharkiv Regional Administration head](https://t.me/synegubov/28067), [Kharkiv mayor](https://t.me/ihor_terekhov/5076) |
+| Nov. 27 | Private house in Dnipro | [Dnipropetrovsk Regional Military Administration](https://t.me/dnipropetrovskaODA/33629) |
+| Nov. 27 | Critical-infrastructure sites in Kirovohrad region | [Kirovohrad Regional Administration](https://t.me/kirovogradskaODA/29733) |
+| Nov. 27 | Energy and railway infrastructure in Vinnytsia region | [Vinnytsia Regional Administration head](https://www.facebook.com/ZabolotNAtalia/posts/pfbid029JHudcDGEna47KnQaoeQ4qFgezZRbkTBJoUpfH3TfRsnJpsePCpixotmCG9AZr4jl), [Suspilne Vinnytsia](https://suspilne.media/vinnytsia/1458104-obekti-energeticnoi-ta-zaliznicnoi-infrastrukturi-zaznali-poskodzen-cerez-ataku-rf-na-vinniccini/) |
+| Nov. 26–27 | Residential, railway-market and municipal sites in Izium | [Izium City Council](https://t.me/izyum_official/49699), [DSNS](https://t.me/dsns_telegram/81700), [Kharkiv Regional Administration](https://kharkivoda.gov.ua/news/138112) |
+| Nov. 28 | Kyiv drone-attack sites, including critical and administrative infrastructure | [Klitschko's official channel](https://t.me/s/vitaliy_klitschko/), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/28/8065135/index.amp), [Ukrinform](https://www.ukrinform.net/rubric-ato/4189620-russian-strike-on-kyiv-kills-woman-injures-several-in-solomianskyi-district.html) |
+
+The Nizhyn group includes an enterprise and an additional infrastructure site reported by the regional administration. The Chernihiv enterprise is a separate site in a different city. The Izium group includes multiple damaged facilities and buildings in one overnight attack. The Nov. 28 Kyiv group is counted once despite several affected districts and sites.
+
+## Remaining Nov. 23–28 reports and later dates — pending
 
 - Nov. 23 Kyiv-region report of six damaged homes in Boryspil and Brovary districts: retain pending more precise site matching.
 - Nov. 23 Kherson-region daily summary: broad-area report without individually identified sites.
@@ -92,13 +107,15 @@ The Chernihiv-region group includes a sawmill in Horodnia, a house and outbuildi
 - Nov. 25 Zaporizhia NPP external-power-line disconnection: no direct impact on the plant or confirmed damage to a distinct facility.
 - Nov. 26 Zhytomyr energy/logistics report: possible overlap with Nov. 25 regional sites.
 - Nov. 26 Brovary district houses and shop: possible overlap with the Nov. 23 six-homes report.
-- Nov. 26 Bila Tserkva warehouse fire: may be one of the two warehouses already recorded for Nov. 25.
+- Nov. 26 Bila Tserkva warehouse fire: may be one of the warehouses already recorded for Nov. 25.
 - Nov. 26 Sloviansk residential damage: possible overlap with the Nov. 25 strikes.
 - Nov. 26 Zaporizhia production building: possible overlap with the Nov. 22 Zaporizhia enterprise/factory group.
 - Nov. 26 Dnipropetrovsk-region attacks: broad-area reports without individual site matching.
 - Nov. 26 Odesa infrastructure and private-property damage: the facility is not identified.
 - Nov. 26 Kryvyi Rih infrastructure disruption: no distinct facility identified.
-- All Nov. 27–Dec. 3 site reports remain under review, including the unfinished Shevchenkivsky building, Fastiv, Vyshhorod, Brovary, National Opera, Oasis and the unidentified Obolon shopping-centre car park.
+- Nov. 27 Dnipropetrovsk-region and Sumy-region reports: broad-area summaries without distinct site matching.
+- Nov. 27 national energy-outage report: does not identify separate facilities.
+- All Nov. 29–Dec. 3 facility reports remain under review, including Dnipro, Vinnytsia, Zhytomyr, Kharkiv, Kramatorsk, Zaporizhia, Odesa, Kherson, Lviv, Kamianske, Bila Tserkva, Chuhuiv, Fastiv, Vyshhorod, Brovary, National Opera, Oasis and the unidentified Obolon shopping-centre car park.
 
 ## Bridges
 

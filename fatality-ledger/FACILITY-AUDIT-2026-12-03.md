@@ -183,7 +183,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 24 Dymer death update: same apartment building already counted.
 - Nov. 24 Dnipropetrovsk emergency-outage report: no new damaged facility identified.
 - Nov. 24 U.S. Embassy security alert: no facility damage reported.
-- Nov. 25 DTEK thermal-power-plant report: facility location withheld and possible overlap with earlier DTEK reports. Keep pending.
+- Nov. 25 DTEK thermal-power-plant report: DTEK's [official English statement](https://dtek.com/en/media-center/news/massive-russia-attack-halts-generation-at-dtek-thermal-power-plant-in-ukraine/) and [Ukrainian statement](https://energo.dtek.com/media-center/press/russia-launches-massive-attack-on-one-of-dtek-energys-tpps-forcing-the-plant-to-stop-generating-electricity/) confirm severe equipment damage and a shutdown in generation, with no casualties. DTEK says this was the third massive attack on its plants in November, referring to the previous week's strike and the Nov. 3 attacks on three plants. The Nov. 25 plant's location and identity remain withheld, so a repeat of the Nov. 20 site cannot be ruled out. Keep pending and do not add a separate site group without an asset identifier.
 - Nov. 25 Zhytomyr/Malyn energy and civilian-enterprise reports: exact sites are not named and may overlap with Nov. 26–27 regional reports. Keep pending.
 - Nov. 25 Sloviansk reports: several strikes in the same city with residential damage. Keep pending until locations can be separated and checked for overlap.
 - Nov. 25 Zaporizhia NPP external-power-line disconnection: no direct impact on the plant or confirmed damage to a distinct facility.

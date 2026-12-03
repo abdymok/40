@@ -189,7 +189,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 25 Zaporizhia NPP external-power-line disconnection: no direct impact on the plant or confirmed damage to a distinct facility.
 - Nov. 26 Zhytomyr energy/logistics report: possible overlap with Nov. 25 regional sites.
 - Nov. 26 Brovary district houses and shop: possible overlap with the Nov. 23 six-homes report.
-- Nov. 26 Bila Tserkva warehouse fire: may be one of the warehouses already recorded for Nov. 25.
+- Nov. 26 Bila Tserkva district warehouse fire: Kyiv Regional Military Administration reported the fire at 20:29 and said there were no reported deaths or injuries. [KOVA, official Telegram, Nov. 26](https://t.me/kyivoda/67706); [Ukrinform, 22:36](https://www.ukrinform.ua/rubric-regions/4189057-u-bilocerkivskomu-rajoni-vnaslidok-vorozoi-ataki-pozeza-u-skladskomu-primisenni.html). The report does not identify the warehouse. It may overlap with the Epicentr/Nova Poshta commercial premises damaged in Bila Tserkva during the Nov. 24–25 attack, but no site match is established. Keep pending and do not add a separate group.
 - Nov. 26 Sloviansk residential damage: possible overlap with the Nov. 25 strikes.
 - Nov. 26 Zaporizhia production building: possible overlap with the Nov. 22 Zaporizhia enterprise/factory group.
 - Nov. 26 Dnipropetrovsk-region attacks: broad-area reports without individual site matching.

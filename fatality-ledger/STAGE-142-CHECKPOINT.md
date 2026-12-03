@@ -40,3 +40,15 @@ The count remains at least 12 confirmed direct impacts on Kyiv bridges. Nov. 27 
 ## Next work
 
 Continue the facility audit from Nov. 25 through Dec. 3. Match each candidate against the 103-entry list, preserve direct primary-source links and avoid adding repeat hits, broad-area summaries, vehicle-only damage or uncertain locations. Recheck the DTEK Odesa facility against earlier DTEK site records before deciding whether it is new.
+
+## Subsequent audit and source-recovery update — Dec. 3
+
+The facility audit has since progressed beyond this checkpoint. The working list now contains 146 grouped site entries through Dec. 3: 103 through Nov. 24, nine additional groups for Nov. 25–26, eight for Nov. 27–28, fourteen for Nov. 29–30 and twelve for Dec. 1–3. This is a grouped working list, not a comprehensive national facility count. See FACILITY-AUDIT-2026-12-03.md for the itemized decisions and held cases.
+
+The Dec. 2 Zaporizhia citywide toll is now separated into three incident-level records: four deaths in the Dniprovsky district residential-building strike, one death in the separate Oleksandrivsky district private-sector strike, and one citywide residual not assigned to a site by the National Police. The separate Novooleksandrivka death is not included in the city total. Direct source links for Semikin's private-sector reports, the citywide five-person update and the KMVA Oasis four-death report have been recovered.
+
+For the Dec. 2 Kharkiv bus-station strike, direct mayoral posts [5144](https://t.me/ihor_terekhov/5144) and [5148](https://t.me/ihor_terekhov/5148) now support the six-death toll and identify the bus-station site. The later post independently confirms six deaths and reports 13 injured. The ledger now correctly classifies the record as official_and_media because an RBC-Ukraine report is also present. Two earlier interim mayoral references remain channel-level links because their individual post IDs have not been recovered.
+
+The DTEK Odesa Grids facility remains pending. [Reuters Connect footage from Nov. 24](https://www.reutersconnect.com/item/ukraine-keeps-odesa-powered-after-repeated-attacks-on-electrical-substations/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMDkxNDI0MTEyMDI2UlAx) shows a DTEK Odesa power-grid official saying the featured substation had been attacked twice. The footage does not identify the dates of both attacks or establish whether the facility is the same one reported in the Nov. 20 DTEK entry. Do not count it as a new distinct site until that identity is resolved.
+
+Current fatality-ledger inventory: 223 records, 563 source records and 540 final documented deaths; 288 revisions (241 dated, 47 null). The public minimum remains 494. The 46-death net difference remains unresolved and is not adjusted by these source-recovery changes.

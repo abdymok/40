@@ -1,0 +1,40 @@
+# Stage 150 checkpoint — Dec. 3, 2026
+
+## Current position
+
+- Public documented minimum: 495 civilian fatalities through Dec. 3.
+- Incident ledger: 225 records, 571 source records and 542 final documented deaths.
+- Net arithmetic difference: 47. This is a difference between datasets with different membership, not a list of 47 identifiable cases.
+- Facility working inventory: 146 grouped entries through Dec. 3.
+- Kyiv direct bridge-impact tally: at least 12 confirmed impacts.
+
+The earlier 492/513 comparison is superseded. The 513 ledger sum was an intermediate snapshot before the Dec. 3 backfill of 16 incident records representing 25 deaths already present in the public minimum. The current comparison is 495/542. The corrected Nov. 27 comparison is 435 public and 473 ledger deaths, a gap of 38, not 46.
+
+## Facility-register correction
+
+The chronology's working-count note still described the facility list as 76 grouped entries through Nov. 22, although the Method page and facility audit had advanced it to 146 through Dec. 3. The chronology note is corrected to the current 146-entry position. No facility was added by this wording correction.
+
+## DTEK Odesa facility review
+
+The Oct. 20 DTEK record previously described three facilities attacked overnight. The operator's day-end tally reports five DTEK energy facilities damaged in Odesa region during Oct. 20. Odesa Online's contemporaneous 20:38 report identifies a further evening strike on a DTEK facility in Berezivka district and describes it as the fifth facility hit that day. The Oct. 20 archive entry and Method-page wording now reflect the five-facility day total, while retaining one grouped editorial entry because the individual sites were not identified. Sources: [DTEK, Oct. 20, day-end tally](https://dtek.com/en/media-center/news/five-dtek-facilities-hit-in-one-day-as-russian-attacks-target-power-distribution-in-southern-ukraine/), [Odesa Online, Oct. 20, 20:38](https://odessa.online/vorog-poshkodiv-energetichnij-ob-yekt-dtek-na-odeshhini-znestrumleni-15-tisyach-abonentiv/), [DTEK, Oct. 20, 09:50](https://t.me/dtek_ua/4653).
+
+Later DTEK Odesa Power Grids reports remain unadded as separate site groups:
+
+- Nov. 3: DTEK reported major damage to a southern Odesa facility shortly before midnight on Nov. 2 and said the facility had been attacked repeatedly over the previous two months. [DTEK](https://dtek.com/en/media-center/news/russian-attack-damages-dtek-power-grid-in-odesa-region/).
+- Nov. 17: Odesa Regional Military Administration reported damage to a DTEK Odesa Power Grids facility in southern Odesa. [Official post](https://t.me/odeskaODA/22735).
+- Nov. 20: DTEK reported damage to an unnamed facility affecting the Odesa and Rozdilna districts. [DTEK post](https://t.me/dtek_ua/4867).
+- Nov. 24: Odesa Regional Military Administration reported damage to a DTEK Odesa Grids facility, with outages in parts of Odesa and Bolhrad districts. [Official post](https://t.me/odeskaODA/22861).
+
+The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously recorded southern site, but no asset identifier or precise location proves the match. The Nov. 20 and Nov. 24 district-level references do not establish distinct facilities or prove whether they repeat earlier sites. They remain pending site-level matching. No new facility group is added and the working inventory remains 146.
+
+## Bridges and unresolved sites
+
+The Kyiv bridge tally remains at least 12 direct impacts. The Nov. 27 and Nov. 30 metro-damage reports and Dec. 2 roadway debris near the North Bridge do not establish additional direct impacts. The Cherkasy dam crossing remains separate.
+
+Other pending site questions remain unchanged: the unnamed children's medical facility in central Shevchenkivsky district on Dec. 2; the unidentified Obolon shopping-centre car-park impact on Dec. 3; broad regional reports without site-level identification; and the DTEK and high-voltage substation overlaps noted in the facility audit.
+
+## Historical inclusion and next work
+
+The historical-inclusion queue contains one unresolved revision: the Oct. 8 Kyiv morning death (+1). Its incident toll is established, but the surviving snapshots do not establish whether it entered the historical public subtotal. Do not add it to the public minimum without evidence.
+
+Continue with the remaining facility candidates and source recovery, preserving uncertain overlaps as pending. Recheck the live chronology, Method page and change log after publication. Do not reopen the completed Kyiv bridge audit without new evidence of a direct impact.

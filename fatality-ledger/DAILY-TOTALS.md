@@ -2,7 +2,7 @@
 
 Position as of Dec. 3, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 220 incident records and totals 539 deaths. It is the incident-ledger total, not the public documented minimum of 493. The 46-death difference and the unresolved historical-inclusion question are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 221 incident records and totals 540 deaths. It is the incident-ledger total, not the public documented minimum of 494. The 46-death difference and the unresolved historical-inclusion question are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -62,8 +62,8 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-11-29 | 5 | 6 |
 | 2026-11-30 | 2 | 4 |
 | 2026-12-01 | 2 | 6 |
-| 2026-12-02 | 8 | 21 |
+| 2026-12-02 | 9 | 22 |
 | 2026-12-03 | 2 | 5 |
-| **Total** | **220** | **539** |
+| **Total** | **221** | **540** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

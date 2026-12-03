@@ -8,7 +8,7 @@ This is the current resume point. It consolidates the remaining work without reo
 - Public civilian-fatality minimum: **495** through Dec. 3.
 - Incident ledger: **225 records**, **571 source records**, **542 final documented deaths**.
 - Revision history: **290 entries**, including **47 null `ledger_effective_at` values**.
-- Public-to-ledger net difference: **47**.
+- Public-to-ledger net difference: **47**. The conditional component bridge and remaining one-death residual are consolidated in [Stage 159](STAGE-159-GAP-BRIDGE.md).
 - The difference was 38 on Nov. 27 (473 ledger / 435 public). It widened by eight from the backfill and Sloviansk revision, then by one when the Dec. 2 ninth-death citywide residual was added to the ledger only. See [Stage 156](STAGE-156-CHECKPOINT.md).
 - The 47 null revisions have a separate net arithmetic change of +93. Do not confuse that with the 47-death aggregate difference.
 - Historical-inclusion queue: **one unresolved +1 question**, the Oct. 8 Kyiv citywide morning death. It remains outside the public minimum pending evidence. See [HISTORICAL-INCLUSION-QUEUE.md](HISTORICAL-INCLUSION-QUEUE.md).
@@ -59,4 +59,4 @@ Latest completed publication cycle was for commit `c3308ced7c1efc6b0e8a40d777b20
 
 ## Related records
 
-[Stage 156](STAGE-156-CHECKPOINT.md) · [Stage 157](STAGE-157-CHECKPOINT.md) · [incident ledger](incidents.json) · [README](README.md) · [reconciliation](RECONCILIATION-2026-12-03.md) · [facility audit](FACILITY-AUDIT-2026-12-03.md) · [historical-inclusion queue](HISTORICAL-INCLUSION-QUEUE.md) · [Method site list](../method/#facilities-count-list)
+[Stage 156](STAGE-156-CHECKPOINT.md) · [Stage 157](STAGE-157-CHECKPOINT.md) · [Stage 159](STAGE-159-GAP-BRIDGE.md) · [incident ledger](incidents.json) · [README](README.md) · [reconciliation](RECONCILIATION-2026-12-03.md) · [facility audit](FACILITY-AUDIT-2026-12-03.md) · [historical-inclusion queue](HISTORICAL-INCLUSION-QUEUE.md) · [Method site list](../method/#facilities-count-list)

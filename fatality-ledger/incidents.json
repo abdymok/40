@@ -14386,7 +14386,7 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "During the Russian attack on Kyiv on Dec. 2, the National Opera of Ukraine was damaged. The Ministry of Culture reported that 80-year-old double bassist Oleksandr Melnyk, a longtime member of the opera orchestra, was killed and several other theatre employees were injured. The official statement does not specify the exact mechanism or location of the fatal injury.",
+    "incident_description": "During the Russian attack on Kyiv on Dec. 2, the National Opera of Ukraine was damaged. The Ministry of Culture reported that 80-year-old double bassist Oleksandr Melnyk, a longtime member of the opera orchestra, was killed and several other theater employees were injured. The official statement does not specify the exact mechanism or location of the fatal injury.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -14402,7 +14402,7 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Official Ministry statement confirms that Oleksandr Melnyk, 80, a longtime National Opera musician, was killed in the Dec. 2 Russian attack on Kyiv. It reports damage to the National Opera building and injuries to several theatre employees."
+        "notes": "Official Ministry statement confirms that Oleksandr Melnyk, 80, a longtime National Opera musician, was killed in the Dec. 2 Russian attack on Kyiv. It reports damage to the National Opera building and injuries to several theater employees."
       }
     ],
     "last_verified_date": "2026-12-03",

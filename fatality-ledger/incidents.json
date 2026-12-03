@@ -2646,7 +2646,7 @@
         "recorded_at": "2026-10-26T11:54:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Confirmed death on Oct. 26 after injuries sustained Oct. 21. It is excluded from the Oct. 28 ≈148 baseline: the Oct. 26 138→141 update names three other deaths, later increments to 148 are itemized without Uman, and the Nov. 2 174 baseline does not identify it. Later inclusion in the 421 minimum is unproven. Keep ledger_effective_at null; this is a documented incident-level death outside the established 148 baseline.",
+        "reason": "The 86-year-old woman who died on Oct. 26 after injuries sustained Oct. 21 is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The 138→141 Oct. 26 update names three other deaths (Pavlohrad, Kherson and Yasnohirka); the 141→142, 142→143, 143→146, 146→147 and 147→148 updates are separately itemized and do not include Uman. The 148→421 bridge is additive and contains no retroactive Uman addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "UMAN-TAMARA-CHERKASKA-ODA-2026-10-26",
           "UMAN-TAMARA-CHERKASKA-ODA-TELEGRAM-2026-10-26",
@@ -4010,7 +4010,7 @@
         "recorded_at": "2026-11-26",
         "old_value": null,
         "new_value": 1,
-        "reason": "Distinct DTEK coal-mine lorry-strike fatality confirmed by DTEK and Interfax-Ukraine. The Oct. 22 ≈123 baseline predates the death; mapped Oct. 25–28 increments identify other incidents and do not include it. No evidence places the death in the 148 baseline or the published 421 minimum. Keep ledger_effective_at null; documented in the incident ledger, not in the established public subtotal.",
+        "reason": "DTEK driver Vitaliy Shcherbyna's death in the Oct. 25 mine lorry strike is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The 123→132 Oct. 25 update and the subsequent 132→148 itemized updates name other incidents and do not include this death. The 148→421 bridge is additive and contains no retroactive DTEK-driver addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "DTEK-SHCHERBYNA-ENERGO-2026-10-25",
           "DTEK-SHCHERBYNA-INTERFAX-2026-10-25"

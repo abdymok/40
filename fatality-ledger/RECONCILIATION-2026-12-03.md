@@ -1,6 +1,6 @@
 # Public-to-ledger reconciliation — Dec. 3, 2026
 
-**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised toll from the Dec. 2 Zaporizhia strike, and the three deaths reported at the Oasis shopping centre in Kyiv.
+**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv.
 
 **Public method-page minimum:** 492 through Dec. 3, 2026.  
 **Current incident ledger:** 203 records, 516 source records, 513 final documented deaths.  
@@ -14,7 +14,7 @@ At 00:19 Kyiv time, acting Zaporizhia Regional Military Administration head Mykh
 
 The specific Telegram post URL was not recovered. The source record links to the official [Zaporizhia Regional Military Administration Telegram channel](https://t.me/zoda_gov_ua).
 
-### Zaporizhia — three additional deaths in the Dec. 2 strike
+### Zaporizhia — city toll revised to six
 
 At 08:31 on Dec. 3, Zaporizhia Regional Military Administration head Mykhailo Semikin reported that the death toll from a Dec. 2 strike on Zaporizhia had risen from two to five. At 10:02, the National Police reported six people killed in Zaporizhia city in the previous day's guided-bomb attacks, identifying two men and four women. This revises the city toll by one. The earlier 14 injured and the 22 injured across the region in the police roundup are excluded.
 

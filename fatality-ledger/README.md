@@ -20,7 +20,7 @@ The public 421 subtotal was reconstructed as:
 
 The Nov. 26 updates then raised the public minimum from 421 to 433. The detailed dated mappings are retained in the stage checkpoints, including Stages 44–52 and 103–130.
 
-The 47 null `ledger_effective_at` values do **not** represent 46 unresolved incidents or 90 additional deaths:
+The 47 null `ledger_effective_at` values do **not** represent 46 unresolved incidents or 93 additional deaths:
 
 - **17 entries** remain unresolved historical-inclusion questions, with a net arithmetic change of **+27**. Three later Lozova market revisions (the third, fourth and fifth deaths) and the separate Oct. 24 warehouse death are now classified as established exclusions from the 148 baseline and the 421 carry-forward. Their null effective dates are retained to distinguish exclusion from a dated addition. These are pre-Oct. 29 cases for which the surviving snapshots and change records do not establish whether a later carried-forward aggregate included the deaths.
 - The other **30 entries** have been categorized as interim or superseded tolls, a downward correction not reflected in the historical subtotal, or established exclusions from that subtotal. In particular, Stage 106 closes all seven post-Oct. 29 null revisions as established exclusions from the 421 subtotal.
@@ -46,13 +46,13 @@ The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md]
 
 ## Current public-to-ledger cross-check — Dec. 3, 2026
 
-The current public running minimum is **492**, while the 203-record incident ledger contains **513 final documented deaths**, a net difference of 21. These are separate measures, not interchangeable totals.
+The current public running minimum is **492**, while the 219-record incident ledger contains **538 final documented deaths**, a net difference of 46. These are separate measures, not interchangeable totals.
 
-The Dec. 2 snapshot was 483 public deaths and 504 ledger deaths. Since that snapshot, both measures have increased by nine: one death in Novooleksandrivka on Dec. 3, four additional deaths in the revised Dec. 2 Zaporizhia city toll (2→6), and four deaths at the Oasis shopping centre in Kyiv. The KMVA later reported five deaths citywide in Kyiv, but the fifth has not been attributed to a distinct strike site and remains pending rather than being added to either total. The nine additions are represented in the ledger. The public and ledger totals remain 21 apart. No balancing adjustment has been made.
+The Dec. 3 audit added 16 incident records representing 25 deaths that had already been included in the public minimum but were not previously represented by distinct ledger records. This closes the known public-to-ledger matching gap for those deaths and does not change the public total. The remaining 46-death difference is the same net gap recorded at the Nov. 27 checkpoint: since then, both the public minimum (427→492) and the ledger sum (473→538) have increased by 65. The 46 is not a list of 46 cases. Historical membership of ledger-only records remains under review, and no balancing adjustment has been made.
 
 ## Public incident-level CSV and licence
 
-[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **203 current incident records** and exports their final documented tolls, which sum to **513** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 492. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **219 current incident records** and exports their final documented tolls, which sum to **538** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 492. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
 The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 

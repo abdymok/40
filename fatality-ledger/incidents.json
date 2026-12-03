@@ -13464,8 +13464,8 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "A jet-powered Shahed struck the roof of the Oasis shopping centre in Kyiv's Obolon district on Dec. 3, damaging the building and starting a fire. Mayor Vitali Klitschko reported that the bodies of three people were found inside.",
-    "documented_deaths": 3,
+    "incident_description": "A jet-powered Shahed struck the roof of the Oasis shopping centre in Kyiv's Obolon district on Dec. 3, damaging the building and starting a fire. Mayor Vitali Klitschko reported that the bodies of four people were found inside.",
+    "documented_deaths": 4,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
@@ -13493,6 +13493,19 @@
           "incident_date"
         ],
         "notes": "At 08:56, Klitschko reported that the roof of a shopping centre in Obolon had been hit, the building damaged and set alight, and the bodies of three people found inside. KMVA separately identified the shopping centre as Oasis."
+      },
+      {
+        "source_id": "KYIV-OASIS-2026-12-03-KLITSCHKO-0914",
+        "publisher": "Vitali Klitschko, Mayor of Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T09:14:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8325",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "At 09:14, Klitschko reported that four people had been killed at the Obolon shopping centre. He also said there were injured people and medics were providing assistance. This revises the Oasis toll from three to four."
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -13506,6 +13519,17 @@
         "source_ids": [
           "KYIV-OASIS-2026-12-03-KMVA",
           "KYIV-OASIS-2026-12-03-KLITSCHKO-0856"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      },
+      {
+        "revision_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE-REV-002",
+        "recorded_at": "2026-12-03T09:14:00+02:00",
+        "old_value": 3,
+        "new_value": 4,
+        "reason": "Revised the Oasis shopping-centre death toll from three to four after Kyiv Mayor Vitali Klitschko reported four killed at the Obolon shopping centre. He also reported injured people receiving medical care.",
+        "source_ids": [
+          "KYIV-OASIS-2026-12-03-KLITSCHKO-0914"
         ],
         "ledger_effective_at": "2026-12-03"
       }

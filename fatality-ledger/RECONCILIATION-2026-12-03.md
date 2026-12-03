@@ -1,6 +1,6 @@
 # Public-to-ledger reconciliation — Dec. 3, 2026
 
-**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv.
+**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation.
 
 **Public method-page minimum:** 492 through Dec. 3, 2026.  
 **Current incident ledger:** 203 records, 516 source records, 513 final documented deaths.  
@@ -27,6 +27,10 @@ At 08:56 on Dec. 3, Kyiv Mayor Vitali Klitschko reported that the roof of a shop
 The two official reports identify the same incident. The four deaths are included once in the public minimum and in the new incident-level record `UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE`. Sources: [Kyiv City Military Administration](https://t.me/VA_Kyiv) and [Vitali Klitschko, Dec. 3, 08:56](https://t.me/vitaliy_klitschko/8324).
 
 At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had risen from three to four, with other people injured and receiving medical care. This adds one death to the Dec. 3 public minimum and the existing Oasis ledger record. Source: [Klitschko, Dec. 3, 09:14](https://t.me/vitaliy_klitschko/8325).
+
+## Kyiv — fifth citywide death remains unattributed
+
+At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five people had been killed in the attack on Kyiv. Four deaths at the Oasis shopping centre in Obolon were already included in the public minimum and in the incident-level ledger. The KMVA update did not identify the location or incident associated with the fifth death. The 12:23 report of damage to an unfinished, unoccupied residential building in Shevchenkivsky district did not report any fatalities there. The fifth death is therefore recorded here as a pending citywide aggregate, not assigned to that building or any other site, and is not added to the public minimum or incident ledger. The public minimum remains 492 through Dec. 3. Source: [Kyiv City Military Administration, Dec. 3, 12:29](https://t.me/VA_Kyiv/23181).
 
 ## Updated arithmetic
 

@@ -57,7 +57,7 @@ The Dec. 3 audit added 16 incident records representing 25 deaths that had alrea
 
 ## Public incident-level CSV and licence
 
-[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **220 current incident records** and exports their final documented tolls, which sum to **539** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 492. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **220 current incident records** and exports their final documented tolls, which sum to **539** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 493. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
 The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 

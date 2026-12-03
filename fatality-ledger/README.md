@@ -4,7 +4,7 @@ This directory contains the working incident-level dataset for the provisional n
 
 ## Source of truth and current inventory
 
-The Dec. 3 structural-integrity audit is recorded in [Stage 152](STAGE-152-CHECKPOINT.md). The corrected Nov. 27–Dec. 3 aggregate gap bridge is recorded in [Stage 156](STAGE-156-CHECKPOINT.md). It confirmed unique incident, source and revision IDs; complete source metadata and HTTP(S) links; and valid revision-to-source references. This was a structural check, not a fresh factual verification of every linked report. No ledger values changed.
+The Dec. 3 structural-integrity audit is recorded in [Stage 152](STAGE-152-CHECKPOINT.md). The corrected Nov. 27–Dec. 3 aggregate gap bridge is recorded in [Stage 156](STAGE-156-CHECKPOINT.md). The two omitted Nov. 25 Sloviansk facility groups are documented in [Stage 157](STAGE-157-CHECKPOINT.md). It confirmed unique incident, source and revision IDs; complete source metadata and HTTP(S) links; and valid revision-to-source references. This was a structural check, not a fresh factual verification of every linked report. No ledger values changed.
 
 - `incidents.json` is the authoritative incident-level dataset.
 - Current inventory: **225 incident records**, **571 source records**, **542 final documented deaths** and **290 revision entries**.

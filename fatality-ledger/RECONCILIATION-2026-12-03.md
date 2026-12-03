@@ -38,6 +38,12 @@ Stage 137 closes two historical-inclusion questions without changing the Dec. 3 
 
 The Kramatorsk cluster's net ledger/public difference remains +2: five deaths excluded from the public carry-forward (Bilenke +3 and car +2) are offset by the three-death overstatement in the public bus row (33 versus the final 30). The historical-inclusion queue falls from 10 entries (+15) to eight (+10). Across 47 null revision entries, the arithmetic remains +93: eight unresolved (+10), ten interim/superseded (+50), two downward corrections (−4) and 27 established exclusions (+37). See [Stage 137](STAGE-137-CHECKPOINT.md).
 
+## Historical inclusion audit — seven further pre-Oct. 12 cases
+
+Stage 138 closes seven more historical-inclusion revisions, net +9, as established exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11 17:01 snapshot records two deaths in the Solomiansky shop and 20 in Zaporizhia. The other five revisions are not among the seven selected incident rows. The complete 80→148 bridge contains no later addition for these cases, and 148→421 is additive. The closed revisions are Kramatorsk Oct. 5 (+1), Ivano-Frankivsk Oct. 8 (+1), the third Solomiansky shop death (+1), Synelnykove Oct. 9 (+1), Zaporizhia Oct. 9 (+1), the later three-death Zaporizhia Oct. 10 revision (+3), and Kramatorsk Oct. 9 FPV residential strike (+1). Their null effective dates now denote established exclusion, not unresolved membership.
+
+Only the Kyiv Oct. 8 citywide one-death report remains unresolved. It is distinct from the three later Solomiansky shop deaths, but its exact incident/location is unknown and its possible overlap with other selected incident rows is not resolved. The queue has fallen from eight entries (+10) to one (+1). Across 47 null revision entries, the arithmetic remains +93: one unresolved (+1), ten interim/superseded (+50), two downward corrections (−4), and 34 established exclusions (+46). The public minimum remains 492 and the incident-ledger sum remains 538. See [Stage 138](STAGE-138-CHECKPOINT.md).
+
 ## Corrected Nov. 27 comparison
 
 The Nov. 27 public minimum was **435**, not 427. The 427 figure was the Nov. 26 checkpoint before the subsequent public updates: Odesa (+1), Horodnia and Kramatorsk (+2), the Nov. 22 Sloviansk toll revision (+3), Izium (+1) and Kryvyi Rih (+1). The public sequence therefore reached 435 by Nov. 27.

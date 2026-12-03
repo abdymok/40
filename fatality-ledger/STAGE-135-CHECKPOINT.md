@@ -1,3 +1,5 @@
+> **Stage 137 amendment — Dec. 3:** The Bilenke +3 and Kramatorsk evening-car +2 revisions discussed below are no longer unresolved. Stage 137 establishes both as exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The 33-death public row is the superseded bus-strike toll, not a combined Kramatorsk-community figure. The net cluster difference remains +2, decomposed as +5 excluded deaths offset by the three-death bus overstatement. The historical-inclusion queue now has eight entries, net +10. See `STAGE-137-CHECKPOINT.md`.
+
 # Stage 135 checkpoint — Kramatorsk cluster net comparison
 
 Date: Dec. 3, 2026

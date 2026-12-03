@@ -31,7 +31,7 @@ The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously record
 
 The Kyiv bridge tally remains at least 12 direct impacts. The Nov. 27 and Nov. 30 metro-damage reports and Dec. 2 roadway debris near the North Bridge do not establish additional direct impacts. The Cherkasy dam crossing remains separate.
 
-Other pending site questions remain unchanged: the unnamed children's medical facility in central Shevchenkivsky district on Dec. 2; the unidentified Obolon shopping-centre car-park impact on Dec. 3; broad regional reports without site-level identification; and the DTEK and high-voltage substation overlaps noted in the facility audit.
+The children's medical facility in central Shevchenkivsky district is confirmed to have sustained window damage, based on Klitschko's 18:09 post and Ukrinform's 18:39 report on Dec. 2. The facility remains unnamed and is included within the existing Dec. 2 Kyiv multi-site group, not counted separately. Other pending site questions include the unidentified Obolon shopping-centre car-park impact on Dec. 3, broad regional reports without site-level identification, and the DTEK and high-voltage substation overlaps noted in the facility audit.
 
 ## Historical inclusion and next work
 

@@ -173,7 +173,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 
 ## Remaining Nov. 23–Dec. 3 reports — pending
 
-- Nov. 23 Kyiv-region report of six damaged homes in Boryspil and Brovary districts: retain pending more precise site matching.
+- Nov. 23 Kyiv-region report of six damaged homes: the KOVA primary post confirms four private houses and outbuildings in Boryspil district and two private houses in Brovary district, but does not name the settlements. The Nov. 26 Brovary report also describes damage in two unnamed settlements, so a site-level overlap cannot be ruled out. Keep pending and do not add a separate group. Sources: [Kyiv Regional Military Administration, official Telegram, Nov. 23](https://t.me/kyivoda/67319); [Kyivshchyna.info, Nov. 23](https://kyivshchyna.info/ataka-na-kyivshchynu-vden-23-lystopada-2026/); [Ukrinform, Nov. 26, 18:15](https://www.ukrinform.ua/rubric-regions/4188983-u-brovarskomu-rajoni-na-kiivsini-cerez-rosijski-obstrili-poskodzeni-zitlovi-budinki-i-magazin.html).
 - Nov. 23 Kherson-region daily summary: broad-area report without individually identified sites.
 - Nov. 23 report of four DTEK energy facilities in Dnipropetrovsk region: most had been hit before and individual sites are not named.
 - Nov. 23 Odesa transmission-network damage: no distinct facility identified.

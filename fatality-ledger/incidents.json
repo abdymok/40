@@ -14091,6 +14091,20 @@
           "incident_identity"
         ],
         "notes": "Updated toll of six people killed. This is the final reported count used for the incident. The specific post URL was not recovered."
+      },
+      {
+        "source_id": "KHA-KHARKIV-2026-12-02-RBC-REPORT",
+        "publisher": "RBC-Ukraine",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://www.rbc.ua/rus/news/rf-vdarila-banderollyu-vokzalu-harkovi-6-1796199783.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Independent report identifies the Kharkiv bus station as the strike site and reports the final toll of six killed."
       }
     ],
     "last_verified_date": "2026-12-02",
@@ -14181,13 +14195,13 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T17:09:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/KyivCityOfficial/23212",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Klitschko reported that debris fell onto a roadway in Holosiivsky district, causing fires in cars and a non-residential building. Two people were found dead and two injured. The exact post URL was not recovered."
+        "notes": "Direct Kyiv City Administration post recovered. It relays Klitschko's report of two deaths and two injuries after debris caused fires in cars and a non-residential building in Holosiivsky district."
       }
     ],
     "last_verified_date": "2026-12-02",
@@ -14224,25 +14238,25 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T13:49:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/KyivCityOfficial/23195",
         "supports": [
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Klitschko reported debris striking a nine-storey residential building and balcony fires. The exact post URL was not recovered."
+        "notes": "Direct Kyiv City Administration post recovered. It reports debris striking a nine-storey residential building in Sviatoshynsky district."
       },
       {
         "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T15:25:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/KyivCityOfficial/23204",
         "supports": [
           "death_count",
           "count_revision",
           "incident_identity"
         ],
-        "notes": "Klitschko reported that one person hospitalized in serious condition after the attack had died. The preceding updates identify the seriously injured patient as one of those hospitalized after the Sviatoshynsky incident. The exact post URL was not recovered."
+        "notes": "Direct Kyiv City Administration post recovered. It reports that the person hospitalized in serious condition after the Sviatoshynsky strike had died."
       }
     ],
     "last_verified_date": "2026-12-02",
@@ -14270,7 +14284,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian guided-bomb attacks on Zaporizhia city on Dec. 2 killed six people. Zaporizhia Regional Military Administration head Mykhailo Semikin initially reported two deaths and raised the toll from a strike to five on Dec. 3. The National Police's 10:02 Dec. 3 roundup confirmed six people killed in the regional center, two men and four women. The police reported the Novooleksandrivka death separately.",
+    "incident_description": "Russian attacks on Zaporizhia city on Dec. 2 killed six people. Four were killed in a strike on a three-storey residential building in Dniprovsky district, and one man was killed in a separate evening strike on the private housing sector in Oleksandrivskyi district. The National Police's citywide total of six leaves one additional death unassigned to a separate site in the available reporting. The Novooleksandrivka death is recorded separately.",
     "documented_deaths": 6,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -14303,13 +14317,13 @@
         "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T17:10:00+02:00",
-        "url": "https://t.me/zoda_gov_ua",
+        "url": "https://t.me/zoda_gov_ua/69543",
         "supports": [
           "death_count",
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Semikin confirmed that two people had been killed. Search-and-rescue operations were continuing. The specific post URL was not recovered."
+        "notes": "Direct regional-administration post recovered. Semikin confirmed two deaths at the daytime Dniprovskyi district building strike; the toll was later revised to four."
       },
       {
         "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-2026-12-03-0831",
@@ -14323,7 +14337,7 @@
           "incident_identity",
           "incident_date"
         ],
-        "notes": "At 08:31 on Dec. 3, Semikin reported that the death toll from the Dec. 2 Russian strike on Zaporizhia had risen to five, with 14 people injured. This revises the earlier two-death toll for the same incident. The three additional deaths, not five, are added to the public minimum. Injuries are excluded. The specific post URL was not recovered."
+        "notes": "Semikin's morning update raised the citywide Dec. 2 death toll to five. Later reporting identifies four deaths at the Dniprovskyi district building and one in a separate Oleksandrivskyi district residential-area strike."
       },
       {
         "source_id": "ZAP-POLICE-2026-12-03-1002",
@@ -14338,6 +14352,48 @@
           "incident_date"
         ],
         "notes": "The National Police reported that Russian guided-bomb attacks on Zaporizhia city the previous day killed six people, two men and four women. The statement separately reported one man killed in Novooleksandrivka. This source revises the city toll from five to six; the Novooleksandrivka death is not included in this record."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-4-DEATHS-69563",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T22:42:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69563",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Direct post reporting four deaths in the Dniprovsky district building strike."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-2026-12-03-INTERFAX-4-DEATHS",
+        "publisher": "Interfax-Ukraine, citing the regional military administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-03T01:35:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1246303.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Confirms that the Dniprovsky district building strike killed four people."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-2026-12-02-LB-PRIVATE-SECTOR-DEATH",
+        "publisher": "LB.ua, citing Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T22:21:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/02/52564_russians_attack_zaporizhzhias.html",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Identifies one man killed in a separate strike on the private housing sector in Oleksandrivskyi district."
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -14482,7 +14538,35 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "The official channel reported one man killed in a strike on Novooleksandrivka. The specific post URL was not recovered."
+        "notes": "Regional-administration channel report of one man killed in Novooleksandrivka. A direct post link is preserved as a separate source record."
+      },
+      {
+        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T00:03:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69567",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct regional-administration post recovered for the one death in Novooleksandrivka."
+      },
+      {
+        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-MEZHA",
+        "publisher": "Mezha",
+        "source_type": "news_report",
+        "published_at": "2026-12-03T00:32:00+02:00",
+        "url": "https://mezha.net/eng/news/mezha-7131c95cabc52630fd164249_one_person_killed/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Independent report confirms one man killed in Novooleksandrivka."
       }
     ],
     "last_verified_date": "2026-12-03",

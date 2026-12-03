@@ -14345,7 +14345,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Zaporizhia city on Dec. 2 killed six people. Four were killed in a strike on a three-storey residential building in Dniprovsky district, and one man was killed in a separate evening strike on the private housing sector in Oleksandrivskyi district. The National Police's citywide total of six leaves one additional death unassigned to a separate site in the available reporting. The Novooleksandrivka death is recorded separately.",
+    "incident_description": "Russian attacks on Zaporizhia city on Dec. 2 killed six people. Four were killed in a strike on a three-storey residential building in Dniprovsky district, and one man was killed in a separate evening strike on the private housing sector in Oleksandrivsky district. The National Police's citywide total of six leaves one additional death unassigned to a separate site in the available reporting. The Novooleksandrivka death is recorded separately.",
     "documented_deaths": 6,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -14398,7 +14398,7 @@
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Semikin's morning update raised the citywide Dec. 2 death toll to five. Later reporting identifies four deaths at the Dniprovskyi district building and one in a separate Oleksandrivskyi district residential-area strike."
+        "notes": "Semikin's morning update raised the citywide Dec. 2 death toll to five. Later reporting identifies four deaths at the Dniprovskyi district building and one in a separate Oleksandrivsky district residential-area strike."
       },
       {
         "source_id": "ZAP-POLICE-2026-12-03-1002",
@@ -14454,7 +14454,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Identifies one man killed in a separate strike on the private housing sector in Oleksandrivskyi district."
+        "notes": "Identifies one man killed in a separate strike on the private housing sector in Oleksandrivsky district."
       }
     ],
     "last_verified_date": "2026-12-03",

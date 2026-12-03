@@ -60,7 +60,7 @@ The shopping centre was not identified. An earlier report described an impact be
 
 ## Bridges
 
-The Dec. 2 report of debris on the roadway near Kyiv's North Bridge does not establish a direct impact on the bridge structure. It does not increase the existing count of at least 12 confirmed direct impacts on Kyiv bridges.
+The Nov. 27 Metro report of damage to above-ground infrastructure on the Southern Bridge does not establish a new direct missile impact on the bridge structure distinct from the hits already counted. The Nov. 30 Metro notice reported damage to above-ground metro infrastructure and suspended Green Line service, but did not identify a bridge or establish a separate impact. Neither is added to the bridge tally. The Dec. 2 report of debris on the roadway near Kyiv's North Bridge also does not establish a direct impact on the bridge structure. The existing count remains at least 12 confirmed direct impacts on Kyiv bridges.
 
 The Cherkasy dam crossing is a separate bridge/causeway incident outside Kyiv and remains separate from the Kyiv bridge tally. No new Kyiv bridge impact is added at this stage.
 

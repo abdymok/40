@@ -4,9 +4,9 @@
 
 This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. That 76 is a count of grouped entries in the previous list through Nov. 22, not a comprehensive national inventory and not a count of individual buildings.
 
-The chronology records additional named or separately identifiable site groups that were absent from that list. They are catalogued below for reconciliation. No replacement aggregate is asserted: entries can group several premises, some attacks involve repeated damage to the same site, and some regional reports do not disclose enough location detail to establish a distinct site. The original source links remain in each chronology entry on the [critical-infrastructure chronology](../articles/critical-infrastructure-damage.html).
+The chronology records additional named or separately identifiable site groups that were not individually itemized in the earlier list. Some may fall within broader groupings already counted. They are catalogued below for reconciliation, without assuming that every line is a net addition. No replacement aggregate is asserted: entries can group several premises, some attacks involve repeated damage to the same site, and some regional reports do not disclose enough location detail to establish a distinct site. The original source links remain in each chronology entry on the [critical-infrastructure chronology](../articles/critical-infrastructure-damage.html).
 
-## Additional site groups identified outside the 76-entry list
+## Additional site groups identified during the final audit
 
 | Date | Site group identified in the chronology |
 |---|---|

@@ -32,6 +32,14 @@ At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had rise
 
 At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five people had been killed in the attack on Kyiv. Four deaths at the Oasis shopping centre in Obolon were already included in the public minimum and in the incident-level ledger. The KMVA update did not identify the location or incident associated with the fifth death. The 12:23 report of damage to an unfinished, unoccupied residential building in Shevchenkivsky district did not report any fatalities there. The fifth death is therefore recorded here as a pending citywide aggregate, not assigned to that building or any other site, and is not added to the public minimum or incident ledger. The public minimum remains 492 through Dec. 3. Source: [Kyiv City Military Administration, Dec. 3, 12:29](https://t.me/VA_Kyiv/23181).
 
+## Corrected Nov. 27 comparison
+
+The Nov. 27 public minimum was **435**, not 427. The 427 figure was the Nov. 26 checkpoint before the subsequent public updates: Odesa (+1), Horodnia and Kramatorsk (+2), the Nov. 22 Sloviansk toll revision (+3), Izium (+1) and Kryvyi Rih (+1). The public sequence therefore reached 435 by Nov. 27.
+
+The ledger snapshot at commit `bce7f16906883ec915aa6d9bcb2e7c6e9a2d9c47` contained 191 records and 473 deaths. It still recorded only two deaths in the Nov. 22 Sloviansk strike and did not yet contain distinct records for five deaths already in the public 435: the Odesa-region man, the Horodnia man, the Kramatorsk off-duty rescuer, the Izium woman and the Kryvyi Rih victim. The public already included three further Sloviansk deaths, but the ledger added that 2→5 revision only after the Nov. 27 snapshot.
+
+The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 65 to 538 while the public minimum has risen by 57 to 492. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
+
 ## Updated arithmetic
 
 The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 public additions and revisions raised the public minimum by nine, to 492. Separately, the Dec. 3 ledger audit added 16 incident records representing 25 deaths already present in the public subtotal. Those two operations explain the larger ledger movement:

@@ -28,11 +28,11 @@ The earlier two deaths were already included in the public minimum and in the in
 
 ### Kyiv — four deaths at the Oasis shopping centre
 
-At 08:56 on Dec. 3, Kyiv Mayor Vitali Klitschko reported that the roof of a shopping centre in Obolon had been hit, the building damaged and set alight, and the bodies of four people found inside. Kyiv City Military Administration separately identified the damaged building as the Oasis shopping centre and attributed the damage to a falling jet-powered Shahed.
+At 08:56 on Dec. 3, Kyiv Mayor Vitali Klitschko reported that the roof of a shopping centre in Obolon had been hit, the building damaged and set alight, and three bodies found inside. Kyiv City Military Administration separately identified the damaged building as the Oasis shopping centre and attributed the damage to a falling jet-powered Shahed.
 
 The two official reports identify the same incident. The four deaths are included once in the public minimum and in the new incident-level record `UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE`. Sources: [Kyiv City Military Administration](https://t.me/VA_Kyiv) and [Vitali Klitschko, Dec. 3, 08:56](https://t.me/vitaliy_klitschko/8324).
 
-At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had risen from three to four, with other people injured and receiving medical care. This adds one death to the Dec. 3 public minimum and the existing Oasis ledger record. Source: [Klitschko, Dec. 3, 09:14](https://t.me/vitaliy_klitschko/8325).
+At 09:14 Kyiv time, Mayor Vitali Klitschko revised the Oasis toll from three to four, with other people injured and receiving medical care. This adds one death to the Dec. 3 public minimum and the existing Oasis ledger record. Source: [Klitschko, Dec. 3, 09:14](https://t.me/vitaliy_klitschko/8325).
 
 ## Kyiv — fifth citywide death remains unattributed
 

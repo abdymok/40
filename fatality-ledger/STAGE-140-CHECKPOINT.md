@@ -45,6 +45,8 @@ Klitschko's Dec. 3 day-of-mourning announcement reported 13 civilians killed acr
 - Null effective dates: 47
 - Net ledger/public difference: 46
 
+The earlier 513 ledger figure is a stale snapshot and is not the current incident-ledger sum. The current sum is 540. Do not compare 513 directly with the current public minimum.
+
 The Holosiivsky residual adds one to both the public minimum and the incident-ledger sum. It does not change the net difference of 46. The Ministry of Internal Affairs' higher ten-person aggregate is not added because the tenth person's incident attribution and civilian status remain unresolved. The historical-inclusion queue remains one unresolved Oct. 8 Kyiv death (+1).
 
 ## Dec. 3 Obolon parking-area impact

@@ -14378,6 +14378,49 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-MELNYK",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Shevchenkivsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "During the Russian attack on Kyiv on Dec. 2, the National Opera of Ukraine was damaged. The Ministry of Culture reported that 80-year-old double bassist Oleksandr Melnyk, a longtime member of the opera orchestra, was killed and several other theatre employees were injured. The official statement does not specify the exact mechanism or location of the fatal injury.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-NATIONAL-OPERA-MELNYK-MINCULT-2026-12-02",
+        "publisher": "Ministry of Culture of Ukraine",
+        "source_type": "official_statement",
+        "published_at": "2026-12-02T23:10:00+02:00",
+        "url": "https://mincult.gov.ua/news/unaslidok-rosijskoyi-ataky-na-kyiv-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official Ministry statement confirms that Oleksandr Melnyk, 80, a longtime National Opera musician, was killed in the Dec. 2 Russian attack on Kyiv. It reports damage to the National Opera building and injuries to several theatre employees."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-MELNYK-REV-001",
+        "recorded_at": "2026-12-02T23:10:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Ministry of Culture's official statement confirms that National Opera double bassist Oleksandr Melnyk, 80, was killed during the Dec. 2 Russian attack on Kyiv. This identifies one death within the mayor's citywide toll of nine that had not been assigned to an incident-level record. The project had counted six identified Kyiv incident deaths; the newly identified death is added once, leaving two deaths in the citywide aggregate unassigned. The aggregate is a cross-check, not an additional batch. The public minimum is updated on Dec. 3 after the primary statement was recovered.",
+        "source_ids": [
+          "KYIV-NATIONAL-OPERA-MELNYK-MINCULT-2026-12-02"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
     "incident_date": "2026-12-03",
     "location": {

@@ -14053,7 +14053,7 @@
     "incident_description": "A Russian strike hit Kharkiv's bus station on Dec. 2. Mayor Ihor Terekhov reported six people killed, revising an earlier interim toll of three.",
     "documented_deaths": 6,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1014",
@@ -14084,13 +14084,13 @@
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T10:17:00+02:00",
-        "url": "https://t.me/ihor_terekhov",
+        "url": "https://t.me/ihor_terekhov/5144",
         "supports": [
           "death_count",
           "count_revision",
           "incident_identity"
         ],
-        "notes": "Updated toll of six people killed. This is the final reported count used for the incident. The specific post URL was not recovered."
+        "notes": "Direct mayoral post recovered. Terekhov stated that six people had been killed; the chronology places this update at 10:17 Kyiv time."
       },
       {
         "source_id": "KHA-KHARKIV-2026-12-02-RBC-REPORT",
@@ -14105,9 +14105,23 @@
           "corroboration"
         ],
         "notes": "Independent report identifies the Kharkiv bus station as the strike site and reports the final toll of six killed."
+      },
+      {
+        "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1315",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T13:15:00+02:00",
+        "url": "https://t.me/ihor_terekhov/5148",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Later direct mayoral statement identifies the site as Kharkiv's largest bus station and confirms six deaths. It also reports 13 injured."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE-REV-001",

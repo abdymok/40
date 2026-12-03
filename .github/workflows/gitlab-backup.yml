@@ -9,7 +9,7 @@ on:
 permissions:
   contents: read
 
-# Serialize mirror pushes and never rewrite a remote branch.
+# Serialize mirror pushes and never rewrite a remote ref.
 concurrency:
   group: gitlab-backup
   cancel-in-progress: false
@@ -23,17 +23,19 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Verify ancestry and push branches and tags
+      - name: Verify main ancestry and back up main and tags
         env:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
-          git fetch origin '+refs/heads/*:refs/remotes/origin/*' --tags
+          git fetch origin '+refs/heads/main:refs/remotes/origin/main' --tags
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/abdymok-group/40.git"
-          git fetch gitlab '+refs/heads/*:refs/remotes/gitlab/*' --tags
+          git fetch gitlab '+refs/heads/main:refs/remotes/gitlab/main' --tags
 
-          if ! git merge-base --is-ancestor refs/remotes/gitlab/main origin/main; then
+          if ! git merge-base --is-ancestor refs/remotes/gitlab/main refs/remotes/origin/main; then
             echo "::error::GitLab main is not an ancestor of GitHub main. No refs were changed."
             exit 1
           fi
 
-          git push gitlab 'refs/remotes/origin/*:refs/heads/*' --tags
+          # GitHub main is canonical. Side branches are intentionally not mirrored.
+          git push gitlab refs/remotes/origin/main:refs/heads/main
+          git push gitlab --tags

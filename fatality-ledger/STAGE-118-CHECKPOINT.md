@@ -1,3 +1,5 @@
+> **Stage 137 status update — Dec. 3:** The historical-inclusion question left open below is now resolved. The Bilenke three deaths and Kramatorsk evening-car two deaths are established exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The contemporaneous SES report explicitly separates the Bilenke deaths from its 33-death bus figure; the later car strike is a distinct incident. See `STAGE-137-CHECKPOINT.md`. The incident-level tolls and the earlier source conflict remain unchanged.
+
 # Stage 118 checkpoint — Kramatorsk Oct. 8 casualty-source reconciliation
 
 Date: Nov. 27, 2026

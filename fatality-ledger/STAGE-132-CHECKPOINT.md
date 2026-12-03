@@ -22,20 +22,20 @@ The three checkpoints reconcile exactly:
 
 | Checkpoint | Public minimum | Ledger deaths | Difference |
 |---|---:|---:|---:|
-| Nov. 27 | 427 | 473 | 46 |
+| Nov. 27 | 435 | 473 | 38 |
 | Dec. 2 | 483 | 504 | 21 |
 | Dec. 3, before ledger backfill | 492 | 513 | 21 |
 | Dec. 3, after ledger backfill | 492 | 538 | 46 |
 
-Between Nov. 27 and Dec. 2, the public minimum rose by 56 while the ledger sum rose by 31, narrowing the difference by 25.
+Between Nov. 27 and Dec. 2, the public minimum rose by 48 (435→483) while the ledger sum rose by 31 (473→504), narrowing the difference from 38 to 21.
 
-On Dec. 3, 16 distinct incident records representing 25 deaths already present in the public minimum were added to the ledger. Separately, the Dec. 3 public updates added nine deaths, and the ledger's incident records and revisions were updated for those same nine. Thus the ledger rose by 34 from the Dec. 2 snapshot (504 → 538), while the public minimum rose by nine (483 → 492). The net difference returned to 46.
+On Dec. 3, the public updates added nine deaths and the ledger was updated for those same nine, keeping the difference at 21 (513 − 492). Separately, 16 distinct incident records representing 25 deaths already present in the public minimum were added to the ledger. This backfill raised the ledger from 513 to 538 without changing the public minimum, taking the difference from 21 to 46.
 
 The 25-death backfill is not a new public addition. It closes a record-level coverage gap: those deaths had already been counted in the public running minimum but were not represented by distinct incident records.
 
 ## What this does and does not resolve
 
-This explains the apparent 21-to-46 movement. It does not identify the 46 deaths or revisions responsible for the remaining net difference.
+This explains the 21-to-46 movement on Dec. 3 and, with Stage 133, the eight-death widening from the corrected Nov. 27 gap of 38. It does not identify the 38-death net difference that was already present on Nov. 27.
 
 The 17-entry historical-inclusion queue remains unresolved, with net revision arithmetic of +27. The 47 null-effective-date revisions have net arithmetic of +93, split in the Stage 131 note into 17 unresolved historical-inclusion revisions (+27), ten interim or superseded revisions (+50), and 20 other correction/exclusion revisions (+16).
 
@@ -47,7 +47,7 @@ Those figures are different accounting dimensions. The queue's +27 is not automa
 - Incident ledger remains 219 records and 538 final documented deaths.
 - CSV and JSON record counts agree at 219.
 - No public count, incident toll or effective date was changed in this stage.
-- The stale Dec. 3 reconciliation summary was corrected to reflect the current 219/550/538 inventory and the 46 difference.
+- The stale Nov. 27 baseline comparison was corrected in Stage 133. The correct Nov. 27 public minimum is 435, giving a 38-death gap against the 473-death ledger snapshot.
 
 ## Next step
 

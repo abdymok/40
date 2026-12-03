@@ -89,4 +89,4 @@ The pre-correction Dec. 2 snapshot recorded a public minimum of 483 and 201 inci
 
 The 36-death ledger increase comprises eleven deaths newly added to the public minimum through the Dec. 3 correction (the National Opera death, one Holosiivsky district residual and nine other Dec. 3 additions/revisions) and 25 deaths that were already in the public subtotal but had not previously been represented by distinct incident records. Adding those 16 records does not increase the public minimum a second time. The remaining 46 is an aggregate difference between the final incident-ledger sum and the public running minimum, not a reconciled list of 46 cases. No adjustment has been made to force the two totals to agree.
 
-The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 221 records and sums to 540 final documented deaths. It is not the public running minimum.
+The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 223 records and sums to 540 final documented deaths. It is not the public running minimum.

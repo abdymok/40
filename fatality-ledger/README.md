@@ -4,7 +4,7 @@ This directory contains the working incident-level dataset for the provisional n
 
 ## Source of truth and current inventory
 
-[Stage 152](STAGE-152-CHECKPOINT.md) records the Dec. 3 structural-integrity audit. It confirmed unique incident, source and revision IDs; complete source metadata and HTTP(S) links; and valid revision-to-source references. This was a structural check, not a fresh factual verification of every linked report. No ledger values changed. The corrected Nov. 27–Dec. 3 aggregate gap bridge is recorded in [Stage 156](STAGE-156-CHECKPOINT.md). The two omitted Nov. 25 Sloviansk facility groups are documented in [Stage 157](STAGE-157-CHECKPOINT.md).
+[Stage 152](STAGE-152-CHECKPOINT.md) records the Dec. 3 structural-integrity audit. It confirmed unique incident, source and revision IDs; complete source metadata and HTTP(S) links; and valid revision-to-source references. This was a structural check, not a fresh factual verification of every linked report. No ledger values changed. The corrected Nov. 27–Dec. 3 aggregate gap bridge is recorded in [Stage 156](STAGE-156-CHECKPOINT.md). The two omitted Nov. 25 Sloviansk facility groups are documented in [Stage 157](STAGE-157-CHECKPOINT.md). The consolidated remaining-work handover is [Stage 158](STAGE-158-HANDOVER.md).
 
 - `incidents.json` is the authoritative incident-level dataset.
 - Current inventory: **225 incident records**, **571 source records**, **542 final documented deaths** and **290 revision entries**.
@@ -143,4 +143,4 @@ The validator checks unique incident and source IDs, required fields, location s
 For the `main` branch, enable a branch protection rule in GitHub settings. Require pull requests before merging and require the chronology validation and fatality-ledger validation status checks to pass before merging. The fatality-ledger workflow runs on every pull request, so its required check is reported even when a PR changes files outside the ledger. Its concurrency group is scoped to the pull request (or ref for non-PR runs), so a new PR does not cancel another PR's validation. Confirm the exact check names in GitHub before requiring them. Do not allow bypassing these requirements for routine changes. Keep the final merge decision with the repository maintainer.
 
 
-Current audit checkpoints: [Stage 156](STAGE-156-CHECKPOINT.md) for the public-to-ledger gap bridge and [Stage 157](STAGE-157-CHECKPOINT.md) for the current facility-inventory correction.
+Current audit checkpoints: [Stage 156](STAGE-156-CHECKPOINT.md) for the public-to-ledger gap bridge, [Stage 157](STAGE-157-CHECKPOINT.md) for the facility-inventory correction and [Stage 158](STAGE-158-HANDOVER.md) for the remaining-work handover.

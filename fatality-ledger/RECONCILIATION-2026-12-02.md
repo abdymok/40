@@ -80,11 +80,11 @@ The ten new records are present in the current `incidents.json` and total 23 dea
 3. The nine new ledger records account for 21 public additions, and the Sloviansk revision accounts for eight more.
 4. Some of the 25 may be represented in broader ledger records. The audit has not yet tested every possible aggregate overlap.
 5. The ledger also contains documented deaths whose inclusion in the public running subtotal is unresolved or explicitly excluded. The historical-inclusion queue and stage checkpoints retain those findings.
-6. No death should be added, removed, or assigned an effective date solely to make 504 equal 483.
+6. No death should be added, removed, or assigned an effective date solely to make 505 equal 484.
 
 ## Public-facing disposition
 
-The published method page now distinguishes the 492 public minimum from the 538 sum of final tolls in the 219-record ledger. The 46 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
+The published method page now distinguishes the 493 public minimum from the 539 sum of final tolls in the 220-record ledger. The 46 is a net difference only. Neither figure has been adjusted to force agreement. The incident-level CSV is a separate ledger export with its own clearly labelled total and does not reproduce the dashboard.
 
 ## Next audit steps
 
@@ -94,4 +94,4 @@ The published method page now distinguishes the 492 public minimum from the 538 
 4. The corrected Nov. 27 baseline gap is 38 (473 ledger / 435 public). The current gap is 46; the eight-death widening is explained in Stage 133. Continue testing the original 38-death difference against unresolved revisions and known historical subtotal differences.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
-**The incident-level CSV has been regenerated from `incidents.json`: 219 records and 538 final documented deaths. The public subtotal remains 492 through Dec. 3.**
+**The incident-level CSV has been regenerated from `incidents.json`: 220 records and 539 final documented deaths. The public subtotal is 493 through Dec. 3.**

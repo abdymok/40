@@ -14426,7 +14426,7 @@
           "death_count",
           "incident_identity",
           "incident_date",
-          "hospital_death"
+          "corroboration"
         ],
         "notes": "Direct mayoral post recovered. Klitschko said a person hospitalized in serious condition after the Sviatoshynsky strike had died in hospital and that four Kyiv residents had been killed in the Dec. 2 attack. This is the existing Sviatoshynsky death, not an additional casualty."
       }
@@ -14470,7 +14470,7 @@
         "supports": [
           "death_count",
           "incident_date",
-          "citywide_total"
+          "corroboration"
         ],
         "notes": "Direct mayoral update reporting six Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
       },
@@ -14483,7 +14483,7 @@
         "supports": [
           "death_count",
           "incident_date",
-          "citywide_total"
+          "corroboration"
         ],
         "notes": "Direct mayoral update reporting eight Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
       },
@@ -14496,8 +14496,8 @@
         "supports": [
           "death_count",
           "incident_date",
-          "citywide_total",
-          "final_citywide_toll"
+          "count_revision",
+          "corroboration"
         ],
         "notes": "Direct mayoral update reporting nine Kyiv residents killed citywide, 59 injured and 22 hospitalized. It does not identify the ninth death's site or say that the person died in hospital."
       }

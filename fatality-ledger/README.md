@@ -4,6 +4,8 @@ This directory contains the working incident-level dataset for the provisional n
 
 ## Source of truth and current inventory
 
+The Dec. 3 structural-integrity audit is recorded in [Stage 152](STAGE-152-CHECKPOINT.md). It confirmed unique incident, source and revision IDs; complete source metadata and HTTP(S) links; and valid revision-to-source references. This was a structural check, not a fresh factual verification of every linked report. No ledger values changed.
+
 - `incidents.json` is the authoritative incident-level dataset.
 - Current inventory: **225 incident records**, **571 source records**, **542 final documented deaths** and **290 revision entries**.
 - Of the revision entries, **242 have a confirmed `ledger_effective_at` date** and **47 remain null**.

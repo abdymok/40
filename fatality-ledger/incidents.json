@@ -1251,7 +1251,7 @@
         "recorded_at": "2026-10-12",
         "old_value": null,
         "new_value": 1,
-        "reason": "Stage 103 final legacy-baseline review: the death was reported on Oct. 12, after the Oct. 11 ≈80 snapshot. The 80→92 increments do not identify this incident, and the later 123 and 148 figures are carried-forward aggregates without complete incident membership. No dated update establishes inclusion or exclusion. Keep ledger_effective_at null; do not infer an effective date from incident or report date.",
+        "reason": "This death was reported on Oct. 12, after the Oct. 11 ≈80 snapshot. The fully reconstructed 80→92 transition in Stage 122 allocates the entire displayed increase to the Oct. 13–14 Kyiv overnight attack and the Lutsk and Kirovohrad updates; it does not include this Sloviansk death. The subsequent 92→118, 118→123 and 123→148 bridges are itemized and contain no addition for it. The death was therefore not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion, not an unresolved inclusion date. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "SLOVIANSK-11-FILASHKIN-2026-10-12-18660"
         ],
@@ -1319,7 +1319,7 @@
         "recorded_at": "2026-10-13T08:30:00+03:00",
         "old_value": null,
         "new_value": 4,
-        "reason": "Stage 110 source recheck: the Kharkiv Regional Military Administration's Oct. 13 statement confirms four people killed and recovered from the rubble. The 80→82 increment is explicitly the separate Kyiv ballistic strike, and 82→85 is the Oct. 13–14 Kyiv overnight attack; neither includes Kharkiv. The 148→173 breakdown also does not itemize this incident. Because 148 is a carried-forward aggregate rather than a complete membership list, absence from those named increments does not prove exclusion from 148 or the later 421. Keep ledger_effective_at null; classify as a potential four-death inclusion gap, not a confirmed omission.",
+        "reason": "The four-death Oct. 12 Kharkiv residential strike occurred after the Oct. 11 ≈80 baseline and before the ≈92 snapshot. Stage 122 reconstructs the complete 80→92 sequence: its additions are the separate Kyiv overnight deaths, Lutsk and Kirovohrad, with no Kharkiv incident. The 92→118, 118→123 and 123→148 bridges are also itemized and contain no addition for this strike. The four deaths were therefore not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "KHARKIV-12-IFAX-2026-10-13",
           "KHARKIV-12-SUSPILNE-2026-10-13",
@@ -1389,7 +1389,7 @@
         "recorded_at": "2026-10-12T20:27:00+03:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Stage 110 source recheck: the initial one-death report and the later prosecutor-confirmed second death form one two-death incident. Ukrinform's Oct. 12 report, citing the Kyiv City Prosecutor's Office, confirms both victims. Neither revision is named in the 80→92 increments or the 148→173 breakdown. Those are partial change lists and the 148 figure is a carried-forward aggregate, not a complete incident roster. Inclusion of either death in 148 or the later 421 cannot be confirmed or ruled out. Keep ledger_effective_at null for both revisions; do not count the two revision steps as separate incidents.",
+        "reason": "The Oct. 12 Darnytsky residential-drone strike occurred after the Oct. 11 ≈80 baseline and before the ≈92 snapshot. Stage 122 reconstructs the complete 80→92 sequence; its additions are the separate Kyiv overnight deaths, Lutsk and Kirovohrad, and do not include either Darnytsky victim. The 92→118, 118→123 and 123→148 bridges are itemized and contain no addition for this incident. Neither death was included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion for this revision. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "KYIV-DARNYTSKY-12-UP-2026-10-12"
         ],
@@ -1400,7 +1400,7 @@
         "recorded_at": "2026-10-12T21:19:00+03:00",
         "old_value": 1,
         "new_value": 2,
-        "reason": "Stage 110 source recheck: the prosecutor-confirmed two-death toll is reported by Ukrinform on Oct. 12 at 23:17. This is the second death in the same Darnytsky incident, not a separate incident. Neither revision is named in the 80→92 increments or the 148→173 breakdown. Those are partial change lists and the 148 figure is a carried-forward aggregate, not a complete incident roster. Inclusion of either death in 148 or the later 421 cannot be confirmed or ruled out. Keep ledger_effective_at null for both revisions.",
+        "reason": "This is the second death in the same Oct. 12 Darnytsky residential-drone incident. The fully reconstructed 80→92 transition and the itemized 92→118, 118→123 and 123→148 bridges contain no addition for either victim. The incident was not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion for this revision. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "KYIV-DARNYTSKY-12-UP-2026-10-12",
           "DARNYTSKY-12-UKRINFORM-2026-10-12"
@@ -1973,7 +1973,7 @@
         "recorded_at": "2026-10-18",
         "old_value": null,
         "new_value": 3,
-        "reason": "This is a separate Oct. 17 morning attack on Sloviansk's private residential sector, around 09:20, not the 03:40 strike on two five-storey apartment buildings whose final toll was nine. The State Emergency Service reported three killed and two injured; Suspilne and Ukrainska Pravda distinguish the private-sector strike from the high-rise attack. The two distinct incidents account for the 12 deaths listed by OHCHR for Sloviansk on Oct. 17. This three-death incident occurred before the Oct. 21 ≈105 snapshot, but that snapshot is a selected-incident aggregate without a complete roster. The Oct. 21 105→116 increase is allocated to the nine deaths in the separate high-rise strike and two Korotych deaths; it does not establish whether these three private-sector deaths were already in the 105 baseline. Keep ledger_effective_at null; this is a potential three-death inclusion gap, not a confirmed omission.",
+        "reason": "This separate three-death attack on Sloviansk's private residential sector occurred after the ≈98 public snapshot on Oct. 16 and before the ≈105 snapshot on Oct. 21. Stage 127 reconstructs the complete 98→105 transition and allocates its net seven deaths to other named incidents; none is this private-sector strike. The 105→116 update adds nine deaths in a separate Sloviansk high-rise strike and two in Korotych, not these three deaths. The later 116→121, 121→123 and 123→148 steps are also itemized and do not include this incident. These three deaths were not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
           "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
@@ -2183,7 +2183,7 @@
         "recorded_at": "2026-10-17T06:26:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Stage 103 final legacy-baseline review: official city and regional reporting confirmed one ambulance driver killed in the Oct. 17 double-tap strike. The Oct. 21 ≈116 snapshot explicitly identifies nine Sloviansk deaths and two Korotych deaths, not this Kherson incident; later Oct. 25–28 increments are itemized and do not name it. The 148 baseline is nevertheless a carried-forward aggregate, so absence from the listed increments does not prove exclusion. Keep ledger_effective_at null; inclusion in 148 or 421 remains unverified.",
+        "reason": "The Oct. 17 Kherson Korabelnyi-district strike occurred after the ≈98 public snapshot on Oct. 16 and before the ≈105 snapshot on Oct. 21. Stage 127 reconstructs the complete 98→105 transition and allocates its net seven deaths to the Oct. 19 Kyiv death, the Holosiivsky death, the two Sviatoshynsky deaths and three Kramatorsk heating workers; it does not include this Kherson incident. The 105→116, 116→121, 121→123 and 123→148 steps are separately itemized and contain no Kherson addition. The ambulance driver's death was therefore not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "KHERSON-17-UP-2026-10-17",
           "KHERSON-17-UKRINFORM-2026-10-17",
@@ -2196,7 +2196,7 @@
         "recorded_at": "2026-10-18",
         "old_value": 1,
         "new_value": 2,
-        "reason": "A 58-year-old Kherson resident critically injured at home in the Oct. 17 Korabelnyi-district airstrike died in hospital on Oct. 18. MOST reported the death citing Kherson City Military Administration head Yaroslav Shanko and separately citing Regional Military Administration head Oleksandr Prokudin; the latter report states that two people were killed in the attack. OHCHR's October 2026 update independently records two men killed in the Oct. 17 Kherson aerial-glide-bomb incident. This establishes the incident's final toll at two, but not whether the second death was present in the Oct. 21 ≈116 subtotal or the carried-forward 148/421 totals. The Oct. 21 105→116 increment is allocated to nine Sloviansk deaths and two Korotych deaths, but the 105 baseline is not a complete incident roster. Keep ledger_effective_at null; do not add the death to the public minimum without direct historical membership evidence.",
+        "reason": "The second death in the Oct. 17 Kherson Korabelnyi-district strike is documented and raises the incident's final toll to two. The complete 98→105 bridge and the subsequent itemized 105→116, 116→121, 121→123 and 123→148 transitions contain no addition for either death in this incident. The second death was therefore not included in the 148 baseline or the later 421 public minimum. Keep ledger_effective_at null as an established exclusion. See STAGE-134-CHECKPOINT.md.",
         "source_ids": [
           "KHERSON-17-MOST-58YO-DIED-2026-10-18",
           "KHERSON-17-MOST-PROKUDIN-58YO-2026-10-18",

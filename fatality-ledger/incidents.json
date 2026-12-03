@@ -14722,6 +14722,64 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A fifth Kyiv resident was reported killed in the Dec. 3 attack on the capital, in addition to the four people killed at the Oasis shopping centre. Mayor Vitali Klitschko reported five deaths in the Dec. 3 attack at 12:14, and the Kyiv City Military Administration confirmed the five-person citywide toll at 12:29. Neither statement identifies the fifth death's site or circumstances. It is recorded as a citywide residual and is not assigned to the unfinished 25-storey building in Shevchenkivsky district or any other specific strike site.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T12:14:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8341",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported that five Kyiv residents had been killed in the Dec. 3 attack, alongside 31 injured and 19 hospitalized. Four deaths are assigned to the Oasis shopping-centre strike. The statement does not identify the fifth death's location or circumstances."
+      },
+      {
+        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T12:29:00+02:00",
+        "url": "https://t.me/VA_Kyiv/23181",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "KMVA independently reported five people killed in the Dec. 3 attack on Kyiv, identifying four at the Oasis shopping centre. It did not identify the fifth death's site."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-03T12:14:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death to the public minimum after Klitschko reported five Kyiv residents killed in the Dec. 3 attack. Four deaths are already assigned to the Oasis shopping-centre strike. KMVA independently confirmed the five-person citywide toll at 12:29. The fifth death is recorded as a citywide residual because neither statement identifies its site or circumstances; it is not assigned to the unfinished Shevchenkivsky building or another specific location.",
+        "source_ids": [
+          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
+          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
     "incident_date": "2026-12-03",
     "location": {

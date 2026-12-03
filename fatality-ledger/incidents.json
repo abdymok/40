@@ -14421,6 +14421,49 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Holosiivsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "The head of the Holosiivsky District State Administration reported three people killed in the district during the Dec. 2 Russian attack, including a 16-year-old girl. Mayor Klitschko had earlier reported two deaths at a roadway-debris site in the same district. This record captures only the one-person residual above those two deaths, not the three-person district aggregate. The exact site of the additional death is not identified in the available official report. It is not assigned to the National Scientific Medical Library or any other damaged building without evidence.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-HOLOSIIVSKY-THIRD-DEATH-DUNAEVSKA-2026-12-02",
+        "publisher": "Sofia Dunaievska, head of the Holosiivsky District State Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-12-02T18:36:00+02:00",
+        "url": "https://t.me/sofiadunaevska/2343",
+        "supports": [
+          "district_level_death_count",
+          "incident_date",
+          "district"
+        ],
+        "notes": "Dunaievska's official Telegram channel states that three people were killed in Holosiivsky district, including a 16-year-old girl. The exact site of the third death is not specified. The district head's identity and official role are confirmed on the district administration website."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-02T18:36:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The head of the Holosiivsky District State Administration reported three deaths in the district, including a 16-year-old girl. Klitschko had previously reported two deaths at the roadway-debris site in the same district. The official district-level total therefore identifies one additional death beyond the two already assigned. Count only this one-person residual. The report does not identify the exact site, so do not merge it with the roadway incident or assign it to the National Scientific Medical Library. The mayor's citywide total of nine leaves one further death unassigned. A separate Ministry of Internal Affairs statement reported ten deaths in Kyiv, but the tenth person's incident attribution and civilian status remain unresolved and it is not added.",
+        "source_ids": [
+          "KYIV-HOLOSIIVSKY-THIRD-DEATH-DUNAEVSKA-2026-12-02"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
     "incident_date": "2026-12-03",
     "location": {

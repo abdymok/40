@@ -2,7 +2,7 @@
 
 **Position as of Dec. 3, 2026**
 
-There are **8 unresolved revision entries**, with a net arithmetic change of **+10 deaths**. These are not 17 confirmed omissions. They are the cases for which the incident toll is established but the surviving project snapshots do not establish whether the death or revision was already included in the historical public subtotal.
+There are **8 unresolved revision entries**, with a net arithmetic change of **+10 deaths**. These are not confirmed omissions. They are the cases for which the incident toll is established but the surviving project snapshots do not establish whether the death or revision was already included in the historical public subtotal.
 
 The public provisional minimum remains **492 through Dec. 3**. No entry below is added to that figure. The Oct. 28 ≈148 baseline and the later 421 carry-forward are aggregates, not complete incident rosters. Absence from a partial change list does not prove exclusion.
 

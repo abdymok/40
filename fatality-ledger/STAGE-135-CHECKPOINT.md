@@ -38,6 +38,8 @@ The corrected Nov. 27 public/ledger difference is 38. The current documented com
 
 This is not a completed reconciliation. It assumes that the 25 established exclusions are all outside the 435 public baseline, that the eight non-Kramatorsk queue entries are outside it, and that the three public-only/overstatement items were carried forward. One of the remaining unresolved one-death revisions may already be represented in the public subtotal, or another one-death historical subtotal difference may remain unidentified. No case is assigned on arithmetic alone.
 
+The initial Oct. 11 dashboard baseline is itself displayed as approximately 80, not as an exact integer. The death-bearing incident rows used for the selected subtotal sum to 82: one in Dnipropetrovsk region, 20 in Zaporizhia, 33 in the Kramatorsk bus strike, two in the Solomiansky shop strike, two in the Desniansky residential strike, two in the Oct. 7 Darnytsky attacks and 22 in Pryluky. The separate one-death Kyiv citywide aggregate is not added under the stated methodology because it may overlap with incident-level rows. This rounded starting point limits the precision of any reconstruction of the original 38-death difference. The one-death residual cannot be assigned to a particular queue entry from the approximate baseline alone.
+
 ## Next target
 
 Continue testing the eight non-Kramatorsk unresolved entries against the original Oct. 11 selected-incident snapshot and the subsequent 80→92 bridge. The exact one-death residual is a useful target, not permission to mark a case included without direct evidence.

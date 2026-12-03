@@ -222,7 +222,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Kirovohrad region's two infrastructure locations on Nov. 27: fires were reported, but the sites were not named.
 - Vinnytsia energy and railway infrastructure on Nov. 27: no individual locations disclosed.
 - Six-region high-voltage substations reported on Nov. 30: no individual substations identified. The two Hlukhiv heat-supply facilities are separately identifiable and retained above.
-- Dec. 2 DTEK statement on the previous day's energy-infrastructure damage: nationwide wording without a location or asset identifier. Held as a broad report, not a new site group.
+- Dec. 2 DTEK statement on the Dec. 1 Kyiv energy-infrastructure damage: the original post identifies Kyiv but not the asset or site. Held as a city-level report, not a new site group. See the detailed source note above.
 - Broad Dnipropetrovsk-region reports naming businesses, warehouses, agricultural machinery and infrastructure without sufficient site detail.
 - Nov. 22 Naftogaz/Ukrnafta sites: the report named one gas-service site and two filling stations but did not disclose locations; possible overlap cannot be ruled out.
 - Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed and possible repeat.

@@ -202,3 +202,8 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 }
 body.infrastructure-page .chrono-bar .day-jump .month-label{font-size:12px}
 body.infrastructure-page .dashboard-value .u{font-size:12px}
+
+/* Desktop only: lower the sticky chronology bar slightly to clear the content beneath it. */
+@media (min-width:601px){
+  body.infrastructure-page .chrono-bar{top:5px}
+}

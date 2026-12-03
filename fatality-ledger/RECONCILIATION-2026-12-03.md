@@ -66,7 +66,7 @@ The Nov. 27 public minimum was **435**, not 427. The 427 figure was the Nov. 26 
 
 The ledger snapshot at commit `bce7f16906883ec915aa6d9bcb2e7c6e9a2d9c47` contained 191 records and 473 deaths. It still recorded only two deaths in the Nov. 22 Sloviansk strike and did not yet contain distinct records for five deaths already in the public 435: the Odesa-region man, the Horodnia man, the Kramatorsk off-duty rescuer, the Izium woman and the Kryvyi Rih victim. The public already included three further Sloviansk deaths, but the ledger added that 2→5 revision only after the Nov. 27 snapshot.
 
-The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 65 to 538 while the public minimum has risen by 57 to 492. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
+The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 67 to 540 while the public minimum has risen by 59 to 494. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
 
 ## Updated arithmetic
 

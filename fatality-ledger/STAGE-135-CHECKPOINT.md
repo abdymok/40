@@ -1,3 +1,5 @@
+> **Stage 138 status update — Dec. 3:** The seven pre-Oct. 12 exclusions established in Stage 138 further reduce the historical-inclusion queue. One unresolved entry remains: the Kyiv Oct. 8 citywide death (+1). See `STAGE-138-CHECKPOINT.md`.
+
 > **Stage 137 amendment — Dec. 3:** The Bilenke +3 and Kramatorsk evening-car +2 revisions discussed below are no longer unresolved. Stage 137 establishes both as exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The 33-death public row is the superseded bus-strike toll, not a combined Kramatorsk-community figure. The net cluster difference remains +2, decomposed as +5 excluded deaths offset by the three-death bus overstatement. The historical-inclusion queue now has eight entries, net +10. See `STAGE-137-CHECKPOINT.md`.
 
 # Stage 135 checkpoint — Kramatorsk cluster net comparison

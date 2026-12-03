@@ -243,7 +243,7 @@ The Nov. 3 DTEK statement concerns a facility in southern Odesa region struck sh
 
 The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The Nov. 24 Odesa Regional Military Administration report identifies damage to a DTEK Odesa Grids facility and outages in parts of the Odesa and Bolhrad districts. These district-level descriptions do not establish whether either site is the same as the southern facility or one of the Oct. 20 sites. Sources: [DTEK, Nov. 20](https://t.me/dtek_ua/4867) · [Odesa Regional Military Administration, Nov. 24](https://t.me/odeskaODA/22861).
 
-Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. The working inventory remains 146 grouped entries. No facility is inferred from outage districts alone.
+Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. They do not change the inventory. The working list now stands at 147 grouped entries after the separate Dec. 3 Shevchenkivsky infrastructure group was added. No facility is inferred from outage districts alone.
 
 ## Bridges and crossings
 

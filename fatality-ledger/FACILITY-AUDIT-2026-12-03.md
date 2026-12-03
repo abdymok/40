@@ -177,7 +177,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 24 Dnipropetrovsk apartment-block and transport-infrastructure report: broad regional grouping without individual site locations.
 - Nov. 24 Kherson-region daily summary: broad-area report.
 - Nov. 24 Odesa city infrastructure report: broad city-level description without a distinct site.
-- Nov. 24 DTEK Odesa Grids production site: operator facility is named, but retain pending overlap checks against earlier DTEK entries. The direct OVA and Suspilne sources are preserved in the chronology.
+- Nov. 24 DTEK Odesa Grids production site: operator facility is named, but retain pending overlap checks against earlier DTEK entries. The direct OVA and Suspilne sources are preserved in the chronology. Reuters Connect footage from Nov. 24 shows a DTEK Odesa power-grid official saying the featured substation had been attacked twice, but it does not date both attacks or establish whether this is the same facility as the Nov. 20 DTEK entry. [Reuters Connect, Nov. 24](https://www.reutersconnect.com/item/ukraine-keeps-odesa-powered-after-repeated-attacks-on-electrical-substations/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMDkxNDI0MTEyMDI2UlAx). Keep pending and do not add a second site group.
 - Nov. 24 DTEK repair-crew vehicle: vehicle-only damage, not a facility.
 - Nov. 24 Dymer death update: same apartment building already counted.
 - Nov. 24 Dnipropetrovsk emergency-outage report: no new damaged facility identified.

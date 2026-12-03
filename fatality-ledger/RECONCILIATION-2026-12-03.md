@@ -36,7 +36,7 @@ At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had rise
 
 ## Kyiv — fifth citywide death remains unattributed
 
-At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five people had been killed in the attack on Kyiv. Four deaths at the Oasis shopping centre in Obolon were already included in the public minimum and in the incident-level ledger. The KMVA update did not identify the location or incident associated with the fifth death. The 12:23 report of damage to an unfinished, unoccupied residential building in Shevchenkivsky district did not report any fatalities there. The fifth death is therefore recorded here as a pending citywide aggregate, not assigned to that building or any other site, and is not added to the public minimum or incident ledger. The public minimum remains 494 through Dec. 3. Source: [Kyiv City Military Administration, Dec. 3, 12:29](https://t.me/VA_Kyiv/23181).
+At 12:14 on Dec. 3, Mayor Vitali Klitschko reported five Kyiv residents killed in the Dec. 3 attack. Four deaths had already been assigned to the Oasis shopping-centre strike. At 12:29, KMVA independently confirmed five people killed citywide. The fifth death's site and circumstances remain unidentified. It is recorded once as a citywide residual, raising the public minimum from 494 to 495. It is not assigned to the unfinished 25-storey building in Shevchenkivsky district or another specific site. Sources: [Klitschko, 12:14](https://t.me/vitaliy_klitschko/8341); [KMVA, 12:29](https://t.me/VA_Kyiv/23181).
 
 ## National Opera — one Dec. 2 death identified
 
@@ -72,7 +72,7 @@ The Nov. 27 public minimum was **435**, not 427. The 427 figure was the Nov. 26 
 
 The ledger snapshot at commit `bce7f16906883ec915aa6d9bcb2e7c6e9a2d9c47` contained 191 records and 473 deaths. It still recorded only two deaths in the Nov. 22 Sloviansk strike and did not yet contain distinct records for five deaths already in the public 435: the Odesa-region man, the Horodnia man, the Kramatorsk off-duty rescuer, the Izium woman and the Kryvyi Rih victim. The public already included three further Sloviansk deaths, but the ledger added that 2→5 revision only after the Nov. 27 snapshot.
 
-The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 67 to 540 while the public minimum has risen by 59 to 494. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
+The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 68 to 541 while the public minimum has risen by 60 to 495. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
 
 ### Kyiv — fifth Dec. 3 death confirmed
 

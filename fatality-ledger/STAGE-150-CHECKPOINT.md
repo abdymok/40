@@ -5,14 +5,14 @@
 - Public documented minimum: 495 civilian fatalities through Dec. 3.
 - Incident ledger: 225 records, 571 source records and 542 final documented deaths.
 - Net arithmetic difference: 47. This is a difference between datasets with different membership, not a list of 47 identifiable cases.
-- Facility working inventory: 146 grouped entries through Dec. 3.
+- Facility working inventory: 147 grouped entries through Dec. 3.
 - Kyiv direct bridge-impact tally: at least 12 confirmed impacts.
 
 The earlier 492/513 comparison is superseded. The 513 ledger sum was an intermediate snapshot before the Dec. 3 backfill of 16 incident records representing 25 deaths already present in the public minimum. The current comparison is 495/542. The corrected Nov. 27 comparison is 435 public and 473 ledger deaths, a gap of 38, not 46.
 
 ## Facility-register correction
 
-The chronology's working-count note still described the facility list as 76 grouped entries through Nov. 22, although the Method page and facility audit had advanced it to 146 through Dec. 3. The chronology note is corrected to the current 146-entry position. No facility was added by this wording correction.
+The chronology's working-count note had been corrected to 146 grouped entries through Dec. 3. The newly recovered Dec. 3 Shevchenkivsky infrastructure strike adds one separately reported site group, bringing the current inventory to 147.
 
 ## DTEK Odesa facility review
 
@@ -25,7 +25,11 @@ Later DTEK Odesa Power Grids reports remain unadded as separate site groups:
 - Nov. 20: DTEK reported damage to an unnamed facility affecting the Odesa and Rozdilna districts. [DTEK post](https://t.me/dtek_ua/4867).
 - Nov. 24: Odesa Regional Military Administration reported damage to a DTEK Odesa Grids facility, with outages in parts of Odesa and Bolhrad districts. [Official post](https://t.me/odeskaODA/22861).
 
-The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously recorded southern site, but no asset identifier or precise location proves the match. The Nov. 20 and Nov. 24 district-level references do not establish distinct facilities or prove whether they repeat earlier sites. They remain pending site-level matching. A Dec. 2 DTEK statement, relayed in secondary reports, says energy infrastructure was damaged in the Dec. 1 attack but identifies no oblast, asset or site; the original operator post was not recovered. It does not establish another facility or resolve any Odesa overlap. No new facility group is added and the working inventory remains 146.
+The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously recorded southern site, but no asset identifier or precise location proves the match. The Nov. 20 and Nov. 24 district-level references do not establish distinct facilities or prove whether they repeat earlier sites. They remain pending site-level matching. A Dec. 2 DTEK statement, relayed in secondary reports, says energy infrastructure was damaged in the Dec. 1 attack but identifies no oblast, asset or site; the original operator post was not recovered. It does not establish another facility or resolve any Odesa overlap. No group is added for those Odesa reports. The separate Dec. 3 Kyiv infrastructure entry below brings the working inventory to 147.
+
+## Dec. 3 Shevchenkivsky infrastructure strike
+
+Klitschko reported a hit on an infrastructure facility in Shevchenkivsky district at 09:43. DTEK's official Dec. 3 Telegram post says more than 15,000 households in part of the district lost power after a strike on an infrastructure facility. The company was switching homes to reserve lines and said repairs to damaged equipment would begin when security allowed. Neither source identifies the asset. This is recorded as a separate grouped site from the later strike on the unoccupied 25-storey residential building in the same district. Sources: [Ukrinform, Dec. 3, 09:43](https://www.ukrinform.ua/rubric-regions/4191184-u-sevcenkivskomu-rajoni-kieva-e-vlucanna-v-obekt-infrastrukturi.html); [DTEK, official Telegram, post 4923](https://t.me/dtek_ua/4923).
 
 ## Bridges and unresolved sites
 

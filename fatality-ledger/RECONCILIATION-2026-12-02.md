@@ -24,11 +24,11 @@ The arithmetic is exact:
 
 `(473 - 435) + 32 - 49 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the Nov. 27 ledger snapshot. Five of these (Odesa region, Horodnia, Kramatorsk off-duty rescuer, Izium and Kryvyi Rih) were already included in the public minimum of 435 by the Nov. 27 checkpoint. The remaining 20 were added to the public count after that checkpoint. The 31 matched deaths in the same 427→483 bridge also include the first three additional deaths in the Nov. 22 Sloviansk strike, which were already in 435 but not yet in the 473-death ledger snapshot. Thus, of the 56 deaths in the 427→483 bridge, eight were already reflected in the Nov. 27 public baseline but not in the Nov. 27 ledger: five missing incident records and three Sloviansk deaths. At the Dec. 2 snapshot, the remaining 21-death difference still masked possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 484 for which no distinct incident-level match was located in the Nov. 27 ledger snapshot. Five of these (Odesa region, Horodnia, Kramatorsk off-duty rescuer, Izium and Kryvyi Rih) were already included in the public minimum of 435 by the Nov. 27 checkpoint. The remaining 20 were added to the public count after that checkpoint. The 32 matched deaths in the same 427→484 bridge also include the first three additional deaths in the Nov. 22 Sloviansk strike, which were already in 435 but not yet in the 473-death ledger snapshot. Thus, of the 56 deaths in the 427→484 bridge, eight were already reflected in the Nov. 27 public baseline but not in the Nov. 27 ledger: five missing incident records and three Sloviansk deaths. At the Dec. 2 snapshot, the remaining 21-death difference still masked possible differences in both directions.
 
 ## Public additions without a distinct ledger match in the Dec. 2 snapshot
 
-The method page records the following 25 deaths in the 427→483 bridge. The Dec. 2 snapshot had no distinct incident-level records for them. Five were already included by the 435 Nov. 27 public checkpoint, and 20 entered the public count after that checkpoint. The Dec. 3 audit added 16 records covering all 25 deaths, as described above.
+The method page records the following 25 deaths in the 427→484 bridge. The Dec. 2 snapshot had no distinct incident-level records for them. Five were already included by the 435 Nov. 27 public checkpoint, and 20 entered the public count after that checkpoint. The Dec. 3 audit added 16 records covering all 25 deaths, as described above.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|

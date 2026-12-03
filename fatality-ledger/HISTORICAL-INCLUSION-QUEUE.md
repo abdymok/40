@@ -2,7 +2,7 @@
 
 **Position as of Dec. 3, 2026**
 
-There are **10 unresolved revision entries**, with a net arithmetic change of **+15 deaths**. These are not 17 confirmed omissions. They are the cases for which the incident toll is established but the surviving project snapshots do not establish whether the death or revision was already included in the historical public subtotal.
+There are **8 unresolved revision entries**, with a net arithmetic change of **+10 deaths**. These are not 17 confirmed omissions. They are the cases for which the incident toll is established but the surviving project snapshots do not establish whether the death or revision was already included in the historical public subtotal.
 
 The public provisional minimum remains **492 through Dec. 3**. No entry below is added to that figure. The Oct. 28 ≈148 baseline and the later 421 carry-forward are aggregates, not complete incident rosters. Absence from a partial change list does not prove exclusion.
 
@@ -16,8 +16,8 @@ The public provisional minimum remains **492 through Dec. 3**. No entry below is
 | 6 | Zaporizhia, Oct. 9 — guided-bomb death | +1 | Distinct from the Oct. 10 strike. The Oct. 11 snapshot includes the first 20 deaths from Oct. 10, not this incident; later 148/421 membership is unknown. See [Stage 121](STAGE-121-CHECKPOINT.md). |
 | 7 | Zaporizhia, Oct. 10 — residential-strike revision (20→23) | +3 | First 20 are dated Oct. 11; the later +3 was reported before the 17:01 snapshot but the displayed subtotal stayed ≈80. No later mapped increment identifies the +3. See [Stage 121](STAGE-121-CHECKPOINT.md). |
 | 8 | Kramatorsk, Oct. 9 — FPV strikes on two residential buildings | +1 | Local DSNS-attributed reporting and OHCHR establish one man killed. It preceded Oct. 11 but is not itemized in the snapshot or mapped 80→92 changes. See [Stage 114](STAGE-114-CHECKPOINT.md). |
-| 9 | Bilenke, Oct. 8 — separate FAB strike | +3 | City Council and Oct. 26 police reporting establish 30 bus deaths, three in Bilenke and two in a separate car strike. The SES's contemporaneous 33-death bus figure conflicts with the later itemization; the Oct. 11 snapshot may reflect that figure but does not establish whether Bilenke was separately included. See [Stage 118](STAGE-118-CHECKPOINT.md). |
-| 10 | Kramatorsk, Oct. 8 — evening FPV strike on civilian car | +2 | City Council itemization and the regional administration's 32-death Kramatorsk aggregate support the separate two-death car strike (30 bus + two car). The Oct. 11 33-death bus row may reflect the conflicting SES figure; it does not establish whether the car deaths were separately included. See [Stage 118](STAGE-118-CHECKPOINT.md). |
+
+Stage 137 closes the Bilenke +3 and Kramatorsk evening-car +2 revisions as established exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The contemporaneous SES source explicitly reports 33 deaths in the bus strike and three separate deaths in Bilenke; the 18:40 car strike is later and separately itemized. The mapped 80→148 transitions contain no addition for either incident, and the 148→421 bridge is additive. Their null effective dates now denote established exclusion, not unresolved membership. The Kramatorsk cluster's net ledger/public difference remains +2: +5 excluded Bilenke/car deaths offset by the three-death overstatement in the public bus row. See [Stage 137](STAGE-137-CHECKPOINT.md).
 
 Stage 134 closed seven revision entries, net +12, as established exclusions: the Oct. 11 Sloviansk death (+1), the Oct. 12 Kharkiv Kholodnohirsky strike (+4), both deaths in the Oct. 12 Kyiv Darnytsky strike (+2), both deaths in the Oct. 17 Kherson Korabelnyi strike (+2), and the separate Oct. 17 Sloviansk private-sector strike (+3). The full 80→92, 92→118, 98→105, 105→116 and subsequent itemized bridges account for the additions in those windows without any of these deaths. Their incident tolls remain in the ledger, but their null effective dates now mean established exclusion from the 148 baseline and 421 carry-forward. See [Stage 134](STAGE-134-CHECKPOINT.md).
 
@@ -34,4 +34,4 @@ Other null effective dates in the incident ledger are already classified as inte
 
 Do not add a death to the public subtotal merely because it is absent from a named increment. Resolve membership only with a dated snapshot, a source-specific subtotal update, or another direct record of inclusion. Keep incident-level facts separate from historical-subtotal membership.
 
-Related records: [incident ledger](incidents.json), [method-to-ledger reconciliation](METHOD-TO-LEDGER-RECONCILIATION.md), [latest checkpoints, Stages 127–136](STAGE-136-CHECKPOINT.md), [README](README.md), and [October OHCHR cross-check](OCTOBER-OHCHR-CROSSCHECK.md).
+Related records: [incident ledger](incidents.json), [method-to-ledger reconciliation](METHOD-TO-LEDGER-RECONCILIATION.md), [latest checkpoints, Stages 127–137](STAGE-137-CHECKPOINT.md), [README](README.md), and [October OHCHR cross-check](OCTOBER-OHCHR-CROSSCHECK.md).

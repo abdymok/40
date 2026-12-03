@@ -204,7 +204,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 30 six-region energy report: high-voltage substations are named by region but not by individual site. Do not add six inferred facilities. The two Hlukhiv heat-supply facilities are separately included above.
 - Nov. 30 Derzhprom drone incident in Kharkiv: drone fell on the building but did not detonate; no damage reported.
 - Nov. 30 Green Line service change and suspension: metro service disruption does not establish a new direct bridge impact.
-- Dec. 2 damage to windows at an unnamed children's medical facility in central Shevchenkivsky district: exact site and relationship to the central attack are not established. Do not add separately pending location confirmation.
+- Dec. 2 damage to windows at an unnamed children's medical facility in central Shevchenkivsky district. Klitschko's direct 18:09 post confirms window damage and says no casualties were initially reported. The exact site and relationship to the central attack remain unestablished. Do not add a new facility group pending location confirmation. Source: [Klitschko, Dec. 2, 18:09](https://t.me/vitaliy_klitschko/8320).
 - Dec. 3 Obolon shopping-centre car-park impact: centre unidentified and possible overlap with the 08:55 report. Retain chronology entry, but do not add a new facility group.
 - Dec. 3 Heroiv Dnipra metro station closure: no physical damage or cause identified. Not a facility-damage entry.
 - Dec. 3 Novooleksandrivka fatality report: no facility damage details. No site entry.

@@ -1,10 +1,10 @@
 # Public-to-ledger reconciliation — Dec. 3, 2026
 
-**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation. The separate Dec. 3 ledger audit added 16 incident records for 25 deaths that were already included in the public minimum but had not previously been represented as distinct incident records. Five of those deaths were already in the Nov. 27 public minimum of 435, while 20 entered the public count after that checkpoint. The Nov. 27 ledger snapshot contained 473 deaths but still recorded only two deaths in the Nov. 22 Sloviansk strike, while the public minimum already included five. The Dec. 3 reconciliation now reflects that completed data update and corrects the earlier baseline comparison.
+**Status:** Reconciled the Dec. 2 National Opera fatality and one additional Holosiivsky district death, the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. The Ministry of Culture's official Dec. 2 statement identifies National Opera musician Oleksandr Melnyk as one of the deaths in the nine-person Dec. 2 Kyiv citywide toll; he is now recorded once as a distinct incident. The Holosiivsky district head's later report identifies one additional death beyond the two already assigned to the roadway-debris site, leaving one death in the mayor's nine-person citywide aggregate unassigned. The Ministry of Internal Affairs separately reported ten deaths in Kyiv. The tenth person's incident attribution and civilian status remain unresolved, so the higher aggregate is not added. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation. The separate Dec. 3 ledger audit added 16 incident records for 25 deaths that were already included in the public minimum but had not previously been represented as distinct incident records. Five of those deaths were already in the Nov. 27 public minimum of 435, while 20 entered the public count after that checkpoint. The Nov. 27 ledger snapshot contained 473 deaths but still recorded only two deaths in the Nov. 22 Sloviansk strike, while the public minimum already included five. The Dec. 3 reconciliation now reflects that completed data update and corrects the earlier baseline comparison.
 
-**Public method-page minimum:** 492 through Dec. 3, 2026.  
-**Current incident ledger:** 219 records, 550 source records, 538 final documented deaths.  
-**Net arithmetic difference:** 46.
+**Public method-page minimum:** 494 through Dec. 3, 2026.  
+**Current incident ledger:** 221 records, 560 source records, 540 final documented deaths.  
+**Net arithmetic difference:** 46. The previously cited 513 ledger figure is a stale earlier snapshot, not the current sum of 540.
 
 ## Dec. 3 additions and revision
 
@@ -30,7 +30,23 @@ At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had rise
 
 ## Kyiv — fifth citywide death remains unattributed
 
-At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five people had been killed in the attack on Kyiv. Four deaths at the Oasis shopping centre in Obolon were already included in the public minimum and in the incident-level ledger. The KMVA update did not identify the location or incident associated with the fifth death. The 12:23 report of damage to an unfinished, unoccupied residential building in Shevchenkivsky district did not report any fatalities there. The fifth death is therefore recorded here as a pending citywide aggregate, not assigned to that building or any other site, and is not added to the public minimum or incident ledger. The public minimum remains 492 through Dec. 3. Source: [Kyiv City Military Administration, Dec. 3, 12:29](https://t.me/VA_Kyiv/23181).
+At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five people had been killed in the attack on Kyiv. Four deaths at the Oasis shopping centre in Obolon were already included in the public minimum and in the incident-level ledger. The KMVA update did not identify the location or incident associated with the fifth death. The 12:23 report of damage to an unfinished, unoccupied residential building in Shevchenkivsky district did not report any fatalities there. The fifth death is therefore recorded here as a pending citywide aggregate, not assigned to that building or any other site, and is not added to the public minimum or incident ledger. The public minimum remains 494 through Dec. 3. Source: [Kyiv City Military Administration, Dec. 3, 12:29](https://t.me/VA_Kyiv/23181).
+
+## National Opera — one Dec. 2 death identified
+
+At 23:10 on Dec. 2, the Ministry of Culture reported that Oleksandr Melnyk, 80, a longtime double bassist with the National Opera of Ukraine, had been killed in the Russian attack on Kyiv. The ministry also reported damage to the opera building and injuries to several employees. The statement is a primary government source: [Ministry of Culture, Dec. 2, 23:10](https://mincult.gov.ua/news/unaslidok-rosijskoyi-ataky-na-kyyiv-zagynuv-zasluzhenyj-artyst-ukrayiny-oleksandr-melnyk/).
+
+The death was absent from the current incident ledger and from the six incident-assigned Kyiv deaths in the public reconciliation. It is now recorded once as `UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE`, with one official source and a Dec. 3 ledger-effective date. This identifies one of the three deaths above the six-person incident tally in Klitschko's Dec. 2 citywide total of nine. The later district-head report identifies one more death in Holosiivsky district beyond the two already assigned to the roadway site, leaving one death in the mayor's nine-person aggregate unassigned. The citywide aggregate is not added separately. The 13 civilians reported killed across Dec. 2–3 are consistent with nine in Kyiv on Dec. 2 and four at Oasis on Dec. 3. The separate fifth-death KMVA report for Dec. 3 remains unattributed and is not added.
+
+## Holosiivsky district — one additional death
+
+At 18:36 Kyiv time on Dec. 2, Sofia Dunaievska, head of the Holosiivsky District State Administration, reported that three people had been killed in the district, including a 16-year-old girl. Her official channel identifies her role and links to the district administration. [Dunaievska's Dec. 2 statement](https://t.me/sofiadunaevska/2343) · [Official district profile](https://golos.kyivcity.gov.ua/persons/sofiya-dunaevska).
+
+Klitschko had earlier reported two bodies at the roadway-debris site in Holosiivsky district. The district head's three-person total therefore establishes one additional death beyond those two. The exact site of the additional death is not stated. It is recorded as one district-level residual in UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL, not merged into the roadway incident and not assigned to the National Scientific Medical Library or another damaged building without evidence. This raises the public minimum from 493 to 494 and the incident-ledger sum from 539 to 540. Eight Kyiv deaths are now assigned to identified incidents or the district-level residual, leaving one death in Klitschko's nine-person citywide total unassigned.
+
+## Ministry of Internal Affairs — ten-person Kyiv aggregate
+
+A statement forwarded by the official DSNS Kharkiv Telegram channel from Interior Minister Ivan Vyhivskyi said that ten people had been killed in the capital. [Official DSNS channel post, Dec. 2](https://t.me/DSNS_Kharkiv/27744). This is one more than Klitschko's final citywide total of nine. The tenth person's identity, incident attribution and civilian status are not established in the available statement. It is retained as a conflicting official aggregate and is not added to the civilian minimum or incident ledger. The 13 civilian deaths reported across Dec. 2–3 remain consistent with nine in Kyiv on Dec. 2 and four at Oasis on Dec. 3.
 
 ## Historical inclusion audit — Kramatorsk Oct. 8
 
@@ -50,21 +66,21 @@ The Nov. 27 public minimum was **435**, not 427. The 427 figure was the Nov. 26 
 
 The ledger snapshot at commit `bce7f16906883ec915aa6d9bcb2e7c6e9a2d9c47` contained 191 records and 473 deaths. It still recorded only two deaths in the Nov. 22 Sloviansk strike and did not yet contain distinct records for five deaths already in the public 435: the Odesa-region man, the Horodnia man, the Kramatorsk off-duty rescuer, the Izium woman and the Kryvyi Rih victim. The public already included three further Sloviansk deaths, but the ledger added that 2→5 revision only after the Nov. 27 snapshot.
 
-The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 65 to 538 while the public minimum has risen by 57 to 492. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
+The corrected Nov. 27 difference was therefore 473 − 435 = **38**, not 46. Since then, the ledger has risen by 67 to 540 while the public minimum has risen by 59 to 494. The eight-death widening is exactly the five previously counted deaths backfilled as distinct incident records on Dec. 3 plus the three Sloviansk deaths already present in the Nov. 27 public subtotal but absent from the Nov. 27 ledger snapshot.
 
 ## Updated arithmetic
 
-The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 public additions and revisions raised the public minimum by nine, to 492. Separately, the Dec. 3 ledger audit added 16 incident records representing 25 deaths already present in the public subtotal. Those two operations explain the larger ledger movement:
+The pre-correction Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 2 National Opera identification added one death to the public minimum through Dec. 2, revising 483 to 484. The Holosiivsky district residual added one further death to the Dec. 2 public minimum, revising 484 to 485. The other Dec. 3 additions and revisions raised the minimum by nine, to 494. Separately, the Dec. 3 ledger audit added 16 incident records representing 25 deaths already present in the public subtotal. Those two operations explain the larger ledger movement:
 
-- Public minimum: 483 → 492 (+9).
-- Incident ledger: 201 → 219 records (+18).
-- Ledger source records: 510 → 550 (+40).
-- Ledger final documented deaths: 504 → 538 (+34).
-- Revision entries: 285 in the current ledger.
-- Confirmed revision effective dates: 238 in the current ledger.
+- Public minimum: 483 → 494 (+11), comprising the National Opera death, one Holosiivsky district residual and nine other Dec. 3 additions/revisions.
+- Incident ledger: 201 → 221 records (+20).
+- Ledger source records: 510 → 560 (+50).
+- Ledger final documented deaths: 504 → 540 (+36).
+- Revision entries: 287 in the current ledger.
+- Confirmed revision effective dates: 240 in the current ledger.
 - Null effective dates: 47.
-- Net difference: 538 − 492 = 46.
+- Net difference: 540 − 494 = 46.
 
-The 34-death ledger increase comprises the nine deaths added to the public minimum on Dec. 3 and 25 deaths that were already in the public subtotal but had not previously been represented by distinct incident records. Adding those 16 records does not increase the public minimum a second time. The remaining 46 is an aggregate difference between the final incident-ledger sum and the public running minimum, not a reconciled list of 46 cases. No adjustment has been made to force the two totals to agree.
+The 36-death ledger increase comprises eleven deaths newly added to the public minimum through the Dec. 3 correction (the National Opera death, one Holosiivsky district residual and nine other Dec. 3 additions/revisions) and 25 deaths that were already in the public subtotal but had not previously been represented by distinct incident records. Adding those 16 records does not increase the public minimum a second time. The remaining 46 is an aggregate difference between the final incident-ledger sum and the public running minimum, not a reconciled list of 46 cases. No adjustment has been made to force the two totals to agree.
 
-The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 219 records and sums to 538 final documented deaths. It is not the public running minimum.
+The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 221 records and sums to 540 final documented deaths. It is not the public running minimum.

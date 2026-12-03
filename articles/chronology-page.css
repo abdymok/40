@@ -192,6 +192,8 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
     padding:0 10px;
   }
   body.infrastructure-page .chrono-bar .scope-filter button{padding:0 10px}
+}
+@media (min-width:601px){
   body.infrastructure-page .chronology-entry,
   body.infrastructure-page .day-heading{scroll-margin-top:50px}
 }

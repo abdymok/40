@@ -3,7 +3,7 @@
 **Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised toll from the Dec. 2 Zaporizhia strike, and the three deaths reported at the Oasis shopping centre in Kyiv.
 
 **Public method-page minimum:** 492 through Dec. 3, 2026.  
-**Current incident ledger:** 203 records, 515 source records, 513 final documented deaths.  
+**Current incident ledger:** 203 records, 516 source records, 513 final documented deaths.  
 **Net arithmetic difference:** 21.
 
 ## Dec. 3 additions and revision
@@ -30,14 +30,14 @@ At 09:14 Kyiv time, Mayor Vitali Klitschko reported that the Oasis toll had rise
 
 ## Updated arithmetic
 
-The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 additions/revisions now raise both measures by eight:
+The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 additions and revisions raise both measures by nine:
 
 - Public minimum: 483 → 492.
 - Incident ledger: 201 → 203 records.
-- Ledger source records: 510 → 515.
+- Ledger source records: 516 in the current ledger.
 - Ledger final documented deaths: 504 → 513.
-- Revision entries: 265 → 268.
-- Confirmed revision effective dates: 218 → 221.
+- Revision entries: 269 in the current ledger.
+- Confirmed revision effective dates: 222 in the current ledger.
 - Null effective dates: remain 47.
 - Net difference: 513 − 492 = 21.
 

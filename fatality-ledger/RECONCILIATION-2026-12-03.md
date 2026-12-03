@@ -4,7 +4,7 @@
 
 **Public method-page minimum:** 495 through Dec. 3, 2026.  
 **Current incident ledger:** 225 records, 571 source records, 542 final documented deaths.  
-**Net arithmetic difference:** 47. The previously cited 513 ledger figure is a stale earlier snapshot, not the current sum of 541.
+**Net arithmetic difference:** 47. The previously cited 513 ledger figure is a stale earlier snapshot, not the current sum of 542.
 
 ## Dec. 3 additions and revision
 

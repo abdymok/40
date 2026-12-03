@@ -13386,5 +13386,48 @@
         "ledger_effective_at": "2026-12-02"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": "Novooleksandrivka",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on Novooleksandrivka in Zaporizhia district on Dec. 3 killed one man, according to acting Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T00:19:00+02:00",
+        "url": "https://t.me/zoda_gov_ua",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The official channel reported one man killed in a strike on Novooleksandrivka. The specific post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE-REV-001",
+        "recorded_at": "2026-12-03T00:19:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death to the public minimum on Dec. 3 after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a man had been killed in a Russian strike on Novooleksandrivka. No additional casualties were stated in the initial report.",
+        "source_ids": [
+          "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
   }
 ]

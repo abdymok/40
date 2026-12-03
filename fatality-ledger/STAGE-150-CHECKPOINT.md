@@ -25,13 +25,13 @@ Later DTEK Odesa Power Grids reports remain unadded as separate site groups:
 - Nov. 20: DTEK reported damage to an unnamed facility affecting the Odesa and Rozdilna districts. [DTEK post](https://t.me/dtek_ua/4867).
 - Nov. 24: Odesa Regional Military Administration reported damage to a DTEK Odesa Grids facility, with outages in parts of Odesa and Bolhrad districts. [Official post](https://t.me/odeskaODA/22861).
 
-The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously recorded southern site, but no asset identifier or precise location proves the match. The Nov. 20 and Nov. 24 district-level references do not establish distinct facilities or prove whether they repeat earlier sites. They remain pending site-level matching. No new facility group is added and the working inventory remains 146.
+The Nov. 3 and Nov. 17 reports may concern repeat attacks on a previously recorded southern site, but no asset identifier or precise location proves the match. The Nov. 20 and Nov. 24 district-level references do not establish distinct facilities or prove whether they repeat earlier sites. They remain pending site-level matching. A Dec. 2 DTEK statement, relayed in secondary reports, says energy infrastructure was damaged in the Dec. 1 attack but identifies no oblast, asset or site; the original operator post was not recovered. It does not establish another facility or resolve any Odesa overlap. No new facility group is added and the working inventory remains 146.
 
 ## Bridges and unresolved sites
 
 The Kyiv bridge tally remains at least 12 direct impacts. The Nov. 27 and Nov. 30 metro-damage reports and Dec. 2 roadway debris near the North Bridge do not establish additional direct impacts. The Cherkasy dam crossing remains separate.
 
-The children's medical facility in central Shevchenkivsky district is confirmed to have sustained window damage, based on Klitschko's 18:09 post and Ukrinform's 18:39 report on Dec. 2. The facility remains unnamed and is included within the existing Dec. 2 Kyiv multi-site group, not counted separately. Other pending site questions include the unidentified Obolon shopping-centre car-park impact on Dec. 3, broad regional reports without site-level identification, and the DTEK and high-voltage substation overlaps noted in the facility audit.
+The children's medical facility in central Shevchenkivsky district is confirmed to have sustained window damage, based on Klitschko's 18:09 post and Ukrinform's 18:39 report on Dec. 2. The facility remains unnamed and is included within the existing Dec. 2 Kyiv multi-site group, not counted separately. Other pending site questions include the unidentified Obolon shopping-centre car-park impact on Dec. 3, broad regional reports without site-level identification, the Dec. 1 energy-infrastructure damage relayed in DTEK's Dec. 2 statement without a site location, and the DTEK and high-voltage substation overlaps noted in the facility audit.
 
 ## Historical inclusion and next work
 

@@ -196,6 +196,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 26 Kryvyi Rih infrastructure disruption: no distinct facility identified.
 - Nov. 27 Dnipropetrovsk-region and Sumy-region reports: broad-area summaries without distinct site matching.
 - Nov. 27 national energy-outage report: does not identify separate facilities.
+- Dec. 2 DTEK statement, referring to damage in the Dec. 1 Russian attack: secondary reports reproduce the operator's statement that energy infrastructure was hit and outages tightened, but no oblast, asset or site is identified. The original DTEK post was not recovered. Do not infer a new facility or link it to the pending Odesa or thermal-power-plant reports. Sources: [Antikor, Dec. 2, 23:23](https://antikor.ua/en/articles/878876-iz-za_povrehdenij_energoobjektov_i_rosta_potreblenija_otkljuchenija_stali_hestche__dtek) · [WarStrikes, report 54681, Dec. 2](https://warstrikes.com/event/54681-dtek-states-that-as-a-result-of-yesterdays-russian-attack-energy-infrastructure-).
 - Nov. 29 Vinnytsia-region fatality report: residential building damage is reported, but the community and site are not identified. Do not add a second group to the identified Vinnytsia city hospital/industrial incident without evidence they are the same or separate.
 - Nov. 29 Bilozerka shelling: shell struck beside a house, but the available report does not confirm damage to the house itself.
 - Nov. 29 Stary Saltiv explosion: an unidentified explosive object detonated in a garden; not recorded as a Russian strike on a facility.
@@ -221,6 +222,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Kirovohrad region's two infrastructure locations on Nov. 27: fires were reported, but the sites were not named.
 - Vinnytsia energy and railway infrastructure on Nov. 27: no individual locations disclosed.
 - Six-region high-voltage substations reported on Nov. 30: no individual substations identified. The two Hlukhiv heat-supply facilities are separately identifiable and retained above.
+- Dec. 2 DTEK statement on the previous day's energy-infrastructure damage: nationwide wording without a location or asset identifier. Held as a broad report, not a new site group.
 - Broad Dnipropetrovsk-region reports naming businesses, warehouses, agricultural machinery and infrastructure without sufficient site detail.
 - Nov. 22 Naftogaz/Ukrnafta sites: the report named one gas-service site and two filling stations but did not disclose locations; possible overlap cannot be ruled out.
 - Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed and possible repeat.

@@ -39,7 +39,7 @@ The Dec. 2 snapshot figures were **484 in the public running minimum** and **505
 
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 
-- Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 427, a difference of 46.
+- Nov. 27 checkpoint: 473 ledger deaths and a public minimum of 435, a difference of 38. The 427 figure is the earlier Nov. 26 public checkpoint.
 - Dec. 2: 505 ledger deaths and a public minimum of 484, a difference of 21.
 - Since Nov. 27, the public minimum rose by 49. The ledger gained 32 deaths: 23 across ten incident records, eight from the final-toll revision for the Nov. 22 Sloviansk strike, and one National Opera employee fatality. The Sloviansk incident's final toll changed from two to ten.
 

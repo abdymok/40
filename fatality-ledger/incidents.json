@@ -14060,24 +14060,24 @@
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T10:14:00+02:00",
-        "url": "https://t.me/ihor_terekhov",
+        "url": "https://t.me/ihor_terekhov/5142",
         "supports": [
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Terekhov reported a strike on the bus station. The specific post URL was not recovered; the channel URL is provided without guessing a message ID."
+        "notes": "Direct mayoral post recovered. At 10:14 Kyiv time, Terekhov reported a strike on the city bus station, with casualties reported but the toll not yet specified."
       },
       {
         "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1016",
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
         "published_at": "2026-12-02T10:16:00+02:00",
-        "url": "https://t.me/ihor_terekhov",
+        "url": "https://t.me/ihor_terekhov/5143",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Interim update reporting three people killed. Superseded by the 10:17 update; not counted as a separate death batch. The specific post URL was not recovered."
+        "notes": "Direct mayoral post recovered. At 10:16 Kyiv time, Terekhov reported three people killed. This interim toll was superseded by the 10:17 update to six; it is not counted as a separate death batch."
       },
       {
         "source_id": "KHA-KHARKIV-2026-12-02-TEREKHOV-BUS-STATION-1017",

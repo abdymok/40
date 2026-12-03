@@ -13330,8 +13330,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on Zaporizhia on Dec. 2 killed five people. Zaporizhia Regional Military Administration head Mykhailo Semikin initially confirmed two deaths at 17:10 on Dec. 2 and reported on Dec. 3 that the toll had risen to five.",
-    "documented_deaths": 5,
+    "incident_description": "Russian guided-bomb attacks on Zaporizhia city on Dec. 2 killed six people. Zaporizhia Regional Military Administration head Mykhailo Semikin initially reported two deaths and raised the toll from a strike to five on Dec. 3. The National Police's 10:02 Dec. 3 roundup confirmed six people killed in the regional center, two men and four women. The police reported the Novooleksandrivka death separately.",
+    "documented_deaths": 6,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
@@ -13384,6 +13384,20 @@
           "incident_date"
         ],
         "notes": "At 08:31 on Dec. 3, Semikin reported that the death toll from the Dec. 2 Russian strike on Zaporizhia had risen to five, with 14 people injured. This revises the earlier two-death toll for the same incident. The three additional deaths, not five, are added to the public minimum. Injuries are excluded. The specific post URL was not recovered."
+      },
+      {
+        "source_id": "ZAP-POLICE-2026-12-03-1002",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T10:02:00+02:00",
+        "url": "https://t.me/UA_National_Police/83603",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "The National Police reported that Russian guided-bomb attacks on Zaporizhia city the previous day killed six people, two men and four women. The statement separately reported one man killed in Novooleksandrivka. This source revises the city toll from five to six; the Novooleksandrivka death is not included in this record."
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -13407,6 +13421,17 @@
         "reason": "On Dec. 3, Zaporizhia Regional Military Administration head Mykhailo Semikin revised the death toll from the Dec. 2 strike from two to five. This is a revision to the same incident, adding three deaths rather than five. The 14 people reported injured are excluded.",
         "source_ids": [
           "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-2026-12-03-0831"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED-REV-003",
+        "recorded_at": "2026-12-03T10:02:00+02:00",
+        "old_value": 5,
+        "new_value": 6,
+        "reason": "The National Police's 10:02 Dec. 3 statement reported six people killed in Zaporizhia city in Russian guided-bomb attacks on Dec. 2, identifying two men and four women. This raises the city toll by one from the earlier five-death report. The separate death in Novooleksandrivka is recorded independently and is not included in this city incident.",
+        "source_ids": [
+          "ZAP-POLICE-2026-12-03-1002"
         ],
         "ledger_effective_at": "2026-12-03"
       }

@@ -14,7 +14,7 @@ The Dec. 2 National Opera fatality was missing from both the public subtotal and
 
 The Dec. 2 snapshot is corrected to 202 records, 513 sources and 505 ledger deaths, against a public minimum of 484. Adding the Opera fatality raises both the public subtotal and ledger by one, leaving the 46-death net difference unchanged.
 
-Zaporizhia city deaths on Dec. 2 are described as a citywide attack cluster: four people died in the Dniprovsky district building strike, one man died in a separate Oleksandrivskyi district residential-area strike, and one additional death remains unassigned to a specific site in available reporting. The Novooleksandrivka death is separate.
+Zaporizhia city deaths on Dec. 2 are described as a citywide attack cluster: four people died in the Dniprovsky district building strike, one man died in a separate Oleksandrivsky district residential-area strike, and one additional death remains unassigned to a specific site in available reporting. The Novooleksandrivka death is separate.
 
 Kyiv's Dec. 2 citywide total was nine. Seven deaths are assigned to identified sites: three in Dniprovsky district, two in Holosiivsky district, one in Sviatoshynsky district and one at the National Opera. Two remain unassigned. On Dec. 3, the Oasis shopping-centre strike killed four; the fifth death in the citywide toll remains unassigned. The official 13-death mourning-day figure covers nine on Dec. 2 and four at Oasis on Dec. 3.
 
@@ -24,7 +24,7 @@ The prior 76-entry facilities register is a grouped working list, not a comprehe
 
 ## Source recovery
 
-Recovered and added direct source links for the Dec. 2–3 Zaporizhia and Kyiv incidents, including the four-death Dniprovsky building update, the separate Oleksandrivskyi fatality, Novooleksandrivka and the Holosiivsky and Sviatoshynsky Kyiv reports. Added independent reports for the Kharkiv bus station and the National Opera fatality. Some older channel-homepage references remain unresolved and are retained as such.
+Recovered and added direct source links for the Dec. 2–3 Zaporizhia and Kyiv incidents, including the four-death Dniprovsky building update, the separate Oleksandrivsky fatality, Novooleksandrivka and the Holosiivsky and Sviatoshynsky Kyiv reports. Added independent reports for the Kharkiv bus station and the National Opera fatality. Some older channel-homepage references remain unresolved and are retained as such.
 
 ## Still open
 

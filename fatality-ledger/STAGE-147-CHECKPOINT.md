@@ -11,7 +11,7 @@ The working list now contains **146 grouped site entries through Dec. 3**, up fr
 5. Kharkiv central bus station
 6. Building struck in Zaporizhia Dniprovsky district
 7. Private housing sector in Zaporizhia Oleksandrivsky district
-8. Multi-site damage in Kyiv Sviatoshynsky, Dniprovsky and Holosiivsky districts
+8. Multi-site damage in Kyiv Sviatoshynsky, Dniprovsky, Solomiansky, Obolon, Shevchenkivsky and Holosiivsky districts, including children's medical facility window damage
 9. National Opera and German Embassy in Kyiv
 10. Oasis shopping centre in Kyiv Obolon district
 11. Unfinished 25-storey residential building in Kyiv Shevchenkivsky district
@@ -23,7 +23,7 @@ The count remains a grouped-entry count, not a physical-building count or compre
 
 ## Held and excluded
 
-- Dec. 2 damage to windows at an unnamed children's medical facility in central Shevchenkivsky district remains pending because the exact site and relationship to the central attack are not established.
+- The children's medical facility in central Shevchenkivsky district remains unnamed. Its window damage is included in the Dec. 2 Kyiv multi-site group based on the direct Ukrinform report citing Klitschko, not counted as a separate group.
 - Dec. 3 Obolon shopping-centre car-park impact remains in the chronology but is not counted as a new group because the centre is unidentified and may overlap with the 08:55 report.
 - Heroiv Dnipra metro station closure does not establish physical damage or a cause.
 - The Dec. 1 Cherkasy dam crossing is tracked separately from the facility inventory and the Kyiv bridge tally.

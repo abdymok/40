@@ -27,7 +27,7 @@ The corrected Nov. 27 public/ledger difference is 38. The current documented com
 | Component | Ledger minus public effect |
 |---|---:|
 | Established exclusions, 25 revisions | +32 |
-| Eight unresolved non-Kramatorsk entries | +10 |
+| Eight other unresolved queue entries | +10 |
 | Kramatorsk Oct. 8 cluster, aggregate comparison | +2 |
 | Chabany deaths in public subtotal but absent from structured ledger | −3 |
 | Oct. 14 subtotal overstatement | −1 |
@@ -36,7 +36,7 @@ The corrected Nov. 27 public/ledger difference is 38. The current documented com
 | **Observed Nov. 27 gap** | **38** |
 | **Unresolved residual** | **−1** |
 
-This is not a completed reconciliation. It assumes that the 25 established exclusions are all outside the 435 public baseline, that the eight non-Kramatorsk queue entries are outside it, and that the three public-only/overstatement items were carried forward. One of the remaining unresolved one-death revisions may already be represented in the public subtotal, or another one-death historical subtotal difference may remain unidentified. No case is assigned on arithmetic alone.
+This is not a completed reconciliation. It assumes that the 25 established exclusions are all outside the 435 public baseline, that the eight other queue entries are outside it, and that the three public-only/overstatement items were carried forward. The Oct. 11 snapshot contains a one-death Kyiv citywide row. Later Kyiv Police reporting establishes that the morning death was distinct from the three Solomiansky shop deaths: police reported three killed at the shop and four across the day's attack. This makes the morning death a plausible candidate for the one-death residual if the citywide row was included in the ≈80 subtotal. However, the Oct. 11 method says broader citywide aggregates are not added separately where they may overlap, and the published subtotal is approximate. The visible rows sum to 82 without the citywide line and 83 with it. The surviving snapshot does not disclose which calculation was used. Keep the revision unresolved; do not assign inclusion on this arithmetic alone. The official police update is https://kyiv.npu.gov.ua/news/troie-liudei-zahynuly-unaslidok-rosiiskoho-udaru-po-budivli-mahazynu-u-solomianskomu-raioni.
 
 The initial Oct. 11 dashboard baseline is itself displayed as approximately 80, not as an exact integer. The death-bearing incident rows used for the selected subtotal sum to 82: one in Dnipropetrovsk region, 20 in Zaporizhia, 33 in the Kramatorsk bus strike, two in the Solomiansky shop strike, two in the Desniansky residential strike, two in the Oct. 7 Darnytsky attacks and 22 in Pryluky. The separate one-death Kyiv citywide aggregate is not added under the stated methodology because it may overlap with incident-level rows. This rounded starting point limits the precision of any reconstruction of the original 38-death difference. The one-death residual cannot be assigned to a particular queue entry from the approximate baseline alone.
 

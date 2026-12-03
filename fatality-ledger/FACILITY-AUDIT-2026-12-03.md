@@ -214,7 +214,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 ## Held or not added as new site groups
 
 - DTEK's four Dnipropetrovsk-region facilities reported on Nov. 23: locations were not disclosed and most were described as previously hit.
-- DTEK Odesa facility damage reported on Nov. 24: possible overlap with previously recorded Odesa energy sites.
+- DTEK Odesa Power Grids reports dated Nov. 3, Nov. 17, Nov. 20 and Nov. 24: possible repeat strikes on facilities already represented in the Oct. 20 Odesa energy-site group; the reports do not provide asset identifiers or enough location detail to establish distinct additional sites.
 - DTEK thermal plant reported hit on Nov. 25: location withheld and possible repeat.
 - Bila Tserkva district warehouse fire on Nov. 26: possible overlap with the Nov. 25 Epicentr/Nova Poshta commercial premises.
 - Horodnia sawmill on Nov. 26: possible overlap with the Nov. 24 woodworking enterprise.
@@ -231,6 +231,16 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Dec. 3 Chabany photograph circulated by a Telegram channel: location and cause could not be independently verified. The image has been removed from the chronology and the claim is not counted.
 - Dec. 3 Obolon shopping-centre car-park impact: Klitschko reported damage to a car park, cars, a fence and a loading ramp, but the shopping centre was not identified and possible overlap with the earlier 08:55 report remains unresolved. Retain the chronology entry, but do not add a new facility group.
 - Vehicle-only damage, transport restrictions, air alerts without consequences and reports of possible targets are not separate facility entries.
+
+## DTEK Odesa Power Grids — overlap review
+
+The October 20 operator tally is five DTEK energy facilities damaged in Odesa region during that day. DTEK's account identifies three facilities hit overnight and further damage in the evening; Odesa Online's contemporaneous report calls the evening site the fifth facility hit that day. The methodology's earlier wording of three facilities understated the operator's day total. The grouped entry remains one editorial group because the operator did not identify the individual sites. Sources: [DTEK, Oct. 20](https://dtek.com/en/media-center/news/five-dtek-facilities-hit-in-one-day-as-russian-attacks-target-power-distribution-in-southern-ukraine/) · [Odesa Online, Oct. 20](https://odessa.online/vorog-poshkodiv-energetichnij-ob-yekt-dtek-na-odeshhini-znestrumleni-15-tisyach-abonentiv/).
+
+The Nov. 3 DTEK statement concerns a facility in southern Odesa region struck shortly before midnight on Nov. 2. DTEK said the facility had come under fire repeatedly over the preceding two months. The Nov. 17 Odesa Regional Military Administration report also places a DTEK Odesa Power Grids facility in southern Odesa region. These reports are consistent with repeated damage to a previously recorded southern site, but neither provides an asset name or precise location that would establish a match to one of the Oct. 20 facilities. Sources: [DTEK, Nov. 3](https://dtek.com/en/media-center/news/russian-attack-damages-dtek-power-grid-in-odesa-region/) · [Odesa Regional Military Administration, Nov. 17](https://t.me/odeskaODA/22735).
+
+The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The Nov. 24 Odesa Regional Military Administration report identifies damage to a DTEK Odesa Grids facility and outages in parts of the Odesa and Bolhrad districts. These district-level descriptions do not establish whether either site is the same as the southern facility or one of the Oct. 20 sites. Sources: [DTEK, Nov. 20](https://t.me/dtek_ua/4867) · [Odesa Regional Military Administration, Nov. 24](https://t.me/odeskaODA/22861).
+
+Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. The working inventory remains 146 grouped entries. No facility is inferred from outage districts alone.
 
 ## Bridges and crossings
 

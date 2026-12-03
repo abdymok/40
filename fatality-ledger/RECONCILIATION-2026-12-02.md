@@ -13,22 +13,22 @@
 
 The 21-death difference is not a reconciled list of 21 incidents. It is only the difference between two aggregate figures.
 
-At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum was 427, a difference of 46. Since then:
+At the Nov. 27 checkpoint, the ledger contained 473 final documented deaths and the public minimum had already reached 435, a difference of 38. The 427 figure was the earlier Nov. 26 baseline, before the later Nov. 26–27 public updates. From 435 to the Dec. 2 snapshot:
 
-- The public minimum increased by 56, from 427 to 483.
+- The public minimum increased by 48, from 435 to 483.
 - The ledger increased by 31, from 473 to 504: 23 deaths across ten new incident records and an eight-death final-toll revision for the Nov. 22 Sloviansk strike.
-- One existing incident's final `documented_deaths` value changed: Sloviansk, Nov. 22, from two to ten.
-- The net difference therefore narrowed by 25, from 46 to 21.
+- The Sloviansk record changed from two to ten. Three of those additional deaths were already in the Nov. 27 public minimum of 435, but the Nov. 27 ledger snapshot still recorded only two; the remaining five entered the public count after Nov. 27.
+- The net difference narrowed by 17, from 38 to 21.
 
 The arithmetic is exact:
 
-`(473 - 427) + 31 - 56 = 21`
+`(473 - 435) + 31 - 48 = 21`
 
-A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the current ledger. Some could be embedded in broader ledger records, which must be checked before creating new entries. At that Dec. 2 snapshot, the net difference of 21 masked possible differences in both directions.
+A source-to-record comparison found 25 deaths in the public additions from 427 to 483 for which no distinct incident-level match was located in the Nov. 27 ledger snapshot. Five of these (Odesa region, Horodnia, Kramatorsk off-duty rescuer, Izium and Kryvyi Rih) were already included in the public minimum of 435 by the Nov. 27 checkpoint. The remaining 20 were added to the public count after that checkpoint. The 31 matched deaths in the same 427→483 bridge also include the first three additional deaths in the Nov. 22 Sloviansk strike, which were already in 435 but not yet in the 473-death ledger snapshot. Thus, of the 56 deaths in the 427→483 bridge, eight were already reflected in the Nov. 27 public baseline but not in the Nov. 27 ledger: five missing incident records and three Sloviansk deaths. At the Dec. 2 snapshot, the remaining 21-death difference still masked possible differences in both directions.
 
 ## Public additions without a distinct ledger match in the Dec. 2 snapshot
 
-The method page records the following additions after the 427 baseline. These sum to 25 deaths. The Dec. 2 snapshot had no distinct incident-level records for them. The Dec. 3 audit added 16 records covering all 25 deaths, as described above.
+The method page records the following 25 deaths in the 427→483 bridge. The Dec. 2 snapshot had no distinct incident-level records for them. Five were already included by the 435 Nov. 27 public checkpoint, and 20 entered the public count after that checkpoint. The Dec. 3 audit added 16 records covering all 25 deaths, as described above.
 
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|
@@ -53,7 +53,7 @@ The incident details and source links for these public additions are in the [pub
 
 ## Public additions matched to new ledger records
 
-The 31 matched deaths in the 427→483 public increase correspond to ten records added to the ledger after the Nov. 27 snapshot (23 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths):
+The 31 matched deaths in the 427→483 public increase correspond to ten incident records added to the ledger after the Nov. 27 snapshot (23 deaths) and the final-toll revision to the existing Sloviansk record (eight deaths). Three of the eight Sloviansk deaths were already in the 435 public baseline but absent from the 473-death ledger snapshot; the other five were added to both totals after Nov. 27:
 
 | Incident | Deaths |
 |---|---:|

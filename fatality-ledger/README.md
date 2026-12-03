@@ -5,12 +5,12 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **203 incident records**, **516 source records**, **513 final documented deaths** and **269 revision entries**.
-- Of the revision entries, **222 have a confirmed `ledger_effective_at` date** and **47 remain null**.
+- Current inventory: **219 incident records**, **550 source records**, **538 final documented deaths** and **285 revision entries**.
+- Of the revision entries, **238 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **492 through Dec. 3, 2026**.
-- The raw incident-ledger sum is **513**, exceeding the public subtotal by **21**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 21 identifiable cases, and it must not be used to adjust either figure. The public minimum includes some deaths not yet represented by distinct ledger records; the ledger includes cases whose historical inclusion is unresolved or explicitly excluded. The public method page carries the corresponding warning. Do not present the 513 ledger sum as the 492 public running minimum.
+- The raw incident-ledger sum is **538**, exceeding the public subtotal by **46**. This is a net difference between two datasets with different, not-yet-reconciled membership. It is not a set of 21 identifiable cases, and it must not be used to adjust either figure. The Dec. 3 audit added 16 distinct records for 25 deaths already included in the public minimum but previously missing from the incident ledger. The remaining 46-death net difference reflects the ledger's historical-membership questions and established exclusions. The public method page carries the corresponding warning. Do not present the 513 ledger sum as the 492 public running minimum.
 
-The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. Conversely, some deaths added to the public running minimum do not yet have a distinct incident-level record. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
+The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. The known public-to-ledger matching gap for those 25 deaths is now closed at incident level. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 
 ### Historical reconciliation status
 

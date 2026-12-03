@@ -51,7 +51,7 @@ The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md]
 
 ## Current public-to-ledger cross-check — Dec. 3, 2026
 
-The current public running minimum is **494**, while the 221-record incident ledger contains **540 final documented deaths**, a net difference of **46**. These are separate measures, not interchangeable totals.
+The current public running minimum is **494**, while the 223-record incident ledger contains **540 final documented deaths**, a net difference of **46**. These are separate measures, not interchangeable totals.
 
 The earlier **492/513** comparison is superseded. The 513 figure was the ledger sum before the Dec. 3 source-to-record backfill. That audit added 16 incident records representing 25 deaths already present in the public minimum but not previously represented by distinct incident-level records. It raised the ledger from 513 to 538 without changing the public minimum of 492. Two subsequent, separately supported deaths — the Dec. 2 National Opera employee and one additional Holosiivsky district death — raised both totals by one each, to 494 and 540. The Holosiivsky residual is recorded at district level because the exact site is unknown. Eight of Klitschko's nine Dec. 2 deaths are assigned to identified incidents or this residual; one remains unassigned. The Ministry of Internal Affairs' separate tenth death remains excluded pending incident attribution and civilian status.
 

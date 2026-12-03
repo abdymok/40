@@ -92,14 +92,14 @@ The Nizhyn group includes an enterprise and an additional infrastructure site re
 |---|---|---|
 | Nov. 29 | 24-storey residential building on Polia Avenue in Dnipro | [Dnipropetrovsk Regional Police](https://npu.gov.ua/news/voroh-atakuvav-zhytlovu-bahatopoverkhivku-politseiski-dnipra-pratsiuiut-na-mistsi-udaru), [Dnipropetrovsk Regional Administration](https://t.me/dnipropetrovskaODA/33677) |
 | Nov. 29 | Hospital, industrial facility and nearby residential buildings in Vinnytsia | [Vinnytsia Regional Administration and mayor, via Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/29/8065250/) |
-| Nov. 29 | Retail and gas facilities in Zhytomyr district and student dormitory in Korosten district | [Zhytomyr Regional Administration, via Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/29/8065216/index.amp) |
-| Nov. 29 | Postal terminal in Kharkiv Nemyshliansky district | [Kharkiv Regional Prosecutor's Office, via Gwara Media](https://gwaramedia.com/en/ssian-missile-strike-injures-11-people-including-2-children-in-kharkiv-photos/) |
+| Nov. 29 | Retail and gas facilities in Zhytomyr district and student dormitory in Korosten district | [Suspilne Zhytomyr, quoting the regional administration](https://t.me/suspilnezhytomyr/42846) |
+| Nov. 29 | Postal terminal in Kharkiv Nemyshliansky district | [Kharkiv Regional Prosecutor's Office](https://t.me/prokuratura_kharkiv/31527) |
 | Nov. 29 | Shop and residential buildings in Kramatorsk | [Donetsk Regional Police](https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii) |
 | Nov. 29 | Residential and non-residential buildings in Zaporizhia | [Zaporizhia Regional Military Administration](https://t.me/zoda_gov_ua/69403), [Ivan Fedorov](https://t.me/ivan_fedorov_zp/49302) |
 | Nov. 29 | Multi-storey residential building in Odesa | [Odesa City Military Administration](https://t.me/odesaMVA/3799), [Serhiy Lysak](https://t.me/odesaMVA/3801) |
 | Nov. 29 | Medical and educational facilities in Kherson | [Kherson Regional Military Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189954-kherson-governor-shows-aftermath-of-russian-strike-involving-seven-guided-aerial-bombs.html) |
-| Nov. 29 | Four houses in Zbyranka, Lviv community | [Lviv Mayor, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189869-russian-attack-injures-child-damages-homes-in-lviv-community.html) |
-| Nov. 30 | Apartment building in Kamianske | [Dnipropetrovsk Regional Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4190046-russian-strike-on-kamianske-injures-three-in-dnipropetrovsk-region.html) |
+| Nov. 29 | Four houses in Zbyranka, Lviv community | [Lviv Mayor Andriy Sadovyi](https://t.me/andriysadovyi/3972) |
+| Nov. 30 | Apartment building in Kamianske | [Dnipropetrovsk Regional Military Administration](https://t.me/dnipropetrovskaODA/33687) |
 | Nov. 30 | Four private houses in Bila Tserkva district | [Kyiv Regional Military Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4190005-russian-attack-damages-four-houses-in-bila-tserkva-district-of-kyiv-region.html) |
 | Nov. 30 | Enterprise grounds and administrative building in Chuhuiv | [Kharkiv Regional Administration head](https://t.me/synegubov/28201), [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1244375-amp.html) |
 | Nov. 30 | Two heat-supply facilities in Hlukhiv | [Prime Minister, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189984-russian-forces-attack-highvoltage-substations-in-six-regions-koretskyi.html) |

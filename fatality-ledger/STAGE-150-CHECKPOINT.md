@@ -5,14 +5,14 @@
 - Public documented minimum: 495 civilian fatalities through Dec. 3.
 - Incident ledger: 225 records, 571 source records and 542 final documented deaths.
 - Net arithmetic difference: 47. This is a difference between datasets with different membership, not a list of 47 identifiable cases.
-- Facility working inventory: 149 grouped entries through Dec. 3.
+- Facility working inventory: 151 grouped entries through Dec. 3.
 - Kyiv direct bridge-impact tally: at least 12 confirmed impacts.
 
 The earlier 492/513 comparison is superseded. The 513 ledger sum was an intermediate snapshot before the Dec. 3 backfill of 16 incident records representing 25 deaths already present in the public minimum. The current comparison is 495/542. The corrected Nov. 27 comparison is 435 public and 473 ledger deaths, a gap of 38, not 46.
 
 ## Facility-register correction
 
-The chronology's working-count note had been corrected to 146 grouped entries through Dec. 3. The Dec. 3 Shevchenkivsky infrastructure strike added one separately reported site group. Two further Dec. 2 groups are now documented: an energy facility in Nizhyn district, Chernihiv region, and a transport enterprise plus a Nova Poshta branch in Zhytomyr community. The current inventory is 149 grouped entries.
+The chronology's working-count note had been corrected to 146 grouped entries through Dec. 3. The Dec. 3 Shevchenkivsky infrastructure strike added one separately reported site group. Two further Dec. 2 groups are now documented: an energy facility in Nizhyn district, Chernihiv region, and a transport enterprise plus a Nova Poshta branch in Zhytomyr community. The current inventory is 151 grouped entries.
 
 ## DTEK Odesa facility review
 
@@ -36,6 +36,12 @@ Klitschko reported a hit on an infrastructure facility in Shevchenkivsky distric
 The Dec. 3 update by Chernihiv Regional Military Administration head Viacheslav Chaus covers Dec. 2 attacks across the region: damage to an apartment building, shops, private homes and vehicles in Chernihiv; a house in Nizhyn; a home and outbuilding in Novhorod-Siversky community; and at least six homes in Kozelets. Three men were injured in Chernihiv. FPV drones again attacked the Semenivka hospital, already recorded in the Nov. 26 Chernihiv-region group, so it is not counted as a new site. Chaus also reported a strike on an energy facility. Chernihivoblenergo's official channel identifies it as an important energy object in Nizhyn district and reports more than 5,000 subscribers without power. The asset itself is not named. Sources: [Chaus, official Facebook, reported by Ukrinform, Dec. 3](https://www.facebook.com/Chaus.Viacheslav/posts/pfbid0vognCnfRDu5NdNh2T9K2hV6nzsnDnPQMvDVhJDwWKEpkcn6jzU9GFCmupfJyizUGl); [Chernihivoblenergo, official Telegram, post 5049](https://t.me/chernigivoblenergo/5049); [Ukrinform, Dec. 3, 10:19](https://www.ukrinform.ua/rubric-regions/4191206-na-cernigivsini-za-dobu-cerez-ataki-rf-postrazdali-troe-ludej-poskodzeni-likarna-ta-energoobekt.html).
 
 Zhytomyr Regional Military Administration head Vitalii Bunechko reported that the evening Dec. 2 attack damaged a transport enterprise and a Nova Poshta branch in Zhytomyr community. Two trucks were damaged and a fire was extinguished. No casualties were reported. The two premises are retained as one grouped entry. Sources: [Zhytomyr Regional Military Administration, Dec. 3, 08:24](https://t.me/zhytomyrskaODA/19204); [Interfax-Ukraine, Dec. 3, 08:27](https://en.interfax.com.ua/news/general/1246351.html).
+
+## Nov. 25–26 Dnipropetrovsk groups
+
+The audit now counts two separate Dnipropetrovsk regional groups. The overnight report covers nearly 20 drone attacks on four districts from the evening of Nov. 25, damaging a petrol station and shopping centre in Pavlohrad, a warehouse and shop in Kryvyi Rih, infrastructure in Novopil community and an agricultural enterprise in Mykolaivka community. [Hanzha, official Telegram, Nov. 26, 07:30](https://t.me/dnipropetrovskaODA/33611); [Ukrainska Pravda, Nov. 26, 07:46](https://www.pravda.com.ua/eng/news/2026/11/26/8064722/).
+
+The separate daytime report covers more than 50 attacks on Kryvyi Rih and Nikopol districts, damaging businesses, warehouses, infrastructure, agricultural machinery, an outbuilding, a kindergarten and a private house. [Hanzha, official Telegram, Nov. 26, 18:30](https://t.me/dnipropetrovskaODA/33625); [Ukrainska Pravda, Nov. 26, 19:06](https://www.pravda.com.ua/eng/news/2026/11/26/8064855/).
 
 ## Bridges and unresolved sites
 

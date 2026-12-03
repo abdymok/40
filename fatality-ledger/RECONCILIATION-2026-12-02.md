@@ -33,20 +33,20 @@ The method page records the following additions after the 427 baseline. These su
 | Date / incident | Public addition | Ledger comparison |
 |---|---:|---|
 | Nov. 26, Odesa region: 70-year-old man killed in an attack | 1 | Added in the Dec. 3 audit |
-| Nov. 24, Horodnia: man killed at a woodworking enterprise | 1 | No distinct matching record found |
-| Nov. 24, Kramatorsk: off-duty rescuer killed | 1 | No distinct matching record found |
-| Nov. 27, Izium: woman killed in overnight attack | 1 | No distinct matching record found |
+| Nov. 24, Horodnia: man killed at a woodworking enterprise | 1 | Added in the Dec. 3 audit |
+| Nov. 24, Kramatorsk: off-duty rescuer killed | 1 | Added in the Dec. 3 audit |
+| Nov. 27, Izium: woman killed in overnight attack | 1 | Added in the Dec. 3 audit |
 | Nov. 26–27, Kryvyi Rih: one person killed in drone attacks | 1 | Added in the Dec. 3 audit; separate from the Nov. 20 strike |
-| Nov. 27, Nizhyn enterprise strike | 7 | No distinct matching record found |
-| Nov. 27, Chernihiv: man who later died in hospital | 1 | No distinct matching record found |
+| Nov. 27, Nizhyn enterprise strike | 7 | Added in the Dec. 3 audit |
+| Nov. 27, Chernihiv: man who later died in hospital | 1 | Added in the Dec. 3 audit |
 | Nov. 28, Kyiv: separate deaths in Solomiansky and Sviatoshynsky districts | 2 | Added in the Dec. 3 audit |
-| Nov. 27, Krasnopillia community, Sumy region | 1 | No distinct matching record found |
-| Nov. 29, Zaporizhia: overnight residential strike | 1 | No distinct matching record found |
-| Nov. 29, Odesa: overnight residential strike | 1 | No distinct matching record found |
+| Nov. 27, Krasnopillia community, Sumy region | 1 | Added in the Dec. 3 audit |
+| Nov. 29, Zaporizhia: overnight residential strike | 1 | Added in the Dec. 3 audit |
+| Nov. 29, Odesa: overnight residential strike | 1 | Added in the Dec. 3 audit |
 | Nov. 29, Vinnytsia region: two people killed | 2 | Added in the Dec. 3 audit |
-| Nov. 29, Kramatorsk: woman killed in shop strike | 1 | No distinct matching record found |
-| Nov. 30, Chuhuiv: enterprise strike | 1 | No distinct matching record found |
-| Nov. 30, Krasnotorka: three civilians killed in a car | 3 | No distinct matching record found |
+| Nov. 29, Kramatorsk: woman killed in shop strike | 1 | Added in the Dec. 3 audit |
+| Nov. 30, Chuhuiv: enterprise strike | 1 | Added in the Dec. 3 audit |
+| Nov. 30, Krasnotorka: three civilians killed in a car | 3 | Added in the Dec. 3 audit |
 | **Total added as distinct ledger records** | **25** | **16 incident records** |
 
 The incident details and source links for these public additions are in the [published method page's running fatality reconciliation](https://abdymok.github.io/40/method/#fatality-reconciliation). The Dec. 3 audit compared the date, place and incident descriptions against all 203 pre-audit records and found no distinct matching record. The 16 new records preserve the source trail and do not add deaths to the public subtotal a second time.
@@ -87,10 +87,10 @@ The published method page now distinguishes the 492 public minimum from the 538 
 
 ## Next audit steps
 
-1. For each of the 25 rows above, inspect all candidate ledger records and their source notes for possible aggregate coverage or duplicate representation.
-2. Add a separate incident record or count revision only where the existing ledger does not already represent the death and the source trail supports the incident identity, date, place and final toll.
-3. Reconcile the ledger-only records against the dated public method history, retaining unresolved and established-exclusion classifications.
-4. Recalculate the difference only after those two directions have been checked independently.
+1. The 25 previously unmatched public deaths now have distinct incident records. Recheck any newly recovered source material for corrections or duplicate identities.
+2. Reconcile ledger-only records against the dated public method history, retaining unresolved and established-exclusion classifications.
+3. Audit the 17 historical-inclusion questions in `HISTORICAL-INCLUSION-QUEUE.md` against the surviving snapshots and source-specific subtotal changes.
+4. Reconstruct the Nov. 27 baseline gap of 46 and test whether the unresolved revisions and known historical subtotal overstatements account for it.
 5. Keep the incident-level CSV as a deterministic export of the ledger, with the README and method page clearly distinguishing its total from the public running minimum.
 
 **The incident-level CSV has been regenerated from `incidents.json`: 219 records and 538 final documented deaths. The public subtotal remains 492 through Dec. 3.**

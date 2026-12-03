@@ -34,4 +34,4 @@ Other null effective dates in the incident ledger are already classified as inte
 
 Do not add a death to the public subtotal merely because it is absent from a named increment. Resolve membership only with a dated snapshot, a source-specific subtotal update, or another direct record of inclusion. Keep incident-level facts separate from historical-subtotal membership.
 
-Related records: [incident ledger](incidents.json), [method-to-ledger reconciliation](METHOD-TO-LEDGER-RECONCILIATION.md), [latest checkpoints, Stages 127–134](STAGE-134-CHECKPOINT.md), [README](README.md), and [October OHCHR cross-check](OCTOBER-OHCHR-CROSSCHECK.md).
+Related records: [incident ledger](incidents.json), [method-to-ledger reconciliation](METHOD-TO-LEDGER-RECONCILIATION.md), [latest checkpoints, Stages 127–136](STAGE-136-CHECKPOINT.md), [README](README.md), and [October OHCHR cross-check](OCTOBER-OHCHR-CROSSCHECK.md).

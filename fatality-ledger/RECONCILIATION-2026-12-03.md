@@ -1,10 +1,10 @@
 # Public-to-ledger reconciliation — Dec. 3, 2026
 
-**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation.
+**Status:** Reconciled the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation. The separate Dec. 3 ledger audit added 16 incident records for 25 deaths that were already included in the public minimum but had not previously been represented as distinct incident records. The Dec. 3 reconciliation now reflects that completed data update.
 
 **Public method-page minimum:** 492 through Dec. 3, 2026.  
-**Current incident ledger:** 203 records, 516 source records, 513 final documented deaths.  
-**Net arithmetic difference:** 21.
+**Current incident ledger:** 219 records, 550 source records, 538 final documented deaths.  
+**Net arithmetic difference:** 46.
 
 ## Dec. 3 additions and revision
 
@@ -34,17 +34,17 @@ At 12:29 on Dec. 3, the Kyiv City Military Administration reported that five peo
 
 ## Updated arithmetic
 
-The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 additions and revisions raise both measures by nine:
+The Dec. 2 snapshot recorded a public minimum of 483 and 201 incident-ledger records containing 504 final documented deaths. The Dec. 3 public additions and revisions raised the public minimum by nine, to 492. Separately, the Dec. 3 ledger audit added 16 incident records representing 25 deaths already present in the public subtotal. Those two operations explain the larger ledger movement:
 
-- Public minimum: 483 → 492.
-- Incident ledger: 201 → 203 records.
-- Ledger source records: 516 in the current ledger.
-- Ledger final documented deaths: 504 → 513.
-- Revision entries: 269 in the current ledger.
-- Confirmed revision effective dates: 222 in the current ledger.
-- Null effective dates: remain 47.
-- Net difference: 513 − 492 = 21.
+- Public minimum: 483 → 492 (+9).
+- Incident ledger: 201 → 219 records (+18).
+- Ledger source records: 510 → 550 (+40).
+- Ledger final documented deaths: 504 → 538 (+34).
+- Revision entries: 285 in the current ledger.
+- Confirmed revision effective dates: 238 in the current ledger.
+- Null effective dates: 47.
+- Net difference: 538 − 492 = 46.
 
-The 21 remains an aggregate difference, not a reconciled list of cases. No adjustment has been made to force the two totals to agree.
+The 34-death ledger increase comprises the nine deaths added to the public minimum on Dec. 3 and 25 deaths that were already in the public subtotal but had not previously been represented by distinct incident records. Adding those 16 records does not increase the public minimum a second time. The remaining 46 is an aggregate difference between the final incident-ledger sum and the public running minimum, not a reconciled list of 46 cases. No adjustment has been made to force the two totals to agree.
 
-The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 203 records and sums to 513 final documented deaths. It is not the public running minimum.
+The updated [incident-level CSV](https://abdymok.github.io/40/fatality-ledger/incident-ledger.csv) contains 219 records and sums to 538 final documented deaths. It is not the public running minimum.

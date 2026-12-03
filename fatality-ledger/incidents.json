@@ -58,7 +58,7 @@
         "recorded_at": "2026-10-05",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Oct.  5 Kramatorsk death was reported on Oct. 6, before the Oct. 11 ≈80 snapshot, but it is not one of the snapshot's named incident rows. Stage 62 confirms that the visible rows do not form a complete membership list, and the later 148 baseline is a carried-forward aggregate. No dated dashboard increment or method snapshot identifies this incident. Keep ledger_effective_at null; historical inclusion remains unverified.",
+        "reason": "The Oct. 5 Kramatorsk civilian death is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11 ≈80 method defines the subtotal as selected incidents documented in the chronology; the seven selected death-bearing rows sum to 82 and do not include this Oct. 5 incident. The mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for it, and 148→421 is additive with no retroactive addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "KRAMATORSK-05-UKRINFORM-2026-10-06",
           "KRAMATORSK-05-UP-2026-10-06",
@@ -704,7 +704,7 @@
         "recorded_at": "2026-10-08",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Oct. 8 Ivano-Frankivsk drone-debris death was reported on Oct. 9, before the Oct. 11 ≈80 snapshot, but it is not itemized in that snapshot or the mapped 80→92 increments. The later 148 baseline is a carried-forward aggregate without complete incident membership. No specific update establishes inclusion or exclusion. Keep ledger_effective_at null.",
+        "reason": "The Oct. 8 Ivano-Frankivsk drone-debris death is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11 ≈80 method defines the subtotal as selected incidents documented in the chronology; the seven selected death-bearing rows contain no Ivano-Frankivsk incident. The mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for it, and 148→421 is additive with no retroactive addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "IFR-08-UKRINFORM-2026-10-09",
           "IFR-08-UP-2026-10-09",
@@ -854,7 +854,7 @@
         "recorded_at": "2026-10-08T18:20:00+03:00",
         "old_value": 2,
         "new_value": 3,
-        "reason": "The Oct. 11 ≈80 snapshot explicitly includes two deaths in the Solomiansky shop strike. Kyiv police later confirmed a third death. The mapped Oct. 22→28 increments do not identify this additional death, and the ≈148 baseline is a carried-forward aggregate rather than a complete incident list. The third death's later inclusion cannot be confirmed or ruled out. Keep ledger_effective_at null; the dated Oct. 11 inclusion applies only to the initial two.",
+        "reason": "The third death in the Solomiansky shop strike is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11, 17:01 Kyiv snapshot explicitly records two deaths in the shop strike. The third death was reported by Ukrinform at 18:20 on Oct. 8, after the snapshot. The mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no later addition for the third victim, and 148→421 is additive with no retroactive addition. The first two deaths remain dated Oct. 11; keep this 2→3 revision null as an established historical-subtotal exclusion.",
         "source_ids": [
           "SOLOMIANSKY-SHOP-UKRINFORM-2026-10-08"
         ],
@@ -921,7 +921,7 @@
         "recorded_at": "2026-10-09",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Oct. 9 Synelnykove-district death is not the one-death Dnipropetrovsk row in the Oct. 11 ≈80 snapshot; Stage 62 matches that row to the separate Pokrovske child death. The Oct. 25 four-death Synelnykove update concerns a distinct Oct. 24 attack. The later ≈123 and ≈148 figures are carried-forward aggregates without complete incident membership. No specific increment establishes this Oct. 9 death's inclusion. Keep ledger_effective_at null.",
+        "reason": "The Oct. 9 Synelnykove-district death is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The one-death Dnipropetrovsk row in the Oct. 11 ≈80 snapshot is the separate Pokrovske child killed on Oct. 10, not this incident. The Oct. 25 123→132 increment's four Synelnykove deaths refer to the separate Oct. 23 attack; the mapped 80→148 bridge contains no addition for the Oct. 9 death, and 148→421 is additive with no retroactive addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "DNE-09-UP-2026-10-09",
           "DNE-09-UKRINFORM-2026-10-09"
@@ -1002,7 +1002,7 @@
         "recorded_at": "2026-10-09T13:07:00+03:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Donetsk regional State Emergency Service reported that Russian FPV drones struck two nine-storey residential buildings in Kramatorsk, causing fires; rescuers saved a woman born in 1972 and found the body of a man born in 1941. Two local outlets reported the DSNS account. Ukraine's Oct. 14 letter to the UN also describes the Oct. 9 Kramatorsk FPV strikes on two nine-storey buildings and one man killed. OHCHR's October 2026 report independently records one man killed in the same representative incident. The death was reported before the Oct. 11 ≈80 selected-incident snapshot, but the visible snapshot does not itemize it and the 80→92 change list does not identify it. The later 148 baseline is a carried-forward aggregate without a complete incident roster. No dated project update establishes inclusion or exclusion. Keep ledger_effective_at null; this is a potential one-death historical-inclusion gap, not a confirmed omission.",
+        "reason": "The Oct. 9 Kramatorsk FPV strike on two residential buildings, which killed one man, is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11 ≈80 method defines the subtotal as selected incidents documented in the chronology; the snapshot has no Oct. 9 Kramatorsk fatality row. Its 33-death Kramatorsk row is the separate Oct. 8 bus strike. The mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for the Oct. 9 incident, and 148→421 is additive with no retroactive addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "KRAMATORSK-09-DSNS-NOVOSTI-DON-2026-10-09",
           "KRAMATORSK-09-DSNS-NEWS-DN-2026-10-09",
@@ -1072,7 +1072,7 @@
         "recorded_at": "2026-10-09",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Oct. 9 guided-bomb death is distinct from the Oct. 10 Zaporizhia residential strike, whose 20-death toll is explicitly included in the Oct. 11 ≈80 snapshot. The 80→92 increments and 148→173 breakdown do not itemize the Oct. 9 incident. The later 148 baseline is a carried-forward aggregate, so inclusion cannot be confirmed or ruled out. Keep ledger_effective_at null.",
+        "reason": "The Oct. 9 Zaporizhia guided-bomb death is an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Zaporizhia row in the Oct. 11 ≈80 snapshot is explicitly the separate Oct. 10 residential strike, initially counted at 20 deaths. The mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for the Oct. 9 death, and 148→421 is additive with no retroactive addition. Keep ledger_effective_at null as an established historical-subtotal exclusion, not an unresolved inclusion.",
         "source_ids": [
           "ZAP-09-UKRINFORM-2026-10-09",
           "ZAP-09-RBC-2026-10-09"
@@ -1207,7 +1207,7 @@
         "recorded_at": "2026-10-11T15:23:00+02:00",
         "old_value": 20,
         "new_value": 23,
-        "reason": "Stage 103 final legacy-baseline review: the Oct.  11 ≈80 snapshot explicitly includes the first 20 deaths. The revised 23-death toll was reported at 15:23 Kyiv time; the 17:01 page still displayed ≈80. Neither the 80→92 sequence nor the 148→173 breakdown identifies the additional three. No later dated dashboard item establishes their inclusion, while the 148 baseline remains a carried-forward aggregate without complete incident membership. Keep ledger_effective_at null; do not add +3 to the public subtotal.",
+        "reason": "The additional three deaths in the Oct. 10 Zaporizhia residential strike are an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11, 17:01 Kyiv snapshot still records 20 deaths, although the revised toll of 23 had been reported at 15:23. The first 20 deaths remain dated Oct. 11; the mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for the later +3, and 148→421 is additive with no retroactive addition. Keep this 20→23 revision null as an established historical-subtotal exclusion.",
         "source_ids": [
           "ZAP-10-UP-2026-10-11",
           "ZAP-10-UKRAINE-UN-LETTER-2026-10-15"

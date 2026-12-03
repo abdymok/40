@@ -13330,8 +13330,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on Zaporizhia on Dec. 2 killed two people. Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed the deaths at 17:10, while search-and-rescue operations were continuing.",
-    "documented_deaths": 2,
+    "incident_description": "A Russian attack on Zaporizhia on Dec. 2 killed five people. Zaporizhia Regional Military Administration head Mykhailo Semikin initially confirmed two deaths at 17:10 on Dec. 2 and reported on Dec. 3 that the toll had risen to five.",
+    "documented_deaths": 5,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
@@ -13370,9 +13370,23 @@
           "incident_date"
         ],
         "notes": "Semikin confirmed that two people had been killed. Search-and-rescue operations were continuing. The specific post URL was not recovered."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-2026-12-03-0831",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T08:31:00+02:00",
+        "url": "https://t.me/zoda_gov_ua",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "At 08:31 on Dec. 3, Semikin reported that the death toll from the Dec. 2 Russian strike on Zaporizhia had risen to five, with 14 people injured. This revises the earlier two-death toll for the same incident. The three additional deaths, not five, are added to the public minimum. Injuries are excluded. The specific post URL was not recovered."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED-REV-001",
@@ -13384,6 +13398,17 @@
           "ZAP-ZAPORIZHIA-2026-12-02-SEMikin-1710"
         ],
         "ledger_effective_at": "2026-12-02"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED-REV-002",
+        "recorded_at": "2026-12-03T08:31:00+02:00",
+        "old_value": 2,
+        "new_value": 5,
+        "reason": "On Dec. 3, Zaporizhia Regional Military Administration head Mykhailo Semikin revised the death toll from the Dec. 2 strike from two to five. This is a revision to the same incident, adding three deaths rather than five. The 14 people reported injured are excluded.",
+        "source_ids": [
+          "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-2026-12-03-0831"
+        ],
+        "ledger_effective_at": "2026-12-03"
       }
     ]
   },
@@ -13425,6 +13450,62 @@
         "reason": "Added one death to the public minimum on Dec. 3 after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a man had been killed in a Russian strike on Novooleksandrivka. No additional casualties were stated in the initial report.",
         "source_ids": [
           "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Obolon district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A jet-powered Shahed struck the roof of the Oasis shopping centre in Kyiv's Obolon district on Dec. 3, damaging the building and starting a fire. Mayor Vitali Klitschko reported that the bodies of three people were found inside.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-OASIS-2026-12-03-KMVA",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VA_Kyiv",
+        "supports": [
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "KMVA identified the damaged Obolon shopping centre as Oasis and said the falling of a jet-powered Shahed had damaged the building. The specific post URL and publication time were not recovered."
+      },
+      {
+        "source_id": "KYIV-OASIS-2026-12-03-KLITSCHKO-0856",
+        "publisher": "Vitali Klitschko, Mayor of Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T08:56:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8324",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "At 08:56, Klitschko reported that the roof of a shopping centre in Obolon had been hit, the building damaged and set alight, and the bodies of three people found inside. KMVA separately identified the shopping centre as Oasis."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE-REV-001",
+        "recorded_at": "2026-12-03T08:56:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added three deaths after Kyiv Mayor Vitali Klitschko reported that the bodies of three people were found inside the Obolon shopping centre. KMVA separately identified the damaged building as Oasis and attributed the damage to a falling jet-powered Shahed. The two official reports identify the same incident, counted once.",
+        "source_ids": [
+          "KYIV-OASIS-2026-12-03-KMVA",
+          "KYIV-OASIS-2026-12-03-KLITSCHKO-0856"
         ],
         "ledger_effective_at": "2026-12-03"
       }

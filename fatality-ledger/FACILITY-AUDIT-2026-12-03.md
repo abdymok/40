@@ -235,6 +235,8 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 ## Bridges and crossings
 
 - Kyiv's direct-impact tally remains at least 12 reported impacts: at least nine on the Southern Bridge and three on the Northern Bridge.
+- Arithmetic: through Nov. 7, at least seven impacts were reported on the Southern Bridge and two on the Northern Bridge. The Nov. 17 reports add one direct impact on each bridge, and Klitschko's Nov. 20 report adds one further Southern Bridge impact: at least nine Southern and three Northern, 12 total. Z's statement that four ballistic missiles were fired at the Southern Bridge and three at the Northern Bridge is not treated as seven impacts because it does not establish how many struck their targets.
+- Sources: [eRadar, Oct. 27](https://t.me/eRadarrua/126560), [Klitschko, Nov. 7](https://t.me/vitaliy_klitschko/8082), [Kyiv City Administration, Nov. 17](https://t.me/KyivCityOfficial/22753), [Interfax-Ukraine, Nov. 17, citing Z](https://en.interfax.com.ua/news/general/1237786-amp.html), [Klitschko, Nov. 20](https://t.me/vitaliy_klitschko/8192).
 - The Nov. 20 reports of damage to the Podilsk-Voskresensk and Darnytsky bridges do not establish direct missile impacts on those crossings.
 - The Nov. 27 damage to above-ground metro infrastructure on the Southern Bridge is recorded as infrastructure damage, not a new direct bridge impact.
 - The Dec. 1 damage to the Cherkasy dam crossing is a separate crossing outside Kyiv and does not change the Kyiv bridge tally.

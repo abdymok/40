@@ -36,7 +36,7 @@ The count remains a grouped-entry count, not a physical-building count or compre
 - Public documented minimum: **494 civilian fatalities**.
 - Incident ledger: **221 records, 560 source records and 540 final documented deaths**.
 - Public-to-ledger net difference: **46**.
-- Kyiv direct bridge impacts: at least **12**. The Cherkasy dam crossing remains separate.
+- Kyiv direct bridge impacts: at least **12**: at least seven Southern and two Northern through Nov. 7, plus one on each bridge on Nov. 17 and one further Southern Bridge impact on Nov. 20. The seven missiles mentioned by Z are not treated as seven impacts. The Cherkasy dam crossing remains separate.
 
 The Dec. 2 Kyiv reconciliation remains eight of Klitschko's nine deaths assigned to identified incidents or the Holosiivsky district residual, with one still unassigned. The Ministry of Internal Affairs' separate tenth death remains excluded pending incident attribution and civilian status.
 

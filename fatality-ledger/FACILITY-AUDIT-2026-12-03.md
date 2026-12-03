@@ -2,7 +2,7 @@
 
 ## Scope and counting rule
 
-This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 60 grouped entries from Nov. 22–30 and 15 grouped entries from Dec. 1–3 bring the current working list to 151 through Dec. 3. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
+This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 61 grouped entries from Nov. 22–30 and 15 grouped entries from Dec. 1–3 bring the current working list to 152 through Dec. 3. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
 
 The chronology records additional named or separately identifiable site groups that were not individually itemized in the earlier list. Some may fall within broader groupings already counted. They are catalogued below for reconciliation, without assuming that every line is a net addition. No replacement aggregate is asserted: entries can group several premises, some attacks involve repeated damage to the same site, and some regional reports do not disclose enough location detail to establish a distinct site. The original source links remain in each chronology entry on the [critical-infrastructure chronology](../articles/critical-infrastructure-damage.html).
 
@@ -60,7 +60,7 @@ These are grouped site descriptions, not a physical-building count. For example,
 | Nov. 22 | Private house in Lupareve | Add one group. Mykolaiv Regional Military Administration reports damage to a private house in Lupareve. [Mykolaiv Regional Military Administration](https://www.facebook.com/mykoda/posts/pfbid0KgoYrmnYHYmjMiBkWf94GSWQ8wCrKKfEBnyGQMtH89vGXP4HieUnepMJLW5C78ESl) |
 | Nov. 22 | Dnipro electric-transport depot and workshops | Add one group. The municipal electric-transport company confirmed damage to 26 trolleybuses and depot workshops in the Nov. 22 attack. The Nov. 23 article is a follow-up to the Nov. 22 event, not a second site. [Suspilne](https://suspilne.media/dnipro/1456332-u-dnipri-cerez-rosijsku-ataku-poskodzeni-26-trolejbusiv-cim-ih-zaminat-na-marsrutah/) · [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/22/8064098/index.amp) |
 
-These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Eleven further groups from Nov. 25–26 raised it to 114. Eight Nov. 27–28 groups raised it to 122. Fourteen Nov. 29–30 groups raised the count to 136 through Nov. 30. Fifteen Dec. 1–3 groups bring the current count to 151 through Dec. 3.
+These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Twenty groups from Nov. 23–24 raised it to 104. Eleven further groups from Nov. 25–26 raised it to 115. Eight Nov. 27–28 groups raised it to 123. Fourteen Nov. 29–30 groups raised the count to 137 through Nov. 30. Fifteen Dec. 1–3 groups bring the current count to 152 through Dec. 3.
 
 ## Nov. 22 reports not added
 
@@ -70,7 +70,7 @@ These eight groups were absent from the 17-item additions list and from the site
 - The Nov. 22 Dymer apartment building, nearby kindergarten and shop, the Vyshneve NOVUS supermarket and the Zaporizhia enterprise/apartment-building/educational-institution group were already represented in the existing 76-entry list. No duplicate entries are added.
 - The Novoslobidska drone explosion is a fatality incident, not a separately identified damaged facility in the available report.
 
-## Nineteen grouped entries added for Nov. 23–24
+## Twenty grouped entries added for Nov. 23–24
 
 | Date | Group added | Primary or direct source |
 |---|---|---|
@@ -81,6 +81,7 @@ These eight groups were absent from the 17-item additions list and from the site
 | Nov. 23 | Post office, apartment building and municipal enterprise in Lozova | [Kharkiv Regional Prosecutor's Office](https://t.me/prokuratura_kharkiv/31457) |
 | Nov. 23 | Residential sites in Izium and Chernihivske | [Kharkiv Regional Prosecutor's Office](https://t.me/prokuratura_kharkiv/31464) |
 | Nov. 23 | Dnipro transport infrastructure and a private house in Sursko-Lytovske | [Dnipropetrovsk Regional Military Administration](https://t.me/dnipropetrovskaODA/33539) |
+| Nov. 23 | Multi-site damage across six Dnipropetrovsk districts, including homes, garages, warehouse, infrastructure, gas station and vehicles | [Hanzha, official Telegram, Nov. 23, 18:30](https://t.me/dnipropetrovskaODA/33544), [Interfax-Ukraine, Nov. 23, 18:51](https://en.interfax.com.ua/news/general/1241155.html) |
 | Nov. 24 | Shevchenkivsky 16-storey residential building and nearby facilities | [Kyiv Police, Nov. 25, 09:30](https://kyiv.npu.gov.ua/news/troie-liudei-distaly-poranennia-vnaslidok-vluchannia-vorozhoho-dronu-u-dvir-bahatopoverkhivky-v-shevchenkivskomu-raioni-politsiia-dokumentuie-naslidky-obstrilu) |
 | Nov. 24 | Holosiivsky district warehouse fire | [Klitschko, 15:37](https://t.me/vitaliy_klitschko/8227) |
 | Nov. 24 | Odesa-region private house and industrial-building damage | [Suspilne Odesa, 19:25, citing the regional administration head](https://t.me/suspilneodesa/84016) |
@@ -174,7 +175,6 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 
 - Nov. 23 Kyiv-region report of six damaged homes in Boryspil and Brovary districts: retain pending more precise site matching.
 - Nov. 23 Kherson-region daily summary: broad-area report without individually identified sites.
-- Nov. 23 Dnipropetrovsk-region attack summary: broad-area damage and casualties without a distinct facility list.
 - Nov. 23 report of four DTEK energy facilities in Dnipropetrovsk region: most had been hit before and individual sites are not named.
 - Nov. 23 Odesa transmission-network damage: no distinct facility identified.
 - Nov. 24 Dnipropetrovsk apartment-block and transport-infrastructure report: broad regional grouping without individual site locations.
@@ -243,7 +243,7 @@ The Nov. 3 DTEK statement concerns a facility in southern Odesa region struck sh
 
 The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The Nov. 24 Odesa Regional Military Administration report identifies damage to a DTEK Odesa Grids facility and outages in parts of the Odesa and Bolhrad districts. These district-level descriptions do not establish whether either site is the same as the southern facility or one of the Oct. 20 sites. Sources: [DTEK, Nov. 20](https://t.me/dtek_ua/4867) · [Odesa Regional Military Administration, Nov. 24](https://t.me/odeskaODA/22861).
 
-Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. They do not change the inventory. The working list now stands at 151 grouped entries after the Dec. 3 Shevchenkivsky infrastructure group, the two Dec. 2 groups in Chernihiv and Zhytomyr regions, and the two Nov. 26 Dnipropetrovsk groups were added. No facility is inferred from outage districts alone.
+Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. They do not change the inventory. The working list now stands at 152 grouped entries after the Dec. 3 Shevchenkivsky infrastructure group, the two Dec. 2 groups in Chernihiv and Zhytomyr regions, the two Nov. 26 Dnipropetrovsk groups and the Nov. 23 Dnipropetrovsk regional group were added. No facility is inferred from outage districts alone.
 
 ## Bridges and crossings
 
@@ -257,4 +257,4 @@ Decision: retain the Oct. 20 group as five facilities, correct the method wordin
 
 ## Close-out position
 
-The earlier 76-entry list is the baseline. Seventy-five further grouped entries bring the current working list to 151 through Dec. 3: 60 through Nov. 30 and 15 for Dec. 1–3. The 92 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 75 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.
+The earlier 76-entry list is the baseline. Seventy-six further grouped entries bring the current working list to 152 through Dec. 3: 61 through Nov. 30 and 15 for Dec. 1–3. The 93 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 76 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.

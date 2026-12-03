@@ -1,3 +1,5 @@
+> **Stage 138 status update — Dec. 3:** Seven further pre-Oct. 12 revisions have since been closed as established exclusions. The historical-inclusion queue now contains one unresolved Kyiv citywide death (+1), and the null revision inventory is one unresolved (+1), ten interim/superseded (+50), two downward corrections (−4) and 34 established exclusions (+46). See `STAGE-138-CHECKPOINT.md`.
+
 # Stage 137 checkpoint — close the Bilenke and Kramatorsk car inclusion questions
 
 Date: Dec. 3, 2026

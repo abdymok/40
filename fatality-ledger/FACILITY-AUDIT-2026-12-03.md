@@ -2,7 +2,7 @@
 
 ## Scope and counting rule
 
-This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 58 grouped entries from Nov. 22–30 bring the current working list to 134 through Nov. 30. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
+This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 58 grouped entries from Nov. 22–30 and 12 grouped entries from Dec. 1–3 bring the current working list to 146 through Dec. 3. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
 
 The chronology records additional named or separately identifiable site groups that were not individually itemized in the earlier list. Some may fall within broader groupings already counted. They are catalogued below for reconciliation, without assuming that every line is a net addition. No replacement aggregate is asserted: entries can group several premises, some attacks involve repeated damage to the same site, and some regional reports do not disclose enough location detail to establish a distinct site. The original source links remain in each chronology entry on the [critical-infrastructure chronology](../articles/critical-infrastructure-damage.html).
 
@@ -41,9 +41,9 @@ The chronology records additional named or separately identifiable site groups t
 | Nov. 28 | Kyiv administrative building, kindergarten and neighbouring apartment building |
 | Nov. 29 | Dnipro high-rise; Vinnytsia hospital and industrial facility; Kharkiv postal terminal |
 | Nov. 30 | Enterprise in Chuhuiv; two heat-supply facilities in Hlukhiv |
-| Dec. 1 | Cherkasy dam crossing; unfinished residential complex and kindergarten in Kyiv |
-| Dec. 2 | Kharkiv bus station; National Opera and German Embassy in Kyiv; separately identified Sviatoshynsky, Dniprovsky and Holosiivsky sites in Kyiv |
-| Dec. 3 | Oasis shopping centre in Kyiv; unfinished 25-storey residential building in Shevchenkivsky district |
+| Dec. 1 | Kyiv multi-site attack; Zaporizhia residential building; Kherson residential building; Cherkasy dam crossing (tracked separately) |
+| Dec. 2 | Dnipro office building and Nikopol apartment building; Kharkiv bus station; Zaporizhia Dniprovsky building and Oleksandrivsky private housing; Kyiv multi-site damage and National Opera/German Embassy |
+| Dec. 3 | Oasis shopping centre; unfinished 25-storey residential building; Fastiv, Vyshhorod and Brovary sites |
 
 These are grouped site descriptions, not a physical-building count. For example, the Nov. 30 Hlukhiv entry represents two heat-supply facilities, while the Dec. 2 Opera/Embassy entry represents two distinct institutions.
 
@@ -60,7 +60,7 @@ These are grouped site descriptions, not a physical-building count. For example,
 | Nov. 22 | Private house in Lupareve | Add one group. Mykolaiv Regional Military Administration reports damage to a private house in Lupareve. [Mykolaiv Regional Military Administration](https://www.facebook.com/mykoda/posts/pfbid0KgoYrmnYHYmjMiBkWf94GSWQ8wCrKKfEBnyGQMtH89vGXP4HieUnepMJLW5C78ESl) |
 | Nov. 22 | Dnipro electric-transport depot and workshops | Add one group. The municipal electric-transport company confirmed damage to 26 trolleybuses and depot workshops in the Nov. 22 attack. The Nov. 23 article is a follow-up to the Nov. 22 event, not a second site. [Suspilne](https://suspilne.media/dnipro/1456332-u-dnipri-cerez-rosijsku-ataku-poskodzeni-26-trolejbusiv-cim-ih-zaminat-na-marsrutah/) · [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/22/8064098/index.amp) |
 
-These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 raised it to 112. Eight Nov. 27–28 groups raised it to 120. Fourteen Nov. 29–30 groups bring the current count to 134 through Nov. 30.
+These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 raised it to 112. Eight Nov. 27–28 groups raised it to 120. Fourteen Nov. 29–30 groups raised the count to 134 through Nov. 30. Twelve Dec. 1–3 groups bring the current count to 146 through Dec. 3.
 
 ## Nov. 22 reports not added
 
@@ -148,7 +148,26 @@ The Nizhyn group includes an enterprise and an additional infrastructure site re
 
 The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries each group multiple affected sites within one reported attack or regional incident. They are not counts of individual buildings. The Kherson group records three medical facilities and two educational institutions as one grouped incident entry. The Hlukhiv group records two heat-supply facilities named in the national energy update; it does not add the six high-voltage substations because their individual locations are not identified in the report.
 
-## Remaining Nov. 23–30 reports and later dates — pending
+## Twelve grouped entries added for Dec. 1–3
+
+| Date | Group added | Primary or direct source |
+|---|---|---|
+| Dec. 1 | Multi-site damage across Kyiv, including residential, educational, medical and infrastructure premises | [Kyiv Mayor, official updates, 06:47–12:11](https://t.me/vitaliy_klitschko), [Kyiv City Military Administration](https://t.me/VA_Kyiv) |
+| Dec. 1 | Three-storey residential building in Zaporizhia Voznesenivsky district | [Zaporizhia Regional Military Administration](https://t.me/zoda_gov_ua/69472), [Ukrinform](https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html) |
+| Dec. 1 | Residential building in Kherson Korabelny district | [Kherson Oblast Prosecutor's Office](https://t.me/phogovua/11948), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp) |
+| Dec. 2 | Office building in Dnipro and apartment building in Nikopol district | [Dnipropetrovsk Regional Military Administration](https://t.me/dnipropetrovskaODA/33704) |
+| Dec. 2 | Kharkiv central bus station | [Kharkiv mayor Ihor Terekhov, official channel](https://t.me/ihor_terekhov) |
+| Dec. 2 | Building struck in Zaporizhia Dniprovsky district | [Zaporizhia Regional Administration, Dec. 2 updates](https://t.me/zoda_gov_ua/69543), [Semikin, Dec. 2, 22:42](https://t.me/zoda_gov_ua/69563), [National Police, Dec. 3](https://t.me/UA_National_Police/83603) |
+| Dec. 2 | Private housing sector in Zaporizhia Oleksandrivsky district | [LB.ua](https://en.lb.ua/news/2026/12/02/52564_russians_attack_zaporizhzhias.html), [Zaporizhia Regional Military Administration](https://t.me/zoda_gov_ua) |
+| Dec. 2 | Multi-site damage in Kyiv Sviatoshynsky, Dniprovsky and Holosiivsky districts | [Klitschko, official channel, Dec. 2, 13:49–17:09](https://t.me/vitaliy_klitschko), [Kyiv City State Administration, 15:14](https://t.me/KyivCityOfficial/23202) |
+| Dec. 2 | National Opera and German Embassy in Kyiv | [Ministry of Culture](https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/), [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1246208.html), [Reuters](https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/) |
+| Dec. 3 | Oasis shopping centre in Kyiv Obolon district | [Kyiv City Military Administration](https://t.me/VA_Kyiv), [Klitschko, 09:14](https://t.me/vitaliy_klitschko/8325) |
+| Dec. 3 | Unfinished 25-storey residential building in Kyiv Shevchenkivsky district | [Kyiv City Military Administration, 12:29](https://t.me/VA_Kyiv/23181), [Klitschko, 12:23](https://t.me/vitaliy_klitschko/8333) |
+| Dec. 3 | Apartment building in Fastiv district, production and warehouse premises in Vyshhorod district and private residence in Brovary district | [Kyiv Regional Military Administration](https://t.me/kyivoda), Dec. 3, 13:12 |
+
+The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from the same day's multi-wave attack. The unfinished residential complex and kindergarten, nearby homes, educational institution and municipal hospital are not counted as separate groups within that one entry. The Zaporizhia building is included as a damaged facility even though later reporting identified the man killed there as a serviceman and his death is excluded from the civilian fatality count. The Dec. 2 Dnipropetrovsk group covers the two identified buildings; the fire in Verkhniodniprovsk is not treated as a third facility because the site is not identified. The Kyiv multi-site group covers the Sviatoshynsky residential building, Dniprovsky infrastructure facility and Holosiivsky non-residential building. The Dec. 3 Kyiv-region group is one regional incident entry covering three identified locations.
+
+## Remaining Nov. 23–Dec. 3 reports — pending
 
 - Nov. 23 Kyiv-region report of six damaged homes in Boryspil and Brovary districts: retain pending more precise site matching.
 - Nov. 23 Kherson-region daily summary: broad-area report without individually identified sites.
@@ -185,7 +204,12 @@ The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries eac
 - Nov. 30 six-region energy report: high-voltage substations are named by region but not by individual site. Do not add six inferred facilities. The two Hlukhiv heat-supply facilities are separately included above.
 - Nov. 30 Derzhprom drone incident in Kharkiv: drone fell on the building but did not detonate; no damage reported.
 - Nov. 30 Green Line service change and suspension: metro service disruption does not establish a new direct bridge impact.
-- Other Dec. 1–3 facility reports remain under review. The main chronology table above records the distinct site groups already identified for those dates.
+- Dec. 2 damage to windows at an unnamed children's medical facility in central Shevchenkivsky district: exact site and relationship to the central attack are not established. Do not add separately pending location confirmation.
+- Dec. 3 Obolon shopping-centre car-park impact: centre unidentified and possible overlap with the 08:55 report. Retain chronology entry, but do not add a new facility group.
+- Dec. 3 Heroiv Dnipra metro station closure: no physical damage or cause identified. Not a facility-damage entry.
+- Dec. 3 Novooleksandrivka fatality report: no facility damage details. No site entry.
+- Dec. 1 Cherkasy dam crossing is tracked separately from the facility inventory and the Kyiv bridge tally. Dec. 2 North Bridge roadway debris does not establish a direct bridge impact.
+- The Dec. 2 Verkhniodniprovsk fire is retained within the broad Dnipropetrovsk regional report but not counted as a separate site because the facility is not identified.
 
 ## Held or not added as new site groups
 
@@ -203,7 +227,7 @@ The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries eac
 - Nov. 22 Odesa-region report of damage to about 20 houses: no settlement-level location.
 - Nov. 17 Obolon warehouse: possible repeat of previously listed Obolon business/industrial premises.
 - Nov. 20 Rivne-region enterprise and Nov. 21 Kryvyi Rih restaurant-parking report: insufficient site identification.
-- Dec. 1 Podil and Pechersk infrastructure grounds: the reports identify debris impact areas but do not establish damage to equipment or a distinct facility.
+- Dec. 1 Podil and Pechersk infrastructure grounds: fires and debris impacts are retained within the grouped Dec. 1 Kyiv multi-site entry. Their exact facility identities are not established, so they are not counted as separate groups.
 - Dec. 3 Chabany photograph circulated by a Telegram channel: location and cause could not be independently verified. The image has been removed from the chronology and the claim is not counted.
 - Dec. 3 Obolon shopping-centre car-park impact: Klitschko reported damage to a car park, cars, a fence and a loading ramp, but the shopping centre was not identified and possible overlap with the earlier 08:55 report remains unresolved. Retain the chronology entry, but do not add a new facility group.
 - Vehicle-only damage, transport restrictions, air alerts without consequences and reports of possible targets are not separate facility entries.
@@ -218,4 +242,4 @@ The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries eac
 
 ## Close-out position
 
-The earlier 76-entry list is the baseline. Fifty-eight further grouped entries bring the current working list to 134 through Nov. 30. The 75 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 58 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.
+The earlier 76-entry list is the baseline. Seventy further grouped entries bring the current working list to 146 through Dec. 3: 58 through Nov. 30 and 12 for Dec. 1–3. The 87 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 70 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.

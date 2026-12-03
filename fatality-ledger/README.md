@@ -5,7 +5,7 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **223 incident records**, **562 source records**, **540 final documented deaths** and **288 revision entries**.
+- Current inventory: **223 incident records**, **563 source records**, **540 final documented deaths** and **288 revision entries**.
 - Of the revision entries, **241 have a confirmed `ledger_effective_at` date** and **47 remain null**.
 - The current public method-page and chronology subtotal is **494 through Dec. 3, 2026**.
 - The raw incident-ledger sum is **540**, exceeding the public subtotal of **494** by **46**. This is a net difference between two datasets with different membership, not a set of 46 identifiable cases and not a reason to adjust either figure. The Dec. 3 audit added 16 distinct records for 25 deaths already included in the public minimum but previously missing from the incident ledger. The public minimum and ledger were then each increased by one for the Dec. 2 National Opera fatality and by one for the distinct Holosiivsky district residual, bringing the current totals to 494 and 540 respectively. A corrected comparison shows that the gap was 38 on Nov. 27 (473 ledger / 435 public) and widened by eight as the ledger incorporated five deaths already in the public baseline and three further Sloviansk deaths already reflected in the Nov. 27 public figure. The current 46-death net difference remains partly unresolved. Do not present the 540 ledger sum as the 494 public running minimum.

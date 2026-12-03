@@ -168,3 +168,9 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
 @media screen and (max-width:400px){
  body.infrastructure-page .page-top .tracker-pages{flex-wrap:nowrap;justify-content:space-between;gap:0;font-size:13px;letter-spacing:-.02em}
 }
+
+/* Keep the fatalities-method disclosure to four visible lines on narrow screens. */
+@media (max-width:600px){
+  body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse:not([open])>summary.dashboard-detail{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:4!important;line-clamp:4!important;overflow:hidden!important;white-space:normal!important}
+  body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse[open]>summary.dashboard-detail{display:block!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important}
+}

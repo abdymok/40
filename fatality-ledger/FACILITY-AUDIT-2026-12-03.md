@@ -110,7 +110,7 @@ The Nov. 24 Kyiv high-rise and Holosiivsky warehouse are separate sites and have
 | Nov. 25–26 | Industrial site, non-residential building and shopping centre in Kyiv Desniansky district | [Klitschko, Nov. 25, 22:48–23:22](https://t.me/vitaliy_klitschko/8236) |
 | Nov. 26 | Multi-site damage across Chernihiv region | [Interfax-Ukraine, citing the regional administration](https://en.interfax.com.ua/news/general/1242620-amp.html) |
 
-The Chernihiv-region group includes a sawmill in Horodnia, a house and outbuildings in Olyshivka, a hospital and school in Semenivka, an enterprise in Koriukivka and a residential house in Novhorod-Siversky. The Horodnia sawmill may be the same woodworking enterprise recorded on Nov. 24. It is not counted as a second physical facility unless the site can be distinguished. The group is retained because the report also identifies damage at other locations.
+The Nov. 26 Chernihiv-region roundup reports that three people were injured when a Geran drone struck a sawmill in Horodnia. Suspilne dates the attack to Nov. 25. The city and facility description overlap with the Nov. 24 woodworking-enterprise strike that killed a man, but no exact site identifier establishes whether this was a repeat attack on the same premises or a second facility. The sawmill is therefore not counted as a second physical facility. The regional group also covers damage in Olyshivka, Semenivka, Koriukivka and Novhorod-Siversky. Sources: [Interfax-Ukraine, Nov. 26, 09:48, citing Chaus](https://en.interfax.com.ua/news/general/1242620.html); [Suspilne Chernihiv, Nov. 25](https://suspilne.media/chernihiv/1457145-u-gorodni-na-cernigivsini-zaginuv-colovik-vnaslidok-ataki-bpla/).
 
 ## Eight grouped entries added for Nov. 27–28
 
@@ -219,7 +219,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - DTEK Odesa Power Grids reports dated Nov. 3, Nov. 17, Nov. 20 and Nov. 24: possible repeat strikes on facilities already represented in the Oct. 20 Odesa energy-site group; the reports do not provide asset identifiers or enough location detail to establish distinct additional sites.
 - DTEK thermal plant reported hit on Nov. 25: location withheld and possible repeat.
 - Bila Tserkva district warehouse fire on Nov. 26: possible overlap with the Nov. 25 Epicentr/Nova Poshta commercial premises.
-- Horodnia sawmill on Nov. 26: possible overlap with the Nov. 24 woodworking enterprise.
+- Horodnia sawmill strike reported on Nov. 26, with the attack dated by Suspilne to Nov. 25: three people were injured. The facility may be the same woodworking enterprise struck on Nov. 24, which killed a man. Neither source supplies an exact site identifier to establish whether it was a repeat strike or a separate facility. [Interfax-Ukraine, Nov. 26, 09:48](https://en.interfax.com.ua/news/general/1242620.html); [Suspilne Chernihiv, Nov. 25](https://suspilne.media/chernihiv/1457145-u-gorodni-na-cernigivsini-zaginuv-colovik-vnaslidok-ataki-bpla/). Keep pending and do not add a second group.
 - Kirovohrad region's two infrastructure locations on Nov. 27: fires were reported, but the sites were not named.
 - Vinnytsia energy and railway infrastructure on Nov. 27: no individual locations disclosed.
 - Six-region high-voltage substations reported on Nov. 30: no individual substations identified. The two Hlukhiv heat-supply facilities are separately identifiable and retained above.

@@ -174,3 +174,27 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
   body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse:not([open])>summary.dashboard-detail{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:4!important;line-clamp:4!important;overflow:hidden!important;white-space:normal!important}
   body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse[open]>summary.dashboard-detail{display:block!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important}
 }
+
+
+/* December 3 mobile and desktop review fixes. */
+@media (max-width:600px){
+  body.infrastructure-page .chrono-bar{position:static;display:contents}
+  body.infrastructure-page .chrono-bar .day-jump{
+    position:sticky;
+    top:0;
+    z-index:5;
+    background:var(--paper);
+    border-bottom:1px solid var(--rule);
+    padding:5px 0;
+  }
+  body.infrastructure-page [data-scope-filter]{
+    min-height:44px;
+    padding:0 10px;
+  }
+  body.infrastructure-page .chrono-bar .scope-filter button{padding:0 10px}
+}
+@media (min-width:900px){
+  body.infrastructure-page main>.source-cutline{max-width:520px}
+}
+body.infrastructure-page .chrono-bar .day-jump .month-label{font-size:12px}
+body.infrastructure-page .dashboard-value .u{font-size:12px}

@@ -338,6 +338,174 @@
     ]
   },
   {
+    "incident_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
+    "incident_date": "2026-10-08",
+    "location": {
+      "settlement": "Bilenke",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A separate Russian strike hit Bilenke, a settlement in Kramatorsk community, on Oct. 8. Three residents were killed. Kramatorsk City Council's Oct. 9 incident-by-incident recap lists a 10:10 strike by two FAB-250 bombs and one FAB-500 that killed two men born in 1975 and 1976 and a woman born in 1955, damaging 22 houses. The council's Oct. 8 memorial statement and Suspilne Donbas identify the three deaths as occurring in Bilenke. This is separate from the 10:00 bus strike in central Kramatorsk and the 18:40 FPV strike on a car.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-BILENKE-COUNCIL-MEMORIAL-2026-10-08",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-08T20:42:00+03:00",
+        "url": "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official memorial statement says three people were killed in the separate attack on Bilenke, in addition to at least 30 killed in the bus strike and two killed in a drone attack on a car in central Kramatorsk."
+      },
+      {
+        "source_id": "KRAMATORSK-BILENKE-COUNCIL-RECAP-2026-10-09",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-09T18:53:00+03:00",
+        "url": "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "corroboration"
+        ],
+        "notes": "The incident-by-incident recap lists a separate 10:10 strike by two FAB-250 bombs and one FAB-500 that killed two men born in 1975 and 1976 and a woman born in 1955; 22 houses were damaged."
+      },
+      {
+        "source_id": "KRAMATORSK-BILENKE-SUSPILNE-2026-10-09",
+        "publisher": "Suspilne Donbas, citing Kramatorsk City Military Administration head Oleksandr Honcharenko",
+        "source_type": "news_report",
+        "published_at": "2026-10-09",
+        "url": "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Separately reports that a morning strike on the private sector in Bilenke killed three civilians, citing the city military administration head."
+      },
+      {
+        "source_id": "KRAMATORSK-BILENKE-RBC-2026-10-08",
+        "publisher": "RBC-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-10-08T13:14:00+03:00",
+        "url": "https://www.rbc.ua/rus/news/rf-vbila-30-lyudey-udarom-avtobusu-kramatorsku-1791453837.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "The 13:14 update reports three people killed in a separate Russian strike on Bilenke, citing the Donetsk regional administration head. This is the earliest source timestamp reflected in the incident's initial revision."
+      },
+      {
+        "source_id": "KRAMATORSK-REGIONAL-ADMIN-2026-10-09",
+        "publisher": "Donetsk Regional State Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-10-09T10:00:00+03:00",
+        "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-9-zhovtnia-09-10-26",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "The Oct. 9 regional update reports 32 killed in Kramatorsk and three in Bilenke. This is consistent with the City Council's itemization of 30 bus deaths plus two evening-car deaths in Kramatorsk, and three separate Bilenke deaths. It is an aggregate cross-check, not an additional casualty count."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE-REV-001",
+        "recorded_at": "2026-10-08T13:14:00+03:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Kramatorsk City Council's Oct. 8 memorial statement and Oct. 9 detailed recap, plus Suspilne Donbas, establish three deaths in the separate Bilenke strike. The Oct. 11 ≈80 snapshot explicitly labels 33 deaths as the Kramatorsk bus strike. Interfax's contemporaneous Oct. 8 report says the SES also gave 33 for the bus strike and separately reported three deaths in Bilenke. The later City Council recap and Oct. 26 police response establish 30 bus deaths. The 33 bus-strike figure remains a conflicting official report, not evidence that Bilenke victims were necessarily included. The Oct. 11 snapshot does not establish whether the three Bilenke deaths were separately included in the subtotal. Keep ledger_effective_at null; this remains an unresolved historical-inclusion question, not a confirmed omission.",
+        "source_ids": [
+          "KRAMATORSK-BILENKE-COUNCIL-MEMORIAL-2026-10-08",
+          "KRAMATORSK-BILENKE-COUNCIL-RECAP-2026-10-09",
+          "KRAMATORSK-BILENKE-SUSPILNE-2026-10-09",
+          "KRAMATORSK-BILENKE-RBC-2026-10-08"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
+    "incident_date": "2026-10-08",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": "Central Kramatorsk",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "At about 18:40 on Oct. 8, a Russian FPV drone struck a civilian car in central Kramatorsk, killing two men born in 1979 and 1987. Kramatorsk City Council reported the two deaths in its Oct. 8 memorial statement and Oct. 9 incident-by-incident recap; Suspilne Donbas also reported two people killed in the separate drone attack on a civilian car. This is distinct from the 10:00 bus strike and the 10:10 Bilenke attack.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-CAR-COUNCIL-MEMORIAL-2026-10-08",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-08T20:42:00+03:00",
+        "url": "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official memorial statement separately reports two people killed when a drone struck a car in central Kramatorsk, in addition to the bus strike and the Bilenke attack."
+      },
+      {
+        "source_id": "KRAMATORSK-CAR-COUNCIL-RECAP-2026-10-09",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-09T18:53:00+03:00",
+        "url": "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "The council's detailed recap says an FPV drone struck a car at 18:40 and killed two men born in 1979 and 1987."
+      },
+      {
+        "source_id": "KRAMATORSK-CAR-SUSPILNE-2026-10-09",
+        "publisher": "Suspilne Donbas",
+        "source_type": "news_report",
+        "published_at": "2026-10-09",
+        "url": "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports two people killed in the separate evening FPV-drone attack on a civilian car in central Kramatorsk."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE-REV-001",
+        "recorded_at": "2026-10-08T18:40:00+03:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "The Kramatorsk City Council's Oct. 8 memorial statement and Oct. 9 detailed recap separately report two people killed when an FPV drone struck a civilian car in central Kramatorsk at 18:40. Suspilne Donbas independently reports the two deaths. The Oct. 9 citywide total of 32 killed in Kramatorsk is consistent with 30 bus deaths plus these two car deaths. The Oct. 11 ≈80 snapshot's named 33-death bus-strike row does not identify the evening car attack. Whether these two deaths entered the 148 baseline or 421 carry-forward remains unknown. Keep null; this is a potential historical-inclusion gap, not a confirmed omission.",
+        "source_ids": [
+          "KRAMATORSK-CAR-COUNCIL-MEMORIAL-2026-10-08",
+          "KRAMATORSK-CAR-COUNCIL-RECAP-2026-10-09",
+          "KRAMATORSK-CAR-SUSPILNE-2026-10-09"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
     "incident_date": "2026-10-08",
     "location": {
@@ -757,6 +925,89 @@
         "source_ids": [
           "DNE-09-UP-2026-10-09",
           "DNE-09-UKRINFORM-2026-10-09"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
+    "incident_date": "2026-10-09",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian FPV drones struck two nine-storey residential buildings in Kramatorsk on Oct. 9, causing fires. Rescuers saved a woman born in 1972 and took her to hospital. They also found the body of a man born in 1941 in one of the buildings. The Donetsk regional State Emergency Service reported the incident; Ukrainian reporting and the October UN documentation record one man killed.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-09-DSNS-NOVOSTI-DON-2026-10-09",
+        "publisher": "Novosti Donbas, citing the press service of the State Emergency Service in Donetsk region",
+        "source_type": "news_report",
+        "published_at": "2026-10-09T13:07:00+03:00",
+        "url": "https://novosti.dn.ua/vijna/401922-rosijski-bezpilotnyky-vdaryly-po-bahatopoverhivkah-u-kramatorsku-vynykly-pozhezhi-ye-zagyblyj-ta-poranena/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports that FPV drones struck two nine-storey residential buildings, rescuers evacuated a woman born in 1972 and found the body of a man born in 1941; attributes the information to the Donetsk regional DSNS press service."
+      },
+      {
+        "source_id": "KRAMATORSK-09-DSNS-NEWS-DN-2026-10-09",
+        "publisher": "News Donbas, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-10-09T14:51:00+03:00",
+        "url": "https://news.dn.ua/news/fpv-droni-atakuvali-kramatorsk-ta-viklikali-pozhezh-u-bagatopoverh-vkah.html",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Separately reports the two residential-building fires, rescue of the 1972-born woman and discovery of the 1941-born man's body, attributing the report to DSNS."
+      },
+      {
+        "source_id": "KRAMATORSK-09-UN-LETTER-UKRAINE-2026-10-15",
+        "publisher": "Permanent Representative of Ukraine to the United Nations, letter A/81/436–S/2026/819",
+        "source_type": "official_statement",
+        "published_at": "2026-10-15",
+        "url": "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Ukraine's official letter to the UN states that on Oct. 9 in Kramatorsk, Russian FPV drone strikes caused fires in two nine-storey residential buildings and a man was killed. This is an official Ukrainian government submission, not an OHCHR verification or independent UN finding."
+      },
+      {
+        "source_id": "KRAMATORSK-09-OHCHR-OCT2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine",
+        "source_type": "international_monitoring_report",
+        "published_at": null,
+        "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "OHCHR's October 2026 report identifies the Oct. 9 Kramatorsk FPV-drone strikes on two nine-storey residential buildings and records one man killed. This is the independent monitoring reference that prompted the local-source search; the local DSNS-attributed reports now corroborate the incident."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS-REV-001",
+        "recorded_at": "2026-10-09T13:07:00+03:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Donetsk regional State Emergency Service reported that Russian FPV drones struck two nine-storey residential buildings in Kramatorsk, causing fires; rescuers saved a woman born in 1972 and found the body of a man born in 1941. Two local outlets reported the DSNS account. Ukraine's Oct. 14 letter to the UN also describes the Oct. 9 Kramatorsk FPV strikes on two nine-storey buildings and one man killed. OHCHR's October 2026 report independently records one man killed in the same representative incident. The death was reported before the Oct. 11 ≈80 selected-incident snapshot, but the visible snapshot does not itemize it and the 80→92 change list does not identify it. The later 148 baseline is a carried-forward aggregate without a complete incident roster. No dated project update establishes inclusion or exclusion. Keep ledger_effective_at null; this is a potential one-death historical-inclusion gap, not a confirmed omission.",
+        "source_ids": [
+          "KRAMATORSK-09-DSNS-NOVOSTI-DON-2026-10-09",
+          "KRAMATORSK-09-DSNS-NEWS-DN-2026-10-09",
+          "KRAMATORSK-09-UN-LETTER-UKRAINE-2026-10-15",
+          "KRAMATORSK-09-OHCHR-OCT2026"
         ],
         "ledger_effective_at": null
       }
@@ -1662,6 +1913,77 @@
     ]
   },
   {
+    "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
+    "incident_date": "2026-10-17",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Private residential sector",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A separate Russian airstrike hit private homes in Sloviansk at about 09:20 on Oct. 17, several hours after the 03:40 strike on two five-storey apartment buildings. Four FAB-250 bombs struck the private sector, damaging 22 homes. The State Emergency Service reported three people killed and two injured. This is a distinct incident from the nine-death high-rise strike. Together, the two Sloviansk incidents account for the 12 deaths listed by OHCHR for Oct. 17.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-18",
+        "url": "https://t.me/s/dsns_telegram?before=78039",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official DSNS channel reports three people killed and two injured after four aerial bombs struck Sloviansk's private sector the previous day; 22 homes were damaged and rescuers recovered one victim from rubble."
+      },
+      {
+        "source_id": "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
+        "publisher": "Suspilne Donbas, citing Sloviansk City Military Administration head Vadym Liakh and Donetsk regional DSNS",
+        "source_type": "news_report",
+        "published_at": "2026-10-18T12:51:00+03:00",
+        "url": "https://suspilne.media/donbas/1430075-okupanti-povtorno-atakuvali-slovansk-aviabombami-vidomo-pro-dvoh-zagiblih-ta-troh-poranenih/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Distinguishes the approximately 09:20 private-sector attack, which killed three people, from the separate 03:40 attack on two high-rise buildings."
+      },
+      {
+        "source_id": "SLOVIANSK-17-PRIVATE-UP-2026-10-18",
+        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh and DSNS",
+        "source_type": "news_report",
+        "published_at": "2026-10-18T12:34:00+03:00",
+        "url": "https://www.pravda.com.ua/news/2026/10/18/8058595/",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the DSNS statement that three people were killed and two injured in the separate attack on the private sector; Liakh reported six deaths across the city at that point."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE-REV-001",
+        "recorded_at": "2026-10-18",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "This is a separate Oct. 17 morning attack on Sloviansk's private residential sector, around 09:20, not the 03:40 strike on two five-storey apartment buildings whose final toll was nine. The State Emergency Service reported three killed and two injured; Suspilne and Ukrainska Pravda distinguish the private-sector strike from the high-rise attack. The two distinct incidents account for the 12 deaths listed by OHCHR for Sloviansk on Oct. 17. This three-death incident occurred before the Oct. 21 ≈105 snapshot, but that snapshot is a selected-incident aggregate without a complete roster. The Oct. 21 105→116 increase is allocated to the nine deaths in the separate high-rise strike and two Korotych deaths; it does not establish whether these three private-sector deaths were already in the 105 baseline. Keep ledger_effective_at null; this is a potential three-death inclusion gap, not a confirmed omission.",
+        "source_ids": [
+          "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
+          "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
+          "SLOVIANSK-17-PRIVATE-UP-2026-10-18"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
     "incident_date": "2026-10-17",
     "location": {
@@ -2340,6 +2662,49 @@
     ]
   },
   {
+    "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
+    "incident_date": "2026-10-21",
+    "location": {
+      "settlement": "Druzhkivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack killed one resident in Druzhkivka on Oct. 21, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DON-DRUZHKIVKA-FPV-NPU-2026-10-22",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-22T09:40:00+03:00",
+        "url": "https://npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The police report says Russian forces killed one person in Druzhkivka with an FPV drone."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE-REV-001",
+        "recorded_at": "2026-10-22",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "source_ids": [
+          "DON-DRUZHKIVKA-FPV-NPU-2026-10-22"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
     "incident_date": "2026-10-21",
     "location": {
@@ -2521,6 +2886,118 @@
     ]
   },
   {
+    "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
+    "incident_date": "2026-10-21",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a civilian car on the road between Komyshuvakha and Shchaslyve on Oct. 21, killing a man and a woman, according to Zaporizhia regional authorities and police.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-CAR-21-FEDOROV-2026-10-22",
+        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/ivan_fedorov_zp/49091",
+        "supports": [
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Fedorov's Oct. 22 daily report covers the previous day's attacks and three deaths in Zaporizhia region."
+      },
+      {
+        "source_id": "ZAP-CAR-21-NPU-2026-10-22",
+        "publisher": "National Police of Ukraine, Zaporizhia region",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/s/police_zp_news/27348",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The police report says a civilian car was struck by an FPV drone between Komyshuvakha and Shchaslyve, killing a couple."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE-REV-001",
+        "recorded_at": "2026-10-22",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "source_ids": [
+          "ZAP-CAR-21-FEDOROV-2026-10-22",
+          "ZAP-CAR-21-NPU-2026-10-22"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
+    "incident_date": "2026-10-21",
+    "location": {
+      "settlement": "Kushuhum",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian guided aerial bomb killed a 68-year-old man in Kushuhum on Oct. 21, according to Zaporizhia regional authorities and police.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-KUSHUHUM-21-FEDOROV-2026-10-22",
+        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/ivan_fedorov_zp/49091",
+        "supports": [
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Fedorov's Oct. 22 daily report covers the previous day's attacks and three deaths in Zaporizhia region."
+      },
+      {
+        "source_id": "ZAP-KUSHUHUM-21-NPU-2026-10-22",
+        "publisher": "National Police of Ukraine, Zaporizhia region",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/s/police_zp_news/27348",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The police report identifies a 68-year-old man killed by a guided aerial bomb in Kushuhum."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE-REV-001",
+        "recorded_at": "2026-10-22",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "source_ids": [
+          "ZAP-KUSHUHUM-21-FEDOROV-2026-10-22",
+          "ZAP-KUSHUHUM-21-NPU-2026-10-22"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
     "incident_date": "2026-10-22",
     "location": {
@@ -2573,6 +3050,49 @@
           "NIKOPOL-22-ZMINA-2026-10-22"
         ],
         "ledger_effective_at": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
+    "incident_date": "2026-10-22",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "One person was killed in the private sector of Kramatorsk overnight into Oct. 22. Donetsk Regional Military Administration head Vadym Filashkin included one Kramatorsk death in his Oct. 21 regional toll; the National Police reported the overnight death on Oct. 22.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DON-KRAMATORSK-OVERNIGHT-NPU-2026-10-22",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-22T09:40:00+03:00",
+        "url": "https://npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The police report says one person died overnight in the private sector of Kramatorsk."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE-REV-001",
+        "recorded_at": "2026-10-22",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "source_ids": [
+          "DON-KRAMATORSK-OVERNIGHT-NPU-2026-10-22"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
@@ -2774,6 +3294,113 @@
           "LYMANIVKA-KHARKIV-ODA-2026-10-22"
         ],
         "ledger_effective_at": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
+    "incident_date": "2026-10-22",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces attacked Zaporizhia with four Banderol missiles on Oct. 22. A strike near a private residential area killed a 37-year-old man, his 38-year-old wife and a 69-year-old woman, according to the regional administration and police.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-ZAPORIZHIA-22-FEDOROV-2026-10-23",
+        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-23",
+        "url": "https://t.me/ivan_fedorov_zp/49097",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Fedorov's Oct. 23 daily report says three people were killed in attacks on Zaporizhia and the district, including the previous evening's four-missile strike on the city."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-22-NPU-2026-10-23",
+        "publisher": "National Police of Ukraine, Zaporizhia region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-23T09:56:00+03:00",
+        "url": "https://npu.gov.ua/news/na-zaporizhzhi-cherez-rosiiski-ataky-zahynulo-troie-liudei-shche-odna-otrymala-poranennia-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The police report identifies three people killed in the Oct. 22 evening missile strike near private homes in Zaporizhia."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-22-SUSPILNE-INITIAL-2-2026-10-22",
+        "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-10-22T15:30:00Z",
+        "url": "https://t.me/s/suspilnezaporizhzhya/63838",
+        "supports": [
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Initial report said two people were killed in the Oct. 22 Zaporizhia strike. Subsequent official police reporting confirmed a final toll of three."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-22-SUSPILNE-FINAL-3-2026-10-22",
+        "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-10-22T18:22:00Z",
+        "url": "https://t.me/s/suspilnezaporizhzhya/63846",
+        "supports": [
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "At 18:22 on Oct. 22, Suspilne reported the toll had risen to three, adding a 69-year-old woman to the two initial victims."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-22-OVA-INITIAL-2-2026-10-22",
+        "publisher": "Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/zoda_gov_ua/68556",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The regional administration reported two people killed in a strike on a private house: a 37-year-old man and a 38-year-old woman."
+      }
+    ],
+    "last_verified_date": "2026-11-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE-REV-001",
+        "recorded_at": "2026-10-22T16:52:18Z",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "The Zaporizhia Regional Military Administration's Oct. 22 post reports two people killed in a strike on a private house: a 37-year-old man and a 38-year-old woman. The archived dashboard commit 93499a33c356c6766545f03e12dabf513025cc56, timestamped 16:52:18 UTC, moves the nationwide minimum from 121 to 123; the contemporaneous project update explicitly attributes that +2 to these two victims. Their inclusion in the public subtotal is established.",
+        "source_ids": [
+          "ZAP-ZAPORIZHIA-22-OVA-INITIAL-2-2026-10-22",
+          "ZAP-ZAPORIZHIA-22-SUSPILNE-INITIAL-2-2026-10-22"
+        ],
+        "ledger_effective_at": "2026-10-22"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE-REV-002",
+        "recorded_at": "2026-10-22T18:22:00Z",
+        "old_value": 2,
+        "new_value": 3,
+        "reason": "Suspilne reported at 18:22 UTC on Oct. 22 that a 69-year-old woman had also died, raising the incident toll to three. This was after the 16:52:18 UTC 121→123 commit. The 123→132 +9 is fully allocated to four Synelnykove deaths, one Kharkiv Novobavarsky death and four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this third victim; the 148→421 bridge and the six later 421→427 additions are also mapped to other incidents. This third death is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "source_ids": [
+          "ZAP-ZAPORIZHIA-22-SUSPILNE-FINAL-3-2026-10-22",
+          "ZAP-ZAPORIZHIA-22-FEDOROV-2026-10-23",
+          "ZAP-ZAPORIZHIA-22-NPU-2026-10-23"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
@@ -3331,6 +3958,64 @@
           "SUMY-FARM-UP-2026-10-24"
         ],
         "ledger_effective_at": "2026-10-26"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
+    "incident_date": "2026-10-25",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian drone struck a lorry at one of DTEK Energy's coal-mining enterprises in Dnipropetrovsk region overnight on Oct. 25, killing driver Vitalii Shcherbyna while he was on duty. DTEK's public statement does not identify the settlement or district.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DTEK-SHCHERBYNA-ENERGO-2026-10-25",
+        "publisher": "DTEK Energo",
+        "source_type": "official_company_statement",
+        "published_at": "2026-10-25",
+        "url": "https://energo.dtek.com/media-center/press/vnaslidok-ataki-na-vugledobuvne-pidpriemstvo-dtek-energo-zaginuv-pratsivnik/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "DTEK states that a Russian drone struck a lorry at one of its coal-mining enterprises in Dnipropetrovsk region overnight on Oct. 25, killing driver Vitalii Shcherbyna while he was on duty."
+      },
+      {
+        "source_id": "DTEK-SHCHERBYNA-INTERFAX-2026-10-25",
+        "publisher": "Interfax-Ukraine, citing DTEK",
+        "source_type": "news_report",
+        "published_at": "2026-10-25T14:38:00+03:00",
+        "url": "https://interfax.com.ua/news/general/1225739.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports DTEK's confirmation of Shcherbyna's death in the lorry strike at a coal-mining enterprise."
+      }
+    ],
+    "last_verified_date": "2026-11-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER-REV-001",
+        "recorded_at": "2026-11-26",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Distinct DTEK coal-mine lorry-strike fatality confirmed by DTEK and Interfax-Ukraine. The Oct. 22 ≈123 baseline predates the death; mapped Oct. 25–28 increments identify other incidents and do not include it. No evidence places the death in the 148 baseline or the published 421 minimum. Keep ledger_effective_at null; documented in the incident ledger, not in the established public subtotal.",
+        "source_ids": [
+          "DTEK-SHCHERBYNA-ENERGO-2026-10-25",
+          "DTEK-SHCHERBYNA-INTERFAX-2026-10-25"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
@@ -11124,6 +11809,92 @@
     ]
   },
   {
+    "incident_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
+    "incident_date": "2026-11-24",
+    "location": {
+      "settlement": "Horodnia",
+      "district": null,
+      "region": "Chernihiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a woodworking enterprise in Horodnia on Nov. 24 killed a 61-year-old man, according to the National Police of Ukraine.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "HORODNIA-2026-11-25-NPU",
+        "publisher": "National Police of Ukraine, Chernihiv region",
+        "source_type": "official_statement",
+        "published_at": null,
+        "url": "https://npu.gov.ua/news/politsiia-dokumentuie-naslidky-vorozhykh-atak-po-myrnomu-naselenniu-chernihivshchyny-ie-zahyblyi",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one man killed at a woodworking enterprise in Horodnia."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "HORODNIA-2026-11-25-NPU"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER",
+    "incident_date": "2026-11-24",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 37-year-old off-duty rescuer was killed in a Russian attack in Kramatorsk on Nov. 24, according to Kramatorsk City Council.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-2026-11-24-COUNCIL",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/kramatorsk_rada/28691",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the death of a 37-year-old off-duty rescuer in Kramatorsk."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KRAMATORSK-2026-11-24-COUNCIL"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
     "incident_date": "2026-11-24",
     "location": {
@@ -11447,6 +12218,62 @@
     ]
   },
   {
+    "incident_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
+    "incident_date": "2026-11-25",
+    "location": {
+      "settlement": "Bylbasivka",
+      "district": "Sloviansk community",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a post office in Bylbasivka on the evening of Nov. 25, killing a woman and injuring three people. The strike caused a fire that damaged the building.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "BYLBASIVKA-DSNS-2026-11-26",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/dsns_telegram/81619",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "DSNS reports a drone strike on the post office in Bylbasivka, one woman killed and three people injured."
+      },
+      {
+        "source_id": "BYLBASIVKA-UP-2026-11-26",
+        "publisher": "Ukrainska Pravda, citing the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T10:56:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/11/26/8064746/",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the fatal drone strike on the Bylbasivka post office on the evening of Nov. 25."
+      }
+    ],
+    "last_verified_date": "2026-11-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE-REV-001",
+        "recorded_at": "2026-11-26T10:56:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "DSNS confirmed one woman killed in a separate Nov. 25 drone strike on the post office in Bylbasivka. This incident is distinct from the Nov. 25 central Sloviansk airstrike and the Nov. 26 Sloviansk airstrike. The death was reported after the 421 public-minimum update and raises the minimum by one.",
+        "source_ids": [
+          "BYLBASIVKA-DSNS-2026-11-26",
+          "BYLBASIVKA-UP-2026-11-26"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE",
     "incident_date": "2026-11-25",
     "location": {
@@ -11615,6 +12442,63 @@
     ]
   },
   {
+    "incident_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
+    "incident_date": "2026-11-25",
+    "location": {
+      "settlement": "Near Maslii",
+      "district": "Kharkiv district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a Volkswagen Crafter travelling on the Derhachi–Zolochiv road near the turn to Fesky, killing the 42-year-old driver. This is separate from the two people killed in a different attack on a car near Dovzhyk.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "MASLII-NPU-KHARKIV-2026-11-26",
+        "publisher": "National Police of Ukraine, Kharkiv region",
+        "source_type": "official_statement",
+        "published_at": "2026-11-26T09:42:00+02:00",
+        "url": "https://npu.gov.ua/news/piatero-liudei-zahynuly-shche-shestero-postrazhdaly-politseiski-dokumentuiut-naslidky-zbroinoi-ahresii-rf-na-kharkivshchyni",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Police report distinguishes the death of a 42-year-old driver near Maslii from the two deaths in the separate attack on a car near Dovzhyk."
+      },
+      {
+        "source_id": "MASLII-SUSPILNE-2026-11-26",
+        "publisher": "Suspilne Kharkiv, citing the Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik/",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Identifies the 42-year-old driver killed at about 11:30 near the turn to Fesky and separately identifies the two deaths near Dovzhyk."
+      }
+    ],
+    "last_verified_date": "2026-11-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK-REV-001",
+        "recorded_at": "2026-11-26T09:42:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Nov. 26 police update identifies a 42-year-old driver killed in a distinct drone strike near Maslii on Nov. 25. The two deaths near Dovzhyk are a separate incident. The driver was not part of the additions that raised the public minimum from 419 to 421; this separately documented death raises it by one.",
+        "source_ids": [
+          "MASLII-NPU-KHARKIV-2026-11-26",
+          "MASLII-SUSPILNE-2026-11-26"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT",
     "incident_date": "2026-11-25",
     "location": {
@@ -11753,229 +12637,73 @@
     ]
   },
   {
-    "incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL",
+    "incident_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK",
     "incident_date": "2026-11-26",
     "location": {
-      "settlement": "Kharkiv",
-      "district": "Novobavarsky district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian Shahed drone struck a multi-storey residential building, setting an apartment on the 15th floor on fire. Two people were killed and three injured.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KHARKIV-TEREKHOV-2026-11-26",
-        "publisher": "Kharkiv Mayor Ihor Terekhov",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/s/ihor_terekhov/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Official mayoral updates at 04:56 and 05:12 report two deaths and three injured."
-      },
-      {
-        "source_id": "KHARKIV-UP-2026-11-26",
-        "publisher": "Ukrainska Pravda",
-        "source_type": "news_report",
-        "published_at": "2026-11-26T07:09:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064721/",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports the two deaths in the Novobavarsky district strike."
-      }
-    ],
-    "last_verified_date": "2026-11-26",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL-REV-001",
-        "recorded_at": "2026-11-26T05:12:00+02:00",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Initial incident-level record created from the cited official report and corroborating coverage. No later count revision is currently recorded in this pilot batch. Historical running subtotal includes this death on 2026-11-26.",
-        "source_ids": [
-          "KHARKIV-TEREKHOV-2026-11-26",
-          "KHARKIV-UP-2026-11-26"
-        ],
-        "ledger_effective_at": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
-    "incident_date": "2026-10-25",
-    "location": {
-      "settlement": null,
+      "settlement": "Kryvyi Rih",
       "district": null,
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian drone struck a lorry at one of DTEK Energy's coal-mining enterprises in Dnipropetrovsk region overnight on Oct. 25, killing driver Vitalii Shcherbyna while he was on duty. DTEK's public statement does not identify the settlement or district.",
+    "incident_description": "Russian jet-powered drone attacks in Kryvyi Rih during the night of Nov. 26–27 killed one person. The regional administration and city Defense Council head reported one fatality. The person was not identified as military.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "DTEK-SHCHERBYNA-ENERGO-2026-10-25",
-        "publisher": "DTEK Energo",
-        "source_type": "official_company_statement",
-        "published_at": "2026-10-25",
-        "url": "https://energo.dtek.com/media-center/press/vnaslidok-ataki-na-vugledobuvne-pidpriemstvo-dtek-energo-zaginuv-pratsivnik/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status"
-        ],
-        "notes": "DTEK states that a Russian drone struck a lorry at one of its coal-mining enterprises in Dnipropetrovsk region overnight on Oct. 25, killing driver Vitalii Shcherbyna while he was on duty."
-      },
-      {
-        "source_id": "DTEK-SHCHERBYNA-INTERFAX-2026-10-25",
-        "publisher": "Interfax-Ukraine, citing DTEK",
+        "source_id": "KRYVYI-RIH-2026-11-27-INTERFAX",
+        "publisher": "Interfax-Ukraine, citing City Defense Council head Oleksandr Vilkul",
         "source_type": "news_report",
-        "published_at": "2026-10-25T14:38:00+03:00",
-        "url": "https://interfax.com.ua/news/general/1225739.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports DTEK's confirmation of Shcherbyna's death in the lorry strike at a coal-mining enterprise."
-      }
-    ],
-    "last_verified_date": "2026-11-26",
-    "revision_history": [
-      {
-        "revision_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER-REV-001",
-        "recorded_at": "2026-11-26",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Distinct DTEK coal-mine lorry-strike fatality confirmed by DTEK and Interfax-Ukraine. The Oct. 22 ≈123 baseline predates the death; mapped Oct. 25–28 increments identify other incidents and do not include it. No evidence places the death in the 148 baseline or the published 421 minimum. Keep ledger_effective_at null; documented in the incident ledger, not in the established public subtotal.",
-        "source_ids": [
-          "DTEK-SHCHERBYNA-ENERGO-2026-10-25",
-          "DTEK-SHCHERBYNA-INTERFAX-2026-10-25"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
-    "incident_date": "2026-11-25",
-    "location": {
-      "settlement": "Near Maslii",
-      "district": "Kharkiv district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone struck a Volkswagen Crafter travelling on the Derhachi–Zolochiv road near the turn to Fesky, killing the 42-year-old driver. This is separate from the two people killed in a different attack on a car near Dovzhyk.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "MASLII-NPU-KHARKIV-2026-11-26",
-        "publisher": "National Police of Ukraine, Kharkiv region",
-        "source_type": "official_statement",
-        "published_at": "2026-11-26T09:42:00+02:00",
-        "url": "https://npu.gov.ua/news/piatero-liudei-zahynuly-shche-shestero-postrazhdaly-politseiski-dokumentuiut-naslidky-zbroinoi-ahresii-rf-na-kharkivshchyni",
+        "published_at": "2026-11-27T09:19:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1243234.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Police report distinguishes the death of a 42-year-old driver near Maslii from the two deaths in the separate attack on a car near Dovzhyk."
+        "notes": "Reports one person killed in overnight jet-powered drone attacks in Kryvyi Rih."
       },
       {
-        "source_id": "MASLII-SUSPILNE-2026-11-26",
-        "publisher": "Suspilne Kharkiv, citing the Kharkiv Regional Prosecutor's Office",
+        "source_id": "KRYVYI-RIH-2026-11-27-UKRINFORM",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration",
         "source_type": "news_report",
-        "published_at": null,
-        "url": "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik/",
+        "published_at": "2026-11-27T09:32:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4189122-russian-shelling-of-dnipropetrovsk-region-kills-one-injures-several-in-more-than-20-attacks.html",
         "supports": [
+          "incident_identity",
           "death_count",
-          "corroboration",
-          "incident_identity"
+          "incident_date"
         ],
-        "notes": "Identifies the 42-year-old driver killed at about 11:30 near the turn to Fesky and separately identifies the two deaths near Dovzhyk."
-      }
-    ],
-    "last_verified_date": "2026-11-26",
-    "revision_history": [
+        "notes": "Reports one fatality in the regional administration's account of overnight attacks."
+      },
       {
-        "revision_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK-REV-001",
-        "recorded_at": "2026-11-26T09:42:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The Nov. 26 police update identifies a 42-year-old driver killed in a distinct drone strike near Maslii on Nov. 25. The two deaths near Dovzhyk are a separate incident. The driver was not part of the additions that raised the public minimum from 419 to 421; this separately documented death raises it by one.",
-        "source_ids": [
-          "MASLII-NPU-KHARKIV-2026-11-26",
-          "MASLII-SUSPILNE-2026-11-26"
-        ],
-        "ledger_effective_at": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
-    "incident_date": "2026-11-25",
-    "location": {
-      "settlement": "Bylbasivka",
-      "district": "Sloviansk community",
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone struck a post office in Bylbasivka on the evening of Nov. 25, killing a woman and injuring three people. The strike caused a fire that damaged the building.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "BYLBASIVKA-DSNS-2026-11-26",
-        "publisher": "State Emergency Service of Ukraine",
+        "source_id": "KRYVYI-RIH-2026-11-27-ODA",
+        "publisher": "Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/dsns_telegram/81619",
+        "url": "https://t.me/dnipropetrovskaODA/33628",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "DSNS reports a drone strike on the post office in Bylbasivka, one woman killed and three people injured."
-      },
-      {
-        "source_id": "BYLBASIVKA-UP-2026-11-26",
-        "publisher": "Ukrainska Pravda, citing the State Emergency Service",
-        "source_type": "news_report",
-        "published_at": "2026-11-26T10:56:00+02:00",
-        "url": "https://www.pravda.com.ua/news/2026/11/26/8064746/",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports the fatal drone strike on the Bylbasivka post office on the evening of Nov. 25."
+        "notes": "Official regional report includes one person killed in Kryvyi Rih."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
-        "revision_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE-REV-001",
-        "recorded_at": "2026-11-26T10:56:00+02:00",
+        "revision_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK-REV-001",
+        "recorded_at": "2026-12-03",
         "old_value": null,
         "new_value": 1,
-        "reason": "DSNS confirmed one woman killed in a separate Nov. 25 drone strike on the post office in Bylbasivka. This incident is distinct from the Nov. 25 central Sloviansk airstrike and the Nov. 26 Sloviansk airstrike. The death was reported after the 421 public-minimum update and raises the minimum by one.",
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
         "source_ids": [
-          "BYLBASIVKA-DSNS-2026-11-26",
-          "BYLBASIVKA-UP-2026-11-26"
+          "KRYVYI-RIH-2026-11-27-INTERFAX",
+          "KRYVYI-RIH-2026-11-27-UKRINFORM",
+          "KRYVYI-RIH-2026-11-27-ODA"
         ],
-        "ledger_effective_at": "2026-11-26"
+        "ledger_effective_at": "2026-11-27"
       }
     ]
   },
@@ -12030,62 +12758,6 @@
         "source_ids": [
           "SLOVIANSK-LIAKH-2026-11-26",
           "SLOVIANSK-UKRINFORM-2026-11-26"
-        ],
-        "ledger_effective_at": "2026-11-26"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE",
-    "incident_date": "2026-11-26",
-    "location": {
-      "settlement": "Komyshany",
-      "district": "Kherson community",
-      "region": "Kherson region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone struck a civilian vehicle in Komyshany on Nov. 26, killing a man at the scene. His identity and age were still being established in the regional administration's initial report.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KOMYSHANY-PROKUDIN-INTERFAX-2026-11-26",
-        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
-        "source_type": "news_report",
-        "published_at": "2026-11-26T11:49:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1242736.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Prokudin reported that a resident of Komyshany was killed in a drone attack on Nov. 26; identity and age were being established."
-      },
-      {
-        "source_id": "KOMYSHANY-PROKUDIN-TELEGRAM-2026-11-26",
-        "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/s/olexandrprokudin",
-        "supports": [
-          "death_count",
-          "incident_identity"
-        ],
-        "notes": "Prokudin's official Telegram channel reported the fatal drone attack in Komyshany on Nov. 26."
-      }
-    ],
-    "last_verified_date": "2026-11-26",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE-REV-001",
-        "recorded_at": "2026-11-26T11:49:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Prokudin confirmed a man killed in a distinct Nov. 26 drone attack in Komyshany. This is a new same-day incident, separate from the previous-day regional casualty roundup. The death was reported after the 421 public-minimum update and raises the minimum by one.",
-        "source_ids": [
-          "KOMYSHANY-PROKUDIN-INTERFAX-2026-11-26",
-          "KOMYSHANY-PROKUDIN-TELEGRAM-2026-11-26"
         ],
         "ledger_effective_at": "2026-11-26"
       }
@@ -12162,6 +12834,175 @@
     ]
   },
   {
+    "incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL",
+    "incident_date": "2026-11-26",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Novobavarsky district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian Shahed drone struck a multi-storey residential building, setting an apartment on the 15th floor on fire. Two people were killed and three injured.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHARKIV-TEREKHOV-2026-11-26",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/s/ihor_terekhov/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Official mayoral updates at 04:56 and 05:12 report two deaths and three injured."
+      },
+      {
+        "source_id": "KHARKIV-UP-2026-11-26",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T07:09:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064721/",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the two deaths in the Novobavarsky district strike."
+      }
+    ],
+    "last_verified_date": "2026-11-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL-REV-001",
+        "recorded_at": "2026-11-26T05:12:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Initial incident-level record created from the cited official report and corroborating coverage. No later count revision is currently recorded in this pilot batch. Historical running subtotal includes this death on 2026-11-26.",
+        "source_ids": [
+          "KHARKIV-TEREKHOV-2026-11-26",
+          "KHARKIV-UP-2026-11-26"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE",
+    "incident_date": "2026-11-26",
+    "location": {
+      "settlement": "Komyshany",
+      "district": "Kherson community",
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a civilian vehicle in Komyshany on Nov. 26, killing a man at the scene. His identity and age were still being established in the regional administration's initial report.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KOMYSHANY-PROKUDIN-INTERFAX-2026-11-26",
+        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T11:49:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1242736.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Prokudin reported that a resident of Komyshany was killed in a drone attack on Nov. 26; identity and age were being established."
+      },
+      {
+        "source_id": "KOMYSHANY-PROKUDIN-TELEGRAM-2026-11-26",
+        "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/s/olexandrprokudin",
+        "supports": [
+          "death_count",
+          "incident_identity"
+        ],
+        "notes": "Prokudin's official Telegram channel reported the fatal drone attack in Komyshany on Nov. 26."
+      }
+    ],
+    "last_verified_date": "2026-11-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-11-26T11:49:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Prokudin confirmed a man killed in a distinct Nov. 26 drone attack in Komyshany. This is a new same-day incident, separate from the previous-day regional casualty roundup. The death was reported after the 421 public-minimum update and raises the minimum by one.",
+        "source_ids": [
+          "KOMYSHANY-PROKUDIN-INTERFAX-2026-11-26",
+          "KOMYSHANY-PROKUDIN-TELEGRAM-2026-11-26"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
+    "incident_date": "2026-11-26",
+    "location": {
+      "settlement": "Odesa",
+      "district": null,
+      "region": "Odesa region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Odesa and its suburbs on Nov. 26 killed a 70-year-old man, according to Odesa Regional Military Administration head Oleh Kiper.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ODESA-2026-11-26-ODA",
+        "publisher": "Odesa Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/odeskaODA/22878",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports a 70-year-old man killed in the Nov. 26 attack on Odesa and its suburbs."
+      },
+      {
+        "source_id": "ODESA-2026-11-26-UP",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T15:06:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064800/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the death, citing Odesa Regional Military Administration."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "ODESA-2026-11-26-ODA",
+          "ODESA-2026-11-26-UP"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-26-DNIPRO-DISTRICT-ATTACK",
     "incident_date": "2026-11-26",
     "location": {
@@ -12205,629 +13046,358 @@
     ]
   },
   {
-    "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
-    "incident_date": "2026-10-17",
+    "incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
+    "incident_date": "2026-11-27",
     "location": {
-      "settlement": "Sloviansk",
-      "district": "Private residential sector",
-      "region": "Donetsk region",
+      "settlement": "Chernihiv",
+      "district": null,
+      "region": "Chernihiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A separate Russian airstrike hit private homes in Sloviansk at about 09:20 on Oct. 17, several hours after the 03:40 strike on two five-storey apartment buildings. Four FAB-250 bombs struck the private sector, damaging 22 homes. The State Emergency Service reported three people killed and two injured. This is a distinct incident from the nine-death high-rise strike. Together, the two Sloviansk incidents account for the 12 deaths listed by OHCHR for Oct. 17.",
-    "documented_deaths": 3,
+    "incident_description": "Russian drones attacked the grounds of an enterprise in Chernihiv on the morning of Nov. 27, causing a fire. A man later died in hospital. City and regional officials gave different ages for the victim, 40 and 46, and different injury counts. Available reports treat these as accounts of the same attack.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
+        "source_id": "CHERNIHIV-2026-11-27-UP",
+        "publisher": "Ukrainska Pravda, citing Chernihiv City Military Administration head Dmytro Bryzhynskyi",
+        "source_type": "news_report",
+        "published_at": "2026-11-27T11:39:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/27/8064927/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the enterprise attack and subsequent death of a man identified as 40."
+      },
+      {
+        "source_id": "CHERNIHIV-2026-11-28-INTERFAX",
+        "publisher": "Interfax-Ukraine, citing Chernihiv Regional Military Administration head Viacheslav Chaus",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T13:29:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1243877-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one man killed in the Chernihiv enterprise attack; gives his age as 46."
+      },
+      {
+        "source_id": "CHERNIHIV-2026-11-28-UKRINFORM",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T11:45:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4189520-eight-killed-ten-injured-in-russian-attacks-on-chernihiv-region-over-past-day.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the death in Chernihiv and the regional attack summary."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "CHERNIHIV-2026-11-27-UP",
+          "CHERNIHIV-2026-11-28-INTERFAX",
+          "CHERNIHIV-2026-11-28-UKRINFORM"
+        ],
+        "ledger_effective_at": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
+    "incident_date": "2026-11-27",
+    "location": {
+      "settlement": "Nizhyn",
+      "district": null,
+      "region": "Chernihiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on an enterprise in Nizhyn on Nov. 27 killed seven people and injured seven others. The final toll was reported on Nov. 28 after rescue operations ended.",
+    "documented_deaths": 7,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "NIZHYN-2026-11-28-INTERFAX",
+        "publisher": "Interfax-Ukraine, citing Chernihiv Regional Military Administration head Viacheslav Chaus",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T13:29:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1243877-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the final toll of seven killed in the Nizhyn enterprise strike."
+      },
+      {
+        "source_id": "NIZHYN-2026-11-28-UP",
+        "publisher": "Ukrainska Pravda, citing the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T09:50:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/11/28/8065082/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports seven people killed and seven injured; one person was rescued from under rubble."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 7,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "NIZHYN-2026-11-28-INTERFAX",
+          "NIZHYN-2026-11-28-UP"
+        ],
+        "ledger_effective_at": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
+    "incident_date": "2026-11-27",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A woman was killed in the overnight Russian attack on residential areas of Izium on Nov. 27, according to the State Emergency Service. Six other people were reported affected. Separate regional reports do not establish whether a group of six with acute stress reactions refers to the same people, and the figures are not combined.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "IZIUM-2026-11-27-DSNS",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": "2026-10-18",
-        "url": "https://t.me/s/dsns_telegram?before=78039",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Official DSNS channel reports three people killed and two injured after four aerial bombs struck Sloviansk's private sector the previous day; 22 homes were damaged and rescuers recovered one victim from rubble."
-      },
-      {
-        "source_id": "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
-        "publisher": "Suspilne Donbas, citing Sloviansk City Military Administration head Vadym Liakh and Donetsk regional DSNS",
-        "source_type": "news_report",
-        "published_at": "2026-10-18T12:51:00+03:00",
-        "url": "https://suspilne.media/donbas/1430075-okupanti-povtorno-atakuvali-slovansk-aviabombami-vidomo-pro-dvoh-zagiblih-ta-troh-poranenih/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Distinguishes the approximately 09:20 private-sector attack, which killed three people, from the separate 03:40 attack on two high-rise buildings."
-      },
-      {
-        "source_id": "SLOVIANSK-17-PRIVATE-UP-2026-10-18",
-        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh and DSNS",
-        "source_type": "news_report",
-        "published_at": "2026-10-18T12:34:00+03:00",
-        "url": "https://www.pravda.com.ua/news/2026/10/18/8058595/",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports the DSNS statement that three people were killed and two injured in the separate attack on the private sector; Liakh reported six deaths across the city at that point."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE-REV-001",
-        "recorded_at": "2026-10-18",
-        "old_value": null,
-        "new_value": 3,
-        "reason": "This is a separate Oct. 17 morning attack on Sloviansk's private residential sector, around 09:20, not the 03:40 strike on two five-storey apartment buildings whose final toll was nine. The State Emergency Service reported three killed and two injured; Suspilne and Ukrainska Pravda distinguish the private-sector strike from the high-rise attack. The two distinct incidents account for the 12 deaths listed by OHCHR for Sloviansk on Oct. 17. This three-death incident occurred before the Oct. 21 ≈105 snapshot, but that snapshot is a selected-incident aggregate without a complete roster. The Oct. 21 105→116 increase is allocated to the nine deaths in the separate high-rise strike and two Korotych deaths; it does not establish whether these three private-sector deaths were already in the 105 baseline. Keep ledger_effective_at null; this is a potential three-death inclusion gap, not a confirmed omission.",
-        "source_ids": [
-          "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
-          "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
-          "SLOVIANSK-17-PRIVATE-UP-2026-10-18"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
-    "incident_date": "2026-10-09",
-    "location": {
-      "settlement": "Kramatorsk",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian FPV drones struck two nine-storey residential buildings in Kramatorsk on Oct. 9, causing fires. Rescuers saved a woman born in 1972 and took her to hospital. They also found the body of a man born in 1941 in one of the buildings. The Donetsk regional State Emergency Service reported the incident; Ukrainian reporting and the October UN documentation record one man killed.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KRAMATORSK-09-DSNS-NOVOSTI-DON-2026-10-09",
-        "publisher": "Novosti Donbas, citing the press service of the State Emergency Service in Donetsk region",
-        "source_type": "news_report",
-        "published_at": "2026-10-09T13:07:00+03:00",
-        "url": "https://novosti.dn.ua/vijna/401922-rosijski-bezpilotnyky-vdaryly-po-bahatopoverhivkah-u-kramatorsku-vynykly-pozhezhi-ye-zagyblyj-ta-poranena/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Reports that FPV drones struck two nine-storey residential buildings, rescuers evacuated a woman born in 1972 and found the body of a man born in 1941; attributes the information to the Donetsk regional DSNS press service."
-      },
-      {
-        "source_id": "KRAMATORSK-09-DSNS-NEWS-DN-2026-10-09",
-        "publisher": "News Donbas, citing the State Emergency Service of Ukraine",
-        "source_type": "news_report",
-        "published_at": "2026-10-09T14:51:00+03:00",
-        "url": "https://news.dn.ua/news/fpv-droni-atakuvali-kramatorsk-ta-viklikali-pozhezh-u-bagatopoverh-vkah.html",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Separately reports the two residential-building fires, rescue of the 1972-born woman and discovery of the 1941-born man's body, attributing the report to DSNS."
-      },
-      {
-        "source_id": "KRAMATORSK-09-UN-LETTER-UKRAINE-2026-10-15",
-        "publisher": "Permanent Representative of Ukraine to the United Nations, letter A/81/436–S/2026/819",
-        "source_type": "official_statement",
-        "published_at": "2026-10-15",
-        "url": "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Ukraine's official letter to the UN states that on Oct. 9 in Kramatorsk, Russian FPV drone strikes caused fires in two nine-storey residential buildings and a man was killed. This is an official Ukrainian government submission, not an OHCHR verification or independent UN finding."
-      },
-      {
-        "source_id": "KRAMATORSK-09-OHCHR-OCT2026",
-        "publisher": "UN Human Rights Monitoring Mission in Ukraine",
-        "source_type": "international_monitoring_report",
         "published_at": null,
-        "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
+        "url": "https://t.me/dsns_telegram/81700",
         "supports": [
+          "incident_identity",
           "death_count",
-          "corroboration",
-          "evidence_classification"
+          "incident_date"
         ],
-        "notes": "OHCHR's October 2026 report identifies the Oct. 9 Kramatorsk FPV-drone strikes on two nine-storey residential buildings and records one man killed. This is the independent monitoring reference that prompted the local-source search; the local DSNS-attributed reports now corroborate the incident."
+        "notes": "Reports one woman killed in the overnight attack on residential areas of Izium."
+      },
+      {
+        "source_id": "IZIUM-2026-11-27-CMA",
+        "publisher": "Izium City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/izyum_official/49699",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the overnight attack and affected residents."
+      },
+      {
+        "source_id": "IZIUM-2026-11-27-KHARKIV-ODA",
+        "publisher": "Kharkiv Regional Military Administration",
+        "source_type": "official_statement",
+        "published_at": null,
+        "url": "https://kharkivoda.gov.ua/news/138112",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Separate summary reports six people with acute stress reactions; the available reports do not establish whether these are the same six affected people."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS-REV-001",
-        "recorded_at": "2026-10-09T13:07:00+03:00",
+        "revision_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK-REV-001",
+        "recorded_at": "2026-12-03",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Donetsk regional State Emergency Service reported that Russian FPV drones struck two nine-storey residential buildings in Kramatorsk, causing fires; rescuers saved a woman born in 1972 and found the body of a man born in 1941. Two local outlets reported the DSNS account. Ukraine's Oct. 14 letter to the UN also describes the Oct. 9 Kramatorsk FPV strikes on two nine-storey buildings and one man killed. OHCHR's October 2026 report independently records one man killed in the same representative incident. The death was reported before the Oct. 11 ≈80 selected-incident snapshot, but the visible snapshot does not itemize it and the 80→92 change list does not identify it. The later 148 baseline is a carried-forward aggregate without a complete incident roster. No dated project update establishes inclusion or exclusion. Keep ledger_effective_at null; this is a potential one-death historical-inclusion gap, not a confirmed omission.",
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
         "source_ids": [
-          "KRAMATORSK-09-DSNS-NOVOSTI-DON-2026-10-09",
-          "KRAMATORSK-09-DSNS-NEWS-DN-2026-10-09",
-          "KRAMATORSK-09-UN-LETTER-UKRAINE-2026-10-15",
-          "KRAMATORSK-09-OHCHR-OCT2026"
+          "IZIUM-2026-11-27-DSNS",
+          "IZIUM-2026-11-27-CMA",
+          "IZIUM-2026-11-27-KHARKIV-ODA"
         ],
-        "ledger_effective_at": null
+        "ledger_effective_at": "2026-11-27"
       }
     ]
   },
   {
-    "incident_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
-    "incident_date": "2026-10-08",
+    "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
+    "incident_date": "2026-11-27",
     "location": {
-      "settlement": "Bilenke",
+      "settlement": "Krasnopillia community",
       "district": null,
-      "region": "Donetsk region",
+      "region": "Sumy region",
       "country": "Ukraine"
     },
-    "incident_description": "A separate Russian strike hit Bilenke, a settlement in Kramatorsk community, on Oct. 8. Three residents were killed. Kramatorsk City Council's Oct. 9 incident-by-incident recap lists a 10:10 strike by two FAB-250 bombs and one FAB-500 that killed two men born in 1975 and 1976 and a woman born in 1955, damaging 22 houses. The council's Oct. 8 memorial statement and Suspilne Donbas identify the three deaths as occurring in Bilenke. This is separate from the 10:00 bus strike in central Kramatorsk and the 18:40 FPV strike on a car.",
-    "documented_deaths": 3,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KRAMATORSK-BILENKE-COUNCIL-MEMORIAL-2026-10-08",
-        "publisher": "Kramatorsk City Council",
-        "source_type": "official_statement",
-        "published_at": "2026-10-08T20:42:00+03:00",
-        "url": "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Official memorial statement says three people were killed in the separate attack on Bilenke, in addition to at least 30 killed in the bus strike and two killed in a drone attack on a car in central Kramatorsk."
-      },
-      {
-        "source_id": "KRAMATORSK-BILENKE-COUNCIL-RECAP-2026-10-09",
-        "publisher": "Kramatorsk City Council",
-        "source_type": "official_statement",
-        "published_at": "2026-10-09T18:53:00+03:00",
-        "url": "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
-        "supports": [
-          "death_count",
-          "incident_identity",
-          "corroboration"
-        ],
-        "notes": "The incident-by-incident recap lists a separate 10:10 strike by two FAB-250 bombs and one FAB-500 that killed two men born in 1975 and 1976 and a woman born in 1955; 22 houses were damaged."
-      },
-      {
-        "source_id": "KRAMATORSK-BILENKE-SUSPILNE-2026-10-09",
-        "publisher": "Suspilne Donbas, citing Kramatorsk City Military Administration head Oleksandr Honcharenko",
-        "source_type": "news_report",
-        "published_at": "2026-10-09",
-        "url": "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Separately reports that a morning strike on the private sector in Bilenke killed three civilians, citing the city military administration head."
-      },
-      {
-        "source_id": "KRAMATORSK-BILENKE-RBC-2026-10-08",
-        "publisher": "RBC-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "news_report",
-        "published_at": "2026-10-08T13:14:00+03:00",
-        "url": "https://www.rbc.ua/rus/news/rf-vbila-30-lyudey-udarom-avtobusu-kramatorsku-1791453837.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "The 13:14 update reports three people killed in a separate Russian strike on Bilenke, citing the Donetsk regional administration head. This is the earliest source timestamp reflected in the incident's initial revision."
-      },
-      {
-        "source_id": "KRAMATORSK-REGIONAL-ADMIN-2026-10-09",
-        "publisher": "Donetsk Regional State Administration",
-        "source_type": "official_statement",
-        "published_at": "2026-10-09T10:00:00+03:00",
-        "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-9-zhovtnia-09-10-26",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "The Oct. 9 regional update reports 32 killed in Kramatorsk and three in Bilenke. This is consistent with the City Council's itemization of 30 bus deaths plus two evening-car deaths in Kramatorsk, and three separate Bilenke deaths. It is an aggregate cross-check, not an additional casualty count."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE-REV-001",
-        "recorded_at": "2026-10-08T13:14:00+03:00",
-        "old_value": null,
-        "new_value": 3,
-        "reason": "Kramatorsk City Council's Oct. 8 memorial statement and Oct. 9 detailed recap, plus Suspilne Donbas, establish three deaths in the separate Bilenke strike. The Oct. 11 ≈80 snapshot explicitly labels 33 deaths as the Kramatorsk bus strike. Interfax's contemporaneous Oct. 8 report says the SES also gave 33 for the bus strike and separately reported three deaths in Bilenke. The later City Council recap and Oct. 26 police response establish 30 bus deaths. The 33 bus-strike figure remains a conflicting official report, not evidence that Bilenke victims were necessarily included. The Oct. 11 snapshot does not establish whether the three Bilenke deaths were separately included in the subtotal. Keep ledger_effective_at null; this remains an unresolved historical-inclusion question, not a confirmed omission.",
-        "source_ids": [
-          "KRAMATORSK-BILENKE-COUNCIL-MEMORIAL-2026-10-08",
-          "KRAMATORSK-BILENKE-COUNCIL-RECAP-2026-10-09",
-          "KRAMATORSK-BILENKE-SUSPILNE-2026-10-09",
-          "KRAMATORSK-BILENKE-RBC-2026-10-08"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
-    "incident_date": "2026-10-08",
-    "location": {
-      "settlement": "Kramatorsk",
-      "district": "Central Kramatorsk",
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "At about 18:40 on Oct. 8, a Russian FPV drone struck a civilian car in central Kramatorsk, killing two men born in 1979 and 1987. Kramatorsk City Council reported the two deaths in its Oct. 8 memorial statement and Oct. 9 incident-by-incident recap; Suspilne Donbas also reported two people killed in the separate drone attack on a civilian car. This is distinct from the 10:00 bus strike and the 10:10 Bilenke attack.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KRAMATORSK-CAR-COUNCIL-MEMORIAL-2026-10-08",
-        "publisher": "Kramatorsk City Council",
-        "source_type": "official_statement",
-        "published_at": "2026-10-08T20:42:00+03:00",
-        "url": "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Official memorial statement separately reports two people killed when a drone struck a car in central Kramatorsk, in addition to the bus strike and the Bilenke attack."
-      },
-      {
-        "source_id": "KRAMATORSK-CAR-COUNCIL-RECAP-2026-10-09",
-        "publisher": "Kramatorsk City Council",
-        "source_type": "official_statement",
-        "published_at": "2026-10-09T18:53:00+03:00",
-        "url": "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "The council's detailed recap says an FPV drone struck a car at 18:40 and killed two men born in 1979 and 1987."
-      },
-      {
-        "source_id": "KRAMATORSK-CAR-SUSPILNE-2026-10-09",
-        "publisher": "Suspilne Donbas",
-        "source_type": "news_report",
-        "published_at": "2026-10-09",
-        "url": "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports two people killed in the separate evening FPV-drone attack on a civilian car in central Kramatorsk."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE-REV-001",
-        "recorded_at": "2026-10-08T18:40:00+03:00",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "The Kramatorsk City Council's Oct. 8 memorial statement and Oct. 9 detailed recap separately report two people killed when an FPV drone struck a civilian car in central Kramatorsk at 18:40. Suspilne Donbas independently reports the two deaths. The Oct. 9 citywide total of 32 killed in Kramatorsk is consistent with 30 bus deaths plus these two car deaths. The Oct. 11 ≈80 snapshot's named 33-death bus-strike row does not identify the evening car attack. Whether these two deaths entered the 148 baseline or 421 carry-forward remains unknown. Keep null; this is a potential historical-inclusion gap, not a confirmed omission.",
-        "source_ids": [
-          "KRAMATORSK-CAR-COUNCIL-MEMORIAL-2026-10-08",
-          "KRAMATORSK-CAR-COUNCIL-RECAP-2026-10-09",
-          "KRAMATORSK-CAR-SUSPILNE-2026-10-09"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
-    "incident_date": "2026-10-21",
-    "location": {
-      "settlement": "Druzhkivka",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian attack killed one resident in Druzhkivka on Oct. 21, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+    "incident_description": "A Russian guided aerial bomb struck a residential area in Krasnopillia community on Nov. 27, killing a 62-year-old woman. Sumy Regional Police confirmed the death on Nov. 30.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "DON-DRUZHKIVKA-FPV-NPU-2026-10-22",
-        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_id": "KRASNOPILLIA-2026-11-30-NPU",
+        "publisher": "National Police of Ukraine, Sumy region",
         "source_type": "official_statement",
-        "published_at": "2026-10-22T09:40:00+03:00",
-        "url": "https://npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "published_at": "2026-11-30T06:55:00+02:00",
+        "url": "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-rosiiskykh-obstriliv-sumshchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The police report says Russian forces killed one person in Druzhkivka with an FPV drone."
+        "notes": "Confirms one person killed in the Nov. 27 attack."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
-        "revision_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE-REV-001",
-        "recorded_at": "2026-10-22",
+        "revision_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL-REV-001",
+        "recorded_at": "2026-12-03",
         "old_value": null,
         "new_value": 1,
-        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
         "source_ids": [
-          "DON-DRUZHKIVKA-FPV-NPU-2026-10-22"
+          "KRASNOPILLIA-2026-11-30-NPU"
         ],
-        "ledger_effective_at": null
+        "ledger_effective_at": "2026-11-28"
       }
     ]
   },
   {
-    "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
-    "incident_date": "2026-10-22",
+    "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
+    "incident_date": "2026-11-28",
     "location": {
-      "settlement": "Kramatorsk",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
+      "settlement": "Kyiv",
+      "district": "Solomiansky district",
+      "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "One person was killed in the private sector of Kramatorsk overnight into Oct. 22. Donetsk Regional Military Administration head Vadym Filashkin included one Kramatorsk death in his Oct. 21 regional toll; the National Police reported the overnight death on Oct. 22.",
+    "incident_description": "Russian drone debris partially destroyed a two-storey administrative building in Kyiv's Solomiansky district on Nov. 28. A woman was found dead under the rubble.",
     "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "DON-KRAMATORSK-OVERNIGHT-NPU-2026-10-22",
-        "publisher": "National Police of Ukraine, Donetsk region",
-        "source_type": "official_statement",
-        "published_at": "2026-10-22T09:40:00+03:00",
-        "url": "https://npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "The police report says one person died overnight in the private sector of Kramatorsk."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE-REV-001",
-        "recorded_at": "2026-10-22",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
-        "source_ids": [
-          "DON-KRAMATORSK-OVERNIGHT-NPU-2026-10-22"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
-    "incident_date": "2026-10-21",
-    "location": {
-      "settlement": "Kushuhum",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian guided aerial bomb killed a 68-year-old man in Kushuhum on Oct. 21, according to Zaporizhia regional authorities and police.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-KUSHUHUM-21-FEDOROV-2026-10-22",
-        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-22",
-        "url": "https://t.me/ivan_fedorov_zp/49091",
-        "supports": [
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Fedorov's Oct. 22 daily report covers the previous day's attacks and three deaths in Zaporizhia region."
-      },
-      {
-        "source_id": "ZAP-KUSHUHUM-21-NPU-2026-10-22",
-        "publisher": "National Police of Ukraine, Zaporizhia region",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-22",
-        "url": "https://t.me/s/police_zp_news/27348",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "The police report identifies a 68-year-old man killed by a guided aerial bomb in Kushuhum."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE-REV-001",
-        "recorded_at": "2026-10-22",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
-        "source_ids": [
-          "ZAP-KUSHUHUM-21-FEDOROV-2026-10-22",
-          "ZAP-KUSHUHUM-21-NPU-2026-10-22"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
-    "incident_date": "2026-10-21",
-    "location": {
-      "settlement": null,
-      "district": null,
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian FPV drone struck a civilian car on the road between Komyshuvakha and Shchaslyve on Oct. 21, killing a man and a woman, according to Zaporizhia regional authorities and police.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-CAR-21-FEDOROV-2026-10-22",
-        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-22",
-        "url": "https://t.me/ivan_fedorov_zp/49091",
-        "supports": [
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Fedorov's Oct. 22 daily report covers the previous day's attacks and three deaths in Zaporizhia region."
-      },
-      {
-        "source_id": "ZAP-CAR-21-NPU-2026-10-22",
-        "publisher": "National Police of Ukraine, Zaporizhia region",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-22",
-        "url": "https://t.me/s/police_zp_news/27348",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "The police report says a civilian car was struck by an FPV drone between Komyshuvakha and Shchaslyve, killing a couple."
-      }
-    ],
-    "last_verified_date": "2026-11-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE-REV-001",
-        "recorded_at": "2026-10-22",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "The Oct. 22 121→123 increase is now directly attributed to the two Zaporizhia city victims, not this incident. The 123→132 +4 is allocated to four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this incident; the mapped 148→421 carry-forward and the six later 421→427 additions are also separate, dated incidents. This is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
-        "source_ids": [
-          "ZAP-CAR-21-FEDOROV-2026-10-22",
-          "ZAP-CAR-21-NPU-2026-10-22"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
-    "incident_date": "2026-10-22",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": null,
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian forces attacked Zaporizhia with four Banderol missiles on Oct. 22. A strike near a private residential area killed a 37-year-old man, his 38-year-old wife and a 69-year-old woman, according to the regional administration and police.",
-    "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "ZAP-ZAPORIZHIA-22-FEDOROV-2026-10-23",
-        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-23",
-        "url": "https://t.me/ivan_fedorov_zp/49097",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Fedorov's Oct. 23 daily report says three people were killed in attacks on Zaporizhia and the district, including the previous evening's four-missile strike on the city."
-      },
-      {
-        "source_id": "ZAP-ZAPORIZHIA-22-NPU-2026-10-23",
-        "publisher": "National Police of Ukraine, Zaporizhia region",
-        "source_type": "official_statement",
-        "published_at": "2026-10-23T09:56:00+03:00",
-        "url": "https://npu.gov.ua/news/na-zaporizhzhi-cherez-rosiiski-ataky-zahynulo-troie-liudei-shche-odna-otrymala-poranennia-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "The police report identifies three people killed in the Oct. 22 evening missile strike near private homes in Zaporizhia."
-      },
-      {
-        "source_id": "ZAP-ZAPORIZHIA-22-SUSPILNE-INITIAL-2-2026-10-22",
-        "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_id": "KYIV-2026-11-28-UP",
+        "publisher": "Ukrainska Pravda, citing Kyiv City Military Administration and the mayor",
         "source_type": "news_report",
-        "published_at": "2026-10-22T15:30:00Z",
-        "url": "https://t.me/s/suspilnezaporizhzhya/63838",
-        "supports": [
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Initial report said two people were killed in the Oct. 22 Zaporizhia strike. Subsequent official police reporting confirmed a final toll of three."
-      },
-      {
-        "source_id": "ZAP-ZAPORIZHIA-22-SUSPILNE-FINAL-3-2026-10-22",
-        "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
-        "source_type": "news_report",
-        "published_at": "2026-10-22T18:22:00Z",
-        "url": "https://t.me/s/suspilnezaporizhzhya/63846",
-        "supports": [
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "At 18:22 on Oct. 22, Suspilne reported the toll had risen to three, adding a 69-year-old woman to the two initial victims."
-      },
-      {
-        "source_id": "ZAP-ZAPORIZHIA-22-OVA-INITIAL-2-2026-10-22",
-        "publisher": "Zaporizhia Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-10-22",
-        "url": "https://t.me/zoda_gov_ua/68556",
+        "published_at": "2026-11-28T17:42:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/index.amp",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The regional administration reported two people killed in a strike on a private house: a 37-year-old man and a 38-year-old woman."
+        "notes": "Reports one woman killed in the Solomiansky district incident."
+      },
+      {
+        "source_id": "KYIV-SOLOMIANSKY-2026-11-28-UKRINFORM",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T19:28:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4189620-russian-strike-on-kyiv-kills-woman-injures-several-in-solomianskyi-district.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the fatality in the Solomiansky district attack."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-03",
     "revision_history": [
       {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE-REV-001",
-        "recorded_at": "2026-10-22T16:52:18Z",
+        "revision_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS-REV-001",
+        "recorded_at": "2026-12-03",
         "old_value": null,
-        "new_value": 2,
-        "reason": "The Zaporizhia Regional Military Administration's Oct. 22 post reports two people killed in a strike on a private house: a 37-year-old man and a 38-year-old woman. The archived dashboard commit 93499a33c356c6766545f03e12dabf513025cc56, timestamped 16:52:18 UTC, moves the nationwide minimum from 121 to 123; the contemporaneous project update explicitly attributes that +2 to these two victims. Their inclusion in the public subtotal is established.",
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
         "source_ids": [
-          "ZAP-ZAPORIZHIA-22-OVA-INITIAL-2-2026-10-22",
-          "ZAP-ZAPORIZHIA-22-SUSPILNE-INITIAL-2-2026-10-22"
+          "KYIV-2026-11-28-UP",
+          "KYIV-SOLOMIANSKY-2026-11-28-UKRINFORM"
         ],
-        "ledger_effective_at": "2026-10-22"
+        "ledger_effective_at": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE",
+    "incident_date": "2026-11-28",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Sviatoshynsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attack in Kyiv's Sviatoshynsky district on Nov. 28 killed a 47-year-old woman and injured a 17-year-old boy, according to Kyiv Police.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-11-28-INTERFAX",
+        "publisher": "Interfax-Ukraine, citing Kyiv Police",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T19:50:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1243937.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports a 47-year-old woman killed and a 17-year-old boy injured."
       },
       {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE-REV-002",
-        "recorded_at": "2026-10-22T18:22:00Z",
-        "old_value": 2,
-        "new_value": 3,
-        "reason": "Suspilne reported at 18:22 UTC on Oct. 22 that a 69-year-old woman had also died, raising the incident toll to three. This was after the 16:52:18 UTC 121→123 commit. The 123→132 +9 is fully allocated to four Synelnykove deaths, one Kharkiv Novobavarsky death and four Oct. 23 incidents in Chernihiv, Dnipro, Kramatorsk and Sloviansk. The itemized 123→148 additions do not include this third victim; the 148→421 bridge and the six later 421→427 additions are also mapped to other incidents. This third death is an established exclusion from the public 427 minimum. Keep ledger_effective_at null.",
-        "source_ids": [
-          "ZAP-ZAPORIZHIA-22-SUSPILNE-FINAL-3-2026-10-22",
-          "ZAP-ZAPORIZHIA-22-FEDOROV-2026-10-23",
-          "ZAP-ZAPORIZHIA-22-NPU-2026-10-23"
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-11-28-UKRINFORM",
+        "publisher": "Ukrinform, citing Kyiv Police",
+        "source_type": "news_report",
+        "published_at": "2026-11-28T19:53:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4189635-u-kievi-kilkist-postrazdalih-ceres-rosijskoi-ataki-zrosla-do-patoh-odna-ludina-zaginula.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
         ],
-        "ledger_effective_at": null
+        "notes": "Corroborates the fatality in the Sviatoshynsky district incident."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KYIV-SVIATOSHYNSKY-2026-11-28-INTERFAX",
+          "KYIV-SVIATOSHYNSKY-2026-11-28-UKRINFORM"
+        ],
+        "ledger_effective_at": "2026-11-28"
       }
     ]
   },
@@ -12897,6 +13467,376 @@
           "DNIPRO-POLIA-2026-11-29-DNIPROPETROVSK-POLICE",
           "DNIPRO-POLIA-2026-11-29-HANZHA-TELEGRAM",
           "DNIPRO-POLIA-2026-11-29-UKRINFORM"
+        ],
+        "ledger_effective_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE",
+    "incident_date": "2026-11-29",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a shop in Kramatorsk on Nov. 29, killing a woman, according to Donetsk Regional Police.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-2026-11-30-POLICE",
+        "publisher": "Donetsk Regional Police",
+        "source_type": "official_statement",
+        "published_at": "2026-11-30T10:00:00+02:00",
+        "url": "https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports a woman killed in a shop struck by a Russian FPV drone."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KRAMATORSK-2026-11-30-POLICE"
+        ],
+        "ledger_effective_at": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ODE-ODESA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+    "incident_date": "2026-11-29",
+    "location": {
+      "settlement": "Odesa",
+      "district": null,
+      "region": "Odesa region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian overnight attack on Odesa on Nov. 29 damaged a multi-storey residential building and killed an elderly woman, according to Odesa City Military Administration head Serhii Lysak.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ODESA-2026-11-29-MVA-3799",
+        "publisher": "Odesa City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/odesaMVA/3799",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the overnight attack on a residential building and fatality."
+      },
+      {
+        "source_id": "ODESA-2026-11-29-MVA-3801",
+        "publisher": "Odesa City Military Administration head Serhii Lysak",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/odesaMVA/3801",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Confirms the elderly woman was killed."
+      },
+      {
+        "source_id": "ODESA-2026-11-29-UNN",
+        "publisher": "UNN",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://unn.ua/en/news/night-attack-on-odesa-claims-the-life-of-an-elderly-woman",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one elderly woman killed in the overnight attack."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-ODE-ODESA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "ODESA-2026-11-29-MVA-3799",
+          "ODESA-2026-11-29-MVA-3801",
+          "ODESA-2026-11-29-UNN"
+        ],
+        "ledger_effective_at": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK",
+    "incident_date": "2026-11-29",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Vinnytsia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack in Vinnytsia region on Nov. 29 killed a man and a woman. A residential building was damaged and two minibuses caught fire nearby. The report did not identify the community or settlement.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "VINNYTSIA-2026-11-29-ZABOLOTNA",
+        "publisher": "Vinnytsia Regional Military Administration head Natalia Zabolotna",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/NataliaZabolotna_VinODA/28450",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports two people killed in the regional attack."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-UP",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": "2026-11-29T16:49:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065224/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the two deaths, citing the regional administration."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-REUTERS",
+        "publisher": "Reuters",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Provides broader reporting on the Nov. 29 attacks; used as corroborating coverage."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "VINNYTSIA-2026-11-29-ZABOLOTNA",
+          "VINNYTSIA-2026-11-29-UP",
+          "VINNYTSIA-2026-11-29-REUTERS"
+        ],
+        "ledger_effective_at": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+    "incident_date": "2026-11-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian overnight attack on Zaporizhia on Nov. 29 killed a woman. A 14-year-old girl was rescued from beneath the rubble.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAPORIZHIA-2026-11-29-ODA",
+        "publisher": "Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/zoda_gov_ua/69403",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports one woman killed in the overnight attack."
+      },
+      {
+        "source_id": "ZAPORIZHIA-2026-11-29-FEDOROV",
+        "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/ivan_fedorov_zp/49302",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the fatality and rescue of a 14-year-old girl."
+      },
+      {
+        "source_id": "ZAPORIZHIA-2026-11-29-UNN",
+        "publisher": "UNN",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://unn.ua/en/news/strike-on-zaporizhzhia-a-woman-was-killed-a-child-was-pulled-from-the-rubble",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Corroborates the death and rescue."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "ZAPORIZHIA-2026-11-29-ODA",
+          "ZAPORIZHIA-2026-11-29-FEDOROV",
+          "ZAPORIZHIA-2026-11-29-UNN"
+        ],
+        "ledger_effective_at": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRASNOTORKA-2026-11-30-CIVILIAN-CAR-DRONE-STRIKE",
+    "incident_date": "2026-11-30",
+    "location": {
+      "settlement": "Krasnotorka",
+      "district": "Kramatorsk community",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a VAZ-2107 car moving through Krasnotorka in the Kramatorsk community at about 12:10 on Nov. 30, killing three civilians, according to Kramatorsk City Council.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KRASNOTORKA-2026-11-30-COUNCIL",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-11-30T15:19:00+02:00",
+        "url": "https://krm.gov.ua/u-kramatorskurosiyany-prodovzhuyut-polyuvaty-na-tsyvilni-avtomobili-shhe-troye-lyudej-zagynuly/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports three civilians killed in a drone strike on a car in Krasnotorka."
+      },
+      {
+        "source_id": "KRASNOTORKA-2026-11-30-UKRINFORM",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-11-30T16:03:00+02:00",
+        "url": "https://www.ukrinform.ua/amp/rubric-economy/4190096-u-kramatorsku-bezpilotnik-atakuvav-avtomobil-troe-civilnih-zagинuli.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports three civilians killed in the attack on a car."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRASNOTORKA-2026-11-30-CIVILIAN-CAR-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KRASNOTORKA-2026-11-30-COUNCIL",
+          "KRASNOTORKA-2026-11-30-UKRINFORM"
+        ],
+        "ledger_effective_at": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-CHUHUIV-2026-11-30-ENTERPRISE-STRIKE",
+    "incident_date": "2026-11-30",
+    "location": {
+      "settlement": "Chuhuiv",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on an enterprise in Chuhuiv on Nov. 30 killed one person and injured another, according to Kharkiv Regional Military Administration head Oleh Synehubov. Earlier reports of a person trapped under rubble were superseded by the later confirmation.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "CHUHUIV-2026-11-30-SYNEHUBOV",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-30T12:04:00+02:00",
+        "url": "https://t.me/synegubov/28201",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Confirms one person killed and one injured in the enterprise strike."
+      },
+      {
+        "source_id": "CHUHUIV-2026-11-30-INTERFAX",
+        "publisher": "Interfax-Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-11-30T12:30:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1244375-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports the fatality in the Chuhuiv enterprise strike."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-CHUHUIV-2026-11-30-ENTERPRISE-STRIKE-REV-001",
+        "recorded_at": "2026-12-03",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger during the Dec. 3 reconciliation audit. The Method page had already included this death or group of deaths in its dated public running minimum. This record fills the incident-level ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "CHUHUIV-2026-11-30-SYNEHUBOV",
+          "CHUHUIV-2026-11-30-INTERFAX"
         ],
         "ledger_effective_at": "2026-11-30"
       }
@@ -13180,62 +14120,6 @@
     ]
   },
   {
-    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
-    "incident_date": "2026-12-02",
-    "location": {
-      "settlement": "Kyiv",
-      "district": "Sviatoshynsky district",
-      "region": "Kyiv city",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian attack debris struck a nine-storey residential building in Kyiv's Sviatoshynsky district on Dec. 2, starting fires on balconies. One person who had been hospitalized in serious condition later died, according to Kyiv Mayor Vitali Klitschko.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T13:49:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko",
-        "supports": [
-          "incident_identity",
-          "incident_date"
-        ],
-        "notes": "Klitschko reported debris striking a nine-storey residential building and balcony fires. The exact post URL was not recovered."
-      },
-      {
-        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T15:25:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko",
-        "supports": [
-          "death_count",
-          "count_revision",
-          "incident_identity"
-        ],
-        "notes": "Klitschko reported that one person hospitalized in serious condition after the attack had died. The preceding updates identify the seriously injured patient as one of those hospitalized after the Sviatoshynsky incident. The exact post URL was not recovered."
-      }
-    ],
-    "last_verified_date": "2026-12-02",
-    "revision_history": [
-      {
-        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE-REV-001",
-        "recorded_at": "2026-12-02T15:25:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added once to the public working minimum on Dec. 2 after the mayor confirmed that a person hospitalized in serious condition after this Sviatoshynsky district incident had died. The earlier injury reports are not counted separately. The death is linked to the original incident, not recorded as a new hospital incident.",
-        "source_ids": [
-          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
-          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525"
-        ],
-        "ledger_effective_at": "2026-12-02"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
     "incident_date": "2026-12-02",
     "location": {
@@ -13316,6 +14200,62 @@
         "reason": "Added two deaths to the public working minimum on Dec. 2 after Kyiv Mayor Vitali Klitschko reported two bodies found at the Holosiivsky district roadway and fire incident. This is distinct from the earlier Sviatoshynsky residential-building and Dniprovsky infrastructure-facility incidents. Klitschko's 16:31 citywide total of four predates this 17:09 report, so these are additional deaths, not a duplicate of the earlier four.",
         "source_ids": [
           "KYIV-HOLOSIIVSKY-2026-12-02-KLITSCHKO-1709"
+        ],
+        "ledger_effective_at": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Sviatoshynsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attack debris struck a nine-storey residential building in Kyiv's Sviatoshynsky district on Dec. 2, starting fires on balconies. One person who had been hospitalized in serious condition later died, according to Kyiv Mayor Vitali Klitschko.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T13:49:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported debris striking a nine-storey residential building and balcony fires. The exact post URL was not recovered."
+      },
+      {
+        "source_id": "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:25:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "Klitschko reported that one person hospitalized in serious condition after the attack had died. The preceding updates identify the seriously injured patient as one of those hospitalized after the Sviatoshynsky incident. The exact post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE-REV-001",
+        "recorded_at": "2026-12-02T15:25:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added once to the public working minimum on Dec. 2 after the mayor confirmed that a person hospitalized in serious condition after this Sviatoshynsky district incident had died. The earlier injury reports are not counted separately. The death is linked to the original incident, not recorded as a new hospital incident.",
+        "source_ids": [
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1349",
+          "KYIV-SVIATOSHYNSKY-2026-12-02-KLITSCHKO-1525"
         ],
         "ledger_effective_at": "2026-12-02"
       }
@@ -13438,49 +14378,6 @@
     ]
   },
   {
-    "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
-    "incident_date": "2026-12-03",
-    "location": {
-      "settlement": "Novooleksandrivka",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian strike on Novooleksandrivka in Zaporizhia district on Dec. 3 killed one man, according to acting Zaporizhia Regional Military Administration head Mykhailo Semikin.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-03T00:19:00+02:00",
-        "url": "https://t.me/zoda_gov_ua",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "The official channel reported one man killed in a strike on Novooleksandrivka. The specific post URL was not recovered."
-      }
-    ],
-    "last_verified_date": "2026-12-03",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE-REV-001",
-        "recorded_at": "2026-12-03T00:19:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one death to the public minimum on Dec. 3 after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a man had been killed in a Russian strike on Novooleksandrivka. No additional casualties were stated in the initial report.",
-        "source_ids": [
-          "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001"
-        ],
-        "ledger_effective_at": "2026-12-03"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
     "incident_date": "2026-12-03",
     "location": {
@@ -13555,6 +14452,49 @@
         "reason": "Revised the Oasis shopping-centre death toll from three to four after Kyiv Mayor Vitali Klitschko reported four killed at the Obolon shopping centre. He also reported injured people receiving medical care.",
         "source_ids": [
           "KYIV-OASIS-2026-12-03-KLITSCHKO-0914"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": "Novooleksandrivka",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on Novooleksandrivka in Zaporizhia district on Dec. 3 killed one man, according to acting Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T00:19:00+02:00",
+        "url": "https://t.me/zoda_gov_ua",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The official channel reported one man killed in a strike on Novooleksandrivka. The specific post URL was not recovered."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE-REV-001",
+        "recorded_at": "2026-12-03T00:19:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death to the public minimum on Dec. 3 after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a man had been killed in a Russian strike on Novooleksandrivka. No additional casualties were stated in the initial report.",
+        "source_ids": [
+          "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001"
         ],
         "ledger_effective_at": "2026-12-03"
       }

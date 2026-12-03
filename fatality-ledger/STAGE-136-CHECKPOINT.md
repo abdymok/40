@@ -1,3 +1,5 @@
+> **Stage 138 status update — Dec. 3:** Seven of the eight revisions reviewed below are now established exclusions from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The only unresolved case is the Kyiv Oct. 8 citywide one-death row. See `STAGE-138-CHECKPOINT.md`.
+
 # Stage 136 checkpoint — Oct. 11 baseline review of eight open revisions
 
 Date: Dec. 3, 2026

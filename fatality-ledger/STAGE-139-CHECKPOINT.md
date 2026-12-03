@@ -5,6 +5,7 @@
 - Public documented minimum: 493 civilian fatalities.
 - Incident ledger: 220 records, 559 source records, 539 final documented deaths.
 - Net public-to-ledger difference: 46.
+- Revision history: 286 entries, 239 with a confirmed ledger-effective date and 47 retained as null.
 - Date-by-date ledger table: 58 incident dates, 539 deaths.
 - The earlier 513 ledger figure is an intermediate pre-backfill snapshot and is superseded.
 

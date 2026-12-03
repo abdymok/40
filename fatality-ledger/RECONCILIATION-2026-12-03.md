@@ -3,7 +3,7 @@
 **Status:** Reconciled the Dec. 2 National Opera fatality and one additional Holosiivsky district death, the Dec. 3 Novooleksandrivka fatality, the revised six-person toll from the Dec. 2 Zaporizhia city attacks, and the four deaths reported at the Oasis shopping centre in Kyiv. The Ministry of Culture's official Dec. 2 statement identifies National Opera musician Oleksandr Melnyk as one of the deaths in the nine-person Dec. 2 Kyiv citywide toll; he is now recorded once as a distinct incident. The Holosiivsky district head's later report identifies one additional death beyond the two already assigned to the roadway-debris site, leaving one death in the mayor's nine-person citywide aggregate unassigned. The Ministry of Internal Affairs separately reported ten deaths in Kyiv. The tenth person's incident attribution and civilian status remain unresolved, so the higher aggregate is not added. KMVA later reported five deaths citywide in Kyiv; the fifth remains unattributed to a distinct strike site and is not added pending incident-level reconciliation. The separate Dec. 3 ledger audit added 16 incident records for 25 deaths that were already included in the public minimum but had not previously been represented as distinct incident records. Five of those deaths were already in the Nov. 27 public minimum of 435, while 20 entered the public count after that checkpoint. The Nov. 27 ledger snapshot contained 473 deaths but still recorded only two deaths in the Nov. 22 Sloviansk strike, while the public minimum already included five. The Dec. 3 reconciliation now reflects that completed data update and corrects the earlier baseline comparison.
 
 **Public method-page minimum:** 494 through Dec. 3, 2026.  
-**Current incident ledger:** 223 records, 562 source records, 540 final documented deaths.  
+**Current incident ledger:** 223 records, 563 source records, 540 final documented deaths.  
 **Net arithmetic difference:** 46. The previously cited 513 ledger figure is a stale earlier snapshot, not the current sum of 540.
 
 ## Dec. 3 additions and revision
@@ -80,7 +80,7 @@ The pre-correction Dec. 2 snapshot recorded a public minimum of 483 and 201 inci
 
 - Public minimum: 483 → 494 (+11), comprising the National Opera death, one Holosiivsky district residual and nine other Dec. 3 additions/revisions.
 - Incident ledger: 201 → 223 records (+22).
-- Ledger source records: 510 → 562 (+52).
+- Ledger source records: 510 → 563 (+53).
 - Ledger final documented deaths: 504 → 540 (+36).
 - Revision entries: 288 in the current ledger.
 - Confirmed revision effective dates: 241 in the current ledger.

@@ -4,7 +4,7 @@
 
 This audit checks the working facility list against the chronology and primary or operator sources. The count is a count of grouped site entries, not a count of individual structures. A single group may include multiple facilities or several buildings in one reported attack. Repeated strikes on the same facility do not automatically create another entry.
 
-The working list now contains 120 grouped entries through Nov. 28, up from 76. Eight omitted Nov. 22 site groups, 19 Nov. 23–24 groups, nine Nov. 25–26 groups and eight Nov. 27–28 groups were recovered and added. The list is not a claim that 120 physical structures were hit. Remaining Nov. 23–28 reports and all reports from Nov. 29 onward remain under site-by-site review.
+The working list now contains 134 grouped entries through Nov. 30, up from 76. Eight omitted Nov. 22 site groups, 19 Nov. 23–24 groups, nine Nov. 25–26 groups, eight Nov. 27–28 groups and 14 Nov. 29–30 groups were recovered and added. The list is not a claim that 134 physical structures were hit. Remaining Nov. 23–30 reports and all reports from Dec. 1 onward remain under site-by-site review.
 
 ## Eight recovered Nov. 22 groups
 
@@ -19,7 +19,7 @@ The working list now contains 120 grouped entries through Nov. 28, up from 76. E
 | Nov. 22 | Private house in Lupareve | Add one group. Mykolaiv Regional Military Administration reports damage to a private house in Lupareve. [Mykolaiv Regional Military Administration](https://www.facebook.com/mykoda/posts/pfbid0KgoYrmnYHYmjMiBkWf94GSWQ8wCrKKfEBnyGQMtH89vGXP4HieUnepMJLW5C78ESl) |
 | Nov. 22 | Dnipro electric-transport depot and workshops | Add one group. The municipal electric-transport company confirmed damage to 26 trolleybuses and depot workshops in the Nov. 22 attack. The Nov. 23 article is a follow-up to the Nov. 22 event, not a second site. [Suspilne](https://suspilne.media/dnipro/1456332-u-dnipri-cerez-rosijsku-ataku-poskodzeni-26-trolejbusiv-cim-ih-zaminat-na-marsrutah/) · [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/22/8064098/index.amp) |
 
-These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 raised it to 112. Eight Nov. 27–28 groups bring the current count to 120 through Nov. 28.
+These eight groups were absent from the 17-item additions list and from the site list's explicit Nov. 22 entries. The first correction raised the working count from 76 to 84 grouped entries through Nov. 22. Nineteen groups from Nov. 23–24 raised it to 103. Nine further groups from Nov. 25–26 raised it to 112. Eight Nov. 27–28 groups raised it to 120. Fourteen Nov. 29–30 groups bring the current count to 134 through Nov. 30.
 
 ## Nov. 22 reports not added
 
@@ -86,7 +86,28 @@ The Chernihiv-region group includes a sawmill in Horodnia, a house and outbuildi
 
 The Nizhyn group includes an enterprise and an additional infrastructure site reported by the regional administration. The Chernihiv enterprise is a separate site in a different city. The Izium group includes multiple damaged facilities and buildings in one overnight attack. The Nov. 28 Kyiv group is counted once despite several affected districts and sites.
 
-## Remaining Nov. 23–28 reports and later dates — pending
+## Fourteen grouped entries added for Nov. 29–30
+
+| Date | Group added | Primary or direct source |
+|---|---|---|
+| Nov. 29 | 24-storey residential building on Polia Avenue in Dnipro | [Dnipropetrovsk Regional Police](https://npu.gov.ua/news/voroh-atakuvav-zhytlovu-bahatopoverkhivku-politseiski-dnipra-pratsiuiut-na-mistsi-udaru), [Dnipropetrovsk Regional Administration](https://t.me/dnipropetrovskaODA/33677) |
+| Nov. 29 | Hospital, industrial facility and nearby residential buildings in Vinnytsia | [Vinnytsia Regional Administration and mayor, via Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/29/8065250/) |
+| Nov. 29 | Retail and gas facilities in Zhytomyr district and student dormitory in Korosten district | [Zhytomyr Regional Administration, via Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/11/29/8065216/index.amp) |
+| Nov. 29 | Postal terminal in Kharkiv Nemyshliansky district | [Kharkiv Regional Prosecutor's Office, via Gwara Media](https://gwaramedia.com/en/ssian-missile-strike-injures-11-people-including-2-children-in-kharkiv-photos/) |
+| Nov. 29 | Shop and residential buildings in Kramatorsk | [Donetsk Regional Police](https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii) |
+| Nov. 29 | Residential and non-residential buildings in Zaporizhia | [Zaporizhia Regional Military Administration](https://t.me/zoda_gov_ua/69403), [Ivan Fedorov](https://t.me/ivan_fedorov_zp/49302) |
+| Nov. 29 | Multi-storey residential building in Odesa | [Odesa City Military Administration](https://t.me/odesaMVA/3799), [Serhiy Lysak](https://t.me/odesaMVA/3801) |
+| Nov. 29 | Medical and educational facilities in Kherson | [Kherson Regional Military Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189954-kherson-governor-shows-aftermath-of-russian-strike-involving-seven-guided-aerial-bombs.html) |
+| Nov. 29 | Four houses in Zbyranka, Lviv community | [Lviv Mayor, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189869-russian-attack-injures-child-damages-homes-in-lviv-community.html) |
+| Nov. 30 | Apartment building in Kamianske | [Dnipropetrovsk Regional Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4190046-russian-strike-on-kamianske-injures-three-in-dnipropetrovsk-region.html) |
+| Nov. 30 | Four private houses in Bila Tserkva district | [Kyiv Regional Military Administration, via Ukrinform](https://www.ukrinform.net/rubric-ato/4190005-russian-attack-damages-four-houses-in-bila-tserkva-district-of-kyiv-region.html) |
+| Nov. 30 | Enterprise grounds and administrative building in Chuhuiv | [Kharkiv Regional Administration head](https://t.me/synegubov/28201), [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1244375-amp.html) |
+| Nov. 30 | Two heat-supply facilities in Hlukhiv | [Prime Minister, via Ukrinform](https://www.ukrinform.net/rubric-ato/4189984-russian-forces-attack-highvoltage-substations-in-six-regions-koretskyi.html) |
+| Nov. 30 | Residential building and other strike sites in Zaporizhia | [Zaporizhia Regional Military Administration](https://t.me/zoda_gov_ua), [Ukrinform](https://www.ukrinform.net/rubric-ato/4189896-six-injured-including-two-children-in-russian-strike-on-zaporizhzhia.html) |
+
+The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries each group multiple affected sites within one reported attack or regional incident. They are not counts of individual buildings. The Kherson group records three medical facilities and two educational institutions as one grouped incident entry. The Hlukhiv group records two heat-supply facilities named in the national energy update; it does not add the six high-voltage substations because their individual locations are not identified in the report.
+
+## Remaining Nov. 23–30 reports and later dates — pending
 
 - Nov. 23 Kyiv-region report of six damaged homes in Boryspil and Brovary districts: retain pending more precise site matching.
 - Nov. 23 Kherson-region daily summary: broad-area report without individually identified sites.
@@ -115,7 +136,15 @@ The Nizhyn group includes an enterprise and an additional infrastructure site re
 - Nov. 26 Kryvyi Rih infrastructure disruption: no distinct facility identified.
 - Nov. 27 Dnipropetrovsk-region and Sumy-region reports: broad-area summaries without distinct site matching.
 - Nov. 27 national energy-outage report: does not identify separate facilities.
-- All Nov. 29–Dec. 3 facility reports remain under review, including Dnipro, Vinnytsia, Zhytomyr, Kharkiv, Kramatorsk, Zaporizhia, Odesa, Kherson, Lviv, Kamianske, Bila Tserkva, Chuhuiv, Fastiv, Vyshhorod, Brovary, National Opera, Oasis and the unidentified Obolon shopping-centre car park.
+- Nov. 29 Vinnytsia-region fatality report: residential building damage is reported, but the community and site are not identified. Do not add a second group to the identified Vinnytsia city hospital/industrial incident without evidence they are the same or separate.
+- Nov. 29 Bilozerka shelling: shell struck beside a house, but the available report does not confirm damage to the house itself.
+- Nov. 29 Stary Saltiv explosion: an unidentified explosive object detonated in a garden; not recorded as a Russian strike on a facility.
+- Nov. 30 Dnipropetrovsk-region summary: transport infrastructure, garage, apartment building and private house are mentioned across four districts, but site-level matching and distinct locations are incomplete.
+- Nov. 30 Sumy/Krolevets summary: civilian infrastructure and an industrial area are mentioned without individually identified sites.
+- Nov. 30 six-region energy report: high-voltage substations are named by region but not by individual site. Do not add six inferred facilities. The two Hlukhiv heat-supply facilities are separately included above.
+- Nov. 30 Derzhprom drone incident in Kharkiv: drone fell on the building but did not detonate; no damage reported.
+- Nov. 30 Green Line service change and suspension: metro service disruption does not establish a new direct bridge impact.
+- All Dec. 1–3 facility reports remain under review, including Dnipro, Vinnytsia, Zhytomyr, Kharkiv, Kramatorsk, Zaporizhia, Odesa, Kherson, Lviv, Kamianske, Bila Tserkva, Chuhuiv, Fastiv, Vyshhorod, Brovary, National Opera, Oasis and the unidentified Obolon shopping-centre car park.
 
 ## Bridges
 

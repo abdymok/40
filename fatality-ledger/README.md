@@ -5,15 +5,15 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **219 incident records**, **556 source records**, **538 final documented deaths** and **285 revision entries**.
+- Current inventory: **220 incident records**, **559 source records**, **539 final documented deaths** and **285 revision entries**.
 - Of the revision entries, **238 have a confirmed `ledger_effective_at` date** and **47 remain null**.
-- The current public method-page and chronology subtotal is **492 through Dec. 3, 2026**.
+- The current public method-page and chronology subtotal is **493 through Dec. 3, 2026**.
 - The raw incident-ledger sum is **538**, exceeding the public subtotal by **46**. This is a net difference between two datasets with different membership, not a set of 46 identifiable cases and not a reason to adjust either figure. The Dec. 3 audit added 16 distinct records for 25 deaths already included in the public minimum but previously missing from the incident ledger. A corrected comparison shows that the gap was 38 on Nov. 27 (473 ledger / 435 public) and widened by eight as the ledger incorporated five deaths already in the public baseline and three further Sloviansk deaths already reflected in the Nov. 27 public figure. The current 46-death net difference remains partly unresolved. Do not present the 538 ledger sum as the 492 public running minimum.
 
 
-The earlier **513** figure was an intermediate incident-ledger sum before the Dec. 3 backfill of 16 source-backed records representing 25 deaths already present in the public minimum. It is superseded. The current comparison is **538 ledger deaths versus 492 public deaths**, a net difference of **46**.
+The earlier **513** figure was an intermediate incident-ledger sum before the Dec. 3 backfill of 16 source-backed records representing 25 deaths already present in the public minimum. It is superseded. The current comparison is **539 ledger deaths versus 493 public deaths**, a net difference of **46**.
 
-The date-by-date incident-ledger table is available in [DAILY-TOTALS.md](DAILY-TOTALS.md) and [daily-totals.csv](daily-totals.csv). It sums to 538 and is not a reconstruction of the public minimum.
+The date-by-date incident-ledger table is available in [DAILY-TOTALS.md](DAILY-TOTALS.md) and [daily-totals.csv](daily-totals.csv). It sums to 539 and is not a reconstruction of the public minimum.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. The known public-to-ledger matching gap for those 25 deaths is now closed at incident level. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 
@@ -35,7 +35,7 @@ Do not add the net arithmetic of null revisions to the public subtotal. Do not i
 
 ## Historical public-to-ledger cross-check — Dec. 2, 2026
 
-The Dec. 2 snapshot figures were **483 in the public running minimum** and **504 when the final death tolls in all 201 incident records are summed**, a net difference of 21. This is not yet a one-to-one reconciliation and must not be interpreted as 21 identifiable missing or surplus deaths.
+The Dec. 2 snapshot figures were **484 in the public running minimum** and **505 when the final death tolls in all 202 incident records are summed**, a net difference of 21. This is not yet a one-to-one reconciliation and must not be interpreted as 21 identifiable missing or surplus deaths.
 
 The comparison with the Nov. 27 checkpoint shows why the net figure is potentially misleading:
 
@@ -51,13 +51,13 @@ The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md]
 
 ## Current public-to-ledger cross-check — Dec. 3, 2026
 
-The current public running minimum is **492**, while the 219-record incident ledger contains **538 final documented deaths**, a net difference of 46. These are separate measures, not interchangeable totals.
+The current public running minimum is **493**, while the 220-record incident ledger contains **539 final documented deaths**, a net difference of 46. These are separate measures, not interchangeable totals.
 
-The Dec. 3 audit added 16 incident records representing 25 deaths that had already been included in the public minimum but were not previously represented by distinct ledger records. This closes the known public-to-ledger matching gap for those deaths and does not change the public total. The Nov. 27 comparison is 473 ledger deaths versus 435 public deaths, a gap of 38. The current gap is 46. From Nov. 27 to Dec. 3, the public minimum rose by 57 and the ledger by 65. The eight-death widening is explained by five deaths already in the 435 public baseline but backfilled as distinct records on Dec. 3, plus three further Sloviansk deaths already counted publicly but not yet in the Nov. 27 ledger snapshot. Stage 134 reduced the unresolved historical-inclusion queue from 17 entries (+27) to 10 (+15). Stage 137 closed the Bilenke and Kramatorsk evening-car revisions, leaving eight entries (+10). Stage 138 closed seven further pre-Oct. 12 revisions, leaving one unresolved Kyiv citywide death (+1). The Kramatorsk Oct. 8 cluster's net +2 is decomposed as five excluded Bilenke/car deaths offset by the three-death bus-row overstatement. No balancing adjustment has been made.
+The Dec. 3 audit added 16 incident records representing 25 deaths that had already been included in the public minimum but were not previously represented by distinct ledger records. This closes the known public-to-ledger matching gap for those deaths and does not change the public total. The Nov. 27 comparison is 473 ledger deaths versus 435 public deaths, a gap of 38. The current gap is 46. From Nov. 27 to Dec. 3, the public minimum rose by 58 and the ledger by 66. The eight-death widening is explained by five deaths already in the 435 public baseline but backfilled as distinct records on Dec. 3, plus three further Sloviansk deaths already counted publicly but not yet in the Nov. 27 ledger snapshot. Stage 134 reduced the unresolved historical-inclusion queue from 17 entries (+27) to 10 (+15). Stage 137 closed the Bilenke and Kramatorsk evening-car revisions, leaving eight entries (+10). Stage 138 closed seven further pre-Oct. 12 revisions, leaving one unresolved Kyiv citywide death (+1). The Kramatorsk Oct. 8 cluster's net +2 is decomposed as five excluded Bilenke/car deaths offset by the three-death bus-row overstatement. No balancing adjustment has been made.
 
 ## Public incident-level CSV and licence
 
-[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **219 current incident records** and exports their final documented tolls, which sum to **538** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 492. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **220 current incident records** and exports their final documented tolls, which sum to **539** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 492. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
 The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 

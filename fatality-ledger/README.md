@@ -5,13 +5,13 @@ This directory contains the working incident-level dataset for the provisional n
 ## Source of truth and current inventory
 
 - `incidents.json` is the authoritative incident-level dataset.
-- Current inventory: **223 incident records**, **563 source records**, **540 final documented deaths** and **288 revision entries**.
-- Of the revision entries, **241 have a confirmed `ledger_effective_at` date** and **47 remain null**.
-- The current public method-page and chronology subtotal is **494 through Dec. 3, 2026**.
-- The raw incident-ledger sum is **540**, exceeding the public subtotal of **494** by **46**. This is a net difference between two datasets with different membership, not a set of 46 identifiable cases and not a reason to adjust either figure. The Dec. 3 audit added 16 distinct records for 25 deaths already included in the public minimum but previously missing from the incident ledger. The public minimum and ledger were then each increased by one for the Dec. 2 National Opera fatality and by one for the distinct Holosiivsky district residual, bringing the current totals to 494 and 540 respectively. A corrected comparison shows that the gap was 38 on Nov. 27 (473 ledger / 435 public) and widened by eight as the ledger incorporated five deaths already in the public baseline and three further Sloviansk deaths already reflected in the Nov. 27 public figure. The current 46-death net difference remains partly unresolved. Do not present the 540 ledger sum as the 494 public running minimum.
+- Current inventory: **224 incident records**, **565 source records**, **541 final documented deaths** and **289 revision entries**.
+- Of the revision entries, **242 have a confirmed `ledger_effective_at` date** and **47 remain null**.
+- The current public method-page and chronology subtotal is **495 through Dec. 3, 2026**.
+- The raw incident-ledger sum is **541**, exceeding the public subtotal of **495** by **46**. This is a net difference between two datasets with different membership, not a set of 46 identifiable cases and not a reason to adjust either figure. The Dec. 3 audit added 16 distinct records for 25 deaths already included in the public minimum but previously missing from the incident ledger. The public minimum and ledger were then each increased by one for the Dec. 2 National Opera fatality and by one for the distinct Holosiivsky district residual, bringing the current totals to 494 and 540 respectively. Klitschko's 12:14 Dec. 3 update then confirmed five deaths in the Dec. 3 attack, four already assigned to Oasis. The fifth is recorded once as a citywide residual, raising the current totals to 495 and 541. A corrected comparison shows that the gap was 38 on Nov. 27 (473 ledger / 435 public) and widened by eight as the ledger incorporated five deaths already in the public baseline and three further Sloviansk deaths already reflected in the Nov. 27 public figure. The current 46-death net difference remains partly unresolved. Klitschko's 12:14 Dec. 3 update confirmed five deaths in the Dec. 3 attack, four at Oasis and one additional death without a site attribution. The fifth death is recorded once as a citywide residual, raising the current totals to 495 public deaths and 541 ledger deaths. Do not present the 541 ledger sum as the 495 public running minimum.
 
 
-The earlier **513** figure was an intermediate incident-ledger sum before the Dec. 3 backfill of 16 source-backed records representing 25 deaths already present in the public minimum. It is superseded. The current comparison is **540 ledger deaths versus 494 public deaths**, a net difference of **46**.
+The earlier **513** figure was an intermediate incident-ledger sum before the Dec. 3 backfill of 16 source-backed records representing 25 deaths already present in the public minimum. It is superseded. The current comparison is **541 ledger deaths versus 495 public deaths**, a net difference of **46**.
 
 The date-by-date incident-ledger table is available in [DAILY-TOTALS.md](DAILY-TOTALS.md) and [daily-totals.csv](daily-totals.csv). It sums to 540 and is not a reconstruction of the public minimum.
 
@@ -51,7 +51,7 @@ The 25 unmatched public additions are itemized in [RECONCILIATION-2026-12-02.md]
 
 ## Current public-to-ledger cross-check — Dec. 3, 2026
 
-The current public running minimum is **494**, while the 223-record incident ledger contains **540 final documented deaths**, a net difference of **46**. These are separate measures, not interchangeable totals.
+The current public running minimum is **495**, while the 224-record incident ledger contains **541 final documented deaths**, a net difference of **46**. These are separate measures, not interchangeable totals.
 
 The earlier **492/513** comparison is superseded. The 513 figure was the ledger sum before the Dec. 3 source-to-record backfill. That audit added 16 incident records representing 25 deaths already present in the public minimum but not previously represented by distinct incident-level records. It raised the ledger from 513 to 538 without changing the public minimum of 492. Two subsequent, separately supported deaths — the Dec. 2 National Opera employee and one additional Holosiivsky district death — raised both totals by one each, to 494 and 540. The Holosiivsky residual is recorded at district level because the exact site is unknown. Eight of Klitschko's nine Dec. 2 deaths are assigned to identified incidents or this residual; one remains unassigned. The Ministry of Internal Affairs' separate tenth death remains excluded pending incident attribution and civilian status.
 
@@ -59,7 +59,7 @@ The Nov. 27 comparison was 473 ledger deaths versus 435 public deaths, a gap of 
 
 ## Public incident-level CSV and licence
 
-[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **223 current incident records** and exports their final documented tolls, which sum to **540** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 494. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
+[Download the incident-level CSV](incident-ledger.csv). It contains one row for each of the **224 current incident records** and exports their final documented tolls, which sum to **541** as of Dec. 3, 2026. It is a separate incident-level dataset, not a reconstruction of the public running minimum of 495. It includes records whose inclusion in that historical subtotal is unresolved or explicitly excluded, and it must not be used as the dashboard total.
 
 The export contains incident identifiers and dates, settlement/district/region, descriptions, final documented deaths, scope and evidence classifications, verification dates, and flattened source identifiers, publishers, source types and URLs. Multiple sources are separated by ` | ` within a cell. Blank location fields mean the ledger does not specify that level of detail. The CSV contains no coordinates or separate victim-level table. However, its free-text incident descriptions and source references can identify victims and may contain personal details.
 

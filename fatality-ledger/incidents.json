@@ -11834,17 +11834,17 @@
         "source_id": "HORODNIA-2026-11-25-NPU",
         "publisher": "National Police of Ukraine, Chernihiv region",
         "source_type": "official_statement",
-        "published_at": null,
-        "url": "https://npu.gov.ua/news/politsiia-dokumentuie-naslidky-vorozhykh-atak-po-myrnomu-naselenniu-chernihivshchyny-ie-zahyblyi",
+        "published_at": "2026-11-25T09:47:00+02:00",
+        "url": "https://cn.npu.gov.ua/news/politsiia-dokumentuie-naslidky-vorozhykh-atak-po-myrnomu-naselenniu-chernihivshchyny-ie-zahyblyi",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one man killed at a woodworking enterprise in Horodnia."
+        "notes": "Direct official Chernihiv regional police report published Nov. 25 at 09:47. It says a drone attack on a woodworking enterprise in Horodnia killed a 61-year-old man; the same report covers other attacks in the region."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE-REV-001",

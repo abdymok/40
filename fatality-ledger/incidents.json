@@ -4219,6 +4219,90 @@
     ]
   },
   {
+    "incident_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
+    "incident_date": "2026-10-25",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks in Kramatorsk on Oct. 25 killed one person and wounded three, according to Donetsk Regional Military Administration head Vadym Filashkin's Oct. 26 morning update.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/18902",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Filashkin's Oct. 26 morning report describes casualties during the preceding day; the Kramatorsk death is assigned to Oct. 25."
+      },
+      {
+        "source_id": "KRAMATORSK-25-NPU-2026-10-26-0948",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-26T09:48:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/zahynuv-cholovik-shche-10-liudei-zaznaly-poranen-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 26 at 09:48 describes the Kramatorsk death among attacks during the previous day, Oct. 25."
+      },
+      {
+        "source_id": "KRAMATORSK-25-LB-2026-10-26-1200",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-10-26T12:00:00+02:00",
+        "url": "https://lb.ua/society/2026/10/26/776148_rosiyani_vbili_poranili_10.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one resident killed in Kramatorsk during the previous day. Published Oct. 26 at 12:00; the event date is Oct. 25."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-001",
+        "recorded_at": "2026-10-26",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Initial incident record created from the cited official report and corroborating coverage.",
+        "source_ids": [
+          "KRAMATORSK-26-FILASHKIN-2026-10-26-18902"
+        ],
+        "ledger_effective_at": "2026-10-26"
+      },
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-26",
+        "new_value": "2026-10-25",
+        "reason": "Filashkin's Oct. 26 morning report and the Oct. 26, 09:48 Donetsk regional police report describe the Kramatorsk fatality as part of the previous day's attacks. LB.ua independently published at 12:00 on Oct. 26 and explicitly says the death occurred during the previous day. The event date is therefore Oct. 25, not the Oct. 26 report date.",
+        "source_ids": [
+          "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
+          "KRAMATORSK-25-NPU-2026-10-26-0948",
+          "KRAMATORSK-25-LB-2026-10-26-1200"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
     "incident_date": "2026-10-25",
     "location": {
@@ -4376,84 +4460,138 @@
     ]
   },
   {
-    "incident_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
-    "incident_date": "2026-10-25",
+    "incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
+    "incident_date": "2026-10-26",
     "location": {
       "settlement": "Kramatorsk",
       "district": null,
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks in Kramatorsk on Oct. 25 killed one person and wounded three, according to Donetsk Regional Military Administration head Vadym Filashkin's Oct. 26 morning update.",
+    "incident_description": "A Russian FPV drone attack in Kramatorsk on Oct. 26 killed one person and injured another, according to the Donetsk regional police's Oct. 27 morning report.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
+        "source_id": "KRAMATORSK-FILASHKIN-2026-10-27-18922",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/VadymFilashkin/18902",
+        "url": "https://t.me/VadymFilashkin/18922",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Filashkin's Oct. 26 morning report describes casualties during the preceding day; the Kramatorsk death is assigned to Oct. 25."
+        "notes": "Filashkin's Oct. 27 morning report reports a Kramatorsk death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
       },
       {
-        "source_id": "KRAMATORSK-25-NPU-2026-10-26-0948",
+        "source_id": "KRAMATORSK-26-NPU-2026-10-27-0856",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
-        "published_at": "2026-10-26T09:48:00+02:00",
-        "url": "https://dn.npu.gov.ua/news/zahynuv-cholovik-shche-10-liudei-zaznaly-poranen-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "published_at": "2026-10-27T08:56:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "corroboration"
         ],
-        "notes": "Official police report published Oct. 26 at 09:48 describes the Kramatorsk death among attacks during the previous day, Oct. 25."
-      },
-      {
-        "source_id": "KRAMATORSK-25-LB-2026-10-26-1200",
-        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "news_report",
-        "published_at": "2026-10-26T12:00:00+02:00",
-        "url": "https://lb.ua/society/2026/10/26/776148_rosiyani_vbili_poranili_10.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Reports one resident killed in Kramatorsk during the previous day. Published Oct. 26 at 12:00; the event date is Oct. 25."
+        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed one person in Kramatorsk and injured another."
       }
     ],
     "last_verified_date": "2026-12-04",
     "revision_history": [
       {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-001",
-        "recorded_at": "2026-10-26",
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-001",
+        "recorded_at": "2026-10-27",
         "old_value": null,
         "new_value": 1,
         "reason": "Initial incident record created from the cited official report and corroborating coverage.",
         "source_ids": [
-          "KRAMATORSK-26-FILASHKIN-2026-10-26-18902"
+          "KRAMATORSK-FILASHKIN-2026-10-27-18922"
         ],
-        "ledger_effective_at": "2026-10-26"
+        "ledger_effective_at": "2026-10-27"
       },
       {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-002",
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-002",
         "recorded_at": "2026-12-04",
-        "old_value": "2026-10-26",
-        "new_value": "2026-10-25",
-        "reason": "Filashkin's Oct. 26 morning report and the Oct. 26, 09:48 Donetsk regional police report describe the Kramatorsk fatality as part of the previous day's attacks. LB.ua independently published at 12:00 on Oct. 26 and explicitly says the death occurred during the previous day. The event date is therefore Oct. 25, not the Oct. 26 report date.",
+        "old_value": "2026-10-27",
+        "new_value": "2026-10-26",
+        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed one person and injured another in Kramatorsk. The event date is Oct. 26, not the Oct. 27 report date.",
         "source_ids": [
-          "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
-          "KRAMATORSK-25-NPU-2026-10-26-0948",
-          "KRAMATORSK-25-LB-2026-10-26-1200"
+          "KRAMATORSK-FILASHKIN-2026-10-27-18922",
+          "KRAMATORSK-26-NPU-2026-10-27-0856"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK",
+    "incident_date": "2026-10-26",
+    "location": {
+      "settlement": "Sukhanivka",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone killed the driver of a civilian car in Sukhanivka on Oct. 26, according to the Donetsk regional police's Oct. 27 morning report.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/18922",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Filashkin's Oct. 27 morning report reports a Sukhanivka death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
+      },
+      {
+        "source_id": "SUKHANIVKA-26-NPU-2026-10-27-0856",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-27T08:56:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed the driver of a civilian car in Sukhanivka."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-001",
+        "recorded_at": "2026-10-27",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Initial incident record created from the cited official report and corroborating coverage.",
+        "source_ids": [
+          "SUKHANIVKA-FILASHKIN-2026-10-27-18922"
+        ],
+        "ledger_effective_at": "2026-10-27"
+      },
+      {
+        "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-27",
+        "new_value": "2026-10-26",
+        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed the driver of a civilian car in Sukhanivka. The event date is Oct. 26, not the Oct. 27 report date.",
+        "source_ids": [
+          "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
+          "SUKHANIVKA-26-NPU-2026-10-27-0856"
         ],
         "ledger_effective_at": null
       }
@@ -4652,144 +4790,6 @@
           "IVERSKE-FILASHKIN-2026-10-27-18922"
         ],
         "ledger_effective_at": "2026-10-27"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
-    "incident_date": "2026-10-26",
-    "location": {
-      "settlement": "Kramatorsk",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian FPV drone attack in Kramatorsk on Oct. 26 killed one person and injured another, according to the Donetsk regional police's Oct. 27 morning report.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "KRAMATORSK-FILASHKIN-2026-10-27-18922",
-        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/VadymFilashkin/18922",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Filashkin's Oct. 27 morning report reports a Kramatorsk death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
-      },
-      {
-        "source_id": "KRAMATORSK-26-NPU-2026-10-27-0856",
-        "publisher": "National Police of Ukraine, Donetsk region",
-        "source_type": "official_statement",
-        "published_at": "2026-10-27T08:56:00+02:00",
-        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed one person in Kramatorsk and injured another."
-      }
-    ],
-    "last_verified_date": "2026-12-04",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-001",
-        "recorded_at": "2026-10-27",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Initial incident record created from the cited official report and corroborating coverage.",
-        "source_ids": [
-          "KRAMATORSK-FILASHKIN-2026-10-27-18922"
-        ],
-        "ledger_effective_at": "2026-10-27"
-      },
-      {
-        "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-002",
-        "recorded_at": "2026-12-04",
-        "old_value": "2026-10-27",
-        "new_value": "2026-10-26",
-        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed one person and injured another in Kramatorsk. The event date is Oct. 26, not the Oct. 27 report date.",
-        "source_ids": [
-          "KRAMATORSK-FILASHKIN-2026-10-27-18922",
-          "KRAMATORSK-26-NPU-2026-10-27-0856"
-        ],
-        "ledger_effective_at": null
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK",
-    "incident_date": "2026-10-26",
-    "location": {
-      "settlement": "Sukhanivka",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian FPV drone killed the driver of a civilian car in Sukhanivka on Oct. 26, according to the Donetsk regional police's Oct. 27 morning report.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
-        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/VadymFilashkin/18922",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Filashkin's Oct. 27 morning report reports a Sukhanivka death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
-      },
-      {
-        "source_id": "SUKHANIVKA-26-NPU-2026-10-27-0856",
-        "publisher": "National Police of Ukraine, Donetsk region",
-        "source_type": "official_statement",
-        "published_at": "2026-10-27T08:56:00+02:00",
-        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed the driver of a civilian car in Sukhanivka."
-      }
-    ],
-    "last_verified_date": "2026-12-04",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-001",
-        "recorded_at": "2026-10-27",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Initial incident record created from the cited official report and corroborating coverage.",
-        "source_ids": [
-          "SUKHANIVKA-FILASHKIN-2026-10-27-18922"
-        ],
-        "ledger_effective_at": "2026-10-27"
-      },
-      {
-        "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-002",
-        "recorded_at": "2026-12-04",
-        "old_value": "2026-10-27",
-        "new_value": "2026-10-26",
-        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed the driver of a civilian car in Sukhanivka. The event date is Oct. 26, not the Oct. 27 report date.",
-        "source_ids": [
-          "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
-          "SUKHANIVKA-26-NPU-2026-10-27-0856"
-        ],
-        "ledger_effective_at": null
       }
     ]
   },
@@ -8564,6 +8564,81 @@
     ]
   },
   {
+    "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
+    "incident_date": "2026-11-12",
+    "location": {
+      "settlement": "Bilenke",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Bilenke on Nov. 12 killed one woman and injured another, according to the Donetsk Regional Prosecutor's Office and the National Police's regional daily tally.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "BILENKE-12-SUSPILNE-2026-11-12-1857",
+        "publisher": "Suspilne Donbas, citing Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-11-12T18:57:00+02:00",
+        "url": "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Suspline quotes the Donetsk regional prosecutor's spokeswoman saying Russian forces shelled Bilenke, killing a woman and injuring another. The same article separately reports four deaths in Kramatorsk in a later city-administration update."
+      },
+      {
+        "source_id": "BILENKE-12-FREERADIO-2026-11-13-1009",
+        "publisher": "Free Radio, citing National Police and Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-13T10:09:00+02:00",
+        "url": "https://freeradio.com.ua/u-kramatorskii-hromadi-zahynuly-chetvero-tsyvilnykh-poraneni-shche-semero-iak-mynulo-12-lystopada-na-donechchyni-zvedennyu/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and one injured in Bilenke during Nov. 12 attacks. Its regional police tally reports three deaths in Kramatorsk and one in Bilenke, distinct from the Kramatorsk city administration's later four-death city count."
+      },
+      {
+        "source_id": "BILENKE-12-INTERFAX-2026-11-13-1011",
+        "publisher": "Interfax-Ukraine, citing National Police of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-11-13T10:11:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1235912-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and another injured in Bilenke in the previous 24 hours. The same police tally records three deaths in Kramatorsk; the city administration's later four-death Kramatorsk update is separately represented."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-BILENKE-2026-11-12-ATTACK-REV-001",
+        "recorded_at": "2026-12-04",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Initial incident record added after source audit confirmed one woman killed in Bilenke on Nov. 12. Suspilne, Free Radio and Interfax report the death separately from the four fatalities later reported by the Kramatorsk city administration. The historical public subtotal's Nov. 12 increment from 288 to 292 is explicitly allocated in Stage 47 to four Kramatorsk citywide deaths; the Nov. 13 increment from 292 to 297 is allocated to Odesa, Zaporizhia and the Kosmichny industrial facility. No public subtotal increment identifies the Bilenke fatality. It is therefore included in the incident ledger as a documented death but remains outside the historical public minimum. `ledger_effective_at` is null as an established exclusion, not an unresolved inclusion question.",
+        "source_ids": [
+          "BILENKE-12-SUSPILNE-2026-11-12-1857",
+          "BILENKE-12-FREERADIO-2026-11-13-1009",
+          "BILENKE-12-INTERFAX-2026-11-13-1011"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
     "incident_date": "2026-11-12",
     "location": {
@@ -8589,6 +8664,20 @@
           "incident_date"
         ],
         "notes": "Reports four people killed and at least six injured in attacks across Kramatorsk."
+      },
+      {
+        "source_id": "KRAMATORSK-12-SUSPILNE-2026-11-12-1857",
+        "publisher": "Suspilne Donbas, citing Kramatorsk City Military Administration head Oleksandr Honcharenko and Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-11-12T18:57:00+02:00",
+        "url": "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "The later city-administration update in this report lists four deaths in Kramatorsk on Nov. 12. The article separately reports one woman killed in Bilenke, which is a distinct incident."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -14432,119 +14521,6 @@
     ]
   },
   {
-    "incident_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
-    "incident_date": "2026-12-01",
-    "location": {
-      "settlement": "Kherson",
-      "district": "Korabelny district",
-      "region": "Kherson region",
-      "country": "Ukraine"
-    },
-    "incident_description": "At about 02:00 on Dec. 1, a Russian drone struck a residential building in Korabelny district, causing a fire. A 61-year-old woman was killed inside her home.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
-        "publisher": "Kherson Oblast Prosecutor's Office",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/phogovua/11948",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Reports a 61-year-old woman killed inside her home in the drone strike."
-      },
-      {
-        "source_id": "KHERSON-KORABELNY-2026-12-01-UP",
-        "publisher": "Ukrainska Pravda",
-        "source_type": "news_report",
-        "published_at": null,
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports the drone strike at about 02:00 and the death of a 61-year-old woman, citing the regional prosecutor's office."
-      }
-    ],
-    "last_verified_date": "2026-12-02",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE-REV-001",
-        "recorded_at": "2026-12-02",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The Dec. 1 fatality reconciliation on the Method page explicitly adds this death to the public working minimum, raising it from at least 461 to at least 462 through Dec. 1. Set the effective date to Dec. 1. No further dashboard increment is made for this already-counted incident.",
-        "source_ids": [
-          "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
-          "KHERSON-KORABELNY-2026-12-01-UP"
-        ],
-        "ledger_effective_at": "2026-12-01"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
-    "incident_date": "2026-12-01",
-    "location": {
-      "settlement": "Kyiv",
-      "district": null,
-      "region": "Kyiv city",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian combined missile and drone attack on Kyiv on Dec. 1 killed five people. Kyiv Mayor Vitali Klitschko confirmed the final toll of five; earlier interim reports of four were superseded.",
-    "documented_deaths": 5,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "KYIV-DEC1-UKRINFORM-2026-12-01",
-        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko",
-        "source_type": "news_report",
-        "published_at": "2026-12-01T18:49:00+02:00",
-        "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Reports five people killed in the Dec. 1 attack, citing Kyiv Mayor Vitali Klitschko. The mayor's later update raised the injury toll to 62; the death toll remained five."
-      },
-      {
-        "source_id": "KYIV-DEC1-INTERFAX-2026-12-01",
-        "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
-        "source_type": "news_report",
-        "published_at": "2026-12-01T15:25:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1245299-amp.html",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports that five deaths had been confirmed in the Dec. 1 attack, with 50 people injured at the time of publication."
-      }
-    ],
-    "last_verified_date": "2026-12-02",
-    "revision_history": [
-      {
-        "revision_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK-REV-001",
-        "recorded_at": "2026-12-01T18:49:00+02:00",
-        "old_value": null,
-        "new_value": 5,
-        "reason": "Kyiv Mayor Vitali Klitschko confirmed five people killed in the Dec. 1 combined attack. Earlier interim reports of four were superseded and are not counted separately. The Dec. 1 public fatality reconciliation already includes these five deaths; this incident-level record fills the ledger gap and does not change the public subtotal.",
-        "source_ids": [
-          "KYIV-DEC1-UKRINFORM-2026-12-01",
-          "KYIV-DEC1-INTERFAX-2026-12-01"
-        ],
-        "ledger_effective_at": "2026-12-01"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
     "incident_date": "2026-12-01",
     "location": {
@@ -14710,6 +14686,119 @@
           "DNE-NIKOPOL-DEC1-UKRINFORM-2026-12-02"
         ],
         "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Kherson",
+      "district": "Korabelny district",
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "At about 02:00 on Dec. 1, a Russian drone struck a residential building in Korabelny district, causing a fire. A 61-year-old woman was killed inside her home.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
+        "publisher": "Kherson Oblast Prosecutor's Office",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/phogovua/11948",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports a 61-year-old woman killed inside her home in the drone strike."
+      },
+      {
+        "source_id": "KHERSON-KORABELNY-2026-12-01-UP",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the drone strike at about 02:00 and the death of a 61-year-old woman, citing the regional prosecutor's office."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-02",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Dec. 1 fatality reconciliation on the Method page explicitly adds this death to the public working minimum, raising it from at least 461 to at least 462 through Dec. 1. Set the effective date to Dec. 1. No further dashboard increment is made for this already-counted incident.",
+        "source_ids": [
+          "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
+          "KHERSON-KORABELNY-2026-12-01-UP"
+        ],
+        "ledger_effective_at": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian combined missile and drone attack on Kyiv on Dec. 1 killed five people. Kyiv Mayor Vitali Klitschko confirmed the final toll of five; earlier interim reports of four were superseded.",
+    "documented_deaths": 5,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC1-UKRINFORM-2026-12-01",
+        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko",
+        "source_type": "news_report",
+        "published_at": "2026-12-01T18:49:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Reports five people killed in the Dec. 1 attack, citing Kyiv Mayor Vitali Klitschko. The mayor's later update raised the injury toll to 62; the death toll remained five."
+      },
+      {
+        "source_id": "KYIV-DEC1-INTERFAX-2026-12-01",
+        "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
+        "source_type": "news_report",
+        "published_at": "2026-12-01T15:25:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1245299-amp.html",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports that five deaths had been confirmed in the Dec. 1 attack, with 50 people injured at the time of publication."
+      }
+    ],
+    "last_verified_date": "2026-12-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK-REV-001",
+        "recorded_at": "2026-12-01T18:49:00+02:00",
+        "old_value": null,
+        "new_value": 5,
+        "reason": "Kyiv Mayor Vitali Klitschko confirmed five people killed in the Dec. 1 combined attack. Earlier interim reports of four were superseded and are not counted separately. The Dec. 1 public fatality reconciliation already includes these five deaths; this incident-level record fills the ledger gap and does not change the public subtotal.",
+        "source_ids": [
+          "KYIV-DEC1-UKRINFORM-2026-12-01",
+          "KYIV-DEC1-INTERFAX-2026-12-01"
+        ],
+        "ledger_effective_at": "2026-12-01"
       }
     ]
   },

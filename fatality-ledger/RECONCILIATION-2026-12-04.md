@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 688 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 693 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -175,9 +175,41 @@ The new official source raises the inventory from 579 to 580 source records. The
 
 The supplied alerts.in.ua Kyiv history adds five completed intervals after the Dec. 3, 12:17 all-clear: four on Dec. 3 and one on Dec. 4. Their source-reported durations total 241 minutes. The completed-alert count rises from 432 to 437, and cumulative duration rises from 342 hours, 31 minutes, 46 seconds to 346 hours, 32 minutes, 46 seconds (14 days, 10 hours, 32 minutes, 46 seconds), through the Dec. 4, 03:52 all-clear. The four Dec. 3 morning intervals already included in the 432-alert baseline are not counted again.
 
+## Stage 239 — Pryluky Oct. 7 revision-sequence and source audit
+
+The individual-record audit found that the Pryluky incident description listed a toll progression of 14, 16, 18, 19, 20 and 22, but the revision history jumped from 16 directly to 20. This was a documentation gap, not a death-count error.
+
+Added direct reporting for the missing interim stages:
+- Interfax-Ukraine, 17:23 Oct. 7, citing the State Emergency Service, reports 18 deaths after the earlier 16.
+- Interfax-Ukraine, 19:38 Oct. 7, citing Chernihiv Regional Police, reports 19 deaths as of 18:30.
+- The existing 21:55 Ukrainska Pravda report documents the 20-death update, including the Interior Minister's update.
+
+Added final-toll corroboration:
+- Suspilne Chernihiv, citing the State Emergency Service, regional prosecutor's office and police, reports 22 deaths by the morning of Oct. 8.
+- The Presidential Office's Oct. 8, 17:39 report independently confirms 22 deaths, including five children.
+- The UN Human Rights Monitoring Mission's October update independently verifies 22 civilian deaths and gives an age/sex breakdown. Its 45 verified injuries are retained as the UN's verification count and are not substituted for the local authorities' reported 54 injuries.
+
+The revision history now records 14 → 16 → 18 → 19 → 20 → 22. The 18- and 19-death interim revisions have null `ledger_effective_at` values. They are not separate additions to the historical subtotal. The final 22-death revision retains its Oct. 11, 2026 selected-subtotal inclusion date, already documented in the historical bridge and Stage 76.
+
+Updated the Oct. 7 chronology entry with the full casualty progression and the recovered source links. Regenerated `incident-ledger.csv` from `incidents.json`. No incident toll, public minimum, daily total or facility count changed.
+
+Inventory after Stage 239:
+- 228 incident records.
+- 693 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+The two added interim revisions are classified among the null, superseded toll revisions. They do not change the +95 arithmetic sum of null revision changes or the public minimum.
+
+Resume with the next high-impact revision-bearing incident. Do not reopen the Pryluky sequence unless new contradictory evidence appears.
+
 ## Resume point
 
-Current resume point: [Stage 238](STAGE-238-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 239](STAGE-239-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

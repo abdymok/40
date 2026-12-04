@@ -163,7 +163,7 @@ The supplied alerts.in.ua Kyiv history adds five completed intervals after the D
 
 ## Resume point
 
-Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md), [Stage 164](STAGE-164-CHECKPOINT.md) and [Stage 165](STAGE-165-CHECKPOINT.md) and [Stage 166](STAGE-166-CHECKPOINT.md).
+Current resume point: [Stage 228](STAGE-228-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv citywide death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The facility-overlap review remains a separate held-candidate workstream in [Stage 226](STAGE-226-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

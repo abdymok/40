@@ -8459,7 +8459,7 @@
     "incident_description": "A Russian drone-dropped munition struck a private home in a village in Marhanets community. A 43-year-old man died in hospital from severe shrapnel injuries.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "MARGANETS-NPU-2026-11-11",
@@ -8473,6 +8473,36 @@
           "incident_date"
         ],
         "notes": "Direct Dnipropetrovsk regional police report published Nov. 11 at 10:23. It says a drone-dropped munition hit a private home in a village in Marhanets community on Nov. 10; a 43-year-old man died in hospital from severe shrapnel injuries."
+      },
+      {
+        "source_id": "MARGANETS-NATIONAL-POLICE-TELEGRAM-2026-11-11",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-11T10:45:00+02:00",
+        "url": "https://t.me/UA_National_Police/81761",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Direct National Police Telegram post, also linked from the Nov. 11 chronology entry. It reports the 43-year-old man in Marhanets community who died in hospital after severe shrapnel injuries from a drone-dropped munition struck a private home. It does not identify the village."
+      },
+      {
+        "source_id": "MARGANETS-GLAVNOE-2026-11-11",
+        "publisher": "Glavnoe / Ukraine Top News, citing the National Police of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-11-11T12:47:00+02:00",
+        "url": "https://glavnoe.in.ua/en/news-en/four-people-killed-in-russian-strikes-on-dnipropetrovsk-region/amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "English-language report published Nov. 11 at 12:47. It describes the drone-dropped munition striking a private home's grounds in an unnamed village in Marhanets community and confirms that a 43-year-old man died in hospital. It cites the National Police, so it is a media relay rather than an independent eyewitness source."
       }
     ],
     "last_verified_date": "2026-12-04",

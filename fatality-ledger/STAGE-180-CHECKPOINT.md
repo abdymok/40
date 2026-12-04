@@ -48,3 +48,8 @@ Disposition: no additional facility group is added from these reports.
 ## Resume point
 
 Continue with the remaining held candidates and any source-level evidence that can identify DTEK, Naftogaz/Ukrnafta, Bila Tserkva, Obolon and Rivne facilities. Preserve separate attack records where dates and victims differ, even when a repeat site is suspected. Do not infer distinct facilities from district-level descriptions alone.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 154 figure above.

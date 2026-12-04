@@ -2601,14 +2601,14 @@
         "source_id": "KYIV-19-KLYCHKO-2026-10-19",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-19T21:15:00+03:00",
         "url": "https://t.me/vitaliy_klitschko/7894",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Klitschko post at 21:15 on Oct. 19, reporting one person killed in the Kyiv attack."
+        "notes": "Direct Klitschko post reporting one person killed. The Telegram channel preview displays the post at 21:15 on Oct. 19, 2026."
       },
       {
         "source_id": "KYIV-19-CENSOR-2026-10-19",
@@ -2623,7 +2623,7 @@
         "notes": "Reports one person killed and eight injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-10-19-BALLISTIC-REV-001",

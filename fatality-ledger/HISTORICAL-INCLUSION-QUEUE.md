@@ -4,7 +4,7 @@
 
 There is **1 unresolved revision entry**, with a net arithmetic change of **+1 death**. This is not a confirmed omission. The incident toll is established, but the surviving project snapshots do not establish whether the death was already included in the historical public subtotal.
 
-The current public provisional minimum is **500 through Dec. 4**. No entry below is added to that figure. The incident ledger contains 226 records, 580 source records and 547 final documented deaths. The Nov. 27 historical checkpoint remains 435 public / 473 ledger. The Oct. 28 ≈148 baseline and the later 421 carry-forward are aggregates, not complete incident rosters. Absence from a partial change list does not prove exclusion.
+The current public provisional minimum is **500 through Dec. 4**. No entry below is added to that figure. The incident ledger contains 226 records, 578 source records and 547 final documented deaths. The Dec. 4 source-link audit is recorded in [Stage 164](STAGE-164-CHECKPOINT.md). It corrected 19 Telegram channel-homepage links and removed two unlinked entries without changing the death sum. The Nov. 27 historical checkpoint remains 435 public / 473 ledger. The Oct. 28 ≈148 baseline and the later 421 carry-forward are aggregates, not complete incident rosters. Absence from a partial change list does not prove exclusion.
 
 | # | Incident / revision | Net change | What remains unresolved |
 |---:|---|---:|---|

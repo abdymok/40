@@ -205,9 +205,76 @@
           "corroboration"
         ],
         "notes": "Final update on Oct. 8 confirms 22 killed, including five children, and 54 injured."
+      },
+      {
+        "source_id": "PRYLUKY-INTERFAX-18-2026-10-07",
+        "publisher": "Interfax-Ukraine, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-10-07T17:23:00+03:00",
+        "url": "https://en.interfax.com.ua/news/general/1215987.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Published at 17:23, reports that the State Emergency Service raised the toll from 16 to 18, including four children, and reported 55 injured."
+      },
+      {
+        "source_id": "PRYLUKY-INTERFAX-19-2026-10-07",
+        "publisher": "Interfax-Ukraine, citing Chernihiv Regional Police",
+        "source_type": "news_report",
+        "published_at": "2026-10-07T19:38:00+03:00",
+        "url": "https://en.interfax.com.ua/news/general/1216090-amp.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Published at 19:38, reports that police said 19 people had been killed as of 18:30, including five children, after the previous 18-death update."
+      },
+      {
+        "source_id": "PRYLUKY-PRESIDENT-2026-10-08",
+        "publisher": "Official website of the President of Ukraine",
+        "source_type": "official_statement",
+        "published_at": "2026-10-08T17:39:00+03:00",
+        "url": "https://president.gov.ua/en/news/u-prilukah-prezident-razom-iz-ministrom-zakordonnih-sprav-ve-106789",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Official Presidential Office report from the visit to Pryluky confirms that the Oct. 7 missile strike killed 22 people, including five children."
+      },
+      {
+        "source_id": "PRYLUKY-SUSPILNE-2026-10-08",
+        "publisher": "Suspilne Chernihiv, citing the State Emergency Service, Chernihiv Regional Prosecutor's Office and regional police",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://suspilne.media/chernihiv/1422061-u-prilukah-zrosla-kilkist-zagiblih-vnaslidok-rosijskoi-raketnoi-ataki/",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration",
+          "victim_status"
+        ],
+        "notes": "Morning Oct. 8 report confirms 22 killed, including five children, and 54 injured. It attributes the final toll to the State Emergency Service, notes one victim died in hospital according to the regional prosecutor's office, and says police reported rescue work completed."
+      },
+      {
+        "source_id": "PRYLUKY-OHCHR-OCT2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict: October 2026 Update",
+        "source_type": "international_monitoring_report",
+        "published_at": null,
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "The October 2026 update independently verifies 22 civilian deaths in the Oct. 7 Pryluky attack and provides an age/sex breakdown. It records 45 verified injuries, a separate monitoring count that should not be substituted for the local authorities' reported 54 injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE-REV-001",
@@ -232,11 +299,33 @@
         "ledger_effective_at": null
       },
       {
+        "revision_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE-REV-002A",
+        "recorded_at": "2026-10-07T17:23:00+03:00",
+        "old_value": 16,
+        "new_value": 18,
+        "reason": "The State Emergency Service's 17:23 update raised the toll from 16 to 18. This was an interim rescue-operation update, not a separate addition to the historical selected-incident subtotal. The final 22-death toll is explicitly represented in the Oct. 11 ≈80 selected-incident snapshot (REV-004). Keep this interim revision null.",
+        "source_ids": [
+          "PRYLUKY-INTERFAX-18-2026-10-07"
+        ],
+        "ledger_effective_at": null
+      },
+      {
+        "revision_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE-REV-002B",
+        "recorded_at": "2026-10-07T19:38:00+03:00",
+        "old_value": 18,
+        "new_value": 19,
+        "reason": "Chernihiv Regional Police reported 19 deaths as of 18:30, after the State Emergency Service's 18-death update. This was an interim rescue-operation revision. The final 22-death toll is explicitly represented in the Oct. 11 ≈80 selected-incident snapshot (REV-004). Keep this interim revision null.",
+        "source_ids": [
+          "PRYLUKY-INTERFAX-19-2026-10-07"
+        ],
+        "ledger_effective_at": null
+      },
+      {
         "revision_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE-REV-003",
         "recorded_at": "2026-10-07T21:55:00+03:00",
-        "old_value": 16,
+        "old_value": 19,
         "new_value": 20,
-        "reason": "Interim 20-death toll after further recovery. The final 22-death toll is explicitly represented in the Oct. 11 ≈80 selected-incident snapshot (REV-004, dated Oct. 11). No contemporaneous project update establishes a separate subtotal addition for this interim value. Keep ledger_effective_at null; do not treat the 16→20 revision as an independent batch.",
+        "reason": "The Interior Minister's update raised the toll from 19 to 20 on the evening of Oct. 7. This was an interim rescue-operation revision, not a separate addition to the historical selected-incident subtotal. The final 22-death toll is explicitly represented in the Oct. 11 ≈80 selected-incident snapshot (REV-004). Keep this interim revision null.",
         "source_ids": [
           "PRYLUKY-UP-2026-10-07"
         ],
@@ -247,9 +336,12 @@
         "recorded_at": "2026-10-08T07:40:00+03:00",
         "old_value": 20,
         "new_value": 22,
-        "reason": "First documented inclusion in the provisional selected-incident subtotal is the Oct. 11, 2026 snapshot (≈80). The contemporaneous chronology/method records this incident and the count shown here. This dates the first confirmed selected-subtotal inclusion, not any possible earlier appearance in the broad Oct. 10 editorial estimate.",
+        "reason": "The final toll of 22 was confirmed by the State Emergency Service on the morning of Oct. 8 and independently corroborated by the Presidential Office, Suspilne and the UN Human Rights Monitoring Mission. The 22-death final toll is explicitly represented in the Oct. 11 ≈80 selected-incident snapshot. The Oct. 11 date remains the first confirmed selected-subtotal inclusion, not any possible earlier appearance in the broad Oct. 10 editorial estimate.",
         "source_ids": [
-          "PRYLUKY-UP-2026-10-08"
+          "PRYLUKY-UP-2026-10-08",
+          "PRYLUKY-PRESIDENT-2026-10-08",
+          "PRYLUKY-SUSPILNE-2026-10-08",
+          "PRYLUKY-OHCHR-OCT2026"
         ],
         "ledger_effective_at": "2026-10-11"
       }

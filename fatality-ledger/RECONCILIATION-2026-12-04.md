@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 306 — Vinnytsia OVA Nov. 29 Telegram post
+
+Set `published_at: 2026-11-29` for `VINNYTSIA-2026-11-29-ZABOLOTNA`. Interfax-Ukraine's Nov. 29 report at 16:57 directly links the exact Telegram post and quotes Vinnytsia Regional Military Administration head Natalia Zabolotna's update that two people had been killed. A Telegram-channel index independently lists the same post on Nov. 29 at 16:38, but the accessible mirror does not establish a reliable timezone for that displayed time. Date-only precision is therefore used, not a converted time.
+
+The incident remains at two documented deaths. Its `last_verified_date` advanced from Dec. 3 to Dec. 4, and the matching `incident-ledger.csv` row was updated. No incident, source or revision was added or removed. The source-date audit had 73 null `published_at` values after Stage 305 and now has 72.
+
 ## Stage 305 — Volyn OVA Lutsk initial Telegram post
 
 Set `published_at: 2026-10-14` for `LUTSK-OVA-11356`. Ukrainska Pravda's Oct. 14 report, published at 14:06, directly links to the official Volyn OVA Telegram post and quotes its three-death update from Volyn OVA head Roman Romaniuk. The Telegram embed confirms the exact post ID but does not expose the post's publication date or time in the accessible page. The same-day report anchors the post to Oct. 14; the article's 14:06 timestamp is not transferred to the Telegram post. Date-only precision is retained.

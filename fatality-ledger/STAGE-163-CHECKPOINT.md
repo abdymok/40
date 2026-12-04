@@ -20,6 +20,7 @@ Post-Stage-162 consistency pass. This stage reconciles the supporting documentat
 - Synchronized `README.md`, `RECONCILIATION-2026-12-04.md` and `HISTORICAL-INCLUSION-QUEUE.md` with the current 226-record, 580-source inventory and Stage 162 allocation.
 - Restored the user's current `Z` house style in the Method page and SOP. The Nov. 27 full-name rule remains documented in the change history as an interim rule, explicitly superseded on Dec. 4.
 - Aligned the Method page and SOP with the dashboard's exact `Civilian fatalities` label and described the figure as a provisional minimum. No count or scope changed.
+- Clarified that the 227-record, 578-source figure in the Dec. 4 Kyiv section of the reconciliation note was an interim pre-Stage-162 state. The current ledger is 226 records, 580 sources and 547 deaths.
 - Updated the change log and preserved Stage 161 and Stage 162 as historical checkpoints.
 
 ## Validation completed after PR #139

@@ -13,7 +13,7 @@ Continue the one-source audit of Donetsk incidents and preserve a newly identifi
 Incident: `UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE`.
 
 The event-specific Donetsk regional police report published Oct. 22 at 09:40 says a Russian FPV drone killed one person in Druzhkivka. The canonical regional police URL is now used:
-https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-nasлідky-rosiiskykh-atak
+https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak
 
 Three corroborating sources were added:
 
@@ -28,7 +28,7 @@ The one-death count and Oct. 21 incident date remain unchanged.
 Incident: `UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE`.
 
 The event-specific Donetsk regional police report published Oct. 22 at 09:40 says one person was killed "tonight" in the private sector of Kramatorsk. Its canonical regional URL is now used:
-https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-nasлідky-rosiiskykh-atak
+https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak
 
 Two corroborating regional summaries were added:
 
@@ -54,7 +54,7 @@ Two corroborating regional summaries were added:
 - Public provisional minimum: 500 through Dec. 4.
 - Raw arithmetic difference: 48.
 - Facility inventory: 157 grouped entries.
-- 42 one-source incidents remain.
+- 41 one-source incidents remain.
 
 No incident count, death total, revision count, public minimum or daily total changed.
 

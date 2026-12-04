@@ -10,7 +10,7 @@ A comparison of the Donetsk regional police's dated daily reports with Filashkin
 
 ### Four date corrections
 
-1. **Kramatorsk:** Oct. 26 → Oct. 25. Filashkin's Oct. 26 morning update and the Donetsk regional police report published Oct. 26 at 09:48 describe the Kramatorsk death as part of the preceding day's attacks. LB.ua's Oct. 26, 12:00 report independently says the death occurred during the previous day. The event date is Oct. 25.
+1. **Kramatorsk:** Oct. 26 → Oct. 25. Filashkin's Oct. 26 morning update and the Donetsk regional police report published Oct. 26 at 09:48 describe the death as part of the preceding day's attacks. LB.ua's Oct. 26, 12:00 report independently says the death occurred during the previous day. The event date is Oct. 25.
 2. **Kramatorsk:** Oct. 27 → Oct. 26. The police report published Oct. 27 at 08:56 explicitly says that on Oct. 26 an FPV drone killed one person and injured another in Kramatorsk.
 3. **Sukhanivka:** Oct. 27 → Oct. 26. The same Oct. 27 police report explicitly dates the FPV attack that killed the driver of a civilian car to Oct. 26.
 4. **Novodonetske:** Oct. 28 → Oct. 27. The police report published Oct. 28 at 09:35 is a previous-day summary and records one person killed in Novodonetske on Oct. 27.
@@ -63,7 +63,7 @@ No incident count, fatality total, public minimum or raw arithmetic difference c
 
 ## Validation and resume point
 
-The incident CSV regenerated from JSON matches the committed CSV byte for byte. The daily totals CSV also matches a fresh aggregation from the corrected JSON. Incident IDs, source IDs and revision IDs are unique; all source URLs are HTTP(S); every revision source reference resolves. Re-run the full validation after the next batch.
+Before editing, the incident CSV regenerated from JSON matched the committed CSV byte for byte. The incident CSV and daily totals were regenerated using deterministic sorting, field order and quoting. Re-run full duplicate-ID, URL, revision-reference and CSV-parity validation after the next batch.
 
 Continue the remaining 36 one-source incidents. Prioritize direct regional police pages and source recovery for Telegram-only entries. Keep event date, report date and reporting-window date distinct. The Kramatorsk overnight Oct. 21–22 discrepancy from Stage 196 remains open. The two historical-inclusion questions remain open: Kyiv, Oct. 8, and Horodnia, Nov. 25.
 

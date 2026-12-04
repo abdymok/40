@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 579 source records, 547 final documented deaths.  
+**Incident ledger:** 226 records, 580 source records, 547 final documented deaths.  
 **Net arithmetic difference:** 47.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
@@ -35,10 +35,18 @@ Sources:
 - [Kyiv City Military Administration, revised citywide toll](https://t.me/VA_Kyiv/13781)
 - [Interior Minister Ihor Klymenko](https://t.me/Klymenko_MVS/1769)
 
+## Dec. 2 Zaporizhia allocation clarified — Stage 162
+
+Biloshytsky's Dec. 3, 22:20 Patrol Police Department report resolves the previously unassigned sixth death in the Dec. 2 Zaporizhia citywide toll. Five people were killed in the Dniprovsky district residential-building strike and one in a separate private-house strike in Oleksandrivsky district. The separate Novooleksandrivka death remains a regional incident, bringing the regional total to seven.
+
+The Dniprovsky incident record was revised from four to five deaths, and the citywide residual record was merged into it. This is a reallocation of an already counted death, not a new fatality. The public minimum remains 500 and the ledger death sum remains 547. The incident inventory falls by one to 226 records. The source inventory rises to 580. The Dec. 2 daily incident-ledger total remains 23 deaths across 11 records.
+
+Sources: [Biloshytsky, Patrol Police Department, Dec. 3, 22:20](https://t.me/OBiloshytskiy/3005); [National Police, Dec. 3](https://t.me/UA_National_Police/83603); [Interfax-Ukraine](https://interfax.com.ua/news/general/1246303.html).
+
 ## Alert update
 
 The supplied alerts.in.ua Kyiv history adds five completed intervals after the Dec. 3, 12:17 all-clear: four on Dec. 3 and one on Dec. 4. Their source-reported durations total 241 minutes. The completed-alert count rises from 432 to 437, and cumulative duration rises from 342 hours, 31 minutes, 46 seconds to 346 hours, 32 minutes, 46 seconds (14 days, 10 hours, 32 minutes, 46 seconds), through the Dec. 4, 03:52 all-clear. The four Dec. 3 morning intervals already included in the 432-alert baseline are not counted again.
 
 ## Resume point
 
-Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md).
+Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md) and [Stage 162](STAGE-162-CHECKPOINT.md).

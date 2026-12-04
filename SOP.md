@@ -34,6 +34,7 @@ The chronology has reached an established editorial and visual format. Treat tha
 - `ukraine@war` and `abdymok` (with the `y` rendered red where the design calls for it) are interchangeable monikers for the same body of work, not separate brands or projects.
 - `ultra-competitive survival`, `ultra-competitive ukraine-style politics`, and `spontaeneous mass combustion` are interchangeable recurring phrases or motifs. Preserve the exact wording used in a particular context.
 - Choose the moniker or motif to suit the site, page, and piece. The wording may vary across GitHub, Substack, the Google site, and individual pages. Do not impose one universal label or “standardize” these variations unless explicitly asked.
+- In factual chronology entries and related project copy, refer to the Ukrainian president as `Z`. Preserve another form only when it appears in a source title or a direct quotation.
 
 ## Headlines
 

@@ -9297,14 +9297,14 @@
         "source_id": "SLOVIANSK-16-NPU-2026-11-18",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
-        "published_at": null,
-        "url": "https://censor.net/ua/n4034334",
+        "published_at": "2026-11-18T09:45:00+02:00",
+        "url": "https://npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "National Police report relayed by Censor.NET; two deaths in Sloviansk on Nov. 16."
+        "notes": "Direct official Donetsk regional police report published Nov. 18. It records two people killed in Sloviansk on Nov. 17 and separately identifies one death in Yasnohirka and one in Shabelkivka."
       },
       {
         "source_id": "SLOVIANSK-16-CENSOR-2026-11-18",
@@ -9319,7 +9319,7 @@
         "notes": "Reports the four deaths across Sloviansk, Yasnohirka and Shabelkivka."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS-REV-001",

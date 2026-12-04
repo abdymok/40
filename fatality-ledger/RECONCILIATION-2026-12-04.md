@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 302 — KMVA Oasis Telegram post date
+
+Set `published_at: 2026-12-03` for `KYIV-OASIS-2026-12-03-KMVA`. Telegram post 23162 is bracketed by KMVA posts 23155 (08:47 Kyiv time) and 23181 (12:29 Kyiv time), both dated Dec. 3. The exact publication time for post 23162 could not be recovered from the accessible public preview, so the record uses date-only precision rather than an inferred time. Advanced the Oasis incident verification date to Dec. 4 and regenerated the CSV.
+
+The four-death incident toll and historical-inclusion status are unchanged. No incident, source, revision, public minimum, daily total or facility count changed. The source-date audit had 77 null `published_at` values after Stage 301 and now has 76.
+
 ## Stage 301 — Ukrainska Pravda Kherson report timestamp
 
 Added `published_at: 2026-12-01T07:33:00+02:00` to `KHERSON-KORABELNY-2026-12-01-UP`. Ukrainska Pravda's original article is dated Dec. 1 at 07:33 Kyiv time and reports the death of a 61-year-old woman in the overnight Kherson residential-building strike. Advanced the incident verification date to Dec. 4 and regenerated the CSV because `last_verified_date` is exported.

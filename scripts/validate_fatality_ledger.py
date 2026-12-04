@@ -23,7 +23,7 @@ ALLOWED_SOURCE_TYPES = {
 ALLOWED_SUPPORTS = {
     "incident_identity", "death_count", "count_revision",
     "incident_date", "victim_status", "corroboration",
-    "evidence_classification", "verification_status",
+    "evidence_classification", "verification_status", "location",
 }
 
 def fail(message):
@@ -145,19 +145,36 @@ def validate(path):
             errors.append(f"{label}: revision_history must be a non-empty array")
             continue
 
-        previous = None
+        previous_count = None
+        previous_event_date = None
         for rev_index, revision in enumerate(history):
             rid = revision.get("revision_id", f"{label}/revision[{rev_index}]")
+            revision_type = revision.get("revision_type", "fatality_count")
             old = revision.get("old_value")
             new = revision.get("new_value")
-            if rev_index == 0:
-                if old is not None and (not isinstance(old, int) or old < 0):
-                    errors.append(f"{rid}: first old_value must be null or a non-negative integer")
-            elif old != previous:
-                errors.append(f"{rid}: old_value does not match previous new_value")
-            if not isinstance(new, int) or isinstance(new, bool) or new < 0:
-                errors.append(f"{rid}: new_value must be a non-negative integer")
-            previous = new
+
+            if revision_type == "fatality_count":
+                if previous_count is None:
+                    if old is not None and (not isinstance(old, int) or isinstance(old, bool) or old < 0):
+                        errors.append(f"{rid}: first old_value must be null or a non-negative integer")
+                elif old != previous_count:
+                    errors.append(f"{rid}: old_value does not match previous fatality-count revision")
+                if not isinstance(new, int) or isinstance(new, bool) or new < 0:
+                    errors.append(f"{rid}: new_value must be a non-negative integer")
+                else:
+                    previous_count = new
+            elif revision_type == "event_date":
+                if not valid_date(old) or not valid_date(new):
+                    errors.append(f"{rid}: event-date revisions require ISO dates")
+                else:
+                    if previous_event_date is not None and old != previous_event_date:
+                        errors.append(f"{rid}: old event date does not match previous event-date revision")
+                    if old == new:
+                        errors.append(f"{rid}: event-date revision does not change the date")
+                    previous_event_date = new
+            else:
+                errors.append(f"{rid}: invalid revision_type: {revision_type}")
+
             if not revision.get("reason"):
                 errors.append(f"{rid}: missing reason")
             if not valid_date(revision.get("recorded_at"), allow_datetime=True):
@@ -173,8 +190,12 @@ def validate(path):
                     if sid not in local_source_ids:
                         errors.append(f"{rid}: source reference not found: {sid}")
 
-        if history and history[-1].get("new_value") != deaths:
-            errors.append(f"{label}: final revision does not match documented_deaths")
+        if previous_count is None:
+            errors.append(f"{label}: revision_history has no fatality_count revision")
+        elif previous_count != deaths:
+            errors.append(f"{label}: final fatality-count revision does not match documented_deaths")
+        if previous_event_date is not None and previous_event_date != record.get("incident_date"):
+            errors.append(f"{label}: final event-date revision does not match incident_date")
 
     if errors:
         for error in errors:

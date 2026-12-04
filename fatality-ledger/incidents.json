@@ -10965,8 +10965,21 @@
     "incident_description": "Russian FPV drone struck a car in Kosmichny district, killing the driver.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "KOSMICHNY-CAR-SEMIKIN-TELEGRAM-2026-11-16-INITIAL",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-16T23:46:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69094",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Semikin's initial direct Telegram update says a Russian FPV drone struck and exploded a car in Kosmichny district. The driver's condition was still being established."
+      },
       {
         "source_id": "KOSMICHNY-CAR-IFAX-2026-11-17",
         "publisher": "Interfax-Ukraine",
@@ -10979,9 +10992,38 @@
           "incident_date"
         ],
         "notes": "Reports the driver killed in an FPV drone strike on a car."
+      },
+      {
+        "source_id": "KOSMICHNY-CAR-SEMIKIN-TELEGRAM-2026-11-17-FATAL",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-17T09:42:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69096",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Semikin's follow-up direct Telegram post confirms the driver died. This is the official primary source linked by Interfax-Ukraine."
+      },
+      {
+        "source_id": "KOSMICHNY-CAR-IFAX-2026-11-17-FOLLOWUP",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T09:42:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1237594.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Follow-up report confirms the driver died after the Nov. 16 FPV drone strike in Kosmichny district. It quotes Semikin's fatality update and is consistent with the earlier Interfax report."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-16-FPV-CAR-REV-001",

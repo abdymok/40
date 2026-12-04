@@ -3,6 +3,12 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 257 — Dnipro railway-station initial source timestamp
+
+Added the verified publication time, 11:29 Kyiv time on Oct. 29, to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha's original Telegram post reporting 13 deaths at Dnipro railway station. The timestamp matches the first 13-death revision already recorded in the incident history. The later 14-death update at 13:55 and the Oct. 30 increase to 15 are unchanged.
+
+This is a source-metadata correction only. No source, incident, revision, death total, public minimum or historical-inclusion decision changed.
+
 ## Stage 256 — evidence-classification consistency audit
 
 Compared every incident's `evidence_classification` with the source-type definitions in the README. Corrected 29 records where the summary label did not match the attached sources, and added the same derivation rule to `scripts/validate_fatality_ledger.py` so future mismatches fail validation.

@@ -5410,14 +5410,14 @@
         "source_id": "DNIPRO-STATION-HANZHA-2026-10-29-32901",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-29T11:29:00+03:00",
         "url": "https://t.me/dnipropetrovskaODA/32901",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update at 11:29 reported 13 killed."
+        "notes": "Original Telegram post published at 11:29 Kyiv time, reporting 13 killed. The timestamp matches the initial 13-death revision recorded in the incident history."
       },
       {
         "source_id": "DNIPRO-STATION-REUTERS-2026-10-29",

@@ -8,7 +8,7 @@
 
 Corrected `HOLOSIIVSKY-KLYCHKO-2026-10-20-7914` to `published_at: 2026-10-20T07:18:00+03:00`, matching the time displayed on the direct Telegram channel preview. The previous source note's 10:18 time did not match the original channel display; Interfax-Ukraine's 10:29 report is subsequent coverage. Advanced the incident's `last_verified_date` to Dec. 4.
 
-The one-death toll and Oct. 21 first confirmed public-subtotal inclusion date are unchanged. No incident, source, revision, public minimum, daily total or facility count changed. The CSV does not export `published_at`, so its exported fields are unchanged.
+The one-death toll and Oct. 21 first confirmed public-subtotal inclusion date are unchanged. No incident, source, revision, public minimum, daily total or facility count changed. The CSV does not export `published_at`; it was regenerated because `last_verified_date` is an exported field, and now reflects the Dec. 4 verification date.
 
 ## Stage 272 — Kyiv Oct. 19 Klitschko source timestamp
 

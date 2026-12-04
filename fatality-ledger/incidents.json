@@ -10802,14 +10802,14 @@
         "source_id": "BALAKLIIA-SUSPILNE-2026-11-16",
         "publisher": "Suspilne Kharkiv",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-16T12:52:00+02:00",
         "url": "https://suspilne.media/kharkiv/1453576-rosia-vdarila-po-centralnij-castini-balaklii-e-zagibla-ludina-ta-poraneni/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one person killed in the strike on Balakliia city centre."
+        "notes": "Suspilne Kharkiv's original article is listed in the publisher's Nov. 16 archive at 12:52 local time. The archive links to this exact article URL. Ukraine was on UTC+2 on Nov. 16, 2026. The article was subsequently updated at 13:15 and 13:25; the recorded timestamp is the original publication time, not either later update."
       },
       {
         "source_id": "BALAKLIIA-INTERFAX-2026-11-16-1309",

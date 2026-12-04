@@ -10233,9 +10233,36 @@
           "count_revision"
         ],
         "notes": "Chernihiv City Council's Nov. 17 update reports three deaths in the city, including a third person who died in hospital. The original Chaus Telegram post URL was not recovered."
+      },
+      {
+        "source_id": "CHERNIHIV-CHAUS-TELEGRAM-2026-11-17-32786",
+        "publisher": "Chernihiv Regional Military Administration head Viacheslav Chaus",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-17T09:11:00+02:00",
+        "url": "https://t.me/chernigivskaODA/32786",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "Original Chaus Telegram post reports that the third man injured in the Nov. 16 attack on two Chernihiv enterprises died in hospital. Two men had died at the scene; two people remained injured."
+      },
+      {
+        "source_id": "CHERNIHIV-UP-2026-11-17-0940",
+        "publisher": "Ukrainska Pravda, citing Chernihiv Regional Military Administration head Viacheslav Chaus",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T09:40:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063213/",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration",
+          "victim_status"
+        ],
+        "notes": "Independent report confirms that a third man died in hospital after the Nov. 16 strike, bringing the toll to three men: two killed at the scene and one in hospital."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE-REV-001",
@@ -10253,9 +10280,11 @@
         "recorded_at": "2026-11-17T09:11:00+02:00",
         "old_value": 2,
         "new_value": 3,
-        "reason": "A third man died in hospital on Nov. 17 from injuries sustained in the Nov. 16 attack. The first two deaths were already included in the running minimum.",
+        "reason": "A third man injured in the Nov. 16 attack died in hospital on Nov. 17. Chaus's original 09:11 Telegram post (now recovered) confirms the death; the Chernihiv City Council republished the update and Ukrainska Pravda independently reported it at 09:40. The first two deaths were already included in the Nov. 16 running minimum; this third death entered the running minimum on Nov. 17.",
         "source_ids": [
-          "CHERNIHIV-CHAUS-2026-11-17"
+          "CHERNIHIV-CHAUS-2026-11-17",
+          "CHERNIHIV-CHAUS-TELEGRAM-2026-11-17-32786",
+          "CHERNIHIV-UP-2026-11-17-0940"
         ],
         "ledger_effective_at": "2026-11-17"
       }

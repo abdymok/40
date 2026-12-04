@@ -2,7 +2,7 @@
 
 Date: Dec. 3, 2026
 
-This is a historical Dec. 3 snapshot. The Dec. 4 update adds four deaths to both the public minimum and incident ledger, leaving the 47-death net difference unchanged. See [Stage 160](STAGE-160-HANDOVER.md) and [the Dec. 4 reconciliation](RECONCILIATION-2026-12-04.md) for current figures.
+This is a historical Dec. 3 snapshot. On Dec. 4, the public minimum and incident ledger each rose by five (Malyn +1 and Kyiv +4), then the separately documented Horodnia death raised the ledger alone by one. The current public minimum is 500, the ledger contains 548 deaths, and the raw difference is 48. The conditional bridge is now 49 with the same −1 residual. See [Stage 171](STAGE-171-GAP-BRIDGE.md) and [the Dec. 4 reconciliation](RECONCILIATION-2026-12-04.md) for current figures.
 
 ## Current comparison
 

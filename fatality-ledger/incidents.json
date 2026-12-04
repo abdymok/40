@@ -11494,14 +11494,14 @@
         "source_id": "PLOSKE-KHARKIV-ODA-2026-11-18",
         "publisher": "Kharkiv Regional Military Administration",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-18T08:32:00+02:00",
         "url": "https://kharkivoda.gov.ua/news/137984",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional report of the 81-year-old woman's death."
+        "notes": "The original Kharkiv Regional Military Administration page is dated 18 November 2026 at 08:32 local time. It reports the previous day's attacks and explicitly identifies the 81-year-old woman killed in Ploske. Ukraine was on UTC+2 on 18 November 2026."
       },
       {
         "source_id": "PLOSKE-SUSPILNE-2026-11-18",

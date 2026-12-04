@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 693 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 696 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -207,9 +207,39 @@ The two added interim revisions are classified among the null, superseded toll r
 
 Resume with the next high-impact revision-bearing incident. Do not reopen the Pryluky sequence unless new contradictory evidence appears.
 
+## Stage 240 — Dnipro railway-station casualty-source correction
+
+The source audit found that the Interfax URL attached to the 13→14 revision was not the exact death-toll update. It opened a separate Oct. 30 day-of-mourning report, which quoted 14 deaths but did not carry the original Oct. 29 update. The correct Interfax report is [“Death toll from strike on Dnipro rises to 14 – official”](https://en.interfax.com.ua/news/general/1228066.html), published Oct. 29 at 13:55. It directly quotes Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. Ukrinform independently carried the same 14-death update at 14:16.
+
+The audit also recovered the original Hanzha Telegram post for the 15th death: [post 32950](https://t.me/dnipropetrovskaODA/32950), published at 05:17 on Oct. 30. It reports that a 40-year-old man wounded in the station attack died in hospital. Ukrinform's 07:34 report and Ukrainska Pravda's 09:35 report independently corroborate the increase to 15.
+
+Corrections:
+- Replaced the mismatched Interfax URL with the exact 13:55 casualty-update article.
+- Corrected the Interfax publication timestamp from an erroneous midnight placeholder to 13:55 Kyiv time.
+- Added Ukrinform's 14:16 report as independent corroboration of the 14-death update.
+- Added the original Hanzha Telegram post for the 15th death.
+- Corrected the existing Ukrinform 15-death source timestamp to 07:34 and added Ukrainska Pravda's 09:35 corroboration.
+- Updated revision timestamps and source references without changing the effective dates.
+- Updated the Oct. 29 and Oct. 30 chronology entries and source links.
+- Regenerated `incident-ledger.csv`.
+
+The revision sequence remains 13→14→15. The Oct. 29 and Oct. 30 historical inclusion dates remain unchanged. No incident toll, public minimum, daily total or facility count changed.
+
+Inventory after Stage 240:
+- 228 incident records.
+- 696 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next high-impact revision-bearing incident. Do not revisit the Dnipro railway-station source correction unless new contradictory evidence appears.
+
 ## Resume point
 
-Current resume point: [Stage 239](STAGE-239-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 240](STAGE-240-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

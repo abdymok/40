@@ -10,7 +10,7 @@ The source trail now includes three Dnipropetrovsk-region events involving Nafto
 
 - Nov. 11: Naftogaz reported that a company facility was hit by jet-powered drones, causing a major fire and equipment damage. No employees were injured.
 - Nov. 18: Interfax reported repeated FPV attacks on a Dnipropetrovsk branch service object of Gazmerezh, damaging service vehicles. Employees were not injured.
-- Nov. 22: Naftogaz reported an air-dropped bomb on a gas-service site, injuring one employee and causing concussions to two others. The same release explicitly refers to an FPV attack a few days earlier that damaged specialised vehicles. This cross-reference most likely points to the Nov. 18 Gazmerezh report.
+- Nov. 22: Naftogaz reported an air-dropped bomb on a gas-service site, injuring one employee and causing concussions to two others. The same release explicitly refers to an FPV attack a few days earlier that damaged specialized vehicles. This cross-reference most likely points to the Nov. 18 Gazmerezh report.
 
 The Nov. 11 and Nov. 22 reports may also concern the same physical site, but neither identifies a town or address. The available evidence cannot establish whether the three reports refer to one, two or three sites.
 

@@ -5423,13 +5423,13 @@
         "source_id": "DNIPRO-STATION-REUTERS-2026-10-29",
         "publisher": "Reuters",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-29",
         "url": "https://www.reuters.com/world/europe/russian-drone-attack-train-station-kills-13-ukraines-dnipro-2026-10-29/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports 13 killed in the station strike."
+        "notes": "Reuters report is dated Oct. 29, 2026, as confirmed by the Reuters-syndicated article carried by ThePrint on that date. The syndication page displays its own 17:00 IST time; this is not treated as Reuters' original publication time, so metadata is date-only."
       },
       {
         "source_id": "DNIPRO-STATION-IFAX-2026-10-29",

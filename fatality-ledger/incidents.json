@@ -4972,13 +4972,13 @@
         "source_id": "YASNOHIRKA-EUROMAIDAN-2026-10-26",
         "publisher": "Euromaidan Press, citing the State Emergency Service and Donetsk Regional Military Administration",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-26",
         "url": "https://euromaidanpress.com/2026/10/26/guided-bombs-on-izium-strikes-on-zaporizhzhia-russian-overnight-attacks-wound-six-later-strikes-kill-three/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports one person killed and 10 wounded in the strikes on Yasnohirka."
+        "notes": "Euromaidan Press's original article page is dated 26 October 2026 and displays the byline date 26/10/2026. The page does not specify a publication time or timezone, so the ledger records date only."
       }
     ],
     "last_verified_date": "2026-12-04",

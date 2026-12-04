@@ -2,7 +2,7 @@
 
 Position as of Dec. 4, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 227 incident records and totals 548 deaths. It is the incident-ledger total, not the public documented minimum of 500. The 48-death arithmetic difference and two unresolved historical-inclusion questions are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 227 incident records and totals 548 deaths. It is the incident-ledger total, not the public documented minimum of 500. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The 48-death arithmetic difference and two unresolved historical-inclusion questions are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -61,8 +61,8 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-11-28 | 2 | 2 |
 | 2026-11-29 | 5 | 6 |
 | 2026-11-30 | 2 | 4 |
-| 2026-12-01 | 2 | 6 |
-| 2026-12-02 | 11 | 23 |
+| 2026-12-01 | 4 | 8 |
+| 2026-12-02 | 9 | 21 |
 | 2026-12-03 | 3 | 6 |
 | 2026-12-04 | 1 | 4 |
 | **Total** | **227** | **548** |

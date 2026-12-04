@@ -20,7 +20,7 @@ Disposition: possible repeat damage to one of the Nov. 25 commercial sites, but 
 
 ## Obolon, Nov. 17
 
-The Kyiv City Administration reported fires in warehouse premises in Obolon during the Nov. 17 attack. A later Focus roundup identifies multiple commercial sites damaged in the same attack, including a Nova Poshta logistics centre, a MOYO warehouse and an ERC service centre. No address or site identifier ties the fatality location or reported warehouse fire to an earlier Obolon business/industrial entry.
+The Kyiv City Administration reported fires in warehouse premises in Obolon during the Nov. 17 attack. ArmyInform, citing the State Emergency Service, reported two deaths and one injury in an attack on a non-residential building in Obolonsky district. Neither source establishes that the fatality building was the warehouse or identifies a business or address. No site identifier ties the reported damage to an earlier Obolon business/industrial entry.
 
 Disposition: keep the overlap candidate open. Do not merge the Nov. 17 warehouse/fatality site with an earlier Obolon entry or add an additional group without site-level evidence.
 

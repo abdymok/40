@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 606 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 609 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
 
 
@@ -97,3 +97,8 @@ Added direct Donetsk regional police corroboration for the Nov. 13 Yasna Polyana
 ## Open candidate: Sloviansk taxi-driver fatality — Stage 198
 
 A Donetsk regional police evacuation report published Nov. 26 at 15:22 says three Russian UAVs struck a taxi in Sloviansk during a series of evacuation trips and the driver was killed. The report does not date the taxi strike. This appears distinct from the Nov. 26 morning FAB-250 attack already recorded in Sloviansk, but the event date and overlap with daily public casualty reporting remain unresolved. No new incident record or death has been added. Determine whether the taxi strike occurred on Nov. 24, 25 or 26 and whether it is already represented in the public minimum before changing the ledger. See [Stage 198](STAGE-198-CHECKPOINT.md).
+
+
+## Nov. 26–30 corroboration — Stage 199
+
+Added Suspilne corroboration for the Nov. 26 Sloviansk FAB-250 fatality and the Nov. 27 Krasnopillia fatality, plus Interfax corroboration for the Nov. 29 Kramatorsk shop fatality. No incident dates or death totals changed. The source inventory is now 609; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. The separate Sloviansk taxi-driver fatality identified in Stage 198 remains an unallocated candidate with event date unresolved. See [Stage 199](STAGE-199-CHECKPOINT.md).

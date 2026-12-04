@@ -3,6 +3,12 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 263 — Pryluky initial and final source dates
+
+Added date-only publication metadata to two primary/independent sources for the Oct. 7 Pryluky strike: Chaus's initial 14-death official post is dated Oct. 7, and Suspilne Chernihiv's report confirming the final 22 deaths is dated Oct. 8. Neither source archive establishes a reliable exact publication time, so both remain date-only. The OHCHR October update remains undated in the source record because its PDF does not expose a publication date.
+
+The final 22-death toll and the Oct. 11 first confirmed selected-subtotal inclusion date are unchanged. The 14-, 16-, 18-, 19- and 20-death interim updates remain non-additive.
+
 ## Stage 262 — Oct. 11 Zaporizhia DSNS source date
 
 Added date-only publication metadata, `2026-10-11`, to the direct DSNS regional Telegram source reporting 20 deaths in the Oct. 10 Zaporizhia residential strike. The channel archive does not expose a reliable exact publication time, so no time has been inferred.

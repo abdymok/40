@@ -160,14 +160,14 @@
         "source_id": "PRYLUKY-CHAUS-2026-10-07-32184",
         "publisher": "Chernihiv Regional Military Administration head Viacheslav Chaus",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-07",
         "url": "https://t.me/chernigivskaODA/32184",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update reported 14 deaths."
+        "notes": "Chaus's official Telegram post is dated Oct. 7 and records the initial 14-death update. The archive does not establish a reliable exact publication time, so the source remains date-only."
       },
       {
         "source_id": "PRYLUKY-HROMADSKE-2026-10-07",
@@ -250,7 +250,7 @@
         "source_id": "PRYLUKY-SUSPILNE-2026-10-08",
         "publisher": "Suspilne Chernihiv, citing the State Emergency Service, Chernihiv Regional Prosecutor's Office and regional police",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-08",
         "url": "https://suspilne.media/chernihiv/1422061-u-prilukah-zrosla-kilkist-zagiblih-vnaslidok-rosijskoi-raketnoi-ataki/",
         "supports": [
           "death_count",
@@ -258,7 +258,7 @@
           "corroboration",
           "victim_status"
         ],
-        "notes": "Morning Oct. 8 report confirms 22 killed, including five children, and 54 injured. It attributes the final toll to the State Emergency Service, notes one victim died in hospital according to the regional prosecutor's office, and says police reported rescue work completed."
+        "notes": "Suspilne Chernihiv's morning report is dated Oct. 8 and confirms 22 deaths, including five children, and 54 injured, citing DSNS, the regional prosecutor and police. The report's exact first-publication time is not independently established, so the source remains date-only."
       },
       {
         "source_id": "PRYLUKY-OHCHR-OCT2026",

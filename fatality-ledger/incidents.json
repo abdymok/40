@@ -7294,8 +7294,51 @@
     "incident_description": "Russian drone attack killed a man in Antonivka at about 16:00 on Nov. 4, according to Kherson City Military Administration head Yaroslav Shanko. The man's identity was being established.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "ANTONIVKA-SHANKO-FACEBOOK-2026-11-04",
+        "publisher": "Kherson City Military Administration head Yaroslav Shanko",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-04",
+        "url": "https://www.facebook.com/yaroslav.shanko/posts/pfbid02HxkkrhhYH51xYzYzfjiF31L4EfP6BbhsPMLWJPCWggKEHAARgxzLHBRxAgU37EJbl",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct Facebook post linked by Ukrinform. Shanko reports that a man was killed in Antonivka at about 16:00 on Nov. 4 and that the drone attack caused fatal injuries."
+      },
+      {
+        "source_id": "ANTONIVKA-PROKUDIN-TELEGRAM-2026-11-04",
+        "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-04",
+        "url": "https://t.me/olexandrprokudin/16156",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct Telegram post linked by Ukrainska Pravda. Prokudin reports that a man was killed in Antonivka at about 16:00 on Nov. 4 after a drone attack."
+      },
+      {
+        "source_id": "ANTONIVKA-SUSPILNE-2026-11-04",
+        "publisher": "Suspilne Kherson, citing Kherson City Military Administration head Yaroslav Shanko",
+        "source_type": "news_report",
+        "published_at": "2026-11-04T20:29:00+02:00",
+        "url": "https://suspilne.media/kherson/1445095-u-peredmisti-hersona-antonivci-cerez-ataku-drona-rf-zaginuv-colovik/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports a man killed by a Russian drone in Antonivka at about 16:00 on Nov. 4, citing Shanko's Facebook post. It matches the incident reported by Ukrinform."
+      },
       {
         "source_id": "ANTONIVKA-UKRINFORM-2026-11-04",
         "publisher": "Ukrinform, citing Kherson City Military Administration head Yaroslav Shanko",
@@ -7308,9 +7351,24 @@
           "incident_date"
         ],
         "notes": "Reports one man killed in Antonivka at about 16:00."
+      },
+      {
+        "source_id": "ANTONIVKA-UKRAINSKA-PRAVDA-2026-11-04",
+        "publisher": "Ukrainska Pravda, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-11-04T21:02:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/04/8061293/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the same Nov. 4 Antonivka drone fatality, citing Prokudin's Telegram post. It links directly to the original official post and independently corroborates the time and place reported by Shanko."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK-REV-001",

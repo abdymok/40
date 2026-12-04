@@ -14492,17 +14492,17 @@
         "source_id": "MASLII-SUSPILNE-2026-11-26",
         "publisher": "Suspilne Kharkiv, citing the Kharkiv Regional Prosecutor's Office",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-25T20:31:00+02:00",
         "url": "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik/",
         "supports": [
           "death_count",
           "corroboration",
           "incident_identity"
         ],
-        "notes": "Identifies the 42-year-old driver killed at about 11:30 near the turn to Fesky and separately identifies the two deaths near Dovzhyk."
+        "notes": "Suspilne Kharkiv's own Nov. 25 archive lists this exact article at 20:31 local time. The article identifies the 42-year-old driver killed near Fesky at about 11:30 and separately mentions the two deaths near Dovzhyk. The source ID suffix '2026-11-26' is not the article's publication date; the publisher's archive establishes Nov. 25. Ukraine was on UTC+2."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK-REV-001",

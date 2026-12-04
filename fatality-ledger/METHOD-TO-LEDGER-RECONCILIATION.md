@@ -1,6 +1,6 @@
 ## Stage 171 amendment — Dec. 4 conditional gap bridge
 
-The current public minimum is 500. The incident ledger contains 227 records, 582 source records and 548 final documented deaths. The raw public-to-ledger arithmetic difference is 48. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The revision history contains 296 entries (248 dated and 48 null).
+The current public minimum is 500. The incident ledger contains 227 records, 582 source records and 548 final documented deaths. The raw public-to-ledger arithmetic difference is 48. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The revision history contains 296 entries (246 dated and 50 null).
 
 The Dec. 3 conditional bridge was 48 against an observed gap of 47, with a −1 residual. On Dec. 4, Malyn (+1) and the four Kyiv deaths (+4) increased both the public minimum and ledger by five. The Nov. 25 Horodnia sawmill death then increased the ledger alone by one while its historical public-subtotal membership remained unresolved. The current conditional bridge is therefore 49 against the observed 48, with the same −1 residual.
 

@@ -13140,8 +13140,23 @@
     "incident_description": "A Russian attack on a woodworking enterprise in Horodnia on Nov. 24 killed a 61-year-old man, according to the National Police of Ukraine.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "HORODNIA-WOODWORKING-CHE-CN-UA-2026-11-25",
+        "publisher": "CHE.CN.UA, citing Chernihiv Regional Military Administration head Viacheslav Chaus",
+        "source_type": "news_report",
+        "published_at": "2026-11-25",
+        "url": "https://che.cn.ua/index.php/viyna/item/rosiiany-vdaryly-po-derevoobrobnomu-pidpryiemstvu-v-horodni-zahynuv-cholovik/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the Nov. 24 Russian strike on a woodworking enterprise in Horodnia, the resulting fire and one man killed. It quotes Chernihiv Regional Military Administration head Viacheslav Chaus, whose report says the attack took place in the afternoon."
+      },
       {
         "source_id": "HORODNIA-2026-11-25-NPU",
         "publisher": "National Police of Ukraine, Chernihiv region",

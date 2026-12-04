@@ -1,3 +1,13 @@
+## Stage 171 amendment — Dec. 4 conditional gap bridge
+
+The current public minimum is 500. The incident ledger contains 227 records, 578 source records and 548 final documented deaths. The raw public-to-ledger arithmetic difference is 48.
+
+The Dec. 3 conditional bridge was 48 against an observed gap of 47, with a −1 residual. On Dec. 4, Malyn (+1) and the four Kyiv deaths (+4) increased both the public minimum and ledger by five. The Nov. 25 Horodnia sawmill death then increased the ledger alone by one while its historical public-subtotal membership remained unresolved. The current conditional bridge is therefore 49 against the observed 48, with the same −1 residual.
+
+The updated conditional components are: previously established exclusions +32; Bilenke and Kramatorsk evening-car exclusions +5; seven pre-Oct. 12 exclusions +9; unresolved Kyiv Oct. 8 +1; unresolved Horodnia Nov. 25 +1; Chabany deaths already in the historical public subtotal but absent from the structured ledger −3; Kramatorsk bus-strike subtotal overstatement −3; Oct. 14 subtotal overstatement −1; Oct. 16 Kharkiv market subtotal overstatement −1; post-Nov. 27 widening +9. Net conditional bridge: +49. Observed gap: +48. Residual: −1.
+
+This remains a conditional accounting test, not a completed incident-by-incident reconciliation. Neither unresolved death is an arithmetic plug. Do not apply a balancing adjustment or change the public minimum without dated evidence of historical inclusion. See [Stage 171](STAGE-171-GAP-BRIDGE.md), [Stage 170](STAGE-170-CHECKPOINT.md), and the [historical-inclusion queue](HISTORICAL-INCLUSION-QUEUE.md).
+
 ## Stage 149 amendment — Dec. 2 Kyiv ninth citywide death and direct-source recovery
 
 The Dec. 2 citywide total of nine deaths is now fully represented in the incident ledger. Eight deaths are assigned to site-specific or district-residual records and the ninth is recorded once as a citywide residual without site attribution. The public minimum remains 495 because the ninth death was already included in Klitschko's citywide total. The ledger now contains 225 records, 571 source records and 542 deaths. The net difference is 47.

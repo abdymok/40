@@ -12238,7 +12238,7 @@
         "source_id": "KYIV-BALLISTIC-KLYCHKO-2026-11-20-0727",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-20T07:27:00+02:00",
         "url": "https://t.me/vitaliy_klitschko/8194",
         "supports": [
           "incident_identity",
@@ -12251,7 +12251,7 @@
         "source_id": "KYIV-BALLISTIC-KORETSKY-2026-11-20-1032",
         "publisher": "Radio Free Europe/Radio Liberty, quoting Prime Minister Serhiy Koretsky",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-20T10:32:00+02:00",
         "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318/lbl0lbi476072.html",
         "supports": [
           "death_count",
@@ -12270,9 +12270,74 @@
           "count_revision"
         ],
         "notes": "15:32 update raised the Kyiv death toll from six to seven."
+      },
+      {
+        "source_id": "KYIV-BALLISTIC-INTERFAX-2026-11-20-1048",
+        "publisher": "Interfax-Ukraine, citing Prime Minister Serhiy Koretsky",
+        "source_type": "news_report",
+        "published_at": "2026-11-20T10:48:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1239720-amp.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports Koretsky's 10:32 update: six people killed in Kyiv, eight killed and 28 injured nationwide."
+      },
+      {
+        "source_id": "KYIV-BALLISTIC-UP-2026-11-20-1056",
+        "publisher": "Ukrainska Pravda, citing Prime Minister Serhiy Koretsky and Kyiv City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-20T10:56:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/20/8063766/index.amp",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports six killed and 17 injured in Kyiv, and eight killed across Ukraine. Its update attributes the six-death Kyiv toll to the city military administration."
+      },
+      {
+        "source_id": "KYIV-BALLISTIC-DSNS-2026-11-20-1112",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-20T11:12:00+02:00",
+        "url": "https://t.me/dsns_telegram/81057",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Official morning summary reports six people killed and 15 injured in Kyiv after the overnight attack."
+      },
+      {
+        "source_id": "KYIV-BALLISTIC-KLYCHKO-2026-11-20-1444",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-20T14:44:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8200",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "Direct mayoral update raises the Kyiv death toll to seven and reports 17 injured, 16 of them in hospital."
+      },
+      {
+        "source_id": "KYIV-BALLISTIC-POLICE-2026-11-20-1530",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-20T15:30:00+02:00",
+        "url": "https://t.me/UA_National_Police/82527",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Official police update confirms seven people killed and 17 injured in Kyiv."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK-REV-001",
@@ -12290,20 +12355,25 @@
         "recorded_at": "2026-11-20T10:32:00+02:00",
         "old_value": 3,
         "new_value": 6,
-        "reason": "Prime Minister's update raised the Kyiv death toll to six. The first three deaths had already been counted in the running subtotal. Included in the historical running subtotal on Nov. 20.",
+        "reason": "Prime Minister Serhiy Koretsky's 10:32 nationwide update raised the Kyiv toll from three to six, reporting eight deaths and 28 injuries across Ukraine. Interfax carried the statement at 10:48, Ukrainska Pravda at 10:56, and the State Emergency Service independently reported six Kyiv deaths at 11:12. The first three deaths had already been counted in the running subtotal. The six-death Kyiv figure was included on Nov. 20.",
         "source_ids": [
-          "KYIV-BALLISTIC-KORETSKY-2026-11-20-1032"
+          "KYIV-BALLISTIC-KORETSKY-2026-11-20-1032",
+          "KYIV-BALLISTIC-INTERFAX-2026-11-20-1048",
+          "KYIV-BALLISTIC-UP-2026-11-20-1056",
+          "KYIV-BALLISTIC-DSNS-2026-11-20-1112"
         ],
         "ledger_effective_at": "2026-11-20"
       },
       {
         "revision_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK-REV-003",
-        "recorded_at": "2026-11-20T15:32:00+02:00",
+        "recorded_at": "2026-11-20T14:44:00+02:00",
         "old_value": 6,
         "new_value": 7,
-        "reason": "Kyiv Mayor Klitschko reported a seventh death. The six previously reported deaths were already counted. Included in the historical running subtotal on Nov. 20.",
+        "reason": "At 14:44, Mayor Vitali Klitschko raised the Kyiv death toll from six to seven and reported 17 injured, 16 in hospital. Interfax carried the update at 15:32, and the National Police confirmed seven deaths at 15:30. The six previously reported deaths had already been counted. The seventh death was included in the historical running subtotal on Nov. 20.",
         "source_ids": [
-          "KYIV-BALLISTIC-IFAX-2026-11-20-1532"
+          "KYIV-BALLISTIC-KLYCHKO-2026-11-20-1444",
+          "KYIV-BALLISTIC-IFAX-2026-11-20-1532",
+          "KYIV-BALLISTIC-POLICE-2026-11-20-1530"
         ],
         "ledger_effective_at": "2026-11-20"
       }

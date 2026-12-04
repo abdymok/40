@@ -7757,17 +7757,17 @@
         "source_id": "MARGANETS-NPU-2026-11-11",
         "publisher": "National Police of Ukraine, Dnipropetrovsk region",
         "source_type": "official_statement",
-        "published_at": "2026-11-11T10:40:00+02:00",
-        "url": "https://npu.gov.ua/news/chotyry-liudyny-zahynuly-vnaslidok-vorozhykh-udariv-poshkodzheno-infrastrukturu-politsiia-fiksuie-naslidky-rosiiskykh-atak-po-dnipropetrovshchyni",
+        "published_at": "2026-11-11T10:23:00+02:00",
+        "url": "https://dp.npu.gov.ua/news/chotyry-liudyny-zahynuly-vnaslidok-vorozhykh-udariv-poshkodzheno-infrastrukturu-politsiia-fiksuie-naslidky-rosiiskykh-atak-po-dnipropetrovshchyni",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Police report says a 43-year-old man died in hospital after a drone munition hit a private home in Marhanets community."
+        "notes": "Direct Dnipropetrovsk regional police report published Nov. 11 at 10:23. It says a drone-dropped munition hit a private home in a village in Marhanets community on Nov. 10; a 43-year-old man died in hospital from severe shrapnel injuries."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME-REV-001",
@@ -10321,10 +10321,10 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one person killed in Chernihiv region in the overnight attacks."
+        "notes": "Direct Interfax report published Nov. 19 at 11:46, quoting Prime Minister Serhiy Koretsky. It explicitly attributes one death to Chernihiv region; the report identifies attacks on substations in Zhytomyr, Chernihiv and Mykolaiv, but does not identify the victim's settlement or facility."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK-REV-001",
@@ -10769,17 +10769,17 @@
         "source_id": "STEPANIIVKA-NPU-2026-11-23",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
-        "published_at": "2026-11-23T10:00:00+02:00",
-        "url": "https://npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny",
+        "published_at": "2026-11-23T09:47:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The Nov. 23 official report explicitly attributes one civilian death to Stepaniivka on Nov. 21."
+        "notes": "Direct Donetsk regional police report published Nov. 23 at 09:47. It says police confirmed one civilian death in Stepaniivka on Nov. 21; the report separately lists other attacks on Nov. 22."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN-REV-001",
@@ -13346,17 +13346,17 @@
         "source_id": "KRASNOPILLIA-2026-11-30-NPU",
         "publisher": "National Police of Ukraine, Sumy region",
         "source_type": "official_statement",
-        "published_at": "2026-11-30T06:55:00+02:00",
-        "url": "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-rosiiskykh-obstriliv-sumshchyny",
+        "published_at": "2026-11-30T06:48:00+02:00",
+        "url": "https://su.npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-vorozhykh-obstriliv-sumshchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Confirms one person killed in the Nov. 27 attack."
+        "notes": "Direct Sumy regional police report published Nov. 30 at 06:48. It says a 62-year-old woman was killed in an airstrike on a residential area in Krasnopillia community on Nov. 27."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL-REV-001",
@@ -13648,17 +13648,17 @@
         "source_id": "KRAMATORSK-2026-11-30-POLICE",
         "publisher": "Donetsk Regional Police",
         "source_type": "official_statement",
-        "published_at": "2026-11-30T10:00:00+02:00",
-        "url": "https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii",
+        "published_at": "2026-11-30T09:53:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports a woman killed in a shop struck by a Russian FPV drone."
+        "notes": "Direct Donetsk regional police report published Nov. 30 at 09:53. It says an FPV drone struck a shop in Kramatorsk on Nov. 29, killing a woman; the report separately lists attacks in Sloviansk, Novodonetske, Yasnohirka and Iverske."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE-REV-001",

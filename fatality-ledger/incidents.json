@@ -4751,26 +4751,26 @@
         "source_id": "PAVLOHRAD-KOTELEVSKYI-DTEK-2026-10-26",
         "publisher": "DTEK Group",
         "source_type": "official_company_statement",
-        "published_at": null,
+        "published_at": "2026-10-26",
         "url": "https://dtek.com/en/media-center/news/russian-drone-attack-kills-dtek-miner-in-eastern-ukraine/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "DTEK confirms 41-year-old miner Valentyn Kotelevskyi was killed in Pavlohrad on Oct. 26."
+        "notes": "DTEK Group's official English report is dated 26 October 2026 and identifies miner Valentyn Kotelevskyi as killed in Pavlohrad. The page gives no exact publication time, so the source remains date-only."
       },
       {
         "source_id": "PAVLOHRAD-KOTELEVSKYI-DTEK-UA-2026-10-26",
         "publisher": "DTEK Energo",
         "source_type": "official_company_statement",
-        "published_at": null,
+        "published_at": "2026-10-26",
         "url": "https://energo.dtek.com/media-center/press/vnaslidok-vorozhoi-ataki-na-pavlograd-zaginuv-shakhtar-vugilnogo-pidpriemstva-dtek-energo-valentin-kotelevsk/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Ukrainian-language company statement confirms the fatal drone attack on Oct. 26."
+        "notes": "DTEK Energo's official Ukrainian press release is dated 26 October 2026 and identifies miner Valentyn Kotelevskyi as killed in Pavlohrad. The page gives no exact publication time, so the source remains date-only."
       }
     ],
     "last_verified_date": "2026-11-26",

@@ -4,6 +4,15 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 269 — Pavlohrad DTEK official source dates
+
+Added date-only publication metadata to two official company sources for the Oct. 26 Pavlohrad miner fatality:
+
+- `PAVLOHRAD-KOTELEVSKYI-DTEK-2026-10-26`: DTEK Group's English report, dated Oct. 26.
+- `PAVLOHRAD-KOTELEVSKYI-DTEK-UA-2026-10-26`: DTEK Energo's Ukrainian press release, dated Oct. 26.
+
+Neither page exposes a reliable exact publication time. Both remain date-only. The one-death incident toll and all public-subtotal treatment remain unchanged.
+
 ## Stage 268 — Sloviansk Oct. 17–18 Ukrainska Pravda publication times
 
 Added explicit article-page byline timestamps to two previously undated sources in the Oct. 17 Sloviansk high-rise strike record:

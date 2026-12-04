@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 270 — Korotych Suspilne report date
+
+Added date-only `published_at: 2026-10-21` to `KOROTYCH-SUSPILNE-2026-10-21`. Suspilne Kharkiv's article page is dated Oct. 21 and reports two deaths in the overnight drone attack on Korotych. The page notes an 11:00 update about an additional injured child, but does not expose the original publication time. No exact time was inferred.
+
+The two-death incident toll and all public-subtotal treatment remain unchanged.
+
 ## Stage 269 — Pavlohrad DTEK official source dates
 
 Added date-only publication metadata to two official company sources for the Oct. 26 Pavlohrad miner fatality:

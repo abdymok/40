@@ -3081,13 +3081,13 @@
         "source_id": "KOROTYCH-SUSPILNE-2026-10-21",
         "publisher": "Suspilne Kharkiv, citing Kharkiv Regional Military Administration",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-21",
         "url": "https://suspilne.media/kharkiv/1432687-korotic-unoci-buv-pid-masovanim-udarom-zaginuli-dvoe-ludej-ponad-10-postrazdali/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports two deaths and identifies the victims' ages as 81 and 83."
+        "notes": "Suspilne Kharkiv's article page is dated Oct. 21 and reports two deaths in the overnight drone attack on Korotych. The page notes an 11:00 update about an additional injured child, but does not expose the original publication time; the source remains date-only."
       }
     ],
     "last_verified_date": "2026-11-26",

@@ -1,3 +1,11 @@
+## Stage 162 amendment — Nov. 25 Horodnia sawmill fatality recovered Dec. 4
+
+One of the three men injured when a Russian drone struck a sawmill in Horodnia on Nov. 25 later died in hospital. Horodnia community head Andrii Bohdan confirmed the death to Suspilne on Nov. 27. Chernihiv Regional Police and the regional administration confirm the sawmill strike in Horodnia and the three injured men. The death was not included in the Nov. 27 public subtotal of 435: Stage 133's itemized 421→435 sequence contains no addition for it. It was also absent from the incident ledger. Added once to both current totals on Dec. 4, this brings the public minimum to 501 and the ledger to 548; the net difference remains 47. The historical Nov. 27 checkpoint remains 435 public / 473 ledger.
+
+The Nov. 24 Horodnia woodworking-enterprise death remains a separate incident. The attacks may have hit the same premises, but the facility relationship is not established. Do not add a second facility group without site-level evidence. See [Stage 162](STAGE-162-CHECKPOINT.md) and [the Dec. 4 reconciliation](RECONCILIATION-2026-12-04.md).
+
+Sources: [Chernihiv Regional Police, Nov. 26](https://cn.npu.gov.ua/news/na-chernihivshchyni-vnaslidok-rosiiskykh-atak-poraneno-troie-liudei-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv), [Interfax-Ukraine, Nov. 26](https://en.interfax.com.ua/news/general/1242620-amp.html), [Suspilne Chernihiv, Nov. 27](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/).
+
 ## Stage 149 amendment — Dec. 2 Kyiv ninth citywide death and direct-source recovery
 
 The Dec. 2 citywide total of nine deaths is now fully represented in the incident ledger. Eight deaths are assigned to site-specific or district-residual records and the ninth is recorded once as a citywide residual without site attribution. The public minimum remains 495 because the ninth death was already included in Klitschko's citywide total. The ledger now contains 225 records, 571 source records and 542 deaths. The net difference is 47.

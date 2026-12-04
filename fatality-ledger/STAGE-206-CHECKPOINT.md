@@ -12,6 +12,20 @@ A stronger time-specific source resolves the event date. Kramatorsk City Council
 
 The Oct. 21 regional daily tally remains a reporting-window discrepancy. It does not justify moving this event to Oct. 21, creating a second record, or counting another death. The time-specific municipal record supports Oct. 22.
 
+## Oct. 22 incident cohort closeout
+
+The incident ledger contains five records dated Oct. 22, with 11 final documented deaths:
+
+| Incident | Final deaths | Public-minimum treatment |
+|---|---:|---|
+| Zaporizhia private-house strike | 3 | The initial two deaths were included on Oct. 22; the third death is an established exclusion. |
+| Lymanivka, Lozova community | 1 | Included effective Oct. 22. |
+| Marhanets community, Nikopol district | 1 | Included effective Oct. 26. |
+| Lozova central market | 5 | The first two deaths were included effective Oct. 26; the later three are established exclusions. |
+| Kramatorsk private-sector strike | 1 | Established exclusion from the public 427 minimum; the event date is now confirmed as Oct. 22. |
+
+Across this Oct. 22 incident cohort, six deaths have dated public-minimum inclusion (three effective Oct. 22 and three effective Oct. 26). Five later or separately reported deaths remain established exclusions: one additional Zaporizhia victim, three later Lozova market deaths and the Kramatorsk fatality. This is a record-membership summary, not a new public-count adjustment. The incident cohort remains 11 deaths in the ledger; no count changes.
+
 ## Public-minimum membership
 
 Stage 130 classified this Kramatorsk incident among the four Oct. 21–22 records established as exclusions from the public 427 minimum. The new city council source clarifies the event date and victim, but does not establish inclusion in the public running minimum. Keep `ledger_effective_at: null`. No public-minimum or historical-inclusion decision changes.

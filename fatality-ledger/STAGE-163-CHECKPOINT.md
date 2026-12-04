@@ -21,14 +21,21 @@ Post-Stage-162 consistency pass. This stage reconciles the supporting documentat
 - Restored the user's current `Z` house style in the Method page and SOP. The Nov. 27 full-name rule remains documented in the change history as an interim rule, explicitly superseded on Dec. 4.
 - Updated the change log and preserved Stage 161 and Stage 162 as historical checkpoints.
 
-## Validation still required
+## Validation completed after PR #139
 
-After this branch is merged:
-1. Run the fatality-ledger validator and deterministic incident CSV export check.
-2. Run the daily totals consistency check against `incidents.json`.
-3. Run chronology validation and the Pages build/deployment.
-4. Confirm GitLab backup and ancestry.
-5. Verify the live chronology, Method page and change log.
+PR #139 was merged as `74d0091ce3ddb479a3b73c3c9dea7c824c7eae8f`. All publication checks passed:
+- Fatality-ledger and revision-history validator: run 47294466126, success.
+- Incident CSV consistency check: passed in the same run and again in Pages build 47294466095.
+- Chronology validator: run 47294466183, success.
+- Jekyll build and GitHub Pages deployment: run 47294466095, success.
+- GitLab backup and main-branch ancestry: run 47294466081, success.
+- Daily totals CSV was independently regenerated from `incidents.json` in memory and matched byte-for-byte; Dec. 2 is 11 records and 23 deaths.
+
+The live chronology page now serves the 09:32 update with 500 fatalities and 437 alerts. The web retrieval cache still shows an older Method/change-log copy, so use the merged repository files and successful Pages deployment as the source of truth until that cache refreshes.
+
+## Oct. 8 primary-source follow-up
+
+A Dec. 4 search located the Kyiv Dnipro District State Administration's time-stamped Oct. 8 live update. It records one person killed at 10:38 and one citywide death by 10:52; at 12:13, two bodies were found at the Solomiansky shop, and by 13:11 the citywide total was three. This independently confirms that the early death was distinct from the shop deaths. It does not establish whether the one-death citywide row entered the Oct. 11 ≈80 selected subtotal. The historical-inclusion question therefore remains open, with no change to either current total. Source: https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-8-zhovtnia-informatsiia-onovliuietsia.
 
 ## Resume point
 
@@ -36,7 +43,7 @@ Continue without repeating the completed Dec. 2 Zaporizhia allocation, Dec. 4 Ma
 
 Remaining substantive work:
 1. Continue the 47-death incident-membership reconciliation from Stage 159. Do not balance the totals or treat the 47 as 47 identified cases.
-2. Revisit the Oct. 8 Kyiv historical-inclusion question only if new primary or corroborating evidence becomes available.
+2. Keep the Oct. 8 Kyiv historical-inclusion question open. The primary Dnipro District State Administration timeline confirms the early death was distinct from the Solomiansky shop deaths, but does not prove whether the row entered the Oct. 11 ≈80 subtotal. Do not change totals without direct inclusion evidence.
 3. Continue facility-overlap candidates from the Stage 161 queue. The DTEK Odesa Power Grids review is complete and unresolved; do not repeat it. The Nov. 25 Malyn enterprise may be the NBU Banknote Paper Factory identified on Nov. 27. Do not add a second Malyn group without independent evidence that it is a distinct site.
 4. Continue source-link verification, distinguishing structural validity from live resolution.
 

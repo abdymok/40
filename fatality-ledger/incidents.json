@@ -9586,14 +9586,14 @@
         "source_id": "ZAP-BUS-IFAX-2026-11-12",
         "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-12T15:36:00+02:00",
         "url": "https://en.interfax.com.ua/news/general/1235506-amp.html",
         "supports": [
           "incident_identity",
           "incident_date",
           "victim_status"
         ],
-        "notes": "Reports the Nov. 12 bus strike and three women injured."
+        "notes": "Interfax-Ukraine's original article page is dated 12 November 2026 at 15:36 Kyiv time. It reports the bus strike and three injured women, one in serious condition. The later death of one injured passenger is documented separately by the Nov. 13 regional-administration updates; this initial report is not misrepresented as having reported the death."
       },
       {
         "source_id": "ZAP-BUS-UP-2026-11-12",
@@ -9620,7 +9620,7 @@
         "notes": "Reports that the critically injured woman died in hospital on Nov. 13."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS-REV-001",

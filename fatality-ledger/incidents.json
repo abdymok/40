@@ -15132,16 +15132,16 @@
         "notes": "KMVA reports that the citywide death toll has risen to four, citing the interior minister."
       },
       {
-        "source_id": "KYIV-DEC4-KLYMENKO-DEATHS-0325",
+        "source_id": "KYIV-DEC4-KLYMENKO-DEATHS-0322",
         "publisher": "Ukraine's Minister of Internal Affairs Ihor Klymenko",
         "source_type": "official_social_post",
-        "published_at": "2026-12-04T03:25:00+02:00",
-        "url": "https://t.me/Klymenko_MVS/1769",
+        "published_at": "2026-12-04T03:22:00+02:00",
+        "url": "https://t.me/KlymenkoUA_Official/1770",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Primary statement cited by KMVA for the revised four-death citywide toll."
+        "notes": "Original official statement at 03:22, forwarded by KMVA at 03:25; reports the revised four-death citywide toll."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -15154,7 +15154,7 @@
         "reason": "Added four deaths to the public minimum after KMVA reported that the Dec. 4 attack had killed at least three people, including a 14-year-old girl, then revised the citywide toll to four citing Interior Minister Ihor Klymenko. The four are recorded once as a citywide residual because the available official reports do not identify their individual locations.",
         "source_ids": [
           "KYIV-DEC4-KMVA-DEATHS-0325",
-          "KYIV-DEC4-KLYMENKO-DEATHS-0325"
+          "KYIV-DEC4-KLYMENKO-DEATHS-0322"
         ],
         "ledger_effective_at": "2026-12-04"
       }

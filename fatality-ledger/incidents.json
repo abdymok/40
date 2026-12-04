@@ -9289,13 +9289,13 @@
         "source_id": "CHORNOMORSK-EVIDENCEHUB-2026-11-11",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-12",
         "url": "https://ukraine-evidence.org/case-files/cf-36",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Case file records four killed, one at the scene and three in hospital."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 2, dated 12 November 2026. The explicit dossier version date is used as publication-date evidence; no publication time is stated."
       },
       {
         "source_id": "CHORNOMORSK-KIPER-2026-11-11-22641",
@@ -13260,16 +13260,16 @@
         "source_id": "MAZIVKA-EVIDENCEHUB-2026-11-22",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-22",
         "url": "https://ukraine-evidence.org/case-files/cf-47",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Case file documents the drone explosion and notes the 14/15-year-old age discrepancy."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 22 November 2026. The explicit dossier version date is used as publication-date evidence; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-SUM-NOVOSLOBIDSKA-MAZIVKA-2026-11-22-DRONE-EXPLOSION-REV-001",
@@ -13866,17 +13866,17 @@
         "source_id": "ODESA-PODILSK-EVIDENCEHUB-2026-11-24",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://ukraine-evidence.org/case-files/cf-49",
         "supports": [
           "incident_identity",
           "death_count",
           "corroboration"
         ],
-        "notes": "Case file separates the 41-year-old man killed in Odesa district from the 17-year-old boy killed in Podilsk."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 24 November 2026. The explicit dossier version date is used as publication-date evidence; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING-REV-001",
@@ -13924,17 +13924,17 @@
         "source_id": "PODILSK-EVIDENCEHUB-2026-11-24",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://ukraine-evidence.org/case-files/cf-49",
         "supports": [
           "incident_identity",
           "death_count",
           "corroboration"
         ],
-        "notes": "Case file identifies the 17-year-old victim and distinguishes the Podilsk strike from the Odesa-district fatality."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 24 November 2026. The explicit dossier version date is used as publication-date evidence; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ODE-PODILSK-2026-11-24-DRONE-REV-001",

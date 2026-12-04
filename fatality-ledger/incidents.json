@@ -6826,13 +6826,13 @@
         "source_id": "KOMYSH-INTERFAX-2026-11-05-42",
         "publisher": "Interfax-Ukraine, citing National Police",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-05T11:00:00+02:00",
         "url": "https://en.interfax.com.ua/news/general/1231534-amp.html",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Reports 42 bodies recovered by Nov. 5; distinguishes this incident from the separate deaths of two police officers wounded in a Nov. 1 attack."
+        "notes": "Interfax published this report at 11:00 Kyiv time on Nov. 5, citing the National Police's update that 42 bodies had been recovered. Ukrinform independently reported the same 42-death update at 11:21."
       },
       {
         "source_id": "KOMYSH-UKRINFORM-2026-11-05-42",
@@ -6862,13 +6862,13 @@
         "source_id": "KOMYSH-ZELENSKYY-2026-11-05",
         "publisher": "President Volodymyr Zelenskyy",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-05T12:11:00+02:00",
         "url": "https://t.me/V_Zelenskiy_official/21668",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Confirms the toll of 43 on Nov. 5."
+        "notes": "The President's official Telegram post at 12:11 Kyiv time confirmed 43 deaths, one more than the 42 bodies reported by police earlier that morning."
       },
       {
         "source_id": "KOMYSH-INTERFAX-2026-11-06-53",
@@ -6898,25 +6898,25 @@
         "source_id": "KOMYSH-DSNS-2026-11-07-55",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-07T06:42:00+02:00",
         "url": "https://t.me/dsns_telegram/79884",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Reports the Nov. 7 increase from 53 to 55."
+        "notes": "DSNS's official Telegram post at 06:42 Kyiv time reported 55 deaths after rescuers recovered nine additional bodies during the previous day."
       },
       {
         "source_id": "KOMYSH-ZOVA-2026-11-08-68891",
         "publisher": "Zaporizhia Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-08",
         "url": "https://t.me/zoda_gov_ua/68891",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Confirms 55 bodies recovered, 29 people identified and 45 still listed as missing on Nov. 8. Missing persons are not counted."
+        "notes": "The regional administration's Nov. 8 post confirmed 55 bodies recovered, 29 people identified and 45 still listed as missing. Missing persons are not counted."
       },
       {
         "source_id": "KOMYSH-UKRINFORM-2026-11-16-72",
@@ -7158,7 +7158,7 @@
         "recorded_at": "2026-11-05T11:00:00+02:00",
         "old_value": 40,
         "new_value": 42,
-        "reason": "National Police reported 42 bodies recovered on the fourth day of search operations.",
+        "reason": "The National Police's 42-body update was published by Interfax at 11:00 Kyiv time on Nov. 5; Ukrinform independently reported the same figure at 11:21. This is a cumulative recovery count, not an additional batch of 42 deaths.",
         "source_ids": [
           "KOMYSH-INTERFAX-2026-11-05-42",
           "KOMYSH-UKRINFORM-2026-11-05-42"
@@ -7167,10 +7167,10 @@
       },
       {
         "revision_id": "KOMYSH-REV-011",
-        "recorded_at": "2026-11-05T14:15:00+02:00",
+        "recorded_at": "2026-11-05T12:11:00+02:00",
         "old_value": 42,
         "new_value": 43,
-        "reason": "The president confirmed one further death, bringing the incident toll to 43. A separate pair of police officers who died in hospital from a Nov. 1 attack near Komyshuvakha are not included in this incident record.",
+        "reason": "The President's official Telegram post at 12:11 Kyiv time raised the incident toll from 42 to 43. Ukrainska Pravda independently reported the update at 14:52. A separate pair of police officers who died in hospital from a Nov. 1 attack near Komyshuvakha are not included in this incident record.",
         "source_ids": [
           "KOMYSH-UP-2026-11-05-43",
           "KOMYSH-ZELENSKYY-2026-11-05"
@@ -7204,10 +7204,10 @@
       },
       {
         "revision_id": "KOMYSH-REV-014",
-        "recorded_at": "2026-11-07",
+        "recorded_at": "2026-11-07T06:42:00+02:00",
         "old_value": 53,
         "new_value": 55,
-        "reason": "On Nov. 7, DSNS reported the toll had risen to 55. The Nov. 8 regional administration confirmation is the point at which the running subtotal increased by two, from approximately 263 to 265.",
+        "reason": "DSNS reported 55 deaths at 06:42 Kyiv time on Nov. 7 after recovering nine additional bodies. The regional administration confirmed 55 bodies recovered, 29 identified and 45 still missing on Nov. 8. The Nov. 8 confirmation remains the point at which the running subtotal increased by two, from approximately 263 to 265.",
         "source_ids": [
           "KOMYSH-DSNS-2026-11-07-55",
           "KOMYSH-ZOVA-2026-11-08-68891"

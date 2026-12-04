@@ -1225,10 +1225,10 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attack on Sloviansk on Oct. 11 killed one woman and injured 10 people.",
+    "incident_description": "Russian strikes on residential buildings in Sloviansk on Oct. 11 killed a 71-year-old man and injured 10 people.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SLOVIANSK-11-FILASHKIN-2026-10-12-18660",
@@ -1242,9 +1242,39 @@
           "incident_date"
         ],
         "notes": "Official regional report says one woman was killed in Sloviansk on Oct. 11."
+      },
+      {
+        "source_id": "SLOVIANSK-NPU-2026-10-12-0933",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-12T09:33:00+03:00",
+        "url": "https://dn.npu.gov.ua/news/unaslidok-masovanykh-obstriliv-donechchyny-ie-zahyblyi-shche-18-liudei-zaznaly-poranen",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 12 at 09:33 explicitly identifies the person killed in Sloviansk on Oct. 11 as a 71-year-old man and reports 10 injured."
+      },
+      {
+        "source_id": "SLOVIANSK-SUSPILNE-2026-10-11",
+        "publisher": "Suspilne Donbas, citing Donetsk Regional Prosecutor's Office spokeswoman Olena Rudenko and Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-10-11",
+        "url": "https://suspilne.media/donbas/1425033-kilkist-poranenih-u-slovansku-zrosla-do-desati-odna-ludina-zaginula/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and 10 injured in Sloviansk on Oct. 11. Its companion report quotes the regional prosecutor's spokeswoman identifying the fatality as a 71-year-old man; the later update confirms 10 injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-10-11-ATTACK-REV-001",
@@ -2444,7 +2474,7 @@
     "incident_description": "Russian guided aerial bombs struck Kramatorsk, killing three municipal heating-network workers who were inspecting heating infrastructure ahead of winter: Andriy Dorosh, Yuriy Biriukov and Dmytro Sidorov.",
     "documented_deaths": 3,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRAMATORSK-COUNCIL-2026-10-20-28367",
@@ -2458,9 +2488,51 @@
           "incident_date"
         ],
         "notes": "Official city council report identifies the three municipal heating workers killed on Oct. 20."
+      },
+      {
+        "source_id": "KRAMATORSK-COUNCIL-WEB-2026-10-20-1215",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-20T12:15:00+03:00",
+        "url": "https://krm.gov.ua/u-kramatorsku-vid-rosijskogo-aviaudaru-zagynuly-teplovyky/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official city council report published Oct. 20 at 12:15 confirms three municipal heating-network workers were killed in the guided-bomb attack in Kramatorsk."
+      },
+      {
+        "source_id": "KRAMATORSK-NPU-2026-10-20-1452",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-20T14:52:00+03:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-ta-piatero-poranenykh-politsiia-dokumentuie-naslidky-udaru-po-kramatorsku",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 20 at 14:52 confirms the 10:04 guided-bomb attack in Kramatorsk killed three men aged 42, 47 and 48."
+      },
+      {
+        "source_id": "KRAMATORSK-SUSPILNE-2026-10-20",
+        "publisher": "Suspilne Donbas, citing Kramatorsk City Military Administration head Oleksandr Honcharenko, Kramatorskteploenergo director Roman Polischuk and Donetsk Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-10-20",
+        "url": "https://suspilne.media/amp/donbas/1432095-u-kramatorsku-vnaslidok-rosijskogo-aviaudaru-zaginuli-troe-pracivnikiv-teplopostacalnogo-pidpriemstva/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independent reporting confirms three heating-utility workers were killed in the Oct. 20 Kramatorsk guided-bomb attack and identifies the employer and their work inspecting heating networks."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-20-HEATING-WORKERS-REV-001",
@@ -3331,17 +3403,17 @@
         "source_id": "LYMANIVKA-KHARKIV-ODA-2026-10-22",
         "publisher": "Kharkiv Regional Military Administration",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-10-22T09:03:00+03:00",
         "url": "https://kharkivoda.gov.ua/news/137640",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional administration report of the woman's death."
+        "notes": "Direct Kharkiv Regional Military Administration report published Oct. 22 at 09:03. It says a 42-year-old woman was killed in Lymanivka, Lozova community, and 15 people were injured across the region."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK-REV-001",

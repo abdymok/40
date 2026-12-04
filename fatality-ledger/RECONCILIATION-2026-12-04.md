@@ -1,8 +1,19 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
-**Public method-page minimum:** 499 through Dec. 4, 2026.  
-**Incident ledger:** 226 records, 575 source records, 546 final documented deaths.  
+**Public method-page minimum:** 500 through Dec. 4, 2026.  
+**Incident ledger:** 227 records, 578 source records, 547 final documented deaths.  
 **Net arithmetic difference:** 47.
+
+## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
+
+Zhytomyr Regional Military Administration head Vitaliy Bunechko reported at 14:31 on Nov. 27 that Russian forces had attacked a civilian enterprise in Malyn community, killing one person. Regional police reported at 17:17 that a 40-year-old man had been killed in the daytime strike. Malyn City Council, in a statement carried by Malyn Media, identified him as Andriy Bernatsky and said he had worked at the National Bank of Ukraine's Banknote Paper Factory for six months and died there.
+
+The death was absent from the public Nov. 27 subtotal of 435 and from the 226-record incident ledger. It is added once to both current totals on Dec. 4. This raises the public carry-forward from 495 to 496 and the ledger from 542 to 543. The historical Nov. 27 snapshot remains 435 public deaths and 473 ledger deaths, a gap of 38. The new record has incident date Nov. 27 and `ledger_effective_at: 2026-12-04`. The current net difference remains 47.
+
+Sources:
+- [Zhytomyr Regional Military Administration, Nov. 27, 14:31](https://oda.zht.gov.ua/news/vorog-ne-prypynyaye-atakuvaty-zhytomyrshhynu-sogodni-pid-udarom-znovu-opynylasya-malynska-gromada-vitalij-bunechko/)
+- [Zhytomyr Regional Police, Nov. 27, 17:17](https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf)
+- [Malyn Media, citing Malyn City Council, Nov. 27](https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym/)
 
 ## Kyiv — four deaths in the Dec. 4 attack
 
@@ -10,7 +21,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-The four deaths raise the public minimum from 495 through Dec. 3 to 499 through Dec. 4. One new incident record raises the ledger from 225 records and 542 deaths to 226 records and 546 deaths. The source count rises from 571 to 575. The net difference remains 47. No balancing adjustment is made.
+After the separate Malyn correction, the public carry-forward through Dec. 3 is 496 and the ledger contains 226 records and 543 deaths. The four Dec. 4 deaths raise the public minimum to 500 and the ledger to 227 records and 547 deaths. The source count rises from 574 to 578. The net difference remains 47. No balancing adjustment is made.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)

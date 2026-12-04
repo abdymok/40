@@ -18,7 +18,7 @@ The source record `HOLOSIIVSKY-KLYCHKO-2026-10-20-7914` had null publication met
 
 ## Result
 
-The incident remains one death. Its Oct. 21 public-subtotal inclusion date is unchanged. No incident, source or revision was added or removed. The public minimum remains 500, the ledger remains 228 incidents and 549 deaths, and the raw difference remains 49. The CSV does not export `published_at`, so its exported fields are unchanged.
+The incident remains one death. Its Oct. 21 public-subtotal inclusion date is unchanged. No incident, source or revision was added or removed. The public minimum remains 500, the ledger remains 228 incidents and 549 deaths, and the raw difference remains 49. The CSV does not export `published_at`. It was regenerated after this stage because `last_verified_date` is an exported field; the CSV now reflects the Dec. 4 verification date.
 
 The source-date audit had 114 null publication dates before this correction and now has 113 remaining for evidence-led review. The earlier 10:18 note was not retained as a publication time.
 

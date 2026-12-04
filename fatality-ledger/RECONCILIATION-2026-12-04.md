@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 707 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 712 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -424,9 +424,35 @@ Inventory after Stage 248:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Dymer timestamps unless new contradictory evidence appears.
+## Stage 249 — Nov. 20 Kyiv 3→6→7 source and timestamp audit
+
+The Nov. 20 Kyiv ballistic-attack record had the correct seven-death total and three-step revision chain, but only three sources. The six-death Prime Minister update was represented by an RFE/RL live-update relay because the original Telegram link had been removed. The final seven-death revision used Interfax's 15:32 publication time as the revision time, although Klitschko's direct update was posted earlier.
+
+Recovered and added:
+- Interfax's 10:48 report of Prime Minister Serhiy Koretsky's 10:32 update.
+- Ukrainska Pravda's 10:56 report of the same six-death Kyiv toll.
+- The State Emergency Service's direct 11:12 post confirming six deaths.
+- Klitschko's direct 14:44 post raising the toll to seven.
+- The National Police's direct 15:30 post confirming seven deaths.
+
+Set publication timestamps for the initial 07:27 Klitschko post and the 10:32 RFE/RL live update. Corrected the 6→7 revision timestamp from 15:32 to 14:44, the time of the mayor's direct update. The Interfax 15:32 report remains as later corroboration.
+
+The 3→6→7 sequence, seven-death final toll and Nov. 20 historical inclusion remain unchanged. No public-minimum or daily-total change.
+
+Inventory after Stage 249:
+- 228 incident records.
+- 712 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Nov. 20 Kyiv casualty sequence unless new contradictory evidence appears.
 ## Resume point
 
-Current resume point: [Stage 248](STAGE-248-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 249](STAGE-249-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

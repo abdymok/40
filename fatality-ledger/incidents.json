@@ -12727,7 +12727,7 @@
         "source_id": "DYMER-DSNS-2026-11-22-81212",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-22T14:52:00+02:00",
         "url": "https://t.me/dsns_telegram/81212",
         "supports": [
           "incident_identity",
@@ -12764,7 +12764,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-23-3139",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-23T02:15:00+02:00",
         "url": "https://t.me/tkachenkotymur/3139",
         "supports": [
           "death_count",
@@ -12776,7 +12776,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-23-3140",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-23T02:38:00+02:00",
         "url": "https://t.me/tkachenkotymur/3140",
         "supports": [
           "death_count",
@@ -12788,7 +12788,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-23-3141",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-23T03:28:00+02:00",
         "url": "https://t.me/tkachenkotymur/3141",
         "supports": [
           "victim_status"
@@ -12799,7 +12799,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-23-3142",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-23T05:51:00+02:00",
         "url": "https://t.me/tkachenkotymur/3142",
         "supports": [
           "death_count",
@@ -12811,7 +12811,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-23-3143",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-23T07:23:00+02:00",
         "url": "https://t.me/tkachenkotymur/3143",
         "supports": [
           "death_count",
@@ -12823,7 +12823,7 @@
         "source_id": "DYMER-TKACHENKO-2026-11-24-3145",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-24T08:23:00+02:00",
         "url": "https://t.me/tkachenkotymur/3145",
         "supports": [
           "death_count",
@@ -12887,7 +12887,7 @@
         "notes": "Reports the woman's death after the 11 deaths reported at the conclusion of the rescue operation."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "DYMER-REV-001",
@@ -12935,7 +12935,7 @@
       },
       {
         "revision_id": "DYMER-REV-005",
-        "recorded_at": "2026-11-23T00:15:00+02:00",
+        "recorded_at": "2026-11-23T02:15:00+02:00",
         "old_value": 7,
         "new_value": 8,
         "reason": "An eighth body was recovered at 02:15 on Nov. 23, adding one death to the running subtotal.",
@@ -12946,7 +12946,7 @@
       },
       {
         "revision_id": "DYMER-REV-006",
-        "recorded_at": "2026-11-23T00:38:00+02:00",
+        "recorded_at": "2026-11-23T02:38:00+02:00",
         "old_value": 8,
         "new_value": 9,
         "reason": "A ninth body was recovered at 02:38 on Nov. 23, adding one death to the running subtotal.",

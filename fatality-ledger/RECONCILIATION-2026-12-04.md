@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 603 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 606 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
 
 
@@ -87,3 +87,8 @@ Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197
 
 Four incidents were reassigned from report dates to the dates established by the event-specific or previous-day police reports: the Kramatorsk death reported on Oct. 26 occurred Oct. 25; the Kramatorsk FPV fatality and Sukhanivka driver killed in the Oct. 27 morning report occurred Oct. 26; the Novodonetske fatality in the Oct. 28 report occurred Oct. 27. The Iverske fatality remains Oct. 27 because the police report specifies a 02:30 strike that morning. The Oct. 28 police report repeats the Iverske death in its previous-day summary and does not represent an additional fatality. Seven corroborating source records and four date-correction revisions were added. The daily incident totals are recalculated from the corrected event dates. The ledger remains at 227 records and 548 deaths; the source inventory is 603, the revision history is 300 entries (246 dated and 54 null), the public minimum remains 500 and the raw arithmetic difference remains 48. See [Stage 197](STAGE-197-CHECKPOINT.md).
+
+
+## Nov. 13 and Nov. 16 source corroboration — Stage 198
+
+Added direct Donetsk regional police corroboration for the Nov. 13 Yasna Polyana fatality and direct Dnipropetrovsk regional police corroboration for the Nov. 16 Dnipro road fatality. Added Free Radio's independent report of the Nov. 5 Kramatorsk FPV fatality. Replaced four national NPU URLs for the Nov. 2 Donetsk incidents with the canonical Donetsk regional police URL. No incident dates or death totals changed. The source inventory is now 606; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. See [Stage 198](STAGE-198-CHECKPOINT.md).

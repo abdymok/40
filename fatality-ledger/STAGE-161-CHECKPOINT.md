@@ -51,7 +51,8 @@ The Nov. 27 public checkpoint remains 435 and the ledger checkpoint remains 473.
 - `fatality-ledger/README.md`
 - `fatality-ledger/RECONCILIATION-2026-12-04.md`
 - `fatality-ledger/FACILITY-AUDIT-2026-12-04.md`
-- `articles/critical-infrastructure-damage.html`
+- `articles/critical-infrastructure-damage.html` (dashboard)
+- `articles/critical-infrastructure-archive-2026-11.html` (Nov. 27 entry)
 - `method/index.html`
 - `articles/changes.html`
 

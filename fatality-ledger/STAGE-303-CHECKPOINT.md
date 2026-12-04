@@ -27,3 +27,7 @@ The source-date audit had 76 null `published_at` values after Stage 302 and now 
 ## Resume point
 
 Continue the source-date audit from the 75 remaining null publication dates. Do not revisit this source unless contradictory original-source evidence appears.
+
+### Next-candidate breadcrumb
+
+The Synelnykove follow-up source `SYNELNYKOVE-HANZHA-2026-10-25-32831` remains unresolved. The ledger note and chronology cite 08:52 Kyiv time, but an accessible third-party Telegram mirror displays 07:52 without a reliable timezone statement, and the original Telegram channel preview could not be opened. Do not copy the mirror's time or retain the existing note as proof of publication time. Revisit only if the original channel preview or another authoritative timestamp becomes accessible. The source remains null; this investigation did not change the 75-source count.

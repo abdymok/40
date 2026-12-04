@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 307 — Reuters report on Oct. 21 Kyiv ballistic attack
+
+Set `published_at: 2026-10-21T16:07:00-04:00` for `KYIV-BALLISTIC-REUTERS-2026-10-21`. The StreetInsider page hosting the Reuters report explicitly displays `October 21, 2026 4:07 PM EDT`. The timestamp is for the Reuters report/reprint itself, not for the underlying mayoral Telegram updates. The displayed EDT offset is retained rather than converting or assigning a Kyiv-local timestamp.
+
+The incident remains at one documented death. Its `last_verified_date` advanced from Nov. 26 to Dec. 4, and the matching `incident-ledger.csv` row was updated. No incident, source or revision was added or removed. The source-date audit had 72 null `published_at` values after Stage 306 and now has 71.
+
 ## Stage 306 — Vinnytsia OVA Nov. 29 Telegram post
 
 Set `published_at: 2026-11-29` for `VINNYTSIA-2026-11-29-ZABOLOTNA`. Interfax-Ukraine's Nov. 29 report at 16:57 directly links the exact Telegram post and quotes Vinnytsia Regional Military Administration head Natalia Zabolotna's update that two people had been killed. A Telegram-channel index independently lists the same post on Nov. 29 at 16:38, but the accessible mirror does not establish a reliable timezone for that displayed time. Date-only precision is therefore used, not a converted time.

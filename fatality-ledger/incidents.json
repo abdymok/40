@@ -3126,14 +3126,14 @@
         "source_id": "KYIV-BALLISTIC-REUTERS-2026-10-21",
         "publisher": "Reuters",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-21T16:07:00-04:00",
         "url": "https://www.streetinsider.com/Reuters/Ukrainian%2Bcapital%2Bunder%2Bmissile%2Battack%2C%2Bexplosions%2Bseen%2Bin%2Bcity/27216445.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the ballistic attack and mayoral updates."
+        "notes": "Reuters report hosted by StreetInsider. The article page explicitly displays October 21, 2026, 4:07 PM EDT. This timestamp belongs to the Reuters report/reprint itself, not to the underlying mayoral Telegram updates. The source date and time are recorded in the publisher page's displayed EDT timezone."
       },
       {
         "source_id": "KYIV-BALLISTIC-DSNS-2026-10-22-78447",
@@ -3148,7 +3148,7 @@
         "notes": "Next-morning report gives the final citywide toll of one killed and 22 injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC-REV-001",

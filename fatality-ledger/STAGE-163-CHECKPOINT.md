@@ -58,6 +58,7 @@ Daily ledger checks:
 - Nov. 30 high-voltage substation attacks were reported in Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy regions. The individual substations and operators are not identified. The Ministry of Energy also reported an energy worker injured in Rivne on Nov. 29 during repairs after a repeat strike on an energy facility; it may be the same Rivne site, but no asset ID confirms that. The two Hlukhiv heat-supply facilities are separately identified and already included as one grouped entry. Do not add six assumed groups or a second Rivne group.
 - The Dec. 3 second Obolon shopping-centre site is resolved as one grouped facility, media-identified as Epicentr at Pochaina and separate from Oasis. The 08:55 and 13:23/13:42 reports remain grouped under that one site.
 - The Nov. 20 Kryvyi Rih restaurant-parking site is resolved as Puri Chveni at 17A Myru Avenue. The restaurant's own closure notice, TSN's Nov. 21 eyewitness interview and Informator's Nov. 22 report identify it. The parking area and restaurant are one group, not separate sites.
+- A local Polissya.today report places the Nov. 20 Rivne-region enterprise in Sarny district, but does not name the settlement or asset. It may overlap with the Nov. 8 Sarny district industrial facility or Nov. 9 energy/enterprise reports. Keep pending without adding a group.
 - The Kyiv bridge tally remains at least 12 confirmed direct impacts.
 
 ## Other preserved decisions

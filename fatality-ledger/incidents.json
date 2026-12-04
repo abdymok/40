@@ -9785,33 +9785,61 @@
   },
   {
     "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
-    "incident_date": "2026-11-16",
+    "incident_date": "2026-11-17",
     "location": {
       "settlement": "Shabelkivka",
       "district": "Kramatorsk community",
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attack in Shabelkivka killed one person on Nov. 16.",
+    "incident_description": "Russian FPV drone killed a man on the doorstep of a private house in Shabelkivka on Nov. 17.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SHABELKIVKA-16-NPU-2026-11-18",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
-        "published_at": null,
-        "url": "https://censor.net/ua/n4034334",
+        "published_at": "2026-11-18T09:32:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "National Police report relayed by Censor.NET; one death in Shabelkivka on Nov. 16."
+        "notes": "Canonical Donetsk regional police report, published Nov. 18 at 09:32. It says the report covers the previous day and explicitly records that an FPV drone killed a man on the doorstep of a private house in Shabelkivka. Ukrinform's same-day report identifies the event date as Nov. 17."
+      },
+      {
+        "source_id": "SHABELKIVKA-UKRINFORM-2026-11-18-0820",
+        "publisher": "Ukrinform, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-18T08:20:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that on Nov. 17 an FPV drone killed a man in Shabelkivka, Kramatorsk community, as part of a four-death daily toll in Donetsk region."
+      },
+      {
+        "source_id": "SHABELKIVKA-FILASHKIN-FACEBOOK-2026-11-18",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-18",
+        "url": "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Facebook post by Filashkin linked by Ukrinform. It identifies the two Kramatorsk community fatalities on Nov. 17 as one in Shabelkivka and one in Yasnohirka."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK-REV-001",
@@ -9823,6 +9851,19 @@
           "SHABELKIVKA-16-NPU-2026-11-18"
         ],
         "ledger_effective_at": "2026-11-18"
+      },
+      {
+        "revision_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-11-16",
+        "new_value": "2026-11-17",
+        "reason": "Corrected the event date from Nov. 16 to Nov. 17. The canonical Donetsk regional police report published Nov. 18 says the attacks occurred over the previous day; Ukrinform's Nov. 18 report explicitly identifies the two Kramatorsk community deaths, one in Shabelkivka and one in Yasnohirka, as occurring on Nov. 17. The historical public-minimum addition remains effective Nov. 18.",
+        "source_ids": [
+          "SHABELKIVKA-16-NPU-2026-11-18",
+          "SHABELKIVKA-UKRINFORM-2026-11-18-0820",
+          "SHABELKIVKA-FILASHKIN-FACEBOOK-2026-11-18"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
@@ -9884,33 +9925,61 @@
   },
   {
     "incident_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
-    "incident_date": "2026-11-16",
+    "incident_date": "2026-11-17",
     "location": {
       "settlement": "Yasnohirka",
       "district": "Kramatorsk community",
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attack in Yasnohirka killed one person on Nov. 16. This is separate from the earlier Nov. 3 Yasnohirka fatality.",
+    "incident_description": "Russian forces dropped two FAB-250 bombs on Yasnohirka on Nov. 17, killing one person and destroying six private houses. This is separate from the earlier Nov. 3 Yasnohirka fatality.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "YASNOHIRKA-16-NPU-2026-11-18",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
-        "published_at": null,
-        "url": "https://censor.net/ua/n4034334",
+        "published_at": "2026-11-18T09:32:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "National Police report relayed by Censor.NET; one death in Yasnohirka on Nov. 16."
+        "notes": "Canonical Donetsk regional police report, published Nov. 18 at 09:32. It says the report covers the previous day and explicitly records one death after two FAB-250 bombs struck Yasnohirka. Ukrinform's same-day report identifies the event date as Nov. 17."
+      },
+      {
+        "source_id": "YASNOHIRKA-UKRINFORM-2026-11-18-0820",
+        "publisher": "Ukrinform, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-18T08:20:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that on Nov. 17 a bomb attack killed one person in Yasnohirka, Kramatorsk community, as part of a four-death daily toll in Donetsk region."
+      },
+      {
+        "source_id": "YASNOHIRKA-FILASHKIN-FACEBOOK-2026-11-18",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-18",
+        "url": "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Facebook post by Filashkin linked by Ukrinform. It identifies the two Kramatorsk community fatalities on Nov. 17 as one in Shabelkivka and one in Yasnohirka."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK-REV-001",
@@ -9922,6 +9991,19 @@
           "YASNOHIRKA-16-NPU-2026-11-18"
         ],
         "ledger_effective_at": "2026-11-18"
+      },
+      {
+        "revision_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-11-16",
+        "new_value": "2026-11-17",
+        "reason": "Corrected the event date from Nov. 16 to Nov. 17. The canonical Donetsk regional police report published Nov. 18 says the attacks occurred over the previous day; Ukrinform's Nov. 18 report explicitly identifies the two Kramatorsk community deaths, one in Shabelkivka and one in Yasnohirka, as occurring on Nov. 17. The historical public-minimum addition remains effective Nov. 18.",
+        "source_ids": [
+          "YASNOHIRKA-16-NPU-2026-11-18",
+          "YASNOHIRKA-UKRINFORM-2026-11-18-0820",
+          "YASNOHIRKA-FILASHKIN-FACEBOOK-2026-11-18"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },

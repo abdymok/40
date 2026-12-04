@@ -42,7 +42,7 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-11-09 | 5 | 9 |
 | 2026-11-10 | 4 | 6 |
 | 2026-11-11 | 4 | 9 |
-| 2026-11-12 | 3 | 6 |
+| 2026-11-12 | 4 | 7 |
 | 2026-11-13 | 6 | 8 |
 | 2026-11-14 | 3 | 4 |
 | 2026-11-15 | 2 | 4 |

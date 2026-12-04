@@ -3308,6 +3308,20 @@
           "corroboration"
         ],
         "notes": "Reports one person killed in Kramatorsk in Filashkin's Oct. 21 daily toll. This differs in date framing from the event-specific Donetsk police report published Oct. 22, which says one person was killed 'tonight' in the private sector. Retained as corroboration with an explicit date discrepancy; do not use it alone to change the incident date."
+      },
+      {
+        "source_id": "KRAMATORSK-CITY-COUNCIL-2026-10-22-0220",
+        "publisher": "Kramatorsk City Council",
+        "source_type": "official_statement",
+        "published_at": "2026-10-24T20:56:00+03:00",
+        "url": "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "The official city council's retrospective incident log, published Oct. 24, lists the Thursday, Oct. 22 attack at 02:20: a Gerbera UAV struck a private house and killed a man born in 1978. This time-specific account confirms the event date as Oct. 22. The same report separately lists a fatal strike at 15:44 on Oct. 23."
       }
     ],
     "last_verified_date": "2026-12-04",

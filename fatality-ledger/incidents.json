@@ -16273,17 +16273,17 @@
         "source_id": "KHERSON-KORABELNY-2026-12-01-UP",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-12-01T07:33:00+02:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp",
         "supports": [
           "incident_identity",
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports the drone strike at about 02:00 and the death of a 61-year-old woman, citing the regional prosecutor's office."
+        "notes": "Ukrainska Pravda's original article is dated 1 December 2026 at 07:33 Kyiv time. It reports the overnight drone strike on a residential building in Kherson and the death of a 61-year-old woman, citing the Kherson Oblast Prosecutor's Office."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE-REV-001",

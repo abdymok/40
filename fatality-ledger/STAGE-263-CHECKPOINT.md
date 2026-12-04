@@ -28,7 +28,7 @@ The final toll remains 22. No incident count, source count, revision count, publ
 - 228 incident records.
 - 722 source records.
 - 549 final documented incident deaths.
-- 305 revision entries: 246 dated and 59 null.
+- 305 revision entries: 246 with non-null `ledger_effective_at` and 59 with `ledger_effective_at: null`; all 305 have `recorded_at` values.
 - Public provisional minimum: 500 through Dec. 4.
 - Raw arithmetic difference: 49.
 - Facility inventory: 157 grouped entries.

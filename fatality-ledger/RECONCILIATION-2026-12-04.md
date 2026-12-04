@@ -2,6 +2,15 @@
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
+**Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
+
+## Stage 264 — clarify revision effective-date nulls
+
+A direct field audit confirms that all 305 revision entries have a `recorded_at` value. The 59 null values are exclusively null `ledger_effective_at` dates, meaning no separate public-subtotal inclusion date is assigned to those interim, superseded, excluded or otherwise non-additive revisions. They are not missing source timestamps or missing revision records.
+
+Updated the README and reconciliation summary. The shorthand “246 dated and 59 null” in earlier Stage 255–263 checkpoint snapshots refers to `ledger_effective_at`, not `recorded_at`.
+
+No incident, source, revision, casualty figure, public minimum, daily total or facility count changed.
 
 ## Stage 263 — Pryluky initial and final source dates
 

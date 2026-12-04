@@ -7722,14 +7722,14 @@
         "source_id": "PUTYVL-UP-2026-11-04",
         "publisher": "Ukrainska Pravda, citing the State Emergency Service",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-04",
         "url": "https://www.pravda.com.ua/rus/news/2026/11/04/8061316/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports a 69-year-old woman killed in the drone strike on a private house."
+        "notes": "Ukrainska Pravda's original English and Russian article pages are dated 4 November 2026 and display 23:51. The pages do not state a timezone, so the ledger records publication date only and does not infer an offset."
       },
       {
         "source_id": "PUTYVL-UNN-2026-11-04",
@@ -7744,7 +7744,7 @@
         "notes": "Reports the woman killed and her husband injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-SUM-PUTYVL-2026-11-04-DRONE-STRIKE-REV-001",

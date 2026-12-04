@@ -5226,13 +5226,13 @@
         "source_id": "KHARKIV-OSNOVIANSKY-UP-2026-10-28",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-28",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/28/8060077/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports the one fatality in the Osnoviansky district drone strike."
+        "notes": "Ukrainska Pravda's article page is dated 28 October 2026 and displays 13:46. The page does not state a timezone, so the ledger records the publication date only and does not infer an offset."
       },
       {
         "source_id": "KHARKIV-OSNOVIANSKY-PROSECUTOR-2026-10-28",
@@ -5273,7 +5273,7 @@
         "notes": "Reports the regional administration's Oct. 29 24-hour accounting: one 38-year-old man killed in Kharkiv during the previous day."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-OSNOVIANSKY-2026-10-28-DRONE-REV-001",

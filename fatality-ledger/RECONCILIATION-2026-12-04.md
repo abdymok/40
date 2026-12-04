@@ -27,7 +27,7 @@ Sources:
 - [State Emergency Service of Ukraine in Chernihiv region, via Ukrainska Pravda, Nov. 25, 17:50](https://www.pravda.com.ua/eng/news/2026/11/25/8064646/)
 - [Chernihiv Regional Police, Nov. 26, 09:40](https://cn.npu.gov.ua/news/na-chernihivshchyni-vnaslidok-rosiiskykh-atak-poraneno-troie-liudei-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv)
 - [Interfax-Ukraine, citing Viacheslav Chaus, Nov. 26, 09:48](https://en.interfax.com.ua/news/general/1242620-amp.html)
-- [Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan, Nov. 27, 09:41](https://suspilne.media/chernihiv/1457979-u_likarni_pomer_odin_iz_poranenih_vnaslidok_ataki_rf_po_pilorami_u_cernigivskomu_rajoni/)
+- [Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan, Nov. 27, 09:41](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/)
 
 ## Nov. 25 Malyn parking-area fatality — additional corroboration
 

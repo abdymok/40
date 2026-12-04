@@ -22,7 +22,7 @@ Sources:
 
 ## Facility reconciliation
 
-The Nov. 27 strike site is identified as the NBU Banknote Paper Factory in Malyn. Add one grouped site. The Nov. 25 Malyn report names an unnamed civilian enterprise that may be the same factory. It remains a possible repeat and does not create a second group. The Nov. 25 vehicle parking-area site remains unidentified. The working facility list rises from 155 to 156 grouped entries. See `FACILITY-AUDIT-2026-12-04.md`.
+The Nov. 27 strike site is identified as the NBU Banknote Paper Factory in Malyn. Add one grouped site. The Nov. 25 Malyn report names an unnamed civilian enterprise that may be the same factory. It remains a possible repeat and does not create a second group. LB.ua confirms that the separate Nov. 25 fatality occurred at a vehicle parking area while a different strike on a civilian enterprise injured one person. The parking area's exact site remains unidentified, so no second group is added. The working facility list rises from 155 to 156 grouped entries. See `FACILITY-AUDIT-2026-12-04.md`.
 
 ## Updated totals
 
@@ -30,7 +30,7 @@ The Nov. 27 strike site is identified as the NBU Banknote Paper Factory in Malyn
 |---|---:|---:|
 | Public fatality minimum through Dec. 4 | 499 | 500 |
 | Incident records | 226 | 227 |
-| Source records | 575 | 578 |
+| Source records | 575 | 579 |
 | Final documented deaths in ledger | 546 | 547 |
 | Net public-to-ledger difference | 47 | 47 |
 | Revision entries | 291 | 292 |
@@ -61,7 +61,7 @@ The Nov. 27 public checkpoint remains 435 and the ledger checkpoint remains 473.
 Do not repeat the completed Nov. 27 baseline reconstruction, the 27 matched additions, Stages 154–160, the bridge count, or the Dec. 4 Kyiv four-death residual.
 
 Continue with:
-1. The remaining facility-overlap candidates, beginning with DTEK Odesa Power Grids and the Nov. 25 unnamed Malyn enterprise.
+1. Continue the remaining facility-overlap candidates. The DTEK Odesa Power Grids review is already complete and remains unresolved because the Nov. 3, Nov. 17, Nov. 20 and Nov. 24 reports lack asset identifiers. Do not repeat it. The Nov. 25 Malyn enterprise may be the NBU factory identified on Nov. 27. The Nov. 25 parking-area fatality is separately corroborated by LB.ua, but the parking site's exact identity remains unknown. Do not add a second Malyn group without new site evidence.
 2. The one unresolved Oct. 8 Kyiv historical-inclusion question.
 3. The 47-death aggregate gap, without balancing adjustments.
 4. Source-link verification and the post-merge site/CSV validators.

@@ -230,7 +230,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed and possible repeat.
 - Nov. 22 Odesa-region report of damage to about 20 houses: no settlement-level location.
 - Nov. 17 Obolon warehouse/non-residential damage: the Kyiv City Administration reported fires in warehouse premises in Obolon. A later Focus roundup identifies several commercial sites damaged in the attack, including a Nova Poshta logistics centre, a MOYO warehouse and an ERC service centre. No address or site identifier ties the fatality location or the reported warehouse fire to an earlier Obolon business/industrial entry. Possible overlap remains unproven.
-- Nov. 20 Rivne-region enterprise and Nov. 21 Kryvyi Rih restaurant-parking report: insufficient site identification.
+- Nov. 20 Rivne-region enterprise: no business name or site identifier.
 - Dec. 1 Podil and Pechersk infrastructure grounds: fires and debris impacts are retained within the grouped Dec. 1 Kyiv multi-site entry. Their exact facility identities are not established, so they are not counted as separate groups.
 - Dec. 3 Chabany photograph circulated by a Telegram channel: location and cause could not be independently verified. The image has been removed from the chronology and the claim is not counted.
 - Vehicle-only damage, transport restrictions, air alerts without consequences and reports of possible targets are not separate facility entries.
@@ -238,6 +238,12 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 ## Dec. 3 second Obolon shopping-centre site — resolved
 
 Klitschko's 08:55 Kyiv-time report described an impact behind another shopping centre in Obolon, distinct from the earlier Oasis shopping-centre strike. His later 13:23 and 13:42 updates described damage to a shopping-centre car park, cars, a fence and a loading ramp. Informator identified the second site as the Epicentr at Pochaina. The name is retained as a media-attributed identification, not an official naming by the mayor or KMVA. This is one distinct grouped site, separate from Oasis, and is added to the working inventory. The Dec. 3 total therefore rises from 152 to 153 grouped entries. Sources: [Klitschko, Dec. 3, 08:55](https://t.me/vitaliy_klitschko/8330); [Klitschko, Dec. 3, 13:23](https://t.me/vitaliy_klitschko/8343); [Klitschko, Dec. 3, 13:42](https://t.me/vitaliy_klitschko/8344); [Informator, Dec. 3](https://kiev.informator.ua/uk/rosiyskiy-dron-vluchiv-u-epicentr-na-pochayniy-viruye-pozhezha-v-nebo-zdiynyavsya-dimu).
+
+## Nov. 20 Kryvyi Rih Puri Chveni restaurant — resolved
+
+The Nov. 20 ballistic strike hit the parking area of a restaurant in central Kryvyi Rih. Local reporting identified the site as the Puri Chveni restaurant, and the restaurant's official website confirms its address as 17a Myru Avenue. The restaurant building and its parking area are one grouped site. Nearby apartment buildings, garages and other damaged properties remain separate only where the sources identify distinct premises.
+
+Decision: add one grouped facility entry for Puri Chveni restaurant, 17a Myru Avenue, Kryvyi Rih. This raises the working inventory from 153 to 154 grouped entries. No incident or casualty count changes. Sources: [First Kryvyi Rih, Nov. 21](https://new.1kr.ua/ua/news-115022.html); [First Kryvyi Rih, Nov. 22](https://new.1kr.ua/ua/news-115028.html); [Puri Chveni, official website and address](https://kr.purichveni.com.ua/).
 
 ## DTEK Odesa Power Grids — overlap review
 
@@ -249,7 +255,7 @@ The Nov. 16 attack damaged DTEK energy facilities in northern Odesa region, temp
 
 The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The separate overnight Nov. 24–25 report says DTEK distribution networks were damaged and around 9,000 households in parts of Odesa and Bolhrad districts lost power. Neither report identifies an individual substation or asset. The Nov. 24 production-site damage and the Nov. 25 distribution-network damage are separate events and should not be merged into one facility incident. Do not infer a distinct facility from outage districts alone. Sources: [DTEK, Nov. 20](https://www.dtek-oem.com.ua/ua/news/vorog-atakuvav-energetichniy--ob-yekt-dtek-odeski-elektromerezhi-v-oblasti) · [DTEK Odesa Electricity Networks, Nov. 25](https://www.dtek-oem.com.ua/ua/news/cherez-vorozhu-ataku-ye-vidklyuchennya-svitla-v-chastini-odeskogo-ta-bolgradskogo-rayoniv-oblasti) · [Odesa Regional Military Administration, Nov. 25](https://oda.od.gov.ua/ua/news/uprodovzh-dobi-rosijski-ataki-znovu-poshkodili-energetichne-obladnannya-na-odeshhini).
 
-Decision: retain the Oct. 20 group as five facilities. Keep the Nov. 3 and Nov. 17 southern energy-facility reports pending overlap with the Oct. 20 group. Treat the Nov. 16 and Nov. 24 production-site reports as one likely site candidate pending exact confirmation. Keep the Nov. 20 and Nov. 24–25 distribution-network reports at the regional level because no individual asset is identified. No new facility group is added from the Nov. 25 outage report. The working list remains at 153 grouped entries. No facility is inferred from outage districts alone.
+Decision: retain the Oct. 20 group as five facilities. Keep the Nov. 3 and Nov. 17 southern energy-facility reports pending overlap with the Oct. 20 group. Treat the Nov. 16 and Nov. 24 production-site reports as one likely site candidate pending exact confirmation. Keep the Nov. 20 and Nov. 24–25 distribution-network reports at the regional level because no individual asset is identified. No new facility group is added from the Nov. 25 outage report. The working list now stands at 154 grouped entries after adding the identified Puri Chveni restaurant. No facility is inferred from outage districts alone.
 
 ## Nov. 27 Malyn Banknote Paper Factory — resolved
 

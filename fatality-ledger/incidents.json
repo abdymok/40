@@ -8759,14 +8759,14 @@
         "source_id": "LADYZHYN-ZABOLOTNA-2026-11-10",
         "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-10T10:22:00+02:00",
         "url": "https://www.ukrinform.ua/rubric-regions/4183217-u-ladizini-vnaslidok-ataki-droniv-zaginuli-dvoe-ludej.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Ukrinform reports two deaths in Ladyzhyn on Nov. 10, citing Zabolotna and Kolomiiets. The original ODA Telegram post URL was not recovered."
+        "notes": "Ukrinform article published Nov. 10, 2026 at 10:22 Kyiv time, citing Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets. The article reports two deaths in the overnight Nov. 9–10 attack. The original ODA Telegram post URL was not recovered; the timestamp applies to the Ukrinform report, not to either underlying social-media statement."
       },
       {
         "source_id": "LADYZHYN-UP-2026-11-10",

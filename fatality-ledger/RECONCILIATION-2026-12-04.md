@@ -3,6 +3,44 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 256 — evidence-classification consistency audit
+
+Compared every incident's `evidence_classification` with the source-type definitions in the README. Corrected 29 records where the summary label did not match the attached sources, and added the same derivation rule to `scripts/validate_fatality_ledger.py` so future mismatches fail validation.
+
+| Incident | Previous classification | Corrected classification |
+|---|---|---|
+| `UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE` | `media_reported` | `official_and_media` |
+| `UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS` | `media_reported` | `official_and_media` |
+| `UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED` | `media_reported` | `official_and_media` |
+| `UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS` | `media_reported` | `official_and_media` |
+| `UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE` | `media_reported` | `official_and_media` |
+| `UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE` | `official_and_media` | `media_reported` |
+| `UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP` | `official_and_media` | `media_reported` |
+| `UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE` | `official_and_media` | `media_reported` |
+| `UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL` | `official_only` | `official_and_media` |
+| `UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE` | `official_only` | `official_and_media` |
+| `UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-DON-YASNOHIRKA-2026-10-26-STRIKES` | `official_and_media` | `media_reported` |
+| `UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION` | `official_and_media` | `media_reported` |
+| `UA-VIN-LADYZHYN-2026-11-09-10-CIVILIAN-ENTERPRISE` | `official_and_media` | `media_reported` |
+| `UA-ZAP-ZAPORIZHIA-2026-11-17-INDUSTRIAL-STRIKE-CLUSTER` | `official_only` | `official_and_media` |
+| `UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE` | `official_and_media` | `media_reported` |
+| `UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK` | `official_and_media` | `media_reported` |
+| `UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-DON-SLOVIANSK-2026-11-26-FAB-250-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL` | `official_only` | `official_and_media` |
+| `UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS` | `official_and_media` | `media_reported` |
+| `UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE` | `official_and_media` | `media_reported` |
+| `UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE` | `official_only` | `official_and_media` |
+| `UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE` | `official_only` | `official_and_media` |
+| `UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED` | `official_only` | `official_and_media` |
+| `UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE` | `official_only` | `official_and_media` |
+
+No source record, incident record, revision, final death toll, public minimum, daily total or facility count was added or removed. The 228-record ledger remains at 722 sources and 549 final documented deaths. The CSV was regenerated to reflect the corrected evidence labels.
+
 ## Stage 255 — Nov. 2 Komyshuvakha source-to-revision sequence
 
 The source trail for the 72-death Komyshuvakha strike has been corrected to match the official update sequence on Nov. 2. The President's official Telegram post reported 18 deaths at 19:03 Kyiv time; DSNS reported 24 at 19:52; and the President's official address reported 26 at 21:23. These are successive interim tolls for the same incident, not additive batches.

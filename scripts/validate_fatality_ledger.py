@@ -140,6 +140,31 @@ def validate(path):
             if published is not None and not valid_date(published, allow_datetime=True):
                 errors.append(f"{label}/{sid}: invalid published_at date/time")
 
+        source_types = {source.get("source_type") for source in sources}
+        has_official = bool(source_types & {
+            "official_statement", "official_social_post", "official_company_statement"
+        })
+        has_media = "news_report" in source_types
+        has_monitoring = bool(source_types & {"international_monitoring_report", "case_file"})
+        has_project_record = "project_record" in source_types
+        if has_official and has_media:
+            expected_evidence = "official_and_media"
+        elif has_official:
+            expected_evidence = "official_only"
+        elif has_media:
+            expected_evidence = "media_reported"
+        elif has_monitoring:
+            expected_evidence = "monitoring_or_case_file"
+        elif has_project_record:
+            expected_evidence = "project_record_only"
+        else:
+            expected_evidence = "unverified"
+        if record.get("evidence_classification") != expected_evidence:
+            errors.append(
+                f"{label}: evidence_classification does not match source types "
+                f"(expected {expected_evidence})"
+            )
+
         history = record.get("revision_history")
         if not isinstance(history, list) or not history:
             errors.append(f"{label}: revision_history must be a non-empty array")

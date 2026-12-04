@@ -639,7 +639,7 @@
     "incident_description": "A Russian UMPB D-30 SN guided bomb struck a street in central Kramatorsk as two passenger buses were carrying civilians. The later Kramatorsk City Council incident-by-incident recap and an Oct. 26 police response reported 30 people killed and 20 injured in the bus strike. An earlier Oct. 8 regional report gave 33 deaths for the bus attack; the later local breakdown separately identifies three deaths in Bilenke and two in an evening FPV strike on a civilian car. The Oct. 11 selected-subtotal row labels 33 deaths as the bus strike, matching the disputed State Emergency Service figure. It does not establish whether the separate Bilenke or car deaths were also included in the subtotal.",
     "documented_deaths": 30,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRAMATORSK-BUS-UKRINFORM-2026-10-08",
@@ -706,7 +706,7 @@
         "notes": "Interfax reports the SES statement that 33 people were killed in the bus strike and separately reports three killed in Bilenke. It notes that 30 had previously been reported killed in the bus strike. Later City Council itemization and an Oct. 26 police response establish 30 bus deaths. This source documents the conflicting SES figure, not an additional casualty count."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE-REV-001",
@@ -767,7 +767,7 @@
     "incident_description": "Falling debris from a Russian drone struck an outbuilding in Ivano-Frankivsk on the evening of Oct. 8, killing a civilian security guard, a man born in 1959, and starting a fire.",
     "documented_deaths": 1,
     "scope_classification": "non_combatant_security_personnel",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "IFR-08-UKRINFORM-2026-10-09",
@@ -819,7 +819,7 @@
         "notes": "Ukraine's official letter to the UN, dated Oct. 14 and circulated Oct. 15, states that Oct. 9 Russian attacks killed one person in Zaporizhia and one in Dnipropetrovsk region, and that a Russian strike in Ivano-Frankivsk reportedly killed one person. This is an official Ukrainian government submission, not an OHCHR verification or an independent UN finding; it corroborates reported totals but does not establish inclusion in the project's historical subtotal."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS-REV-001",
@@ -848,7 +848,7 @@
     "incident_description": "Kyiv Mayor Vitali Klitschko's 10:38 update recorded one person killed and five injured in the morning attack on Oct. 8. The 10:52 citywide update repeated one death and reported 11 injured. The same official live timeline records drone debris falling on open ground in Holosiivsky district at 09:31, but does not explicitly locate the fatality at that site. Later that day, Kyiv Police reported three people killed in the separate Solomiansky shop strike and four killed across the day's attack on Kyiv overall. The morning death is distinct from the three shop victims; its exact site remains unidentified.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KYIV-08-MORNING-UP-2026-10-08",
@@ -1011,7 +1011,7 @@
     "incident_description": "Russian attacks on Zaitseve and Petropavlivka communities in Synelnykove district on Oct. 9 killed one person and damaged an agricultural business and infrastructure. The regional administration did not identify the victim's exact settlement.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DNE-09-UP-2026-10-09",
@@ -1051,7 +1051,7 @@
         "notes": "Ukraine's official letter to the UN, dated Oct. 14 and circulated Oct. 15, states that Oct. 9 Russian attacks killed one person in Zaporizhia and one in Dnipropetrovsk region, and that a Russian strike in Ivano-Frankivsk reportedly killed one person. This is an official Ukrainian government submission, not an OHCHR verification or an independent UN finding; it corroborates reported totals but does not establish inclusion in the project's historical subtotal."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS-REV-001",
@@ -1162,7 +1162,7 @@
     "incident_description": "Russian guided aerial bombs struck civilian infrastructure in Zaporizhia from 04:50 to 05:59 on Oct. 9, killing a 48-year-old man and injuring nine people, including a 14-year-old girl.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ZAP-09-UKRINFORM-2026-10-09",
@@ -1202,7 +1202,7 @@
         "notes": "Ukraine's official letter to the UN, dated Oct. 14 and circulated Oct. 15, states that Oct. 9 Russian attacks killed one person in Zaporizhia and one in Dnipropetrovsk region, and that a Russian strike in Ivano-Frankivsk reportedly killed one person. This is an official Ukrainian government submission, not an OHCHR verification or an independent UN finding; it corroborates reported totals but does not establish inclusion in the project's historical subtotal."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE-REV-001",
@@ -1522,7 +1522,7 @@
     "incident_description": "Russian drone struck a 25-storey residential building in Kyiv's Darnytsky district on the evening of Oct. 12, killing two people, a 59-year-old woman and a person in a car near the building.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KYIV-DARNYTSKY-12-UP-2026-10-12",
@@ -1563,7 +1563,7 @@
         "notes": "Reports the prosecutor's confirmation of two deaths, including the body found in a car near the building; distinguishes the second confirmation from the earlier one-death report."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE-REV-001",
@@ -2305,7 +2305,7 @@
     "incident_description": "Russian aircraft carried out two strikes on residential areas in Kherson's Korabelnyi district within an hour on Oct. 17. The second strike killed a 64-year-old emergency medical services driver responding to the first strike. A 58-year-old resident who was critically injured at home in the attack died in hospital on Oct. 18. Local reporting citing the heads of the Kherson city and regional administrations confirms both deaths; OHCHR's October report also records two men killed in the Kherson airstrikes.",
     "documented_deaths": 2,
     "scope_classification": "non_combatant_emergency_personnel",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KHERSON-17-UP-2026-10-17",
@@ -2384,7 +2384,7 @@
         "notes": "October 2026 update identifies the Oct. 17 Kherson aerial-glide-bomb incident as killing two men. This independently corroborates the local two-death toll; it does not establish historical inclusion in the project's earlier running subtotal."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP-REV-001",
@@ -2426,7 +2426,7 @@
     "incident_description": "A Russian Geran-3 drone struck the central park in Nova Vodolaha at about 16:30 on Oct. 19 while families with children were present. Five people were ultimately confirmed killed at the time: three women and two girls, one an infant. On Oct. 26, a 12-year-old boy died in a Kyiv hospital, bringing the final toll to six. Fifteen people were injured, including seven children. The initial six-death report was corrected to five on Oct. 19 before the boy's later death.",
     "documented_deaths": 6,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "NOVA-VODOLAHA-UP-2026-10-19",
@@ -2532,7 +2532,7 @@
         "notes": "The v3 case-file headline and narrative state seven killed, while contemporaneous regional updates and the OHCHR October report support six. Retained as a conflicting secondary case-file figure, not used to increase the ledger count."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE-REV-001",
@@ -2736,7 +2736,7 @@
     "incident_description": "A UAV fell near a filling station in Holosiivsky district, killing one person and injuring four. The mayor's later citywide casualty update also reported one death; it is the same fatality and is not counted again.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "HOLOSIIVSKY-KLYCHKO-2026-10-20-7914",
@@ -3415,7 +3415,7 @@
     "incident_description": "One person was killed in the private sector of Kramatorsk overnight into Oct. 22. Donetsk Regional Military Administration head Vadym Filashkin included one Kramatorsk death in his Oct. 21 regional toll; the National Police reported the overnight death on Oct. 22.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DON-KRAMATORSK-OVERNIGHT-NPU-2026-10-22",
@@ -3904,7 +3904,7 @@
     "incident_description": "Russian forces attacked enterprises in Chernihiv on Oct. 23, killing one person and injuring 25. Chernihiv City Military Administration head Dmytro Bryzhynskyi reported the fatality. Initial reports identified a Nova Poshta terminal among the targeted facilities; later reporting described damage to an industrial enterprise. The victim's identity and exact facility are not established in the available reports.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "CHERNIHIV-ENTERPRISE-UKRINFORM-2026-10-23",
@@ -3969,7 +3969,7 @@
         "notes": "The regional next-day summary confirms one person killed in the Oct. 23 enterprise strike."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE-REV-001",
@@ -4112,7 +4112,7 @@
     "incident_description": "A Russian FAB-250 bomb struck a residential area of Sloviansk on Oct. 23, injuring three people. A 62-year-old woman died in hospital on Oct. 24. Sloviansk City Military Administration head Vadym Lyakh reported her death.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "SLOVIANSK-62YO-RADIOSVOBODA-2026-10-24",
@@ -4152,7 +4152,7 @@
         "notes": "Reports one 62-year-old woman killed in Sloviansk after the Oct. 23 attack."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE-REV-001",
@@ -4941,7 +4941,7 @@
     "incident_description": "Russian forces launched four strikes on Yasnohirka on Oct. 26, killing one person and injuring 10, including a 13-year-old girl. The Kramatorsk City Military Administration and Donetsk Regional Military Administration reported the fatality.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "YASNOHIRKA-UKRINFORM-2026-10-26",
@@ -4981,7 +4981,7 @@
         "notes": "Reports one person killed and 10 wounded in the strikes on Yasnohirka."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES-REV-001",
@@ -5605,7 +5605,7 @@
     "incident_description": "Russian guided aerial bombs struck a building housing the Izium branch of the Kharkiv Center for Disease Control and Prevention, killing five female employees and injuring 14 people.",
     "documented_deaths": 5,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "IZIUM-IFAX-2026-10-30",
@@ -8753,7 +8753,7 @@
     "incident_description": "Russian overnight attack on a civilian enterprise in Ladyzhyn on the night of Nov. 9–10 killed two people and damaged the facility and energy infrastructure.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "LADYZHYN-ZABOLOTNA-2026-11-10",
@@ -8782,7 +8782,7 @@
         "notes": "Reports two killed at a civilian enterprise in Ladyzhyn on the night of Nov. 9–10."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-VIN-LADYZHYN-2026-11-09-10-CIVILIAN-ENTERPRISE-REV-001",
@@ -11697,7 +11697,7 @@
     "incident_description": "Acting head of the Zaporizhzhia Regional Military Administration Mykhailo Semikin reported a combined Russian attack on industrial facilities in three city districts. A man was killed in the initial update, and a woman was later confirmed killed, bringing the incident toll to two. Injuries rose from nine to 11 at 08:52 and to 18 at 09:47. Ukrainska Pravda later reported 38 injuries across the wider attack sequence, including a separate Dniprovskyi district attack two hours later; that aggregate is not used as the injury figure for this incident.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69100",
@@ -12840,7 +12840,7 @@
     "incident_description": "Russian attack damaged a private house in Bila Tserkva district and killed a man whose body was recovered from beneath the rubble. Four other people were injured. This is separate from the Nov. 25 fatal drone attack elsewhere in the district.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "BILA-22-UKRINFORM-2026-11-22",
@@ -12870,7 +12870,7 @@
         "notes": "Reports one man killed in the Nov. 22 attack in Bila Tserkva district and four injured. Distinguishes the Nov. 22 district fatality from the separate Nov. 25 attack in Bila Tserkva."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE-REV-001",
@@ -14158,7 +14158,7 @@
     "incident_description": "A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of the injured men, a local resident aged about 40, later died in hospital, Horodnia community head Andrii Bohdan told Suspilne Chernihiv.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "HORODNIA-SAWMILL-SUSPILNE-INITIAL-2026-11-25",
@@ -14274,7 +14274,7 @@
     "incident_description": "Russian FAB-500 glide bomb struck a residential area in central Sloviansk, killing a 77-year-old man and injuring 10 people. Four apartment buildings, six private houses and two civilian vehicles were damaged.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "SLOVIANSK-NPU-2026-11-25-INTERFAX",
@@ -14302,7 +14302,7 @@
         "notes": "Corroborates the death and reports the injury toll rising to 10."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE-REV-001",
@@ -14754,7 +14754,7 @@
     "incident_description": "Russian forces dropped two FAB-250 aerial bombs on residential neighbourhoods in Sloviansk on the morning of Nov. 26, killing a 37-year-old man and injuring another man. The strike partially destroyed an apartment building and completely destroyed a private house.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "SLOVIANSK-LIAKH-2026-11-26",
@@ -15183,7 +15183,7 @@
     "incident_description": "Russian drones attacked the grounds of an enterprise in Chernihiv on the morning of Nov. 27, causing a fire. A man later died in hospital. City and regional officials gave different ages for the victim, 40 and 46, and different injury counts. Available reports treat these as accounts of the same attack.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "CHERNIHIV-2026-11-27-UP",
@@ -15225,7 +15225,7 @@
         "notes": "Reports the death in Chernihiv and the regional attack summary."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE-REV-001",
@@ -15254,7 +15254,7 @@
     "incident_description": "A Russian strike on an enterprise in Nizhyn on Nov. 27 killed seven people and injured seven others. The final toll was reported on Nov. 28 after rescue operations ended.",
     "documented_deaths": 7,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "NIZHYN-2026-11-28-INTERFAX",
@@ -15283,7 +15283,7 @@
         "notes": "Reports seven people killed and seven injured; one person was rescued from under rubble."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE-REV-001",
@@ -15382,7 +15382,7 @@
     "incident_description": "A Russian guided aerial bomb struck a residential area in Krasnopillia community on Nov. 27, killing a 62-year-old woman. Sumy Regional Police confirmed the death on Nov. 30.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRASNOPILLIA-2026-11-30-NPU",
@@ -15514,7 +15514,7 @@
     "incident_description": "Russian drone debris partially destroyed a two-storey administrative building in Kyiv's Solomiansky district on Nov. 28. A woman was found dead under the rubble.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KYIV-2026-11-28-UP",
@@ -15543,7 +15543,7 @@
         "notes": "Reports the fatality in the Solomiansky district attack."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS-REV-001",
@@ -15571,7 +15571,7 @@
     "incident_description": "A Russian drone attack in Kyiv's Sviatoshynsky district on Nov. 28 killed a 47-year-old woman and injured a 17-year-old boy, according to Kyiv Police.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KYIV-SVIATOSHYNSKY-2026-11-28-INTERFAX",
@@ -15600,7 +15600,7 @@
         "notes": "Corroborates the fatality in the Sviatoshynsky district incident."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE-REV-001",
@@ -15628,7 +15628,7 @@
     "incident_description": "Russian forces struck a 24-storey apartment building on Polia Avenue in central Dnipro on Nov. 29. One person was killed and two were injured, including a six-year-old boy.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DNIPRO-POLIA-2026-11-29-DNIPROPETROVSK-POLICE",
@@ -15670,7 +15670,7 @@
         "notes": "Reports one person killed and two injured, and documents damage to the residential building."
       }
     ],
-    "last_verified_date": "2026-11-30",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE-REV-001",
@@ -15699,7 +15699,7 @@
     "incident_description": "A Russian FPV drone struck a shop in Kramatorsk on Nov. 29, killing a woman, according to Donetsk Regional Police.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRAMATORSK-2026-11-30-POLICE",
@@ -16904,7 +16904,7 @@
     "incident_description": "A Russian strike on a three-storey residential building in Dniprovsky district, Zaporizhia, on Dec. 2 killed five people. The toll was initially reported as two, then four, and finally five. A Dec. 3 follow-up by Patrol Police Department chief Oleksiy Biloshytsky allocated the sixth death in the city's six-person total to this building; one person was killed in a separate strike in Oleksandrivsky district.",
     "documented_deaths": 5,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMikin-1710",
@@ -17249,7 +17249,7 @@
     "incident_description": "A Russian strike on Novooleksandrivka in Zaporizhia district on Dec. 3 killed one man, according to acting Zaporizhia Regional Military Administration head Mykhailo Semikin.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001",
@@ -17280,7 +17280,7 @@
         "notes": "Independent report confirms one man killed in Novooleksandrivka."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE-REV-001",

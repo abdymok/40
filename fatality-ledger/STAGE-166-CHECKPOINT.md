@@ -26,6 +26,8 @@ The Stage 164 pass corrected 19 Telegram channel-homepage or invite URLs and rem
 10. Kherson Regional Administration head Oleksandr Prokudin — Komyshany fatality, Nov. 26.
 
 The generic Facebook profile link for the Sloviansk Nov. 26 strike was also replaced with a specific Ukrinform report. A full pattern scan now finds no Telegram channel-homepage/preview URLs and no generic Facebook profile URLs in the ledger. The source-link audit has corrected 29 Telegram links in total, removed two unsupported Telegram entries and replaced one generic Facebook profile link. This is a specificity audit, not yet a reachability check of all 580 links.
+A subsequent reachability review replaced two older Telegram links with specific public sources: the Nov. 22 Bila Tserkva district death now links to the accessible Radio Free Europe/Radio Liberty report, and the Nov. 16 Dnipro morning fatality now links to the Dnipropetrovsk Regional Prosecutor's direct post. The Nov. 25 Bila Tserkva Tkachenko post was confirmed through the Ukrainska Pravda article's source link. Its source note was corrected from two deaths to one. These changes do not alter the incident count or death sum.
+
 
 ## Kharkiv Kyivskyi district location correction
 

@@ -6922,20 +6922,20 @@
         "source_id": "KOMYSH-UKRINFORM-2026-11-16-72",
         "publisher": "Ukrinform",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-16T20:45:00+02:00",
         "url": "https://www.ukrinform.net/amp/rubric-ato/4185328-search-and-rescue-operations-completed-in-komyshuvakha-death-toll-rises-to-72.html",
         "supports": [
           "death_count",
           "count_revision",
           "victim_status"
         ],
-        "notes": "Reports conclusion of search-and-rescue operations and final confirmed toll of 72; four people remained missing and were excluded."
+        "notes": "Ukrinform's regional-news archive lists this report at 20:45 Kyiv time. It reports the conclusion of search-and-rescue operations and the final toll of 72; four people remained missing and were excluded."
       },
       {
         "source_id": "KOMYSH-UP-2026-11-16-72",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-16T20:58:00+02:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063170/",
         "supports": [
           "death_count",
@@ -6943,7 +6943,7 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Reports the final toll of 72 after the two-week rescue operation and describes the categories of non-combatant victims."
+        "notes": "Ukrainska Pravda published its independent report at 20:58 Kyiv time, confirming the final toll of 72 after the two-week rescue operation and describing the categories of non-combatant victims. Four people remained missing and were excluded."
       },
       {
         "source_id": "KOMYSH-INTERFAX-2026-11-02-18",
@@ -7216,10 +7216,10 @@
       },
       {
         "revision_id": "KOMYSH-REV-015",
-        "recorded_at": "2026-11-16",
+        "recorded_at": "2026-11-16T20:45:00+02:00",
         "old_value": 55,
         "new_value": 72,
-        "reason": "The search-and-rescue operation concluded after two weeks. The final confirmed toll was 72, including non-combatant emergency personnel and municipal/public-service workers. Four people remained missing and are not counted.",
+        "reason": "Ukrinform's regional-news archive records the first report of the completed search-and-rescue operation at 20:45 Kyiv time on Nov. 16; Ukrainska Pravda independently reported the final toll at 20:58. The final confirmed toll was 72, including non-combatant emergency personnel and municipal/public-service workers. Four people remained missing and are not counted.",
         "source_ids": [
           "KOMYSH-UKRINFORM-2026-11-16-72",
           "KOMYSH-UP-2026-11-16-72"

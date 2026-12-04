@@ -3,6 +3,12 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 259 — Komyshuvakha final 72-death update timestamps
+
+Added exact publication times for the two independent reports documenting the final toll after the two-week search-and-rescue operation. Ukrinform's regional-news archive lists its report at 20:45 Kyiv time on Nov. 16; Ukrainska Pravda published its corroborating report at 20:58. The 55→72 revision's `recorded_at` now reflects the earliest of those reports, 20:45. Its Nov. 16 public-ledger effective date is unchanged.
+
+The final toll remains 72, and four people still reported missing remain excluded. No casualty total, source count, public minimum, daily total or historical-inclusion decision changed.
+
 ## Stage 258 — Kramatorsk bus-strike police-response timestamp
 
 Added the exact publication time of Suspilne Donbas's independent report on the police response confirming 30 deaths and 20 injuries in the Oct. 8 Kramatorsk bus strike. The Suspilne archive lists the article at 20:39 Kyiv time on Oct. 27; the quoted Kramatorsk District Police response is dated Oct. 26. The source is already linked to the final 33→30 correction and supports the established 30-death bus toll.

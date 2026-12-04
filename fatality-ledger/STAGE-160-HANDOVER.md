@@ -43,7 +43,7 @@ The new top entry records the compiler's firsthand observation of sirens and gun
 
 ## Deployment checkpoint
 
-The Dec. 4 changes are prepared in one branch and require the repository validators and deployment verification before they can be called live. Record the PR, merge commit and deployment run here after checks complete.
+PR [#134](https://github.com/abdymok/40/pull/134) was merged as commit `8c026f33772ac8372c5b9fe4ee00448be379b9c5`. Chronology validation run `47249799111`, fatality-ledger validation run `47249799353`, GitLab backup run `47249799153`, and GitHub Pages build/deploy run `47249799293` all report success. The public web fetch at verification time still returned the previous Dec. 3 rendering, so the Pages workflow is green but live-content propagation has not yet been independently confirmed. Recheck the public URL before closing.
 
 ## Related records
 

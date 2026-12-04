@@ -3824,20 +3824,20 @@
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "KHARKIV-NOVOBAVARSKY-RBC-2026-10-24",
-        "publisher": "RBC-Ukraine, citing Kharkiv Mayor Ihor Terekhov and regional administration head Oleh Synehobov",
+        "source_id": "KHARKIV-NOVOBAVARSKY-SUSPILNE-2026-10-24",
+        "publisher": "Suspilne Kharkiv, citing Kharkiv Mayor Ihor Terekhov and Kharkiv Regional Military Administration head Oleh Syniehubov",
         "source_type": "news_report",
-        "published_at": null,
-        "url": "https://newsukraine.rbc.ua/news/russia-strikes-shopping-mall-in-kharkiv-1792860472.html",
+        "published_at": "2026-10-24",
+        "url": "https://suspilne.media/kharkiv/1436185-rf-vdarila-bezpilotnikom-po-odnomu-z-rajoniv-harkova-e-zagiblij-ta-poraneni/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one person killed in the late-night strike in Novobavarsky district."
+        "notes": "Reports the late-evening Oct. 24 jet-powered drone strike in Novobavarsky district, with one person killed and four injured. Attributes the casualty update to Mayor Ihor Terekhov and the fire at a single-storey building to OVA head Oleh Syniehubov."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE-REV-001",
@@ -3846,7 +3846,7 @@
         "new_value": 1,
         "reason": "Initial incident record created from the cited official report and corroborating coverage.",
         "source_ids": [
-          "KHARKIV-NOVOBAVARSKY-RBC-2026-10-24"
+          "KHARKIV-NOVOBAVARSKY-SUSPILNE-2026-10-24"
         ],
         "ledger_effective_at": "2026-10-25"
       }

@@ -4377,17 +4377,17 @@
   },
   {
     "incident_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
-    "incident_date": "2026-10-26",
+    "incident_date": "2026-10-25",
     "location": {
       "settlement": "Kramatorsk",
       "district": null,
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Kramatorsk on Oct. 26 killed one person and wounded three, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+    "incident_description": "Russian attacks in Kramatorsk on Oct. 25 killed one person and wounded three, according to Donetsk Regional Military Administration head Vadym Filashkin's Oct. 26 morning update.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
@@ -4400,10 +4400,38 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Official morning report of one person killed and three wounded in Kramatorsk."
+        "notes": "Filashkin's Oct. 26 morning report describes casualties during the preceding day; the Kramatorsk death is assigned to Oct. 25."
+      },
+      {
+        "source_id": "KRAMATORSK-25-NPU-2026-10-26-0948",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-26T09:48:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/zahynuv-cholovik-shche-10-liudei-zaznaly-poranen-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 26 at 09:48 describes the Kramatorsk death among attacks during the previous day, Oct. 25."
+      },
+      {
+        "source_id": "KRAMATORSK-25-LB-2026-10-26-1200",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-10-26T12:00:00+02:00",
+        "url": "https://lb.ua/society/2026/10/26/776148_rosiyani_vbili_poranili_10.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one resident killed in Kramatorsk during the previous day. Published Oct. 26 at 12:00; the event date is Oct. 25."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-001",
@@ -4415,6 +4443,19 @@
           "KRAMATORSK-26-FILASHKIN-2026-10-26-18902"
         ],
         "ledger_effective_at": "2026-10-26"
+      },
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-26",
+        "new_value": "2026-10-25",
+        "reason": "Filashkin's Oct. 26 morning report and the Oct. 26, 09:48 Donetsk regional police report describe the Kramatorsk fatality as part of the previous day's attacks. LB.ua independently published at 12:00 on Oct. 26 and explicitly says the death occurred during the previous day. The event date is therefore Oct. 25, not the Oct. 26 report date.",
+        "source_ids": [
+          "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
+          "KRAMATORSK-25-NPU-2026-10-26-0948",
+          "KRAMATORSK-25-LB-2026-10-26-1200"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
@@ -4552,7 +4593,7 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Donetsk region killed one person in Iverske on Oct. 27. A Nov. 28 regional update repeated this death in a daily roundup; it is counted once here.",
+    "incident_description": "At 02:30 on Oct. 27, Russian forces struck Iverske, killing one person and injuring another, according to Donetsk regional police. An Oct. 28 police daily report repeated the death in its previous-day summary; it is the same incident and is counted once.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -4569,9 +4610,37 @@
           "incident_date"
         ],
         "notes": "Official morning report records one death in Iverske on Oct. 27."
+      },
+      {
+        "source_id": "IVERSKE-NPU-2026-10-27-0856",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-27T08:56:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "The same Oct. 27 police report separately says that at 02:30 that morning Russian forces struck Iverske, killing one person and injuring another."
+      },
+      {
+        "source_id": "IVERSKE-NPU-2026-10-28-0935",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-28T09:35:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "The Oct. 28 police daily report again records one death in Iverske in its previous-day summary. This is the same Oct. 27 fatality, not an additional death."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-IVERSKE-2026-10-27-ATTACK-REV-001",
@@ -4588,14 +4657,14 @@
   },
   {
     "incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
-    "incident_date": "2026-10-27",
+    "incident_date": "2026-10-26",
     "location": {
       "settlement": "Kramatorsk",
       "district": null,
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Donetsk region killed one person in Kramatorsk on Oct. 27.",
+    "incident_description": "A Russian FPV drone attack in Kramatorsk on Oct. 26 killed one person and injured another, according to the Donetsk regional police's Oct. 27 morning report.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -4611,10 +4680,24 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Official morning report records one death in Kramatorsk."
+        "notes": "Filashkin's Oct. 27 morning report reports a Kramatorsk death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
+      },
+      {
+        "source_id": "KRAMATORSK-26-NPU-2026-10-27-0856",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-27T08:56:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed one person in Kramatorsk and injured another."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-001",
@@ -4626,19 +4709,31 @@
           "KRAMATORSK-FILASHKIN-2026-10-27-18922"
         ],
         "ledger_effective_at": "2026-10-27"
+      },
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-27",
+        "new_value": "2026-10-26",
+        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed one person and injured another in Kramatorsk. The event date is Oct. 26, not the Oct. 27 report date.",
+        "source_ids": [
+          "KRAMATORSK-FILASHKIN-2026-10-27-18922",
+          "KRAMATORSK-26-NPU-2026-10-27-0856"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
   {
     "incident_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK",
-    "incident_date": "2026-10-27",
+    "incident_date": "2026-10-26",
     "location": {
       "settlement": "Sukhanivka",
       "district": null,
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Donetsk region killed one person in Sukhanivka on Oct. 27.",
+    "incident_description": "A Russian FPV drone killed the driver of a civilian car in Sukhanivka on Oct. 26, according to the Donetsk regional police's Oct. 27 morning report.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -4654,10 +4749,24 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Official morning report records one death in Sukhanivka."
+        "notes": "Filashkin's Oct. 27 morning report reports a Sukhanivka death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
+      },
+      {
+        "source_id": "SUKHANIVKA-26-NPU-2026-10-27-0856",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-27T08:56:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 27 at 08:56 explicitly says that during Oct. 26 an FPV drone killed the driver of a civilian car in Sukhanivka."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-001",
@@ -4669,19 +4778,31 @@
           "SUKHANIVKA-FILASHKIN-2026-10-27-18922"
         ],
         "ledger_effective_at": "2026-10-27"
+      },
+      {
+        "revision_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-27",
+        "new_value": "2026-10-26",
+        "reason": "The Donetsk regional police report published Oct. 27 at 08:56 explicitly introduces the incident section with 'For Oct. 26' and says an FPV drone killed the driver of a civilian car in Sukhanivka. The event date is Oct. 26, not the Oct. 27 report date.",
+        "source_ids": [
+          "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
+          "SUKHANIVKA-26-NPU-2026-10-27-0856"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
   {
     "incident_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
-    "incident_date": "2026-10-28",
+    "incident_date": "2026-10-27",
     "location": {
       "settlement": "Novodonetske",
       "district": "Kramatorsk district",
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks in Donetsk region killed one person in Novodonetske on Oct. 28. A separate death reported in Iverske was already included in the Oct. 27 record and is not counted again.",
+    "incident_description": "A Russian attack killed one person in Novodonetske on Oct. 27, according to Donetsk regional police's Oct. 28 morning report. Filashkin also reported the death in his Oct. 28 update.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -4697,10 +4818,24 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report says one person was killed in Novodonetske. The same report mentions an Iverske death already recorded on Oct. 27."
+        "notes": "Filashkin's Oct. 28 morning report records one death in Novodonetske; the Oct. 28 police daily report dates the fatality to Oct. 27 and repeats the Iverske death already recorded."
+      },
+      {
+        "source_id": "NOVODONETSKE-NPU-2026-10-28-0935",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-28T09:35:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official police report published Oct. 28 at 09:35 records one death in Novodonetske during the previous day, Oct. 27."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK-REV-001",
@@ -4712,6 +4847,18 @@
           "NOVODONETSKE-FILASHKIN-2026-10-28-18948"
         ],
         "ledger_effective_at": "2026-10-28"
+      },
+      {
+        "revision_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-10-28",
+        "new_value": "2026-10-27",
+        "reason": "The Donetsk regional police report published Oct. 28 at 09:35 is a previous-day summary and records one person killed in Novodonetske. The event date is Oct. 27, not the Oct. 28 report date. The same report repeats the Iverske death already recorded for Oct. 27; it is not an additional fatality.",
+        "source_ids": [
+          "NOVODONETSKE-FILASHKIN-2026-10-28-18948",
+          "NOVODONETSKE-NPU-2026-10-28-0935"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },

@@ -92,3 +92,8 @@ Four incidents were reassigned from report dates to the dates established by the
 ## Nov. 13 and Nov. 16 source corroboration — Stage 198
 
 Added direct Donetsk regional police corroboration for the Nov. 13 Yasna Polyana fatality and direct Dnipropetrovsk regional police corroboration for the Nov. 16 Dnipro road fatality. Added Free Radio's independent report of the Nov. 5 Kramatorsk FPV fatality. Replaced four national NPU URLs for the Nov. 2 Donetsk incidents with the canonical Donetsk regional police URL. No incident dates or death totals changed. The source inventory is now 606; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. See [Stage 198](STAGE-198-CHECKPOINT.md).
+
+
+## Open candidate: Sloviansk taxi-driver fatality — Stage 198
+
+A Donetsk regional police evacuation report published Nov. 26 at 15:22 says three Russian UAVs struck a taxi in Sloviansk during a series of evacuation trips and the driver was killed. The report does not date the taxi strike. This appears distinct from the Nov. 26 morning FAB-250 attack already recorded in Sloviansk, but the event date and overlap with daily public casualty reporting remain unresolved. No new incident record or death has been added. Determine whether the taxi strike occurred on Nov. 24, 25 or 26 and whether it is already represented in the public minimum before changing the ledger. See [Stage 198](STAGE-198-CHECKPOINT.md).

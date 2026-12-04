@@ -1,7 +1,15 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 719 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
+
+## Stage 255 — Nov. 2 Komyshuvakha source-to-revision sequence
+
+The source trail for the 72-death Komyshuvakha strike has been corrected to match the official update sequence on Nov. 2. The President's official Telegram post reported 18 deaths at 19:03 Kyiv time; DSNS reported 24 at 19:52; and the President's official address reported 26 at 21:23. These are successive interim tolls for the same incident, not additive batches.
+
+Added the direct official Telegram posts and the presidential address to the incident record. Corrected the revision timestamps to 19:03, 19:52 and 21:23. Moved the Associated Press source from the 1→18 revision to the 24→26 revision because its dispatch reports 26 deaths. Clarified that Reuters' original Nov. 2 report carried the 18-death figure and was subsequently updated on Nov. 3. The Nov. 3 public-minimum effective date for the 26-death subtotal remains unchanged: the public dashboard replaced the 18-death baseline with 26 on Nov. 3. The final 72-death toll, public minimum and daily totals are unchanged.
+
+The source inventory rises from 719 to 722. No fatality is added or removed.
 
 ## Oct. 22 cohort closeout
 

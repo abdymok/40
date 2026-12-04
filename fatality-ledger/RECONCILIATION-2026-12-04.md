@@ -109,6 +109,20 @@ Sources:
 
 No incident record, source count, death total, public minimum, daily total or facility group changes in this checkpoint.
 
+## Stage 229 — Oct. 8 Kyiv morning death: identity clarified, subtotal membership remains indeterminate
+
+The official Kyiv Dnipro District State Administration's time-stamped live timeline clarifies the sequence. At 09:31 it records drone debris falling on open ground in Holosiivsky district. At 10:38 it records one person killed and five injured in the morning attack. At 10:52 it records one death and 11 injured in Kyiv since the start of the day. The 10:52 citywide row repeats the 10:38 morning death; it is not a second fatality. The timeline does not explicitly locate the deceased at the open-area debris site.
+
+At 12:13 the same timeline records two people killed in the separate Solomiansky shop strike. At 13:11 it records three deaths citywide. Kyiv Police later reports three deaths at the shop and four across the day's attack. The morning death is therefore distinct from the three shop victims.
+
+The historical subtotal question cannot be answered from the Oct. 11 snapshot. Its seven selected death-bearing rows sum to 82. The separate one-death Kyiv citywide row would make the gross visible-row sum 83. Both 82 and 83 are consistent with the published rounded label of approximately 80. The methodology warns against adding broad citywide aggregates where they may overlap with incident-level reports, but the snapshot does not disclose whether the 10:52 row was included in the working subtotal. The complete 80→148 and 148→421 bridges provide no direct membership record.
+
+Decision: retain the one-death incident in the ledger, keep `ledger_effective_at: null`, and leave the historical-inclusion question unresolved. Do not add or subtract a death from the public minimum. This closes the source-identification review, not the unknowable historical subtotal membership.
+
+Sources: [Kyiv Dnipro District State Administration, Oct. 8 live timeline](https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-8-zhovtnia-informatsiia-onovliuietsia); [Ukrainska Pravda, Oct. 8](https://www.pravda.com.ua/news/2026/10/08/8057008/); [Ukrinform, Oct. 8](https://www.ukrinform.ua/rubric-regions/4172184-u-golosiivskomu-rajoni-kiieva-vpali-ulamki-drona-rf-ie-zagibli-ta-postrazhdali.html); [Kyiv Police, Oct. 8](https://kyiv.npu.gov.ua/news/troie-liudei-zahynuly-unaslidok-rosiiskoho-udaru-po-budivli-mahazynu-u-solomianskomu-raioni).
+
+**Effect:** no incident death total or public minimum changes. The incident's source count rises from three to four. The ledger remains 228 incidents and 549 deaths; the source inventory rises from 687 to 688. The public minimum remains 500 and the raw arithmetic difference remains 49.
+
 ## Kyiv — four deaths in the Dec. 4 attack
 
 The compiler was woken by air-raid sirens and gunfire during the overnight attack. This is recorded as a firsthand observation, separate from the official incident reporting.

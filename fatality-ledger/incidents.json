@@ -13288,6 +13288,80 @@
     ]
   },
   {
+    "incident_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE",
+    "incident_date": "2026-11-27",
+    "location": {
+      "settlement": "Malyn",
+      "district": null,
+      "region": "Zhytomyr region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck a civilian enterprise in Malyn community on Nov. 27, killing 40-year-old resident Andriy Bernatsky. Zhytomyr Regional Police reported the death. Malyn City Council, in a statement carried by Malyn Media, identified Bernatsky and said he had worked at the National Bank of Ukraine's Banknote Paper Factory for six months and died there.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "MALYN-2026-11-27-OVA",
+        "publisher": "Zhytomyr Regional Military Administration, Nov. 27, 14:31",
+        "source_type": "official_statement",
+        "published_at": "2026-11-27T14:31:00+02:00",
+        "url": "https://oda.zht.gov.ua/news/vorog-ne-prypynyaye-atakuvaty-zhytomyrshhynu-sogodni-pid-udarom-znovu-opynylasya-malynska-gromada-vitalij-bunechko/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Reports a Russian strike on a civilian enterprise in Malyn community and one person killed."
+      },
+      {
+        "source_id": "MALYN-2026-11-27-POLICE",
+        "publisher": "Zhytomyr Regional Police, Nov. 27, 17:17",
+        "source_type": "official_statement",
+        "published_at": "2026-11-27T17:17:00+02:00",
+        "url": "https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Confirms the daytime attack on a civilian enterprise in Malyn community and the death of a 40-year-old local resident."
+      },
+      {
+        "source_id": "MALYN-2026-11-27-MALYNMEDIA",
+        "publisher": "Malyn Media, citing Malyn City Council, Nov. 27",
+        "source_type": "news_report",
+        "published_at": "2026-11-27",
+        "url": "https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports the city council's identification of the victim as Andriy Bernatsky and says he had worked at the NBU Banknote Paper Factory for six months and died there."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE-REV-001",
+        "recorded_at": "2026-12-04",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added after the Dec. 4 source-to-record audit recovered the Nov. 27 Malyn fatality in official regional and police reporting, with local reporting of the city council's identification of the victim and the factory where he died. The death was absent from the Nov. 27 public subtotal of 435 and from the incident ledger. It is now included once in both current totals. The historical Nov. 27 snapshot is preserved. The project inclusion date is Dec. 4.",
+        "source_ids": [
+          "MALYN-2026-11-27-OVA",
+          "MALYN-2026-11-27-POLICE",
+          "MALYN-2026-11-27-MALYNMEDIA"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
     "incident_date": "2026-11-28",
     "location": {

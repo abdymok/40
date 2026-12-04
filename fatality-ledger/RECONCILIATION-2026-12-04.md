@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 267 — Desniansky DSNS initial rescue-update date
+
+Added date-only `published_at: 2026-10-07` to `DESNIANSKY-DSNS-2026-10-07-76916`. A contemporaneous Oct. 7 mirror reproduces the official DSNS post, while Interfax's 00:18 Oct. 8 report cites the same Telegram item. These establish the post's date but not its exact publication time, so no time was inferred.
+
+The source is the initial four-injured rescue update, not the later fatality confirmation. The separate follow-up source `76920` remains undated pending direct evidence. The two-death incident toll and Oct. 11 first confirmed subtotal inclusion remain unchanged.
+
 ## Stage 266 — Darnytsky Ukrainska Pravda publication time
 
 Added `published_at: 2026-10-07T18:06:00+03:00` to `DARNYTSKY-07-UP-2026-10-07`. Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 7 at 18:06 Kyiv time. The report's background identifies two people killed in the Darnytsky district during the overnight ballistic-missile attack.

@@ -421,14 +421,14 @@
         "source_id": "DESNIANSKY-DSNS-2026-10-07-76916",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-07",
         "url": "https://t.me/dsns_telegram/76916",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official rescue update of two deaths in the residential-building strike."
+        "notes": "The DSNS Telegram post is dated Oct. 7. A contemporaneous Oct. 7 mirror reproduces the official post, and Interfax's 00:18 Oct. 8 report cites the same DSNS Telegram item. The original Telegram post's exact publication time is not independently established, so this remains date-only. This is the four-injured rescue update, not the later fatality confirmation."
       },
       {
         "source_id": "DESNIANSKY-DSNS-2026-10-07-76920",

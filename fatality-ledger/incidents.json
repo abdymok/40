@@ -2742,14 +2742,14 @@
         "source_id": "HOLOSIIVSKY-KLYCHKO-2026-10-20-7914",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-20T07:18:00+03:00",
         "url": "https://t.me/vitaliy_klitschko/7914",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Mayor reported one killed and four injured at 10:18 on Oct. 20."
+        "notes": "The direct Telegram channel preview displays Klitschko's post reporting one person killed and four injured at 07:18 on Oct. 20. This corrects the earlier 10:18 note, which does not match the channel timestamp."
       },
       {
         "source_id": "HOLOSIIVSKY-INTERFAX-2026-10-20-1029",

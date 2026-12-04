@@ -11530,8 +11530,37 @@
     "incident_description": "One person was killed in overnight Russian attacks on energy facilities, civilian businesses and residential buildings across 12 regions. Prime Minister Serhiy Koretsky's report did not identify the victim's settlement or tie the death to a specific facility.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "CHERNIHIV-ENERGY-APOSTROPHE-2026-11-19",
+        "publisher": "Apostrophe, citing Prime Minister Serhiy Koretsky",
+        "source_type": "news_report",
+        "published_at": "2026-11-19T11:36:00+02:00",
+        "url": "https://apostrophe.ua/society/accidents/unochi-rosija-atakuvala-enerhetiku-ta-tsivilni-objekti-rujnuvannja-zafiksuvali-u-12-oblastjakh.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and eight injured in the overnight attack across 12 regions and identifies damage to substations in Chernihiv, Zhytomyr and Mykolaiv regions, citing Koretsky."
+      },
+      {
+        "source_id": "CHERNIHIV-ENERGY-KORETSKY-FACEBOOK-2026-11-19",
+        "publisher": "Prime Minister Serhiy Koretsky",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-19T11:38:00+02:00",
+        "url": "https://www.facebook.com/share/p/19D5uzHjH7/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct Facebook post linked by Interfax-Ukraine. Koretsky reports that one person was killed in Chernihiv region in the overnight attack, alongside damage to substations in Chernihiv, Zhytomyr and Mykolaiv regions. The victim's settlement and the specific facility involved are not identified."
+      },
       {
         "source_id": "CHERNIHIV-ENERGY-IFAX-2026-11-19",
         "publisher": "Interfax-Ukraine, citing Prime Minister Serhiy Koretsky",
@@ -11544,6 +11573,21 @@
           "incident_date"
         ],
         "notes": "Direct Interfax report published Nov. 19 at 11:46, quoting Prime Minister Serhiy Koretsky. It explicitly attributes one death to Chernihiv region; the report identifies attacks on substations in Zhytomyr, Chernihiv and Mykolaiv, but does not identify the victim's settlement or facility."
+      },
+      {
+        "source_id": "CHERNIHIV-ENERGY-TSN-2026-11-19",
+        "publisher": "TSN, citing Prime Minister Serhiy Koretsky",
+        "source_type": "news_report",
+        "published_at": "2026-11-19T14:05:00+02:00",
+        "url": "https://tsn.ua/ukrayina/rosiia-vnochi-atakuvala-12-oblastey-ukrayiny-ye-zahyblyy-i-poraneni-poshkodzeni-pidstantsiyi-ta-ahrosektor-3221287.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the one death and eight injured in the overnight attack across 12 regions, citing Koretsky. It confirms the Chernihiv regional attribution but does not identify the victim's settlement or facility."
       }
     ],
     "last_verified_date": "2026-12-04",

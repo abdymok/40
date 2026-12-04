@@ -11652,7 +11652,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian combined attack on industrial facilities in three districts of Zaporizhia killed a man and a woman. The regional administration's first update at 08:35 reported one death; subsequent updates at 08:52 and 09:47 confirmed a second death and raised the injury toll to 18. The sources do not allocate the two victims to individual facilities, so this record preserves the source-defined citywide attack cluster.",
+    "incident_description": "Acting head of the Zaporizhzhia Regional Military Administration Mykhailo Semikin reported a combined Russian attack on industrial facilities in three city districts. A man was killed in the initial update, and a woman was later confirmed killed, bringing the incident toll to two. Injuries rose from nine to 11 at 08:52 and to 18 at 09:47. Ukrainska Pravda later reported 38 injuries across the wider attack sequence, including a separate Dniprovskyi district attack two hours later; that aggregate is not used as the injury figure for this incident.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -11661,7 +11661,7 @@
         "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69100",
         "publisher": "Zaporizhia Regional Military Administration, acting head Mykhailo Semikin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-17T08:35:00+02:00",
         "url": "https://t.me/zoda_gov_ua/69100",
         "supports": [
           "incident_identity",
@@ -11674,7 +11674,7 @@
         "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-FOLLOWUPS",
         "publisher": "Radio Free Europe/Radio Liberty, citing Zaporizhia Regional Military Administration acting head Mykhailo Semikin",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-17T09:47:00+02:00",
         "url": "https://www.radiosvoboda.org/a/news-zaporizhzhia-kombinovana-ataka-rf-zahyblyi-11-postrazhdalyh/33900136.html",
         "supports": [
           "death_count",
@@ -11690,12 +11690,51 @@
         "url": "https://abdymok.github.io/40/articles/changes.html",
         "supports": [
           "death_count",
-          "count_revision"
+          "corroboration"
         ],
-        "notes": "Change log states that the first death was already counted and the second raised the minimum from 337 to 338."
+        "notes": "The project change log records the second death as a historical inclusion. The Evidence Hub weekly report's 42-injury figure covers the wider Zaporizhzhia attack sequence and is not used as an injury count for this incident."
+      },
+      {
+        "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69101",
+        "publisher": "Zaporizhzhia Regional Military Administration, acting head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-17T08:52:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69101",
+        "supports": [
+          "injury_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Official follow-up raises the number injured in the industrial-facility strike from nine to 11."
+      },
+      {
+        "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69102",
+        "publisher": "Zaporizhzhia Regional Military Administration, acting head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-17T09:47:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69102",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "injury_count"
+        ],
+        "notes": "Official follow-up reports a second death, a woman, and raises the incident injury count to 18."
+      },
+      {
+        "source_id": "ZAP-INDUSTRIAL-UP-2026-11-17-1503",
+        "publisher": "Ukrainska Pravda, citing acting Zaporizhzhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T15:03:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063226/",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Reports two deaths in the combined industrial-facility attack and traces Semikin's updates from one man killed to a second woman killed. The article's 38-injury figure is an aggregate across the wider attack sequence, including a separate Dniprovskyi district attack two hours later, and is not specific to this incident."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-11-17-INDUSTRIAL-STRIKE-CLUSTER-REV-001",
@@ -11713,9 +11752,11 @@
         "recorded_at": "2026-11-17T09:47:00+02:00",
         "old_value": 1,
         "new_value": 2,
-        "reason": "Subsequent regional administration updates confirmed a second death, a woman. The first death had already been counted in the running subtotal.",
+        "reason": "Semikin's direct 09:47 Telegram update (post 69102) confirmed a second death, a woman, after the initial 08:35 report of one man killed. The 08:52 official post (69101) had raised the injury count to 11; the 09:47 post raised it to 18. RFE/RL carried the second-death update, and Ukrainska Pravda's 15:03 report independently confirms two deaths while tracing both casualty updates. The Evidence Hub weekly report corroborates two deaths. Its 42-injury figure and Ukrainska Pravda's 38-injury figure cover the wider attack sequence and include a separate subsequent attack; neither is used as the injury count for this incident. The final two-death toll remains unchanged.",
         "source_ids": [
+          "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69102",
           "ZAP-INDUSTRIAL-SEMikin-2026-11-17-FOLLOWUPS",
+          "ZAP-INDUSTRIAL-UP-2026-11-17-1503",
           "ZAP-INDUSTRIAL-CHANGELOG-2026-11-17"
         ],
         "ledger_effective_at": "2026-11-17"

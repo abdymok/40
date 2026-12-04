@@ -56,6 +56,7 @@ Daily ledger checks:
 - Horodnia's Nov. 24 and Nov. 25 attacks remain separate incidents but may involve the same premises. No second facility group is added.
 - Nov. 27 Kirovohrad/Vinnytsia review: Suspilne reports fires at two unnamed Kirovohrad locations; the prime minister identifies electrical substations in both regions, including railway-supply substations, while Vinnytsia OVA and Interfax report energy/rail damage. No town, operator or asset ID is given. Do not add separate site groups or infer overlaps.
 - Nov. 30 high-voltage substation attacks were reported in Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy regions. The individual substations and operators are not identified. The two Hlukhiv heat-supply facilities are separately identified and already included as one grouped entry. Do not add six assumed groups.
+- The Dec. 3 second Obolon shopping-centre site is resolved as one grouped facility, media-identified as Epicentr at Pochaina and separate from Oasis. The 08:55 and 13:23/13:42 reports remain grouped under that one site.
 - The Kyiv bridge tally remains at least 12 confirmed direct impacts.
 
 ## Other preserved decisions

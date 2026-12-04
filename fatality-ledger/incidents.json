@@ -9093,14 +9093,14 @@
         "source_id": "DNIPRO-16-HANZHA-0819",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/dnipropetrovskaODA/33376",
+        "published_at": "2026-11-16T05:51:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33375",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Hanzha post cited in the Nov. 16 chronology entry. The entry displays its publication time as 07:19 Kyiv time."
+        "notes": "Direct Hanzha post at 05:51 on Nov. 16, reporting one person killed and three injured in the Dnipro attack."
       }
     ],
     "last_verified_date": "2026-11-26",

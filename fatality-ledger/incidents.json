@@ -17175,13 +17175,13 @@
         "source_id": "KYIV-OASIS-2026-12-03-KMVA",
         "publisher": "Kyiv City Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-12-03",
         "url": "https://t.me/VA_Kyiv/23162",
         "supports": [
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Direct Kyiv City Military Administration post recovered. It reports four people killed in the morning attack and a fire and destruction at a shopping centre in Obolon."
+        "notes": "Direct Kyiv City Military Administration post. Telegram post 23162 falls between KMVA posts 23155 (Dec. 3, 08:47 Kyiv time) and 23181 (Dec. 3, 12:29 Kyiv time), establishing the publication date as Dec. 3. The exact post time could not be recovered from the accessible public preview, so date-only precision is retained. The post reports four people killed in the morning attack and fire and destruction at a shopping centre in Obolon."
       },
       {
         "source_id": "KYIV-OASIS-2026-12-03-KLITSCHKO-0856",
@@ -17210,7 +17210,7 @@
         "notes": "At 09:14, Klitschko reported that four people had been killed at the Obolon shopping centre. He also said there were injured people and medics were providing assistance. This revises the Oasis toll from three to four."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE-REV-001",

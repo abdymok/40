@@ -151,7 +151,8 @@
                 "victim_status",
                 "corroboration",
                 "evidence_classification",
-                "verification_status"
+                "verification_status",
+                "location"
               ]
             },
             "minItems": 1
@@ -197,15 +198,31 @@
             ]
           },
           "old_value": {
-            "type": [
-              "integer",
-              "null"
-            ],
-            "minimum": 0
+            "anyOf": [
+              {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              {
+                "type": "string",
+                "format": "date"
+              }
+            ]
           },
           "new_value": {
-            "type": "integer",
-            "minimum": 0
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "string",
+                "format": "date"
+              }
+            ]
           },
           "reason": {
             "type": "string",
@@ -231,6 +248,13 @@
                 "type": "string",
                 "format": "date-time"
               }
+            ]
+          },
+          "revision_type": {
+            "type": "string",
+            "enum": [
+              "fatality_count",
+              "event_date"
             ]
           }
         }

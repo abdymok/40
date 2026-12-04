@@ -2,7 +2,7 @@
 
 Position as of Dec. 4, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 226 incident records and totals 547 deaths. It is the incident-ledger total, not the public documented minimum of 500. The 47-death difference and the unresolved historical-inclusion question are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 228 incident records and totals 549 deaths. It is the incident-ledger total, not the public documented minimum of 500. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The 49-death arithmetic difference and two unresolved historical-inclusion questions are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -24,10 +24,10 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-10-22 | 5 | 11 |
 | 2026-10-23 | 4 | 4 |
 | 2026-10-24 | 5 | 8 |
-| 2026-10-25 | 2 | 2 |
-| 2026-10-26 | 4 | 4 |
-| 2026-10-27 | 3 | 3 |
-| 2026-10-28 | 2 | 2 |
+| 2026-10-25 | 3 | 3 |
+| 2026-10-26 | 5 | 5 |
+| 2026-10-27 | 2 | 2 |
+| 2026-10-28 | 1 | 1 |
 | 2026-10-29 | 6 | 27 |
 | 2026-10-30 | 4 | 5 |
 | 2026-10-31 | 2 | 2 |
@@ -42,12 +42,12 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-11-09 | 5 | 9 |
 | 2026-11-10 | 4 | 6 |
 | 2026-11-11 | 4 | 9 |
-| 2026-11-12 | 3 | 6 |
+| 2026-11-12 | 4 | 7 |
 | 2026-11-13 | 6 | 8 |
 | 2026-11-14 | 3 | 4 |
 | 2026-11-15 | 2 | 4 |
-| 2026-11-16 | 16 | 20 |
-| 2026-11-17 | 5 | 8 |
+| 2026-11-16 | 14 | 18 |
+| 2026-11-17 | 7 | 10 |
 | 2026-11-18 | 2 | 5 |
 | 2026-11-19 | 3 | 3 |
 | 2026-11-20 | 5 | 14 |
@@ -55,16 +55,16 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-11-22 | 7 | 29 |
 | 2026-11-23 | 5 | 8 |
 | 2026-11-24 | 7 | 8 |
-| 2026-11-25 | 7 | 8 |
+| 2026-11-25 | 8 | 9 |
 | 2026-11-26 | 7 | 8 |
 | 2026-11-27 | 5 | 11 |
 | 2026-11-28 | 2 | 2 |
 | 2026-11-29 | 5 | 6 |
 | 2026-11-30 | 2 | 4 |
-| 2026-12-01 | 2 | 6 |
-| 2026-12-02 | 11 | 23 |
+| 2026-12-01 | 4 | 8 |
+| 2026-12-02 | 9 | 21 |
 | 2026-12-03 | 3 | 6 |
 | 2026-12-04 | 1 | 4 |
-| **Total** | **226** | **547** |
+| **Total** | **228** | **549** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

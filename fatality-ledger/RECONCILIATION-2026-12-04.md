@@ -1,8 +1,48 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 226 records, 580 source records, 547 final documented deaths.  
-**Net arithmetic difference:** 47.
+**Incident ledger:** 228 records, 687 source records, 549 final documented deaths.
+
+## Oct. 22 cohort closeout
+
+The five incident records dated Oct. 22 sum to 11 final documented deaths. Six have dated public-minimum inclusion: the Lymanivka death and the first two Zaporizhia deaths effective Oct. 22, plus one Marhanets death and the first two Lozova market deaths effective Oct. 26. Five are established exclusions: the third Zaporizhia death, the later three Lozova market deaths and the Kramatorsk private-sector fatality. These decisions are supported by the existing Stage 109 and Stage 130 reconciliations. The Stage 206 source recovery confirms the Kramatorsk event date without changing its established exclusion. No public-minimum or ledger death total changes.
+
+## Stage 206 — Kramatorsk Oct. 22 event-date resolution
+
+Kramatorsk City Council's retrospective incident log, published Oct. 24, identifies a Gerbera UAV strike on a private house at 02:20 on Thursday, Oct. 22, killing a man born in 1978. This time-specific official account confirms the Oct. 22 date for the existing overnight private-sector fatality. The same log separately records a fatal attack at 15:44 on Oct. 23. The earlier Oct. 21 regional daily tally remains a reporting-window discrepancy and does not justify moving this record or creating another death. The source was added to the existing record. The incident count and death sum remain unchanged. Stage 130's established exclusion from the public minimum is unchanged; `ledger_effective_at` remains null.
+
+Source: [Kramatorsk City Council, published Oct. 24, incident log for Oct. 22–23](https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/).  
+**Net arithmetic difference:** 49.
+
+
+
+## Stage 205 — Lymanivka, Oct. 22 source recovery
+
+The one-source record `UA-KHA-LYMANIVKA-2026-10-22-ATTACK` has been strengthened with six additional sources:
+
+- Suspilne Kharkiv, Oct. 22: https://suspilne.media/amp/kharkiv/1433655-limanivka-lozivskogo-rajonu-zaznala-rosijskogo-udaru-zaginula-zinka-sered-postrazdalih-diti/
+- Ukrinform, Oct. 22 at 09:20: https://www.ukrinform.ua/rubric-regions/4176937-na-harkivsini-cerez-udari-rf-odna-ludina-zaginula-i-se-15-postrazdali.html
+- Ukrainska Pravda, Oct. 22 at 06:13: https://www.pravda.com.ua/news/2026/10/22/8059166/
+- Nakypilo, Oct. 22: https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei/
+- Direct Kharkiv OVA post: https://t.me/synegubov/26867
+- Direct Kharkiv regional police post: https://t.me/police_kh_region/59378
+
+The reports consistently identify a 42-year-old woman killed in the overnight Oct. 22 attack in Lymanivka, Lozova community. Suspilne confirms the family context; Nakypilo cites police for the destroyed house and fatality. The direct OVA and police posts were recovered from the reporting links. The original Kharkiv OVA website report remains the ledger's first source. No incident date or death count changed.
+
+## Stage 204 — Nov. 17 Donetsk event-date correction
+
+Two records previously dated Nov. 16 are corrected to Nov. 17:
+
+- `UA-DON-SHABELKIVKA-2026-11-16-ATTACK`: a Russian FPV drone killed a man on the doorstep of a private house in Shabelkivka.
+- `UA-DON-YASNOHIRKA-2026-11-16-ATTACK`: two FAB-250 bombs struck Yasnohirka, killing one person.
+
+The canonical Donetsk regional police report was published Nov. 18 at 09:32 and says the events occurred over the previous day. Ukrinform's Nov. 18 report at 08:20 is explicit: both Kramatorsk community deaths occurred on Nov. 17, one in Shabelkivka and one in Yasnohirka. Ukrinform links directly to Donetsk Regional Military Administration head Vadym Filashkin's Facebook post. The police source URL in both ledger records has been replaced with the canonical regional police page. Ukrinform and Filashkin's direct post were added as corroboration.
+
+Each incident receives a date-correction revision. The public-minimum effective date remains Nov. 18 for both deaths, because that is when the four-death daily toll entered the running minimum. The correction moves two incident records and two deaths from Nov. 16 to Nov. 17 in the daily incident-ledger table; the total remains 549. Revision history now contains 303 entries, 246 with dated effective dates and 57 null. The two new null entries are event-date corrections, not unresolved public-minimum cases.
+
+## Dec. 1 event-date correction for the Dec. 2 Dnipropetrovsk report
+
+The two deaths in the Dnipropetrovsk Regional Military Administration's Dec. 2, 07:30 report occurred in attacks that began on the evening of Dec. 1. The National Police's Dec. 2 report explicitly dates the Dnipro attack to Dec. 1 and identifies the Nikopol victim as a 26-year-old security guard killed after 21:00 on Dec. 1. Ukrinform independently says the regional attacks began on the evening of Dec. 1. The two incident records are therefore dated Dec. 1. Their `ledger_effective_at` values remain Dec. 2 because that is when the public-minimum addition was made. The revision history now contains 296 entries, 246 with dated effective dates and 50 null. The two new null entries record event-date corrections, not unresolved public-minimum additions. The death sum and public minimum do not change. This moves two records and two deaths in the daily incident-ledger table from Dec. 2 to Dec. 1. See [Stage 192](STAGE-192-CHECKPOINT.md).
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
 
@@ -27,7 +67,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records. The current ledger therefore contains 226 records, 580 source records and 547 deaths. The public minimum remains 500 and the net difference remains 47. No balancing adjustment is made.
+After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. At the Stage 167 checkpoint, the ledger contained 227 records, 578 source records and 548 deaths after two redundant source records were removed. Stage 192 later added four corroborating source records without changing the death sum. No incident or death count changed. The public minimum remains 500 pending review of the Oct. 8 Kyiv and Nov. 25 Horodnia deaths' historical inclusion.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)
@@ -39,9 +79,35 @@ Sources:
 
 Biloshytsky's Dec. 3, 22:20 Patrol Police Department report resolves the previously unassigned sixth death in the Dec. 2 Zaporizhia citywide toll. Five people were killed in the Dniprovsky district residential-building strike and one in a separate private-house strike in Oleksandrivsky district. The separate Novooleksandrivka death remains a regional incident, bringing the regional total to seven.
 
-The Dniprovsky incident record was revised from four to five deaths, and the citywide residual record was merged into it. This is a reallocation of an already counted death, not a new fatality. The public minimum remains 500 and the ledger death sum remains 547. The incident inventory falls by one to 226 records. The source inventory rises to 580. The Dec. 2 daily incident-ledger total remains 23 deaths across 11 records.
+The Dniprovsky incident record was revised from four to five deaths, and the citywide residual record was merged into it. This is a reallocation of an already counted death, not a new fatality. The public minimum remains 500 and the ledger death sum remains 547. The incident inventory falls by one to 226 records. The source inventory rises to 580. At the time of that checkpoint, the Dec. 2 daily incident-ledger total was 23 deaths across 11 records. Stage 192 later dates the two Dnipropetrovsk fatalities in the Dec. 2 morning report to Dec. 1, the evening the attacks began. Current incident-date totals are 8 deaths across 4 records on Dec. 1 and 21 deaths across 9 records on Dec. 2; the public-minimum additions remain effective Dec. 2.
 
 Sources: [Biloshytsky, Patrol Police Department, Dec. 3, 22:20](https://t.me/OBiloshytskiy/3005); [National Police, Dec. 3](https://t.me/UA_National_Police/83603); [Interfax-Ukraine](https://interfax.com.ua/news/general/1246303.html).
+
+## Stage 164 source-link audit
+
+The source-link audit found 21 Telegram channel-homepage or invite URLs in `incidents.json`. Nineteen were replaced with specific public post URLs or public official and news reports. The private invite-only Koretsky link was replaced with a public Radio Free Europe/Radio Liberty report. Two Dec. 2 Semikin entries, for 16:47 and 17:05, were removed because their exact posts could not be recovered and they supported only incident identity, date or non-fatality context. Neither was referenced by a revision-history entry. The direct 17:10 Semikin post and the other Zaporizhia sources remain. No death count, public minimum, incident count or alert total changed. The source inventory is now 578. The incident CSV was regenerated from `incidents.json`. The daily totals CSV is unchanged.
+
+
+## Stage 165 — Nov. 25 Horodnia sawmill fatality recovered
+
+Suspilne Chernihiv reported on Nov. 27 that one of the three men injured in the Nov. 25 attack on a sawmill in Horodnia died in hospital. Horodnia community head Andrii Bohdan confirmed the death to Suspilne and said the man was about 40 and lived in Horodnia. This is a separate attack and victim from the Nov. 24 strike on a woodworking enterprise in Horodnia, which killed a 61-year-old man.
+
+The Nov. 25 incident was absent from the incident ledger and had no separate fatality follow-up in the chronology. It has now been added as one incident record and one documented death, with Suspilne as the source. The incident date is Nov. 25. The source was published Nov. 27.
+
+The surviving Nov. 27 public snapshot (435) and subsequent dated project updates do not establish whether this death was already included in the public running minimum. It is therefore recorded with a null `ledger_effective_at` and remains in the historical-inclusion queue. The public minimum is unchanged at 500. The incident ledger rises to 227 records, 579 source records and 548 deaths. The raw arithmetic difference rises to 48. This is not evidence of 48 omissions and no balancing adjustment is made.
+
+Source: [Suspilne Chernihiv, Nov. 27, citing Horodnia community head Andrii Bohdan](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernihivskomu-rajoni/).
+
+
+## Stage 166 — Source specificity and Kharkiv location correction
+
+A second pass over Telegram URLs found ten additional channel-preview links that the initial root/invite scan had not caught. All ten have now been replaced with specific direct post URLs or public reports: DSNS Sloviansk, Cherkasy ODA and Uman City Council, Kherson ODA and Prokudin, Kyiv Mayor Klitschko, Kyiv City Prosecutor's Office, Kharkiv Mayor Terekhov, Kharkiv Regional Prosecutor's Office and Prokudin's Komyshany update. The generic Facebook profile link was also replaced with a specific Ukrinform report. A full pattern scan now finds no remaining Telegram channel-homepage/preview or generic Facebook profile URLs in the ledger. This is a specificity check, not yet a reachability check of all 580 links.
+A subsequent reachability review replaced two older Telegram links with specific public sources: the Nov. 22 Bila Tserkva district death now links to the accessible Radio Free Europe/Radio Liberty report, and the Nov. 16 Dnipro morning fatality now links to the Dnipropetrovsk Regional Prosecutor's direct post. The Nov. 25 Bila Tserkva Tkachenko post was confirmed through the Ukrainska Pravda article's source link. Its source note was corrected from two deaths to one. These changes do not alter the incident count or death sum.
+
+
+The same review corrected the Nov. 26 Kharkiv Kyivskyi district fatality record. The 86-year-old woman was killed when a drone struck a private house, according to the Kharkiv Regional Military Administration's Nov. 26 update. The university building strike reported by the mayor was a separate event. The ledger description and incident ID now identify the private-house fatality. The initial media attribution is retained as historical context, and the official Nov. 27 OVA update was added as a source. One location-correction revision was added. The death count remains one and the ledger sum is unchanged.
+
+The new official source raises the inventory from 579 to 580 source records. The location correction raises the revision history from 293 to 294 entries, of which 246 have dated effective dates and 48 remain null. The incident ledger remains at 227 records and 548 deaths. The public minimum remains 500. The raw arithmetic difference remains 48, with two unresolved historical-inclusion questions. No facility or alert totals changed.
 
 ## Alert update
 
@@ -49,4 +115,29 @@ The supplied alerts.in.ua Kyiv history adds five completed intervals after the D
 
 ## Resume point
 
-Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md) and [Stage 163](STAGE-163-CHECKPOINT.md).
+Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md), [Stage 164](STAGE-164-CHECKPOINT.md) and [Stage 165](STAGE-165-CHECKPOINT.md) and [Stage 166](STAGE-166-CHECKPOINT.md).
+
+
+## Oct. 25–28 Donetsk event-date corrections — Stage 197
+
+Four incidents were reassigned from report dates to the dates established by the event-specific or previous-day police reports: the Kramatorsk death reported on Oct. 26 occurred Oct. 25; the Kramatorsk FPV fatality and Sukhanivka driver killed in the Oct. 27 morning report occurred Oct. 26; the Novodonetske fatality in the Oct. 28 report occurred Oct. 27. The Iverske fatality remains Oct. 27 because the police report specifies a 02:30 strike that morning. The Oct. 28 police report repeats the Iverske death in its previous-day summary and does not represent an additional fatality. Seven corroborating source records and four date-correction revisions were added. The daily incident totals are recalculated from the corrected event dates. The ledger remains at 227 records and 548 deaths; the source inventory is 603, the revision history is 300 entries (246 dated and 54 null), the public minimum remains 500 and the raw arithmetic difference remains 48. See [Stage 197](STAGE-197-CHECKPOINT.md).
+
+
+## Nov. 13 and Nov. 16 source corroboration — Stage 198
+
+Added direct Donetsk regional police corroboration for the Nov. 13 Yasna Polyana fatality and direct Dnipropetrovsk regional police corroboration for the Nov. 16 Dnipro road fatality. Added Free Radio's independent report of the Nov. 5 Kramatorsk FPV fatality. Replaced four national NPU URLs for the Nov. 2 Donetsk incidents with the canonical Donetsk regional police URL. No incident dates or death totals changed. The source inventory is now 606; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. See [Stage 198](STAGE-198-CHECKPOINT.md).
+
+
+## Open candidate: Sloviansk taxi-driver fatality — Stage 198
+
+A Donetsk regional police evacuation report published Nov. 26 at 15:50 says three Russian UAVs struck a taxi in Sloviansk during a series of evacuation trips and the driver was killed. The same police text was republished by the Interior Ministry, the Donetsk Regional Military Administration, ZMINA, Free Radio and other outlets; those copies are not independent corroboration. Radio Free Europe/Radio Liberty's Dec. 1 report, using a photograph dated Nov. 26, quotes a Donetsk police officer at a crash scene describing a civilian car struck by an FPV drone and a driver killed. The RFE/RL report does not identify the car as a taxi or state the event date, so it may describe the same fatality but does not conclusively establish identity. The police report itself does not date the taxi strike. This appears distinct from the Nov. 26 morning FAB-250 attack already recorded in Sloviansk, but it could overlap with another civilian-car FPV fatality reported from the city. The event date and overlap with daily public casualty reporting remain unresolved. No new incident record or death has been added. Determine whether the taxi strike occurred on Nov. 24, 25 or 26, whether it is the same crash described by RFE/RL, and whether it is already represented in the public minimum before changing the ledger. See [Stage 198](STAGE-198-CHECKPOINT.md) and [Stage 201](STAGE-201-CHECKPOINT.md).
+
+
+## Nov. 26–30 corroboration — Stage 199
+
+Added Suspilne corroboration for the Nov. 26 Sloviansk FAB-250 fatality and the Nov. 27 Krasnopillia fatality, plus Interfax corroboration for the Nov. 29 Kramatorsk shop fatality. No incident dates or death totals changed. The source inventory is now 609; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. The separate Sloviansk taxi-driver fatality identified in Stage 198 remains an unallocated candidate with event date unresolved. See [Stage 199](STAGE-199-CHECKPOINT.md).
+
+
+## Nov. 12 Bilenke fatality added — Stage 200
+
+Added one separate incident for a woman killed in Bilenke on Nov. 12. Suspilne's Nov. 12 report, Free Radio's Nov. 13 report and Interfax's Nov. 13 report identify the Bilenke death separately from the four deaths later reported in Kramatorsk city. The Nov. 12 public running-minimum increment from 288 to 292 is explicitly allocated in Stage 47 to four Kramatorsk citywide deaths; the Nov. 13 increment from 292 to 297 is allocated to Odesa, Zaporizhia and the Kosmichny industrial facility. No public increment identifies the Bilenke death. It is therefore included in the incident ledger as a documented death but remains outside the historical public minimum, with `ledger_effective_at: null` as an established exclusion. The public minimum remains 500; the ledger rises to 228 records, 613 source records and 549 deaths, making the raw difference 49. The Stage 171 conditional bridge of 49 now matches the observed difference, resolving its prior −1 residual. The Nov. 12 daily incident-ledger total is now four records and seven deaths. See [Stage 200](STAGE-200-CHECKPOINT.md).

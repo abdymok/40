@@ -12802,18 +12802,6 @@
           "corroboration"
         ],
         "notes": "Ukrinform reports Liakh's statement on the Nov. 26 morning attack, including the two FAB-250 bombs, one death, one injury and damage to a private house and apartment building. Replaces the non-specific Facebook profile link."
-      },
-      {
-        "source_id": "SLOVIANSK-UKRINFORM-2026-11-26",
-        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
-        "source_type": "news_report",
-        "published_at": "2026-11-26T12:38:00+02:00",
-        "url": "https://www.ukrinform.net/rubric-ato/4188825-russian-forces-drop-two-aerial-bombs-on-sloviansk-killing-one-person-injuring-another.html",
-        "supports": [
-          "death_count",
-          "corroboration"
-        ],
-        "notes": "Reports the two FAB-250 strikes, one man killed and another injured."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -12825,8 +12813,7 @@
         "new_value": 1,
         "reason": "The Sloviansk City Military Administration confirmed one man killed in a separate Nov. 26 morning attack. This is distinct from the Nov. 25 central Sloviansk strike and the Nov. 25 Bylbasivka post-office strike. The death was reported after the 421 public-minimum update and raises the minimum by one.",
         "source_ids": [
-          "SLOVIANSK-LIAKH-2026-11-26",
-          "SLOVIANSK-UKRINFORM-2026-11-26"
+          "SLOVIANSK-LIAKH-2026-11-26"
         ],
         "ledger_effective_at": "2026-11-26"
       }
@@ -15076,20 +15063,6 @@
           "corroboration"
         ],
         "notes": "Independent report confirms one man killed in Novooleksandrivka."
-      },
-      {
-        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-03T00:03:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/69567",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Direct regional-administration post recovered for the one death in Novooleksandrivka."
       }
     ],
     "last_verified_date": "2026-12-03",

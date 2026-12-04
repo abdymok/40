@@ -1,8 +1,14 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 578 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 582 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
+
+
+
+## Dec. 1 event-date correction for the Dec. 2 Dnipropetrovsk report
+
+The two deaths in the Dnipropetrovsk Regional Military Administration's Dec. 2, 07:30 report occurred in attacks that began on the evening of Dec. 1. The National Police's Dec. 2 report explicitly dates the Dnipro attack to Dec. 1 and identifies the Nikopol victim as a 26-year-old security guard killed after 21:00 on Dec. 1. Ukrinform independently says the regional attacks began on the evening of Dec. 1. The two incident records are therefore dated Dec. 1. Their `ledger_effective_at` values remain Dec. 2 because that is when the public-minimum addition was made. The death sum and public minimum do not change. This moves two records and two deaths in the daily incident-ledger table from Dec. 2 to Dec. 1. See [Stage 192](STAGE-192-CHECKPOINT.md).
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
 
@@ -27,7 +33,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. The current ledger contains 227 records, 578 source records and 548 deaths after Stage 167 removed two redundant source records. No incident or death count changed. The public minimum remains 500 pending review of the Oct. 8 Kyiv and Nov. 25 Horodnia deaths' historical inclusion.
+After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. At the Stage 167 checkpoint, the ledger contained 227 records, 578 source records and 548 deaths after two redundant source records were removed. Stage 192 later added four corroborating source records without changing the death sum. No incident or death count changed. The public minimum remains 500 pending review of the Oct. 8 Kyiv and Nov. 25 Horodnia deaths' historical inclusion.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)
@@ -39,7 +45,7 @@ Sources:
 
 Biloshytsky's Dec. 3, 22:20 Patrol Police Department report resolves the previously unassigned sixth death in the Dec. 2 Zaporizhia citywide toll. Five people were killed in the Dniprovsky district residential-building strike and one in a separate private-house strike in Oleksandrivsky district. The separate Novooleksandrivka death remains a regional incident, bringing the regional total to seven.
 
-The Dniprovsky incident record was revised from four to five deaths, and the citywide residual record was merged into it. This is a reallocation of an already counted death, not a new fatality. The public minimum remains 500 and the ledger death sum remains 547. The incident inventory falls by one to 226 records. The source inventory rises to 580. The Dec. 2 daily incident-ledger total remains 23 deaths across 11 records.
+The Dniprovsky incident record was revised from four to five deaths, and the citywide residual record was merged into it. This is a reallocation of an already counted death, not a new fatality. The public minimum remains 500 and the ledger death sum remains 547. The incident inventory falls by one to 226 records. The source inventory rises to 580. At the time of that checkpoint, the Dec. 2 daily incident-ledger total was 23 deaths across 11 records. Stage 192 later dates the two Dnipropetrovsk fatalities in the Dec. 2 morning report to Dec. 1, the evening the attacks began. Current incident-date totals are 8 deaths across 4 records on Dec. 1 and 21 deaths across 9 records on Dec. 2; the public-minimum additions remain effective Dec. 2.
 
 Sources: [Biloshytsky, Patrol Police Department, Dec. 3, 22:20](https://t.me/OBiloshytskiy/3005); [National Police, Dec. 3](https://t.me/UA_National_Police/83603); [Interfax-Ukraine](https://interfax.com.ua/news/general/1246303.html).
 

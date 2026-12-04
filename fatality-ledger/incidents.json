@@ -9866,7 +9866,7 @@
     "incident_description": "Russian strike on the centre of Balakliia killed at least one person and injured others.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "BALAKLIIA-SUSPILNE-2026-11-16",
@@ -9880,9 +9880,65 @@
           "incident_date"
         ],
         "notes": "Reports one person killed in the strike on Balakliia city centre."
+      },
+      {
+        "source_id": "BALAKLIIA-INTERFAX-2026-11-16-1309",
+        "publisher": "Interfax-Ukraine, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-11-16T13:09:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1237097.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and four injured in the Nov. 16 strike in central Balakliia, citing Synehubov."
+      },
+      {
+        "source_id": "BALAKLIIA-UKRINFORM-2026-11-16-1423",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Synehubov and Balakliia City Military Administration head Vitalii Karabanov",
+        "source_type": "news_report",
+        "published_at": "2026-11-16T14:23:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4185147-russian-forces-strike-balakliia-in-kharkiv-region-killing-one-injuring-four.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in the Nov. 16 daytime strike in central Balakliia and records the casualty updates from regional and city military administration heads."
+      },
+      {
+        "source_id": "BALAKLIIA-SYNEHUBOV-TELEGRAM-2026-11-16",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-16",
+        "url": "https://t.me/synegubov/27739",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne and Interfax to the initial casualty report for the Nov. 16 Balakliia strike."
+      },
+      {
+        "source_id": "BALAKLIIA-KARABANOV-TELEGRAM-2026-11-16",
+        "publisher": "Balakliia City Military Administration head Vitalii Karabanov",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-16",
+        "url": "https://t.me/vkarabanov/3090",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne to the city administration's report on the Nov. 16 strike in central Balakliia."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE-REV-001",
@@ -9952,7 +10008,7 @@
     "incident_description": "Russian drone struck a local man riding a moped near Sadove at about 10:20. He died of his injuries; his identity was being established.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SADOVE-PROKUDIN-2026-11-16",
@@ -9966,9 +10022,37 @@
           "incident_date"
         ],
         "notes": "Official report of the man killed by a drone near Sadove."
+      },
+      {
+        "source_id": "SADOVE-UP-2026-11-16-1140",
+        "publisher": "Ukrainska Pravda, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-11-16T11:40:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/11/16/8063058/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports Prokudin's statement that a drone attacked a man riding a moped near Sadove at about 10:20 on Nov. 16 and killed him."
+      },
+      {
+        "source_id": "SADOVE-INTERFAX-2026-11-16-1140",
+        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-11-16T11:40:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1237028.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports Prokudin's statement that a drone attacked a man riding a moped near Sadove at about 10:20 on Nov. 16 and killed him."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-SADOVE-2026-11-16-MOPED-DRONE-REV-001",
@@ -10388,7 +10472,7 @@
     "incident_description": "Russian attacks on 16 settlements in Kharkiv region killed an 81-year-old woman in Ploske on Nov. 17. Two private houses in the village were damaged.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "PLOSKE-KHARKIV-ODA-2026-11-18",
@@ -10402,9 +10486,37 @@
           "incident_date"
         ],
         "notes": "Official regional report of the 81-year-old woman's death."
+      },
+      {
+        "source_id": "PLOSKE-SUSPILNE-2026-11-18",
+        "publisher": "Suspilne Kharkiv, citing Kharkiv Regional Military Administration head Oleh Synehubov and OVA spokeswoman Anna Hontar",
+        "source_type": "news_report",
+        "published_at": "2026-11-18",
+        "url": "https://suspilne.media/kharkiv/1454352-cerez-udar-rf-po-velikoburluckij-gromadi-zaginula-zinka-se-odna-mala-poranenna/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Confirms an 81-year-old woman was killed in Ploske and a 60-year-old woman injured. OVA spokeswoman Anna Hontar told Suspilne the attack occurred at about 04:00 on Nov. 17 and involved a Geran-2 drone."
+      },
+      {
+        "source_id": "PLOSKE-SYNEHUBOV-TELEGRAM-2026-11-18",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-18",
+        "url": "https://t.me/synegubov/27801",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne to the Nov. 18 morning regional casualty update identifying the fatality in Ploske."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-PLOSKE-2026-11-17-DRONE-REV-001",

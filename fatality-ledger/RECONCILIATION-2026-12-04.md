@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 284 — Evidence Hub Sloviansk dossier version-date correction
+
+Corrected `SLOVIANSK-30-EVIDENCEHUB-2026-10-31` from Nov. 2 to **Oct. 31, 2026**, the explicit version 1 date on the original dossier. The page-generation footer says Nov. 2, but that is a later site-generation timestamp, not the dossier's publication/version date. This aligns the record with the version-date convention used for other Evidence Hub case files.
+
+No exported CSV field changed because `published_at` is not exported. No incident, source, revision, toll, public minimum, daily total or facility count changed. The source-date audit remains at 100 null publication dates.
+
 ## Stage 283 — OHCHR October 2026 report publication date
 
 Added date-only `published_at: 2026-11-16` to four references to the OHCHR/HRMMU October 2026 `Protection of Civilians in Armed Conflict` update: Pryluky Oct. 7, Kramatorsk Oct. 8, Kramatorsk Oct. 9 and Kherson Oct. 17. The original OHCHR report page is dated Nov. 16 and provides no publication time. Advanced the four affected incidents' `last_verified_date` to Dec. 4 and regenerated the CSV because that field is exported.

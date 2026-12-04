@@ -1292,14 +1292,14 @@
         "source_id": "ZAP-10-DSNS-2026-10-11",
         "publisher": "State Emergency Service of Ukraine, Zaporizhia region",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-11",
         "url": "https://t.me/dsns_telegram/77201",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct DSNS post from Oct. 11 reporting the updated death toll in Zaporizhia."
+        "notes": "Direct DSNS regional Telegram post dated Oct. 11 reporting the updated toll of 20 deaths. The exact publication time is not reliably exposed by the channel archive, so the source remains date-only. The later local official toll of 23 is separately documented and the additional three are excluded from the historical carry-forward."
       },
       {
         "source_id": "ZAP-10-UP-2026-10-11",

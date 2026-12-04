@@ -3,6 +3,14 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 262 — Oct. 11 Zaporizhia DSNS source date
+
+Added date-only publication metadata, `2026-10-11`, to the direct DSNS regional Telegram source reporting 20 deaths in the Oct. 10 Zaporizhia residential strike. The channel archive does not expose a reliable exact publication time, so no time has been inferred.
+
+The later local official toll of 23 remains in the incident record. The additional three deaths remain an established exclusion from the Oct. 28 approximately 148 baseline and additive 421 carry-forward; the 20-death initial inclusion date remains Oct. 11. OHCHR's separate verified count of 21 is still preserved as a discrepancy, not used to change the local toll.
+
+No incident count, source count, public minimum, daily total or historical-inclusion decision changed.
+
 ## Stage 261 — Komyshuvakha Nov. 3–4 update-source dates
 
 Completed the publication-metadata audit for the Nov. 3–4 interim reports. Suspilne's Nov. 3 article is dated but retains date-only precision because its first publication time is not independently established; the article carries both the 07:40 report of 29 deaths and the 11:40 update to 31. Ukrainska Pravda's archives list the 33-death report at 15:52 on Nov. 3 and the 37-death report at 11:52 on Nov. 4. The regional administration's 40-death post is dated Nov. 4, with no reliable exact time.

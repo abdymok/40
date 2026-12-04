@@ -683,14 +683,14 @@
         "source_id": "KRAMATORSK-BUS-POLICE-RESPONSE-SUSPILNE-2026-10-26",
         "publisher": "Suspilne Donbas, citing Kramatorsk District Police response dated Oct. 26",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-27T20:39:00+03:00",
         "url": "https://suspilne.media/donbas/1438409-sered-zagiblih-e-ne-vstanovleni-v-policii-doneccini-povidomili-dani-sodo-zertv-udaru-po-avtobusah-v-kramatorsku/",
         "supports": [
           "death_count",
           "count_revision",
           "corroboration"
         ],
-        "notes": "Police response to a formal inquiry states that the bus-attack investigation established 30 killed and 20 injured. Some victims remained unidentified. This later official police figure supports 30 for the bus incident, not 33."
+        "notes": "Suspilne Donbas published this report at 20:39 Kyiv time on Oct. 27, quoting a Kramatorsk District Police response dated Oct. 26. Police state that 30 people were killed and 20 injured in the bus attack; some victims remained unidentified. This independently supports the 30-death bus toll, not the earlier 33-death SES report."
       },
       {
         "source_id": "KRAMATORSK-BUS-INTERFAX-2026-10-08",

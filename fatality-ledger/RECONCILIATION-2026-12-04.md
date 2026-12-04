@@ -3,6 +3,12 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 258 — Kramatorsk bus-strike police-response timestamp
+
+Added the exact publication time of Suspilne Donbas's independent report on the police response confirming 30 deaths and 20 injuries in the Oct. 8 Kramatorsk bus strike. The Suspilne archive lists the article at 20:39 Kyiv time on Oct. 27; the quoted Kramatorsk District Police response is dated Oct. 26. The source is already linked to the final 33→30 correction and supports the established 30-death bus toll.
+
+The earlier 33-death State Emergency Service report remains a superseded conflicting figure. The three-person discrepancy is not reassigned to Bilenke or treated as an additional death. No casualty count, public minimum or historical-inclusion decision changes.
+
 ## Stage 257 — Dnipro railway-station initial source timestamp
 
 Added the verified publication time, 11:29 Kyiv time on Oct. 29, to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha's original Telegram post reporting 13 deaths at Dnipro railway station. The timestamp matches the first 13-death revision already recorded in the incident history. The later 14-death update at 13:55 and the Oct. 30 increase to 15 are unchanged.

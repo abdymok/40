@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 580 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 578 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4

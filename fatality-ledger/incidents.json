@@ -6658,14 +6658,14 @@
         "source_id": "IZIUM-SYNEHUBOV-2026-11-02",
         "publisher": "National Police of Ukraine",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-02T14:30:00+02:00",
         "url": "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-27-postrazhdaly-sered-nykh-dity-politsiia-kharkivshchyny-dokumentuie-naslidky-rosiiskoho-obstrilu",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The National Police report confirms one person killed and 27 injured in the Nov. 2 strike on Izium. The original Syniehubov Telegram post URL was not recovered."
+        "notes": "The original National Police of Ukraine page is dated 2 November 2026 at 14:30 Kyiv time. It reports one person killed and 27 injured in the morning guided-bomb attack on Izium. This is the NPU publication timestamp, not the earlier original Syniehubov social post."
       },
       {
         "source_id": "IZIUM-UKRINFORM-2026-11-02",
@@ -6693,7 +6693,7 @@
         "notes": "Confirms one death and 27 injured; victim identified as a man."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS-REV-001",

@@ -6741,13 +6741,13 @@
         "source_id": "KOMYSH-REUTERS-2026-11-02",
         "publisher": "Reuters",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-02T17:28:45Z",
         "url": "https://www.reuters.com/world/ukraines-zelenskiy-russian-bombing-kills-18-southeastern-zaporizhzhia-region-2026-11-02/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reuters' original Nov. 2 dispatch reported 18 deaths. The article was subsequently updated on Nov. 3 to report a higher toll; the updated text must not be treated as the Nov. 2 count."
+        "notes": "Reuters' original dispatch page carries a publication timestamp of 2 November 2026 at 17:28:45 UTC (17:28 on the page display). The article was updated on Nov. 3; its later text and higher casualty figure are not treated as the original dispatch's Nov. 2 reporting. The original dispatch reported 18 deaths. This source remains corroborating coverage for the incident's later reconciled total."
       },
       {
         "source_id": "KOMYSH-AP-2026-11-02",

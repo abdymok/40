@@ -10173,14 +10173,14 @@
         "source_id": "DRUZHKIVKA-FILASHKIN-2026-11-16",
         "publisher": "National Police of Ukraine",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-16T09:45:00+02:00",
         "url": "https://npu.gov.ua/news/chetvero-liudei-zahynuly-ta-chetvero-postrazhdaly-cherez-obstrily-donechchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The National Police report confirms three deaths in Druzhkivka in the Nov. 15 attack. The original Filashkin Telegram post URL was not recovered."
+        "notes": "The original National Police of Ukraine page is dated 16 November 2026 at 09:45 Kyiv time. It explicitly reports 3 deaths in Druzhkivka during the previous day's attacks. This same police report is separately cited for the distinct Druzhkivka and Lvivka incidents."
       },
       {
         "source_id": "DRUZHKIVKA-IFAX-2026-11-16",
@@ -10207,7 +10207,7 @@
         "notes": "Reports the same regional four-death toll."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS-REV-001",
@@ -10242,14 +10242,14 @@
         "source_id": "LVIVKA-FILASHKIN-2026-11-16",
         "publisher": "National Police of Ukraine",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-16T09:45:00+02:00",
         "url": "https://npu.gov.ua/news/chetvero-liudei-zahynuly-ta-chetvero-postrazhdaly-cherez-obstrily-donechchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "The National Police report confirms one death in Lvivka in the Nov. 15 attack. The original Filashkin Telegram post URL was not recovered."
+        "notes": "The original National Police of Ukraine page is dated 16 November 2026 at 09:45 Kyiv time. It explicitly reports 1 death in Lvivka during the previous day's attacks. This same police report is separately cited for the distinct Druzhkivka and Lvivka incidents."
       },
       {
         "source_id": "LVIVKA-IFAX-2026-11-16",
@@ -10276,7 +10276,7 @@
         "notes": "Reports the same regional total."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-LVIVKA-2026-11-15-ATTACK-REV-001",

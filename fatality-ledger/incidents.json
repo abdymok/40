@@ -3495,7 +3495,7 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian strike hit the crowded central market in Lozova at lunchtime. Two women were killed at the scene. A third woman died in hospital on Oct. 23, a man died from his injuries by Oct. 24, and another injured man died by Oct. 25. The locally reported final toll is five (three women and two men). This is separate from the Oct. 24 warehouse strike, which killed another man.",
+    "incident_description": "Russian strike hit the crowded central market in Lozova at lunchtime. Two women were killed at the scene. A third woman died in hospital on Oct. 23, a man died from his injuries by Oct. 24, and another injured man died by Oct. 25. The locally reported final toll is five (three women and two men). OHCHR's October report independently verifies four civilians (two women and two men); the one-death difference is the third locally reported woman who died in hospital on Oct. 23 and is not in the UN-verified tally. This discrepancy remains unresolved. This is separate from the Oct. 24 warehouse strike, which killed another man.",
     "documented_deaths": 5,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -3590,9 +3590,22 @@
           "victim_status"
         ],
         "notes": "Reports another man injured in the Oct. 22 central-market strike died in hospital; the mayor says the market attack had taken five lives. The article separately reports the Oct. 24 warehouse death."
+      },
+      {
+        "source_id": "LOZOVA-OHCHR-OCTOBER-2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict — October 2026",
+        "source_type": "international_monitoring_report",
+        "published_at": "2026-11-23",
+        "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "OHCHR lists four civilians killed in the Oct. 22 central-market strike, two women and two men. Local mayoral, Suspilne and Ukrinform reporting documents five deaths, three women and two men, including a woman who died in hospital on Oct. 23. OHCHR's four is the UN-verified count; the fifth local death is not in its verified tally. The one-death difference remains unresolved and must not be used to reduce or supplement the local final toll."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET-REV-001",
@@ -3635,10 +3648,11 @@
         "recorded_at": "2026-10-25T07:47:00+03:00",
         "old_value": 4,
         "new_value": 5,
-        "reason": "A further man injured in the Oct. 22 market strike died in hospital. The mayor's official Telegram post and Ukrinform reported the market toll at five by Oct. 25. The 123 baseline predates this revision; the 132→137 addition accounts for only the two initial market deaths, and no later mapped 137→148 update includes this death. Established exclusion from the 148 baseline and 421 carry-forward. Keep ledger_effective_at null. The separate Oct. 24 warehouse death is a different incident. See STAGE-109-CHECKPOINT.md.",
+        "reason": "A further man injured in the Oct. 22 market strike died in hospital. The mayor's official Telegram post and Ukrinform reported the market toll at five by Oct. 25. The 123 baseline predates this revision; the 132→137 addition accounts for only the two initial market deaths, and no later mapped 137→148 update includes this death. Established exclusion from the 148 baseline and 421 carry-forward. Keep ledger_effective_at null. The separate Oct. 24 warehouse death is a different incident. OHCHR's October report independently verifies four civilians in this market strike (two women and two men), while local reporting documents five (three women and two men), including the woman who died in hospital on Oct. 23. The one-death difference remains unresolved and is retained as a source-specific verification gap, not used to reduce or supplement the local toll. See STAGE-109-CHECKPOINT.md.",
         "source_ids": [
           "LOZOVA-MARKET-MAYOR-TELEGRAM-12783",
-          "LOZOVA-MARKET-UKRINFORM-FIFTH-DEATH-2026-10-25"
+          "LOZOVA-MARKET-UKRINFORM-FIFTH-DEATH-2026-10-25",
+          "LOZOVA-OHCHR-OCTOBER-2026"
         ],
         "ledger_effective_at": null
       }

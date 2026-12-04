@@ -12783,16 +12783,17 @@
     "sources": [
       {
         "source_id": "SLOVIANSK-LIAKH-2026-11-26",
-        "publisher": "Sloviansk City Military Administration head Vadym Liakh",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://www.facebook.com/Vadym.Liakh",
+        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T12:38:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4188825-russian-forces-drop-two-aerial-bombs-on-sloviansk-killing-one-person-injuring-another.html",
         "supports": [
           "incident_identity",
           "death_count",
-          "incident_date"
+          "incident_date",
+          "facility_damage"
         ],
-        "notes": "Liakh reported that two FAB-250 bombs killed a 37-year-old man and injured another person in Sloviansk on Nov. 26."
+        "notes": "Ukrinform reports Liakh's statement on the Nov. 26 morning attack, including the two FAB-250 bombs, one death, one injury and damage to a private house and apartment building. Replaces the non-specific Facebook profile link."
       },
       {
         "source_id": "SLOVIANSK-UKRINFORM-2026-11-26",

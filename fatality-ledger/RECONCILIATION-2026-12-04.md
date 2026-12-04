@@ -43,10 +43,14 @@ The Dniprovsky incident record was revised from four to five deaths, and the cit
 
 Sources: [Biloshytsky, Patrol Police Department, Dec. 3, 22:20](https://t.me/OBiloshytskiy/3005); [National Police, Dec. 3](https://t.me/UA_National_Police/83603); [Interfax-Ukraine](https://interfax.com.ua/news/general/1246303.html).
 
+## Stage 164 source-link audit
+
+The source-link audit found 21 Telegram channel-homepage or invite URLs in `incidents.json`. Nineteen were replaced with specific public post URLs or public official and news reports. The private invite-only Koretsky link was replaced with a public Radio Free Europe/Radio Liberty report. Two Dec. 2 Semikin entries, for 16:47 and 17:05, were removed because their exact posts could not be recovered and they supported only incident identity, date or non-fatality context. Neither was referenced by a revision-history entry. The direct 17:10 Semikin post and the other Zaporizhia sources remain. No death count, public minimum, incident count or alert total changed. The source inventory is now 578. The incident CSV was regenerated from `incidents.json`. The daily totals CSV is unchanged.
+
 ## Alert update
 
 The supplied alerts.in.ua Kyiv history adds five completed intervals after the Dec. 3, 12:17 all-clear: four on Dec. 3 and one on Dec. 4. Their source-reported durations total 241 minutes. The completed-alert count rises from 432 to 437, and cumulative duration rises from 342 hours, 31 minutes, 46 seconds to 346 hours, 32 minutes, 46 seconds (14 days, 10 hours, 32 minutes, 46 seconds), through the Dec. 4, 03:52 all-clear. The four Dec. 3 morning intervals already included in the 432-alert baseline are not counted again.
 
 ## Resume point
 
-Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md) and [Stage 163](STAGE-163-CHECKPOINT.md) and [Stage 164](STAGE-164-CHECKPOINT.md).
+Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md) and [Stage 164](STAGE-164-CHECKPOINT.md).

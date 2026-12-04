@@ -264,14 +264,14 @@
         "source_id": "PRYLUKY-OHCHR-OCT2026",
         "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict: October 2026 Update",
         "source_type": "international_monitoring_report",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
         "supports": [
           "death_count",
           "corroboration",
           "evidence_classification"
         ],
-        "notes": "The October 2026 update independently verifies 22 civilian deaths in the Oct. 7 Pryluky attack and provides an age/sex breakdown. It records 45 verified injuries, a separate monitoring count that should not be substituted for the local authorities' reported 54 injured."
+        "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -658,13 +658,13 @@
         "source_id": "KRAMATORSK-BUS-OHCHR-2026-10",
         "publisher": "UN Human Rights Monitoring Mission in Ukraine",
         "source_type": "international_monitoring_report",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
         "supports": [
           "evidence_classification",
           "verification_status"
         ],
-        "notes": "October report says at least 11 civilian deaths were verified and 19 additional reported deaths were still under verification. This is a verification-status note, not an automatic replacement of the local final toll."
+        "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       },
       {
         "source_id": "KRAMATORSK-BUS-COUNCIL-RECAP-2026-10-09",
@@ -1122,17 +1122,17 @@
         "source_id": "KRAMATORSK-09-OHCHR-OCT2026",
         "publisher": "UN Human Rights Monitoring Mission in Ukraine",
         "source_type": "international_monitoring_report",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf",
         "supports": [
           "death_count",
           "corroboration",
           "evidence_classification"
         ],
-        "notes": "OHCHR's October 2026 report identifies the Oct. 9 Kramatorsk FPV-drone strikes on two nine-storey residential buildings and records one man killed. This is the independent monitoring reference that prompted the local-source search; the local DSNS-attributed reports now corroborate the incident."
+        "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS-REV-001",
@@ -2374,14 +2374,14 @@
         "source_id": "KHERSON-17-OHCHR-OCT2026",
         "publisher": "UN Human Rights Monitoring Mission in Ukraine",
         "source_type": "international_monitoring_report",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
         "supports": [
           "death_count",
           "corroboration",
           "evidence_classification"
         ],
-        "notes": "October 2026 update identifies the Oct. 17 Kherson aerial-glide-bomb incident as killing two men. This independently corroborates the local two-death toll; it does not establish historical inclusion in the project's earlier running subtotal."
+        "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       }
     ],
     "last_verified_date": "2026-12-04",

@@ -14115,17 +14115,17 @@
   },
   {
     "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
-    "incident_date": "2026-12-02",
+    "incident_date": "2026-12-01",
     "location": {
       "settlement": "Dnipro",
       "district": null,
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian drone attacks on Dnipro on Dec. 2 damaged an office building and killed one person, according to the regional military administration’s 07:30 report.",
+    "incident_description": "Russian drone attacks that began on the evening of Dec. 1 damaged an office building in Dnipro and killed one person, according to the regional administration's Dec. 2 update.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DNE-DNIPRO-2026-12-02-HANZHA-33704",
@@ -14139,9 +14139,37 @@
           "incident_date"
         ],
         "notes": "Reports one person killed and damage to an office building in Dnipro. The person’s identity and military status were not specified."
+      },
+      {
+        "source_id": "DNE-DNIPRO-DEC1-NPU-2026-12-02",
+        "publisher": "National Police of Ukraine, Dnipropetrovsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-12-02T12:10:00+02:00",
+        "url": "https://npu.gov.ua/news/dvoie-liudei-zahynuly-ie-poraneni-sered-nykh-dytyna-na-dnipropetrovshchyni-politseiski-zafiksuvaly-naslidky-voiennykh-zlochyniv-okupantiv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "The National Police reports that a Russian attack on Dnipro on Dec. 1 killed one person and damaged the private sector, an office building and a car."
+      },
+      {
+        "source_id": "DNE-DNIPRO-DEC1-UKRINFORM-2026-12-02",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T08:00:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4190703-vorog-z-vecora-majze-20-raziv-atakuvav-dnipropetrovsinu-dvoe-zagiblih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that Russian attacks began on the evening of Dec. 1 and killed one person in Dnipro, where an office building was damaged, citing Hanzha."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE-REV-001",
@@ -14153,22 +14181,35 @@
           "DNE-DNIPRO-2026-12-02-HANZHA-33704"
         ],
         "ledger_effective_at": "2026-12-02"
+      },
+      {
+        "revision_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-12-02",
+        "new_value": "2026-12-01",
+        "reason": "Corrected the event date from the Dec. 2 report date to Dec. 1, when the attacks began. The Dec. 2, 07:30 regional-administration post is the reporting time. The National Police's Dec. 2 report dates the Dnipro attack to Dec. 1 and identifies the Nikopol victim as a 26-year-old guard killed after 21:00 on Dec. 1; Ukrinform independently says the regional attacks began on the evening of Dec. 1. The public-minimum addition remains effective Dec. 2. No death count or public minimum changed.",
+        "source_ids": [
+          "DNE-DNIPRO-2026-12-02-HANZHA-33704",
+          "DNE-DNIPRO-DEC1-NPU-2026-12-02",
+          "DNE-DNIPRO-DEC1-UKRINFORM-2026-12-02"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },
   {
     "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS",
-    "incident_date": "2026-12-02",
+    "incident_date": "2026-12-01",
     "location": {
       "settlement": null,
       "district": "Nikopol district",
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian drone attacks on Nikopol, Marhanets and Pokrovske communities on Dec. 2 killed one person and damaged an apartment building, according to the regional military administration’s 07:30 report.",
+    "incident_description": "An FPV drone struck a garage cooperative in Nikopol after 21:00 on Dec. 1, killing a 26-year-old security guard, the National Police reported. The regional administration's Dec. 2 overnight update recorded one death in Nikopol district.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DNE-NIKOPOL-2026-12-02-HANZHA-33704",
@@ -14182,9 +14223,38 @@
           "incident_date"
         ],
         "notes": "Reports one person killed and damage to an apartment building in Nikopol district. The person’s identity and military status were not specified."
+      },
+      {
+        "source_id": "DNE-NIKOPOL-DEC1-NPU-2026-12-02",
+        "publisher": "National Police of Ukraine, Dnipropetrovsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-12-02T12:10:00+02:00",
+        "url": "https://npu.gov.ua/news/dvoie-liudei-zahynuly-ie-poraneni-sered-nykh-dytyna-na-dnipropetrovshchyni-politseiski-zafiksuvaly-naslidky-voiennykh-zlochyniv-okupantiv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration",
+          "victim_status"
+        ],
+        "notes": "The National Police identifies the Nikopol victim as a 26-year-old security guard killed after 21:00 on Dec. 1 when an FPV drone struck a garage cooperative."
+      },
+      {
+        "source_id": "DNE-NIKOPOL-DEC1-UKRINFORM-2026-12-02",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T08:00:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4190703-vorog-z-vecora-majze-20-raziv-atakuvav-dnipropetrovsinu-dvoe-zagiblih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in Nikopol district in the same regional attack sequence that began on the evening of Dec. 1, citing Hanzha."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS-REV-001",
@@ -14196,6 +14266,19 @@
           "DNE-NIKOPOL-2026-12-02-HANZHA-33704"
         ],
         "ledger_effective_at": "2026-12-02"
+      },
+      {
+        "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "2026-12-02",
+        "new_value": "2026-12-01",
+        "reason": "Corrected the event date from the Dec. 2 report date to Dec. 1, when the attacks began. The Dec. 2, 07:30 regional-administration post is the reporting time. The National Police's Dec. 2 report dates the Dnipro attack to Dec. 1 and identifies the Nikopol victim as a 26-year-old guard killed after 21:00 on Dec. 1; Ukrinform independently says the regional attacks began on the evening of Dec. 1. The public-minimum addition remains effective Dec. 2. No death count or public minimum changed.",
+        "source_ids": [
+          "DNE-NIKOPOL-2026-12-02-HANZHA-33704",
+          "DNE-NIKOPOL-DEC1-NPU-2026-12-02",
+          "DNE-NIKOPOL-DEC1-UKRINFORM-2026-12-02"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },

@@ -16111,6 +16111,20 @@
     "evidence_classification": "official_only",
     "sources": [
       {
+        "source_id": "KYIV-HOLOSIIVSKY-DSNS-TELEGRAM-2026-12-02",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T15:09:00+02:00",
+        "url": "https://t.me/dsns_telegram/77594",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct DSNS Telegram post reports that one person was killed and another injured in a strike on a non-residential building in Holosiivsky district. It provides district-level corroboration for the residual fatality but does not identify the building."
+      },
+      {
         "source_id": "KYIV-HOLOSIIVSKY-THIRD-DEATH-DUNAEVSKA-2026-12-02",
         "publisher": "Sofia Dunaievska, head of the Holosiivsky District State Administration",
         "source_type": "official_statement",
@@ -16122,9 +16136,24 @@
           "incident_date"
         ],
         "notes": "Dunaievska's official Telegram channel states that three people were killed in Holosiivsky district, including a 16-year-old girl. The exact site of the third death is not specified. The district head's identity and official role are confirmed on the district administration website."
+      },
+      {
+        "source_id": "KYIV-HOLOSIIVSKY-DUNAEVSKA-TELEGRAM-2026-12-02-UPDATE",
+        "publisher": "Holosiivsky District State Administration head Sofia Dunaievska",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T20:57:00+02:00",
+        "url": "https://t.me/sofiadunaevska/2347",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Direct follow-up post confirms three people were killed in Holosiivsky district, including a 16-year-old girl. The two deaths at the roadway-debris site are already separately recorded, leaving one additional district-level death. The post does not identify the exact site of that residual death."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL-REV-001",

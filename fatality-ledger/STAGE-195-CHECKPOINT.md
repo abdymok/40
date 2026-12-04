@@ -15,7 +15,7 @@ Incident: `UA-DON-SLOVIANSK-2026-10-11-ATTACK`.
 The incident description previously said one woman was killed. That sex attribution was not supported by the cited Filashkin source as represented in the record and conflicts with two direct sources:
 
 - Donetsk regional police, published Oct. 12 at 09:33, explicitly identifies the person killed in Sloviansk on Oct. 11 as a 71-year-old man and reports 10 injured: https://dn.npu.gov.ua/news/unaslidok-masovanykh-obstriliv-donechchyny-ie-zahyblyi-shche-18-liudei-zaznaly-poranen
-- Suspilne Donbas reports one person killed and 10 injured. Its companion report quotes Donetsk Regional Prosecutor's Office spokeswoman Olena Rudenko identifying the victim as a 71-year-old man: https://suspilne.media/donbas/1425033-kilkist-poranenih-u-slovansku-zrostae-do-desati-odna-ludina-zaginula/
+- Suspilne Donbas reports one person killed and 10 injured. Its companion report quotes Donetsk Regional Prosecutor's Office spokeswoman Olena Rudenko identifying the victim as a 71-year-old man: https://suspilne.media/donbas/1425033-kilkist-poranenih-u-slovansku-zrosla-do-desati-odna-ludina-zaginula/
 
 The incident description and October chronology now say a 71-year-old man was killed. The original incident date and one-death count are unchanged. Two source records were added.
 

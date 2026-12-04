@@ -1,8 +1,8 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 609 source records, 548 final documented deaths.  
-**Net arithmetic difference:** 48.
+**Incident ledger:** 228 records, 613 source records, 549 final documented deaths.  
+**Net arithmetic difference:** 49.
 
 
 
@@ -102,3 +102,8 @@ A Donetsk regional police evacuation report published Nov. 26 at 15:22 says thre
 ## Nov. 26–30 corroboration — Stage 199
 
 Added Suspilne corroboration for the Nov. 26 Sloviansk FAB-250 fatality and the Nov. 27 Krasnopillia fatality, plus Interfax corroboration for the Nov. 29 Kramatorsk shop fatality. No incident dates or death totals changed. The source inventory is now 609; incident records remain 227, final documented deaths 548, revision entries 300 (246 dated and 54 null), public minimum 500 and raw arithmetic difference 48. The separate Sloviansk taxi-driver fatality identified in Stage 198 remains an unallocated candidate with event date unresolved. See [Stage 199](STAGE-199-CHECKPOINT.md).
+
+
+## Nov. 12 Bilenke fatality added — Stage 200
+
+Added one separate incident for a woman killed in Bilenke on Nov. 12. Suspilne's Nov. 12 report, Free Radio's Nov. 13 report and Interfax's Nov. 13 report identify the Bilenke death separately from the four deaths later reported in Kramatorsk city. The Nov. 12 public running-minimum increment from 288 to 292 is explicitly allocated in Stage 47 to four Kramatorsk citywide deaths; the Nov. 13 increment from 292 to 297 is allocated to Odesa, Zaporizhia and the Kosmichny industrial facility. No public increment identifies the Bilenke death. It is therefore included in the incident ledger as a documented death but remains outside the historical public minimum, with `ledger_effective_at: null` as an established exclusion. The public minimum remains 500; the ledger rises to 228 records, 613 source records and 549 deaths, making the raw difference 49. The Stage 171 conditional bridge of 49 now matches the observed difference, resolving its prior −1 residual. The Nov. 12 daily incident-ledger total is now four records and seven deaths. See [Stage 200](STAGE-200-CHECKPOINT.md).

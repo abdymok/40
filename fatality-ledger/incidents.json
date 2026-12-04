@@ -3504,14 +3504,14 @@
         "source_id": "LOZOVA-UKRINFORM-2026-10-22",
         "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Synehubov",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-22",
         "url": "https://www.ukrinform.net/rubric-ato/4177082-russian-forces-strike-market-in-lozova-casualties-reported.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial update reported two people killed."
+        "notes": "Ukrinform's original article page is dated 22 October 2026 and displays 14:04. The page does not specify a timezone, so the ledger records publication date only and does not infer an offset."
       },
       {
         "source_id": "LOZOVA-IFAX-2026-10-23",

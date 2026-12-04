@@ -15,7 +15,7 @@ This directory contains the working incident-level dataset for the provisional n
 
 The earlier **513** figure was an intermediate incident-ledger sum before the Dec. 3 backfill of 16 source-backed records representing 25 deaths already present in the public minimum. It is superseded. The current comparison is **547 ledger deaths versus 500 public deaths**, a net difference of **47**.
 
-The date-by-date incident-ledger table is available in [DAILY-TOTALS.md](DAILY-TOTALS.md) and [daily-totals.csv](daily-totals.csv). It sums to 546 and is not a reconstruction of the public minimum of 499.
+The date-by-date incident-ledger table is available in [DAILY-TOTALS.md](DAILY-TOTALS.md) and [daily-totals.csv](daily-totals.csv). It sums to 547 and is not a reconstruction of the public minimum of 500.
 
 The public subtotal is a historical running minimum built from dated project updates. It is not obtained by summing every final incident toll in `incidents.json`. The ledger includes documented final tolls and superseded interim revisions, later incident revisions, corrections and cases whose membership in the historical subtotal is not established. The known public-to-ledger matching gap for those 25 deaths is now closed at incident level. Until both directions are reconciled, the two totals are separate measures. The downloadable CSV is a separate export of the incident-level ledger. It does not reproduce or validate the public running minimum.
 

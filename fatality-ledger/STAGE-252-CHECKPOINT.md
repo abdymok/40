@@ -21,7 +21,7 @@ The Nov. 17 industrial-strike record had three sources, two with missing publica
 - Updated the incident description, revision rationale and verification date.
 - Regenerated the CSV and updated the README, reconciliation, historical-inclusion queue and change log.
 
-The two-death toll and revision timestamps remain unchanged. No public-minimum or daily-total change.
+The two-death toll and revision timestamps remain unchanged. The two official injury-update posts use only the permitted `corroboration`, `incident_identity`, `death_count` and `count_revision` support labels; injury detail remains in notes. No public-minimum or daily-total change.
 
 ## Inventory after Stage 252
 

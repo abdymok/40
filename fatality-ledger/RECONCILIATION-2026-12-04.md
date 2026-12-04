@@ -1,10 +1,23 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 630 source records, 549 final documented deaths.  
+**Incident ledger:** 228 records, 636 source records, 549 final documented deaths.  
 **Net arithmetic difference:** 49.
 
 
+
+## Stage 205 — Lymanivka, Oct. 22 source recovery
+
+The one-source record `UA-KHA-LYMANIVKA-2026-10-22-ATTACK` has been strengthened with six additional sources:
+
+- Suspilne Kharkiv, Oct. 22: https://suspilne.media/amp/kharkiv/1433655-limanivka-lozivskogo-rajonu-zaznala-rosijskogo-udaru-zaginula-zinka-sered-postrazdalih-diti/
+- Ukrinform, Oct. 22 at 09:20: https://www.ukrinform.ua/rubric-regions/4176937-na-harkivsini-cerez-udari-rf-odna-ludina-zaginula-i-se-15-postrazdali.html
+- Ukrainska Pravda, Oct. 22 at 06:13: https://www.pravda.com.ua/news/2026/10/22/8059166/
+- Nakypilo, Oct. 22: https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei/
+- Direct Kharkiv OVA post: https://t.me/synegubov/26867
+- Direct Kharkiv regional police post: https://t.me/police_kh_region/59378
+
+The reports consistently identify a 42-year-old woman killed in the overnight Oct. 22 attack in Lymanivka, Lozova community. Suspilne confirms the family context; Nakypilo cites police for the destroyed house and fatality. The direct OVA and police posts were recovered from the reporting links. The original Kharkiv OVA website report remains the ledger's first source. No incident date or death count changed.
 
 ## Stage 204 — Nov. 17 Donetsk event-date correction
 

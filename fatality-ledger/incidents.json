@@ -13026,7 +13026,7 @@
         "source_id": "DYMER-HROMADSKE-2026-11-23-24",
         "publisher": "Hromadske",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-23",
         "url": "https://hromadske.ua/en/war/274826-russian-drone-strike-on-apartment-building-near-kyiv-kills-11-rescuers-pull-two-survivors-from-rubble",
         "supports": [
           "death_count",
@@ -13034,13 +13034,13 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Reports 11 deaths on Nov. 23 and updates to 12 after the woman rescued from the rubble dies in hospital on Nov. 24."
+        "notes": "Hromadske's original article page is dated 23 November 2026 at 10:13. It was updated on Nov. 24 to report the death in hospital of the 79-year-old woman rescued from the rubble, raising the toll to 12. The ledger records the original publication date, not the later update date; no timezone is inferred."
       },
       {
         "source_id": "DYMER-UP-2026-11-24",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://www.pravda.com.ua/eng/news/2026/11/24/8064333/index.amp",
         "supports": [
           "death_count",
@@ -13048,20 +13048,20 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Explicitly identifies the hospital death as the twelfth victim."
+        "notes": "Ukrainska Pravda's original article page is dated 24 November 2026 at 08:23. It identifies the rescued 79-year-old woman's hospital death as the twelfth victim. The ledger records the publication date only because the page's displayed time does not specify a timezone."
       },
       {
         "source_id": "DYMER-INTERFAX-2026-11-24",
         "publisher": "Interfax-Ukraine",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://interfax.com.ua/news/general/1241250-amp.html",
         "supports": [
           "death_count",
           "count_revision",
           "corroboration"
         ],
-        "notes": "Reports the woman's death after the 11 deaths reported at the conclusion of the rescue operation."
+        "notes": "Interfax-Ukraine's original article page is dated 24 November 2026 at 09:11. It reports the death in hospital of the woman rescued from the rubble. The ledger records the publication date only because the displayed time does not specify a timezone."
       }
     ],
     "last_verified_date": "2026-12-04",

@@ -48,3 +48,8 @@ The Nov. 3 and Nov. 17 southern Odesa energy-facility reports remain possible ov
 ## Resume point
 
 Continue with the remaining facility-overlap candidates and the source checks for DTEK's Nov. 3, Nov. 17 and Nov. 20 Odesa facilities. Keep all unresolved asset identities pending. The three Stage 169 manual-retrieval cases have been reviewed and are not established as dead links.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 153 figure above.

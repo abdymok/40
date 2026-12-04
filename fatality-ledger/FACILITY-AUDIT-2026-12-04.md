@@ -241,9 +241,9 @@ Klitschko's 08:55 Kyiv-time report described an impact behind another shopping c
 
 ## Nov. 20 Kryvyi Rih Puri Chveni restaurant — resolved
 
-The Nov. 20 ballistic strike hit the parking area of a restaurant in central Kryvyi Rih. Local reporting identified the site as the Puri Chveni restaurant, and the restaurant's official website confirms its address as 17a Myru Avenue. The restaurant building and its parking area are one grouped site. Nearby apartment buildings, garages and other damaged properties remain separate only where the sources identify distinct premises.
+The Nov. 20 ballistic strike hit the parking area of a restaurant in central Kryvyi Rih. Local reporting identified the site as the Puri Chveni restaurant. The restaurant's official website lists its address as 17a Myru Avenue and says it was temporarily closed because of damage from the Nov. 20 Russian attack. The restaurant building and its parking area are one grouped site. Nearby apartment buildings, garages and other damaged properties remain separate only where the sources identify distinct premises.
 
-Decision: add one grouped facility entry for Puri Chveni restaurant, 17a Myru Avenue, Kryvyi Rih. The master inventory stood at 156 before this previously unlisted site was added. The corrected total is 157 grouped entries. No incident or casualty count changes. Sources: [First Kryvyi Rih, Nov. 21](https://new.1kr.ua/ua/news-115022.html); [First Kryvyi Rih, Nov. 22](https://new.1kr.ua/ua/news-115028.html); [Puri Chveni, official website and address](https://kr.purichveni.com.ua/).
+Decision: add one grouped facility entry for Puri Chveni restaurant, 17a Myru Avenue, Kryvyi Rih. The master inventory stood at 156 before this previously unlisted site was added. The corrected total is 157 grouped entries. No incident or casualty count changes. Sources: [First Kryvyi Rih, Nov. 21](https://new.1kr.ua/ua/news-115022.html); [First Kryvyi Rih, Nov. 22](https://new.1kr.ua/ua/news-115028.html); [Puri Chveni, official website confirming address and Nov. 20 attack damage](https://kr.purichveni.com.ua/).
 
 ## DTEK Odesa Power Grids — overlap review
 

@@ -3541,13 +3541,13 @@
         "source_id": "LOZOVA-EVIDENCEHUB-2026-10-22",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-24",
         "url": "https://ukraine-evidence.org/case-files/cf-24",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "The earlier case-file v1 recorded three women killed. Subsequent local reporting on Oct. 24 and Oct. 25 raised the market toll to five, including two men."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 24 October 2026. The page-generation footer is a later site timestamp and is not used as the publication date. No publication time is stated."
       },
       {
         "source_id": "LOZOVA-MARKET-SUSPILNE-FOURTH-DEATH-2026-10-24",

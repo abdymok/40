@@ -4075,16 +4075,16 @@
         "source_id": "KRAMATORSK-23-DONETSK-ODA-2026-10-23",
         "publisher": "Donetsk Regional Prosecutor's Office",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-10-23",
         "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-23-zhovtnia",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Regional casualty update includes one person killed in Kramatorsk; detailed prosecutor report identifies the Oct. 23 airstrike."
+        "notes": "The original Donetsk Regional Military Administration page is dated 23 October 2026 and displays a publication time of 10:39. The page does not specify a timezone, so the ledger records publication date only and does not infer an offset."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE-REV-001",

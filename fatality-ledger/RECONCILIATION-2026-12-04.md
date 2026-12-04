@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 696 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 697 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -237,9 +237,32 @@ Inventory after Stage 240:
 
 Resume with the next high-impact revision-bearing incident. Do not revisit the Dnipro railway-station source correction unless new contradictory evidence appears.
 
+## Stage 241 — attach OHCHR Zaporizhia discrepancy to incident record
+
+The Oct. 10 Zaporizhia residential-strike record already preserved the local official final toll of 23 and the Oct. 14 Ukrainian government letter to the UN. The separate October OHCHR cross-check documented that OHCHR's October report lists 21 verified civilian deaths (15 women, four girls and two men). The discrepancy was already described in `OCTOBER-OHCHR-CROSSCHECK.md`, but the OHCHR report was not attached directly to the incident's source list.
+
+Added the official OHCHR October report as a fourth source on `UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS` and linked it to the 20→23 revision. Updated the incident description and revision rationale to state the two source-specific figures explicitly. The local official toll remains 23; OHCHR's 21 verified civilian deaths remain a separate verification count. No two deaths are inferred, added or removed.
+
+This is a source-traceability correction only. The 20→23 revision remains an established exclusion from the historical 148 baseline and 421 carry-forward, as already determined in Stage 138. The Oct. 11 snapshot still records 20, and the 15:23 update to 23 predates the snapshot's 17:01 Kyiv timestamp, but the snapshot's displayed figure was not updated. No historical inclusion date is assigned to the +3.
+
+Updated the OHCHR cross-check to point to the incident-level source record, regenerated `incident-ledger.csv`, and refreshed the README, reconciliation and historical-inclusion queue inventory.
+
+Inventory after Stage 241:
+- 228 incident records.
+- 697 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+No incident toll, public minimum, daily total or facility count changed.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Zaporizhia 23-versus-21 discrepancy unless new source evidence changes either figure.
 ## Resume point
 
-Current resume point: [Stage 240](STAGE-240-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 241](STAGE-241-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

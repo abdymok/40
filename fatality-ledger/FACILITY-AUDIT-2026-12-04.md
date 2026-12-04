@@ -2,7 +2,7 @@
 
 ## Scope and counting rule
 
-This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 63 grouped entries from Nov. 22–30 and 16 grouped entries from Dec. 1–3 brought the working list to 155 through Dec. 3. The Nov. 27 Malyn factory identification adds one grouped site, bringing the current list to 156 through Dec. 4. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
+This audit compares the chronology with the earlier 76-entry working list in `method/index.html`. A further 63 grouped entries from Nov. 22–30 and 16 grouped entries from Dec. 1–3 brought the working list to 155 through Dec. 3. The Nov. 27 Malyn factory and Puri Chveni restaurant-parking site identifications add two grouped sites, bringing the current list to 157 through Dec. 4. The count is of grouped entries, not individual buildings, and is not a comprehensive national inventory.
 
 The chronology records additional named or separately identifiable site groups that were not individually itemized in the earlier list. Some may fall within broader groupings already counted. They are catalogued below for reconciliation, without assuming that every line is a net addition. No replacement aggregate is asserted: entries can group several premises, some attacks involve repeated damage to the same site, and some regional reports do not disclose enough location detail to establish a distinct site. The original source links remain in each entry on the [critical-infrastructure chronology](../articles/critical-infrastructure-damage.html) and the [November archive](../articles/critical-infrastructure-archive-2026-11.html).
 
@@ -230,7 +230,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed. It may be one of the four DTEK Dnipro Grids facilities struck over Nov. 21–22; no asset ID establishes a match or a distinct site. Do not add a separate group.
 - Nov. 22 Odesa-region report of damage to about 20 houses: no settlement-level location.
 - Nov. 17 Obolon warehouse: possible repeat of previously listed Obolon business/industrial premises.
-- Nov. 20 Rivne-region enterprise and Nov. 21 Kryvyi Rih restaurant-parking report: insufficient site identification.
+- The Nov. 20 Rivne-region enterprise remains insufficiently identified. The Kryvyi Rih restaurant-parking site is resolved as Puri Chveni at 17A Myru Avenue, confirmed by the restaurant's own site, TSN and Informator. This is one facility group for the Nov. 20 strike, not a separate Nov. 21 site.
 - Dec. 1 Podil and Pechersk infrastructure grounds: fires and debris impacts are retained within the grouped Dec. 1 Kyiv multi-site entry. Their exact facility identities are not established, so they are not counted as separate groups.
 - Dec. 3 Chabany photograph circulated by a Telegram channel: location and cause could not be independently verified. The image has been removed from the chronology and the claim is not counted.
 - Vehicle-only damage, transport restrictions, air alerts without consequences and reports of possible targets are not separate facility entries.
@@ -247,7 +247,13 @@ The Nov. 3 DTEK statement concerns a facility in southern Odesa region struck sh
 
 The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The Nov. 24 Odesa Regional Military Administration report identifies damage to a DTEK Odesa Grids facility and outages in parts of the Odesa and Bolhrad districts. These district-level descriptions do not establish whether either site is the same as the southern facility or one of the Oct. 20 sites. Sources: [DTEK, Nov. 20](https://t.me/dtek_ua/4867) · [Odesa Regional Military Administration, Nov. 24](https://t.me/odeskaODA/22861).
 
-Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later DTEK Odesa reports have been reviewed but remain unmatched at asset level. They do not change the inventory. The working list stood at 155 grouped entries through Dec. 3 and rises to 156 through Dec. 4 with the Malyn Banknote Paper Factory group. No facility is inferred from outage districts alone.
+Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later DTEK Odesa reports have been reviewed but remain unmatched at asset level. They do not change the inventory. The working list stood at 155 grouped entries through Dec. 3 and rises to 157 through Dec. 4 with the Malyn Banknote Paper Factory and Puri Chveni restaurant-parking groups. No facility is inferred from outage districts alone.
+
+## Nov. 20 Kryvyi Rih restaurant-parking site — resolved
+
+The Nov. 20 ballistic strike hit the parking area of a restaurant in central Kryvyi Rih. A Nov. 21 TSN eyewitness interview names the restaurant as "Поруч Вени". The restaurant's own website identifies the business as Puri Chveni, lists its address as 17A Myru Avenue, Kryvyi Rih, and says it was temporarily closed because of damage from the Russian attack on Nov. 20. Informator independently reported on Nov. 22 that Puri Chveni had been seriously damaged and closed indefinitely. The parking area and restaurant are one grouped facility site. The Nov. 21 coverage is follow-up to the Nov. 20 strike, not a second site. Add one grouped entry, raising the working inventory from 156 to 157.
+
+Sources: [Puri Chveni official website and closure notice](https://kr.purichveni.com.ua/); [TSN, Nov. 21 eyewitness interview](https://tsn.ua/ru/exclusive/lyudi-krichali-deti-byli-v-krovi-ochevidtsy-rasskazali-o-perezhitom-uzhase-vo-vremya-udara-ballistikoy-po-restoranu-v-krivom-roge-3222963.html); [Informator, Nov. 22](https://kr.informator.ua/2026/11/22/zrujnovanyj-vorozhoyu-atakoyu-populyarnyj-kryvorizkyj-restoran-zakryly-na-nevyznachenyj-termin/); [Interfax-Ukraine, Nov. 20, 21:41](https://interfax.com.ua/news/general/1240128.html).
 
 ## Nov. 27 Malyn Banknote Paper Factory — resolved
 
@@ -268,4 +274,4 @@ Decision: add one group for the NBU Banknote Paper Factory in Malyn. The unnamed
 
 ## Close-out position
 
-The earlier 76-entry list is the baseline. Seventy-nine further grouped entries bring the working list to 155 through Dec. 3: 63 through Nov. 30 and 16 for Dec. 1–3. The Nov. 27 Malyn factory identification adds one grouped site, bringing the current working list to 156 through Dec. 4. The 97 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 80 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.
+The earlier 76-entry list is the baseline. Seventy-nine further grouped entries bring the working list to 155 through Dec. 3: 63 through Nov. 30 and 16 for Dec. 1–3. The Nov. 27 Malyn factory and Puri Chveni restaurant-parking site identifications add two grouped sites, bringing the current working list to 157 through Dec. 4. The 98 linked items in the methodology include the original 17 additions to the 59-entry baseline and the 81 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.

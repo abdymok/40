@@ -284,15 +284,15 @@
       },
       {
         "source_id": "DARNYTSKY-07-UKRINFORM-2026-10-07",
-        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko",
+        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration",
         "source_type": "news_report",
-        "published_at": "2026-10-07T18:18:00+03:00",
-        "url": "https://www.ukrinform.net/rubric-ato/4172043-drone-debris-falls-on-residential-building-in-kyivs-solomiansky-district-leaving-two-injured.html",
+        "published_at": "2026-10-07T07:42:00+03:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4171757-missile-attack-on-kyiv-two-people-killed-damage-reported-in-several-districts.html",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports the two deaths in Darnytsky district overnight on Oct. 7."
+        "notes": "Reports two people killed in Darnytsky district in the overnight Oct. 7 attack and records the Kyiv City Military Administration updates."
       }
     ],
     "last_verified_date": "2026-11-26",

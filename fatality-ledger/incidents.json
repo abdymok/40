@@ -12652,6 +12652,98 @@
     ]
   },
   {
+    "incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-STRIKE",
+    "incident_date": "2026-11-25",
+    "location": {
+      "settlement": "Horodnia",
+      "district": null,
+      "region": "Chernihiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of the injured men later died in hospital. Horodnia community head Andrii Bohdan confirmed the death to Suspilne on Nov. 27 and said the man, about 40, was a Horodnia resident. The death is separate from the 61-year-old man killed at a woodworking enterprise in Horodnia on Nov. 24. Available reports do not establish whether the two attacks hit the same premises.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "HORODNIA-SAWMILL-2026-11-25-DSNS-UP",
+        "publisher": "State Emergency Service of Ukraine in Chernihiv region, via Ukrainska Pravda, Nov. 25, 17:50",
+        "source_type": "official_statement",
+        "published_at": "2026-11-25T17:50:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/25/8064646/",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "injured_count",
+          "corroboration"
+        ],
+        "notes": "Reports a Russian attack on a sawmill in Chernihiv district on Nov. 25 and three men injured. The statement is attributed to the regional State Emergency Service."
+      },
+      {
+        "source_id": "HORODNIA-SAWMILL-2026-11-26-NPU",
+        "publisher": "Chernihiv Regional Police, Nov. 26, 09:40",
+        "source_type": "official_statement",
+        "published_at": "2026-11-26T09:40:00+02:00",
+        "url": "https://cn.npu.gov.ua/news/na-chernihivshchyni-vnaslidok-rosiiskykh-atak-poraneno-troie-liudei-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "injured_count",
+          "victim_status"
+        ],
+        "notes": "Identifies the Nov. 25 woodworking-enterprise attack in Horodnia and reports three civilian men injured. Police age figures differ from the initial emergency-service figures; no exact age is used for the man who later died."
+      },
+      {
+        "source_id": "HORODNIA-SAWMILL-2026-11-26-OVA-INTERFAX",
+        "publisher": "Interfax-Ukraine, citing Chernihiv Regional Military Administration head Viacheslav Chaus, Nov. 26, 09:48",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T09:48:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1242620-amp.html",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "injured_count",
+          "corroboration"
+        ],
+        "notes": "Reports three people injured in Horodnia when a Geran drone struck a sawmill. Two men were hospitalized and one treated as an outpatient."
+      },
+      {
+        "source_id": "HORODNIA-SAWMILL-2026-11-27-SUSPILNE",
+        "publisher": "Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan, Nov. 27, 09:41",
+        "source_type": "news_report",
+        "published_at": "2026-11-27T09:41:00+02:00",
+        "url": "https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "Reports that one of the men injured in the Nov. 25 sawmill strike died in hospital. Community head Andrii Bohdan said the man was about 40, lived in Horodnia and had two children."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-STRIKE-REV-001",
+        "recorded_at": "2026-12-04",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Recovered in the Dec. 4 source-to-record audit. Horodnia community head Andrii Bohdan confirmed to Suspilne on Nov. 27 that one of the three men injured in the Nov. 25 sawmill strike had died in hospital. The death was absent from the Nov. 27 public subtotal of 435: the fully itemized 421→435 sequence contains no addition for this case. It was also absent from the incident ledger. Added once to both current totals on Dec. 4; the historical Nov. 27 checkpoint is preserved. The Nov. 24 Horodnia woodworking-enterprise death remains a separate incident, while the relationship between the two physical sites remains unresolved.",
+        "source_ids": [
+          "HORODNIA-SAWMILL-2026-11-25-DSNS-UP",
+          "HORODNIA-SAWMILL-2026-11-26-NPU",
+          "HORODNIA-SAWMILL-2026-11-26-OVA-INTERFAX",
+          "HORODNIA-SAWMILL-2026-11-27-SUSPILNE"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK",
     "incident_date": "2026-11-26",
     "location": {

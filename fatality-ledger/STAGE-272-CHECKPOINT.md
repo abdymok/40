@@ -17,12 +17,13 @@ The public Telegram channel preview independently displays Klitschko's post repo
 - Updated the source note to identify the channel-preview timestamp and its date.
 - Advanced the incident's `last_verified_date` to Dec. 4, 2026.
 - Updated the README, reconciliation, historical-inclusion queue and public change log.
+- Regenerated `incident-ledger.csv` because `last_verified_date` is an exported field.
 
 ## Result
 
 One source publication timestamp is now recorded at minute precision, with the Kyiv UTC+3 offset. The incident remains one death. Its Oct. 21 public-subtotal inclusion date is unchanged.
 
-No incident, source or revision was added or removed. The public minimum remains 500, the incident ledger remains 228 records and 549 deaths, and the 49-death raw arithmetic difference is unchanged. The CSV does not export `published_at`, so its exported fields are unchanged. Daily totals and facility inventory are unchanged.
+No incident, source or revision was added or removed. The public minimum remains 500, the incident ledger remains 228 records and 549 deaths, and the 49-death raw arithmetic difference is unchanged. The CSV does not export `published_at`. It was regenerated because `last_verified_date` is exported; the verification-date column now reflects the Dec. 4 review. Daily totals and facility inventory are unchanged.
 
 A repository-wide inventory found 115 source records with null `published_at` values before this correction. This stage resolves one, leaving 114 for evidence-led review. Null publication metadata is not itself an error: do not invent dates or times, and do not infer them from crawl metadata.
 

@@ -10674,13 +10674,13 @@
         "source_id": "SLOVIANSK-16-CENSOR-2026-11-18",
         "publisher": "Censor.NET",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-18",
         "url": "https://censor.net/ua/n4034334",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports the four deaths across Sloviansk, Yasnohirka and Shabelkivka."
+        "notes": "Censor.NET's English-language edition of the same article ID (4034334) displays publication date and time 18 November 2026, 12:08. The Ukrainian edition is the URL retained in this source record. The ledger records the date only because the Ukrainian page could not be independently opened and the displayed time's timezone is not specified. The report covers four deaths across Sloviansk, Yasnohirka and Shabelkivka; this incident record retains only the two Sloviansk deaths."
       }
     ],
     "last_verified_date": "2026-12-04",

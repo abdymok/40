@@ -12845,16 +12845,16 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KHARKIV-KYIVSKY-TEREKHOV-2026-11-26",
-        "publisher": "Kharkiv Mayor Ihor Terekhov",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/ihor_terekhov/4991",
+        "source_id": "KHARKIV-KYIVSKY-WEUKRAINE-2026-11-26",
+        "publisher": "WeUkraine, citing Kharkiv Mayor Ihor Terekhov and Kharkiv Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T12:54:00+02:00",
+        "url": "https://weukraine.tv/novyny/okupanti-znovu-atakuvali-kharkiv-pid-udar-potrapili-khai-i-enerhoobjekt-je-zahibla/",
         "supports": [
           "incident_date",
           "corroboration"
         ],
-        "notes": "Terekhov's direct post reports the separate university building strike in Kyivskyi district. It is retained to distinguish that event from the private-house fatality recorded here."
+        "notes": "Early report links the fatality to the same-day university strike. The later official OVA clarification locates the 86-year-old woman's death at a private house. Retained to document the initial reporting, not as final location evidence."
       },
       {
         "source_id": "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26",
@@ -12905,7 +12905,7 @@
         "new_value": 1,
         "reason": "Initial reports attributed the one death in Kyivskyi district to the university strike. The later OVA update reported a woman killed in a private-house strike but did not initially establish whether this was the same victim or a separate death. The record retained one confirmed death pending location-level clarification.",
         "source_ids": [
-          "KHARKIV-KYIVSKY-TEREKHOV-2026-11-26",
+          "KHARKIV-KYIVSKY-WEUKRAINE-2026-11-26",
           "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26",
           "KHARKIV-PRIVATE-HOUSE-OVA-2026-11-26"
         ],
@@ -12920,7 +12920,7 @@
         "source_ids": [
           "KHARKIV-PRIVATE-HOUSE-OVA-2026-11-26",
           "KHARKIV-OVA-2026-11-27",
-          "KHARKIV-KYIVSKY-TEREKHOV-2026-11-26",
+          "KHARKIV-KYIVSKY-WEUKRAINE-2026-11-26",
           "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26"
         ],
         "ledger_effective_at": "2026-11-26"

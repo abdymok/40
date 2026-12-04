@@ -32,3 +32,8 @@ Disposition: keep the overlap candidate open. Do not merge the Nov. 17 warehouse
 - The Nov. 24 / Nov. 25 DTEK chronology split from Stage 178 remains in place.
 
 Next, review the remaining held candidates: DTEK's four Dnipropetrovsk-region facilities, the Nov. 25 DTEK thermal plant, the Nov. 22 Naftogaz/Ukrnafta sites, the Nov. 22 Dnipro energy site, and the Nov. 20 Rivne-region enterprise / Nov. 21 Kryvyi Rih restaurant-parking report. Keep unresolved sites pending rather than infer identities from regional descriptions.
+
+
+## Correction added in Stage 183
+
+The Focus roundup cited in the original Obolon note is about the July 2 Kyiv attack, not the Nov. 17 attack. It is excluded from the facility comparison. The current audit relies only on ArmyInform's Nov. 17 report, citing the State Emergency Service, and the Kyiv City Administration's Nov. 17 Telegram post. Neither identifies the business or proves that the fatality building was the warehouse premises.

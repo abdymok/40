@@ -64,9 +64,9 @@ These eight groups were absent from the 17-item additions list and from the site
 
 ## Nov. 22 reports not added
 
-- Dnipro energy infrastructure: the regional report says energy infrastructure was targeted but does not identify a distinct facility or confirm a specific site. Keep pending.
+- Nov. 22 Dnipro transmission-grid attack: DTEK's Nov. 23 release distinguishes the four DTEK distribution facilities from a separate attack on transmission grids that left Dnipro and Samar without power. The regional report likely refers to that event. No specific substation or operator is named, so no additional site group is added.
 - About 20 homes in Odesa region: the report does not give a more precise location. Exclude until a location can be established.
-- Four DTEK energy facilities in Dnipropetrovsk region: DTEK says most had been hit before and does not identify the individual facilities. Do not add duplicates.
+- Four DTEK Dnipro Grids facilities in Dnipropetrovsk region over Nov. 21–22: DTEK says most had been hit before. Its Nov. 9 report had already described about ten Dnipro Grids facilities attacked over three days. No individual site IDs are provided, so possible repeats cannot be matched. Do not add duplicates.
 - The Nov. 22 Dymer apartment building, nearby kindergarten and shop, the Vyshneve NOVUS supermarket and the Zaporizhia enterprise/apartment-building/educational-institution group were already represented in the existing 76-entry list. No duplicate entries are added.
 - The Novoslobidska drone explosion is a fatality incident, not a separately identified damaged facility in the available report.
 

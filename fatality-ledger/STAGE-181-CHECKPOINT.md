@@ -31,3 +31,8 @@ The chronology and fatality-ledger validators both passed after the Puri Chveni 
 ## Resume point
 
 Continue with remaining held facility candidates. Priority unresolved matches remain the DTEK Dnipro four-facility reports, the DTEK thermal-plant reports, the Naftogaz gas-service site, the Bila Tserkva and Obolon warehouses, and the Horodnia woodworking site. Preserve the separate attack records and do not infer site identity from district-level location alone.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 154 figure above.

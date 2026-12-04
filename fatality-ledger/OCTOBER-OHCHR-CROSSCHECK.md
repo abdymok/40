@@ -15,7 +15,7 @@ The OHCHR October report provides a useful independent cross-check of the Octobe
 | Oct. 17 | Kherson airstrikes | Two men killed: a 64-year-old ambulance driver and a 58-year-old resident who died in hospital on Oct. 18 | Two men killed | Local reporting and OHCHR now agree on the final toll of two. |
 | Oct. 19 | Nova Vodolaha central-park drone strike | Six deaths confirmed by regional administration and prosecutor reporting | Six civilians killed, including a one-year-old child and the child's mother, who died later in hospital | Incident record added with 3 → 6 revision history. |
 | Oct. 22 | Lozova central-market strike | Five deaths reported locally by Oct. 25 (three women and two men) | Four civilians killed (two women and two men) | Incident record now preserves 2 → 3 → 4 → 5. Local mayoral, Suspilne and Ukrinform reporting identifies the later two men. OHCHR's four is retained as its independently verified count, not treated as an unidentified extra. The sex breakdown differs. |
-| Oct. 29 | Izium public-health institution strike | Five female employees killed; the project dashboard first displayed four | Five women killed | Incident record preserves 4 → 5. Separately, a 59-year-old woman was killed in another Izium attack on Oct. 29. |
+| Oct. 29 | Izium public-health institution strike | Five female employees killed; the project dashboard first displayed four | Five women killed | Incident record preserves 4 → 5. OHCHR's five-woman verification is now linked directly to the incident, alongside Suspilne's Nov. 6 named-victim report. The separate 59-year-old woman killed in another Izium attack on Oct. 29 remains a distinct incident. |
 
 ## Source
 

@@ -14561,16 +14561,16 @@
         "source_id": "BILA-TSERKVA-CENSOR-2026-11-25",
         "publisher": "Censor.NET",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-25",
         "url": "https://censor.net/ua/news/4035469/rashysty-vdaryly-dronamy-po-kyivshchyni-zahynuv-cholovik-horila-avtostoianka-poshkodzheno-zaklad",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Corroborating report cited by the methodology."
+        "notes": "Censor.NET's original Ukrainian article page is dated 25 November 2026 at 06:45. It reports the fatality in Bila Tserkva district and damage to two trucks and a commercial premises. The displayed time's timezone is not specified, so the ledger records the date only. The incident's one-death toll is unchanged."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT-REV-001",

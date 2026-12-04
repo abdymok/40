@@ -10311,14 +10311,14 @@
         "source_id": "CHERNIHIV-SUSPILNE-2026-11-16",
         "publisher": "Suspilne Chernihiv",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-16T13:04:00+02:00",
         "url": "https://suspilne.media/chernihiv/1453582-poperedno-odna-ludina-postrazdala-rosiani-atakuvali-dva-pidpriemstva-u-cernihovi/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial report on the attack on two businesses; later reporting confirmed two deaths at the scene."
+        "notes": "Suspilne Chernihiv's original article is listed in the publisher's Nov. 16 archive at 13:04 local time. The archive links to this exact article URL. Ukraine was on UTC+2 on Nov. 16, 2026. The article was subsequently updated on Nov. 17; the recorded timestamp is the original Nov. 16 publication time, not the later update."
       },
       {
         "source_id": "CHERNIHIV-CHAUS-2026-11-17",

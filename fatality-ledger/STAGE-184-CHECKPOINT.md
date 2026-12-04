@@ -25,3 +25,8 @@ Sources: [Suspilne Kropyvnytskyi, Nov. 27](https://suspilne.media/kropyvnytskiy/
 ## Resume point
 
 Continue with the remaining unnamed DTEK, Naftogaz/Ukrnafta and high-voltage substation candidates. Keep regional-level reports separate from named sites and do not infer an exact facility from the fact that it supplies railway operations.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 154 figure above.

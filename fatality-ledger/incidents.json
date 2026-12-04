@@ -2188,7 +2188,7 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian FAB-250 airstrikes destroyed two five-storey residential buildings in Sloviansk on Oct. 17. After five days of rescue work, the local city administration confirmed nine deaths and 12 injured. Seven bodies were recovered from the rubble, including a State Emergency Service employee; the local administration's final toll was nine. OHCHR's October report lists 12 civilian deaths in Sloviansk on this date, a three-death discrepancy that remains open.",
+    "incident_description": "Russian FAB-250 airstrikes destroyed two five-storey residential buildings in Sloviansk on Oct. 17. After five days of rescue work, the local city administration confirmed nine deaths and 12 injured. Seven bodies were recovered from the rubble, including a State Emergency Service employee; the local administration's final toll was nine. OHCHR's 12 civilian deaths for Sloviansk on this date are a citywide aggregate reconciled by this nine-death high-rise strike and a separate three-death private-sector strike. The OHCHR report does not attribute all 12 deaths to this single incident.",
     "documented_deaths": 9,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
@@ -2241,9 +2241,21 @@
           "corroboration"
         ],
         "notes": "Reports seven bodies recovered from rubble and the local administration's nine-death final toll."
+      },
+      {
+        "source_id": "SLOVIANSK-17-OHCHR-OCTOBER-2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict — October 2026",
+        "source_type": "international_monitoring_report",
+        "published_at": "2026-11-23",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
+        "supports": [
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "OHCHR's October report lists 12 civilian deaths in Sloviansk on Oct. 17. The local evidence ledger has two distinct attacks that day: nine deaths in the 03:40 high-rise strike and three in the approximately 09:20 private-sector strike. The report does not disaggregate its citywide total; 12 is reconciled as 9+3 and must not be treated as the toll of this single incident."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES-REV-001",
@@ -2272,7 +2284,7 @@
         "recorded_at": "2026-10-21T11:54:00+02:00",
         "old_value": 6,
         "new_value": 9,
-        "reason": "After five days of rescue work, Sloviansk City Military Administration head Vadym Liakh confirmed nine deaths. The Oct. 21 dashboard update 107→116 explicitly added the nine-death Sloviansk toll; the Oct. 22 method snapshot names all nine. First documented inclusion date: 2026-10-21. OHCHR's higher figure of 12 remains a separate unresolved source discrepancy.",
+        "reason": "After five days of rescue work, Sloviansk City Military Administration head Vadym Liakh confirmed nine deaths. The Oct. 21 dashboard update 107→116 explicitly added the nine-death Sloviansk high-rise toll together with two Korotych deaths. The Oct. 22 method snapshot names all nine. First documented inclusion date: 2026-10-21. OHCHR's 12 civilian deaths in Sloviansk on Oct. 17 are reconciled by the combined 9 deaths in this high-rise strike and 3 in a separate private-sector strike at approximately 09:20. The report is a citywide aggregate, not a 12-death toll for this incident. See the paired private-sector incident record.",
         "source_ids": [
           "SLOVIANSK-17-IFAX-2026-10-21",
           "SLOVIANSK-17-UKRINFORM-2026-10-21"

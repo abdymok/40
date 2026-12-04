@@ -19,6 +19,7 @@ Post-Stage-162 consistency pass. This stage reconciles the supporting documentat
 - Corrected `daily-totals.csv`: Dec. 2 now has 11 incident records and 23 deaths. The Dec. 2 Zaporizhia residual was merged into the Dniprovsky residential-building incident in Stage 162. The Markdown daily table was already correct.
 - Synchronized `README.md`, `RECONCILIATION-2026-12-04.md` and `HISTORICAL-INCLUSION-QUEUE.md` with the current 226-record, 580-source inventory and Stage 162 allocation.
 - Restored the user's current `Z` house style in the Method page and SOP. The Nov. 27 full-name rule remains documented in the change history as an interim rule, explicitly superseded on Dec. 4.
+- Aligned the Method page and SOP with the dashboard's exact `Civilian fatalities` label and described the figure as a provisional minimum. No count or scope changed.
 - Updated the change log and preserved Stage 161 and Stage 162 as historical checkpoints.
 
 ## Validation completed after PR #139

@@ -4145,8 +4145,34 @@
     "incident_description": "A Russian jet-powered drone struck a single-storey building in Novobavarsky district late on Oct. 24, killing one person and injuring four.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "KHARKIV-NOVOBAVARSKY-TEREKHOV-2026-10-25-4864",
+        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/ihor_terekhov/4864",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne Kharkiv in its Oct. 25 report. Terekhov reports a fatal jet-powered drone strike in Novobavarsky district and gives the updated casualty toll of one killed and four injured."
+      },
+      {
+        "source_id": "KHARKIV-NOVOBAVARSKY-SYNEHUBOV-2026-10-25-27017",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/synegubov/27017",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne Kharkiv. Syniehubov reports that the strike caused a fire in a single-storey building in Novobavarsky district. Supports the incident location and damage, not the death count."
+      },
       {
         "source_id": "KHARKIV-NOVOBAVARSKY-SUSPILNE-2026-10-24",
         "publisher": "Suspilne Kharkiv, citing Kharkiv Mayor Ihor Terekhov and Kharkiv Regional Military Administration head Oleh Syniehubov",
@@ -4159,6 +4185,20 @@
           "incident_date"
         ],
         "notes": "Reports the late-evening Oct. 24 jet-powered drone strike in Novobavarsky district, with one person killed and four injured. Attributes the casualty update to Mayor Ihor Terekhov and the fire at a single-storey building to OVA head Oleh Syniehubov."
+      },
+      {
+        "source_id": "KHARKIV-NOVOBAVARSKY-UKRINFORM-2026-10-25",
+        "publisher": "Ukrinform, citing Kharkiv Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-10-25T00:01:00+03:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4177887-russian-drone-attack-on-kharkiv-kills-one-person-and-injures-others.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Independent report published at 00:01 on Oct. 25. Confirms one person killed and four injured in the Novobavarsky district jet-powered drone strike, citing Mayor Terekhov."
       }
     ],
     "last_verified_date": "2026-12-04",

@@ -50,7 +50,6 @@ body.infrastructure-page .dashboard-method-note .dashboard-detail-preview{displa
 @media(max-width:600px){
 body.infrastructure-page .dashboard-method-note .dashboard-detail-label{display:none}
 body.infrastructure-page .dashboard-method-note .dashboard-detail-preview{display:inline}
-body.infrastructure-page .dashboard-method-note.dashboard-detail-collapse[open] .dashboard-detail-expanded-description{display:none}
 }
 @media(max-width:600px){body.infrastructure-page .front-matter-item{padding:15px 0 18px}body.infrastructure-page .front-matter-item h2,body.infrastructure-page .fun-fact-summary-title{font-size:22px}body.infrastructure-page .front-matter-item p{font-size:15px}}
 body.infrastructure-page .outage-clock-feature{display:block;width:100%;max-width:560px;margin:24px auto 34px}

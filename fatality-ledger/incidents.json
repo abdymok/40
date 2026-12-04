@@ -6747,7 +6747,7 @@
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports 18 deaths in the Komyshuvakha strike; used for the interim 18-death count."
+        "notes": "Reuters' original Nov. 2 dispatch reported 18 deaths. The article was subsequently updated on Nov. 3 to report a higher toll; the updated text must not be treated as the Nov. 2 count."
       },
       {
         "source_id": "KOMYSH-AP-2026-11-02",
@@ -6759,7 +6759,7 @@
           "death_count",
           "corroboration"
         ],
-        "notes": "Independent report of the 18-death toll on Nov. 2."
+        "notes": "Independent Associated Press dispatch reporting 26 deaths. It corroborates the 24→26 evening update, not the earlier 18-death report."
       },
       {
         "source_id": "KOMYSH-ZOVA-2026-11-03-68783",
@@ -7004,9 +7004,48 @@
           "count_revision"
         ],
         "notes": "Official regional administration update reports 26 people killed in the Komyshuvakha strike, including two State Emergency Service rescuers and four police officers. The Nov. 3 dashboard update replaced the prior 18-death subtotal with 26."
+      },
+      {
+        "source_id": "KOMYSH-PRESIDENT-2026-11-02-18",
+        "publisher": "President Volodymyr Zelenskyy",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-02T19:03:00+02:00",
+        "url": "https://t.me/V_Zelenskiy_official/21601",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "The President's official Telegram post, published at 17:03 GMT (19:03 Kyiv), reported 18 deaths and five injured. The post and timestamp are identified in the ISS Global source register and chronology."
+      },
+      {
+        "source_id": "KOMYSH-DSNS-2026-11-02-24",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-02T19:52:00+02:00",
+        "url": "https://t.me/dsns_telegram/79441",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "DSNS's 17:52 GMT (19:52 Kyiv) update raised the reported toll to 24, including two rescuers and four police officers. Five people were reported injured."
+      },
+      {
+        "source_id": "KOMYSH-PRESIDENT-2026-11-02-26",
+        "publisher": "Office of the President of Ukraine",
+        "source_type": "official_statement",
+        "published_at": "2026-11-02T21:23:00+02:00",
+        "url": "https://www.president.gov.ua/news/znayemo-vid-rozvidki-sho-rosiya-gotuye-novij-masovanij-udar-107113",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity"
+        ],
+        "notes": "The official presidential address, published at 21:23 Kyiv time, reported 26 deaths and five people in hospital."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "KOMYSH-REV-001",
@@ -7021,35 +7060,38 @@
       },
       {
         "revision_id": "KOMYSH-REV-002",
-        "recorded_at": "2026-11-02T19:55:00+02:00",
+        "recorded_at": "2026-11-02T19:03:00+02:00",
         "old_value": 1,
         "new_value": 18,
-        "reason": "The Nov. 2 dashboard update raised the incident's preliminary toll to 18 and the nationwide minimum from approximately 174 to 192. The 18 are counted once, not as 1 + 18.",
+        "reason": "The President's official 19:03 Kyiv post reported 18 deaths. Reuters' original Nov. 2 dispatch independently reported the same interim toll. The later Associated Press dispatch reports 26 and belongs with the 24→26 update, not this revision.",
         "source_ids": [
           "KOMYSH-REUTERS-2026-11-02",
-          "KOMYSH-AP-2026-11-02"
+          "KOMYSH-PRESIDENT-2026-11-02-18"
         ],
         "ledger_effective_at": "2026-11-02"
       },
       {
         "revision_id": "KOMYSH-REV-003",
-        "recorded_at": "2026-11-02T22:54:00+02:00",
+        "recorded_at": "2026-11-02T19:52:00+02:00",
         "old_value": 18,
         "new_value": 24,
-        "reason": "The 24-death DSNS update was part of the source sequence reviewed on Nov. 3. The dashboard's next published revision replaced the 18-death subtotal with 26, rather than separately publishing 24.",
+        "reason": "DSNS reported 24 deaths at 19:52 Kyiv time, including two rescuers and four police officers. This was an interim count before the President's 21:23 update to 26. The Nov. 3 dashboard update replaced the 18-death subtotal with 26 rather than separately publishing 24.",
         "source_ids": [
-          "KOMYSH-UKRINFORM-2026-11-02-24"
+          "KOMYSH-UKRINFORM-2026-11-02-24",
+          "KOMYSH-DSNS-2026-11-02-24"
         ],
         "ledger_effective_at": "2026-11-03"
       },
       {
         "revision_id": "KOMYSH-REV-004",
-        "recorded_at": "2026-11-03",
+        "recorded_at": "2026-11-02T21:23:00+02:00",
         "old_value": 24,
         "new_value": 26,
-        "reason": "The regional administration reported 26 deaths. The Nov. 3 dashboard raised the national minimum from 192 to 200, replacing the 18-death baseline with the final 26-death update.",
+        "reason": "The President's official address at 21:23 Kyiv time reported 26 deaths, following DSNS's 19:52 update to 24. The Nov. 3 dashboard update raised the national minimum from 192 to 200, replacing the earlier 18-death subtotal with the final 26-death update.",
         "source_ids": [
-          "KOMYSH-ZOVA-2026-11-03-68774"
+          "KOMYSH-ZOVA-2026-11-03-68774",
+          "KOMYSH-AP-2026-11-02",
+          "KOMYSH-PRESIDENT-2026-11-02-26"
         ],
         "ledger_effective_at": "2026-11-03"
       },

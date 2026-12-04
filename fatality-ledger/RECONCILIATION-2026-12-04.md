@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 703 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 705 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -352,9 +352,30 @@ Inventory after Stage 245:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Kremenchuk 2→3 timing unless new contradictory evidence appears.
+## Stage 246 — recover original Chaus post for third Chernihiv death
+
+The Nov. 16 Chernihiv enterprise-strike record contained a City Council article relaying Viacheslav Chaus's Nov. 17 update that a third man had died in hospital. The original Chaus Telegram post URL had not been recovered.
+
+Ukrainska Pravda's Nov. 17, 09:40 report links directly to Chaus's [09:11 Telegram post, message 32786](https://t.me/chernigivskaODA/32786). The original post confirms that a third man injured in the Nov. 16 attack died in hospital. Two men had died at the scene; two people remained injured. Ukrainska Pravda independently reports the same three-death toll.
+
+Added both the original official post and the UP report to the incident's source list and linked them to the 2→3 revision. Updated the Oct. 17 source note and the November chronology to link the original post directly. Advanced `last_verified_date` to Dec. 4 and regenerated the CSV.
+
+The final toll remains three. The first two deaths remain included on Nov. 16 and the delayed third death remains included on Nov. 17. No public-minimum or daily-total change.
+
+Inventory after Stage 246:
+- 228 incident records.
+- 705 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Chernihiv third-death source unless new contradictory evidence appears.
 ## Resume point
 
-Current resume point: [Stage 245](STAGE-245-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 246](STAGE-246-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

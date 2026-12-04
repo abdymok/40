@@ -14994,6 +14994,20 @@
           "corroboration"
         ],
         "notes": "Independent report confirms one man killed in Novooleksandrivka."
+      },
+      {
+        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T00:03:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69567",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct regional-administration post recovered for the one death in Novooleksandrivka."
       }
     ],
     "last_verified_date": "2026-12-03",

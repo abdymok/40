@@ -1615,7 +1615,7 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Updated report says two people killed and 21 injured when a nine-storey apartment building was hit."
+        "notes": "Reuters' live report initially carried the one-death update; its current updated text reports two people killed and 21 injured. Its original publication timestamp precedes the second-body discovery and must not be treated as the time of the 1→2 revision. Klitschko's direct 22:30 Telegram update records discovery of the second body."
       },
       {
         "source_id": "KYIV-13-IFAX-2026-10-13",
@@ -1666,13 +1666,26 @@
           "corroboration"
         ],
         "notes": "Police confirms three women aged 35, 58 and 84 killed in the Desniansky residential building. The same citywide update separately reports two deaths in Holosiivsky district."
+      },
+      {
+        "source_id": "KYIV-13-KLYCHKO-SECOND-BODY-2026-10-13",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-13T22:30:00+03:00",
+        "url": "https://t.me/vitaliy_klitschko/7871",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "Direct mayoral post at 22:30 says a second body was found in the damaged Desniansky district residential building, raising the incident toll from one to two."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC-REV-001",
-        "recorded_at": "2026-10-13",
+        "recorded_at": "2026-10-13T20:56:00+03:00",
         "old_value": null,
         "new_value": 1,
         "reason": "The initial mayoral update reported one person killed in the Oct. 13 residential-building strike. The Oct. 14 dashboard update raised the selected subtotal 80→81 for this death. GitHub commit b630f05 was 23:03 UTC Oct. 13, or 02:03 Kyiv time Oct. 14. First documented inclusion date: 2026-10-14.",
@@ -1683,13 +1696,14 @@
       },
       {
         "revision_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC-REV-002",
-        "recorded_at": "2026-10-13T20:00:00+03:00",
+        "recorded_at": "2026-10-13T22:30:00+03:00",
         "old_value": 1,
         "new_value": 2,
-        "reason": "A second body was recovered from the same residential-building strike. The Oct. 14 dashboard update raised the selected subtotal 81→82 for this additional death. GitHub commit e394809 was 23:04 UTC Oct. 13, or 02:04 Kyiv time Oct. 14. First documented inclusion date: 2026-10-14.",
+        "reason": "At 22:30, Mayor Vitali Klitschko reported that a second body had been found in the same nine-storey Desniansky district building, raising the incident toll from one to two. Reuters' live report was first published earlier with the one-death update and later amended to report two; its original publication time is not the time of this revision. The direct mayoral post establishes the 22:30 update. The Oct. 14 selected-subtotal bridge records this second death in the 81→82 increment.",
         "source_ids": [
           "KYIV-13-REUTERS-2026-10-13",
-          "KYIV-13-IFAX-2026-10-13"
+          "KYIV-13-IFAX-2026-10-13",
+          "KYIV-13-KLYCHKO-SECOND-BODY-2026-10-13"
         ],
         "ledger_effective_at": "2026-10-14"
       },

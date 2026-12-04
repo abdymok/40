@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 712 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 713 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -450,9 +450,28 @@ Inventory after Stage 249:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Nov. 20 Kyiv casualty sequence unless new contradictory evidence appears.
+## Stage 250 — reconcile Sloviansk OHCHR citywide total with two incident records
+
+The Oct. 17 Sloviansk high-rise record still described OHCHR's 12 civilian deaths as an unresolved three-death discrepancy. The paired private-sector record already documented a separate three-death strike at approximately 09:20, several hours after the 03:40 high-rise attack. The two incident records therefore sum to 12, exactly matching OHCHR's citywide figure.
+
+Added the OHCHR October 2026 report as a source on the high-rise record, with an explicit note that its 12 is a citywide aggregate and is not the toll of the high-rise incident alone. Updated the incident description and final revision rationale to explain the 9+3 reconciliation. Updated the OHCHR cross-check to clarify that the source is linked to the high-rise record as a combined-city figure. The separate private-sector incident remains three deaths.
+
+No incident toll, revision value, historical inclusion date, public minimum or daily total changed. The two incident records remain separate and are not merged.
+
+Inventory after Stage 250:
+- 228 incident records.
+- 713 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Sloviansk 9+3 reconciliation unless new evidence changes either incident.
 ## Resume point
 
-Current resume point: [Stage 249](STAGE-249-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 250](STAGE-250-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

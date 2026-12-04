@@ -2,6 +2,8 @@
 
 Date: Dec. 3, 2026
 
+This is a historical Dec. 3 snapshot. The Dec. 4 update adds four deaths to both the public minimum and incident ledger, leaving the 47-death net difference unchanged. See [Stage 160](STAGE-160-HANDOVER.md) and [the Dec. 4 reconciliation](RECONCILIATION-2026-12-04.md) for current figures.
+
 ## Current comparison
 
 - Public civilian-fatality minimum: **495**.

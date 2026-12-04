@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 661 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 664 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 

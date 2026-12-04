@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
-**Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 579 source records, 547 final documented deaths.  
+**Public method-page minimum:** 501 through Dec. 4, 2026.  
+**Incident ledger:** 228 records, 583 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 47.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
@@ -15,6 +15,20 @@ Sources:
 - [Zhytomyr Regional Police, Nov. 27, 17:17](https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf)
 - [Malyn Media, citing Malyn City Council, Nov. 27](https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym/)
 
+## Previously omitted Nov. 25 Horodnia sawmill fatality recovered Dec. 4
+
+A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of them later died in hospital. Horodnia community head Andrii Bohdan confirmed the death to Suspilne on Nov. 27 and said the man was about 40 and lived in Horodnia. Chernihiv Regional Police and the regional administration independently confirm the sawmill strike in Horodnia and the three injured men.
+
+The death was absent from the Nov. 27 public subtotal of 435 and from the incident ledger. Stage 133 maps the full 421→435 public sequence and contains no addition for this fatality. It is added once to both current totals on Dec. 4. The public carry-forward after the Malyn correction rises from 496 to 497, and the ledger from 543 to 544, before the four Dec. 4 Kyiv deaths. The current totals are therefore 501 public fatalities and 548 ledger deaths. The Nov. 27 historical checkpoint remains 435 public / 473 ledger. The new incident date is Nov. 25 and its ledger effective date is Dec. 4.
+
+The Nov. 24 Horodnia woodworking-enterprise death remains a separate incident. The two attacks may have hit the same physical premises, but available sources do not establish whether they did. The facility inventory is not increased for a second site.
+
+Sources:
+- [State Emergency Service of Ukraine in Chernihiv region, via Ukrainska Pravda, Nov. 25, 17:50](https://www.pravda.com.ua/eng/news/2026/11/25/8064646/)
+- [Chernihiv Regional Police, Nov. 26, 09:40](https://cn.npu.gov.ua/news/na-chernihivshchyni-vnaslidok-rosiiskykh-atak-poraneno-troie-liudei-politsiia-dokumentuie-naslidky-voiennykh-zlochyniv)
+- [Interfax-Ukraine, citing Viacheslav Chaus, Nov. 26, 09:48](https://en.interfax.com.ua/news/general/1242620-amp.html)
+- [Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan, Nov. 27, 09:41](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/)
+
 ## Nov. 25 Malyn parking-area fatality — additional corroboration
 
 The existing incident record `UA-ZHY-MALYN-2026-11-25-PARKING-AREA` already records one man killed in a strike on a vehicle parking area. LB.ua's Nov. 25 report confirms that the fatality occurred at the parking area, while a separate strike on a civilian enterprise injured one person. This corroborates the existing distinction and does not add a death or change the public minimum or ledger total. LB.ua has been added as a fourth source to the existing record, and its `last_verified_date` is now Dec. 4. The parking area's exact site remains unidentified, so no facility group is added.
@@ -27,7 +41,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the public carry-forward through Dec. 3 is 496 and the ledger contains 226 records and 543 deaths. The four Dec. 4 deaths raise the public minimum to 500 and the ledger to 227 records and 547 deaths. The source count rises from 574 to 578. The net difference remains 47. No balancing adjustment is made.
+After the Malyn correction, the public carry-forward through Dec. 3 is 496 and the ledger contains 226 records and 543 deaths. The recovered Horodnia sawmill death raises those figures to 497 and 544. The four Dec. 4 Kyiv deaths then raise the current public minimum to 501 and the ledger to 548. The source count rises from 579 to 583. The net difference remains 47. No balancing adjustment is made.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)

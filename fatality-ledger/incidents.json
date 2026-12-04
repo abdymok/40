@@ -8341,14 +8341,14 @@
         "source_id": "LYPOVA-SUSPILNE-2026-11-07",
         "publisher": "Suspilne Sumy",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-07",
         "url": "https://suspilne.media/amp/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the 52-year-old man's death in the Lypova Dolyna community during the Nov. 6–7 reporting period."
+        "notes": "Suspilne Sumy's original article appears in the publisher's Nov. 7, 2026 archive at 08:54. The article page and archive do not establish a UTC offset, so the ledger records publication date only."
       },
       {
         "source_id": "LYPOVA-INTERFAX-2026-11-07",
@@ -8363,7 +8363,7 @@
         "notes": "Police report confirms one death in Lypova Dolyna and excludes injuries."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-SUM-LYPOVA-DOLYNA-2026-11-07-DRONE-REV-001",

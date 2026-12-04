@@ -1795,14 +1795,14 @@
         "source_id": "KYIV-14-UP-2026-10-14",
         "publisher": "Ukrainska Pravda, citing the State Emergency Service",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-14T07:31:00+03:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/14/8057896/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update reported three killed in the overnight attack."
+        "notes": "Ukrainska Pravda's 07:31 report, citing the State Emergency Service, specifies two bodies found in the Desniansky residential building and one person killed at a non-residential building in Holosiivsky district. The later 11:50 police update raises the Holosiivsky toll to two."
       },
       {
         "source_id": "KYIV-14-RED-CROSS-2026-10-14",
@@ -1826,7 +1826,7 @@
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports three killed in the overnight Oct. 13–14 attack."
+        "notes": "Meduza's 06:57 report, citing the State Emergency Service, specifies two deaths in the Desniansky residential building and one person killed in a separate non-residential building in Holosiivsky district."
       },
       {
         "source_id": "KYIV-14-PROSECUTOR-UP-2026-10-14",
@@ -1894,7 +1894,7 @@
         "notes": "At 06:46, the mayor reported one person killed in Holosiivsky district during the ongoing ballistic attack. This is separate from the two initial deaths and later third death in the Desniansky residential building."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-10-14-OVERNIGHT-STRIKES-REV-001",

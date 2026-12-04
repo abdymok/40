@@ -85,6 +85,30 @@ The death is therefore an established exclusion from the 435 historical baseline
 
 Sources: [Suspilne Chernihiv, Nov. 26 archive](https://suspilne.media/chernihiv/archive/2026/11/26/); [Suspilne, Nov. 26 death report](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/); [Stage 227 checkpoint](STAGE-227-CHECKPOINT.md).
 
+## Stage 228 — Sloviansk taxi-driver candidate narrowed to Nov. 25
+
+The Nov. 26 Donetsk regional police report confirms that three UAVs struck a taxi in Sloviansk and killed the driver. It does not state the attack date. A new cross-check against the Nov. 25 daily casualty summaries narrows the likely date but does not yet establish the taxi death's identity within the aggregate.
+
+On Nov. 26, Donetsk regional administration head Vadym Filashkin reported that three civilians were killed in the region on Nov. 25: two in Sloviansk and one in Bylbasivka. The National Police's Nov. 26, 10:30 report likewise records two killed and 12 injured in Sloviansk. The separately documented 77-year-old man killed in the 10:05 Nov. 25 FAB-500 strike accounts for one of the two Sloviansk deaths. The taxi driver may be the second, but neither aggregate report names the taxi driver or explicitly links the fatality to the taxi incident.
+
+The public-minimum chronology is relevant. The 418 minimum was committed at 09:15 Kyiv time on Nov. 26, before the 10:30 police daily report. The next update, committed at 12:06 Kyiv time, raised 418 to 421 and itemized one Nov. 25 Sloviansk death, the 77-year-old FAB-500 victim, plus two deaths on a road near Dovzhyk. It did not add a second Sloviansk death. The 426 update at 14:46 Kyiv time preceded the police taxi report at 15:50 and added five other deaths. The 427 update at 18:05 Kyiv time added a separate Zaporizhia death. The subsequent itemized updates to 435 do not name a taxi-driver fatality.
+
+If the taxi driver is the second person in the Nov. 25 Sloviansk aggregate, the death was absent from the 421 baseline and the 435 carry-forward. If the taxi incident occurred on another date or is a different fatality from the second aggregate death, its date and public-minimum membership remain unresolved. The Dec. 1 RFE/RL report describes a civilian car and a driver killed by an FPV drone at a scene photographed in Sloviansk on Nov. 26. It may be the same event, but it does not identify the vehicle as a taxi or give the attack date.
+
+Decision: keep the candidate uncounted. Do not create a ledger incident or increase the public minimum until a primary source links the taxi driver to the Nov. 25 aggregate or provides a date-specific account. The candidate remains separate from the already recorded Nov. 25 FAB-500 death and the Nov. 26 FAB-250 death.
+
+Sources:
+- [Donetsk Regional Police, Nov. 26, 15:50](https://npu.gov.ua/news/dytyna-sama-poprosyla-pro-poriatunok-bili-ianholy-evakuiuvaly-zi-slovianska-divchynu-ta-malomobilnykh-liudei)
+- [Donetsk Regional Police daily report, Nov. 26, 10:30](https://npu.gov.ua/news/troie-zahyblykh-i-18-poranenykh-voroh-vbyvaie-tsyvilnykh-na-donechchyni)
+- [Vadym Filashkin, Nov. 25 casualty tally, posted Nov. 26](https://t.me/VadymFilashkin/19616)
+- [Suspilne, Nov. 25 FAB-500 fatality](https://suspilne.media/donbas/1457406-rosijskij-aviaudar-po-slovansku-zabrav-zitta-miscevogo-zitela/)
+- [RFE/RL, Dec. 1 report with a Nov. 26 scene photograph](https://www.radiosvoboda.org/a/slovyansk-zhyttya-u-misti-obstrily/33909379.html)
+- [Stage 201 prior source triangulation](STAGE-201-CHECKPOINT.md)
+- [Commit setting the 418 minimum](https://github.com/abdymok/40/commit/7420dfa0b713e4f79f07477b6581413b371aa242)
+- [Commit raising 418 to 421 with one Nov. 25 Sloviansk death](https://github.com/abdymok/40/commit/7382c56239e3fd257a5c201f0c8d3c259f09231a)
+
+No incident record, source count, death total, public minimum, daily total or facility group changes in this checkpoint.
+
 ## Kyiv — four deaths in the Dec. 4 attack
 
 The compiler was woken by air-raid sirens and gunfire during the overnight attack. This is recorded as a firsthand observation, separate from the official incident reporting.

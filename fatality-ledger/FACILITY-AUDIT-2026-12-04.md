@@ -13,16 +13,16 @@ The chronology records additional named or separately identifiable site groups t
 | Oct. 11 | Sloviansk residential buildings and commercial premises |
 | Oct. 12 | Darnytsky district high-rise; ROSHEN production complex |
 | Oct. 17 | Two apartment buildings in Sloviansk |
-| Oct. 19 | BaDM pharmaceutical warehouse; Khmelnytsky enterprise and residential building; Kyiv medical centre and adjacent non-residential building |
+| Oct. 19 | BaDM pharmaceutical warehouse; Khmelnytsky enterprise and residential building; Kyiv medical center and adjacent non-residential building |
 | Oct. 21 | Dniprovsky district auto-service premises, houses and filling station |
 | Oct. 22 | Pechersk Lavra / Sviato-Vvedensky Monastery area |
 | Oct. 23 | Sumy Pedagogical University; Pavlohrad administrative building and private house |
 | Oct. 24 | Synelnykove apartment building and shop |
-| Oct. 25 | Epicentr shopping centre in Poltava |
-| Oct. 26 | Epicentr shopping centre in Kharkiv |
+| Oct. 25 | Epicentr shopping center in Poltava |
+| Oct. 26 | Epicentr shopping center in Kharkiv |
 | Oct. 31 | Shostka combined heat and power plant |
 | Nov. 2 | School in Komyshuvakha |
-| Nov. 8 | Kolibri children's rehabilitation centre in Kremenchuk; non-residential premises in Odesa |
+| Nov. 8 | Kolibri children's rehabilitation center in Kremenchuk; non-residential premises in Odesa |
 | Nov. 9 | Food warehouse in Odesa |
 | Nov. 11 | Market in Chornomorsk |
 | Nov. 12 | Naftogaz facility in Chernihiv region; high-rise residential building in Solomiansky district, Kyiv |
@@ -43,7 +43,7 @@ The chronology records additional named or separately identifiable site groups t
 | Nov. 30 | Enterprise in Chuhuiv; two heat-supply facilities in Hlukhiv |
 | Dec. 1 | Kyiv multi-site attack; Zaporizhia residential building; Kherson residential building; Cherkasy dam crossing (tracked separately) |
 | Dec. 2 | Dnipro office building and Nikopol apartment building; Kharkiv bus station; Zaporizhia Dniprovsky building and Oleksandrivsky private housing; Kyiv multi-site damage and National Opera/German Embassy |
-| Dec. 3 | Unidentified energy-infrastructure facility in Shevchenkivsky district; Oasis shopping centre; unfinished 25-storey residential building; Fastiv, Vyshhorod and Brovary sites |
+| Dec. 3 | Unidentified energy-infrastructure facility in Shevchenkivsky district; Oasis shopping center; unfinished 25-storey residential building; Fastiv, Vyshhorod and Brovary sites |
 
 These are grouped site descriptions, not a physical-building count. For example, the Nov. 30 Hlukhiv entry represents two heat-supply facilities, while the Dec. 2 Opera/Embassy entry represents two distinct institutions.
 
@@ -110,9 +110,9 @@ The Nov. 24 Kyiv high-rise and Holosiivsky warehouse are separate sites and have
 | Nov. 25 | Central Sloviansk residential area damaged in two FAB-500 strikes | [Suspilne Donbas, Nov. 25](https://suspilne.media/donbas/1457173-rosiani-vdarili-fab-500-po-centru-slovanska-poranene-podruzhzhya/), [National Police, Nov. 25](https://dn.npu.gov.ua/news/aviaudar-po-sloviansku-shchonaimenshe-odna-liudyna-zahynula-shche-10-poraneni), [Interfax-Ukraine, Nov. 25](https://en.interfax.com.ua/news/general/1242414-amp.html) |
 | Nov. 26 | Kharkiv Aviation Institute, a private house and Lokomotiv sports complex | [Kharkiv Regional Administration](https://kharkivoda.gov.ua/news/138099), [regional update](https://kharkivoda.gov.ua/news/138112) |
 | Nov. 26 | Multi-storey residential building in Kharkiv Novobavarsky district | [Kharkiv mayor Ihor Terekhov](https://t.me/ihor_terekhov/5061) |
-| Nov. 25–26 | Dnipropetrovsk overnight attacks across four districts, damaging a petrol station, shopping centre, warehouse, shop, infrastructure and agricultural enterprise | [Hanzha, official Telegram, Nov. 26, 07:30](https://t.me/dnipropetrovskaODA/33611), [Ukrainska Pravda, Nov. 26, 07:46](https://www.pravda.com.ua/eng/news/2026/11/26/8064722/) |
+| Nov. 25–26 | Dnipropetrovsk overnight attacks across four districts, damaging a petrol station, shopping center, warehouse, shop, infrastructure and agricultural enterprise | [Hanzha, official Telegram, Nov. 26, 07:30](https://t.me/dnipropetrovskaODA/33611), [Ukrainska Pravda, Nov. 26, 07:46](https://www.pravda.com.ua/eng/news/2026/11/26/8064722/) |
 | Nov. 26 | Dnipropetrovsk daytime attacks in Kryvyi Rih and Nikopol districts, damaging businesses, warehouses, infrastructure, machinery, outbuilding, kindergarten and house | [Hanzha, official Telegram, Nov. 26, 18:30](https://t.me/dnipropetrovskaODA/33625), [Ukrainska Pravda, Nov. 26, 19:06](https://www.pravda.com.ua/eng/news/2026/11/26/8064855/) |
-| Nov. 25–26 | Industrial site, non-residential building and shopping centre in Kyiv Desniansky district | [Klitschko, Nov. 25, 22:48–23:22](https://t.me/vitaliy_klitschko/8236) |
+| Nov. 25–26 | Industrial site, non-residential building and shopping center in Kyiv Desniansky district | [Klitschko, Nov. 25, 22:48–23:22](https://t.me/vitaliy_klitschko/8236) |
 | Nov. 26 | Multi-site damage across Chernihiv region | [Interfax-Ukraine, citing the regional administration](https://en.interfax.com.ua/news/general/1242620-amp.html) |
 
 The two Dnipropetrovsk groups are separate reporting windows: an overnight attack from the evening of Nov. 25 and a later daytime wave on Nov. 26. Each is counted once as a regional group, not by the number of damaged structures. The Nov. 26 Chernihiv-region roundup reports that three people were injured when a Geran drone struck a sawmill in Horodnia. Suspilne dates the attack to Nov. 25. On Nov. 27, Suspilne reported that one of the injured men died in hospital, citing Horodnia community head Andrii Bohdan. The death is recorded separately in the fatality ledger. The city and facility descriptions overlap with the Nov. 24 woodworking-enterprise strike that killed a 61-year-old man, but no exact site identifier establishes whether this was a repeat attack on the same premises or a second facility. The sawmill is therefore not counted as a second physical facility. The later fatality update and its unresolved public-subtotal membership are documented in [Stage 165](STAGE-165-CHECKPOINT.md). The regional group also covers damage in Olyshivka, Semenivka, Koriukivka and Novhorod-Siversky. Sources: [Interfax-Ukraine, Nov. 26, 09:48, citing Chaus](https://en.interfax.com.ua/news/general/1242620.html); [Suspilne Chernihiv, Nov. 25](https://suspilne.media/chernihiv/1457145-u-gorodni-na-cernigivsini-zaginuv-colovik-vnaslidok-ataki-bpla/).
@@ -167,7 +167,7 @@ The Vinnytsia, Zhytomyr/Korosten, Kramatorsk, Kherson and Zaporizhia entries eac
 | Dec. 2 | Multi-site damage in Kyiv Sviatoshynsky, Dniprovsky, Solomiansky, Obolon, Shevchenkivsky and Holosiivsky districts, including children's medical facility window damage | [Klitschko, official channel, Dec. 2, 13:49–18:39](https://t.me/vitaliy_klitschko), [Kyiv City State Administration, 15:14](https://t.me/KyivCityOfficial/23202), [Ukrinform, Dec. 2, 18:39](https://www.ukrinform.ua/rubric-regions/4191023-u-centri-kieva-cerez-padinna-ulamkiv-poskodzeni-vikna-ditacogo-medzakladu.html) |
 | Dec. 2 | National Opera and German Embassy in Kyiv | [Ministry of Culture](https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/), [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1246208.html), [Reuters](https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02/) |
 | Dec. 3 | Unidentified energy-infrastructure facility in Kyiv Shevchenkivsky district | [Klitschko, reported by Ukrinform, 09:43](https://www.ukrinform.ua/rubric-regions/4191184-u-sevcenkivskomu-rajoni-kieva-e-vlucanna-v-obekt-infrastrukturi.html), [DTEK, official Telegram, post 4923](https://t.me/dtek_ua/4923). DTEK said the strike left more than 15,000 households without power in part of the district and that equipment repairs would begin when security allowed. The facility itself was not identified. This is separate from the later impact on the unoccupied 25-storey residential building. |
-| Dec. 3 | Oasis shopping centre in Kyiv Obolon district | [Kyiv City Military Administration](https://t.me/VA_Kyiv/23162), [Klitschko, 08:56, three found](https://t.me/vitaliy_klitschko/8324), [Klitschko, 09:14, toll revised to four](https://t.me/vitaliy_klitschko/8325) |
+| Dec. 3 | Oasis shopping center in Kyiv Obolon district | [Kyiv City Military Administration](https://t.me/VA_Kyiv/23162), [Klitschko, 08:56, three found](https://t.me/vitaliy_klitschko/8324), [Klitschko, 09:14, toll revised to four](https://t.me/vitaliy_klitschko/8325) |
 | Dec. 3 | Unfinished 25-storey residential building in Kyiv Shevchenkivsky district | [Kyiv City Military Administration, 12:29](https://t.me/VA_Kyiv/23181), [Klitschko, 12:23](https://t.me/vitaliy_klitschko/8333) |
 | Dec. 3 | Apartment building in Fastiv district, production and warehouse premises in Vyshhorod district and private residence in Brovary district | [Kyiv Regional Military Administration](https://t.me/kyivoda), Dec. 3, 13:12 |
 
@@ -235,9 +235,9 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Dec. 3 Chabany photograph circulated by a Telegram channel: location and cause could not be independently verified. The image has been removed from the chronology and the claim is not counted.
 - Vehicle-only damage, transport restrictions, air alerts without consequences and reports of possible targets are not separate facility entries.
 
-## Dec. 3 second Obolon shopping-centre site — resolved
+## Dec. 3 second Obolon shopping-center site — resolved
 
-Klitschko's 08:55 Kyiv-time report described an impact behind another shopping centre in Obolon, distinct from the earlier Oasis shopping-centre strike. His later 13:23 and 13:42 updates described damage to a shopping-centre car park, cars, a fence and a loading ramp. Informator identified the second site as the Epicentr at Pochaina. The name is retained as a media-attributed identification, not an official naming by the mayor or KMVA. This is one distinct grouped site, separate from Oasis, and is added to the working inventory. The Dec. 3 total therefore rises from 152 to 153 grouped entries. Sources: [Klitschko, Dec. 3, 08:55](https://t.me/vitaliy_klitschko/8330); [Klitschko, Dec. 3, 13:23](https://t.me/vitaliy_klitschko/8343); [Klitschko, Dec. 3, 13:42](https://t.me/vitaliy_klitschko/8344); [Informator, Dec. 3](https://kiev.informator.ua/uk/rosiyskiy-dron-vluchiv-u-epicentr-na-pochayniy-viruye-pozhezha-v-nebo-zdiynyavsya-dimu).
+Klitschko's 08:55 Kyiv-time report described an impact behind another shopping center in Obolon, distinct from the earlier Oasis shopping-center strike. His later 13:23 and 13:42 updates described damage to a shopping-center car park, cars, a fence and a loading ramp. Informator identified the second site as the Epicentr at Pochaina. The name is retained as a media-attributed identification, not an official naming by the mayor or KMVA. This is one distinct grouped site, separate from Oasis, and is added to the working inventory. The Dec. 3 total therefore rises from 152 to 153 grouped entries. Sources: [Klitschko, Dec. 3, 08:55](https://t.me/vitaliy_klitschko/8330); [Klitschko, Dec. 3, 13:23](https://t.me/vitaliy_klitschko/8343); [Klitschko, Dec. 3, 13:42](https://t.me/vitaliy_klitschko/8344); [Informator, Dec. 3](https://kiev.informator.ua/uk/rosiyskiy-dron-vluchiv-u-epicentr-na-pochayniy-viruye-pozhezha-v-nebo-zdiynyavsya-dimu).
 
 ## Nov. 20 Kryvyi Rih Puri Chveni restaurant — resolved
 

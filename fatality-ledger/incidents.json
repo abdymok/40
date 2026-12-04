@@ -9096,17 +9096,17 @@
     "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "DNIPRO-16-HANZHA-0819",
-        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_id": "DNIPRO-16-PROSECUTOR-2026-11-16",
+        "publisher": "Dnipropetrovsk Regional Prosecutor's Office",
         "source_type": "official_social_post",
-        "published_at": "2026-11-16T05:51:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/33375",
+        "published_at": "2026-11-16T08:14:00+02:00",
+        "url": "https://t.me/dnipr_gp_gov_ua/10487",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Hanzha post at 05:51 on Nov. 16, reporting one person killed and three injured in the Dnipro attack."
+        "notes": "Direct prosecutor's post reports one person killed in the morning Nov. 16 strike on Dnipro and 12 injured. It distinguishes the fatality in Dnipro from separate attacks elsewhere in the region."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -9118,7 +9118,7 @@
         "new_value": 1,
         "reason": "Initial incident record created from the cited official report and corroborating coverage. Historical running subtotal includes this death on 2026-11-16.",
         "source_ids": [
-          "DNIPRO-16-HANZHA-0819"
+          "DNIPRO-16-PROSECUTOR-2026-11-16"
         ],
         "ledger_effective_at": "2026-11-16"
       }
@@ -10995,16 +10995,18 @@
         "notes": "Reports one man killed in the Nov. 22 attack and distinguishes the separate Nov. 25 fatality."
       },
       {
-        "source_id": "BILA-22-TKACHENKO-2026-11-22",
-        "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
-        "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/tkachenkotymur/3130",
+        "source_id": "BILA-22-RFERL-2026-11-22",
+        "publisher": "Radio Free Europe/Radio Liberty, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-11-22T20:40:00+02:00",
+        "url": "https://www.radiosvoboda.org/a/33903588.html",
         "supports": [
           "death_count",
+          "incident_identity",
+          "incident_date",
           "corroboration"
         ],
-        "notes": "Direct Tkachenko post at 16:42 on Nov. 22, reporting one death in Bila Tserkva district."
+        "notes": "Reports one man killed in the Nov. 22 attack in Bila Tserkva district and four injured. Distinguishes the Nov. 22 district fatality from the separate Nov. 25 attack in Bila Tserkva."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -11017,7 +11019,7 @@
         "reason": "Initial incident record created from the cited official report and corroborating coverage. Historical running subtotal includes this death on 2026-11-22.",
         "source_ids": [
           "BILA-22-UKRINFORM-2026-11-22",
-          "BILA-22-TKACHENKO-2026-11-22"
+          "BILA-22-RFERL-2026-11-22"
         ],
         "ledger_effective_at": "2026-11-22"
       }
@@ -12573,7 +12575,7 @@
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Tkachenko post at 06:29 on Nov. 25, reporting two deaths in Bila Tserkva."
+        "notes": "Direct Tkachenko post at 06:29 on Nov. 25, reporting one death in Bila Tserkva. The city council and news reports corroborate the single fatality."
       },
       {
         "source_id": "BILA-TSERKVA-UP-2026-11-25",

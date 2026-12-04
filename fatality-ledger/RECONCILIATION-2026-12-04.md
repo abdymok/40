@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 578 source records, 547 final documented deaths.  
+**Incident ledger:** 227 records, 579 source records, 547 final documented deaths.  
 **Net arithmetic difference:** 47.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
@@ -14,6 +14,12 @@ Sources:
 - [Zhytomyr Regional Military Administration, Nov. 27, 14:31](https://oda.zht.gov.ua/news/vorog-ne-prypynyaye-atakuvaty-zhytomyrshhynu-sogodni-pid-udarom-znovu-opynylasya-malynska-gromada-vitalij-bunechko/)
 - [Zhytomyr Regional Police, Nov. 27, 17:17](https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf)
 - [Malyn Media, citing Malyn City Council, Nov. 27](https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym/)
+
+## Nov. 25 Malyn parking-area fatality — additional corroboration
+
+The existing incident record `UA-ZHY-MALYN-2026-11-25-PARKING-AREA` already records one man killed in a strike on a vehicle parking area. LB.ua's Nov. 25 report confirms that the fatality occurred at the parking area, while a separate strike on a civilian enterprise injured one person. This corroborates the existing distinction and does not add a death or change the public minimum or ledger total. LB.ua has been added as a fourth source to the existing record, and its `last_verified_date` is now Dec. 4. The parking area's exact site remains unidentified, so no facility group is added.
+
+Source: [LB.ua, Nov. 25, 11:09](https://lb.ua/society/2026/11/25/783614_rosiya_atakuvala_energoobiekt.html).
 
 ## Kyiv — four deaths in the Dec. 4 attack
 

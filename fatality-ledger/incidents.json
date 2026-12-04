@@ -14971,19 +14971,6 @@
         "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001",
         "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
         "source_type": "official_social_post",
-        "published_at": "2026-12-03T00:19:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/69567",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Direct Semikin post at 00:03 on Dec. 3, reporting the death in Novooleksandrivka."
-      },
-      {
-        "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
         "published_at": "2026-12-03T00:03:00+02:00",
         "url": "https://t.me/zoda_gov_ua/69567",
         "supports": [
@@ -14992,7 +14979,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct regional-administration post recovered for the one death in Novooleksandrivka."
+        "notes": "Direct Semikin post at 00:03 on Dec. 3, reporting one man killed in Novooleksandrivka. The source is retained under the identifier cited by the revision-history entry."
       },
       {
         "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-MEZHA",

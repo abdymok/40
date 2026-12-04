@@ -23,12 +23,12 @@ The Kyiv City Military Administration direct post opened successfully. Search in
 
 ## Effect on the ledger
 
-- Source records: 580 before and after.
-- Unique source IDs: 580.
+- Source records: 580 after URL normalization, then 578 after two redundant records were removed.
+- Unique source IDs: 578 after deduplication.
 - Incident records: 227.
 - Documented incident deaths: 548.
 - Public provisional minimum: 500.
-- No incident toll, inclusion date, or reconciliation decision changed.
+- Two duplicate source records were removed after checking revision references: `SLOVIANSK-UKRINFORM-2026-11-26` duplicated the same Ukrinform report already retained as `SLOVIANSK-LIAKH-2026-11-26`; `ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567` duplicated the same Semikin post already retained as `ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-001`. The redundant Sloviansk ID was removed from its revision's source list. The other duplicate ID had no revision references. The derived CSV was regenerated. No incident toll, inclusion date, or reconciliation decision changed.
 - The 48 null revision dates comprise 33 established historical exclusions, 13 interim, superseded or corrective revisions, and the two open historical-inclusion questions: the Oct. 8 Kyiv death and Nov. 25 Horodnia sawmill death. The null-date count is not a count of unresolved cases.
 
 ## Next work

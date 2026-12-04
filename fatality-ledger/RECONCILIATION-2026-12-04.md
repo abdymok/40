@@ -281,9 +281,28 @@ Inventory after Stage 242:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Oct. 13 second-death timing unless new contradictory evidence appears.
+## Stage 243 — Oct. 14 Kyiv district-level casualty reconciliation
+
+Reviewed the Oct. 14 Kyiv overnight-attack sources for the separate Holosiivsky fatality record. The 07:31 Ukrainska Pravda report and 06:57 Meduza report, both citing the State Emergency Service, distinguish two deaths in the Desniansky residential building from one person killed at a separate non-residential building in Holosiivsky district. The 08:50 prosecutor update then reported four deaths citywide: three in Desniansky and one in Holosiivsky. At 11:50, Kyiv Police raised the citywide toll to five, specifying three women in Desniansky and two people in Holosiivsky.
+
+The incident ledger already preserved the correct Holosiivsky sequence of 1→2 and the two source records for the later police update. This stage corrected the missing 07:31 publication time on the Ukrainska Pravda source, clarified the UP and Meduza notes to record the district-level split, and advanced the incident's verification date. The chronology now states the 08:50 one-death Holosiivsky figure and the 11:50 second-death update, and links the police, Interfax and Ukrinform confirmations directly.
+
+No source or revision record was added. No incident toll, public minimum, daily total or facility count changed.
+
+Inventory after Stage 243:
+- 228 incident records.
+- 698 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Oct. 14 district split unless new contradictory evidence appears.
 ## Resume point
 
-Current resume point: [Stage 242](STAGE-242-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 243](STAGE-243-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

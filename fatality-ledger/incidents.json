@@ -86,7 +86,7 @@
         "source_id": "KHERSON-ZIMIN-SUSPILNE-2026-11-17",
         "publisher": "Suspilne Kherson",
         "source_type": "news_report",
-        "published_at": "2026-11-17T00:00:00+02:00",
+        "published_at": "2026-11-17",
         "url": "https://suspilne.media/kherson/1453910-buv-ludinou-z-velikim-sercem-vnaslidok-ataki-rosijskogo-drona-u-hersoni-zaginuv-likar-urij-zimin/",
         "supports": [
           "incident_identity",
@@ -94,14 +94,44 @@
           "incident_date",
           "count_revision"
         ],
-        "notes": "Reports the doctor's death in hospital on Nov. 16 from injuries sustained in the Oct. 6 drone attack."
+        "notes": "Suspilne reports the doctor's death in hospital on Nov. 16 from injuries sustained in the Oct. 6 drone attack. The page identifies the publication date as Nov. 17 but does not expose a precise publication time."
+      },
+      {
+        "source_id": "ZIMIN-MOST-2026-11-17-1006",
+        "publisher": "Most, citing Kherson Regional Health Department",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T10:06:00+02:00",
+        "url": "https://most.ks.ua/news/url/pomer-hersonskij-likar-jurij-zimin-jakogo-poraniv-rosijskij-dron/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports that 64-year-old doctor Yuriy Zimin died on Nov. 16 from injuries sustained in a drone attack on a car in Kherson on Oct. 6. Attributes the information to the Kherson Regional Health Department."
+      },
+      {
+        "source_id": "ZIMIN-INTENT-2026-11-17-1051",
+        "publisher": "Intent, citing Kherson Regional Health Department",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T10:51:00+02:00",
+        "url": "https://intent.press/news/war/2026/likar-z-khersona-potrapiv-pid-udar-rf-ta-pomer-vid-tiazhkikh-travm/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports that doctor Yuriy Zimin died on Nov. 16 from injuries sustained in the Oct. 6 drone attack on a car in Kherson. Attributes the information to the Kherson Regional Health Department."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001",
-        "recorded_at": "2026-11-17T00:00:00+02:00",
+        "recorded_at": "2026-11-17",
         "old_value": null,
         "new_value": 1,
         "reason": "The doctor died in hospital on Nov. 16 from injuries sustained in the Oct. 6 drone attack. The death was identified and entered in the running minimum on Nov. 18; it was not part of the Oct. 28 historical subtotal.",
@@ -5695,7 +5725,7 @@
     "incident_description": "Russian overnight drone attacks on Dnipro district communities on Oct. 31 killed one person. The regional administration reported strikes on Slobozhanske, Petrykivka and Tsarychanka communities; the victim's exact settlement was not identified.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DNIPRO-DISTRICT-UKRINFORM-2026-10-31",
@@ -5709,9 +5739,50 @@
           "incident_date"
         ],
         "notes": "Reports one person killed in Dnipro district in the overnight Oct. 31 attacks."
+      },
+      {
+        "source_id": "DNIPRO-DISTRICT-OVA-TELEGRAM-2026-10-31-0730",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-31",
+        "url": "https://t.me/dnipropetrovskaODA/32971",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post dated Oct. 31, with a 07:30 regional situation update. It reports one person killed in the Dnipro district after attacks on Slobozhanske, Petrykivka and Tsarychanka communities."
+      },
+      {
+        "source_id": "DNIPRO-DISTRICT-NPU-2026-10-31-1226",
+        "publisher": "National Police of Ukraine, Dnipropetrovsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-31T12:26:00+03:00",
+        "url": "https://dp.npu.gov.ua/news/politsiia-dnipropetrovshchyny-dokumentuie-naslidky-vorozhykh-atak-zahynuly-dvi-liudyny-ie-poraneni",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Official regional police report published Oct. 31 at 12:26 confirms one death in the Dnipro district while describing attacks on Slobozhanske, Petrykivka and Tsarychanka communities. It also covers attacks on Dnipro on Oct. 29–30, so it does not independently establish the precise event time; the incident date remains Oct. 31 on the basis of the contemporaneous regional update."
+      },
+      {
+        "source_id": "DNIPRO-DISTRICT-SUSPILNE-2026-10-31",
+        "publisher": "Suspilne Dnipro, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-10-31",
+        "url": "https://suspilne.media/amp/dnipro/1441465-rosijski-vijska-atakuvali-pat-rajoniv-dnipropetrovsini-zaginula-ludina-dvoe-poraneni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that overnight attacks on Oct. 31 killed one person in the Dnipro district after strikes on Slobozhanske, Petrykivka and Tsarychanka communities."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK-REV-001",

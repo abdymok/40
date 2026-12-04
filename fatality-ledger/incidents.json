@@ -12617,9 +12617,23 @@
           "corroboration"
         ],
         "notes": "Reports one death and separates the injured person at the enterprise."
+      },
+      {
+        "source_id": "MALYN-2026-11-25-LB",
+        "publisher": "LB.ua, Nov. 25, 11:09",
+        "source_type": "news_report",
+        "published_at": "2026-11-25T11:09:00+02:00",
+        "url": "https://lb.ua/society/2026/11/25/783614_rosiya_atakuvala_energoobiekt.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that one person was killed in the vehicle parking-area strike, while a separate strike on a civilian enterprise injured one person."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZHY-MALYN-2026-11-25-PARKING-AREA-REV-001",
@@ -12630,7 +12644,8 @@
         "source_ids": [
           "MALYN-ODA-2026-11-25",
           "MALYN-ODA-WEB-2026-11-25",
-          "MALYN-UKRINFORM-2026-11-25"
+          "MALYN-UKRINFORM-2026-11-25",
+          "MALYN-2026-11-25-LB"
         ],
         "ledger_effective_at": "2026-11-25"
       }

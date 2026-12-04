@@ -13667,8 +13667,23 @@
     "incident_description": "A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of the injured men, a local resident aged about 40, later died in hospital, Horodnia community head Andrii Bohdan told Suspilne Chernihiv.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "HORODNIA-SAWMILL-SUSPILNE-INITIAL-2026-11-25",
+        "publisher": "Suspilne Chernihiv, citing Chernihiv regional DSNS spokesperson Nina Lutsenko",
+        "source_type": "news_report",
+        "published_at": "2026-11-25",
+        "url": "https://suspilne.media/chernihiv/1457420-na-cernigivsini-vnaslidok-ataki-rf-zagorilasa-pilorama-travm-zaznali-troe-colovikiv/",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Initial report of the Nov. 25 drone strike on the sawmill, the fire and three injured men aged 42, 47 and 68. It quotes the regional DSNS spokesperson. The later Suspilne report cites the community head confirming that one of these injured men died in hospital."
+      },
       {
         "source_id": "HORODNIA-SAWMILL-SUSPILNE-2026-11-27",
         "publisher": "Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan",

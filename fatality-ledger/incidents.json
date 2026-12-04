@@ -13198,7 +13198,7 @@
     "incident_description": "A 37-year-old off-duty rescuer was killed in a Russian attack in Kramatorsk on Nov. 24, according to Kramatorsk City Council.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KRAMATORSK-2026-11-24-COUNCIL",
@@ -13212,9 +13212,54 @@
           "incident_date"
         ],
         "notes": "Reports the death of a 37-year-old off-duty rescuer in Kramatorsk."
+      },
+      {
+        "source_id": "KRAMATORSK-RESCUER-FILASHKIN-TELEGRAM-2026-11-24",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-24",
+        "url": "https://t.me/VadymFilashkin/19568",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct regional administration post already cited in the chronology archive. It corroborates the Nov. 24 Kramatorsk fatality."
+      },
+      {
+        "source_id": "KRAMATORSK-RESCUER-DSNS-DONETSK-FACEBOOK-2026-11-24",
+        "publisher": "State Emergency Service of Ukraine, Donetsk region",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-24T18:30:00+02:00",
+        "url": "https://www.facebook.com/photo/?fbid=1599433412225391&set=a.468306002004810",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Direct Facebook post linked by Suspilne. DSNS identifies its colleague, driver of the 31st State Fire and Rescue Unit, as Ruslan Pryhodskyi and confirms he died from injuries sustained in the Russian attack in Kramatorsk on Nov. 24."
+      },
+      {
+        "source_id": "KRAMATORSK-RESCUER-SUSPILNE-2026-11-24",
+        "publisher": "Suspilne Donbas, citing Donetsk regional DSNS",
+        "source_type": "news_report",
+        "published_at": "2026-11-24T18:45:00+02:00",
+        "url": "https://suspilne.media/donbas/1457046-vnaslidok-obstrilu-kramatorska-24-listopada-zaginuv-ratuvalnik-pid-cas-ataki-vin-buv-poza-sluzbou/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that 37-year-old rescuer Ruslan Pryhodskyi was killed in Kramatorsk on Nov. 24 while off duty. It links directly to the Donetsk regional DSNS Facebook announcement."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER-REV-001",

@@ -5858,16 +5858,16 @@
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
         "published_at": "2026-11-03T10:28:00+02:00",
-        "url": "https://npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "url": "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report says FPV drones struck near a DTEK vehicle and killed one person in Bilenke on Nov. 2."
+        "notes": "Official report says FPV drones struck near a DTEK vehicle and killed one person in Bilenke on Nov. 2. Canonical regional police URL verified Dec. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-BILENKE-2026-11-02-FPV-REV-001",
@@ -5901,16 +5901,16 @@
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
         "published_at": "2026-11-03T10:28:00+02:00",
-        "url": "https://npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "url": "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report says a drone killed a civilian in Druzhkivka on Nov. 2."
+        "notes": "Official report says a drone killed a civilian in Druzhkivka on Nov. 2. Canonical regional police URL verified Dec. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE-REV-001",
@@ -5944,16 +5944,16 @@
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
         "published_at": "2026-11-03T10:28:00+02:00",
-        "url": "https://npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "url": "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report records one death from FPV-drone attacks in Kramatorsk on Nov. 2."
+        "notes": "Official report records one death from FPV-drone attacks in Kramatorsk on Nov. 2. Canonical regional police URL verified Dec. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-02-FPV-REV-001",
@@ -5987,16 +5987,16 @@
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",
         "published_at": "2026-11-03T10:28:00+02:00",
-        "url": "https://npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "url": "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report says two FAB-250 bombs killed a woman in Sloviansk on Nov. 2."
+        "notes": "Official report says two FAB-250 bombs killed a woman in Sloviansk on Nov. 2. Canonical regional police URL verified Dec. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS-REV-001",
@@ -7141,9 +7141,24 @@
           "incident_date"
         ],
         "notes": "Reports one man killed in the Nov. 5 FPV attack on a civilian car."
+      },
+      {
+        "source_id": "KRAMATORSK-05-FREERADIO-2026-11-05-1902",
+        "publisher": "Free Radio, citing Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-11-05T19:02:00+02:00",
+        "url": "https://freeradio.com.ua/rosiiany-atakuvaly-tsyvilnu-avtivku-v-kramatorsku-5-lystopada-ie-zahyblyi/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independent report confirms an FPV drone struck a civilian car in Kramatorsk at 11:45 on Nov. 5, killing a man and damaging the car and an apartment building. It cites the regional prosecutor's spokeswoman."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-05-FPV-CIVILIAN-CAR-REV-001",
@@ -8742,9 +8757,23 @@
           "incident_date"
         ],
         "notes": "Official regional casualty update reports one person killed in Yasna Polyana on Nov. 13."
+      },
+      {
+        "source_id": "YASNA-POLYANA-NPU-2026-11-14-0943",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-11-14T09:43:00+02:00",
+        "url": "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official Donetsk regional police report published Nov. 14 at 09:43 says an FPV drone attack killed one person in Yasna Polyana during the previous day, Nov. 13."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK-REV-001",
@@ -9450,9 +9479,24 @@
           "incident_date"
         ],
         "notes": "Direct prosecutor's post reports one person killed in the morning Nov. 16 strike on Dnipro and 12 injured. It distinguishes the fatality in Dnipro from separate attacks elsewhere in the region."
+      },
+      {
+        "source_id": "DNIPRO-ROAD-NPU-2026-11-16-1112",
+        "publisher": "National Police of Ukraine, Dnipropetrovsk region",
+        "source_type": "official_statement",
+        "published_at": "2026-11-16T11:12:00+02:00",
+        "url": "https://dp.npu.gov.ua/news/vnaslidok-vluchannia-udarnoho-bezpilotnyka-po-avtodorozi-u-dnipri-zahynula-zhinka-ie-postrazhdali-politsiia-dokumentuie-naslidky-vorozhoi-ataky",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Official police report published Nov. 16 at 11:12 confirms a 32-year-old woman was killed when a drone struck a road in Dnipro that morning, setting cars on fire."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE-REV-001",

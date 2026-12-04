@@ -41,7 +41,7 @@ The two deaths move between incident dates only. The ledger total remains 548. T
 - 227 incident records.
 - 582 source records.
 - 548 final documented deaths.
-- 296 revision entries: 248 dated and 48 null.
+- 296 revision entries: 246 dated and 50 null. The two new null effective dates are date corrections, not new uncounted fatalities.
 - Public provisional minimum: 500 through Dec. 4.
 - Raw arithmetic difference: 48.
 - Facility inventory: 157 grouped entries.

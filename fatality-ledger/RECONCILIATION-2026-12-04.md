@@ -1,10 +1,21 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 626 source records, 549 final documented deaths.  
+**Incident ledger:** 228 records, 630 source records, 549 final documented deaths.  
 **Net arithmetic difference:** 49.
 
 
+
+## Stage 204 — Nov. 17 Donetsk event-date correction
+
+Two records previously dated Nov. 16 are corrected to Nov. 17:
+
+- `UA-DON-SHABELKIVKA-2026-11-16-ATTACK`: a Russian FPV drone killed a man on the doorstep of a private house in Shabelkivka.
+- `UA-DON-YASNOHIRKA-2026-11-16-ATTACK`: two FAB-250 bombs struck Yasnohirka, killing one person.
+
+The canonical Donetsk regional police report was published Nov. 18 at 09:32 and says the events occurred over the previous day. Ukrinform's Nov. 18 report at 08:20 is explicit: both Kramatorsk community deaths occurred on Nov. 17, one in Shabelkivka and one in Yasnohirka. Ukrinform links directly to Donetsk Regional Military Administration head Vadym Filashkin's Facebook post. The police source URL in both ledger records has been replaced with the canonical regional police page. Ukrinform and Filashkin's direct post were added as corroboration.
+
+Each incident receives a date-correction revision. The public-minimum effective date remains Nov. 18 for both deaths, because that is when the four-death daily toll entered the running minimum. The correction moves two incident records and two deaths from Nov. 16 to Nov. 17 in the daily incident-ledger table; the total remains 549. Revision history now contains 303 entries, 246 with dated effective dates and 57 null. The two new null entries are event-date corrections, not unresolved public-minimum cases.
 
 ## Dec. 1 event-date correction for the Dec. 2 Dnipropetrovsk report
 

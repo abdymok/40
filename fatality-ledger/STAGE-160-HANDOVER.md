@@ -19,6 +19,7 @@ This is the current resume point. It supersedes the Dec. 3 handover in [Stage 15
 ### Facility register and bridges
 - **155 grouped facility entries** through Dec. 3.
 - Kyiv bridge audit remains closed at **at least 12 confirmed direct impacts**: nine on the Southern Bridge and three on the Northern Bridge.
+- Dec. 2 debris reported on the roadway near the North Bridge is not evidence of a direct bridge impact and does not change the count. The Dec. 1 all-bridge closure was an air-alert safety measure, not confirmed damage. Metro service restrictions on Dec. 2–3 were operational changes, not new bridge strikes.
 - Do not reopen completed facility or bridge reviews without new evidence.
 
 ## Dec. 4 chronology update

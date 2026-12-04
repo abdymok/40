@@ -3529,13 +3529,13 @@
         "source_id": "LOZOVA-UP-2026-10-22",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-22",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/22/8059213/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports two women killed at the scene and later updates the injury toll."
+        "notes": "Ukrainska Pravda's original English and Ukrainian article pages are dated 22 October 2026 and display 16:07. The page does not state a timezone, so the ledger records publication date only and does not infer an offset."
       },
       {
         "source_id": "LOZOVA-EVIDENCEHUB-2026-10-22",

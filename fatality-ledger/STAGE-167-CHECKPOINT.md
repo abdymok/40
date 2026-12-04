@@ -19,7 +19,7 @@ Six source records across five distinct Telegram post URLs used preview paths. T
 | KYIV-BALLISTIC-KMVA-2026-10-29 | Kyiv, Oct. 29 | https://t.me/VA_Kyiv/20353 |
 | DYMER-TKACHENKO-2026-11-22-3129 | Dymer, Nov. 22 | https://t.me/tkachenkotymur/3129 |
 
-The Kyiv City Military Administration direct post opened successfully. Search indexing independently surfaced the Kyiv post and the Dymer post with matching source content. Telegram restricted or blocked direct retrieval of the Zaporizhia police and Suspilne posts in the web reader, so those channel families remain mechanically normalized but not independently browser-verified in this pass. The source IDs, publishers, incident assignments and source descriptions were not changed.
+The Kyiv City Military Administration direct post opened successfully. Search indexing independently surfaced the Kyiv post and the Dymer post with matching source content. Telegram restricted or blocked direct retrieval of the Zaporizhia police and Suspilne posts in the web reader, so those channel families remain mechanically normalized but not independently browser-verified in this pass. The source IDs, publishers, incident assignments and source descriptions were not changed. The derived `incident-ledger.csv` was regenerated from the JSON master because it carries the source URLs; five CSV rows changed only in their URL fields.
 
 ## Effect on the ledger
 

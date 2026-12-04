@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 305 — Volyn OVA Lutsk initial Telegram post
+
+Set `published_at: 2026-10-14` for `LUTSK-OVA-11356`. Ukrainska Pravda's Oct. 14 report, published at 14:06, directly links to the official Volyn OVA Telegram post and quotes its three-death update from Volyn OVA head Roman Romaniuk. The Telegram embed confirms the exact post ID but does not expose the post's publication date or time in the accessible page. The same-day report anchors the post to Oct. 14; the article's 14:06 timestamp is not transferred to the Telegram post. Date-only precision is retained.
+
+The Lutsk incident remains at six documented deaths. No incident, source or revision was added or removed. The incident verification date was already Dec. 4, so no CSV field changed. The source-date audit had 74 null `published_at` values after Stage 304 and now has 73.
+
 ## Stage 304 — Ukrinform Ladyzhyn overnight-attack report
 
 Set `published_at: 2026-11-10T10:22:00+02:00` for `LADYZHYN-ZABOLOTNA-2026-11-10`. Ukrinform's article page explicitly displays Nov. 10, 2026 at 10:22. The report cites Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets and describes the two deaths in the overnight Nov. 9–10 attack. The original ODA Telegram post URL was not recovered. The timestamp therefore applies only to the Ukrinform article, not to the underlying social-media statements. The incident verification date was already Dec. 4, so no CSV field changed.

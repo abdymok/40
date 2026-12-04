@@ -379,6 +379,26 @@ Decision: add one group for the NBU Banknote Paper Factory in Malyn. The unnamed
 - The Dec. 1 damage to the Cherkasy dam crossing is a separate crossing outside Kyiv and does not change the Kyiv bridge tally.
 - Temporary bridge closures during air alerts and debris on a roadway near the North Bridge are not evidence of new bridge impacts.
 
+## Dec. 4 held-candidate disposition — consolidated
+
+The source reviews in Stages 230–235 have now been consolidated. The following are the current dispositions of the main unresolved overlap clusters. These are evidence limits, not invitations to create speculative site groups.
+
+| Candidate | Current disposition | What would resolve it |
+|---|---|---|
+| DTEK Odesa southern facilities | Nov. 3/17 may overlap with the Oct. 20 group, but no common asset ID. Nov. 16/24 production-site reports are a likely repeat-site pair, not proven. The Nov. 20 Reuters/Chumka lead remains unconfirmed. | DTEK asset name, address, substation identifier or direct operator confirmation |
+| DTEK Odesa distribution reports | Nov. 20 and Nov. 24–25 reports identify outage areas, not individual facilities. | Named substation or operator asset ID |
+| DTEK Dnipro Grids | Nov. 6, 9, 11, 16 and 21–22 reports describe repeat attacks across the same network, but no individual site recurrence can be mapped. Nov. 22 transmission damage remains separate from the four distribution facilities. | Site-specific DTEK list or address |
+| DTEK thermal generation | Three episodes: Nov. 3 (three plants), Nov. 20 (one unnamed plant) and Nov. 25 (one unnamed plant). At least five plant-hit instances are reported, not five proven distinct plants. | Plant names or operator confirmation of repeat identity |
+| Naftogaz/Gazmerezh | Nov. 18/22 is a strong same-site candidate. Nov. 11 remains a separate, unlocated Naftogaz facility candidate. No town or address. Two Nov. 22 Ukrnafta stations are also unnamed. | Site town, address, business name or asset identifier |
+| Horodnia enterprises | Five town-level attack reports across Nov. 20–25, plus a Nov. 8 community-level report. The reports do not establish one site or five sites. | Business name, street, address or site-level police/owner confirmation |
+| Sarny enterprises | Nov. 20 and Nov. 24 attacks may be repeat strikes in Sarny community, but neither report names the enterprise or address. | Company identity or address |
+| Bila Tserkva warehouse | Nov. 26 district warehouse fire may or may not overlap with the Nov. 25 Epicentr/Nova Poshta damage. No settlement or operator is identified. | Warehouse operator, settlement or address |
+| Brovary district properties | Nov. 23 and Nov. 26 reports both describe damaged homes in the district. Nov. 26 damage spans two unnamed settlements. No property-level match is possible. | Settlement and street-level location |
+| Kirovohrad/Vinnytsia substations | Nov. 27 and Nov. 30 reports remain regional and unnamed. Do not infer individual sites or add six facilities from the six-region report. | Substation names or grid-operator asset IDs |
+| Other district-level or aggregate reports | Broad Dnipropetrovsk businesses, Odesa-region homes, Obolon warehouse/non-residential damage and the Dec. 1–2 Kyiv infrastructure reports remain insufficiently identified for new groups. | Named property, settlement, operator or address |
+
+**Close-out decision:** no further physical-site identity or proven duplicate match was established in this pass. Keep the current working inventory at 157 grouped entries. Preserve the incident reports and casualty records separately. Reopen an individual candidate only when a new source supplies a site identifier or a direct cross-reference.
+
 ## Close-out position
 
 The earlier 76-entry list is the baseline. Eighty further grouped entries brought the working list to 156 through Dec. 4: 63 through Nov. 30, 16 for Dec. 1–3 and one for the Nov. 27 Malyn Banknote Paper Factory. One previously unlisted Nov. 20 Puri Chveni restaurant site was identified and added on Dec. 4, bringing the current working list to 157. The 98 linked items in the methodology include the original 17 additions to the 59-entry baseline and 81 subsequent groups. The additional site descriptions above are preserved as audit findings, while held cases remain explicit. No comprehensive national facility total is claimed. The Kyiv bridge tally is kept separate from general bridge-damage reports and from the Cherkasy crossing.

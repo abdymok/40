@@ -43,6 +43,7 @@ The Nov. 25 daily ledger total is now eight incident records and nine deaths. Th
 
 - The Nov. 27 Malyn death and the Nov. 25 LB.ua corroboration remain as merged in PR #136. Do not repeat that work.
 - The Oct. 8 Kyiv historical-inclusion question remains the sole open queue item (+1); this pass does not resolve it.
+- The DTEK Dnipro Grids four-facility review (Nov. 21–22, reported Nov. 23) is complete but cannot identify which sites repeat the Nov. 9 and Nov. 16 facilities. The separate Nov. 23 repair-crew vehicle strike is not one of the four. Do not add groups without asset IDs.
 - The DTEK Odesa overlap review remains complete but unresolved for lack of asset identifiers. Do not repeat it.
 - The Nov. 25 DTEK thermal-plant location remains withheld by DTEK and unidentified in Ukrainian media. Do not infer a site.
 - The Horodnia physical-site relationship remains unresolved. Do not add a second facility group.

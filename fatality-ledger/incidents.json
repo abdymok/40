@@ -6089,8 +6089,22 @@
     "incident_description": "Russian FPV drones struck near a DTEK vehicle in Bilenke, killing one person.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DON-BILENKE-FILASHKIN-2026-11-02",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/19038",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Bilenke among four deaths across Donetsk region on Nov. 2."
+      },
       {
         "source_id": "DON-BILENKE-NPU-2026-11-03",
         "publisher": "National Police of Ukraine, Donetsk region",
@@ -6103,6 +6117,20 @@
           "incident_date"
         ],
         "notes": "Official report says FPV drones struck near a DTEK vehicle and killed one person in Bilenke on Nov. 2. Canonical regional police URL verified Dec. 4."
+      },
+      {
+        "source_id": "DON-BILENKE-INTERFAX-2026-11-03",
+        "publisher": "Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-03T11:03:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1230312-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Bilenke and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -6132,8 +6160,22 @@
     "incident_description": "A Russian drone killed one civilian in Druzhkivka.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DON-DRUZHKIVKA-FILASHKIN-2026-11-02",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/19038",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Druzhkivka among four deaths across Donetsk region on Nov. 2."
+      },
       {
         "source_id": "DON-DRUZHKIVKA-NPU-2026-11-03",
         "publisher": "National Police of Ukraine, Donetsk region",
@@ -6146,6 +6188,20 @@
           "incident_date"
         ],
         "notes": "Official report says a drone killed a civilian in Druzhkivka on Nov. 2. Canonical regional police URL verified Dec. 4."
+      },
+      {
+        "source_id": "DON-DRUZHKIVKA-INTERFAX-2026-11-03",
+        "publisher": "Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-03T11:03:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1230312-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Druzhkivka and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -6175,8 +6231,22 @@
     "incident_description": "Russian FPV drone attacks in Kramatorsk killed one civilian and damaged four civilian vehicles.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DON-KRAMATORSK-FILASHKIN-2026-11-02",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/19038",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Kramatorsk among four deaths across Donetsk region on Nov. 2."
+      },
       {
         "source_id": "DON-KRAMATORSK-NPU-2026-11-03",
         "publisher": "National Police of Ukraine, Donetsk region",
@@ -6189,6 +6259,20 @@
           "incident_date"
         ],
         "notes": "Official report records one death from FPV-drone attacks in Kramatorsk on Nov. 2. Canonical regional police URL verified Dec. 4."
+      },
+      {
+        "source_id": "DON-KRAMATORSK-INTERFAX-2026-11-03",
+        "publisher": "Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-03T11:03:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1230312-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Kramatorsk and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -6218,8 +6302,22 @@
     "incident_description": "Russian guided aerial bombs struck residential areas in Sloviansk, killing one woman and injuring six people.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-FILASHKIN-2026-11-02",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/VadymFilashkin/19038",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Sloviansk among four deaths across Donetsk region on Nov. 2."
+      },
       {
         "source_id": "DON-SLOVIANSK-NPU-2026-11-03",
         "publisher": "National Police of Ukraine, Donetsk region",
@@ -6232,6 +6330,20 @@
           "incident_date"
         ],
         "notes": "Official report says two FAB-250 bombs killed a woman in Sloviansk on Nov. 2. Canonical regional police URL verified Dec. 4."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-INTERFAX-2026-11-03",
+        "publisher": "Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-11-03T11:03:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1230312-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Sloviansk and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
     "last_verified_date": "2026-12-04",

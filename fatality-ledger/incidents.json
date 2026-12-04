@@ -12122,6 +12122,20 @@
     "evidence_classification": "official_only",
     "sources": [
       {
+        "source_id": "STEPANIIVKA-NPU-TELEGRAM-2026-11-23",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-23T07:54:00+02:00",
+        "url": "https://t.me/don_gunp/24430",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct post from the official Donetsk regional police Telegram channel. It reports that police established one civilian death in Stepaniivka on Nov. 21, in the same retrospective roundup as the regional police website report."
+      },
+      {
         "source_id": "STEPANIIVKA-NPU-2026-11-23",
         "publisher": "National Police of Ukraine, Donetsk region",
         "source_type": "official_statement",

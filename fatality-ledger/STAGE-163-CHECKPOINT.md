@@ -54,6 +54,7 @@ Daily ledger checks:
 - DTEK Odesa overlap review remains complete but unresolved because asset identifiers are missing.
 - The Nov. 25 DTEK thermal-plant location remains withheld by DTEK and unidentified in Ukrainian media.
 - Horodnia's Nov. 24 and Nov. 25 attacks remain separate incidents but may involve the same premises. No second facility group is added.
+- Nov. 27 Kirovohrad/Vinnytsia review: Suspilne reports fires at two unnamed Kirovohrad locations; the prime minister identifies electrical substations in both regions, including railway-supply substations, while Vinnytsia OVA and Interfax report energy/rail damage. No town, operator or asset ID is given. Do not add separate site groups or infer overlaps.
 - The Kyiv bridge tally remains at least 12 confirmed direct impacts.
 
 ## Other preserved decisions

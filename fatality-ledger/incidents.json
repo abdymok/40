@@ -3495,7 +3495,7 @@
     "incident_description": "Russian attack killed a 42-year-old woman in Lymanivka, Lozova community, and damaged four private houses.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "LYMANIVKA-KHARKIV-ODA-2026-10-22",
@@ -3509,6 +3509,90 @@
           "incident_date"
         ],
         "notes": "Direct Kharkiv Regional Military Administration report published Oct. 22 at 09:03. It says a 42-year-old woman was killed in Lymanivka, Lozova community, and 15 people were injured across the region."
+      },
+      {
+        "source_id": "LYMANIVKA-SUSPILNE-2026-10-22",
+        "publisher": "Suspilne Kharkiv, citing Kharkiv Regional Military Administration head Oleh Synehubov and Lozova Mayor Serhii Zelensky",
+        "source_type": "news_report",
+        "published_at": "2026-10-22",
+        "url": "https://suspilne.media/amp/kharkiv/1433655-limanivka-lozivskogo-rajonu-zaznala-rosijskogo-udaru-zaginula-zinka-sered-postrazdalih-diti/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Confirms a 42-year-old woman was killed in Lymanivka during the night of Oct. 22. The report also identifies the family context and confirms the attack damaged four private houses."
+      },
+      {
+        "source_id": "LYMANIVKA-UKRINFORM-2026-10-22-0920",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-10-22T09:20:00+03:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4176937-na-harkivsini-cerez-udari-rf-odna-ludina-zaginula-i-se-15-postrazdali.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that a 42-year-old woman was killed in Lymanivka and a 13-year-old boy injured. Published at 09:20 on Oct. 22, citing Synehubov."
+      },
+      {
+        "source_id": "LYMANIVKA-UP-2026-10-22-0613",
+        "publisher": "Ukrainska Pravda, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-10-22T06:13:00+03:00",
+        "url": "https://www.pravda.com.ua/news/2026/10/22/8059166/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that a 42-year-old woman was killed in the overnight attack on Lymanivka and quotes Synehubov's statement."
+      },
+      {
+        "source_id": "LYMANIVKA-NAKYPILO-2026-10-22",
+        "publisher": "Nakypilo, citing Kharkiv regional police and Kharkiv Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-10-22",
+        "url": "https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Local reporting says a UAV destroyed a house in Lymanivka and killed a 42-year-old woman, citing police; it also records the wider regional casualty update from the OVA."
+      },
+      {
+        "source_id": "LYMANIVKA-SYNEHUBOV-TELEGRAM-2026-10-22",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/synegubov/26867",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct official Telegram post linked by Suspilne and Ukrainska Pravda for the 42-year-old woman's death in Lymanivka."
+      },
+      {
+        "source_id": "LYMANIVKA-KHARKIV-POLICE-TELEGRAM-2026-10-22",
+        "publisher": "National Police of Ukraine, Kharkiv region",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-22",
+        "url": "https://t.me/police_kh_region/59378",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct regional police Telegram post linked by Nakypilo. It says a UAV destroyed a house in Lymanivka and a 42-year-old woman was killed."
       }
     ],
     "last_verified_date": "2026-12-04",

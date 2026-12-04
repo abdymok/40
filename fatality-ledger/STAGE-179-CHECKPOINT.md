@@ -37,3 +37,8 @@ Next, review the remaining held candidates: DTEK's four Dnipropetrovsk-region fa
 ## Correction added in Stage 183
 
 The Focus roundup cited in the original Obolon note is about the July 2 Kyiv attack, not the Nov. 17 attack. It is excluded from the facility comparison. The current audit relies only on ArmyInform's Nov. 17 report, citing the State Emergency Service, and the Kyiv City Administration's Nov. 17 Telegram post. Neither identifies the business or proves that the fatality building was the warehouse premises.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 153 figure above.

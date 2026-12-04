@@ -1,7 +1,13 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 636 source records, 549 final documented deaths.  
+**Incident ledger:** 228 records, 637 source records, 549 final documented deaths.
+
+## Stage 206 — Kramatorsk Oct. 22 event-date resolution
+
+Kramatorsk City Council's retrospective incident log, published Oct. 24, identifies a Gerbera UAV strike on a private house at 02:20 on Thursday, Oct. 22, killing a man born in 1978. This time-specific official account confirms the Oct. 22 date for the existing overnight private-sector fatality. The same log separately records a fatal attack at 15:44 on Oct. 23. The earlier Oct. 21 regional daily tally remains a reporting-window discrepancy and does not justify moving this record or creating another death. The source was added to the existing record. The incident count and death sum remain unchanged. Stage 130's established exclusion from the public minimum is unchanged; `ledger_effective_at` remains null.
+
+Source: [Kramatorsk City Council, published Oct. 24, incident log for Oct. 22–23](https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/).  
 **Net arithmetic difference:** 49.
 
 

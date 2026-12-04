@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 266 — Darnytsky Ukrainska Pravda publication time
+
+Added `published_at: 2026-10-07T18:06:00+03:00` to `DARNYTSKY-07-UP-2026-10-07`. Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 7 at 18:06 Kyiv time. The report's background identifies two people killed in the Darnytsky district during the overnight ballistic-missile attack.
+
+This is a direct article publication timestamp, not an archive-derived update time. The incident toll and its historical-inclusion treatment remain unchanged.
+
 ## Stage 265 — Solomiansky shop-strike Ukrainska Pravda archive time
 
 Added `published_at: 2026-10-08T11:44:00+03:00` to `SOLOMIANSKY-SHOP-UP-2026-10-08`. Ukrainska Pravda's English and Ukrainian Oct. 8 archives list the report at 11:44 Kyiv time and mark it as updated. The archive does not establish the original first-publication time, so the source note explicitly identifies this as the archive-visible update time.

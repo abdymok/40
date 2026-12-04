@@ -365,14 +365,14 @@
         "source_id": "DARNYTSKY-07-UP-2026-10-07",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-07T18:06:00+03:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/07/8056913/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports two people killed in Darnytsky district and at least nine injured."
+        "notes": "Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 7, 18:06 Kyiv time. The report's background identifies two people killed in the Darnytsky district during the overnight ballistic-missile attack."
       },
       {
         "source_id": "DARNYTSKY-07-UKRINFORM-2026-10-07",

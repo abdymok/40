@@ -11574,7 +11574,7 @@
     "incident_description": "Russian drone attack on Kyiv's Podilsky district killed one person. The preliminary report said four people were injured, three hospitalized.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "PODILSKY-KLYCHKO-2026-11-19-8180",
@@ -11588,9 +11588,53 @@
           "incident_date"
         ],
         "notes": "Official mayoral update at 16:39 reported one death in Podilsky district."
+      },
+      {
+        "source_id": "KYIV-PODILSKY-KCMA-TELEGRAM-2026-11-19",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-19",
+        "url": "https://t.me/VA_Kyiv/22806",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Direct KCMA Telegram post linked by Interfax-Ukraine. It identifies the person killed in Podilskyi district as a 26-year-old man."
+      },
+      {
+        "source_id": "KYIV-PODILSKY-SUSPILNE-2026-11-19",
+        "publisher": "Suspilne Kyiv, citing Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-19T16:30:00+02:00",
+        "url": "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstvo-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that one person was killed in Podilskyi district during the Nov. 19 drone attack and identifies the victim as a 26-year-old man based on KCMA information. Confirms the same death as the mayor's post."
+      },
+      {
+        "source_id": "KYIV-PODILSKY-INTERFAX-2026-11-19",
+        "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-19T16:58:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1239317.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in Podilskyi district on Nov. 19. It links directly to Klitschko's Telegram post and KCMA's post identifying the victim as a 26-year-old man."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE-REV-001",

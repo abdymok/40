@@ -1940,14 +1940,14 @@
         "source_id": "LUTSK-OVA-11356",
         "publisher": "Volyn Regional Military Administration head Ivan Rudnytskyi",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-14",
         "url": "https://t.me/volynskaODA/11356",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update reported three deaths."
+        "notes": "Official Volyn Regional Military Administration Telegram post 11356, directly linked by Ukrainska Pravda's Oct. 14 report published at 14:06. The report attributes the three-death update to Volyn OVA head Roman Romaniuk and quotes the post. The source date is established as Oct. 14; the original Telegram embed exposes no publication time in the accessible page, so no time is inferred."
       },
       {
         "source_id": "LUTSK-OVA-11357",

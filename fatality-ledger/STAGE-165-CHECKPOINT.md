@@ -7,7 +7,7 @@
 - Raw public-to-ledger arithmetic difference: **48**. This is not a list of 48 identified omissions or surplus deaths.
 - Revision history: **293 entries**, of which **245 have confirmed `ledger_effective_at` dates and 48 remain null**.
 - Historical-inclusion queue: **two unresolved +1 questions**, the Oct. 8 Kyiv citywide death and the Nov. 25 Horodnia sawmill death.
-- Facility register: **156 grouped entries**. No additional Horodnia facility group was added.
+- Facility register: **156 grouped entries**, represented by **97 linked items** on the Method page. No additional Horodnia facility group was added.
 - Kyiv completed alerts: **437**, totalling **346 hours, 32 minutes and 46 seconds** through the Dec. 4, 03:52 all-clear.
 
 ## New Horodnia fatality

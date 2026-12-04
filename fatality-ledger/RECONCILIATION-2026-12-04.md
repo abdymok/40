@@ -61,13 +61,37 @@ The existing incident record `UA-ZHY-MALYN-2026-11-25-PARKING-AREA` already reco
 
 Source: [LB.ua, Nov. 25, 11:09](https://lb.ua/society/2026/11/25/783614_rosiya_atakuvala_energoobiekt.html).
 
+## Stage 227 — Nov. 25 Horodnia sawmill death classified as an established exclusion
+
+The Nov. 25 sawmill death remains a valid one-death incident in the ledger. Its historical public-minimum membership is now resolved as excluded.
+
+Suspilne Chernihiv's archive for Nov. 26 lists the report at 17:49 Kyiv time. The public-minimum sequence provides a dated comparison:
+
+| Commit | Kyiv time | Public minimum | Itemized change |
+|---|---:|---:|---|
+| `25da89e8` | Nov. 26, 14:46:10 | 426 | Five specified Nov. 25–26 deaths; commit precedes the Horodnia report |
+| `d355623a` | Nov. 26, 18:05:28 | 427 | Adds the separate Nov. 26 Zaporizhia death only |
+| `7bb10a17` | Nov. 27, 12:17:04 | 428 | Adds the Nov. 26 Odesa fatality |
+| `cb4bf1d0` | Nov. 27, 12:36:32 | 430 | Adds the Nov. 24 Horodnia woodworking-enterprise death and the Kramatorsk rescuer |
+| `3c817b06` | Nov. 27, 13:04:56 | 433 | Adds three later recoveries from the Nov. 22 Sloviansk strike |
+| `8cef9578` | Nov. 27, 13:20:47 | 434 | Adds the Izium death |
+| `204646d8` | Nov. 27, 13:27:21 | 435 | Adds the Kryvyi Rih death |
+
+The Nov. 26 18:05 Kyiv update is the first public-minimum update after the 17:49 Suspilne report. Its 426→427 increment is explicitly assigned to the separate Zaporizhia death. The subsequent 427→435 increments are also itemized and contain no Nov. 25 Horodnia sawmill death. The Nov. 27 public minimum of 435 was then carried forward additively. No later public-minimum update adds this death.
+
+The death is therefore an established exclusion from the 435 historical baseline and the current 500 public minimum. It remains a documented incident in the ledger with `ledger_effective_at: null`. The null value now denotes an established exclusion, not an unresolved inclusion date.
+
+**Effect:** no incident toll, public minimum, daily total or ledger sum changes. The queue falls from two unresolved +1 questions to one: Kyiv, Oct. 8. Current totals remain 500 public, 549 ledger and a raw difference of 49.
+
+Sources: [Suspilne Chernihiv, Nov. 26 archive](https://suspilne.media/chernihiv/archive/2026/11/26/); [Suspilne, Nov. 26 death report](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/); [Stage 227 checkpoint](STAGE-227-CHECKPOINT.md).
+
 ## Kyiv — four deaths in the Dec. 4 attack
 
 The compiler was woken by air-raid sirens and gunfire during the overnight attack. This is recorded as a firsthand observation, separate from the official incident reporting.
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. At the Stage 167 checkpoint, the ledger contained 227 records, 578 source records and 548 deaths after two redundant source records were removed. Stage 192 later added four corroborating source records without changing the death sum. No incident or death count changed. The public minimum remains 500 pending review of the Oct. 8 Kyiv and Nov. 25 Horodnia deaths' historical inclusion.
+After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. At the Stage 167 checkpoint, the ledger contained 227 records, 578 source records and 548 deaths after two redundant source records were removed. Stage 192 later added four corroborating source records without changing the death sum. No incident or death count changed. The public minimum remains 500 pending review of the Oct. 8 Kyiv death's historical inclusion. Stage 227 establishes the Nov. 25 Horodnia sawmill death as excluded from the Nov. 27 public minimum and its later carry-forward.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)

@@ -10427,8 +10427,22 @@
     "incident_description": "A Russian drone attack killed 51-year-old water utility pump-station operator Oleksandr Soroka in Kherson.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "KHERSON-SOROKA-WATER-UTILITY-FACEBOOK-2026-11-17",
+        "publisher": "Kherson Water Utility",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-17",
+        "url": "https://www.facebook.com/share/p/1CNA2gupEx/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Direct Facebook post linked by Intent. The water utility reports the death of pump-station operator Oleksandr Soroka in a Russian drone attack on Nov. 16 and describes his work restoring water networks. Suspilne also attributes its report to the utility's Facebook post."
+      },
       {
         "source_id": "KHERSON-SOROKA-SUSPILNE-2026-11-17",
         "publisher": "Suspilne Kherson",
@@ -10441,9 +10455,39 @@
           "incident_date"
         ],
         "notes": "Reports the death of the water utility worker in a Russian drone attack."
+      },
+      {
+        "source_id": "KHERSON-SOROKA-MOST-2026-11-17",
+        "publisher": "Most, citing Kherson City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T10:36:00+02:00",
+        "url": "https://most.ks.ua/news/url/unaslidok-ataki-rosijskogo-drona-zaginuv-pratsivnik-hersonvodokanalu-oleksandr-soroka/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports the death of 51-year-old Kherson Water Utility pump-station operator Oleksandr Soroka in a Russian drone attack on Nov. 16, citing the Kherson City Military Administration. This is a separate official attribution from the utility statement cited by Intent."
+      },
+      {
+        "source_id": "KHERSON-SOROKA-INTENT-2026-11-17",
+        "publisher": "Intent, citing Kherson Water Utility",
+        "source_type": "news_report",
+        "published_at": "2026-11-17T16:39:00+02:00",
+        "url": "https://intent.press/en/news/war/2026/the-occupiers-killed-an-employee-of-the-kherson-water-utility-who-was-repairing-the-water-mains/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports the death of 51-year-old pump operator Oleksandr Soroka in a drone attack on Nov. 16. It links directly to the Kherson Water Utility's Facebook announcement and provides his employment details."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-11-16-WATER-UTILITY-DRONE-REV-001",

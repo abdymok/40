@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 303 — Kramatorsk City Council heating-workers Telegram post
+
+Set `published_at: 2026-10-20T09:13:00+03:00` for `KRAMATORSK-COUNCIL-2026-10-20-28367`. The direct official Telegram channel preview at `https://t.me/s/kramatorsk_rada?before=28368` displays the post at 09:13. The matching City Council website statement is published at 12:15 on Oct. 20, and contemporaneous reports confirm the same-day attack. The 09:13 Telegram time is retained as Kyiv time, consistent with the direct channel-preview convention used in Stage 273. The incident verification date was already Dec. 4, so no CSV field changed.
+
+The incident remains at three deaths. No incident, source, revision, public minimum, daily total or facility count changed. The source-date audit had 76 null `published_at` values after Stage 302 and now has 75.
+
 ## Stage 302 — KMVA Oasis Telegram post date
 
 Set `published_at: 2026-12-03` for `KYIV-OASIS-2026-12-03-KMVA`. Telegram post 23162 is bracketed by KMVA posts 23155 (08:47 Kyiv time) and 23181 (12:29 Kyiv time), both dated Dec. 3. The exact publication time for post 23162 could not be recovered from the accessible public preview, so the record uses date-only precision rather than an inferred time. Advanced the Oasis incident verification date to Dec. 4 and regenerated the CSV.

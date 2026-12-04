@@ -8,7 +8,7 @@
 
 Added date-only `published_at: 2026-10-28` to `KHARKIV-OSNOVIANSKY-UP-2026-10-28`. Ukrainska Pravda's original article page is dated Oct. 28 and displays 13:46, but does not state a timezone. The ledger therefore records the date only and preserves the displayed time in the source note without inferring an offset. Advanced the incident's `last_verified_date` from Nov. 26 to Dec. 4 and regenerated the CSV because that field is exported.
 
-The one-death toll and Oct. 21? No — this incident's historical membership is unchanged. No incident, source, revision, public minimum, daily total or facility count changed.
+The one-death toll and historical-subtotal membership are unchanged. No incident, source, revision, public minimum, daily total or facility count changed.
 
 ## Stage 274 — Reuters Dnipro station report date
 

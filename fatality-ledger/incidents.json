@@ -1283,7 +1283,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian guided aerial bombs struck residential areas of Zaporizhia on Oct. 10. The initial rescue-operation update reported 20 deaths; later President Volodymyr Zelenskyy and the regional State Emergency Service confirmed a final toll of 23, including four children.",
+    "incident_description": "Russian guided aerial bombs struck residential areas of Zaporizhzhia on Oct. 10. The initial rescue-operation update reported 20 deaths; later Ukrainian official reports confirmed a final toll of 23, including four children. OHCHR's October 2026 report separately lists 21 verified civilian deaths (15 women, four girls and two men); the two-death difference is retained as a verification discrepancy, not used to alter the local final toll.",
     "documented_deaths": 23,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -1324,9 +1324,22 @@
           "corroboration"
         ],
         "notes": "Ukraine's official letter to the UN states that the Oct. 10 air strike on Zaporizhia killed 23 people, including four children, and injured at least 34. This is an official Ukrainian government submission, not an OHCHR verification; it independently corroborates the local final toll of 23."
+      },
+      {
+        "source_id": "ZAP-10-OHCHR-OCTOBER-2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict — October 2026",
+        "source_type": "international_monitoring_report",
+        "published_at": "2026-11-16",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "OHCHR's October 2026 monitoring report lists 21 civilian deaths (15 women, four girls and two men) in the Oct. 10 Zaporizhzhia strike. The local State Emergency Service and President reported a final toll of 23, and Ukraine's Oct. 14 letter to the UN also states 23. The two-death difference remains unresolved; retain OHCHR's verified count separately and do not silently lower or supplement the local final toll."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS-REV-001",
@@ -1344,10 +1357,11 @@
         "recorded_at": "2026-10-11T15:23:00+02:00",
         "old_value": 20,
         "new_value": 23,
-        "reason": "The additional three deaths in the Oct. 10 Zaporizhia residential strike are an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11, 17:01 Kyiv snapshot still records 20 deaths, although the revised toll of 23 had been reported at 15:23. The first 20 deaths remain dated Oct. 11; the mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for the later +3, and 148→421 is additive with no retroactive addition. Keep this 20→23 revision null as an established historical-subtotal exclusion.",
+        "reason": "The additional three deaths in the Oct. 10 Zaporizhzhia residential strike are an established exclusion from the Oct. 28 ≈148 baseline and additive 421 carry-forward. The Oct. 11, 17:01 Kyiv snapshot still records 20 deaths, although the revised local official toll of 23 had been reported at 15:23. Ukraine's Oct. 14 letter to the UN independently confirms 23, including four children. OHCHR's October report separately verifies 21 civilian deaths (15 women, four girls and two men); the two-death difference remains a verification discrepancy and does not alter the local official toll. The first 20 deaths remain dated Oct. 11; the mapped 80→92, 92→118, 118→121, 121→123 and 123→148 transitions contain no addition for the later +3, and 148→421 is additive with no retroactive addition. Keep this 20→23 revision null as an established historical-subtotal exclusion.",
         "source_ids": [
           "ZAP-10-UP-2026-10-11",
-          "ZAP-10-UKRAINE-UN-LETTER-2026-10-15"
+          "ZAP-10-UKRAINE-UN-LETTER-2026-10-15",
+          "ZAP-10-OHCHR-OCTOBER-2026"
         ],
         "ledger_effective_at": null
       }

@@ -7890,14 +7890,14 @@
         "source_id": "KRAMATORSK-05-SUSPILNE-2026-11-05",
         "publisher": "Suspilne Donbas, citing Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-05",
         "url": "https://suspilne.media/donbas/1445899-rosijski-vijska-atakuvali-avtivku-u-kramatorsku-5-listopada-zaginula-ludina/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one man killed in the Nov. 5 FPV attack on a civilian car."
+        "notes": "Suspilne Donbas's article states that the attack and its communication with the Donetsk Regional Prosecutor's Office spokeswoman occurred on Nov. 5. The page does not expose an exact publication time, so the source remains date-only."
       },
       {
         "source_id": "KRAMATORSK-05-FREERADIO-2026-11-05-1902",

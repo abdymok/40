@@ -5947,8 +5947,37 @@
     "incident_description": "Russian attacks on Sloviansk on Oct. 31 killed one person and injured two, according to the Donetsk Regional Military Administration's Nov. 1 morning report.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "SLOVIANSK-31-LIAKH-FACEBOOK-2026-11-01",
+        "publisher": "Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-01",
+        "url": "https://www.facebook.com/Vadymlyakh/posts/pfbid0ZhyAATVdYDZPZmCbJqTaJQvEF9K6ByLdbrc614QVdHsVchupEsXGLdvSB6r6QUNkl?locale=uk_UA",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Direct Facebook post linked by Suspilne Donbas. Liakh reports one 43-year-old man killed in Sloviansk during Oct. 31 attacks and two people injured. The post is the city administration's underlying source for the Suspilne report."
+      },
+      {
+        "source_id": "SLOVIANSK-31-SUSPILNE-2026-11-01",
+        "publisher": "Suspilne Donbas, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-11-01",
+        "url": "https://suspilne.media/donbas/1441995-poskodzeni-sonajmense-20-budinkiv-u-slovansku-cerez-rosijski-obstrili-za-dobu-zaginuv-colovik-dvoe-ludej-poraneni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that a 43-year-old man was killed in Sloviansk during the previous day, Oct. 31, and two people were injured. It attributes the update to city military administration head Vadym Liakh and identifies the same-day attacks as involving FAB-250 aerial bombs and FPV drones."
+      },
       {
         "source_id": "SLOVIANSK-31-FILASHKIN-2026-11-01",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
@@ -5963,7 +5992,7 @@
         "notes": "Nov. 1 morning report says one person was killed in Sloviansk over the previous 24 hours."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-SLOVIANSK-2026-10-31-ATTACK-REV-001",

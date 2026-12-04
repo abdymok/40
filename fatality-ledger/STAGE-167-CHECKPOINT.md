@@ -29,7 +29,7 @@ The Kyiv City Military Administration direct post opened successfully. Search in
 - Documented incident deaths: 548.
 - Public provisional minimum: 500.
 - No incident toll, inclusion date, or reconciliation decision changed.
-- The two open historical-inclusion questions remain the Oct. 8 Kyiv death and Nov. 25 Horodnia sawmill death.
+- The 48 null revision dates comprise 33 established historical exclusions, 13 interim, superseded or corrective revisions, and the two open historical-inclusion questions: the Oct. 8 Kyiv death and Nov. 25 Horodnia sawmill death. The null-date count is not a count of unresolved cases.
 
 ## Next work
 

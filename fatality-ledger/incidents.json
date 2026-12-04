@@ -4704,17 +4704,17 @@
         "source_id": "KHERSON-MINIBUS-EVIDENCEHUB-2026-10-25",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "case_file",
-        "published_at": null,
+        "published_at": "2026-10-27",
         "url": "https://ukraine-evidence.org/case-files/cf-26",
         "supports": [
           "incident_identity",
           "death_count",
           "corroboration"
         ],
-        "notes": "Case file identifies one civilian killed, a 67-year-old man, and five other passengers injured."
+        "notes": "Ukraine Evidence Hub's six-page dossier identifies itself as version 1, dated 27 October 2026. The page identifies the 25 October minibus strike and one civilian fatality. Publication date is recorded from the dossier version date; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE-REV-001",

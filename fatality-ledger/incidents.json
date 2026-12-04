@@ -1452,13 +1452,13 @@
         "source_id": "KYIV-13-KLYCHKO-2026-10-13",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/vitaliy_klitschko/7874",
+        "published_at": "2026-10-13T20:56:00+03:00",
+        "url": "https://t.me/vitaliy_klitschko/7864",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Direct Klitschko post at 06:46 on Oct. 14, updating casualties from the overnight Oct. 13 attack."
+        "notes": "Direct Klitschko post at 20:56 on Oct. 13, reporting one person killed in the Desniansky residential building."
       },
       {
         "source_id": "KYIV-13-PROSECUTOR-THREE-DESNIANSKY-2026-10-14",

@@ -1,6 +1,6 @@
 # Stage 158 handover — Dec. 3, 2026
 
-This is the current resume point. It consolidates the remaining work without reopening completed audits.
+This is the Dec. 3 historical handover. It has been superseded by [Stage 160](STAGE-160-HANDOVER.md), the current Dec. 4 resume point. Preserve this file as the record of the prior checkpoint and do not treat its figures as current.
 
 ## Current authoritative figures
 

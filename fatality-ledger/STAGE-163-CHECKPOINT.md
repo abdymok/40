@@ -38,8 +38,8 @@ The concurrent main-branch updates are preserved: Patrol Police Department chief
 | Revisions with confirmed effective dates | 246 |
 | Null effective-date revisions | 47 |
 | Net public-to-ledger difference | 47 |
-| Grouped facility entries | 156 |
-| Method-page linked site items | 97 |
+| Grouped facility entries | 157 |
+| Method-page linked site items | 98 |
 
 The public minimum is 501. The incident ledger sums to 548. The net difference remains 47. No balancing adjustment is made.
 
@@ -49,7 +49,7 @@ Daily ledger checks:
 
 ## Facility work completed in this pass
 
-- The facility register arithmetic is reconciled: 155 grouped entries through Dec. 3 plus the Malyn factory group identified Dec. 4 equals 156.
+- The facility register arithmetic is reconciled: 155 grouped entries through Dec. 3 plus the Malyn factory and Puri Chveni restaurant-parking groups identified Dec. 4 equals 157.
 - DTEK Dnipro Grids' four Nov. 21–22 facility attacks were compared with the Nov. 9 and Nov. 16 reports. DTEK says most had been hit before but does not identify the assets. The separate Nov. 23 repair-crew vehicle strike is not one of the four. Review complete, asset identities unresolved.
 - DTEK Odesa overlap review remains complete but unresolved because asset identifiers are missing.
 - The Nov. 25 DTEK thermal-plant location remains withheld by DTEK and unidentified in Ukrainian media.
@@ -57,6 +57,7 @@ Daily ledger checks:
 - Nov. 27 Kirovohrad/Vinnytsia review: Suspilne reports fires at two unnamed Kirovohrad locations; the prime minister identifies electrical substations in both regions, including railway-supply substations, while Vinnytsia OVA and Interfax report energy/rail damage. No town, operator or asset ID is given. Do not add separate site groups or infer overlaps.
 - Nov. 30 high-voltage substation attacks were reported in Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy regions. The individual substations and operators are not identified. The Ministry of Energy also reported an energy worker injured in Rivne on Nov. 29 during repairs after a repeat strike on an energy facility; it may be the same Rivne site, but no asset ID confirms that. The two Hlukhiv heat-supply facilities are separately identified and already included as one grouped entry. Do not add six assumed groups or a second Rivne group.
 - The Dec. 3 second Obolon shopping-centre site is resolved as one grouped facility, media-identified as Epicentr at Pochaina and separate from Oasis. The 08:55 and 13:23/13:42 reports remain grouped under that one site.
+- The Nov. 20 Kryvyi Rih restaurant-parking site is resolved as Puri Chveni at 17A Myru Avenue. The restaurant's own closure notice, TSN's Nov. 21 eyewitness interview and Informator's Nov. 22 report identify it. The parking area and restaurant are one group, not separate sites.
 - The Kyiv bridge tally remains at least 12 confirmed direct impacts.
 
 ## Other preserved decisions

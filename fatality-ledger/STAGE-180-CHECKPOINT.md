@@ -21,7 +21,7 @@ Sources: [First Kryvyi Rih, Nov. 21](https://new.1kr.ua/ua/news-115022.html); [F
 
 ### Naftogaz gas-service site, Nov. 18 and Nov. 22
 
-Naftogaz's Nov. 22 statement explicitly refers to an earlier FPV attack a few days before that damaged specialised vehicles at a gas-service site in Dnipropetrovsk region. This matches the Nov. 18 reports of repeated FPV attacks on a Dnipropetrovsk Gazmerezh service object and its vehicles. The Nov. 22 airstrike on a gas-service site may be a repeat at the same location, but no town or address is disclosed.
+Naftogaz's Nov. 22 statement explicitly refers to an earlier FPV attack a few days before that damaged specialized vehicles at a gas-service site in Dnipropetrovsk region. This matches the Nov. 18 reports of repeated FPV attacks on a Dnipropetrovsk Gazmerezh service object and its vehicles. The Nov. 22 airstrike on a gas-service site may be a repeat at the same location, but no town or address is disclosed.
 
 Disposition: keep the two attack incidents separate and treat them as one likely site candidate, not two established facilities. The two Ukrnafta filling stations attacked in Zaporizhia region on Nov. 22 remain unnamed and cannot be matched to earlier stations.
 

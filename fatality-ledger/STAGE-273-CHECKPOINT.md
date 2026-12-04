@@ -25,3 +25,16 @@ The source-date audit had 114 null publication dates before this correction and 
 ## Resume point
 
 Continue the source-date audit from the remaining undated source records. Prioritize direct official posts and article pages with visible publication metadata. Do not infer time zones or timestamps from secondary reporting when the original source display is available. Do not revisit this source unless contradictory evidence appears.
+
+## Validation and recovery note
+
+The first Pages workflow after these source-date changes passed `scripts/validate_fatality_ledger.py` but stopped at `scripts/export_fatality_ledger.py --check`. The cause was identified: Stage 272 advanced the incident's `last_verified_date`, which is an exported CSV field, but the CSV had not yet been regenerated.
+
+- Regenerated `fatality-ledger/incident-ledger.csv` from the authoritative JSON.
+- Updated the Stage 272 checkpoint and reconciliation note to record the CSV refresh.
+- Reconstructed the export using the repository's exact field order, sorting and CSV-escaping rules; the generated text now matches the committed CSV byte-for-byte.
+- The failed Pages run is preserved as evidence of the caught mismatch. Do not treat that run as a successful deployment.
+- Chronology validation and GitLab backup passed on the preceding workflow run. A fresh Pages run against the corrected main-branch head still needs confirmation.
+
+Latest known corrected main-branch commit before this checkpoint update: `a0f478dab3fedf94425ccfc0aacbae647cdb6197`.
+

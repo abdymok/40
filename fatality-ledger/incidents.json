@@ -11701,7 +11701,6 @@
         "published_at": "2026-11-17T08:52:00+02:00",
         "url": "https://t.me/zoda_gov_ua/69101",
         "supports": [
-          "injury_count",
           "corroboration",
           "incident_identity"
         ],
@@ -11715,8 +11714,7 @@
         "url": "https://t.me/zoda_gov_ua/69102",
         "supports": [
           "death_count",
-          "count_revision",
-          "injury_count"
+          "count_revision"
         ],
         "notes": "Official follow-up reports a second death, a woman, and raises the incident injury count to 18."
       },

@@ -1930,14 +1930,15 @@
         "source_id": "SLOVIANSK-17-PRIVATE-DSNS-2026-10-18",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": "2026-10-18",
-        "url": "https://t.me/s/dsns_telegram?before=78039",
+        "published_at": "2026-10-18T08:55:00+03:00",
+        "url": "https://t.me/dsns_telegram/78029",
         "supports": [
           "incident_identity",
           "death_count",
-          "incident_date"
+          "incident_date",
+          "corroboration"
         ],
-        "notes": "Official DSNS channel reports three people killed and two injured after four aerial bombs struck Sloviansk's private sector the previous day; 22 homes were damaged and rescuers recovered one victim from rubble."
+        "notes": "Direct DSNS post reporting three deaths and two injuries in the Oct. 17 strike on Sloviansk's private sector."
       },
       {
         "source_id": "SLOVIANSK-17-PRIVATE-SUSPILNE-2026-10-18",
@@ -2547,29 +2548,31 @@
       },
       {
         "source_id": "UMAN-TAMARA-CHERKASKA-ODA-TELEGRAM-2026-10-26",
-        "publisher": "Cherkasy Regional Military Administration head Ihor Taburets, official Telegram",
+        "publisher": "Cherkasy Regional Military Administration head Ihor Taburets",
         "source_type": "official_social_post",
-        "published_at": "2026-10-26T09:32:00+02:00",
-        "url": "https://t.me/s/cherkaskaODA?before=24520",
+        "published_at": "2026-10-26T09:32:00+03:00",
+        "url": "https://t.me/cherkaskaODA/24519",
         "supports": [
           "death_count",
           "victim_status",
+          "incident_date",
           "corroboration"
         ],
-        "notes": "Official Telegram post identifies the deceased as 86-year-old Tamara Yasynska and links her death to the Oct. 21 attack."
+        "notes": "Direct Taburets post reporting the death of 86-year-old Uman resident Tamara Yasynska, who had been injured in the Oct. 21 attack."
       },
       {
         "source_id": "UMAN-TAMARA-UMAN-CITY-COUNCIL-2026-10-26",
-        "publisher": "Uman City Council, official Telegram",
+        "publisher": "Uman City Council",
         "source_type": "official_social_post",
-        "published_at": "2026-10-26",
-        "url": "https://t.me/s/vykonkomumr?before=48112",
+        "published_at": "2026-10-26T09:33:00+03:00",
+        "url": "https://t.me/vykonkomumr/48109",
         "supports": [
           "death_count",
           "victim_status",
+          "incident_date",
           "corroboration"
         ],
-        "notes": "Mayor Iryna Pletnyova's statement confirms the death of 86-year-old Uman resident Tamara Yasynska after injuries sustained in the Oct. 21 attack."
+        "notes": "Direct Uman City Council post quoting Mayor Iryna Pletniova on the death of 86-year-old resident Tamara Yasynska."
       },
       {
         "source_id": "UMAN-TAMARA-SUSPILNE-2026-10-26",
@@ -4035,28 +4038,31 @@
     "sources": [
       {
         "source_id": "KHERSON-MINIBUS-KHOVA-2026-10-25",
-        "publisher": "Kherson Regional Military Administration, official Telegram",
+        "publisher": "Kherson Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-10-25T14:03:00+03:00",
-        "url": "https://t.me/s/khersonskaODA?before=70291",
+        "published_at": "2026-10-25T14:51:00+03:00",
+        "url": "https://t.me/khersonskaODA/70276",
         "supports": [
-          "incident_identity",
           "death_count",
-          "incident_date"
+          "incident_identity",
+          "incident_date",
+          "victim_status"
         ],
-        "notes": "Official regional channel reported the minibus attack and forwarded the city administration head's update that the 67-year-old man had died in hospital."
+        "notes": "Direct regional-administration post forwarding Prokudin's update that a 67-year-old man died in hospital after the minibus drone strike in Kherson's Central district."
       },
       {
         "source_id": "KHERSON-MINIBUS-PROKUDIN-2026-10-25",
-        "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin, official Telegram",
+        "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
         "source_type": "official_social_post",
-        "published_at": "2026-10-25T14:03:00+03:00",
-        "url": "https://t.me/s/olexandrprokudin?before=16067",
+        "published_at": "2026-10-25T14:51:00+03:00",
+        "url": "https://t.me/olexandrprokudin/16051",
         "supports": [
           "death_count",
-          "corroboration"
+          "incident_identity",
+          "incident_date",
+          "victim_status"
         ],
-        "notes": "Official post says a 67-year-old man injured in the drone attack on the minibus in Tsentralnyi district died in hospital."
+        "notes": "Direct Prokudin post reporting that the 67-year-old man injured in the minibus drone strike died in hospital."
       },
       {
         "source_id": "KHERSON-MINIBUS-UKRINFORM-2026-10-25",
@@ -4301,16 +4307,16 @@
     "sources": [
       {
         "source_id": "KYIV-26-KLYCHKO-2026-10-26",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "publisher": "Kyiv Mayor Vitaliy Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/s/vitaliy_klitschko",
+        "published_at": "2026-10-26T21:11:00+03:00",
+        "url": "https://t.me/vitaliy_klitschko/7982",
         "supports": [
-          "incident_identity",
           "death_count",
+          "incident_identity",
           "incident_date"
         ],
-        "notes": "Mayor's updates from 22:03 to 23:24 report one death and 10 injured."
+        "notes": "Direct Klitschko post confirming one death in the Oct. 26 attack on Kyiv."
       },
       {
         "source_id": "KYIV-26-REUTERS-2026-10-26",
@@ -4978,13 +4984,13 @@
         "publisher": "Kyiv City Prosecutor's Office",
         "source_type": "official_social_post",
         "published_at": "2026-10-30T07:14:00+03:00",
-        "url": "https://t.me/s/kyiv_pro_office?before=11450",
+        "url": "https://t.me/kyiv_pro_office/11437",
         "supports": [
           "incident_identity",
           "death_count",
-          "corroboration"
+          "incident_date"
         ],
-        "notes": "Official prosecutor's office Telegram archive post says the Oct. 29 evening ballistic attack killed a man; the attack affected Dniprovskyi and Darnytsky districts. The post was published the following morning."
+        "notes": "Direct Kyiv City Prosecutor's Office post concerning the Oct. 29 Kyiv attack and the fatality recorded in the incident."
       },
       {
         "source_id": "KYIV-BALLISTIC-UKRINFORM-2026-10-30",
@@ -12825,7 +12831,7 @@
     ]
   },
   {
-    "incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-UNIVERSITY-DRONE-STRIKE",
+    "incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
     "incident_date": "2026-11-26",
     "location": {
       "settlement": "Kharkiv",
@@ -12833,7 +12839,7 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian jet-powered drone struck a university building in Kharkiv's Kyivskyi district on Nov. 26, killing an 86-year-old woman. Mayor Ihor Terekhov and regional administration head Oleh Syniehubov reported the death. A later regional update described a woman killed at a private house, but the available reports do not establish whether that is the same fatality or a separate death; no additional death is counted from that later description pending clarification.",
+    "incident_description": "A Russian drone struck a private house in Kharkiv's Kyivskyi district on Nov. 26, killing an 86-year-old woman. The university building strike reported in the same district was a separate event.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -12843,13 +12849,12 @@
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/s/ihor_terekhov",
+        "url": "https://t.me/ihor_terekhov/4991",
         "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
+          "incident_date",
+          "corroboration"
         ],
-        "notes": "Terekhov reported a jet-powered drone strike on a university building in Kyivskyi district and said a woman had been killed."
+        "notes": "Terekhov's direct post reports the separate university building strike in Kyivskyi district. It is retained to distinguish that event from the private-house fatality recorded here."
       },
       {
         "source_id": "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26",
@@ -12859,10 +12864,9 @@
         "url": "https://www.ukrinform.net/rubric-ato/4188843-russian-drone-hits-university-building-in-kharkiv-killing-woman.html",
         "supports": [
           "death_count",
-          "corroboration",
-          "incident_identity"
+          "incident_date"
         ],
-        "notes": "Reports the university strike and identifies the woman killed as 86 years old."
+        "notes": "Ukrinform's early report attributed the 86-year-old woman's death to the university strike. The later official OVA update located the fatality at a private house. Retained as a record of the initial attribution, not as the final location source."
       },
       {
         "source_id": "KHARKIV-PRIVATE-HOUSE-OVA-2026-11-26",
@@ -12872,23 +12876,52 @@
         "url": "https://kharkivoda.gov.ua/news/138099",
         "supports": [
           "death_count",
-          "incident_identity"
+          "incident_identity",
+          "incident_date",
+          "victim_status"
         ],
-        "notes": "A later OVA update says a woman was killed after a strike on a private house, alongside the deaths of a couple in a 16-storey building. The available reporting does not establish whether this woman is the same as the woman reported killed in the university strike or a separate victim; no second additional death is counted from this description pending clarification."
+        "notes": "The 13:49 OVA update states that a woman was killed when a drone struck a private house in Kharkiv. It distinguishes this fatality from the couple killed in a 16-storey building."
+      },
+      {
+        "source_id": "KHARKIV-OVA-2026-11-27",
+        "publisher": "Kharkiv Regional Military Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-11-27T09:22:00+02:00",
+        "url": "https://kharkivoda.gov.ua/news/138112",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "The OVA's Nov. 27 daily update identifies an 86-year-old woman as the single fatality in Kharkiv during the previous day's attacks."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
-        "revision_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-UNIVERSITY-DRONE-STRIKE-REV-001",
+        "revision_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE-REV-001",
         "recorded_at": "2026-11-26T13:49:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "The mayor and regional administration reported a woman killed in a jet-powered drone strike on a university building in Kyivskyi district. The 86-year-old victim is confirmed by Ukrinform. A later OVA statement attributes one additional female death to a strike on a private house, but the available sources do not establish whether that is the same woman or a separate death. Count one confirmed death and hold the possible second pending location-level clarification.",
+        "reason": "Initial reports attributed the one death in Kyivskyi district to the university strike. The later OVA update reported a woman killed in a private-house strike but did not initially establish whether this was the same victim or a separate death. The record retained one confirmed death pending location-level clarification.",
         "source_ids": [
           "KHARKIV-KYIVSKY-TEREKHOV-2026-11-26",
           "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26",
           "KHARKIV-PRIVATE-HOUSE-OVA-2026-11-26"
+        ],
+        "ledger_effective_at": "2026-11-26"
+      },
+      {
+        "revision_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": 1,
+        "new_value": 1,
+        "reason": "Corrected the fatality location after reconciling the Nov. 26 and Nov. 27 official OVA updates. The 86-year-old woman was killed when a drone struck a private house in Kyivskyi district. The university building strike in the same district was a separate event. The death count remains one and no additional death is counted.",
+        "source_ids": [
+          "KHARKIV-PRIVATE-HOUSE-OVA-2026-11-26",
+          "KHARKIV-OVA-2026-11-27",
+          "KHARKIV-KYIVSKY-TEREKHOV-2026-11-26",
+          "KHARKIV-KYIVSKY-UKRINFORM-2026-11-26"
         ],
         "ledger_effective_at": "2026-11-26"
       }
@@ -12909,17 +12942,17 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KHARKIV-TEREKHOV-2026-11-26",
-        "publisher": "Kharkiv Mayor Ihor Terekhov",
+        "source_id": "KHARKIV-NOVOBAVARSKY-PROSECUTOR-2026-11-26",
+        "publisher": "Kharkiv Regional Prosecutor's Office",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/s/ihor_terekhov/",
+        "url": "https://t.me/prokuratura_kharkiv/31479",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official mayoral updates at 04:56 and 05:12 report two deaths and three injured."
+        "notes": "Direct regional prosecutor's post on the Nov. 26 strike on a high-rise in Novobavarsky district, in which a married couple were killed."
       },
       {
         "source_id": "KHARKIV-UP-2026-11-26",
@@ -12943,7 +12976,7 @@
         "new_value": 2,
         "reason": "Initial incident-level record created from the cited official report and corroborating coverage. No later count revision is currently recorded in this pilot batch. Historical running subtotal includes this death on 2026-11-26.",
         "source_ids": [
-          "KHARKIV-TEREKHOV-2026-11-26",
+          "KHARKIV-NOVOBAVARSKY-PROSECUTOR-2026-11-26",
           "KHARKIV-UP-2026-11-26"
         ],
         "ledger_effective_at": "2026-11-26"
@@ -12981,13 +13014,14 @@
         "source_id": "KOMYSHANY-PROKUDIN-TELEGRAM-2026-11-26",
         "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
         "source_type": "official_social_post",
-        "published_at": null,
-        "url": "https://t.me/s/olexandrprokudin",
+        "published_at": "2026-11-26T09:05:00+02:00",
+        "url": "https://t.me/olexandrprokudin/16770",
         "supports": [
           "death_count",
-          "incident_identity"
+          "incident_identity",
+          "incident_date"
         ],
-        "notes": "Prokudin's official Telegram channel reported the fatal drone attack in Komyshany on Nov. 26."
+        "notes": "Direct Prokudin post confirming that a resident of Komyshany was killed in a Russian drone attack on Nov. 26."
       }
     ],
     "last_verified_date": "2026-11-26",

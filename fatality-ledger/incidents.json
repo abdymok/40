@@ -5777,7 +5777,7 @@
         "source_id": "KREMENCHUK-OVA-2026-10-29-35193",
         "publisher": "Poltava Regional Military Administration head Vitaliy Diakivnych",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-29T12:19:00+03:00",
         "url": "https://t.me/poltavskaOVA/35193",
         "supports": [
           "incident_identity",
@@ -5797,13 +5797,52 @@
           "count_revision"
         ],
         "notes": "Later report raised the death toll to three and injury toll to 32."
+      },
+      {
+        "source_id": "KREMENCHUK-IFAX-2026-10-29-1407",
+        "publisher": "Interfax-Ukraine, citing Poltava Regional Military Administration head Vitaliy Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-10-29T14:07:00+03:00",
+        "url": "https://en.interfax.com.ua/news/general/1228083.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "At 14:07, reports that Diakivnych had raised the death toll from two to three. The article quotes the official update directly."
+      },
+      {
+        "source_id": "KREMENCHUK-UKRINFORM-2026-10-29-1418",
+        "publisher": "Ukrinform, citing Poltava Regional Military Administration head Vitaliy Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-10-29T14:18:00+03:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4179371-death-toll-from-russian-attack-on-kremenchuk-rises-to-three-15-injured.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "At 14:18, reports that Diakivnych said at 13:53 that the death toll had risen to three. The report reconstructs the earlier two-death and injury updates."
+      },
+      {
+        "source_id": "KREMENCHUK-POLICE-2026-10-29-1506",
+        "publisher": "Poltava Regional Police",
+        "source_type": "official_statement",
+        "published_at": "2026-10-29T15:06:00+03:00",
+        "url": "https://pl.npu.gov.ua/news/troie-liudei-zahynuly-deviatnadtsiat-otrymaly-poranennia-politsiia-ta-sbu-poltavshchyny-dokumentuiut-naslidky-vorozhoho-obstrilu",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_identity"
+        ],
+        "notes": "Official police report confirms three people killed in the Kremenchuk apartment-building strike and 32 injured, including six children."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING-REV-001",
-        "recorded_at": "2026-10-29",
+        "recorded_at": "2026-10-29T12:19:00+03:00",
         "old_value": null,
         "new_value": 2,
         "reason": "The initial Poltava Regional Military Administration update reported two people killed in the apartment-building strike.",
@@ -5814,11 +5853,14 @@
       },
       {
         "revision_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING-REV-002",
-        "recorded_at": "2026-10-29T20:00:00+02:00",
+        "recorded_at": "2026-10-29T13:53:00+03:00",
         "old_value": 2,
         "new_value": 3,
-        "reason": "Suspilne Poltava reported that the toll had risen to three. The final three-death figure is included in the historical 148-to-167 transition.",
+        "reason": "Poltava Regional Military Administration head Vitaliy Diakivnych reported at 13:53 that the death toll had risen from two to three. Interfax reported the update at 14:07, Ukrinform at 14:18, and Poltava Regional Police independently confirmed three deaths at 15:06. Suspilne's later 20:00 report records the final injury toll of 32. The final three-death figure is included in the historical 148-to-167 transition.",
         "source_ids": [
+          "KREMENCHUK-IFAX-2026-10-29-1407",
+          "KREMENCHUK-UKRINFORM-2026-10-29-1418",
+          "KREMENCHUK-POLICE-2026-10-29-1506",
           "KREMENCHUK-SUSPILNE-2026-10-29"
         ],
         "ledger_effective_at": "2026-10-29"

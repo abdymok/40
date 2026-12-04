@@ -1156,13 +1156,13 @@
         "publisher": "State Emergency Service of Ukraine, Zaporizhia region",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/dsns_telegram",
+        "url": "https://t.me/dsns_telegram/77201",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial rescue-operation update on Oct. 11 reported 20 deaths, including four children."
+        "notes": "Direct DSNS post from Oct. 11 reporting the updated death toll in Zaporizhia."
       },
       {
         "source_id": "ZAP-10-UP-2026-10-11",
@@ -1453,12 +1453,12 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/vitaliy_klitschko/7874",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Official mayoral updates initially reported one death and later two."
+        "notes": "Direct Klitschko post at 06:46 on Oct. 14, updating casualties from the overnight Oct. 13 attack."
       },
       {
         "source_id": "KYIV-13-PROSECUTOR-THREE-DESNIANSKY-2026-10-14",
@@ -2394,13 +2394,13 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/vitaliy_klitschko/7894",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Mayor's updates at 00:15 and 01:11 reported one death and identified the victim as a 21-year-old woman."
+        "notes": "Direct Klitschko post at 21:15 on Oct. 19, reporting one person killed in the Kyiv attack."
       },
       {
         "source_id": "KYIV-19-CENSOR-2026-10-19",
@@ -2861,13 +2861,13 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/vitaliy_klitschko/7929",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "At 09:16, the mayor reported two people killed and two injured in the high-rise strike."
+        "notes": "Direct Klitschko post forwarded by Kyiv City Military Administration on Oct. 21, reporting the high-rise strike in Sviatoshynsky district."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -4763,15 +4763,15 @@
       },
       {
         "source_id": "DNIPRO-STATION-DAY-OF-MOURNING-2026-10-30",
-        "publisher": "Dnipropetrovsk Regional Military Administration / city mourning report",
-        "source_type": "official_statement",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
         "published_at": null,
-        "url": "https://t.me/dnipropetrovskaODA",
+        "url": "https://www.ukrinform.ua/rubric-regions/4179589-u-dnipri-kilkist-zagiblih-cerez-udar-rf-po-zaliznicnomu-vokzalu-zrosla-do-15.html",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "On Oct. 30, reports the death of a 40-year-old man in hospital, raising the toll from 14 to 15."
+        "notes": "Ukrinform reports that a 40-year-old man died in hospital on Oct. 30, raising the Dnipro railway-station strike toll from 14 to 15. The original ODA Telegram post URL was not recovered."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -5678,16 +5678,16 @@
     "sources": [
       {
         "source_id": "IZIUM-SYNEHUBOV-2026-11-02",
-        "publisher": "Kharkiv Regional Military Administration head Oleh Syniehubov",
-        "source_type": "official_social_post",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_statement",
         "published_at": null,
-        "url": "https://t.me/synegubov",
+        "url": "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-27-postrazhdaly-sered-nykh-dity-politsiia-kharkivshchyny-dokumentuie-naslidky-rosiiskoho-obstrilu",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional updates on the morning attack and the one confirmed death."
+        "notes": "The National Police report confirms one person killed and 27 injured in the Nov. 2 strike on Izium. The original Syniehubov Telegram post URL was not recovered."
       },
       {
         "source_id": "IZIUM-UKRINFORM-2026-11-02",
@@ -7333,13 +7333,13 @@
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/dnipropetrovskaODA",
+        "url": "https://t.me/dnipropetrovskaODA/33234",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional report of one person killed in Nikopol district on Nov. 8."
+        "notes": "Direct Hanzha post at 22:52 on Nov. 8, reporting the death in Nikopol district."
       },
       {
         "source_id": "NIKOPOL-08-UKRINFORM-2026-11-08",
@@ -7636,16 +7636,16 @@
     "sources": [
       {
         "source_id": "LADYZHYN-ZABOLOTNA-2026-11-10",
-        "publisher": "Vinnytsia Regional Military Administration head Natalia Zabolotna",
-        "source_type": "official_social_post",
+        "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets",
+        "source_type": "news_report",
         "published_at": null,
-        "url": "https://t.me/VinnytskaODA",
+        "url": "https://www.ukrinform.ua/rubric-regions/4183217-u-ladizini-vnaslidok-ataki-droniv-zaginuli-dvoe-ludej.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of two deaths in the overnight attack."
+        "notes": "Ukrinform reports two deaths in Ladyzhyn on Nov. 10, citing Zabolotna and Kolomiiets. The original ODA Telegram post URL was not recovered."
       },
       {
         "source_id": "LADYZHYN-UP-2026-11-10",
@@ -8887,16 +8887,16 @@
     "sources": [
       {
         "source_id": "DRUZHKIVKA-FILASHKIN-2026-11-16",
-        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "official_social_post",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_statement",
         "published_at": null,
-        "url": "https://t.me/VadymFilashkin",
+        "url": "https://npu.gov.ua/news/chetvero-liudei-zahynuly-ta-chetvero-postrazhdaly-cherez-obstrily-donechchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official casualty update reports three people killed in Druzhkivka on Nov. 15."
+        "notes": "The National Police report confirms three deaths in Druzhkivka in the Nov. 15 attack. The original Filashkin Telegram post URL was not recovered."
       },
       {
         "source_id": "DRUZHKIVKA-IFAX-2026-11-16",
@@ -8956,16 +8956,16 @@
     "sources": [
       {
         "source_id": "LVIVKA-FILASHKIN-2026-11-16",
-        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
-        "source_type": "official_social_post",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_statement",
         "published_at": null,
-        "url": "https://t.me/VadymFilashkin",
+        "url": "https://npu.gov.ua/news/chetvero-liudei-zahynuly-ta-chetvero-postrazhdaly-cherez-obstrily-donechchyny",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official casualty update reports one person killed in Lvivka."
+        "notes": "The National Police report confirms one death in Lvivka in the Nov. 15 attack. The original Filashkin Telegram post URL was not recovered."
       },
       {
         "source_id": "LVIVKA-IFAX-2026-11-16",
@@ -9038,15 +9038,15 @@
       },
       {
         "source_id": "CHERNIHIV-CHAUS-2026-11-17",
-        "publisher": "Chernihiv Regional Military Administration head Viacheslav Chaus",
-        "source_type": "official_social_post",
+        "publisher": "Chernihiv City Council, citing Regional Administration head Viacheslav Chaus",
+        "source_type": "official_statement",
         "published_at": "2026-11-17T09:11:00+02:00",
-        "url": "https://t.me/chernigivskaODA",
+        "url": "https://chernigiv-rada.gov.ua/news/id-172754",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "At 09:11 on Nov. 17, Chaus reported that a third man had died in hospital. The first two deaths were already counted."
+        "notes": "Chernihiv City Council's Nov. 17 update reports three deaths in the city, including a third person who died in hospital. The original Chaus Telegram post URL was not recovered."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -9094,13 +9094,13 @@
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/dnipropetrovskaODA",
+        "url": "https://t.me/dnipropetrovskaODA/33376",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official morning update at 08:19 reports one death and three injured."
+        "notes": "Direct Hanzha post cited in the Nov. 16 chronology entry. The entry displays its publication time as 07:19 Kyiv time."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -10104,15 +10104,15 @@
       },
       {
         "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-FOLLOWUPS",
-        "publisher": "Zaporizhia Regional Military Administration, acting head Mykhailo Semikin",
-        "source_type": "official_social_post",
+        "publisher": "Radio Free Europe/Radio Liberty, citing Zaporizhia Regional Military Administration acting head Mykhailo Semikin",
+        "source_type": "news_report",
         "published_at": null,
-        "url": "https://t.me/zoda_gov_ua",
+        "url": "https://www.radiosvoboda.org/a/news-zaporizhzhia-kombinovana-ataka-rf-zahyblyi-11-postrazhdalyh/33900136.html",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Follow-up updates at 08:52 and 09:47 reported a second death, a woman, and raised the injury toll from nine to 18."
+        "notes": "Radio Free Europe/Radio Liberty reports Semikin's later update that a woman also died, raising the toll to two. The original follow-up Telegram post URL was not recovered."
       },
       {
         "source_id": "ZAP-INDUSTRIAL-CHANGELOG-2026-11-17",
@@ -10563,25 +10563,25 @@
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/vitaliy_klitschko",
+        "url": "https://t.me/vitaliy_klitschko/8194",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial mayoral report at 07:27 said three people had been killed."
+        "notes": "Direct Klitschko post at 07:27 on Nov. 20, reporting three deaths in the Kyiv attack."
       },
       {
         "source_id": "KYIV-BALLISTIC-KORETSKY-2026-11-20-1032",
-        "publisher": "Prime Minister Serhiy Koretsky, relayed by Ukraine Сейчас",
-        "source_type": "official_statement",
+        "publisher": "Radio Free Europe/Radio Liberty, quoting Prime Minister Serhiy Koretsky",
+        "source_type": "news_report",
         "published_at": null,
-        "url": "https://t.me/+kR-aDD3bVXpmNDY6",
+        "url": "https://www.radiosvoboda.org/a/rosiya-ukrayina-zahroza-viyny/31703318/lbl0lbi476072.html",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "10:32 update reported six deaths in Kyiv within eight deaths nationwide. The two Lviv deaths and first three Kyiv deaths were already counted."
+        "notes": "Radio Free Europe/Radio Liberty's Nov. 20 live update quotes Koretsky's 10:32 statement, reporting six deaths in Kyiv and eight nationwide. The original invite-only Telegram link was removed and this public report is linked instead."
       },
       {
         "source_id": "KYIV-BALLISTIC-IFAX-2026-11-20-1532",
@@ -10993,12 +10993,12 @@
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/tkachenkotymur",
+        "url": "https://t.me/tkachenkotymur/3130",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Official report of the death and rescue from rubble."
+        "notes": "Direct Tkachenko post at 16:42 on Nov. 22, reporting one death in Bila Tserkva district."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -11335,12 +11335,12 @@
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/tkachenkotymur",
+        "url": "https://t.me/tkachenkotymur/3128",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Official regional reporting on the supermarket strike and casualty updates."
+        "notes": "Direct Tkachenko post at 20:44 on Nov. 22, reporting the death in Vyshneve."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -12517,12 +12517,12 @@
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
         "published_at": "2026-11-25T06:29:00+02:00",
-        "url": "https://t.me/tkachenkotymur",
+        "url": "https://t.me/tkachenkotymur/3147",
         "supports": [
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of the death and parking-area fire."
+        "notes": "Direct Tkachenko post at 06:29 on Nov. 25, reporting two deaths in Bila Tserkva."
       },
       {
         "source_id": "BILA-TSERKVA-UP-2026-11-25",
@@ -14623,29 +14623,6 @@
     "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMikin-1647",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T16:47:00+02:00",
-        "url": "https://t.me/zoda_gov_ua",
-        "supports": [
-          "incident_identity",
-          "incident_date"
-        ],
-        "notes": "Semikin reported that a 15-year-old boy sought medical assistance at the strike site. The specific post URL was not recovered."
-      },
-      {
-        "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMikin-1705",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T17:05:00+02:00",
-        "url": "https://t.me/zoda_gov_ua",
-        "supports": [
-          "incident_identity"
-        ],
-        "notes": "Semikin reported five injured people, including a 15-year-old boy, a 41-year-old man and three women aged 41, 42 and 48. Two were taken to hospital. This update concerns the same strike."
-      },
-      {
         "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMikin-1710",
         "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
         "source_type": "official_social_post",
@@ -14995,13 +14972,13 @@
         "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
         "source_type": "official_social_post",
         "published_at": "2026-12-03T00:19:00+02:00",
-        "url": "https://t.me/zoda_gov_ua",
+        "url": "https://t.me/zoda_gov_ua/69567",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Regional-administration channel report of one man killed in Novooleksandrivka. A direct post link is preserved as a separate source record."
+        "notes": "Direct Semikin post at 00:03 on Dec. 3, reporting the death in Novooleksandrivka."
       },
       {
         "source_id": "ZAP-NOVOOLEKSANDRIVKA-2026-12-03-SEMikin-69567",

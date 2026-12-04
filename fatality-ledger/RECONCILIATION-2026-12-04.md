@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 297 — Censor.NET Bila Tserkva report date
+
+Added date-only `published_at: 2026-11-25` to `BILA-TSERKVA-CENSOR-2026-11-25`. Censor.NET's original Ukrainian page displays Nov. 25 at 06:45, but does not specify the timezone. The ledger therefore records the date only and preserves the displayed time in the note. Advanced the incident's verification date to Dec. 4 and regenerated the CSV because `last_verified_date` is exported.
+
+The one-death incident toll and historical-inclusion status are unchanged. No incident, source, revision, public minimum, daily total or facility count changed.
+
 ## Stage 296 — Reuters original Komyshuvakha dispatch timestamp
 
 Added `published_at: 2026-11-02T17:28:45Z` to `KOMYSH-REUTERS-2026-11-02`. Reuters' page displays the original publication at 5:28 p.m. on Nov. 2 and notes a Nov. 3 update. The source note now distinguishes the original 18-death dispatch from the later updated article. The incident's `last_verified_date` was already Dec. 4, so no exported field changed and the CSV did not require regeneration.
@@ -859,7 +865,7 @@ Inventory after Stage 254:
 
 ## Resume point
 
-Current resume point: [Stage 272](STAGE-272-CHECKPOINT.md). Continue the source-date audit across the 84 remaining records with null `published_at` values, using direct post or article-page evidence and preserving date-only precision where appropriate. The sole unresolved historical-inclusion question remains the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward (Stage 227). The Sloviansk taxi-driver report remains an uncounted held candidate pending a primary event-date or identity link (Stage 228). The facility-overlap review is consolidated in Stage 236, and the one-source incident queue is closed in Stage 224. Do not repeat the completed 80→148 and 148→421 public-minimum bridges or the October 22 reconciliation. No balancing adjustment is authorized.
+Current resume point: [Stage 272](STAGE-272-CHECKPOINT.md). Continue the source-date audit across the 83 remaining records with null `published_at` values, using direct post or article-page evidence and preserving date-only precision where appropriate. The sole unresolved historical-inclusion question remains the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward (Stage 227). The Sloviansk taxi-driver report remains an uncounted held candidate pending a primary event-date or identity link (Stage 228). The facility-overlap review is consolidated in Stage 236, and the one-source incident queue is closed in Stage 224. Do not repeat the completed 80→148 and 148→421 public-minimum bridges or the October 22 reconciliation. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

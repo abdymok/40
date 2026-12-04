@@ -14617,8 +14617,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on a three-storey residential building in Dniprovsky district, Zaporizhia, on Dec. 2 killed four people. The toll was initially reported as two and later revised to four. This is separate from the evening strike in Oleksandrivsky district and one further death in the citywide police total that remains unassigned to a site.",
-    "documented_deaths": 4,
+    "incident_description": "A Russian strike on a three-storey residential building in Dniprovsky district, Zaporizhia, on Dec. 2 killed five people. The toll was initially reported as two, then four, and finally five. A Dec. 3 follow-up by Patrol Police Department chief Oleksiy Biloshytsky allocated the sixth death in the city's six-person total to this building; one person was killed in a separate strike in Oleksandrivsky district.",
+    "documented_deaths": 5,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
@@ -14685,9 +14685,37 @@
           "incident_date"
         ],
         "notes": "Independent report confirms four deaths in the Dniprovsky district building strike."
+      },
+      {
+        "source_id": "ZAP-POLICE-2026-12-03-1002",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T10:02:00+02:00",
+        "url": "https://t.me/UA_National_Police/83603",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "The National Police reported that Russian guided-bomb attacks on Zaporizhia city the previous day killed six people, two men and four women. The statement separately reported one man killed in Novooleksandrivka. This source revises the city toll from five to six; the Novooleksandrivka death is not included in this record."
+      },
+      {
+        "source_id": "ZAP-PATROL-2026-12-03-2220",
+        "publisher": "Oleksiy Biloshytsky, head of the Patrol Police Department",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T22:20:00+02:00",
+        "url": "https://t.me/OBiloshytskiy/3005",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Biloshytsky reported that five people were killed in the residential-building strike in Zaporizhia and one in a separate private-house strike, resolving the previously unassigned sixth death in the city's six-person Dec. 2 toll to the Dniprovsky district building incident."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED-REV-001",
@@ -14711,6 +14739,18 @@
           "ZAP-ZAPORIZHIA-2026-12-03-INTERFAX-4-DEATHS"
         ],
         "ledger_effective_at": "2026-12-03"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED-REV-003",
+        "recorded_at": "2026-12-04T09:28:45+02:00",
+        "old_value": 4,
+        "new_value": 5,
+        "reason": "Patrol Police Department chief Oleksiy Biloshytsky's Dec. 3, 22:20 report says five people were killed in the residential-building strike and one in a separate private-house strike. This resolves the previously unassigned sixth death in the city's six-person Dec. 2 toll to the Dniprovsky district building. The death is reallocated from the citywide residual, not added again; the city total remains six, comprising five at the building and one in the Oleksandrivsky district private sector.",
+        "source_ids": [
+          "ZAP-POLICE-2026-12-03-1002",
+          "ZAP-PATROL-2026-12-03-2220"
+        ],
+        "ledger_effective_at": "2026-12-04"
       }
     ]
   },
@@ -14793,50 +14833,6 @@
         "source_ids": [
           "ZAP-OLEKSANDRIVSKY-2026-12-02-SEMIKIN-2012",
           "ZAP-ZAPORIZHIA-2026-12-02-LB-PRIVATE-SECTOR-DEATH"
-        ],
-        "ledger_effective_at": "2026-12-03"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-CITYWIDE-RESIDUAL",
-    "incident_date": "2026-12-02",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": null,
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "One additional person was included in the National Police's six-person citywide death toll for the Dec. 2 attacks on Zaporizhia. Four deaths are assigned to the Dniprovsky district building strike and one to the separate Oleksandrivsky district private-sector strike. The police report does not identify the site of the sixth death, so it remains a citywide residual rather than being assigned to either incident.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-POLICE-2026-12-03-1002",
-        "publisher": "National Police of Ukraine",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-03T10:02:00+02:00",
-        "url": "https://t.me/UA_National_Police/83603",
-        "supports": [
-          "death_count",
-          "count_revision",
-          "incident_identity",
-          "incident_date"
-        ],
-        "notes": "The National Police reported that Russian guided-bomb attacks on Zaporizhia city the previous day killed six people, two men and four women. The statement separately reported one man killed in Novooleksandrivka. This source revises the city toll from five to six; the Novooleksandrivka death is not included in this record."
-      }
-    ],
-    "last_verified_date": "2026-12-03",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-CITYWIDE-RESIDUAL-REV-001",
-        "recorded_at": "2026-12-03T10:02:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The National Police reported six people killed in the Dec. 2 attacks on Zaporizhia city. Four are assigned to the Dniprovsky district building strike and one to the separate Oleksandrivsky district private-sector strike. The sixth is not assigned to a site in the police statement and is recorded as a citywide residual, not merged into either known incident.",
-        "source_ids": [
-          "ZAP-POLICE-2026-12-03-1002"
         ],
         "ledger_effective_at": "2026-12-03"
       }

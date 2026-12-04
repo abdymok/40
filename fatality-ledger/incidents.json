@@ -13772,7 +13772,7 @@
       "region": "Vinnytsia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack in Vinnytsia region on Nov. 29 killed a man and a woman. A residential building was damaged and two minibuses caught fire nearby. The report did not identify the community or settlement.",
+    "incident_description": "A Russian attack on a residential building in one of the communities near Vinnytsia on Nov. 29 killed a 34-year-old man and a 53-year-old woman. Vinnytsia Regional Police identified the man as the husband of an injured woman and the older woman as her mother. The woman was also injured. Two minibuses caught fire nearby. Local reporting places the fatal attack in a community near Vinnytsia, but the settlement remains unnamed.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -13815,9 +13815,52 @@
           "incident_date"
         ],
         "notes": "Provides broader reporting on the Nov. 29 attacks; used as corroborating coverage."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-POLICE",
+        "publisher": "Vinnytsia Regional Police, Nov. 29, 18:07",
+        "source_type": "official_statement",
+        "published_at": "2026-11-29T18:07:00+02:00",
+        "url": "https://vn.npu.gov.ua/news/vnaslidok-vorozhoi-ataky-na-vinnychchyni-ie-zahybli-ta-poranena-politsiia-pratsiuie-na-mistsi-podii",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Identifies the dead as the 34-year-old husband of the injured woman and her 53-year-old mother. The woman was injured. A residential building was damaged and two minibuses caught fire nearby."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-VINBAZAR",
+        "publisher": "Vinbazar, Nov. 29, 16:51, updated",
+        "source_type": "news_report",
+        "published_at": "2026-11-29T16:51:00+02:00",
+        "url": "https://vinbazar.com/news/podiyi/cholovik-ta-jinka-zaginuli-vnaslidok-vorojo-ataki-na-vinnichchini",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "An update says the fatal attack occurred in one of the communities near Vinnytsia. It identifies the victims as the injured woman's 34-year-old husband and 53-year-old mother. The settlement is not named."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-SUSPILNE",
+        "publisher": "Suspilne Vinnytsia, Nov. 29",
+        "source_type": "news_report",
+        "published_at": null,
+        "url": "https://suspilne.media/vinnytsia/1459172-sist-atak-za-dobu-prokuratura-vidkrila-provadzennia-cherez-obstrili-vinniccini/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that a drone struck a residential building in one of the suburban villages, killing a man and woman and lightly injuring a relative. The village is not named."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-001",
@@ -13831,6 +13874,19 @@
           "VINNYTSIA-2026-11-29-REUTERS"
         ],
         "ledger_effective_at": "2026-11-29"
+      },
+      {
+        "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-002",
+        "recorded_at": "2026-12-04",
+        "old_value": "A Russian attack in Vinnytsia region on Nov. 29 killed a man and a woman. A residential building was damaged and two minibuses caught fire nearby. The report did not identify the community or settlement.",
+        "new_value": "A Russian attack on a residential building in one of the communities near Vinnytsia on Nov. 29 killed a 34-year-old man and a 53-year-old woman. Vinnytsia Regional Police identified the man as the husband of an injured woman and the older woman as her mother. The woman was also injured. Two minibuses caught fire nearby. Local reporting places the fatal attack in a community near Vinnytsia, but the settlement remains unnamed.",
+        "reason": "Dec. 4 source review added Vinnytsia Regional Police, Vinbazar and Suspilne corroboration. Police identifies the dead as the 34-year-old husband of the injured woman and her 53-year-old mother. Local reporting narrows the location to one of the communities near Vinnytsia, but does not name the settlement. The two-death count is unchanged and no new facility group is added.",
+        "source_ids": [
+          "VINNYTSIA-2026-11-29-POLICE",
+          "VINNYTSIA-2026-11-29-VINBAZAR",
+          "VINNYTSIA-2026-11-29-SUSPILNE"
+        ],
+        "ledger_effective_at": "2026-12-04"
       }
     ]
   },

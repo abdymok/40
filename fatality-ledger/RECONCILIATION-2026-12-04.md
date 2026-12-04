@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 698 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 700 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -300,9 +300,34 @@ Inventory after Stage 243:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Oct. 14 district split unless new contradictory evidence appears.
+## Stage 244 — Izium public-health-centre OHCHR and victim-identity corroboration
+
+The Oct. 29 Izium public-health-centre incident record already had Interfax and Ukrinform reports of five female employees killed, but it lacked the October OHCHR verification and the later Suspilne report naming the five women.
+
+Added both sources directly to the incident record:
+- OHCHR's October 2026 report independently lists five women killed and 13 civilian injuries.
+- Suspilne Kharkiv's Nov. 6 report, citing the Ministry of Health and colleagues, names all five women and confirms their employment at the public-health institution.
+
+Updated the incident's evidence classification from `media_reported` to `official_and_media`, linked both sources to the 4→5 revision, and advanced `last_verified_date` to Dec. 4. The local reports give 14 injured, while OHCHR lists 13 civilian injuries. This is retained as a separate verification difference and does not affect the fatality toll. The separate 59-year-old woman killed in another Izium attack on Oct. 29 remains a different incident.
+
+Updated the October chronology and OHCHR cross-check, regenerated `incident-ledger.csv`, and refreshed the README, reconciliation and historical-inclusion queue.
+
+The five-death toll and the established exclusion from the historical 421 public subtotal remain unchanged.
+
+Inventory after Stage 244:
+- 228 incident records.
+- 700 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Izium five-woman verification unless new evidence changes the count.
 ## Resume point
 
-Current resume point: [Stage 243](STAGE-243-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 244](STAGE-244-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

@@ -4,6 +4,15 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 268 — Sloviansk Oct. 17–18 Ukrainska Pravda publication times
+
+Added explicit article-page byline timestamps to two previously undated sources in the Oct. 17 Sloviansk high-rise strike record:
+
+- `SLOVIANSK-17-UP-2026-10-17`: `2026-10-17T08:50:00+03:00`, initial one-death, 10-injured report.
+- `SLOVIANSK-17-UP-2026-10-18`: `2026-10-18T12:34:00+03:00`, interim six-death citywide update.
+
+The second report concerns multiple Sloviansk strikes and is not the final toll for this single high-rise incident. The incident's final nine-death toll, its Oct. 21 first confirmed subtotal inclusion and the separate three-death private-sector incident remain unchanged.
+
 ## Stage 267 — Desniansky DSNS initial rescue-update date
 
 Added date-only `published_at: 2026-10-07` to `DESNIANSKY-DSNS-2026-10-07-76916`. A contemporaneous Oct. 7 mirror reproduces the official DSNS post, while Interfax's 00:18 Oct. 8 report cites the same Telegram item. These establish the post's date but not its exact publication time, so no time was inferred.

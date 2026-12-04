@@ -2197,26 +2197,26 @@
         "source_id": "SLOVIANSK-17-UP-2026-10-17",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-17T08:50:00+03:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/17/8058460/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial report said one person killed and 10 injured; rescue operations continued."
+        "notes": "Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 17 at 08:50 Kyiv time. It reports the initial one-death, 10-injured toll in the 03:40 FAB-250 strike; rescue operations continued."
       },
       {
         "source_id": "SLOVIANSK-17-UP-2026-10-18",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-18T12:34:00+03:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/18/8058595/",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Reports the toll rose to six on Oct. 18."
+        "notes": "Ukrainska Pravda's article page gives an explicit byline timestamp of Oct. 18 at 12:34 Kyiv time. It reports six deaths across Sloviansk airstrikes and drone attacks on Oct. 17. This is an interim citywide update, not the final nine-death toll of this specific high-rise strike."
       },
       {
         "source_id": "SLOVIANSK-17-IFAX-2026-10-21",

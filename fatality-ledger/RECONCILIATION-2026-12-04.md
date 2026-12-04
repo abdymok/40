@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 265 — Solomiansky shop-strike Ukrainska Pravda archive time
+
+Added `published_at: 2026-10-08T11:44:00+03:00` to `SOLOMIANSKY-SHOP-UP-2026-10-08`. Ukrainska Pravda's English and Ukrainian Oct. 8 archives list the report at 11:44 Kyiv time and mark it as updated. The archive does not establish the original first-publication time, so the source note explicitly identifies this as the archive-visible update time.
+
+The source's casualty sequence remains unchanged: the report initially said two people were killed and was updated after police identified three. The incident toll remains three. No public-subtotal inclusion decision or aggregate changed.
+
 ## Stage 264 — clarify revision effective-date nulls
 
 A direct field audit confirms that all 305 revision entries have a `recorded_at` value. The 59 null values are exclusively null `ledger_effective_at` dates, meaning no separate public-subtotal inclusion date is assigned to those interim, superseded, excluded or otherwise non-additive revisions. They are not missing source timestamps or missing revision records.

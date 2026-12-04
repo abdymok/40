@@ -938,14 +938,14 @@
         "source_id": "SOLOMIANSKY-SHOP-UP-2026-10-08",
         "publisher": "Ukrainska Pravda, citing Kyiv Mayor Vitali Klitschko and Kyiv police",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-08T11:44:00+03:00",
         "url": "https://www.pravda.com.ua/eng/news/2026/10/08/8057019/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports two deaths initially, then police update identifying three victims killed in the shop strike."
+        "notes": "Ukrainska Pravda's English and Ukrainian Oct. 8 archives list this report at 11:44 Kyiv time and mark it as updated. This is the archive-visible update time, not a verified original first-publication time. The report initially said two people were killed and was updated after police identified three victims."
       },
       {
         "source_id": "SOLOMIANSKY-SHOP-UKRINFORM-2026-10-08",

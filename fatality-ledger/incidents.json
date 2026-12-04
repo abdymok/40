@@ -2501,9 +2501,37 @@
           "incident_date"
         ],
         "notes": "Mayor reported one killed and four injured at 10:18 on Oct. 20."
+      },
+      {
+        "source_id": "HOLOSIIVSKY-INTERFAX-2026-10-20-1029",
+        "publisher": "Interfax-Ukraine, citing Kyiv Mayor Vitali Klitschko",
+        "source_type": "news_report",
+        "published_at": "2026-10-20T10:29:00+03:00",
+        "url": "https://interfax.com.ua/news/general/1223001.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Interfax report published at 10:29 confirms that one person was killed and four injured when a UAV fell near a filling station in Holosiivsky district, citing Mayor Vitali Klitschko."
+      },
+      {
+        "source_id": "HOLOSIIVSKY-SUSPILNE-2026-10-20",
+        "publisher": "Suspilne Kyiv, citing Kyiv city authorities",
+        "source_type": "news_report",
+        "published_at": "2026-10-20",
+        "url": "https://suspilne.media/kyiv/1432351-u-kievi-dron-vpav-bila-azs-odna-ludina-zaginula-e-poraneni-aki-naslidki-rosijskoi-ataki-na-stolicu/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed when a drone fell near a filling station in Holosiivsky district on Oct. 20; its later citywide account gives seven injured in the incident, reflecting subsequent updates."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL-REV-001",
@@ -2871,9 +2899,37 @@
           "incident_date"
         ],
         "notes": "Direct Klitschko post forwarded by Kyiv City Military Administration on Oct. 21, reporting the high-rise strike in Sviatoshynsky district."
+      },
+      {
+        "source_id": "SVIATOSHYNSKY-KYIVCITY-ADMIN-2026-10-21-0918",
+        "publisher": "Kyiv City Administration, via Dniprovskyi District State Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-10-21T09:18:00+03:00",
+        "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-21-zhovtnia",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official city attack timeline records at 09:18 that two people were killed in Sviatoshynsky district in the morning attack and two were injured; the post links to Mayor Vitali Klitschko's Telegram update."
+      },
+      {
+        "source_id": "SVIATOSHYNSKY-KYIV-HEALTH-DEPT-2026-10-21-1044",
+        "publisher": "Kyiv City Health Department",
+        "source_type": "official_statement",
+        "published_at": "2026-10-21T10:44:00+03:00",
+        "url": "https://health.kyivcity.gov.ua/news/u-sviatoshynskomu-raioni-kyieva-vnaslidok-rankovoi-rosiiskoi-ataky-zahynuly-dvoie-liudei",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Official health department report published at 10:44 confirms that two people were killed in the Oct. 21 morning attack in Sviatoshynsky district and two injured people were hospitalized."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE-REV-001",

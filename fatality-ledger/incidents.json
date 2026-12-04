@@ -13766,8 +13766,39 @@
     "incident_description": "Russian attacks on Kharkiv region killed two people on a road near Dovzhyk. The regional administration included the deaths in its four-fatality toll for the previous day, with the other two deaths occurring in a separate strike in Kharkiv.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DOVZHYK-KHARKIV-TIMES-2026-11-25",
+        "publisher": "Kharkiv Times, citing Zolochiv Settlement Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-11-25",
+        "url": "https://times.kharkiv.ua/2026/11/25/rosiyani-znovu-vbili-dvoh-lyudej-v-avtivtsi-na-harkivshhini/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that a burned car with two bodies was found on the Myronivka–Dovzhyk road on Nov. 25, citing Zolochiv Settlement Military Administration. The report says the victims may have been a local married couple and that forensic identification was pending."
+      },
+      {
+        "source_id": "DOVZHYK-PROSECUTOR-TELEGRAM-2026-11-25",
+        "publisher": "Kharkiv Regional Prosecutor's Office",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-25T18:14:00+02:00",
+        "url": "https://t.me/prokuratura_kharkiv/31488",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Direct Telegram post by the regional prosecutor's office. It reports a burned car found on the road between Myronivka and Dovzhyk with the remains of two people inside, preliminarily a 54-year-old man and a 51-year-old woman from Zolochiv."
+      },
       {
         "source_id": "DOVZHYK-KHARKIV-ODA-2026-11-26-138096",
         "publisher": "Kharkiv Regional Military Administration",
@@ -13782,7 +13813,7 @@
         "notes": "Regional administration reported two people killed on a road near Dovzhyk on Nov. 25 and distinguished them from two people killed in a separate Kharkiv city strike."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-DOVZHYK-2026-11-25-ROAD-ATTACK-REV-001",

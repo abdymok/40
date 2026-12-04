@@ -7735,13 +7735,13 @@
         "source_id": "PUTYVL-UNN-2026-11-04",
         "publisher": "UNN",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-04",
         "url": "https://unn.ua/en/news/russian-drone-attacks-house-in-sumy-region-woman-killed-her-husband-injured",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Reports the woman killed and her husband injured."
+        "notes": "UNN's original English and Ukrainian article pages are dated 4 November 2026 and display 21:22 Kyiv time. The page does not specify a UTC offset, so the ledger records publication date only and does not infer an offset."
       }
     ],
     "last_verified_date": "2026-12-04",

@@ -6999,8 +6999,22 @@
     "incident_description": "A Russian FPV drone killed one civilian in Kramatorsk on Nov. 3. This is separate from the Nov. 2 Kramatorsk deaths and from the four-bomb strike in Yasnohirka.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "KRAMATORSK-FPV-DRSA-2026-11-04",
+        "publisher": "Donetsk Regional State Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-11-04T09:55:00+02:00",
+        "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-4-lystopada",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Regional administration's Nov. 4 morning operational report says three FPV-drone strikes in Kramatorsk killed one person and damaged a private house and two cars. This corroborates the separate Nov. 3 Kramatorsk fatality."
+      },
       {
         "source_id": "KRAMATORSK-FPV-NPU-2026-11-04",
         "publisher": "National Police of Ukraine, Donetsk region",
@@ -7013,9 +7027,23 @@
           "incident_date"
         ],
         "notes": "Official police report published Nov. 4 says an FPV drone killed a civilian in Kramatorsk; the same report separately identifies the Yasnohirka bomb-attack death."
+      },
+      {
+        "source_id": "KRAMATORSK-FPV-NOVOSTI-DN-2026-11-08",
+        "publisher": "Novosti Donbassa, citing Kramatorsk City Council",
+        "source_type": "news_report",
+        "published_at": "2026-11-08T22:44:00+02:00",
+        "url": "https://novosti.dn.ua/news/406739-za-pyat-dib-kramatorska-gromada-zaznala-34-obstriliv-devyatero-zagyblyh-i-12-poranenyh/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Retrospective report on Nov. 3–7 attacks says an FPV drone hit a private house in Kramatorsk on Nov. 3 and killed a man. It cites Kramatorsk City Council and distinguishes the same-day Yasnohirka aerial-bomb fatality."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-03-FPV-STRIKE-REV-001",

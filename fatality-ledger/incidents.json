@@ -12218,6 +12218,51 @@
     ]
   },
   {
+    "incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
+    "incident_date": "2026-11-25",
+    "location": {
+      "settlement": "Horodnia",
+      "district": "Chernihiv district",
+      "region": "Chernihiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a sawmill in Horodnia on Nov. 25, injuring three men. One of the injured men, a local resident aged about 40, later died in hospital, Horodnia community head Andrii Bohdan told Suspilne Chernihiv.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "HORODNIA-SAWMILL-SUSPILNE-2026-11-27",
+        "publisher": "Suspilne Chernihiv, citing Horodnia community head Andrii Bohdan",
+        "source_type": "news_report",
+        "published_at": "2026-11-27",
+        "url": "https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that one of three men injured in the Nov. 25 sawmill attack died in hospital. Horodnia community head Andrii Bohdan confirmed the death and said the man was about 40 and lived in Horodnia."
+      }
+    ],
+    "last_verified_date": "2026-12-04",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK-REV-001",
+        "recorded_at": "2026-12-04",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the incident ledger after the Dec. 4 audit found Suspilne's Nov. 27 report that one of three men injured in the Nov. 25 sawmill attack died in hospital. Horodnia community head Andrii Bohdan confirmed the death. The incident toll is established, but the surviving Nov. 27 public snapshot and later project subtotal do not establish whether this death was already included in the public minimum. The revision therefore remains null pending historical-subtotal membership review. No public subtotal change is made.",
+        "source_ids": [
+          "HORODNIA-SAWMILL-SUSPILNE-2026-11-27"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
     "incident_date": "2026-11-25",
     "location": {
@@ -14237,6 +14282,78 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
+    "incident_date": "2026-12-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Mayor Vitali Klitschko's Dec. 2 citywide toll reached nine deaths by 22:08. Eight deaths are already represented by incident records: three at the Dniprovsky district infrastructure strike, two at the Holosiivsky roadway site, one additional Holosiivsky district residual, one at the National Opera and one in Sviatoshynsky district. The ninth death's site and circumstances are not identified in the available official updates. It is recorded once as a citywide residual, not assigned to the unnamed children's medical facility or another damaged site. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The Sviatoshynsky patient who died in hospital at 15:25 is already counted separately.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1718",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T17:18:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8317",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct mayoral update reporting six Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
+      },
+      {
+        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1802",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T18:02:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8319",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Direct mayoral update reporting eight Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
+      },
+      {
+        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-2208",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-02T22:08:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8322",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Direct mayoral update reporting nine Kyiv residents killed citywide, 59 injured and 22 hospitalized. It does not identify the ninth death's site or say that the person died in hospital."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-03T18:13:22+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one citywide residual death to represent the ninth Kyiv resident in Klitschko's 22:08 Dec. 2 citywide toll. Eight deaths are already separately represented by Dniprovsky (three), Holosiivsky roadway (two), Holosiivsky district residual (one), National Opera (one) and Sviatoshynsky (one) records. The ninth death's site and circumstances remain unidentified. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The death was already included in the public minimum, so the public minimum does not change.",
+        "source_ids": [
+          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1718",
+          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1802",
+          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-2208"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
     "incident_date": "2026-12-02",
     "location": {
@@ -14537,78 +14654,6 @@
     ]
   },
   {
-    "incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
-    "incident_date": "2026-12-02",
-    "location": {
-      "settlement": "Kyiv",
-      "district": null,
-      "region": "Kyiv city",
-      "country": "Ukraine"
-    },
-    "incident_description": "Mayor Vitali Klitschko's Dec. 2 citywide toll reached nine deaths by 22:08. Eight deaths are already represented by incident records: three at the Dniprovsky district infrastructure strike, two at the Holosiivsky roadway site, one additional Holosiivsky district residual, one at the National Opera and one in Sviatoshynsky district. The ninth death's site and circumstances are not identified in the available official updates. It is recorded once as a citywide residual, not assigned to the unnamed children's medical facility or another damaged site. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The Sviatoshynsky patient who died in hospital at 15:25 is already counted separately.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1718",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T17:18:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko/8317",
-        "supports": [
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Direct mayoral update reporting six Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
-      },
-      {
-        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1802",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T18:02:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko/8319",
-        "supports": [
-          "death_count",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "Direct mayoral update reporting eight Kyiv residents killed citywide. This is an interim aggregate, not a separate incident count."
-      },
-      {
-        "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-2208",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-02T22:08:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko/8322",
-        "supports": [
-          "death_count",
-          "incident_date",
-          "count_revision",
-          "corroboration"
-        ],
-        "notes": "Direct mayoral update reporting nine Kyiv residents killed citywide, 59 injured and 22 hospitalized. It does not identify the ninth death's site or say that the person died in hospital."
-      }
-    ],
-    "last_verified_date": "2026-12-03",
-    "revision_history": [
-      {
-        "revision_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL-REV-001",
-        "recorded_at": "2026-12-03T18:13:22+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one citywide residual death to represent the ninth Kyiv resident in Klitschko's 22:08 Dec. 2 citywide toll. Eight deaths are already separately represented by Dniprovsky (three), Holosiivsky roadway (two), Holosiivsky district residual (one), National Opera (one) and Sviatoshynsky (one) records. The ninth death's site and circumstances remain unidentified. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The death was already included in the public minimum, so the public minimum does not change.",
-        "source_ids": [
-          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1718",
-          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1802",
-          "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-2208"
-        ],
-        "ledger_effective_at": "2026-12-03"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
     "incident_date": "2026-12-02",
     "location": {
@@ -14816,6 +14861,64 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A fifth Kyiv resident was reported killed in the Dec. 3 attack on the capital, in addition to the four people killed at the Oasis shopping centre. Mayor Vitali Klitschko reported five deaths in the Dec. 3 attack at 12:14, and the Kyiv City Military Administration confirmed the five-person citywide toll at 12:29. Neither statement identifies the fifth death's site or circumstances. It is recorded as a citywide residual and is not assigned to the unfinished 25-storey building in Shevchenkivsky district or any other specific strike site.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T12:14:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8341",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date"
+        ],
+        "notes": "Klitschko reported that five Kyiv residents had been killed in the Dec. 3 attack, alongside 31 injured and 19 hospitalized. Four deaths are assigned to the Oasis shopping-centre strike. The statement does not identify the fifth death's location or circumstances."
+      },
+      {
+        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T12:29:00+02:00",
+        "url": "https://t.me/VA_Kyiv/23181",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "KMVA independently reported five people killed in the Dec. 3 attack on Kyiv, identifying four at the Oasis shopping centre. It did not identify the fifth death's site."
+      }
+    ],
+    "last_verified_date": "2026-12-03",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-03T12:14:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death to the public minimum after Klitschko reported five Kyiv residents killed in the Dec. 3 attack. Four deaths are already assigned to the Oasis shopping-centre strike. KMVA independently confirmed the five-person citywide toll at 12:29. The fifth death is recorded as a citywide residual because neither statement identifies its site or circumstances; it is not assigned to the unfinished Shevchenkivsky building or another specific location.",
+        "source_ids": [
+          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
+          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229"
+        ],
+        "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
     "incident_date": "2026-12-03",
     "location": {
@@ -14890,64 +14993,6 @@
         "reason": "Revised the Oasis shopping-centre death toll from three to four after Kyiv Mayor Vitali Klitschko reported four killed at the Obolon shopping centre. He also reported injured people receiving medical care.",
         "source_ids": [
           "KYIV-OASIS-2026-12-03-KLITSCHKO-0914"
-        ],
-        "ledger_effective_at": "2026-12-03"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
-    "incident_date": "2026-12-03",
-    "location": {
-      "settlement": "Kyiv",
-      "district": null,
-      "region": "Kyiv city",
-      "country": "Ukraine"
-    },
-    "incident_description": "A fifth Kyiv resident was reported killed in the Dec. 3 attack on the capital, in addition to the four people killed at the Oasis shopping centre. Mayor Vitali Klitschko reported five deaths in the Dec. 3 attack at 12:14, and the Kyiv City Military Administration confirmed the five-person citywide toll at 12:29. Neither statement identifies the fifth death's site or circumstances. It is recorded as a citywide residual and is not assigned to the unfinished 25-storey building in Shevchenkivsky district or any other specific strike site.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-03T12:14:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko/8341",
-        "supports": [
-          "death_count",
-          "incident_identity",
-          "incident_date"
-        ],
-        "notes": "Klitschko reported that five Kyiv residents had been killed in the Dec. 3 attack, alongside 31 injured and 19 hospitalized. Four deaths are assigned to the Oasis shopping-centre strike. The statement does not identify the fifth death's location or circumstances."
-      },
-      {
-        "source_id": "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229",
-        "publisher": "Kyiv City Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-03T12:29:00+02:00",
-        "url": "https://t.me/VA_Kyiv/23181",
-        "supports": [
-          "death_count",
-          "incident_identity",
-          "incident_date",
-          "corroboration"
-        ],
-        "notes": "KMVA independently reported five people killed in the Dec. 3 attack on Kyiv, identifying four at the Oasis shopping centre. It did not identify the fifth death's site."
-      }
-    ],
-    "last_verified_date": "2026-12-03",
-    "revision_history": [
-      {
-        "revision_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL-REV-001",
-        "recorded_at": "2026-12-03T12:14:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one death to the public minimum after Klitschko reported five Kyiv residents killed in the Dec. 3 attack. Four deaths are already assigned to the Oasis shopping-centre strike. KMVA independently confirmed the five-person citywide toll at 12:29. The fifth death is recorded as a citywide residual because neither statement identifies its site or circumstances; it is not assigned to the unfinished Shevchenkivsky building or another specific location.",
-        "source_ids": [
-          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KLITSCHKO-1214",
-          "KYIV-DEC3-CITYWIDE-FIVE-DEATHS-KMVA-1229"
         ],
         "ledger_effective_at": "2026-12-03"
       }

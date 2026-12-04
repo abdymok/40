@@ -6753,13 +6753,13 @@
         "source_id": "KOMYSH-AP-2026-11-02",
         "publisher": "Associated Press",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-02",
         "url": "https://apnews.com/article/717372f7bbf4e8a805bc918f06f9730f",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Independent Associated Press dispatch reporting 26 deaths. It corroborates the 24→26 evening update, not the earlier 18-death report."
+        "notes": "The Associated Press original article page is dated 2 November 2026. It reports the 26-death update in Komyshuvakha. The page's publication date is recorded at date-only precision; no timezone conversion is needed or inferred."
       },
       {
         "source_id": "KOMYSH-ZOVA-2026-11-03-68783",

@@ -1,8 +1,8 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 226 records, 578 source records, 547 final documented deaths.  
-**Net arithmetic difference:** 47.
+**Incident ledger:** 227 records, 579 source records, 548 final documented deaths.  
+**Net arithmetic difference:** 48.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
 
@@ -47,10 +47,21 @@ Sources: [Biloshytsky, Patrol Police Department, Dec. 3, 22:20](https://t.me/OBi
 
 The source-link audit found 21 Telegram channel-homepage or invite URLs in `incidents.json`. Nineteen were replaced with specific public post URLs or public official and news reports. The private invite-only Koretsky link was replaced with a public Radio Free Europe/Radio Liberty report. Two Dec. 2 Semikin entries, for 16:47 and 17:05, were removed because their exact posts could not be recovered and they supported only incident identity, date or non-fatality context. Neither was referenced by a revision-history entry. The direct 17:10 Semikin post and the other Zaporizhia sources remain. No death count, public minimum, incident count or alert total changed. The source inventory is now 578. The incident CSV was regenerated from `incidents.json`. The daily totals CSV is unchanged.
 
+
+## Stage 165 — Nov. 25 Horodnia sawmill fatality recovered
+
+Suspilne Chernihiv reported on Nov. 27 that one of the three men injured in the Nov. 25 attack on a sawmill in Horodnia died in hospital. Horodnia community head Andrii Bohdan confirmed the death to Suspilne and said the man was about 40 and lived in Horodnia. This is a separate attack and victim from the Nov. 24 strike on a woodworking enterprise in Horodnia, which killed a 61-year-old man.
+
+The Nov. 25 incident was absent from the incident ledger and had no separate fatality follow-up in the chronology. It has now been added as one incident record and one documented death, with Suspilne as the source. The incident date is Nov. 25. The source was published Nov. 27.
+
+The surviving Nov. 27 public snapshot (435) and subsequent dated project updates do not establish whether this death was already included in the public running minimum. It is therefore recorded with a null `ledger_effective_at` and remains in the historical-inclusion queue. The public minimum is unchanged at 500. The incident ledger rises to 227 records, 579 source records and 548 deaths. The raw arithmetic difference rises to 48. This is not evidence of 48 omissions and no balancing adjustment is made.
+
+Source: [Suspilne Chernihiv, Nov. 27, citing Horodnia community head Andrii Bohdan](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernihivskomu-rajoni/).
+
 ## Alert update
 
 The supplied alerts.in.ua Kyiv history adds five completed intervals after the Dec. 3, 12:17 all-clear: four on Dec. 3 and one on Dec. 4. Their source-reported durations total 241 minutes. The completed-alert count rises from 432 to 437, and cumulative duration rises from 342 hours, 31 minutes, 46 seconds to 346 hours, 32 minutes, 46 seconds (14 days, 10 hours, 32 minutes, 46 seconds), through the Dec. 4, 03:52 all-clear. The four Dec. 3 morning intervals already included in the 432-alert baseline are not counted again.
 
 ## Resume point
 
-Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md) and [Stage 164](STAGE-164-CHECKPOINT.md).
+Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md) and [Stage 164](STAGE-164-CHECKPOINT.md).

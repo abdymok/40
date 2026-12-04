@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 228 records, 717 source records, 549 final documented deaths.
+**Incident ledger:** 228 records, 719 source records, 549 final documented deaths.
 
 ## Oct. 22 cohort closeout
 
@@ -517,9 +517,32 @@ Inventory after Stage 252:
 - One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
 
 Resume with the next unreviewed source-to-revision mapping. Do not revisit the Nov. 17 Zaporizhzhia source corrections unless new contradictory evidence appears.
+## Stage 253 — Dec. 2 Kharkiv bus-station independent source corroboration
+
+The Dec. 2 Kharkiv bus-station incident record had the mayor's direct 10:14, 10:16 and 10:17 posts, a later 13:15 post, and one RBC-Ukraine report with no publication timestamp. The 3→6 revision rationale still said independent media corroboration had not been located.
+
+Added two independent reports:
+- Hromadske, 10:55, confirming at least six killed and 13 injured.
+- Ukrinform, 11:25, confirming six killed and 12 injured as of 10:30.
+
+Corrected the RBC-Ukraine source URL to its English report and added its 11:05 publication time. Linked RBC, Hromadske, Ukrinform and the mayor's 13:15 confirmation to the 3→6 revision. Updated the revision rationale and advanced `last_verified_date` to Dec. 4.
+
+The six-death toll and Dec. 2 historical inclusion remain unchanged. No public-minimum or daily-total change.
+
+Inventory after Stage 253:
+- 228 incident records.
+- 719 source records.
+- 549 final documented deaths.
+- 305 revision entries: 246 dated and 59 null.
+- Public provisional minimum: 500 through Dec. 4.
+- Raw arithmetic difference: 49.
+- Facility inventory: 157 grouped entries.
+- One unresolved historical-inclusion question remains: the Oct. 8 Kyiv morning death.
+
+Resume with the next unreviewed source-to-revision mapping. Do not revisit the Dec. 2 Kharkiv bus-station source trail unless new contradictory evidence appears.
 ## Resume point
 
-Current resume point: [Stage 252](STAGE-252-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
+Current resume point: [Stage 253](STAGE-253-CHECKPOINT.md). One historical-inclusion question remains unresolved: the Oct. 8 Kyiv morning death. The Nov. 25 Horodnia sawmill death is an established exclusion from the Nov. 27 public minimum and its later carry-forward, as documented in Stage 227. The Sloviansk taxi-driver candidate remains uncounted pending a primary event-date or identity link, as documented in Stage 228. The held facility-overlap review has been consolidated in [Stage 236](STAGE-236-CHECKPOINT.md). The one-source incident queue is closed in Stage 224. The Oct. 22 cohort is closed at five records and 11 deaths. Do not repeat the completed 80→148 and 148→421 public-minimum bridges, the October 22 reconciliation or the completed source-recovery queue. No balancing adjustment is authorized.
 
 
 ## Oct. 25–28 Donetsk event-date corrections — Stage 197

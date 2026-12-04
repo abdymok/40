@@ -4,6 +4,12 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 304 — Ukrinform Ladyzhyn overnight-attack report
+
+Set `published_at: 2026-11-10T10:22:00+02:00` for `LADYZHYN-ZABOLOTNA-2026-11-10`. Ukrinform's article page explicitly displays Nov. 10, 2026 at 10:22. The report cites Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets and describes the two deaths in the overnight Nov. 9–10 attack. The original ODA Telegram post URL was not recovered. The timestamp therefore applies only to the Ukrinform article, not to the underlying social-media statements. The incident verification date was already Dec. 4, so no CSV field changed.
+
+The incident remains at two deaths, with the incident date retained as Nov. 9 for the overnight Nov. 9–10 event and historical inclusion effective Nov. 10. No incident, source or revision was added or removed. The source-date audit had 75 null `published_at` values after Stage 303 and now has 74.
+
 ## Stage 303 — Kramatorsk City Council heating-workers Telegram post
 
 Set `published_at: 2026-10-20T09:13:00+03:00` for `KRAMATORSK-COUNCIL-2026-10-20-28367`. The direct official Telegram channel preview at `https://t.me/s/kramatorsk_rada?before=28368` displays the post at 09:13. The matching City Council website statement is published at 12:15 on Oct. 20, and contemporaneous reports confirm the same-day attack. The 09:13 Telegram time is retained as Kyiv time, consistent with the direct channel-preview convention used in Stage 273. The incident verification date was already Dec. 4, so no CSV field changed.

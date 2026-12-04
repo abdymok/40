@@ -5579,7 +5579,7 @@
     "incident_description": "Russian guided aerial bombs struck a building housing the Izium branch of the Kharkiv Center for Disease Control and Prevention, killing five female employees and injuring 14 people.",
     "documented_deaths": 5,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "IZIUM-IFAX-2026-10-30",
@@ -5616,9 +5616,36 @@
           "count_revision"
         ],
         "notes": "The project dashboard displayed four deaths in the Oct. 29 Izium airstrike on Oct. 30, before the later Interfax report confirmed five employees killed."
+      },
+      {
+        "source_id": "IZIUM-OHCHR-OCTOBER-2026",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict — October 2026",
+        "source_type": "international_monitoring_report",
+        "published_at": "2026-11-23",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration",
+          "evidence_classification"
+        ],
+        "notes": "OHCHR's October report independently lists five women killed in the Oct. 29 Izium airstrike and 13 civilians injured. The local official and media reports state five women killed and 14 people injured; the one-person injury-count difference is retained as a separate verification figure and does not affect the fatality toll."
+      },
+      {
+        "source_id": "IZIUM-SUSPILNE-2026-11-06",
+        "publisher": "Suspilne Kharkiv, citing the Ukrainian Ministry of Health and colleagues",
+        "source_type": "news_report",
+        "published_at": "2026-11-06",
+        "url": "https://suspilne.media/kharkiv/1446053-coloviki-vikopuvali-svoih-zinok-z-pid-zavaliv-spogadi-pro-pracivnic-centru-profilaktiki-hvorob-aki-zaginuli-v-izumi/",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Nov. 6 report names all five women killed in the Oct. 29 strike and cites the Ministry of Health. It independently corroborates the final five-death toll and the victims' civilian employment at the public-health institution."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION-REV-001",
@@ -5636,10 +5663,12 @@
         "recorded_at": "2026-10-30T20:16:00+02:00",
         "old_value": 4,
         "new_value": 5,
-        "reason": "Interfax-Ukraine and Ukrinform reported the fifth employee death after the historical dashboard had recorded four. The 167→173 Oct. 30 update is explicitly mapped to one Kyiv death, one delayed Dnipro railway-station death and four deaths in this Izium strike; the 173→174 Nov. 2 increment is a separate morning Izium guided-bomb death. The 174→192 update is the 18-death Komyshuvakha addition. Stages 44–52 account for every subsequent increment from 192 to 421, with no addition for this fifth employee death. It is therefore an established exclusion from the historical 421 public subtotal. Keep ledger_effective_at null. See STAGE-106-CHECKPOINT.md.",
+        "reason": "Interfax-Ukraine and Ukrinform reported the fifth employee death after the historical dashboard had recorded four. The later Suspilne report, citing the Ministry of Health, names all five women, and OHCHR's October monitoring report independently verifies five women killed. OHCHR lists 13 civilian injuries, while local reporting gives 14 injured; this injury-count difference is retained separately and does not affect the fatality toll. The 167→173 Oct. 30 update is explicitly mapped to one Kyiv death, one delayed Dnipro railway-station death and four deaths in this Izium strike; the 173→174 Nov. 2 increment is a separate morning Izium guided-bomb death. The 174→192 update is the 18-death Komyshuvakha addition. Stages 44–52 account for every subsequent increment from 192 to 421, with no addition for this fifth employee death. It is therefore an established exclusion from the historical 421 public subtotal. Keep ledger_effective_at null. See STAGE-106-CHECKPOINT.md.",
         "source_ids": [
           "IZIUM-IFAX-2026-10-30",
-          "IZIUM-UKRINFORM-2026-10-30"
+          "IZIUM-UKRINFORM-2026-10-30",
+          "IZIUM-OHCHR-OCTOBER-2026",
+          "IZIUM-SUSPILNE-2026-11-06"
         ],
         "ledger_effective_at": null
       }

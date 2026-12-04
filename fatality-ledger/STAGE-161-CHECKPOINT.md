@@ -62,7 +62,7 @@ Do not repeat the completed Nov. 27 baseline reconstruction, the 27 matched addi
 
 Continue with:
 1. Continue the remaining facility-overlap candidates. The DTEK Odesa Power Grids review is already complete and remains unresolved because the Nov. 3, Nov. 17, Nov. 20 and Nov. 24 reports lack asset identifiers. Do not repeat it. The Nov. 25 Malyn enterprise may be the NBU factory identified on Nov. 27. The Nov. 25 parking-area fatality is separately corroborated by LB.ua, but the parking site's exact identity remains unknown. Do not add a second Malyn group without new site evidence.
-2. The one unresolved Oct. 8 Kyiv historical-inclusion question.
+2. The one unresolved Oct. 8 Kyiv historical-inclusion question remains open. This pass found no new primary or corroborating evidence establishing whether the citywide row entered the historical subtotal.
 3. The 47-death aggregate gap, without balancing adjustments.
 4. Source-link verification and the post-merge site/CSV validators.
 

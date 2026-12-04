@@ -14589,7 +14589,7 @@
     "incident_description": "A Russian attack on Zaporizhia's Dnipro district on Nov. 26 killed one person and injured another, according to regional military administration head Mykhailo Semikin.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ZAPORIZHIA-SEMIIKIN-2026-11-26-69360",
@@ -14603,9 +14603,69 @@
           "incident_date"
         ],
         "notes": "Semikin reported one person killed and one injured in the attack on Dnipro district. The report did not identify the victim or give an age."
+      },
+      {
+        "source_id": "ZAP-DNIPRO-APOSTROPHE-2026-11-26",
+        "publisher": "Apostrophe, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T17:51:00+02:00",
+        "url": "https://apostrophe.ua/society/rosijani-atakuvali-zaporizhzhja-je-zahiblij-detali-vid-ova-.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and one injured in the attack on Dnipro district, citing Semikin. It reflects the initial casualty count before the injury count later rose to four."
+      },
+      {
+        "source_id": "ZAP-DNIPRO-UP-2026-11-26",
+        "publisher": "Ukrainska Pravda, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T18:23:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064848/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in the evening attack on Dniprovskyi district and says the number of injured later rose to four, citing Semikin's Telegram posts."
+      },
+      {
+        "source_id": "ZAP-DNIPRO-INTERFAX-2026-11-26",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T19:58:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1243104-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that the injury count rose to four and explicitly notes there was no update to the number of fatalities after the earlier report of one death."
+      },
+      {
+        "source_id": "ZAP-DNIPRO-UKRINFORM-2026-11-26",
+        "publisher": "Ukrinform, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-11-26T19:59:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4189009-russian-attack-on-zaporizhzhia-kills-one-injures-four.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in the Dnipro district attack and four injured, citing Semikin's Telegram posts. The report concerns the same one-death incident."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-11-26-DNIPRO-DISTRICT-ATTACK-REV-001",

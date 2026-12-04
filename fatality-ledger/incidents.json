@@ -2919,7 +2919,7 @@
         "publisher": "National Police of Ukraine, Zaporizhia region",
         "source_type": "official_social_post",
         "published_at": "2026-10-22",
-        "url": "https://t.me/s/police_zp_news/27348",
+        "url": "https://t.me/police_zp_news/27348",
         "supports": [
           "incident_identity",
           "death_count",
@@ -2975,7 +2975,7 @@
         "publisher": "National Police of Ukraine, Zaporizhia region",
         "source_type": "official_social_post",
         "published_at": "2026-10-22",
-        "url": "https://t.me/s/police_zp_news/27348",
+        "url": "https://t.me/police_zp_news/27348",
         "supports": [
           "incident_identity",
           "death_count",
@@ -3345,7 +3345,7 @@
         "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
         "source_type": "news_report",
         "published_at": "2026-10-22T15:30:00Z",
-        "url": "https://t.me/s/suspilnezaporizhzhya/63838",
+        "url": "https://t.me/suspilnezaporizhzhya/63838",
         "supports": [
           "death_count",
           "incident_date"
@@ -3357,7 +3357,7 @@
         "publisher": "Suspilne Zaporizhia, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
         "source_type": "news_report",
         "published_at": "2026-10-22T18:22:00Z",
-        "url": "https://t.me/s/suspilnezaporizhzhya/63846",
+        "url": "https://t.me/suspilnezaporizhzhya/63846",
         "supports": [
           "death_count",
           "incident_date"
@@ -4971,7 +4971,7 @@
         "publisher": "Kyiv City Military Administration",
         "source_type": "official_social_post",
         "published_at": "2026-10-29T23:48:00+03:00",
-        "url": "https://t.me/s/VA_Kyiv/20353",
+        "url": "https://t.me/VA_Kyiv/20353",
         "supports": [
           "incident_identity",
           "death_count",
@@ -11057,7 +11057,7 @@
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/s/tkachenkotymur/3129",
+        "url": "https://t.me/tkachenkotymur/3129",
         "supports": [
           "death_count",
           "count_revision"

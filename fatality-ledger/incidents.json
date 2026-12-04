@@ -11531,7 +11531,7 @@
     "incident_description": "Russian drone strike partially destroyed a private house in Horenychi. Rescuers found a woman born in 1982 dead under the rubble; a man born in 1977 was injured.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "HORENYCHI-TKACHENKO-2026-11-19",
@@ -11545,9 +11545,55 @@
           "incident_date"
         ],
         "notes": "Official report of the woman's death under rubble on Nov. 19."
+      },
+      {
+        "source_id": "HORENYCHI-OVSIYENKO-OFFICIAL-SITE-2026-11-19",
+        "publisher": "Bilohorodka community head Anton Ovsiyenko",
+        "source_type": "official_statement",
+        "published_at": "2026-11-19",
+        "url": "https://anton-ovsienko.com/news/trahediia-u-horenychakh-vnaslidok-vluchannia-voroho-bpla-zahynula-meshkanka-hromady",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Direct statement on the community head's official website. Confirms a woman was killed when a Russian drone struck a private house in Horenychi; her husband was injured and their two children were in kindergarten."
+      },
+      {
+        "source_id": "HORENYCHI-LB-2026-11-19",
+        "publisher": "LB.ua, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-11-19T13:35:00+02:00",
+        "url": "https://lb.ua/society/2026/11/19/782286_rosiyskiy_dron_zruynuvav_budinok.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports a woman born in 1982 killed in a drone attack on a private house in Bucha district on Nov. 19, citing Tkachenko. The victim, event date and injured husband match the Horenychi community-head account."
+      },
+      {
+        "source_id": "HORENYCHI-SUSPILNE-2026-11-24",
+        "publisher": "Suspilne Kyiv, citing Bilohorodka community head Anton Ovsiyenko",
+        "source_type": "news_report",
+        "published_at": "2026-11-24T09:00:00+02:00",
+        "url": "https://suspilne.media/kyiv/1456701-zaginula-u-vlasnomu-budinku-pid-cas-ataki-drona-u-gorenicah-poprosautsa-z-matiru-troh-ditej/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Follow-up report on the funeral of 44-year-old Liudmyla Dmytrenko. States she was killed on Nov. 19 when a Russian drone struck her family home in Horenychi and attributes the report to village head Anton Ovsiyenko."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE-REV-001",

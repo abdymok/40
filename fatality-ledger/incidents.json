@@ -5967,14 +5967,14 @@
         "source_id": "SLOVIANSK-30-EVIDENCEHUB-2026-10-31",
         "publisher": "Ukraine Evidence Hub",
         "source_type": "case_file",
-        "published_at": "2026-11-02",
+        "published_at": "2026-10-31",
         "url": "https://ukraine-evidence.org/case-files/cf-30",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 31 October 2026, and states that the page was generated on 2 November 2026. The ledger uses the explicit page-generation date as the publication-date evidence; the earlier dossier version date is retained here for distinction. No publication time is stated."
+        "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 31 October 2026. The page-generation date of 2 November 2026 is a later site-generation timestamp, not the dossier's publication date. The ledger uses the explicit version date, consistent with the dated version metadata on other Evidence Hub case files. No publication time is stated."
       },
       {
         "source_id": "SLOVIANSK-30-UP-2026-10-31",

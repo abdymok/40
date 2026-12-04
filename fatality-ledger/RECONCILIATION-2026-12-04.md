@@ -27,7 +27,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the public carry-forward through Dec. 3 is 496 and the ledger contains 226 records and 543 deaths. The four Dec. 4 deaths raise the public minimum to 500 and the ledger to 227 records and 547 deaths. The source count rises from 574 to 578. The net difference remains 47. No balancing adjustment is made.
+After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records. The current ledger therefore contains 226 records, 580 source records and 547 deaths. The public minimum remains 500 and the net difference remains 47. No balancing adjustment is made.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)
@@ -49,4 +49,4 @@ The supplied alerts.in.ua Kyiv history adds five completed intervals after the D
 
 ## Resume point
 
-Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md) and [Stage 162](STAGE-162-CHECKPOINT.md).
+Continue the 47-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv historical-inclusion question remains unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md) and [Stage 163](STAGE-163-CHECKPOINT.md).

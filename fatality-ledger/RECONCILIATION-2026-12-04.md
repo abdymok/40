@@ -3,6 +3,10 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 637 source records, 549 final documented deaths.
 
+## Oct. 22 cohort closeout
+
+The five incident records dated Oct. 22 sum to 11 final documented deaths. Six have dated public-minimum inclusion: the Lymanivka death and the first two Zaporizhia deaths effective Oct. 22, plus one Marhanets death and the first two Lozova market deaths effective Oct. 26. Five are established exclusions: the third Zaporizhia death, the later three Lozova market deaths and the Kramatorsk private-sector fatality. These decisions are supported by the existing Stage 109 and Stage 130 reconciliations. The Stage 206 source recovery confirms the Kramatorsk event date without changing its established exclusion. No public-minimum or ledger death total changes.
+
 ## Stage 206 — Kramatorsk Oct. 22 event-date resolution
 
 Kramatorsk City Council's retrospective incident log, published Oct. 24, identifies a Gerbera UAV strike on a private house at 02:20 on Thursday, Oct. 22, killing a man born in 1978. This time-specific official account confirms the Oct. 22 date for the existing overnight private-sector fatality. The same log separately records a fatal attack at 15:44 on Oct. 23. The earlier Oct. 21 regional daily tally remains a reporting-window discrepancy and does not justify moving this record or creating another death. The source was added to the existing record. The incident count and death sum remain unchanged. Stage 130's established exclusion from the public minimum is unchanged; `ledger_effective_at` remains null.

@@ -3,6 +3,12 @@
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 
+## Stage 261 — Komyshuvakha Nov. 3–4 update-source dates
+
+Completed the publication-metadata audit for the Nov. 3–4 interim reports. Suspilne's Nov. 3 article is dated but retains date-only precision because its first publication time is not independently established; the article carries both the 07:40 report of 29 deaths and the 11:40 update to 31. Ukrainska Pravda's archives list the 33-death report at 15:52 on Nov. 3 and the 37-death report at 11:52 on Nov. 4. The regional administration's 40-death post is dated Nov. 4, with no reliable exact time.
+
+The corresponding revision timestamps already matched the two Ukrainska Pravda publication times. No casualty count, source count, public minimum, daily total or historical-inclusion decision changed.
+
 ## Stage 260 — Komyshuvakha Nov. 5–8 interim-update timestamps
 
 Completed the publication-time audit for the 42-, 43- and 55-death updates. Interfax published the police report of 42 recovered bodies at 11:00 Kyiv time on Nov. 5; the President's official Telegram post confirmed 43 at 12:11. DSNS reported 55 at 06:42 on Nov. 7. The regional administration's confirmation of 55 bodies, 29 identified and 45 still missing is dated Nov. 8; no exact time was established, so the source retains date-only precision.

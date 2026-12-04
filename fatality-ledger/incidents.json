@@ -6777,50 +6777,50 @@
         "source_id": "KOMYSH-SUSPILNE-2026-11-03",
         "publisher": "Suspilne Zaporizhia",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://suspilne.media/Zaporizhzhia/1443285-rosiani-udarili-kabami-po-skoli-u-komisuvasi-de-rozdavali-gumanitarnu-dopomogu-18-zaginuli-sonajmense-5-poraneni/",
         "supports": [
           "death_count",
           "count_revision",
           "corroboration"
         ],
-        "notes": "Reports 29 at 07:40 and 31 at 11:40 on Nov. 3; preserves both interim updates."
+        "notes": "Suspilne Zaporizhzhia's report is dated Nov. 3 and was updated to carry both the 07:40 report of 29 deaths and the 11:40 report of 31. The source remains date-only because the original publication time is not separately established."
       },
       {
         "source_id": "KOMYSH-UP-2026-11-03-33",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-03T15:52:00+02:00",
         "url": "https://www.pravda.com.ua/news/2026/11/03/8061054/",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Reports President Zelenskyy's Nov. 3 update raising the toll to 33; this interim count is retained in revision history."
+        "notes": "Ukrainska Pravda's Nov. 3 archive lists this report at 15:52 Kyiv time. It reports the President's update raising the toll to 33; this interim count is retained in revision history."
       },
       {
         "source_id": "KOMYSH-UP-2026-11-04-37",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-04T11:52:00+02:00",
         "url": "https://www.pravda.com.ua/news/2026/11/04/8061205/",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Reports 37 deaths on Nov. 4 and cites acting regional administration head Mykhailo Semikin."
+        "notes": "Ukrainska Pravda's Nov. 4 archive lists this report at 11:52 Kyiv time. It reports 37 deaths and cites acting regional administration head Mykhailo Semikin."
       },
       {
         "source_id": "KOMYSH-ZOVA-2026-11-04-68789",
         "publisher": "Zaporizhia Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-04",
         "url": "https://t.me/zoda_gov_ua/68789",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Official regional administration update later on Nov. 4 raises the toll to 40."
+        "notes": "The official regional administration's Nov. 4 update raised the toll to 40. The channel archive identifies the date but not a reliable exact publication time, so the source remains date-only."
       },
       {
         "source_id": "KOMYSH-INTERFAX-2026-11-05-42",
@@ -7124,7 +7124,7 @@
         "recorded_at": "2026-11-03T15:52:00+02:00",
         "old_value": 31,
         "new_value": 33,
-        "reason": "President Volodymyr Zelenskyy reported 33 deaths later on Nov. 3. This interim update is retained even though subsequent recoveries raised the count further.",
+        "reason": "President Volodymyr Zelenskyy reported 33 deaths in the Nov. 3 update. Ukrainska Pravda's archive lists the report at 15:52 Kyiv time. This interim update is retained even though subsequent recoveries raised the count further.",
         "source_ids": [
           "KOMYSH-UP-2026-11-03-33"
         ],
@@ -7135,7 +7135,7 @@
         "recorded_at": "2026-11-04T11:52:00+02:00",
         "old_value": 33,
         "new_value": 37,
-        "reason": "Acting regional administration head Mykhailo Semikin reported 37 deaths on Nov. 4.",
+        "reason": "Acting regional administration head Mykhailo Semikin reported 37 deaths on Nov. 4. Ukrainska Pravda's archive lists the report at 11:52 Kyiv time.",
         "source_ids": [
           "KOMYSH-UP-2026-11-04-37"
         ],
@@ -7146,7 +7146,7 @@
         "recorded_at": "2026-11-04",
         "old_value": 37,
         "new_value": 40,
-        "reason": "Later Nov. 4 update raised the toll to 40. This is the revised incident total, not a second addition of 40.",
+        "reason": "The regional administration's Nov. 4 update raised the toll to 40. The source archive establishes the date but not a reliable exact time. This is the revised incident total, not a second addition of 40.",
         "source_ids": [
           "KOMYSH-ZOVA-2026-11-04-68789",
           "KOMYSH-UP-2026-11-04-37"

@@ -12,7 +12,7 @@
 
 ## Source specificity audit
 
-The Stage 164 pass corrected 19 Telegram channel-homepage or invite URLs and removed two Dec. 2 Semikin entries whose exact posts could not be recovered and which did not support a fatality count. A later independent pattern scan found ten additional Telegram channel-preview URLs that the first scan had missed. All ten have now been replaced with direct post URLs:
+The Stage 164 pass corrected 19 Telegram channel-homepage or invite URLs and removed two Dec. 2 Semikin entries whose exact posts could not be recovered and which did not support a fatality count. A later independent pattern scan found ten additional Telegram channel-preview URLs that the first scan had missed. All ten have now been replaced with specific direct post URLs or public reports:
 
 1. DSNS — Sloviansk private-sector strike, Oct. 18.
 2. Cherkasy Regional Administration — Tamara Yasynska, Oct. 26.
@@ -21,7 +21,7 @@ The Stage 164 pass corrected 19 Telegram channel-homepage or invite URLs and rem
 5. Kherson Regional Administration head Oleksandr Prokudin — same minibus fatality.
 6. Kyiv Mayor Vitaliy Klitschko — Kyiv attack, Oct. 26.
 7. Kyiv City Prosecutor's Office — Kyiv attack, Oct. 29.
-8. Kharkiv Mayor Ihor Terekhov — separate university-building strike, Nov. 26.
+8. WeUkraine — specific report on the separate university-building strike, citing Kharkiv Mayor Ihor Terekhov, Nov. 26.
 9. Kharkiv Regional Prosecutor's Office — Novobavarsky high-rise strike, Nov. 26.
 10. Kherson Regional Administration head Oleksandr Prokudin — Komyshany fatality, Nov. 26.
 

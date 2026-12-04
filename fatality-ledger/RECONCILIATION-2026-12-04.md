@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 579 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 580 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
 
 ## Previously omitted Nov. 27 Malyn fatality recovered Dec. 4
@@ -27,7 +27,7 @@ The compiler was woken by air-raid sirens and gunfire during the overnight attac
 
 The Kyiv City Military Administration reported damage at more than 20 locations across seven districts. It initially reported at least three people killed, including a 14-year-old girl, then raised the citywide toll to four, citing Interior Minister Ihor Klymenko. The available official reports do not identify all four victims' individual locations. The four deaths are therefore recorded once as a citywide residual, not allocated to any specific damaged site.
 
-After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. Stage 165 later added the separately documented Nov. 25 Horodnia sawmill death, bringing the current ledger to 227 records, 579 source records and 548 deaths. The public minimum remains 500 pending review of the new death's historical inclusion.
+After the separate Malyn correction, the pre-Kyiv public minimum is 496 and the ledger contains 226 records and 543 deaths. At the time the four Dec. 4 Kyiv deaths were added, before the Stage 162 Zaporizhia allocation, the public minimum rose to 500 and the ledger to 227 records and 547 deaths, with source records rising from 574 to 578. Stage 162 subsequently merged the previously unassigned Zaporizhia residual into the Dniprovsky building incident and added two source records, bringing the inventory to 580. Stage 164 later replaced 19 Telegram channel-homepage links with direct public posts or public official and news reports, then removed two Dec. 2 Semikin entries whose direct posts could not be recovered and which supported only incident identity, date or non-fatality context. At the Stage 164 checkpoint, the ledger contained 226 records, 578 source records and 547 deaths. The public minimum was 500 and the net difference was 47. At the Stage 165 checkpoint the ledger held 227 records, 579 source records and 548 deaths. Stage 166 added one official Kharkiv source record and corrected the fatality location in Kyivskyi district. The current ledger contains 227 records, 580 source records and 548 deaths. The public minimum remains 500 pending review of the Horodnia death's historical inclusion.
 
 Sources:
 - [Kyiv City Military Administration, damage update](https://t.me/VA_Kyiv/13779)
@@ -58,10 +58,19 @@ The surviving Nov. 27 public snapshot (435) and subsequent dated project updates
 
 Source: [Suspilne Chernihiv, Nov. 27, citing Horodnia community head Andrii Bohdan](https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernihivskomu-rajoni/).
 
+
+## Stage 166 — Source specificity and Kharkiv location correction
+
+A second pass over Telegram URLs found ten additional channel-preview links that the initial root/invite scan had not caught. All ten have now been replaced with direct post URLs: DSNS Sloviansk, Cherkasy ODA and Uman City Council, Kherson ODA and Prokudin, Kyiv Mayor Klitschko, Kyiv City Prosecutor's Office, Kharkiv Mayor Terekhov, Kharkiv Regional Prosecutor's Office and Prokudin's Komyshany update. The generic Facebook profile link was also replaced with a specific Ukrinform report. A full pattern scan now finds no remaining Telegram channel-homepage/preview or generic Facebook profile URLs in the ledger. This is a specificity check, not yet a reachability check of all 580 links.
+
+The same review corrected the Nov. 26 Kharkiv Kyivskyi district fatality record. The 86-year-old woman was killed when a drone struck a private house, according to the Kharkiv Regional Military Administration's Nov. 26 update. The university building strike reported by the mayor was a separate event. The ledger description and incident ID now identify the private-house fatality. The initial media attribution is retained as historical context, and the official Nov. 27 OVA update was added as a source. One location-correction revision was added. The death count remains one and the ledger sum is unchanged.
+
+The new official source raises the inventory from 579 to 580 source records. The location correction raises the revision history from 293 to 294 entries, of which 246 have dated effective dates and 48 remain null. The incident ledger remains at 227 records and 548 deaths. The public minimum remains 500. The raw arithmetic difference remains 48, with two unresolved historical-inclusion questions. No facility or alert totals changed.
+
 ## Alert update
 
 The supplied alerts.in.ua Kyiv history adds five completed intervals after the Dec. 3, 12:17 all-clear: four on Dec. 3 and one on Dec. 4. Their source-reported durations total 241 minutes. The completed-alert count rises from 432 to 437, and cumulative duration rises from 342 hours, 31 minutes, 46 seconds to 346 hours, 32 minutes, 46 seconds (14 days, 10 hours, 32 minutes, 46 seconds), through the Dec. 4, 03:52 all-clear. The four Dec. 3 morning intervals already included in the 432-alert baseline are not counted again.
 
 ## Resume point
 
-Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md), [Stage 164](STAGE-164-CHECKPOINT.md) and [Stage 165](STAGE-165-CHECKPOINT.md).
+Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md), [Stage 164](STAGE-164-CHECKPOINT.md) and [Stage 165](STAGE-165-CHECKPOINT.md) and [Stage 166](STAGE-166-CHECKPOINT.md).

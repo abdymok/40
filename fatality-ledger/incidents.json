@@ -15833,14 +15833,14 @@
         "source_id": "VINNYTSIA-2026-11-29-ZABOLOTNA",
         "publisher": "Vinnytsia Regional Military Administration head Natalia Zabolotna",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/NataliaZabolotna_VinODA/28450",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports two people killed in the regional attack."
+        "notes": "Official Telegram post by Vinnytsia Regional Military Administration head Natalia Zabolotna. Interfax-Ukraine's Nov. 29 report at 16:57 directly links this exact post and quotes the two-death update; TGAdm's channel index independently lists the same post on Nov. 29 at 16:38. Date-only precision is used because the accessible evidence does not establish a reliable timezone for the mirror's displayed time."
       },
       {
         "source_id": "VINNYTSIA-2026-11-29-UP",
@@ -15869,7 +15869,7 @@
         "notes": "Provides broader reporting on the Nov. 29 attacks; used as corroborating coverage."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-001",

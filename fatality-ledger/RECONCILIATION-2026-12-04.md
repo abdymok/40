@@ -1,7 +1,7 @@
 # Public-to-ledger reconciliation — Dec. 4, 2026
 
 **Public method-page minimum:** 500 through Dec. 4, 2026.  
-**Incident ledger:** 227 records, 582 source records, 548 final documented deaths.  
+**Incident ledger:** 227 records, 603 source records, 548 final documented deaths.  
 **Net arithmetic difference:** 48.
 
 
@@ -82,3 +82,8 @@ The supplied alerts.in.ua Kyiv history adds five completed intervals after the D
 ## Resume point
 
 Continue the 48-death incident-membership reconciliation from [Stage 159](STAGE-159-GAP-BRIDGE.md) without reopening completed stages or applying a balancing adjustment. The Oct. 8 Kyiv and Nov. 25 Horodnia historical-inclusion questions remain unresolved. Facility overlaps and source-link verification remain separate workstreams. See [Stage 160](STAGE-160-HANDOVER.md), [Stage 161](STAGE-161-CHECKPOINT.md), [Stage 162](STAGE-162-CHECKPOINT.md), [Stage 163](STAGE-163-CHECKPOINT.md), [Stage 164](STAGE-164-CHECKPOINT.md) and [Stage 165](STAGE-165-CHECKPOINT.md) and [Stage 166](STAGE-166-CHECKPOINT.md).
+
+
+## Oct. 25–28 Donetsk event-date corrections — Stage 197
+
+Four incidents were reassigned from report dates to the dates established by the event-specific or previous-day police reports: the Kramatorsk death reported on Oct. 26 occurred Oct. 25; the Kramatorsk FPV fatality and Sukhanivka driver killed in the Oct. 27 morning report occurred Oct. 26; the Novodonetske fatality in the Oct. 28 report occurred Oct. 27. The Iverske fatality remains Oct. 27 because the police report specifies a 02:30 strike that morning. The Oct. 28 police report repeats the Iverske death in its previous-day summary and does not represent an additional fatality. Seven corroborating source records and four date-correction revisions were added. The daily incident totals are recalculated from the corrected event dates. The ledger remains at 227 records and 548 deaths; the source inventory is 603, the revision history is 300 entries (246 dated and 54 null), the public minimum remains 500 and the raw arithmetic difference remains 48. See [Stage 197](STAGE-197-CHECKPOINT.md).

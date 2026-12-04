@@ -28,3 +28,8 @@ Sources: [DTEK, Nov. 9](https://grids.dtek.com/media-center/press/blizko-desyati
 ## Resume point
 
 Continue with remaining unresolved asset identities. The most useful remaining targets are the Nov. 18/22 Naftogaz gas-service site, the Nov. 20/25 DTEK thermal-plant pair, the Nov. 3/17 southern Odesa DTEK candidate, and the Bila Tserkva, Obolon, Horodnia and Sarny repeat-site candidates. Do not infer identities from regional outage areas alone.
+
+
+## Facility-count correction added in Stage 186
+
+The facility count recorded above was taken from a stale subsection of the audit. The master facility list in `method/index.html` and the close-out section of `FACILITY-AUDIT-2026-12-04.md` showed 156 grouped entries before the Puri Chveni site was added. Puri Chveni was absent from the 76-entry baseline and the previous 97 linked additions. Its addition raises the correct current total to 157. This supersedes the 154 figure above.

@@ -64,9 +64,9 @@ These eight groups were absent from the 17-item additions list and from the site
 
 ## Nov. 22 reports not added
 
-- Dnipro energy infrastructure: the regional report says energy infrastructure was targeted but does not identify a distinct facility or confirm a specific site. Keep pending.
+- Dnipro energy infrastructure: the regional report says energy infrastructure was targeted but does not identify the asset. This may be one of the four DTEK Dnipro Grids facilities struck over Nov. 21–22 and reported on Nov. 23; no asset ID establishes an overlap or a distinct site. Do not add a separate group.
 - About 20 homes in Odesa region: the report does not give a more precise location. Exclude until a location can be established.
-- Four DTEK Dnipro Grids facilities in Dnipropetrovsk region were struck over Nov. 21–22. DTEK says most had been hit before and does not identify individual sites. Compare with the Nov. 9 and Nov. 16 DTEK reports below; no asset-level matches can be established, so do not add four duplicate groups.
+- DTEK Dnipro Grids' four Dnipropetrovsk-region facilities struck over Nov. 21–22 and reported on Nov. 23: the official company release identifies the operator as DTEK Dnipro Grids and says most of the four facilities had already been attacked more than once, but gives no facility names, addresses or asset identifiers. Comparison with DTEK's Nov. 9 report of about ten Dnipro Grids facilities attacked over three days and its Nov. 16 report of one Dnipro Grids facility attacked again cannot establish which sites overlap. Do not add four new groups. The separate Nov. 23 FPV strike on a DTEK repair-crew vehicle, reported Nov. 24, was not a strike on one of the four facilities; no workers were injured. Review complete, identities unresolved. Sources: [DTEK, Nov. 9](https://grids.dtek.com/en/media-center/press/blizko-desyati-energoobektiv-dtek-dniprovski-elektromerezhi-buli-atakovani-za-tri-/); [DTEK, Nov. 16](https://grids.dtek.com/en/media-center/press/zranku-na-dnipropetrovschini-znovu-atakovano-energoobekt-dtek-dniprovski-elektromerez/); [DTEK, Nov. 23](https://grids.dtek.com/en/media-center/press/chotiri-energoobekti-dtek-dniprovski-elektromerezhi-zaznali-udariv-za-dva-d/); [Interfax-Ukraine, Nov. 23](https://en.interfax.com.ua/news/general/1240996-amp.html); [Ukrainska Pravda, Nov. 24](https://www.pravda.com.ua/eng/news/2026/11/24/8064430/).
 - The Nov. 22 Dymer apartment building, nearby kindergarten and shop, the Vyshneve NOVUS supermarket and the Zaporizhia enterprise/apartment-building/educational-institution group were already represented in the existing 76-entry list. No duplicate entries are added.
 - The Novoslobidska drone explosion is a fatality incident, not a separately identified damaged facility in the available report.
 
@@ -216,7 +216,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 
 ## Held or not added as new site groups
 
-- DTEK's four Dnipropetrovsk-region facilities reported on Nov. 23: locations were not disclosed and most were described as previously hit.
+- DTEK Dnipro Grids' four Nov. 21–22 facilities are reviewed in the Nov. 22 reports section above. Identities remain unresolved; do not add extra groups.
 - DTEK Odesa Power Grids reports dated Nov. 3, Nov. 17, Nov. 20 and Nov. 24: possible repeat strikes on facilities already represented in the Oct. 20 Odesa energy-site group; the reports do not provide asset identifiers or enough location detail to establish distinct additional sites.
 - DTEK thermal plant reported hit on Nov. 25: location withheld and possible repeat.
 - Bila Tserkva district warehouse fire on Nov. 26: possible overlap with the Nov. 25 Epicentr/Nova Poshta commercial premises.
@@ -227,7 +227,7 @@ The Dec. 1 Kyiv group combines the 06:47–10:17 and 11:07–12:11 reports from 
 - Dec. 2 DTEK statement on the Dec. 1 Kyiv energy-infrastructure damage: the original post identifies Kyiv but not the asset or site. Held as a city-level report, not a new site group. See the detailed source note above.
 - Broad Dnipropetrovsk-region reports naming businesses, warehouses, agricultural machinery and infrastructure without sufficient site detail.
 - Nov. 22 Naftogaz/Ukrnafta sites: the report named one gas-service site and two filling stations but did not disclose locations; possible overlap cannot be ruled out.
-- Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed and possible repeat.
+- Nov. 22 Dnipro energy-infrastructure site: exact facility not disclosed. It may be one of the four DTEK Dnipro Grids facilities struck over Nov. 21–22; no asset ID establishes a match or a distinct site. Do not add a separate group.
 - Nov. 22 Odesa-region report of damage to about 20 houses: no settlement-level location.
 - Nov. 17 Obolon warehouse: possible repeat of previously listed Obolon business/industrial premises.
 - Nov. 20 Rivne-region enterprise and Nov. 21 Kryvyi Rih restaurant-parking report: insufficient site identification.
@@ -247,7 +247,7 @@ The Nov. 3 DTEK statement concerns a facility in southern Odesa region struck sh
 
 The Nov. 20 DTEK report describes an unnamed facility serving the Odesa and Rozdilna districts. The Nov. 24 Odesa Regional Military Administration report identifies damage to a DTEK Odesa Grids facility and outages in parts of the Odesa and Bolhrad districts. These district-level descriptions do not establish whether either site is the same as the southern facility or one of the Oct. 20 sites. Sources: [DTEK, Nov. 20](https://t.me/dtek_ua/4867) · [Odesa Regional Military Administration, Nov. 24](https://t.me/odeskaODA/22861).
 
-Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later reports remain pending site-level matching. They do not change the inventory. The working list now stands at 153 grouped entries after the Dec. 3 Shevchenkivsky infrastructure group, the two Dec. 2 groups in Chernihiv and Zhytomyr regions, the two Nov. 26 Dnipropetrovsk groups and the Nov. 23 Dnipropetrovsk regional group were added. No facility is inferred from outage districts alone.
+Decision: retain the Oct. 20 group as five facilities, correct the method wording, and do not add separate Nov. 3, Nov. 17, Nov. 20 or Nov. 24 groups. The four later DTEK Odesa reports have been reviewed but remain unmatched at asset level. They do not change the inventory. The working list stood at 155 grouped entries through Dec. 3 and rises to 156 through Dec. 4 with the Malyn Banknote Paper Factory group. No facility is inferred from outage districts alone.
 
 ## Nov. 27 Malyn Banknote Paper Factory — resolved
 

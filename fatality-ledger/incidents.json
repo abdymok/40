@@ -3182,14 +3182,14 @@
         "source_id": "KYIV-SVIATOSHYNSKY-KLYCHKO-2026-10-21",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-21",
         "url": "https://t.me/vitaliy_klitschko/7929",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Klitschko post forwarded by Kyiv City Military Administration on Oct. 21, reporting the high-rise strike in Sviatoshynsky district."
+        "notes": "The exact Klitschko Telegram post was forwarded by the Kyiv City Military Administration on Oct. 21. Ukrinform's contemporaneous Oct. 21 report describes the same 24-storey Sviatoshynsky district strike and attributes the initial building report to Klitschko. The original Telegram timezone is not established; date only. https://www.ukrinform.net/rubric-ato/4176528-highrise-apartment-building-hit-in-kyivs-sviatoshynskyi-district.html"
       },
       {
         "source_id": "SVIATOSHYNSKY-KYIVCITY-ADMIN-2026-10-21-0918",
@@ -4565,14 +4565,14 @@
         "source_id": "KRAMATORSK-26-FILASHKIN-2026-10-26-18902",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-26",
         "url": "https://t.me/VadymFilashkin/18902",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Filashkin's Oct. 26 morning report describes casualties during the preceding day; the Kramatorsk death is assigned to Oct. 25."
+        "notes": "The direct Filashkin Telegram source is his Oct. 26 morning regional report. The report describes casualties during the preceding day; the Kramatorsk fatality is assigned to Oct. 25. Publication date is Oct. 26, date only."
       },
       {
         "source_id": "KRAMATORSK-25-NPU-2026-10-26-0948",
@@ -4807,14 +4807,14 @@
         "source_id": "KRAMATORSK-FILASHKIN-2026-10-27-18922",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-27",
         "url": "https://t.me/VadymFilashkin/18922",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Filashkin's Oct. 27 morning report reports a Kramatorsk death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
+        "notes": "The direct Filashkin Telegram source is his Oct. 27 morning regional report. The report includes the Kramatorsk fatality in the previous day's regional tally. The source publication date is Oct. 27, distinct from the Oct. 26 event date."
       },
       {
         "source_id": "KRAMATORSK-26-NPU-2026-10-27-0856",
@@ -4877,14 +4877,14 @@
         "source_id": "SUKHANIVKA-FILASHKIN-2026-10-27-18922",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-27",
         "url": "https://t.me/VadymFilashkin/18922",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Filashkin's Oct. 27 morning report reports a Sukhanivka death in the previous day's regional tally; the Oct. 27 police report dates the FPV fatality to Oct. 26."
+        "notes": "The direct Filashkin Telegram source is his Oct. 27 morning regional report, which includes the Sukhanivka death in the previous day's tally. The source publication date is Oct. 27, date only."
       },
       {
         "source_id": "SUKHANIVKA-26-NPU-2026-10-27-0856",
@@ -5072,14 +5072,14 @@
         "source_id": "IVERSKE-FILASHKIN-2026-10-27-18922",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-27",
         "url": "https://t.me/VadymFilashkin/18922",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official morning report records one death in Iverske on Oct. 27."
+        "notes": "The direct Filashkin Telegram source is his Oct. 27 morning regional report, which records the Iverske death. The source publication date is Oct. 27, date only."
       },
       {
         "source_id": "IVERSKE-NPU-2026-10-27-0856",
@@ -5143,14 +5143,14 @@
         "source_id": "NOVODONETSKE-FILASHKIN-2026-10-28-18948",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-28",
         "url": "https://t.me/VadymFilashkin/18948?single",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Filashkin's Oct. 28 morning report records one death in Novodonetske; the Oct. 28 police daily report dates the fatality to Oct. 27 and repeats the Iverske death already recorded."
+        "notes": "The direct Filashkin Telegram source is his Oct. 28 morning regional report. The Novodonetske death occurred on Oct. 27; the source publication date is Oct. 28, date only."
       },
       {
         "source_id": "NOVODONETSKE-NPU-2026-10-28-0935",
@@ -5213,14 +5213,14 @@
         "source_id": "KHARKIV-OSNOVIANSKY-TEREKHOV-2026-10-28",
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-28",
         "url": "https://t.me/ihor_terekhov/4902",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Mayor confirmed one person killed at 13:23."
+        "notes": "Ukrainska Pravda's Oct. 28 report directly links the exact Terekhov Telegram post 4902 and attributes the Osnoviansky district fatality to the mayor's update. The article is published at 13:46; only the calendar date is assigned to Telegram. https://www.pravda.com.ua/eng/news/2026/10/28/8060077/"
       },
       {
         "source_id": "KHARKIV-OSNOVIANSKY-UP-2026-10-28",

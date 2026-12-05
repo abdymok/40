@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 318 — seven October source dates
+
+Set date-only publication dates for Klitschko post 7929 (Oct. 21), Filashkin posts 18902 (Oct. 26), 18922 (Oct. 27, three incident references) and 18948 (Oct. 28), and Terekhov post 4902 (Oct. 28). These are source publication dates, not event dates. Ukrainska Pravda and Ukrinform corroborate the exact source identity where linked; the Filashkin notes explicitly identify the dated morning reports. The null source-date count falls from 49 to 42. No incident or death totals change. Stage 317's chronology check failed on an unrelated 130-byte page-size overage; the ledger check passed. See [Stage 318](STAGE-318-CHECKPOINT.md).
+
 ## Stage 317 — Pavlohrad official source date
 
 Set date-only publication date `2026-11-14` for `PAVLOHRAD-ODA-2026-11-14`. The original Dnipropetrovsk ODA Telegram channel page for post 33335 explicitly dates the summary to Nov. 14 and includes the fatality. The null source-date count falls from 50 to 49. No incident or death totals change. See [Stage 317](STAGE-317-CHECKPOINT.md).

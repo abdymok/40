@@ -1953,13 +1953,13 @@
         "source_id": "LUTSK-OVA-11357",
         "publisher": "Volyn Regional Military Administration head Ivan Rudnytskyi",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-14",
         "url": "https://t.me/volynskaODA/11357",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Follow-up raised the toll to four."
+        "notes": "The exact Volyn OVA Telegram post 11357 is the Oct. 14 follow-up on the Lutsk warehouse strike and revised casualty count. Contemporaneous reporting on Oct. 14 records the regional administration's successive updates; only the calendar date is assigned. https://www.ukrinform.net/rubric-ato/4174382-russian-attack-on-lutsk-kills-five-injures-10.html"
       },
       {
         "source_id": "LUTSK-UP-2026-10-14",
@@ -3567,7 +3567,7 @@
         "source_id": "LOZOVA-MARKET-MAYOR-TELEGRAM-12783",
         "publisher": "Lozova Mayor Serhii Zelensky, official Telegram channel",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-25",
         "url": "https://t.me/Zelenskiy_Sergiy/12783",
         "supports": [
           "incident_identity",
@@ -3575,7 +3575,7 @@
           "count_revision",
           "victim_status"
         ],
-        "notes": "Mayor's post distinguishes the separate Oct. 24 warehouse death from another man who had been injured at the central market. It says the Oct. 22 market attack had taken five lives."
+        "notes": "EuroPulse's Oct. 25 report attributes the fifth death from the Oct. 22 market attack to Mayor Serhii Zelenskyi's Telegram statement. Its account matches the exact content described in the source record: it distinguishes the separate Oct. 24 warehouse death from the market victim and says the market attack had taken five lives. Date only. https://europulse.today/en/deadly-attack-on-lozova-market-fifth-victim-dies/"
       },
       {
         "source_id": "LOZOVA-MARKET-UKRINFORM-FIFTH-DEATH-2026-10-25",
@@ -4332,7 +4332,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct official Telegram post linked by Suspilne Kharkiv. Syniehubov reports that the strike caused a fire in a single-storey building in Novobavarsky district. Supports the incident location and damage, not the death count."
+        "notes": "Source identity unresolved. Suspilne Kharkiv's Oct. 25 live page for the Novobavarsky district strike links Syniehubov posts 27040 and 27038, not the ledger's post 27017. The linked post 27017 has not been matched to the reported incident; do not assign a date or substitute a guessed ID. https://suspilne.media/1436171-strilanina-v-kievi-starlink-vidnoviv-robotu-bez-obmezen-svidkosti-1705-den-vijni/"
       },
       {
         "source_id": "KHARKIV-NOVOBAVARSKY-SUSPILNE-2026-10-24",
@@ -13753,14 +13753,14 @@
         "source_id": "KRAMATORSK-2026-11-24-COUNCIL",
         "publisher": "Kramatorsk City Council",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://t.me/kramatorsk_rada/28691",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the death of a 37-year-old off-duty rescuer in Kramatorsk."
+        "notes": "The Kramatorsk City Council's direct post 28691 reports the death of off-duty rescue worker Ruslan Pryhodskyi. Contemporaneous reports from Nov. 24 identify the same death and date the official announcement to that day. Date only. https://mezha.net/eng/news/mezha-4b9bc886df1694f75fcada9_rescue_worker_ruslan/"
       },
       {
         "source_id": "KRAMATORSK-RESCUER-FILASHKIN-TELEGRAM-2026-11-24",
@@ -15317,14 +15317,14 @@
         "source_id": "IZIUM-2026-11-27-DSNS",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-27",
         "url": "https://t.me/dsns_telegram/81700",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one woman killed in the overnight attack on residential areas of Izium."
+        "notes": "ArmyInform's Nov. 27, 11:27 report directly attributes the death of a woman in Izium to the State Emergency Service's report. The ledger's DSNS post 81700 is the official update identified in the source notes. The article timestamp is not transferred; date only. https://armyinform.com.ua/2026/11/27/okupanty-vdaryly-z-rszv-ta-dronamy-po-izyumu-zagynula-zhinka-shestero-lyudej-postrazhdaly/"
       },
       {
         "source_id": "IZIUM-2026-11-27-CMA",

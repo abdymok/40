@@ -37,12 +37,12 @@ Completed through Stage 335:
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 
-## Current inventory after Stage 335
+## Current inventory after Stage 338
 
 - 232 incident records
 - 736 source records
 - 556 final documented deaths in the incident ledger
-- 309 revision entries (246 with non-null `ledger_effective_at`, 63 null)
+- 309 revision entries (250 with non-null `ledger_effective_at`, 59 null)
 - Public running minimum: 507 through Dec. 5
 - Net difference: 49 (not an itemized list of missing cases)
 

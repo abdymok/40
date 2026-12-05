@@ -66,5 +66,5 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-03 | 3 | 6 |
 | 2026-12-04 | 2 | 4 |
 | 2026-12-05 | 3 | 7 |
-| **Total** | **230** | **550** |
+| **Total** | **232** | **556** |
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

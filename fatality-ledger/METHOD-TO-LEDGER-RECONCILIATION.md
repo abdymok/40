@@ -14,6 +14,33 @@ The official timeline establishes one death at 10:38, repeated in the 10:52 city
 
 See [Stage 229](STAGE-229-CHECKPOINT.md), [Stage 138](STAGE-138-CHECKPOINT.md), and [the historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
 
+## Stage 330 — final validation and deployment closeout
+
+The final reconciliation state was committed on Dec. 5, 2026.
+
+- **Main commit:** 9980969e9ffd98584e9d01e8f6b3a1b1ef8bb8a8 (Stage 329 arithmetic clarification).
+- **Fatality-ledger validation:** passed, including the revision-history validator and CSV-to-ledger consistency check.
+- **Chronology validation:** passed.
+- **GitLab backup:** passed for main and tags.
+- **GitHub Pages build:** passed.
+- **GitHub Pages deployment:** passed.
+- **Live Method page:** verified after deployment at https://abdymok.github.io/40/method/.
+
+The live Method page displays the current public minimum of 502, ledger total of 551, raw difference of 49, 229 incident records, 726 source records, zero active historical-inclusion investigations and two closed indeterminate +1 cases.
+
+## Final project state
+
+- Public provisional minimum: **502** through Dec. 4, 2026.
+- Incident ledger: **551** final documented deaths across **229** incident records and **726** source records.
+- Raw difference: **49**, independently tested and documented as a conditional aggregate bridge, not a list of 49 individually identified omissions.
+- Historical-inclusion register: **0 active investigations** and **2 closed indeterminate cases** (Kyiv Oct. 8 and Bilenke Nov. 12), each +1. No totals were adjusted to force a match.
+- Source-date audit: all 71 initial null records reviewed once. **63 dates recovered**, **8 remain null** because exact source identities could not be matched.
+- DTEK Odesa overlap: formally closed at the evidence limit. No duplicate facility group established. Facility inventory remains **157**.
+
+## Resume rule
+
+The reconciliation is complete. Do not repeat Stages 289–330. Resume only if new primary evidence resolves one of the eight source identities, either indeterminate historical-membership case, or the DTEK Odesa facility overlap. Otherwise move on to new work.
+
 ## Stage 328 — source-level bridge test and formal closeout
 
 The public minimum remains **502** and the incident ledger remains **551**. The observed raw difference is **49**. The incident data contain **306 revision entries**, of which **247 have a non-null ledger-effective date** and **59 remain null**. The 59 null entries comprise 51 numeric fatality revisions and eight event-date revisions that do not change a death count.

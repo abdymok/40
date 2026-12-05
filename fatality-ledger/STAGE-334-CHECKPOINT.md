@@ -30,16 +30,16 @@ Completed the deterministic 10-record second-review sample for ISO 2026-W52 usin
 - Public running minimum: 502 through Dec. 4
 - Net difference: 49
 
-The incident CSV was regenerated after the ten verification-date updates. No source IDs, revision IDs, incident counts, death totals or effective dates changed. Exact CSV parity and unique IDs are to be confirmed in validation.
+The incident CSV was regenerated after the ten verification-date updates. No source IDs, revision IDs, incident counts, death totals or effective dates changed. A fresh comparison confirmed byte-for-byte parity with the deterministic exporter. All 731 source IDs and 306 revision IDs are unique.
 
 ## Validation results
 
-Pending. Record workflow run IDs and outcomes here after the final repository commit has completed:
-- Fatality-ledger validation: pending
-- Chronology validation: pending
-- GitLab backup: pending
+The W52 data and documentation state at commit `33adc757490a31fa8a3cb8d43de015a59982b9a0` passed all three repository workflows:
+- Fatality-ledger validation: run `47476623099`, success. Ledger/revision validation and CSV parity both passed.
+- Chronology validation: run `47476623127`, success.
+- GitLab backup: run `47476623105`, success. Main ancestry verification and backup of main and tags passed.
 
-Do not mark this checkpoint closed until all three workflows report success and the final CSV parity check is confirmed.
+The Stage 334 checkpoint and resume-marker updates are documentation-only. Their resulting commit workflows are checked separately before final handoff.
 
 ## Resume point
 

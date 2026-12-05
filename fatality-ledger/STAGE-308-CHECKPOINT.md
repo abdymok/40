@@ -47,11 +47,11 @@ No existing incident was changed or merged. No historical-inclusion question was
 
 Three completed citywide intervals were added after the previous Dec. 4, 03:52 cutoff:
 
-- Dec. 4, 10:07–10:26 — 19 minutes
+- Dec. 4, 10:07–10:27 — 19 minutes
 - Dec. 4, 19:43–20:44 — 61 minutes
-- Dec. 4, 21:20–22:18 — 58 minutes
+- Dec. 4, 21:20–22:18 — 57 minutes
 
-The intervals add three alerts and 138 minutes. The revised dashboard total is **440 completed alerts** and **14 days, 12 hours, 50 minutes, 46 seconds** through the Dec. 4, 22:18 all-clear. Source-reported durations are retained.
+The intervals add three alerts and 137 minutes. The revised dashboard total is **440 completed alerts** and **14 days, 12 hours, 50 minutes, 46 seconds** through the Dec. 4, 22:18 all-clear. Source-reported durations are retained.
 
 ## Files updated
 
@@ -71,5 +71,5 @@ The intervals add three alerts and 138 minutes. The revised dashboard total is *
 - 71 null source publication dates.
 - Public minimum 502; raw difference 49.
 - Dec. 4 daily total: two records, six deaths.
-- Dashboard alert total: 440; cumulative duration 14d 12h 50m 46s.
+- Dashboard alert total: 440; cumulative duration 14d 12h 49m 46s.
 - No duplicate incident or source IDs.

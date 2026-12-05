@@ -53,3 +53,7 @@ Stages 317–321 passed fatality-ledger validation and backup. Chronology valida
 - Revision entries: **306** (247 dated, 59 null)
 
 **Next action:** continue from the null-source set in `incidents.json`. Do not repeat Stages 289–322.
+
+## Follow-up: chronology validator refresh
+
+The parallel chronology update has reduced `articles/critical-infrastructure-damage.html` on `main` to **169,586 bytes**, below the 170,000-byte limit. Stage 322's first chronology check ran against the prior 170,130-byte snapshot and failed for that unrelated condition. A fresh validation run is required against the corrected main branch before merging this stage.

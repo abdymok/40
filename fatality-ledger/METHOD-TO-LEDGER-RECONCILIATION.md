@@ -14,6 +14,28 @@ The official timeline establishes one death at 10:38, repeated in the 10:52 city
 
 See [Stage 229](STAGE-229-CHECKPOINT.md), [Stage 138](STAGE-138-CHECKPOINT.md), and [the historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
 
+## Stage 328 — source-level bridge test and formal closeout
+
+The public minimum remains **502** and the incident ledger remains **551**. The observed raw difference is **49**. The incident data contain **306 revision entries**, of which **247 have a non-null ledger-effective date** and **59 remain null**. The 59 null entries comprise 51 numeric fatality revisions and eight event-date revisions that do not change a death count.
+
+The 51 numeric null-effective revisions were independently grouped against the incident records:
+
+| Revision class | Entries | Net deaths |
+|---|---:|---:|
+| Established historical exclusions | 35 | +47 |
+| Interim or superseded toll revisions | 12 | +50 |
+| Downward corrections | 2 | −4 |
+| Historical-subtotal membership closed as indeterminate | 2 | +2 |
+| **Total numeric null-effective revisions** | **51** | **+95** |
+
+The numeric revisions with effective dates contribute a net **+456**. The full ledger is therefore 456 + 95 = **551**. The public subtotal is reproduced by the dated increments plus the interim/superseded values and downward corrections: 456 + 50 − 4 = **502**. The remaining net difference is 47 established exclusions plus two indeterminate +1 cases, or **49**. This is an arithmetic cross-check, not proof of the public membership of either indeterminate case.
+
+The independent carry-forward test also confirms the Stage 171 bridge components: +32 previously established exclusions, +5 Oct. 8 Bilenke and Kramatorsk car-strike exclusions, +9 seven pre-Oct. 12 exclusions, +1 Horodnia, +1 Kyiv Oct. 8 morning death, −3 Chabany public-only deaths, −3 Kramatorsk bus-strike overstatement, −1 Oct. 14 subtotal overstatement, −1 Oct. 16 market overstatement and +9 Nov. 27–Dec. 3 widening. Net: **49**. The +9 is the period-to-period widening and the −8 corrects earlier public-only or overstated components. These terms are not to be added again to the revision-class arithmetic above.
+
+The Nov. 12 Bilenke death added in Stage 200 is not separately represented in the Stage 171 component list. The underlying reports do not establish whether it was already represented in the public 288→292 increment. If it was included, the Stage 171 bridge remains 49. If it was not, the conditional bridge is 50 and leaves a −1 residual. Suspilne's Nov. 12 report distinguishes the prosecutor's earlier account of two deaths in Kramatorsk and one in Bilenke from the city administration's later four-death Kramatorsk update. The National Police's Nov. 13 24-hour report gives three in Kramatorsk and one in Bilenke. No victim-level match or unrounded public subtotal resolves the difference.
+
+**Disposition:** close the Nov. 12 Bilenke public-membership question as indeterminate, not as a confirmed exclusion or inclusion. Keep its ledger_effective_at null. Together with the Oct. 8 Kyiv morning death, there are now **zero active investigations and two closed indeterminate +1 cases**. No incident toll, public minimum, ledger total or bridge adjustment is changed. The raw difference remains 49. The 49-death bridge is independently tested and documented as conditional, not a 49-person list of omissions. Reopen only if direct victim-level matching, an explicit official reconciliation or an unrounded public subtotal is recovered.
+
 ## Stage 327 — independent bridge test: Nov. 12 Bilenke membership unresolved
 
 The public minimum remains **502** and the incident ledger remains **551**. The observed raw difference is **49**. The existing Stage 171 component list still totals 49, but it omitted the Nov. 12 Bilenke incident added in Stage 200. Stage 200 treated that death as an established public-subtotal exclusion. The underlying reports do not support that certainty.

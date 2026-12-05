@@ -1,5 +1,12 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 328 — independent bridge test completed, Bilenke closed indeterminate
+
+The incident data contain 306 revision entries: 247 dated and 59 null. The 59 null entries comprise 51 numeric revisions (+95 net) and eight event-date revisions. The numeric set independently reconciles as 35 established exclusions (+47), 12 interim/superseded toll revisions (+50), two downward corrections (−4) and two historical-membership cases closed as indeterminate (+2). The dated numeric revisions contribute +456. The ledger total is 456 + 95 = 551. The public minimum is reproduced by 456 + 50 − 4 = 502. The raw difference is 49, equal to the 47 established exclusions plus the two indeterminate +1 cases. This is an arithmetic cross-check, not proof that either indeterminate case was included or excluded from the historical public subtotal.
+
+The Stage 171 carry-forward bridge also sums to 49: +32 +5 +9 +1 +1 −3 −3 −1 −1 +9. Its +9 is the Nov. 27–Dec. 3 widening and its −8 corrects earlier public-only or overstated components. These are a separate time-based decomposition and must not be added again to the revision-class totals. The Nov. 12 Bilenke death is not separately identified in the Stage 171 components. The available Suspilne, city-administration and police reports do not provide a victim-level match or an unrounded public subtotal. Stage 328 therefore closes Bilenke as indeterminate, alongside the Oct. 8 Kyiv case. The register now has zero active investigations and two closed indeterminate +1 cases. The raw 502/551/49 totals do not change. See [Stage 328](STAGE-328-CHECKPOINT.md), [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [Method page](../method/).
+
+
 ## Stage 327 — independent bridge test finds unresolved Bilenke membership
 
 The raw comparison remains **502 public / 551 ledger / 49 difference**. The existing Stage 171 conditional component list totals 49, but it predates the Nov. 12 Bilenke record added in Stage 200. Stage 200 classified that death as an established exclusion. Stage 327 reopens the membership question because the official counts conflict: Kramatorsk's city administration reported four deaths in the city, while the regional police tally reported three in Kramatorsk and one in Bilenke. The public 288→292 increment is attributed to the four-death city report. The surviving sources do not establish whether the Bilenke victim is within that four-person public increment or is an additional fifth death.

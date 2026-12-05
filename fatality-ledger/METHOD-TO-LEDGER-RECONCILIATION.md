@@ -4,6 +4,16 @@ The Dec. 4 evening ballistic attack on Kyiv killed two people. Klitschko reporte
 
 Sources: [Klitschko, post 8364](https://t.me/vitaliy_klitschko/8364), [KMVA, post 23228](https://t.me/VA_Kyiv/23228), [Klitschko, post 8369](https://t.me/vitaliy_klitschko/8369), and [Ukrinform, Dec. 4, 23:01](https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html).
 
+## Stage 325 amendment — Dec. 5 formal close of the Oct. 8 Kyiv inclusion question
+
+Stage 229 had already completed the source search and concluded that the Oct. 8 Kyiv morning death's membership in the Oct. 11 ≈80 subtotal could not be established from surviving records. Stage 325 does not repeat that research. It formally closes the investigation as **indeterminate** and updates the current queue/register accordingly.
+
+The official timeline establishes one death at 10:38, repeated in the 10:52 citywide total. Kyiv Police later confirmed that the three Solomiansky shop victims were separate, making four deaths across the day's attacks. The timeline does not identify the morning victim's precise site. The Oct. 11 snapshot has seven selected incident rows summing to 82 and a separate citywide row that would make 83; both are compatible with the rounded ≈80 label. Its method warns that citywide totals may overlap with incident-level rows. No unrounded tally or membership ledger survives.
+
+**Adjudication:** zero active historical-inclusion investigations; one formally closed indeterminate +1 revision. Keep `ledger_effective_at: null`. This is not a confirmed omission or exclusion. Do not add the death to the public minimum, subtract it from the incident ledger, or alter the 49-death conditional bridge. Reopen only if an unrounded Oct. 11 working tally, private project ledger or equivalent direct record is recovered.
+
+See [Stage 229](STAGE-229-CHECKPOINT.md), [Stage 138](STAGE-138-CHECKPOINT.md), and [the historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
+
 ## Stage 171 amendment — Dec. 4 conditional gap bridge
 
 The current public minimum is 500. The incident ledger contains 228 records, 688 source records and 549 final documented deaths. The raw public-to-ledger arithmetic difference is 49. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. Four Donetsk incident dates were corrected in Stage 197 using Oct. 26–28 police reports; the Oct. 27 Iverske death remains distinct and the Oct. 28 report repeats it. The revision history contains 303 entries (246 dated and 57 null).
@@ -12,7 +22,7 @@ The Dec. 3 conditional bridge was 48 against an observed gap of 47, with a −1 
 
 The updated conditional components are: previously established exclusions +32; Horodnia Nov. 25 established exclusion +1; Bilenke and Kramatorsk evening-car exclusions +5; seven pre-Oct. 12 exclusions +9; unresolved Kyiv Oct. 8 +1; Chabany deaths already in the historical public subtotal but absent from the structured ledger −3; Kramatorsk bus-strike subtotal overstatement −3; Oct. 14 subtotal overstatement −1; Oct. 16 Kharkiv market subtotal overstatement −1; post-Nov. 27 widening +9. Net conditional bridge: +49. Observed gap: +49. Residual: 0.
 
-This remains a conditional accounting test, not a completed incident-by-incident reconciliation. The sole unresolved historical-inclusion question is the Oct. 8 Kyiv morning death. It is not an arithmetic plug. Do not apply a balancing adjustment or change the public minimum without dated evidence of historical inclusion. See [Stage 171](STAGE-171-GAP-BRIDGE.md), [Stage 170](STAGE-170-CHECKPOINT.md), and the [historical-inclusion queue](HISTORICAL-INCLUSION-QUEUE.md).
+This remains a conditional accounting test, not a completed incident-by-incident reconciliation. Stage 229 formally closed the Oct. 8 Kyiv morning-death membership question as indeterminate, reaffirmed in Stage 325. The +1 remains a conditional component, not a confirmed omission or exclusion and not an arithmetic plug. Do not apply a balancing adjustment or change the public minimum without dated evidence of historical inclusion. See [Stage 171](STAGE-171-GAP-BRIDGE.md), [Stage 170](STAGE-170-CHECKPOINT.md), and the [historical-inclusion queue](HISTORICAL-INCLUSION-QUEUE.md).
 
 ## Stage 149 amendment — Dec. 2 Kyiv ninth citywide death and direct-source recovery
 

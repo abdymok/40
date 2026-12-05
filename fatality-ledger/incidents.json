@@ -10464,26 +10464,26 @@
         "source_id": "DNIPRO-16-HANZHA-1830-33400",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://t.me/dnipropetrovskaODA/33400",
         "supports": [
           "death_count",
           "count_revision",
           "incident_date"
         ],
-        "notes": "Evening update reported two deaths in Dnipro; the morning road-strike death had already been included."
+        "notes": "The original Dnipropetrovsk ODA Telegram channel page for post 33400 explicitly dates the evening regional summary to Nov. 16 at 18:30. The post reports two deaths in Dnipro. Only the calendar date is recorded because the channel page does not specify a timezone. https://t.me/s/dnipropetrovskaODA?before=33414"
       },
       {
         "source_id": "DNIPRO-16-HANZHA-0629-33413",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-17",
         "url": "https://t.me/dnipropetrovskaODA/33413",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Follow-up update on the regional casualty total."
+        "notes": "The original Dnipropetrovsk ODA Telegram channel page shows the follow-up casualty update for the previous day's Dnipro attacks at 06:29 in the Nov. 17 sequence. Only the calendar date is recorded because the channel page does not specify a timezone. https://t.me/s/dnipropetrovskaODA?before=33414"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -11316,7 +11316,7 @@
           "death_count",
           "corroboration"
         ],
-        "notes": "Regional administration casualty update."
+        "notes": "Source identity unresolved. The linked Zaporizhia ODA Telegram post 69071 currently resolves to a Nov. 16 bridge-closure update, not a casualty update about the Khortytskyi district fatality. Do not assign a publication date or transfer a date from this unrelated post until the correct source ID is identified. https://t.me/zoda_gov_ua/69071"
       }
     ],
     "last_verified_date": "2026-11-26",

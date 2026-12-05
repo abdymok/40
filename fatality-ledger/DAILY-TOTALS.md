@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 4, 2026.
+Position as of Dec. 5, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 228 incident records and totals 549 deaths. It is the incident-ledger total, not the public documented minimum of 500. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The 49-death arithmetic difference and the one unresolved historical-inclusion question, Kyiv on Oct. 8, are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`. The Nov. 25 Horodnia sawmill death is an established exclusion from the public minimum, as recorded in Stage 227.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 229 incident records and totals 551 deaths. It is the incident-ledger total, not the public documented minimum of 502. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. The 49-death arithmetic difference and the one unresolved historical-inclusion question, Kyiv on Oct. 8, are documented in `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`. The Nov. 25 Horodnia sawmill death is an established exclusion from the public minimum, as recorded in Stage 227.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -64,7 +64,7 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-01 | 4 | 8 |
 | 2026-12-02 | 9 | 21 |
 | 2026-12-03 | 3 | 6 |
-| 2026-12-04 | 1 | 4 |
-| **Total** | **228** | **549** |
+| 2026-12-04 | 2 | 6 |
+| **Total** | **229** | **551** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

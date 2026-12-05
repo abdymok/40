@@ -1940,14 +1940,14 @@
         "source_id": "LUTSK-OVA-11356",
         "publisher": "Volyn Regional Military Administration head Ivan Rudnytskyi",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-14",
         "url": "https://t.me/volynskaODA/11356",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update reported three deaths."
+        "notes": "Official Volyn Regional Military Administration Telegram post 11356, directly linked by Ukrainska Pravda's Oct. 14 report published at 14:06. The report attributes the three-death update to Volyn OVA head Roman Romaniuk and quotes the post. The source date is established as Oct. 14; the original Telegram embed exposes no publication time in the accessible page, so no time is inferred."
       },
       {
         "source_id": "LUTSK-OVA-11357",
@@ -2657,14 +2657,14 @@
         "source_id": "KRAMATORSK-COUNCIL-2026-10-20-28367",
         "publisher": "Kramatorsk City Council",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-20T09:13:00+03:00",
         "url": "https://t.me/kramatorsk_rada/28367",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official city council report identifies the three municipal heating workers killed on Oct. 20."
+        "notes": "Official Kramatorsk City Council Telegram post 28367. The direct channel preview displays the post at 09:13; the council's matching website statement and contemporaneous reporting establish the date as Oct. 20, 2026. The separate council website statement was published at 12:15. The Telegram post reports three municipal heating-network workers killed in the guided-bomb attack."
       },
       {
         "source_id": "KRAMATORSK-COUNCIL-WEB-2026-10-20-1215",
@@ -3126,14 +3126,14 @@
         "source_id": "KYIV-BALLISTIC-REUTERS-2026-10-21",
         "publisher": "Reuters",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-10-21T16:07:00-04:00",
         "url": "https://www.streetinsider.com/Reuters/Ukrainian%2Bcapital%2Bunder%2Bmissile%2Battack%2C%2Bexplosions%2Bseen%2Bin%2Bcity/27216445.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the ballistic attack and mayoral updates."
+        "notes": "Reuters report hosted by StreetInsider. The article page explicitly displays October 21, 2026, 4:07 PM EDT. This timestamp belongs to the Reuters report/reprint itself, not to the underlying mayoral Telegram updates. The source date and time are recorded in the publisher page's displayed EDT timezone."
       },
       {
         "source_id": "KYIV-BALLISTIC-DSNS-2026-10-22-78447",
@@ -3148,7 +3148,7 @@
         "notes": "Next-morning report gives the final citywide toll of one killed and 22 injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC-REV-001",
@@ -8759,14 +8759,14 @@
         "source_id": "LADYZHYN-ZABOLOTNA-2026-11-10",
         "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-10T10:22:00+02:00",
         "url": "https://www.ukrinform.ua/rubric-regions/4183217-u-ladizini-vnaslidok-ataki-droniv-zaginuli-dvoe-ludej.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Ukrinform reports two deaths in Ladyzhyn on Nov. 10, citing Zabolotna and Kolomiiets. The original ODA Telegram post URL was not recovered."
+        "notes": "Ukrinform article published Nov. 10, 2026 at 10:22 Kyiv time, citing Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets. The article reports two deaths in the overnight Nov. 9–10 attack. The original ODA Telegram post URL was not recovered; the timestamp applies to the Ukrinform report, not to either underlying social-media statement."
       },
       {
         "source_id": "LADYZHYN-UP-2026-11-10",
@@ -15833,14 +15833,14 @@
         "source_id": "VINNYTSIA-2026-11-29-ZABOLOTNA",
         "publisher": "Vinnytsia Regional Military Administration head Natalia Zabolotna",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/NataliaZabolotna_VinODA/28450",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports two people killed in the regional attack."
+        "notes": "Official Telegram post by Vinnytsia Regional Military Administration head Natalia Zabolotna. Interfax-Ukraine's Nov. 29 report at 16:57 directly links this exact post and quotes the two-death update; TGAdm's channel index independently lists the same post on Nov. 29 at 16:38. Date-only precision is used because the accessible evidence does not establish a reliable timezone for the mirror's displayed time."
       },
       {
         "source_id": "VINNYTSIA-2026-11-29-UP",
@@ -15869,7 +15869,7 @@
         "notes": "Provides broader reporting on the Nov. 29 attacks; used as corroborating coverage."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-001",
@@ -17175,13 +17175,13 @@
         "source_id": "KYIV-OASIS-2026-12-03-KMVA",
         "publisher": "Kyiv City Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-12-03",
         "url": "https://t.me/VA_Kyiv/23162",
         "supports": [
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Direct Kyiv City Military Administration post recovered. It reports four people killed in the morning attack and a fire and destruction at a shopping centre in Obolon."
+        "notes": "Direct Kyiv City Military Administration post. Telegram post 23162 falls between KMVA posts 23155 (Dec. 3, 08:47 Kyiv time) and 23181 (Dec. 3, 12:29 Kyiv time), establishing the publication date as Dec. 3. The exact post time could not be recovered from the accessible public preview, so date-only precision is retained. The post reports four people killed in the morning attack and fire and destruction at a shopping centre in Obolon."
       },
       {
         "source_id": "KYIV-OASIS-2026-12-03-KLITSCHKO-0856",
@@ -17210,7 +17210,7 @@
         "notes": "At 09:14, Klitschko reported that four people had been killed at the Obolon shopping centre. He also said there were injured people and medics were providing assistance. This revises the Oasis toll from three to four."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-04",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE-REV-001",
@@ -17370,6 +17370,87 @@
         "source_ids": [
           "KYIV-DEC4-KMVA-DEATHS-0325",
           "KYIV-DEC4-KLYMENKO-DEATHS-0322"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. One body was found under the rubble of a damaged house. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location, so both deaths are recorded once in a citywide residual.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC4-EVENING-KLITSCHKO-8364",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/vitaliy_klitschko/8364",
+        "supports": [
+          "incident_identity",
+          "death_count"
+        ],
+        "notes": "Mayor's post reports that a body was found under the rubble of a damaged private house in Dniprovsky district. Date-only publication precision is used."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-KMVA-23228",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/VA_Kyiv/23228",
+        "supports": [
+          "death_count",
+          "incident_identity"
+        ],
+        "notes": "KMVA reports two people killed in the Dec. 4 evening attack. The post's exact publication time is not established here."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-KLITSCHKO-8369",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/vitaliy_klitschko/8369",
+        "supports": [
+          "incident_identity",
+          "corroboration"
+        ],
+        "notes": "Mayor's later update reports 12 injured in the capital after the evening attacks. Date-only publication precision is used."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-UKRINFORM-2301",
+        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko and KMVA",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T23:01:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Ukrinform's article page shows an update at 23:01 Kyiv time. It reports two killed and 12 injured, citing Klitschko and KMVA. The timestamp applies to the article, not to the underlying Telegram posts."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK-REV-001",
+        "recorded_at": "2026-12-04T23:01:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two deaths to the public minimum after the Kyiv City Military Administration reported two people killed in the Dec. 4 evening attack. Klitschko reported a body found under rubble in Dniprovsky district, and Ukrinform's 23:01 update corroborated the two-person citywide toll. The available official updates do not establish the second victim's precise location, so the two deaths are recorded once as a citywide residual.",
+        "source_ids": [
+          "KYIV-DEC4-EVENING-KLITSCHKO-8364",
+          "KYIV-DEC4-EVENING-KMVA-23228",
+          "KYIV-DEC4-EVENING-UKRINFORM-2301"
         ],
         "ledger_effective_at": "2026-12-04"
       }

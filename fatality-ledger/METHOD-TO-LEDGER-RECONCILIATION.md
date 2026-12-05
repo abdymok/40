@@ -1,3 +1,9 @@
+## Stage 308 amendment — Dec. 5 Kyiv evening attack
+
+The Dec. 4 evening ballistic attack on Kyiv killed two people. Klitschko reported a body found under rubble in Dniprovsky district; KMVA later reported two people killed citywide, and Ukrinform's 23:01 update corroborated the two-person toll. The available official updates do not identify the second victim's precise location, so the two deaths are recorded once in a citywide residual. The public minimum rises from 500 to 502 and the incident ledger from 228 records, 722 sources and 549 deaths to 229 records, 726 sources and 551 deaths. The raw difference remains 49. One revision is added, bringing the revision history to 306 entries (247 dated, 59 null). The source-date audit remains at 71 null publication dates because all four added source records have publication dates. No historical-inclusion question is resolved or added.
+
+Sources: [Klitschko, post 8364](https://t.me/vitaliy_klitschko/8364), [KMVA, post 23228](https://t.me/VA_Kyiv/23228), [Klitschko, post 8369](https://t.me/vitaliy_klitschko/8369), and [Ukrinform, Dec. 4, 23:01](https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html).
+
 ## Stage 171 amendment — Dec. 4 conditional gap bridge
 
 The current public minimum is 500. The incident ledger contains 228 records, 688 source records and 549 final documented deaths. The raw public-to-ledger arithmetic difference is 49. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. Four Donetsk incident dates were corrected in Stage 197 using Oct. 26–28 police reports; the Oct. 27 Iverske death remains distinct and the Oct. 28 report repeats it. The revision history contains 303 entries (246 dated and 57 null).

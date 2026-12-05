@@ -4,6 +4,42 @@
 **Incident ledger:** 228 records, 722 source records, 549 final documented deaths.
 **Revision timing:** 305 entries; 246 have non-null `ledger_effective_at`, 59 have `ledger_effective_at: null`, and all 305 have `recorded_at` values.
 
+## Stage 307 — Reuters report on Oct. 21 Kyiv ballistic attack
+
+Set `published_at: 2026-10-21T16:07:00-04:00` for `KYIV-BALLISTIC-REUTERS-2026-10-21`. The StreetInsider page hosting the Reuters report explicitly displays `October 21, 2026 4:07 PM EDT`. The timestamp is for the Reuters report/reprint itself, not for the underlying mayoral Telegram updates. The displayed EDT offset is retained rather than converting or assigning a Kyiv-local timestamp.
+
+The incident remains at one documented death. Its `last_verified_date` advanced from Nov. 26 to Dec. 4, and the matching `incident-ledger.csv` row was updated. No incident, source or revision was added or removed. The source-date audit had 72 null `published_at` values after Stage 306 and now has 71.
+
+## Stage 306 — Vinnytsia OVA Nov. 29 Telegram post
+
+Set `published_at: 2026-11-29` for `VINNYTSIA-2026-11-29-ZABOLOTNA`. Interfax-Ukraine's Nov. 29 report at 16:57 directly links the exact Telegram post and quotes Vinnytsia Regional Military Administration head Natalia Zabolotna's update that two people had been killed. A Telegram-channel index independently lists the same post on Nov. 29 at 16:38, but the accessible mirror does not establish a reliable timezone for that displayed time. Date-only precision is therefore used, not a converted time.
+
+The incident remains at two documented deaths. Its `last_verified_date` advanced from Dec. 3 to Dec. 4, and the matching `incident-ledger.csv` row was updated. No incident, source or revision was added or removed. The source-date audit had 73 null `published_at` values after Stage 305 and now has 72.
+
+## Stage 305 — Volyn OVA Lutsk initial Telegram post
+
+Set `published_at: 2026-10-14` for `LUTSK-OVA-11356`. Ukrainska Pravda's Oct. 14 report, published at 14:06, directly links to the official Volyn OVA Telegram post and quotes its three-death update from Volyn OVA head Roman Romaniuk. The Telegram embed confirms the exact post ID but does not expose the post's publication date or time in the accessible page. The same-day report anchors the post to Oct. 14; the article's 14:06 timestamp is not transferred to the Telegram post. Date-only precision is retained.
+
+The Lutsk incident remains at six documented deaths. No incident, source or revision was added or removed. The incident verification date was already Dec. 4, so no CSV field changed. The source-date audit had 74 null `published_at` values after Stage 304 and now has 73.
+
+## Stage 304 — Ukrinform Ladyzhyn overnight-attack report
+
+Set `published_at: 2026-11-10T10:22:00+02:00` for `LADYZHYN-ZABOLOTNA-2026-11-10`. Ukrinform's article page explicitly displays Nov. 10, 2026 at 10:22. The report cites Vinnytsia Regional Military Administration head Natalia Zabolotna and Ladyzhyn City Council secretary Oleksandr Kolomiiets and describes the two deaths in the overnight Nov. 9–10 attack. The original ODA Telegram post URL was not recovered. The timestamp therefore applies only to the Ukrinform article, not to the underlying social-media statements. The incident verification date was already Dec. 4, so no CSV field changed.
+
+The incident remains at two deaths, with the incident date retained as Nov. 9 for the overnight Nov. 9–10 event and historical inclusion effective Nov. 10. No incident, source or revision was added or removed. The source-date audit had 75 null `published_at` values after Stage 303 and now has 74.
+
+## Stage 303 — Kramatorsk City Council heating-workers Telegram post
+
+Set `published_at: 2026-10-20T09:13:00+03:00` for `KRAMATORSK-COUNCIL-2026-10-20-28367`. The direct official Telegram channel preview at `https://t.me/s/kramatorsk_rada?before=28368` displays the post at 09:13. The matching City Council website statement is published at 12:15 on Oct. 20, and contemporaneous reports confirm the same-day attack. The 09:13 Telegram time is retained as Kyiv time, consistent with the direct channel-preview convention used in Stage 273. The incident verification date was already Dec. 4, so no CSV field changed.
+
+The incident remains at three deaths. No incident, source, revision, public minimum, daily total or facility count changed. The source-date audit had 76 null `published_at` values after Stage 302 and now has 75.
+
+## Stage 302 — KMVA Oasis Telegram post date
+
+Set `published_at: 2026-12-03` for `KYIV-OASIS-2026-12-03-KMVA`. Telegram post 23162 is bracketed by KMVA posts 23155 (08:47 Kyiv time) and 23181 (12:29 Kyiv time), both dated Dec. 3. The exact publication time for post 23162 could not be recovered from the accessible public preview, so the record uses date-only precision rather than an inferred time. Advanced the Oasis incident verification date to Dec. 4 and regenerated the CSV.
+
+The four-death incident toll and historical-inclusion status are unchanged. No incident, source, revision, public minimum, daily total or facility count changed. The source-date audit had 77 null `published_at` values after Stage 301 and now has 76.
+
 ## Stage 301 — Ukrainska Pravda Kherson report timestamp
 
 Added `published_at: 2026-12-01T07:33:00+02:00` to `KHERSON-KORABELNY-2026-12-01-UP`. Ukrainska Pravda's original article is dated Dec. 1 at 07:33 Kyiv time and reports the death of a 61-year-old woman in the overnight Kherson residential-building strike. Advanced the incident verification date to Dec. 4 and regenerated the CSV because `last_verified_date` is exported.

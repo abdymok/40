@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 321 — eight November source dates
+
+Set date-only publication dates for Hanzha's Nov. 3 Dnipro update, the Kharkiv prosecutor's Nov. 7 Bezruky report, Filashkin's Nov. 11 Kramatorsk/Sloviansk update (two incident references), Klitschko's Nov. 12 Solomiansky follow-up, Filashkin's Nov. 14 Yasna Polyana update (event Nov. 13), Odesa ODA's Nov. 13 casualty update, and Tkachenko's Nov. 19 Horenychi report. The source date is kept distinct from the event date. The null source-date count falls from 34 to 26. No incident or death totals change. See [Stage 321](STAGE-321-CHECKPOINT.md).
+
 ## Stage 320 — two Dnipro dates and one source-ID mismatch
 
 Set date-only publication dates for Hanzha post 33400 (`2026-11-16`, 18:30 in the original channel sequence) and post 33413 (`2026-11-17`, 06:29 in the original channel sequence). The original Telegram page does not state a timezone, so only calendar dates are stored. Also flagged ZOVA post 69071 as an identity mismatch: the linked post is a bridge-closure notice, not the Khortytskyi casualty update. Its publication date remains null pending identification of the correct source. The null source-date count falls from 36 to 34. No incident or death totals change. See [Stage 320](STAGE-320-CHECKPOINT.md).

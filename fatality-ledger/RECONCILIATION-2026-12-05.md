@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 311 — four directly dated reports
+
+Added publication metadata for four previously undated sources: UNN's Odesa report (`2026-11-29T02:54:00+02:00`), UNN's Zaporizhia report (`2026-11-29T03:01:00+02:00`), Reuters' Vinnytsia-region coverage (`2026-11-29`, date only because no timezone is stated), and the Kharkiv Regional Military Administration's Izium summary (`2026-11-27T09:22:00+02:00`). All dates/times come from the original publisher pages. The null source-date count falls from 68 to 64. Incident and death totals are unchanged. See [Stage 311](STAGE-311-CHECKPOINT.md).
+
 ## Stage 310 — Synelnykove follow-up Telegram date
 
 Set date-only `published_at: 2026-10-25` for `SYNELNYKOVE-HANZHA-2026-10-25-32831`. A Telegram-channel archive mirror identifies the exact post 32831, reproduces the hospital-death update and dates it Oct. 25. Its displayed time (07:52) differs from an earlier working note (08:52), and the time convention cannot be reconciled, so no time is assigned. The source-date audit falls from 69 to 68 null records. No incident, death, revision, public-minimum or CSV-exported value changes. See [Stage 310](STAGE-310-CHECKPOINT.md).

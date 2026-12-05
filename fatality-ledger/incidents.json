@@ -15343,14 +15343,14 @@
         "source_id": "IZIUM-2026-11-27-KHARKIV-ODA",
         "publisher": "Kharkiv Regional Military Administration",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-27T09:22:00+02:00",
         "url": "https://kharkivoda.gov.ua/news/138112",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Separate summary reports six people with acute stress reactions; the available reports do not establish whether these are the same six affected people."
+        "notes": "The Kharkiv Regional Military Administration's original page displays Nov. 27, 2026, 09:22. The timestamp is retained as Kyiv local time (UTC+02:00). The report includes six people in Izium with acute stress reactions and is used as a separate summary source, not as a second fatality report."
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -15788,14 +15788,14 @@
         "source_id": "ODESA-2026-11-29-UNN",
         "publisher": "UNN",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-29T02:54:00+02:00",
         "url": "https://unn.ua/en/news/night-attack-on-odesa-claims-the-life-of-an-elderly-woman",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one elderly woman killed in the overnight attack."
+        "notes": "UNN's original article page displays Nov. 29, 2026, 02:54 Kyiv time. The page identifies Kyiv as its dateline and reports the elderly woman's death in the overnight Odesa strike."
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -15859,14 +15859,14 @@
         "source_id": "VINNYTSIA-2026-11-29-REUTERS",
         "publisher": "Reuters",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Provides broader reporting on the Nov. 29 attacks; used as corroborating coverage."
+        "notes": "Reuters' original article page displays November 29, 2026, 4:50 PM, with an update on Nov. 30. The page does not specify the timezone, so publication metadata is recorded at date-only precision."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -15930,14 +15930,14 @@
         "source_id": "ZAPORIZHIA-2026-11-29-UNN",
         "publisher": "UNN",
         "source_type": "news_report",
-        "published_at": null,
+        "published_at": "2026-11-29T03:01:00+02:00",
         "url": "https://unn.ua/en/news/strike-on-zaporizhzhia-a-woman-was-killed-a-child-was-pulled-from-the-rubble",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Corroborates the death and rescue."
+        "notes": "UNN's original article page displays Nov. 29, 2026, 03:01 Kyiv time. The page identifies Kyiv as its dateline and reports the woman's death in the overnight Zaporizhia strike."
       }
     ],
     "last_verified_date": "2026-12-03",

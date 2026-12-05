@@ -17410,7 +17410,7 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. One body was found under the rubble of a damaged house. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location, so both deaths are recorded once in a citywide residual.",
+    "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. Klitschko reported that one person was found dead under the rubble of a damaged private house in Dniprovsky district. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location. This record therefore captures one death at the identified house and one citywide residual, counted once and not assigned to a specific site.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",

@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 312 — four additional date-only sources
+
+Added date-only publication dates for the direct Hanzha Nov. 8 Nikopol post, Tkachenko's Nov. 22 Dymer and Vyshneve updates, and Syniehubov's Nov. 25 Fedorivka post 28015 (directly linked by Ukrainska Pravda). No time is transferred from intermediary articles or uncertain channel mirrors. The null source-date count falls from 64 to 60. Incident and death totals are unchanged. The Podilskyi Klitschko source ID 8180 remains unresolved because the contemporaneous Interfax report links to 8186 instead. See [Stage 312](STAGE-312-CHECKPOINT.md).
+
 ## Stage 311 — four directly dated reports
 
 Added publication metadata for four previously undated sources: UNN's Odesa report (`2026-11-29T02:54:00+02:00`), UNN's Zaporizhia report (`2026-11-29T03:01:00+02:00`), Reuters' Vinnytsia-region coverage (`2026-11-29`, date only because no timezone is stated), and the Kharkiv Regional Military Administration's Izium summary (`2026-11-27T09:22:00+02:00`). All dates/times come from the original publisher pages. The null source-date count falls from 68 to 64. Incident and death totals are unchanged. See [Stage 311](STAGE-311-CHECKPOINT.md).

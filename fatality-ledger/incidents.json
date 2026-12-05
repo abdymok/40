@@ -15029,14 +15029,14 @@
         "source_id": "ODESA-2026-11-26-ODA",
         "publisher": "Odesa Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-26",
         "url": "https://t.me/odeskaODA/22878",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports a 70-year-old man killed in the Nov. 26 attack on Odesa and its suburbs."
+        "notes": "A Nov. 26 live report directly links the exact Odesa Regional Military Administration Telegram post 22878 and attributes the fatality in Odesa to Kiper's statement. The report displays the item at 15:56 but does not establish the timezone; only the calendar date is assigned. https://springfieldohio.org/article/guerre-en-ukraine-kiev-rassure-la-libye-frappes-en-russie-et-declarations-de-trump"
       },
       {
         "source_id": "ODESA-2026-11-26-UP",
@@ -15086,14 +15086,14 @@
         "source_id": "ZAPORIZHIA-SEMIIKIN-2026-11-26-69360",
         "publisher": "Zaporizhia Regional Military Administration, citing head Mykhailo Semikin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-26",
         "url": "https://t.me/zoda_gov_ua/69360",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Semikin reported one person killed and one injured in the attack on Dnipro district. The report did not identify the victim or give an age."
+        "notes": "A Nov. 26 live report directly links the exact Zaporizhia Regional Military Administration Telegram post 69360 and attributes the fatality in Zaporizhia to regional administration head Mykhailo Semikin. The report displays the item at 17:13 but does not establish the timezone; only the calendar date is assigned. https://springfieldohio.org/article/guerre-en-ukraine-kiev-rassure-la-libye-frappes-en-russie-et-declarations-de-trump"
       },
       {
         "source_id": "ZAP-DNIPRO-APOSTROPHE-2026-11-26",

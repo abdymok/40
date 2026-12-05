@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 315 — two exact regional Telegram posts
+
+Set date-only publication dates for Odesa City Military Administration post 3626 (Nov. 7) and Dnipropetrovsk Regional Military Administration post 33506 (Nov. 21). Contemporaneous reports directly link each exact post; no intermediary timestamp is transferred to Telegram. The null source-date count falls from 54 to 52. No incident or death totals change. See [Stage 315](STAGE-315-CHECKPOINT.md).
+
 ## Stage 314 — four exact official Telegram dates
 
 Set date-only publication dates for DSNS post 81619 (Bylbasivka, Nov. 26), Dnipropetrovsk ODA post 33628 (Kryvyi Rih, Nov. 27), Izium CMA post 49699 (Nov. 27), and Kharkiv Regional Prosecutor's Office post 31479 (Nov. 26). The original channel pages and contemporaneous reporting identify the exact posts. Their timezone conventions are not established, so only calendar dates are stored. The null source-date count falls from 58 to 54. No incident or death totals change. See [Stage 314](STAGE-314-CHECKPOINT.md).

@@ -8285,14 +8285,14 @@
         "source_id": "ODESA-MVA-2026-11-07-3626",
         "publisher": "Odesa City Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-07",
         "url": "https://t.me/odesaMVA/3626",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official city administration update at 23:00 reports one person killed."
+        "notes": "Interfax-Ukraine's 23:00 report on Nov. 7 directly links the exact Odesa City Military Administration post 3626 and reproduces its fatality statement. The article time is not transferred to Telegram; only the calendar date is recorded. https://interfax.com.ua/news/general/1232919.html"
       },
       {
         "source_id": "ODESA-UP-2026-11-07",
@@ -12245,13 +12245,13 @@
         "source_id": "KRYVYI-RIH-ODA-2026-11-21-33506",
         "publisher": "Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-21",
         "url": "https://t.me/dnipropetrovskaODA/33506",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Regional administration updates the injury toll on Nov. 21; the two deaths are unchanged."
+        "notes": "A Nov. 21 live report directly links the exact Dnipropetrovsk Regional Military Administration post 33506 in its 10:32 update on the two deaths and hospitalised patients after the Kryvyi Rih attack. The liveblog timezone is not specified; only the calendar date is recorded. https://scopeverificationco.com/article/guerre-en-ukraine-cargo-russe-attaque-en-mer-baltique-et-espace-aerien-finlandais-viole"
       }
     ],
     "last_verified_date": "2026-11-26",

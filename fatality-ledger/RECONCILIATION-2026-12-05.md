@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 325 — Oct. 8 historical-inclusion question formally closed
+
+Stage 229 had already completed the source search and concluded that the Oct. 8 Kyiv morning death's membership in the Oct. 11 ≈80 subtotal cannot be established from surviving records. Stage 325 updates the register to show **zero active investigations and one formally closed indeterminate +1 revision**. The death is established and distinct from the three Solomiansky shop victims, but its exact site and membership in the selected subtotal remain unknown. The seven selected rows sum to 82; adding the citywide row gives 83, and both fit the rounded ≈80 label. Keep `ledger_effective_at` null. Do not add or subtract a death, change the public minimum of 502, or adjust the 49-death conditional bridge. Reopen only if an unrounded Oct. 11 working tally, private project ledger or equivalent direct record is recovered. See [Stage 325](STAGE-325-CHECKPOINT.md) and [Stage 229](STAGE-229-CHECKPOINT.md).
+
 ## Stage 324 — four final source dates and one identity mismatch
 
 Set date-only publication dates for the Volyn OVA Lutsk update (Oct. 14), Lozova mayor's fifth-market-fatality update (Oct. 25), Kramatorsk City Council post 28691 (Nov. 24), and DSNS Izium post 81700 (Nov. 27). Flag Syniehubov post 27017 as an unresolved identity mismatch: Suspilne's contemporaneous page links posts 27038 and 27040 instead. The null source-date count falls from 12 to 8. The eight remaining records are documented in [Stage 324](STAGE-324-CHECKPOINT.md); they should remain null unless exact source identity/date evidence emerges.

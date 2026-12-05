@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 319 — six late-November/December source dates
+
+Set date-only publication dates for Odesa MVA posts 3799 and 3801 (Nov. 29), Zaporizhia ODA post 69403 (Nov. 29), Fedorov post 49302 (Nov. 29), and Ukrzaliznytsia post 8695 (Nov. 24), each identified by contemporaneous reporting. Set the exact UTC timestamp `2026-12-01T05:28:00Z` for Kherson prosecutor post 11948 using the original-channel archive. The null source-date count falls from 42 to 36. No incident or death totals change. Stages 317–318 had unrelated chronology validation failures because the main chronology exceeded its byte limit; ledger and backup checks passed. See [Stage 319](STAGE-319-CHECKPOINT.md).
+
 ## Stage 318 — seven October source dates
 
 Set date-only publication dates for Klitschko post 7929 (Oct. 21), Filashkin posts 18902 (Oct. 26), 18922 (Oct. 27, three incident references) and 18948 (Oct. 28), and Terekhov post 4902 (Oct. 28). These are source publication dates, not event dates. Ukrainska Pravda and Ukrinform corroborate the exact source identity where linked; the Filashkin notes explicitly identify the dated morning reports. The null source-date count falls from 49 to 42. No incident or death totals change. Stage 317's chronology check failed on an unrelated 130-byte page-size overage; the ledger check passed. See [Stage 318](STAGE-318-CHECKPOINT.md).

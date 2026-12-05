@@ -14,7 +14,8 @@ Added the separate evening drone strike in Shevchenkivsky district. Debris fell 
 Sources:
 - [Klitschko, Telegram post 8357](https://t.me/vitaliy_klitschko/8357)
 - [Ukrainska Pravda, Dec. 4, 20:14](https://www.pravda.com.ua/eng/news/2026/12/04/8066124/)
-- [Suspilne, Dec. 4](https://suspilne.media/kyiv/1461450-u-kievi-prolunali-vibuhi-poskodzene-primishenna-suspilnogo/)
+- [Suspilne corporate statement, 21:39](https://corp.suspilne.media/en/news/76069-suspilne-building-in-kyiv-damaged-as-a-result-of-russian-attack/)
+- [Suspilne Kyiv, Dec. 4](https://suspilne.media/kyiv/1461450-u-kievi-prolunali-vibuhi-poskodzene-primishenna-suspilnogo/)
 - [Kyiv DSNS, Telegram post 6127](https://t.me/dsns_kyiv/6127)
 
 This is a chronology-only entry. It adds no deaths to the ledger.

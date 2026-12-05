@@ -10061,14 +10061,14 @@
         "source_id": "PAVLOHRAD-ODA-2026-11-14",
         "publisher": "Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-14",
         "url": "https://t.me/dnipropetrovskaODA/33335",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional administration casualty report."
+        "notes": "The original Dnipropetrovsk Regional Military Administration Telegram channel page for post 33335 explicitly dates the regional summary to Nov. 14 and includes the Pavlohrad fatality. The channel page displays the post in the Nov. 14 sequence; only the calendar date is recorded. https://t.me/s/dnipropetrovskaODA/33335"
       },
       {
         "source_id": "PAVLOHRAD-UKRINFORM-2026-11-14",

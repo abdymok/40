@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 317 — Pavlohrad official source date
+
+Set date-only publication date `2026-11-14` for `PAVLOHRAD-ODA-2026-11-14`. The original Dnipropetrovsk ODA Telegram channel page for post 33335 explicitly dates the summary to Nov. 14 and includes the fatality. The null source-date count falls from 50 to 49. No incident or death totals change. See [Stage 317](STAGE-317-CHECKPOINT.md).
+
 ## Stage 316 — two exact Kyiv/Kherson source dates
 
 Set date-only publication dates for Klitschko post 8105 (Solomiansky, Nov. 12) and Prokudin post 16451 (Sadove, Nov. 16). Contemporaneous reports directly link the exact Telegram posts; no intermediary timestamp is transferred. The null source-date count falls from 52 to 50. No incident or death totals change. See [Stage 316](STAGE-316-CHECKPOINT.md).

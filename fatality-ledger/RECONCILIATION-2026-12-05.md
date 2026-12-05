@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 310 — Synelnykove follow-up Telegram date
+
+Set date-only `published_at: 2026-10-25` for `SYNELNYKOVE-HANZHA-2026-10-25-32831`. A Telegram-channel archive mirror identifies the exact post 32831, reproduces the hospital-death update and dates it Oct. 25. Its displayed time (07:52) differs from an earlier working note (08:52), and the time convention cannot be reconciled, so no time is assigned. The source-date audit falls from 69 to 68 null records. No incident, death, revision, public-minimum or CSV-exported value changes. See [Stage 310](STAGE-310-CHECKPOINT.md).
+
 ## Stage 309 — first two source-date recoveries
 
 Set date-only `published_at: 2026-10-24` for `SYNELNYKOVE-HANZHA-2026-10-24-32827`. Interfax-Ukraine's 21:20 report on Oct. 24 directly links the exact ODA Telegram post. The article timestamp is not transferred to Telegram. Set date-only `published_at: 2026-10-25` for `KHARKIV-NOVOBAVARSKY-TEREKHOV-2026-10-25-4864`. Interfax-Ukraine's 00:28 report on Oct. 25 directly links the exact mayoral post. Again, only the calendar date is assigned to the Telegram source. The source-date audit falls from 71 to 69 null records. Incident counts, source counts, death totals, revisions and the 49-death arithmetic difference do not change. See [Stage 309](STAGE-309-CHECKPOINT.md).

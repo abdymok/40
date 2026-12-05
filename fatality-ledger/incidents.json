@@ -16543,7 +16543,7 @@
     "incident_description": "Mayor Vitali Klitschko's Dec. 2 citywide toll reached nine deaths by 22:08. Eight deaths are already represented by incident records: three at the Dniprovsky district infrastructure strike, two at the Holosiivsky roadway site, one additional Holosiivsky district residual, one at the National Opera and one in Sviatoshynsky district. The ninth death's site and circumstances are not identified in the available official updates. It is recorded once as a citywide residual, not assigned to the unnamed children's medical facility or another damaged site. The Ministry of Internal Affairs reported ten Kyiv deaths at 19:19, and the State Emergency Service also reported ten at 21:05, while Klitschko's later 22:08 update remained at nine. The additional death in the 10-person reports has no established incident attribution or victim-level civilian status and is not added. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The Sviatoshynsky patient who died in hospital at 15:25 is already counted separately.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KYIV-DEC2-CITYWIDE-TOLL-KLITSCHKO-1718",

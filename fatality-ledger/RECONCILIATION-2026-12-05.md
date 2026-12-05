@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 320 — two Dnipro dates and one source-ID mismatch
+
+Set date-only publication dates for Hanzha post 33400 (`2026-11-16`, 18:30 in the original channel sequence) and post 33413 (`2026-11-17`, 06:29 in the original channel sequence). The original Telegram page does not state a timezone, so only calendar dates are stored. Also flagged ZOVA post 69071 as an identity mismatch: the linked post is a bridge-closure notice, not the Khortytskyi casualty update. Its publication date remains null pending identification of the correct source. The null source-date count falls from 36 to 34. No incident or death totals change. See [Stage 320](STAGE-320-CHECKPOINT.md).
+
 ## Stage 319 — six late-November/December source dates
 
 Set date-only publication dates for Odesa MVA posts 3799 and 3801 (Nov. 29), Zaporizhia ODA post 69403 (Nov. 29), Fedorov post 49302 (Nov. 29), and Ukrzaliznytsia post 8695 (Nov. 24), each identified by contemporaneous reporting. Set the exact UTC timestamp `2026-12-01T05:28:00Z` for Kherson prosecutor post 11948 using the original-channel archive. The null source-date count falls from 42 to 36. No incident or death totals change. Stages 317–318 had unrelated chronology validation failures because the main chronology exceeded its byte limit; ledger and backup checks passed. See [Stage 319](STAGE-319-CHECKPOINT.md).

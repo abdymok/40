@@ -7246,14 +7246,14 @@
         "source_id": "DNIPRO-2026-11-03-HANZHA-0928",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://t.me/dnipropetrovskaODA/33075",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official update at 09:28 reported one death and 17 injured."
+        "notes": "The source record is the direct Hanzha update at 09:28 on Nov. 3 reporting one death in Dnipro. METIS's event record reproduces that exact update and date. The source timestamp is not carried over; date only. https://metis.fenixinsight.com/event/717298"
       },
       {
         "source_id": "DNIPRO-2026-11-03-UP-FINAL",
@@ -8229,14 +8229,14 @@
         "source_id": "BEZRUKY-PROSECUTOR-2026-11-07",
         "publisher": "Kharkiv Regional Prosecutor's Office",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-07",
         "url": "https://t.me/prokuratura_kharkiv/31264",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Prosecutor's office reported the fatal FPV strike at about 15:00 on Nov. 7."
+        "notes": "The Kharkiv Regional Prosecutor's Office reported the fatal FPV strike in its Nov. 7 update. Suspilne Kharkiv's Nov. 7 report independently dates the prosecutor's statement to that evening. Date only. https://suspilne.media/kharkiv/1447439-na-harkivsini-7-listopada-fpv-dron-vluciv-v-avtomobil-zaginula-pasazirka/"
       },
       {
         "source_id": "BEZRUKY-SUSPILNE-2026-11-07",
@@ -8958,13 +8958,13 @@
         "source_id": "KRAMATORSK-10-FILASHKIN-2026-11-11",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-11",
         "url": "https://t.me/VadymFilashkin/19205?single",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Filashkin's Nov. 11 casualty update reports one death in Kramatorsk."
+        "notes": "Direct Filashkin Telegram post 19205 is identified in the source notes as his Nov. 11 casualty update reporting one death in Kramatorsk. The Donetsk Regional Military Administration's Nov. 11 situation report corroborates the same day's casualty update. Date only. https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-11-lystopada-11-11"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -9014,13 +9014,13 @@
         "source_id": "SLOVIANSK-10-FILASHKIN-2026-11-11",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-11",
         "url": "https://t.me/VadymFilashkin/19205?single",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Filashkin's Nov. 11 casualty update reports one death in Sloviansk."
+        "notes": "Direct Filashkin Telegram post 19205 is identified in the source notes as his Nov. 11 casualty update reporting one death in Sloviansk. The Donetsk Regional Military Administration's Nov. 11 situation report corroborates the same day's casualty update. Date only. https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-11-lystopada-11-11"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -9543,13 +9543,13 @@
         "source_id": "SOLOMIANSKY-KLYCHKO-2026-11-12-8107",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-12",
         "url": "https://t.me/vitaliy_klitschko/8107",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Follow-up casualty update, including five injured."
+        "notes": "The exact Klitschko follow-up Telegram source 8107 belongs to the Nov. 12 Solomiansky district casualty updates. Interfax-Ukraine's Nov. 12 reporting reproduces the mayor's follow-up casualty statement. The intermediary article timestamp is not transferred; date only. https://en.interfax.com.ua/news/general/1235249.html"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -9655,14 +9655,14 @@
         "source_id": "YASNA-POLYANA-FILASHKIN-2026-11-14",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-14",
         "url": "https://t.me/VadymFilashkin/19259",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional casualty update reports one person killed in Yasna Polyana on Nov. 13."
+        "notes": "The source is Filashkin's Nov. 14 regional casualty update reporting that a resident of Yasna Polyana was killed on Nov. 13. LB.ua's Nov. 14 report attributes the same statement to Filashkin. The event date and source date are kept distinct. Date only. https://en.lb.ua/news/2026/11/14/49782_killed_donetsk_region_past_day.html"
       },
       {
         "source_id": "YASNA-POLYANA-NPU-2026-11-14-0943",
@@ -9768,14 +9768,14 @@
         "source_id": "ODESA-13-ODESKAODA-2026-11-13-22676",
         "publisher": "Odesa Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-13",
         "url": "https://t.me/odeskaODA/22676",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional report of two deaths in the Nov. 13 attack."
+        "notes": "The Odesa Regional Military Administration's direct Telegram report 22676 is the Nov. 13 update on the two fatalities in the morning attack. Ukrinform's Nov. 13 report cites the regional governor's Telegram update. Date only. https://www.ukrinform.net/rubric-ato/4184185-death-toll-from-russian-attack-on-odesa-rises-to-two-five-injured.html"
       },
       {
         "source_id": "ODESA-13-REUTERS-2026-11-13",
@@ -12044,14 +12044,14 @@
         "source_id": "HORENYCHI-TKACHENKO-2026-11-19",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-19",
         "url": "https://t.me/tkachenkotymur/3115",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of the woman's death under rubble on Nov. 19."
+        "notes": "The direct Tkachenko Telegram report 3115 concerns the woman killed under rubble in Horenychi on Nov. 19. The Bilohorod community head's Nov. 19 statement independently dates the same official report. Date only. https://anton-ovsienko.com/en/news/trahediia-u-horenychakh-vnaslidok-vluchannia-vorozhoho-bpla-zahynula-meshkanka-hromady"
       },
       {
         "source_id": "HORENYCHI-OVSIYENKO-OFFICIAL-SITE-2026-11-19",

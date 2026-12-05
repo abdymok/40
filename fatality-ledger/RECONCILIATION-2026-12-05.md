@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 322 — nine November source dates
+
+Set publication dates for the four incident references sharing Filashkin post 19038 (Nov. 3), Tkachenko post 3085 (Nov. 9), Terekhov post 4988 (Nov. 11), DSNS post 20355 (Nov. 11), and Zaporizhia ODA posts 69069 and 69096 (Nov. 16). All are date-only, with no intermediary timestamps transferred. The null source-date count falls from 26 to 17. The Yahotyn Tkachenko post 3088 remains undated because the contemporaneous article links to a different Kyiv ODA post 65397. See [Stage 322](STAGE-322-CHECKPOINT.md).
+
 ## Stage 321 — eight November source dates
 
 Set date-only publication dates for Hanzha's Nov. 3 Dnipro update, the Kharkiv prosecutor's Nov. 7 Bezruky report, Filashkin's Nov. 11 Kramatorsk/Sloviansk update (two incident references), Klitschko's Nov. 12 Solomiansky follow-up, Filashkin's Nov. 14 Yasna Polyana update (event Nov. 13), Odesa ODA's Nov. 13 casualty update, and Tkachenko's Nov. 19 Horenychi report. The source date is kept distinct from the event date. The null source-date count falls from 34 to 26. No incident or death totals change. See [Stage 321](STAGE-321-CHECKPOINT.md).

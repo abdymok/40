@@ -34,7 +34,7 @@ Completed through Stage 335:
 ## Exact resume point
 
 1. Stage 339 is complete. Do not repeat the six fatality additions or Stages 336–338 absent new evidence. The six new incidents, ledger records, CSV exports, daily totals and public minimum were reconciled together. Stage 338's Zaporizhia records and Kyiv alert intervals remain complete.
-2. The previous PR head passed fatality-ledger and revision-history validation, exact CSV parity, chronology validation and the GitLab backup. The latest Izium scope clarification requires a fresh validation run. All 748 source IDs and 315 revision IDs are unique. The PR remains open, so Pages deployment has not run.
+2. The final PR #182 head passed fatality-ledger and revision-history validation, exact CSV parity, chronology validation and the GitLab backup. All 748 source IDs and 315 revision IDs are unique. The PR remains open and unmerged, so Pages deployment has not run.
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 

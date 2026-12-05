@@ -27,8 +27,8 @@ Completed through Stage 335:
 
 ## Exact resume point
 
-1. W53 factual review and data updates are committed in Stage 335. First confirm the final W53 commit's fatality-ledger validation, chronology validation and GitLab backup workflows all succeeded.
-2. Recalculate inventory, confirm exact CSV parity, unique source IDs and unique revision IDs.
+1. Stage 335 is complete. The W53 data/documentation commit `cedeab20c027fb93420e36fe6f7eb2613e4efac8` passed fatality-ledger validation (run 47477058158), chronology validation (run 47477058151) and GitLab backup (run 47477058146).
+2. The fatality-ledger workflow passed ledger/revision validation and exact CSV parity. A separate final comparison also confirmed byte-for-byte parity; all 734 source IDs and 306 revision IDs are unique.
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 

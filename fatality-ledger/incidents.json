@@ -14120,13 +14120,13 @@
         "source_id": "KOROSTEN-UZ-2026-11-24",
         "publisher": "Ukrzaliznytsia",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://t.me/UkrzalInfo/8695",
         "supports": [
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Railway operator's initial account; reports two injured, superseded by police and regional administration's three-injury update."
+        "notes": "KP.ua's Nov. 24 report at 12:59 identifies the exact Ukrzaliznytsia Telegram post 8695 as its source photograph and attributes the initial Korosten station casualty account to the operator. The article timestamp is not transferred to Telegram; date only. https://kp.ua/incidents/a739358-rossijane-udarili-po-zheleznodorozhnoj-stantsii-v-korostene-est-pohibshij-i-ranenye"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -15762,27 +15762,27 @@
         "source_id": "ODESA-2026-11-29-MVA-3799",
         "publisher": "Odesa City Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/odesaMVA/3799",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the overnight attack on a residential building and fatality."
+        "notes": "Interfax-Ukraine's 02:39 report on Nov. 29 directly links the exact Odesa City Military Administration post 3799 and reproduces its initial residential-building damage statement. The article time is not transferred to Telegram; date only. https://interfax.com.ua/news/general/1243960.html"
       },
       {
         "source_id": "ODESA-2026-11-29-MVA-3801",
         "publisher": "Odesa City Military Administration head Serhii Lysak",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/odesaMVA/3801",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Confirms the elderly woman was killed."
+        "notes": "Interfax-Ukraine's 04:49 report on Nov. 29 directly links the exact Odesa City Military Administration post 3801 and reproduces the fatality confirmation. The article time is not transferred to Telegram; date only. https://interfax.com.ua/news/general/1243968-amp.html"
       },
       {
         "source_id": "ODESA-2026-11-29-UNN",
@@ -15904,27 +15904,27 @@
         "source_id": "ZAPORIZHIA-2026-11-29-ODA",
         "publisher": "Zaporizhia Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/zoda_gov_ua/69403",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports one woman killed in the overnight attack."
+        "notes": "Interfax-Ukraine's 05:07 report on Nov. 29 directly links the exact Zaporizhia Regional Military Administration post 69403 and reproduces the fatality and rescue update. The article time is not transferred to Telegram; date only. https://interfax.com.ua/news/general/1243970.html"
       },
       {
         "source_id": "ZAPORIZHIA-2026-11-29-FEDOROV",
         "publisher": "Zaporizhia Regional Military Administration head Ivan Fedorov",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-29",
         "url": "https://t.me/ivan_fedorov_zp/49302",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the fatality and rescue of a 14-year-old girl."
+        "notes": "Spravzhne's Nov. 29 report at 07:17 directly links the exact Zaporizhia Regional Military Administration head Ivan Fedorov Telegram post 49302 about the fatality and the rescued 14-year-old. The article time is not transferred to Telegram; date only. https://spravzhne.media/ukr/war/1795929948-rosiyski-aviabomby-vdarili-po-zaporizhzhyu-e-zagibla-y-poraneni"
       },
       {
         "source_id": "ZAPORIZHIA-2026-11-29-UNN",
@@ -16260,14 +16260,14 @@
         "source_id": "KHERSON-KORABELNY-2026-12-01-PROSECUTOR",
         "publisher": "Kherson Oblast Prosecutor's Office",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-12-01T05:28:00Z",
         "url": "https://t.me/phogovua/11948",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports a 61-year-old woman killed inside her home in the drone strike."
+        "notes": "Telemoon’s archive of the original Kherson Regional Prosecutor's Office Telegram channel identifies exact post 11948 and timestamps it Dec. 1, 2026, 05:28 UTC. The post reports the fatal drone strike on a residential building in Kherson. https://telemoon.app/channel/phogovua/posts"
       },
       {
         "source_id": "KHERSON-KORABELNY-2026-12-01-UP",

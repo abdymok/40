@@ -1493,7 +1493,7 @@
         "notes": "Official regional-administration report says four people were killed and their bodies recovered from the rubble after the Oct. 12 residential-building strike."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE-REV-001",
@@ -2080,7 +2080,7 @@
         "notes": "Updated information reported two people, not three, killed in Shevchenkivsky district; Syniehubov said a man initially reported dead had been resuscitated."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE-REV-001",
@@ -5124,7 +5124,7 @@
         "notes": "The Oct. 28 police daily report again records one death in Iverske in its previous-day summary. This is the same Oct. 27 fatality, not an additional death."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-IVERSKE-2026-10-27-ATTACK-REV-001",
@@ -6100,7 +6100,7 @@
     "incident_description": "A Russian FPV drone struck Orikhiv, killing a 53-year-old man and injuring two people in attacks on Zaporizhia and Polohy districts.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "ORIKHIV-IFAX-2026-10-31",
@@ -6126,9 +6126,23 @@
           "corroboration"
         ],
         "notes": "Reports the same 53-year-old man killed in the Orikhiv FPV strike."
+      },
+      {
+        "source_id": "ORIKHIV-NPU-2026-10-31",
+        "publisher": "National Police of Ukraine, Zaporizhia region",
+        "source_type": "official_statement",
+        "published_at": "2026-10-31T10:21:00+03:00",
+        "url": "https://zp.npu.gov.ua/news/na-zaporizhzhi-cherez-vorozhi-obstrily-zahynuv-cholovik-shche-dvoie-liudei-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Direct regional police report says a 53-year-old man was killed when an FPV drone struck Orikhiv. Suspilne's same-day summary identifies the 24-hour reporting period as Oct. 30, supporting the ledger event date."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE-REV-001",
@@ -7545,7 +7559,7 @@
         "notes": "Reports two deaths in Serhiivka on Nov. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE-REV-001",
@@ -9538,7 +9552,7 @@
     "incident_description": "Russian drone strike hit a nine-storey residential building in Kyiv's Solomiansky district, killing one woman and injuring five people.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SOLOMIANSKY-KLYCHKO-2026-11-12-8105",
@@ -9564,9 +9578,23 @@
           "corroboration"
         ],
         "notes": "The exact Klitschko follow-up Telegram source 8107 belongs to the Nov. 12 Solomiansky district casualty updates. Interfax-Ukraine's Nov. 12 reporting reproduces the mayor's follow-up casualty statement. The intermediary article timestamp is not transferred; date only. https://en.interfax.com.ua/news/general/1235249.html"
+      },
+      {
+        "source_id": "SOLOMIANSKY-UKRINFORM-2026-11-12",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-11-12T12:57:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4183954-one-killed-seven-injured-as-russian-drone-hits-apartment-building-in-kyivs-solomianskyi-district.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports that a 44-year-old woman was killed in the Nov. 12 drone strike on a nine-storey residential building in Kyiv's Solomiansky district. Cites Kyiv Mayor Vitali Klitschko."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-12-RESIDENTIAL-DRONE-REV-001",
@@ -11984,7 +12012,7 @@
     "incident_date": "2026-11-19",
     "location": {
       "settlement": null,
-      "district": "Chernihiv region",
+      "district": null,
       "region": "Chernihiv region",
       "country": "Ukraine"
     },
@@ -12051,7 +12079,7 @@
         "notes": "Reports the one death and eight injured in the overnight attack across 12 regions, citing Koretsky. It confirms the Chernihiv regional attribution but does not identify the victim's settlement or facility."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK-REV-001",
@@ -13848,7 +13876,7 @@
         "notes": "Reports that 37-year-old rescuer Ruslan Pryhodskyi was killed in Kramatorsk on Nov. 24 while off duty. It links directly to the Donetsk regional DSNS Facebook announcement."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER-REV-001",
@@ -15055,12 +15083,12 @@
     "incident_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
     "incident_date": "2026-11-26",
     "location": {
-      "settlement": "Odesa",
+      "settlement": null,
       "district": null,
       "region": "Odesa region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Odesa and its suburbs on Nov. 26 killed a 70-year-old man, according to Odesa Regional Military Administration head Oleh Kiper.",
+    "incident_description": "Russian attacks on Odesa and Odesa district on Nov. 26 killed a 70-year-old man. He died in hospital from injuries sustained in the attack. Available reports do not identify the victim's exact settlement.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -15090,9 +15118,23 @@
           "incident_date"
         ],
         "notes": "Reports the death, citing Odesa Regional Military Administration."
+      },
+      {
+        "source_id": "ODESA-2026-11-26-SUSPILNE",
+        "publisher": "Suspilne Odesa",
+        "source_type": "news_report",
+        "published_at": "2026-11-26",
+        "url": "https://suspilne.media/odesa/1457876-unaslidok-ataki-rf-na-odesu-ta-peredmista-zaginuv-70-ricnij-colovik/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports the daytime Nov. 26 attack on Odesa and its suburbs, the death of a 70-year-old man in hospital, and the prosecutor's update. It does not identify the victim's exact settlement."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK-REV-001",
@@ -15769,7 +15811,7 @@
         "notes": "Reports the police's Nov. 29 daily tally and confirms that an FPV drone struck a shop in Kramatorsk, killing a woman."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE-REV-001",

@@ -1,13 +1,13 @@
 # Reconciliation resume marker — start here
 
 Date: Dec. 5, 2026  
-Current completed checkpoint: [Stage 335](STAGE-335-CHECKPOINT.md)  
+Current completed checkpoint: [Stage 336](STAGE-336-CHECKPOINT.md)  
 Latest sampled-record audit: [2026-W53 second review](reviews/2026-W53.md)  
 Previous sampled-record audits: [W52](reviews/2026-W52.md) · [W51](reviews/2026-W51.md) · [W50](reviews/2026-W50.md) · [W49](reviews/2026-W49.md)
 
 ## Do not repeat
 
-Stages 331–335 are committed. Do not rerun their historical-lead research or W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
+Stages 331–335 remain complete. Stage 336 corrects a separate Dec. 4 source/incident mismatch. Do not rerun the earlier historical-lead research or W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
 
 Completed through Stage 335:
 - Closed the stale Kramatorsk Oct. 9 lead against the already-recorded incident and Stage 138 historical-membership finding. No additional death.
@@ -27,18 +27,18 @@ Completed through Stage 335:
 
 ## Exact resume point
 
-1. Stage 335 is complete. The W53 data/documentation commit `cedeab20c027fb93420e36fe6f7eb2613e4efac8` passed fatality-ledger validation (run 47477058158), chronology validation (run 47477058151) and GitLab backup (run 47477058146).
+1. Stage 335 remains complete. Stage 336 is the latest correction; its validation and backup results are recorded after the correction commit is created.
 2. The fatality-ledger workflow passed ledger/revision validation and exact CSV parity. A separate final comparison also confirmed byte-for-byte parity; all 734 source IDs and 306 revision IDs are unique.
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 
 ## Current inventory after Stage 335
 
-- 229 incident records
-- 734 source records
-- 551 final documented deaths in the incident ledger
-- 306 revision entries (247 with non-null `ledger_effective_at`, 59 null)
-- Public running minimum: 502 through Dec. 4
+- 228 incident records
+- 730 source records
+- 547 final documented deaths in the incident ledger
+- 305 revision entries (246 with non-null `ledger_effective_at`, 59 null)
+- Public running minimum: 498 through Dec. 4
 - Net difference: 49 (not an itemized list of missing cases)
 
 No death toll, revision value or public subtotal changed in Stage 335. Recalculate these figures from the ledger after later stages.

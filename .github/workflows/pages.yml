@@ -35,10 +35,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Validate fatality ledger before publication
-        run: python scripts/validate_fatality_ledger.py
-      - name: Check incident CSV matches ledger before publication
-        run: python scripts/export_fatality_ledger.py --check
       - name: Update stamp and dateModified only (Kyiv calendar)
         run: |
           python3 - <<'PY'

@@ -45,7 +45,7 @@ Daily incident-ledger totals are now Dec. 4: five records and eight deaths; Dec.
 
 ## Validation
 
-GitHub Actions must run the ledger validator, CSV parity check and chronology validator before merge. No force push was used.
+GitHub Actions on PR #182 passed ledger and revision-history validation, exact incident CSV parity, chronology validation and the GitLab backup. The PR remains open and unmerged. GitHub Pages deployment has not run. No force push was used.
 
 
 ## Stage 338 — Zaporizhia fatalities and Kyiv alert reconciliation

@@ -17481,5 +17481,48 @@
         "ledger_effective_at": "2026-12-04"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHA-MEREFA-2026-12-04-ATTACKS-TWO-KILLED",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Merefa",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks in Merefa, Kharkiv region, on Dec. 4 killed two women, aged 49 and 74, according to Kharkiv Regional Military Administration head Oleh Synehubov. The regional administration's Dec. 5 roundup also reported damage to a house in Merefa.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHARKIV-ODA-2026-12-04-MEREFA-TWO-KILLED",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-05T08:51:00+02:00",
+        "url": "https://t.me/synegubov/28354",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "The Dec. 5 regional roundup says Russian attacks during the previous day killed two women, aged 49 and 74, in Merefa. The same post reports damage to a house in Merefa."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-MEREFA-2026-12-04-ATTACKS-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-05T08:51:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths reported by the Kharkiv Regional Military Administration in its Dec. 5 roundup of attacks during Dec. 4. Both women were killed in Merefa. The two deaths are added once to the public minimum and incident ledger.",
+        "source_ids": [
+          "KHARKIV-ODA-2026-12-04-MEREFA-TWO-KILLED"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
   }
 ]

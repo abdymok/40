@@ -8,6 +8,8 @@
 
 Added `UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK` with two documented deaths. Klitschko's direct post reports a body found under rubble in Dniprovsky district. KMVA post 23228 reports two people killed citywide. Klitschko's later post 8369 reports 12 injured, and Ukrinform's article page shows a 23:01 update reporting two deaths and 12 injured. The article timestamp is assigned only to the Ukrinform report. The official Telegram posts use date-only publication metadata because their exact publication times were not established.
 
+Sources: [Klitschko, post 8364](https://t.me/vitaliy_klitschko/8364), [KMVA, post 23228](https://t.me/VA_Kyiv/23228), [Klitschko, post 8369](https://t.me/vitaliy_klitschko/8369), and [Ukrinform, Dec. 4, 23:01](https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html).
+
 The available official updates do not identify the second victim's precise location. Both deaths are therefore recorded once as a citywide residual, not assigned to individual damaged buildings. The public minimum rises from 500 to 502 and the incident ledger from 228 records, 722 sources and 549 deaths to 229 records, 726 sources and 551 deaths. The 49-death arithmetic difference is unchanged. One revision was added, bringing the revision history to 306 entries (247 dated and 59 null). All four added source records have publication dates, so the source-date audit remains at 71 null values.
 
 The Dec. 4 central drone strike in Shevchenkivsky district, which damaged the Suspilne central office and injured four passers-by, is a separate chronology event with no additional deaths. It is not added as a fatality-ledger incident.

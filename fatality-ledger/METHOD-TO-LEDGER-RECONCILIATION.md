@@ -1,3 +1,11 @@
+## Stage 339 amendment — Dec. 4–5 fatality incidents
+
+Six previously unrecorded incidents add seven civilian deaths: separate attacks in Rivne and Kvasyliv on Dec. 5, a Dec. 5 Lancet strike in Izium, a Dec. 4 roadway strike in Kremenchuk, a Dec. 4 drone attack on a cyclist in Shalyhyne community, and a Dec. 4 FPV strike on a municipal utility vehicle in Sloviansk. The new records are supported by National Police, regional/city administration reporting and corroborating news reports. The two Rivne deaths are separate incidents. The earlier 13:15 Izium strike is not assigned a death. The Dec. 4 event dates are preserved despite later reporting.
+
+The public minimum rises from 507 to 514 and the incident ledger from 232 records, 736 sources and 556 deaths to 238 records, 748 sources and 563 deaths. Six revisions are added, bringing the revision history to 315 entries (256 dated and 59 null). The raw difference remains 49. The two closed indeterminate historical-membership cases are unchanged.
+
+Sources: [National Police, Rivne region](https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani), [Ukrinform, Kvasyliv](https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html), [Interfax-Ukraine, Izium](https://en.interfax.com.ua/news/general/1247707.html), [Ukrinform, Kremenchuk](https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html), [Ukrinform, Shalyhyne](https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html), and [Ukrinform, Sloviansk](https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html).
+
 ## Stage 308 amendment — Dec. 5 Kyiv evening attack
 
 The Dec. 4 evening ballistic attack on Kyiv killed two people. Klitschko reported a body found under rubble in Dniprovsky district; KMVA later reported two people killed citywide, and Ukrinform's 23:01 update corroborated the two-person toll. The available official updates do not identify the second victim's precise location, so the two deaths are recorded once in a citywide residual. The public minimum rises from 500 to 502 and the incident ledger from 228 records, 722 sources and 549 deaths to 229 records, 726 sources and 551 deaths. The raw difference remains 49. One revision is added, bringing the revision history to 306 entries (247 dated, 59 null). The source-date audit remains at 71 null publication dates because all four added source records have publication dates. No historical-inclusion question is resolved or added.
@@ -28,10 +36,11 @@ The final reconciliation state was committed on Dec. 5, 2026.
 
 The live Method page displays the current public minimum of 502, ledger total of 551, raw difference of 49, 229 incident records, 726 source records, zero active historical-inclusion investigations and two closed indeterminate +1 cases.
 
-## Final project state
+## Current project state after Stage 339
 
-- Public provisional minimum: **502** through Dec. 4, 2026.
-- Incident ledger: **551** final documented deaths across **229** incident records and **726** source records.
+- Public provisional minimum: **514** through Dec. 5, 2026.
+- Incident ledger: **563** final documented deaths across **238** incident records and **748** source records.
+- Revision history: **315** entries, 256 dated and 59 null-effective.
 - Raw difference: **49**, independently tested and documented as a conditional aggregate bridge, not a list of 49 individually identified omissions.
 - Historical-inclusion register: **0 active investigations** and **2 closed indeterminate cases** (Kyiv Oct. 8 and Bilenke Nov. 12), each +1. No totals were adjusted to force a match.
 - Source-date audit: all 71 initial null records reviewed once. **63 dates recovered**, **8 remain null** because exact source identities could not be matched.

@@ -27,7 +27,7 @@ The 51 numeric null-effective revisions were checked against the incident record
 | Historical-subtotal membership closed as indeterminate | 2 | +2 |
 | **Total numeric null-effective revisions** | **51** | **+95** |
 
-The numeric revisions with effective dates contribute a net **+456**. The full ledger is 456 + 95 = **551**. The public subtotal is reproduced by the dated increments plus the interim/superseded values and downward corrections: 456 + 50 − 4 = **502**. The remaining net difference is 47 established exclusions plus two indeterminate +1 cases, or **49**. This is an arithmetic cross-check, not proof of the public membership of either indeterminate case.
+The numeric revisions with effective dates contribute a net **+456**. The full ledger is 456 + 95 = **551**. The numeric revisions with effective dates contribute a net **+456**. The full ledger is 456 + 95 = **551**. This independently checks the ledger's internal revision arithmetic. It does **not** independently reconstruct the public subtotal of 502. Null-effective interim/superseded revisions and downward corrections cannot simply be treated as additions to the public running minimum. Stage 156 explicitly warns that null revision arithmetic is separate from the public-to-ledger gap calculation. The 47 established-exclusion revisions plus two indeterminate +1 cases sum to **49**, matching the raw difference arithmetically but not proving the public membership of either indeterminate case. The 47 established-exclusion revisions plus two indeterminate +1 cases sum to **49**, matching the raw difference arithmetically but not proving the public membership of either indeterminate case.
 
 ## Independent carry-forward bridge test
 

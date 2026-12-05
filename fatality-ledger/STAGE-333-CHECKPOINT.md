@@ -37,17 +37,16 @@ Completed the deterministic 10-record second-review sample for ISO 2026-W51 usin
 - Public running minimum: 502 through Dec. 4
 - Net difference: 49
 
-The incident CSV was regenerated after the three source additions, two description clarifications and verification-date updates. Validation must confirm exact CSV parity and unique source/revision IDs.
+The incident CSV was regenerated after the three source additions, two description clarifications and verification-date updates. Validation confirmed: the regenerated CSV matches the deterministic exporter byte-for-byte. All 731 source IDs and 306 revision IDs are unique.
 
-## Validation
+## Validation results
 
-Post-write checks must confirm:
-- unique incident, source and revision IDs
-- incident CSV exactly matches the deterministic exporter
-- fatality-ledger and chronology validation workflows pass
-- GitLab backup workflow passes
+The final data and documentation state at commit `cce1d78bee6260cd36128f75ac42f457e5a82555` passed all three repository workflows:
+- Fatality-ledger validation: run `47474298944`, success. Both ledger/revision validation and CSV parity steps passed.
+- Chronology validation: run `47474298956`, success.
+- GitLab backup: run `47474298947`, success. Main ancestry verification and backup of main and tags passed.
 
-Do not report validation or backup as complete until the corresponding workflow runs have finished successfully.
+No validation or backup step remains pending.
 
 ## Resume point
 

@@ -9530,14 +9530,14 @@
         "source_id": "SOLOMIANSKY-KLYCHKO-2026-11-12-8105",
         "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-12",
         "url": "https://t.me/vitaliy_klitschko/8105",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial mayoral report of the strike and fatality."
+        "notes": "A Nov. 12 report directly links the exact Klitschko Telegram post 8105 and attributes the Solomiansky district fatality to the mayor's update. The intermediary page does not establish the original Telegram timestamp; date only. https://m.allkharkov.ua/news/pro/nasldki-teroristichno-ataki-ros-c-noch.html"
       },
       {
         "source_id": "SOLOMIANSKY-KLYCHKO-2026-11-12-8107",
@@ -10988,14 +10988,14 @@
         "source_id": "SADOVE-PROKUDIN-2026-11-16",
         "publisher": "Kherson Regional Military Administration head Oleksandr Prokudin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://t.me/olexandrprokudin/16451",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of the man killed by a drone near Sadove."
+        "notes": "A Nov. 16 GeoConfirmed post directly links Prokudin's exact Telegram post 16451 about the fatal drone strike near Sadove. The third-party post is timestamped Nov. 16, 2026; the Telegram post timezone is not established, so date only. https://nitter.gq/99Dominik_/status/2122412200358756841"
       },
       {
         "source_id": "SADOVE-UP-2026-11-16-1140",

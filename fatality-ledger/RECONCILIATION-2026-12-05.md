@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 316 — two exact Kyiv/Kherson source dates
+
+Set date-only publication dates for Klitschko post 8105 (Solomiansky, Nov. 12) and Prokudin post 16451 (Sadove, Nov. 16). Contemporaneous reports directly link the exact Telegram posts; no intermediary timestamp is transferred. The null source-date count falls from 52 to 50. No incident or death totals change. See [Stage 316](STAGE-316-CHECKPOINT.md).
+
 ## Stage 315 — two exact regional Telegram posts
 
 Set date-only publication dates for Odesa City Military Administration post 3626 (Nov. 7) and Dnipropetrovsk Regional Military Administration post 33506 (Nov. 21). Contemporaneous reports directly link each exact post; no intermediary timestamp is transferred to Telegram. The null source-date count falls from 54 to 52. No incident or death totals change. See [Stage 315](STAGE-315-CHECKPOINT.md).

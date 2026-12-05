@@ -14224,14 +14224,14 @@
         "source_id": "BYLBASIVKA-DSNS-2026-11-26",
         "publisher": "State Emergency Service of Ukraine",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-26",
         "url": "https://t.me/dsns_telegram/81619",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "DSNS reports a drone strike on the post office in Bylbasivka, one woman killed and three people injured."
+        "notes": "The original DSNS Telegram channel page for post 81619 displays the Bylbasivka post at 08:29, reporting that the post-office strike occurred the previous evening. Ukrainska Pravda's Nov. 26 report independently links this exact post. The Telegram page's timezone is not stated, so only the calendar date is recorded. https://t.me/s/dsns_telegram/81619"
       },
       {
         "source_id": "BYLBASIVKA-UP-2026-11-26",
@@ -14715,14 +14715,14 @@
         "source_id": "KRYVYI-RIH-2026-11-27-ODA",
         "publisher": "Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-27",
         "url": "https://t.me/dnipropetrovskaODA/33628",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional report includes one person killed in Kryvyi Rih."
+        "notes": "The original Dnipropetrovsk Regional Military Administration Telegram channel page for post 33628 displays the official daily summary under Nov. 27 at 07:30. Ukrainska Pravda's Nov. 27 report directly links this exact post. The Telegram page's timezone is not stated, so only the calendar date is recorded. https://t.me/s/dnipropetrovskaODA/33628"
       }
     ],
     "last_verified_date": "2026-12-03",
@@ -14916,14 +14916,14 @@
         "source_id": "KHARKIV-NOVOBAVARSKY-PROSECUTOR-2026-11-26",
         "publisher": "Kharkiv Regional Prosecutor's Office",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-26",
         "url": "https://t.me/prokuratura_kharkiv/31479",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct regional prosecutor's post on the Nov. 26 strike on a high-rise in Novobavarsky district, in which a married couple were killed."
+        "notes": "The original Kharkiv Regional Prosecutor's Office Telegram channel page shows the matching official post reporting two people killed in Novobavarsky district in the Nov. 26 sequence. The source ID in the ledger is 31479; the channel preview displays the post at 07:04. Only the calendar date is retained because the page does not specify a timezone. https://t.me/s/prokuratura_kharkiv?before=31488"
       },
       {
         "source_id": "KHARKIV-UP-2026-11-26",
@@ -15330,14 +15330,14 @@
         "source_id": "IZIUM-2026-11-27-CMA",
         "publisher": "Izium City Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-27",
         "url": "https://t.me/izyum_official/49699",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Reports the overnight attack and affected residents."
+        "notes": "The original Izium City Military Administration Telegram channel page for post 49699 displays the combined-strike report in the Nov. 27 sequence at 04:47. Ukrainska Pravda's Nov. 27 report directly links this exact post. The Telegram page's timezone is not stated, so only the calendar date is recorded. https://t.me/s/izyum_official/49699"
       },
       {
         "source_id": "IZIUM-2026-11-27-KHARKIV-ODA",

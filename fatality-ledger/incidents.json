@@ -17717,7 +17717,7 @@
     },
     "incident_description": "A Russian Lancet loitering munition struck central Izium at 14:45 on Dec. 5, killing one person and injuring two. The strike damaged a truck and windows in an apartment building. The Izium City Military Administration distinguished this from an earlier 13:15 strike that caused property damage but no reported casualties.",
     "documented_deaths": 1,
-    "scope_classification": "civilian",
+    "scope_classification": "unresolved",
     "evidence_classification": "media_reported",
     "sources": [
       {
@@ -17757,7 +17757,7 @@
         "recorded_at": "2026-12-05T20:59:01+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in the 14:45 Dec. 5 Lancet strike in central Izium, based on reports citing the Izium City Military Administration. The earlier 13:15 strike is separate and is not assigned a fatality.",
+        "reason": "Recorded one death in the incident ledger, but left scope_classification unresolved because the Izium City Military Administration's report does not identify the victim's civilian or military status. The death is excluded from the public civilian minimum pending clarification.",
         "source_ids": [
           "IZIUM-INTERFAX-2026-12-05-1624",
           "IZIUM-SUSPILNE-2026-12-05"

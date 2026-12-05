@@ -1,8 +1,8 @@
 ## Stage 339 amendment — Dec. 4–5 fatality incidents
 
-Six previously unrecorded incidents add seven civilian deaths: separate attacks in Rivne and Kvasyliv on Dec. 5, a Dec. 5 Lancet strike in Izium, a Dec. 4 roadway strike in Kremenchuk, a Dec. 4 drone attack on a cyclist in Shalyhyne community, and a Dec. 4 FPV strike on a municipal utility vehicle in Sloviansk. The new records are supported by National Police, regional/city administration reporting and corroborating news reports. The two Rivne deaths are separate incidents. The earlier 13:15 Izium strike is not assigned a death. The Dec. 4 event dates are preserved despite later reporting.
+Six previously unrecorded incidents add seven documented deaths, six confirmed civilian or other non-combatant deaths and one scope-unresolved death: separate attacks in Rivne and Kvasyliv on Dec. 5, a Dec. 5 Lancet strike in Izium, a Dec. 4 roadway strike in Kremenchuk, a Dec. 4 drone attack on a cyclist in Shalyhyne community, and a Dec. 4 FPV strike on a municipal utility vehicle in Sloviansk. The new records are supported by National Police, regional/city administration reporting and corroborating news reports. The two Rivne deaths are separate incidents. The earlier 13:15 Izium strike is not assigned a death. The Dec. 4 event dates are preserved despite later reporting.
 
-The public minimum rises from 507 to 514 and the incident ledger from 232 records, 736 sources and 556 deaths to 238 records, 748 sources and 563 deaths. Six revisions are added, bringing the revision history to 315 entries (256 dated and 59 null). The raw difference remains 49. The two closed indeterminate historical-membership cases are unchanged.
+The public minimum rises from 507 to 513. The Izium death remains outside that minimum pending clarification of victim status. The incident ledger rises from 232 records, 736 sources and 556 deaths to 238 records, 748 sources and 563 deaths. Six revisions are added, bringing the revision history to 315 entries (256 dated and 59 null). The raw difference is now 50, comprising the pre-existing 49-death arithmetic bridge plus one scope-unresolved Izium death. The two closed indeterminate historical-membership cases are unchanged.
 
 Sources: [National Police, Rivne region](https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani), [Ukrinform, Kvasyliv](https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html), [Interfax-Ukraine, Izium](https://en.interfax.com.ua/news/general/1247707.html), [Ukrinform, Kremenchuk](https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html), [Ukrinform, Shalyhyne](https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html), and [Ukrinform, Sloviansk](https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html).
 
@@ -38,10 +38,10 @@ The live Method page displays the current public minimum of 502, ledger total of
 
 ## Current project state after Stage 339
 
-- Public provisional minimum: **514** through Dec. 5, 2026.
+- Public provisional minimum: **513** through Dec. 5, 2026.
 - Incident ledger: **563** final documented deaths across **238** incident records and **748** source records.
 - Revision history: **315** entries, 256 dated and 59 null-effective.
-- Raw difference: **49**, independently tested and documented as a conditional aggregate bridge, not a list of 49 individually identified omissions.
+- Raw difference: **50** (the 49-death arithmetic bridge plus one scope-unresolved Izium death), independently tested and documented as a conditional aggregate bridge, not a list of 49 individually identified omissions.
 - Historical-inclusion register: **0 active investigations** and **2 closed indeterminate cases** (Kyiv Oct. 8 and Bilenke Nov. 12), each +1. No totals were adjusted to force a match.
 - Source-date audit: all 71 initial null records reviewed once. **63 dates recovered**, **8 remain null** because exact source identities could not be matched.
 - DTEK Odesa overlap: formally closed at the evidence limit. No duplicate facility group established. Facility inventory remains **157**.

@@ -13,7 +13,7 @@ A comparison of the current chronology with the incident ledger found six fatali
 5. **Shalyhyne community, Dec. 4:** a drone attacked a 68-year-old man riding a bicycle. He died in hospital from his injuries, according to the Sumy Regional Military Administration.
 6. **Sloviansk, Dec. 4:** an FPV drone struck a municipal utility vehicle belonging to Blahoustrii. A 38-year-old employee was killed and another worker injured, according to the Sloviansk City Military Administration.
 
-All seven deaths are classified as civilian. Injuries are excluded. The two Rivne deaths are recorded as separate incidents because they occurred at separate locations. The Izium death is assigned only to the 14:45 strike, not to the earlier property-damage strike. The Dec. 4 incidents retain their incident date even where a later report supplied additional confirmation.
+Six deaths are confirmed civilian or other non-combatant deaths. The Izium City Military Administration's report does not identify the victim's civilian or military status, so that death is recorded in the ledger with `scope_classification: unresolved` and excluded from the public minimum pending clarification. Injuries are excluded. The two Rivne deaths are separate incidents because they occurred at separate locations. The Izium death is assigned only to the 14:45 strike, not to the earlier property-damage strike. The Dec. 4 incidents retain their incident date even where a later report supplied additional confirmation.
 
 ## Source records
 
@@ -26,18 +26,18 @@ All seven deaths are classified as civilian. Injuries are excluded. The two Rivn
 
 ## Reconciled totals
 
-The seven deaths increase the public running minimum from 507 to 514 and the incident ledger from 556 to 563. The six new incident records and 12 source records bring the ledger to 238 incidents and 748 sources. Six revisions are added, bringing the revision history to 315 entries: 256 with non-null `ledger_effective_at` and 59 null. The raw public-to-ledger difference remains 49. No historical-inclusion case is opened or closed.
+The six confirmed civilian deaths increase the public running minimum from 507 to 513. The seventh recorded death, in Izium, remains scope unresolved and is excluded from the public minimum. The incident ledger rises from 556 to 563. The six new incident records and 12 source records bring the ledger to 238 incidents and 748 sources. Six revisions are added, bringing the revision history to 315 entries: 256 with non-null `ledger_effective_at` and 59 null. The raw public-to-ledger difference is now 50, comprising the pre-existing 49-death arithmetic bridge plus one scope-unresolved death. No historical-inclusion case is opened or closed.
 
 | Measure | Before | After |
 |---|---:|---:|
-| Public running minimum | 507 | 514 |
+| Public running minimum | 507 | 513 |
 | Incident-ledger deaths | 556 | 563 |
 | Incident records | 232 | 238 |
 | Source records | 736 | 748 |
 | Revision entries | 309 | 315 |
 | Dated revisions | 250 | 256 |
 | Null-effective revisions | 59 | 59 |
-| Raw arithmetic difference | 49 | 49 |
+| Raw arithmetic difference | 49 | 50 |
 
 Daily incident-ledger totals are now Dec. 4: five records and eight deaths; Dec. 5: six records and ten deaths. The incident CSV and daily totals CSV were regenerated from `incidents.json`.
 

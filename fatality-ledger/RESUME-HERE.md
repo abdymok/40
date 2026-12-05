@@ -10,7 +10,7 @@ Previous sampled-record audits: [W52](reviews/2026-W52.md) · [W51](reviews/2026
 Stages 331–339 remain complete. Stage 336 corrects a separate Dec. 4 source/incident mismatch. Stage 338 adds two Dec. 5 Zaporizhia incidents and reconciles the Dec. 5 Kyiv alert intervals. Do not repeat these checks or the earlier historical-lead research and W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
 
 Completed through Stage 339:
-- Stage 339 adds six previously omitted fatality incidents from Dec. 4–5. Seven civilian deaths raise the public minimum to 514 and the ledger to 563 deaths across 238 records and 748 sources. Six revisions bring the revision history to 315 entries. The raw difference remains 49. See [Stage 339](STAGE-339-CHECKPOINT.md).
+- Stage 339 adds six previously omitted fatality incidents from Dec. 4–5. Six confirmed civilian deaths raise the public minimum to 513. One Izium death remains scope unresolved and is recorded in the ledger but excluded from the public minimum. The ledger contains 563 deaths across 238 records and 748 sources. Six revisions bring the revision history to 315 entries. The raw difference is 50. See [Stage 339](STAGE-339-CHECKPOINT.md).
 - Stage 337 added one civilian death in the Dec. 5 Khmelnytsky district residential strike, with the exact settlement left unspecified.
 - Stage 338 added four deaths in the Dec. 5 Shevchenkivsky district residential strike in Zaporizhia and two deaths near the former underground school shelter in Balabyne. The OVA's successive residential toll updates were counted once. Six deaths were added to both public and ledger totals.
 - Stage 338 reconciled the Dec. 5 Kyiv alerts: 03:39–09:21, 09:49–10:06 and 13:50–14:04. The 06:13 and 06:42 changes were transitions within the first alert. The count is 443 completed alerts and cumulative duration 355:02:46 through 14:04.
@@ -34,7 +34,7 @@ Completed through Stage 335:
 ## Exact resume point
 
 1. Stage 339 is complete. Do not repeat the six fatality additions or Stages 336–338 absent new evidence. The six new incidents, ledger records, CSV exports, daily totals and public minimum were reconciled together. Stage 338's Zaporizhia records and Kyiv alert intervals remain complete.
-2. On PR #182, fatality-ledger and revision-history validation, exact CSV parity and chronology validation passed. The GitLab backup also passed. All 748 source IDs and 315 revision IDs are unique. The PR remains open, so Pages deployment has not run.
+2. The previous PR head passed fatality-ledger and revision-history validation, exact CSV parity, chronology validation and the GitLab backup. The latest Izium scope clarification requires a fresh validation run. All 748 source IDs and 315 revision IDs are unique. The PR remains open, so Pages deployment has not run.
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 
@@ -44,8 +44,8 @@ Completed through Stage 335:
 - 748 source records
 - 563 final documented deaths in the incident ledger
 - 315 revision entries (256 with non-null `ledger_effective_at`, 59 null)
-- Public running minimum: 514 through Dec. 5
-- Net difference: 49 (not an itemized list of missing cases)
+- Public running minimum: 513 through Dec. 5
+- Net difference: 50 (the pre-existing 49-death arithmetic bridge plus one scope-unresolved Izium death)
 
 No death toll, revision value or public subtotal changed in Stage 335. Recalculate these figures from the ledger after later stages.
 

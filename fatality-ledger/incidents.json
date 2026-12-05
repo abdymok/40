@@ -274,7 +274,7 @@
         "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE-REV-001",
@@ -1132,7 +1132,7 @@
         "notes": "The original OHCHR/HRMMU report page, 'Protection of Civilians in Armed Conflict — October 2026', is dated 16 November 2026. This source is the October 2026 update PDF. The report page gives a publication date but no publication time."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS-REV-001",
@@ -1988,7 +1988,7 @@
         "notes": "Reports six deaths and 12 injured as of 15:30 Kyiv time, quoting Lutsk City Council secretary Andriy Razumovskyi. Published before the 90→92 dashboard update."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE-REV-001",
@@ -3240,7 +3240,7 @@
     "incident_date": "2026-10-21",
     "location": {
       "settlement": null,
-      "district": null,
+      "district": "Zaporizhia district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
@@ -3275,7 +3275,7 @@
         "notes": "The police report says a civilian car was struck by an FPV drone between Komyshuvakha and Shchaslyve, killing a couple."
       }
     ],
-    "last_verified_date": "2026-11-27",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE-REV-001",
@@ -3469,9 +3469,21 @@
           "victim_status"
         ],
         "notes": "The official city council's retrospective incident log, published Oct. 24, lists the Thursday, Oct. 22 attack at 02:20: a Gerbera UAV struck a private house and killed a man born in 1978. This time-specific account confirms the event date as Oct. 22. The same report separately lists a fatal strike at 15:44 on Oct. 23."
+      },
+      {
+        "source_id": "KRAMATORSK-23-DONETSK-ODA-2026-10-23",
+        "publisher": "Donetsk Regional Military Administration",
+        "source_type": "official_statement",
+        "published_at": "2026-10-23",
+        "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-23-zhovtnia",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "The original Donetsk Regional Military Administration morning report, published on Oct. 23 at 10:39, lists one Kramatorsk death and five injuries in the preceding reporting period. It predates the separate Oct. 23 15:44 FAB strike and is consistent with the Oct. 22 02:20 Gerbera fatality documented in the City Council's Oct. 24 incident log. It is therefore attached to the Oct. 22 incident, not the later Oct. 23 strike. The page gives no timezone for 10:39, so publication metadata remains date-only."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE-REV-001",
@@ -4072,19 +4084,21 @@
         "notes": "Reports one person killed and six injured in the Oct. 23 FAB-250 strike."
       },
       {
-        "source_id": "KRAMATORSK-23-DONETSK-ODA-2026-10-23",
-        "publisher": "Donetsk Regional Prosecutor's Office",
+        "source_id": "KRAMATORSK-23-CITY-COUNCIL-2026-10-24",
+        "publisher": "Kramatorsk City Council",
         "source_type": "official_statement",
-        "published_at": "2026-10-23",
-        "url": "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-23-zhovtnia",
+        "published_at": "2026-10-24T20:56:00+03:00",
+        "url": "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/",
         "supports": [
+          "incident_identity",
           "death_count",
+          "incident_date",
           "corroboration"
         ],
-        "notes": "The original Donetsk Regional Military Administration page is dated 23 October 2026 and displays a publication time of 10:39. The page does not specify a timezone, so the ledger records publication date only and does not infer an offset."
+        "notes": "The City Council's retrospective incident log itemizes the Oct. 23 15:44 strike by three FAB-250 bombs on a residential neighbourhood and records one person killed. It separately lists the Oct. 22 02:20 Gerbera strike and its one death, distinguishing the two incidents. The Council lists seven injured in the Oct. 23 strike, while Ukrinform reports six; injuries are outside this ledger's scope."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE-REV-001",
@@ -4094,7 +4108,7 @@
         "reason": "Incident record entered from the cited official report and corroborating coverage.",
         "source_ids": [
           "KRAMATORSK-23-UKRINFORM-2026-10-24",
-          "KRAMATORSK-23-DONETSK-ODA-2026-10-23"
+          "KRAMATORSK-23-CITY-COUNCIL-2026-10-24"
         ],
         "ledger_effective_at": "2026-10-25"
       }
@@ -4362,7 +4376,7 @@
         "notes": "Independent report published at 00:01 on Oct. 25. Confirms one person killed and four injured in the Novobavarsky district jet-powered drone strike, citing Mayor Terekhov."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE-REV-001",
@@ -4714,7 +4728,7 @@
         "notes": "Ukraine Evidence Hub's six-page dossier identifies itself as version 1, dated 27 October 2026. The page identifies the 25 October minibus strike and one civilian fatality. Publication date is recorded from the dossier version date; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE-REV-001",
@@ -5577,7 +5591,7 @@
         "notes": "Regional casualty roundup reports one person killed in Kharkiv region; it does not identify the settlement in the post summary."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO-REV-001",
@@ -5767,7 +5781,7 @@
         "notes": "Reports one death in the late-evening ballistic attack, citing Kyiv's military administration."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY-REV-001",
@@ -6483,7 +6497,7 @@
         "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Druzhkivka and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE-REV-001",
@@ -8912,7 +8926,7 @@
         "notes": "English-language report published Nov. 11 at 12:47. It describes the drone-dropped munition striking a private home's grounds in an unnamed village in Marhanets community and confirms that a 43-year-old man died in hospital. It cites the National Police, so it is a media relay rather than an independent eyewitness source."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME-REV-001",

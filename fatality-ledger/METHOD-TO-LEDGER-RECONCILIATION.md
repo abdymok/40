@@ -14,6 +14,21 @@ The official timeline establishes one death at 10:38, repeated in the 10:52 city
 
 See [Stage 229](STAGE-229-CHECKPOINT.md), [Stage 138](STAGE-138-CHECKPOINT.md), and [the historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
 
+## Stage 327 — independent bridge test: Nov. 12 Bilenke membership unresolved
+
+The public minimum remains **502** and the incident ledger remains **551**. The observed raw difference is **49**. The existing Stage 171 component list still totals 49, but it omitted the Nov. 12 Bilenke incident added in Stage 200. Stage 200 treated that death as an established public-subtotal exclusion. The underlying reports do not support that certainty.
+
+The Kramatorsk City Military Administration reported four people killed in Kramatorsk on Nov. 12. The public 288→292 increment is assigned to that four-death city report. The regional police's Nov. 13 breakdown reports three deaths in Kramatorsk and one in Bilenke, four across the two settlements. Suspilne's Nov. 12 report separately reports the Bilenke death and the later city-administration update of four Kramatorsk deaths. The available records do not identify the victims or establish whether the Bilenke woman is one of the four in the public city tally or an additional fifth death.
+
+**The bridge therefore has two conditional outcomes:**
+
+- If the Bilenke death is already represented in the public 288→292 increment, it contributes no additional ledger-minus-public difference. The prior conditional bridge remains **49**, equal to the observed gap.
+- If the Bilenke death is separate from the four public Kramatorsk deaths, it adds **+1** to the prior bridge. The conditional bridge becomes **50**, against the observed gap of **49**, leaving a **−1 residual**.
+
+Stage 200's established-exclusion classification is superseded. The Bilenke incident remains in the ledger, with ledger_effective_at null, now meaning unresolved public-subtotal membership. The active historical-inclusion register contains this one case; the Oct. 8 Kyiv case remains formally closed as indeterminate. No incident toll, public minimum, ledger total or bridge adjustment is changed. Do not force a match. Reopen only with victim-level identification, a source that explicitly reconciles the city and regional totals, or an unrounded Nov. 12 public-subtotal record.
+
+Sources: [Kramatorsk City Military Administration report via Ukrinform](https://www.ukrinform.net/rubric-ato/4184107-four-killed-six-injured-in-russian-strikes-on-kramatorsk.html), [Free Radio's Nov. 13 regional police breakdown](https://freeradio.com.ua/u-kramatorskii-hromadi-zahynuly-chetvero-tsyvilnykh-poraneni-shche-semero-iak-mynulo-12-lystopada-na-donechchyni-zvedennyu/) and [Interfax-Ukraine's Nov. 13 police report](https://en.interfax.com.ua/news/general/1235912-amp.html).
+
 ## Stage 171 amendment — Dec. 4 conditional gap bridge
 
 The current public minimum is 500. The incident ledger contains 228 records, 688 source records and 549 final documented deaths. The raw public-to-ledger arithmetic difference is 49. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began; their public-minimum additions remain effective Dec. 2. Four Donetsk incident dates were corrected in Stage 197 using Oct. 26–28 police reports; the Oct. 27 Iverske death remains distinct and the Oct. 28 report repeats it. The revision history contains 303 entries (246 dated and 57 null).

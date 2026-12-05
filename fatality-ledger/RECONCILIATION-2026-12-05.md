@@ -1,5 +1,12 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 327 — independent bridge test finds unresolved Bilenke membership
+
+The raw comparison remains **502 public / 551 ledger / 49 difference**. The existing Stage 171 conditional component list totals 49, but it predates the Nov. 12 Bilenke record added in Stage 200. Stage 200 classified that death as an established exclusion. Stage 327 reopens the membership question because the official counts conflict: Kramatorsk's city administration reported four deaths in the city, while the regional police tally reported three in Kramatorsk and one in Bilenke. The public 288→292 increment is attributed to the four-death city report. The surviving sources do not establish whether the Bilenke victim is within that four-person public increment or is an additional fifth death.
+
+If already included in the public four, the prior conditional bridge remains 49 and matches the observed gap. If not included, the bridge is 50 and the unexplained residual remains −1. Keep the incident in the ledger and ledger_effective_at null. Do not alter either total or apply a balancing adjustment. The historical-inclusion register now has one active case (Bilenke) and one closed indeterminate case (Kyiv, Oct. 8). See [Stage 327](STAGE-327-CHECKPOINT.md) and the updated [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
+
+
 ## Stage 326 — DTEK Odesa facility-overlap audit formally closed
 
 The DTEK Odesa overlap review is closed at the evidence limit. The reports support three possible repeat-site clusters (southern Odesa, northern Odesa/Podilsk, and an unnamed Odesa-city substation) but provide no common asset name, address, substation ID or direct operator confirmation. Keep the event reports separate and do not merge physical facilities. The Nov. 24 Podilsk production site is not the same identified location as the Reuters footage of a substation in Odesa city. The Chumka identification remains only a compatible lead. The facility inventory remains **157 grouped entries**, unchanged. Full disposition and source links: [Stage 326](STAGE-326-CHECKPOINT.md) and [Dec. 5 facility audit addendum](FACILITY-AUDIT-2026-12-05.md).

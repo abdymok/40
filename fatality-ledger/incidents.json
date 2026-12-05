@@ -51,7 +51,7 @@
         "notes": "Reports one woman killed in the high-rise strike."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE-REV-001",
@@ -127,7 +127,7 @@
         "notes": "Reports that doctor Yuriy Zimin died on Nov. 16 from injuries sustained in the Oct. 6 drone attack on a car in Kherson. Attributes the information to the Kherson Regional Health Department."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001",
@@ -3617,7 +3617,7 @@
         "notes": "OHCHR lists four civilians killed in the Oct. 22 central-market strike, two women and two men. Local mayoral, Suspilne and Ukrinform reporting documents five deaths, three women and two men, including a woman who died in hospital on Oct. 23. OHCHR's four is the UN-verified count; the fifth local death is not in its verified tally. The one-death difference remains unresolved and must not be used to reduce or supplement the local final toll."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET-REV-001",
@@ -9997,7 +9997,7 @@
         "notes": "Identifies the rescuer as 33-year-old Vladyslav."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER-REV-001",
@@ -10458,7 +10458,7 @@
         "notes": "Official police report published Nov. 16 at 11:12 confirms a 32-year-old woman was killed when a drone struck a road in Dnipro that morning, setting cars on fire."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE-REV-001",
@@ -10482,7 +10482,7 @@
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "The regional administration's Nov. 16 evening citywide update reported two people killed in Russian attacks on Dnipro. The morning road-strike fatality is recorded separately. This record preserves the additional death in the evening total; the victim and specific strike were not identified in the cited update.",
+    "incident_description": "The regional administration's Nov. 16 evening citywide update reported two people killed in Russian attacks on Dnipro. The morning road-strike fatality is recorded separately. Ukraine Evidence Hub's Nov. 22 weekly record identifies the additional victim as a 54-year-old man, but neither the victim's name nor the specific strike/site is identified. This record preserves the additional death without assigning it to an unverified incident.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -10511,9 +10511,22 @@
           "corroboration"
         ],
         "notes": "The original Dnipropetrovsk ODA Telegram channel page shows the follow-up casualty update for the previous day's Dnipro attacks at 06:29 in the Nov. 17 sequence. Only the calendar date is recorded because the channel page does not specify a timezone. https://t.me/s/dnipropetrovskaODA?before=33414"
+      },
+      {
+        "source_id": "DNIPRO-16-EVIDENCEHUB-WEEKLY-2026-11-22",
+        "publisher": "Ukraine Evidence Hub, Strikes of the Week 16–22 November 2026",
+        "source_type": "case_file",
+        "published_at": "2026-11-22",
+        "url": "https://www.ukraine-evidence.org/strikes-week-2026-11-22.pdf#page=4",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "The weekly verified record identifies the additional person in Dnipro's Nov. 16 citywide two-death toll as a man aged 54. It does not identify his name or the specific strike/site. This supports the separate one-death citywide residual, not a new incident or an addition to the morning road-strike fatality."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-2026-11-16-UNIDENTIFIED-SECOND-DEATH-REV-001",
@@ -12214,7 +12227,7 @@
         "notes": "Reports one person killed in Podilskyi district on Nov. 19. It links directly to Klitschko's Telegram post and KCMA's post identifying the victim as a 26-year-old man."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE-REV-001",
@@ -13559,7 +13572,7 @@
         "notes": "Next-day official regional report explicitly says an FPV drone struck an evacuation car in Kramatorsk, killing two."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-11-23-EVACUATION-VEHICLE-REV-001",
@@ -13618,7 +13631,7 @@
         "notes": "Reports the 69-year-old man's death in hospital from injuries sustained Nov. 23."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE-REV-001",
@@ -16310,7 +16323,7 @@
         "notes": "Ukrainska Pravda's original article is dated 1 December 2026 at 07:33 Kyiv time. It reports the overnight drone strike on a residential building in Kherson and the death of a 61-year-old woman, citing the Kherson Oblast Prosecutor's Office."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE-REV-001",
@@ -16527,7 +16540,7 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "Mayor Vitali Klitschko's Dec. 2 citywide toll reached nine deaths by 22:08. Eight deaths are already represented by incident records: three at the Dniprovsky district infrastructure strike, two at the Holosiivsky roadway site, one additional Holosiivsky district residual, one at the National Opera and one in Sviatoshynsky district. The ninth death's site and circumstances are not identified in the available official updates. It is recorded once as a citywide residual, not assigned to the unnamed children's medical facility or another damaged site. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The Sviatoshynsky patient who died in hospital at 15:25 is already counted separately.",
+    "incident_description": "Mayor Vitali Klitschko's Dec. 2 citywide toll reached nine deaths by 22:08. Eight deaths are already represented by incident records: three at the Dniprovsky district infrastructure strike, two at the Holosiivsky roadway site, one additional Holosiivsky district residual, one at the National Opera and one in Sviatoshynsky district. The ninth death's site and circumstances are not identified in the available official updates. It is recorded once as a citywide residual, not assigned to the unnamed children's medical facility or another damaged site. The Ministry of Internal Affairs reported ten Kyiv deaths at 19:19, and the State Emergency Service also reported ten at 21:05, while Klitschko's later 22:08 update remained at nine. The additional death in the 10-person reports has no established incident attribution or victim-level civilian status and is not added. The 22:08 report mentions 22 hospitalized but does not establish that the ninth death occurred in hospital. The Sviatoshynsky patient who died in hospital at 15:25 is already counted separately.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -16571,9 +16584,33 @@
           "corroboration"
         ],
         "notes": "Direct mayoral update reporting nine Kyiv residents killed citywide, 59 injured and 22 hospitalized. It does not identify the ninth death's site or say that the person died in hospital."
+      },
+      {
+        "source_id": "KYIV-DEC2-MIA-TOLL-10-2026-12-02-1919",
+        "publisher": "Radio Svoboda, reporting Interior Minister Ivan Vyhivskyi",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T19:19:00+02:00",
+        "url": "https://www.radiosvoboda.org/amp/news-mvs-10-zahyblyh-kyiv-ataka-rosii/33912155.html",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the Interior Minister's statement that ten people were killed in Kyiv during the Dec. 2 attacks. It provides no victim-level or incident allocation for the additional death. The figure conflicts with Mayor Klitschko's later 22:08 nine-death citywide update; it is preserved as a discrepancy and is not added as another death."
+      },
+      {
+        "source_id": "KYIV-DEC2-SES-TOLL-10-2026-12-02-2105",
+        "publisher": "Interfax-Ukraine, citing the State Emergency Service press service",
+        "source_type": "news_report",
+        "published_at": "2026-12-02T21:05:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1246270.html",
+        "supports": [
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the State Emergency Service press service's citywide Kyiv toll of ten killed and more than 50 injured at 21:05 on Dec. 2. The report does not allocate the additional death to an incident or identify the victim. Mayor Klitschko's later 22:08 update reported nine; this discrepancy is retained without adding a tenth ledger death."
       }
     ],
-    "last_verified_date": "2026-12-03",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL-REV-001",

@@ -1,5 +1,22 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 337 — Khmelnytsky district residential strike
+
+At 09:52 Kyiv time on Dec. 5, Khmelnytsky Regional Military Administration reported that a Russian attack on a residential area in Khmelnytsky district struck a residential building and killed a woman born in 1957. The post also reported one injured person. The exact settlement was not specified, so the incident is recorded at district level.
+
+Added incident record `UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE` with one civilian fatality and the official source `KHMELNYTSKY-ODA-12628-2026-12-05-0952` ([Khmelnytsky Regional Military Administration, Dec. 5, 09:52](https://t.me/khmelnytskaODA/12628)). The death is added once to the public running minimum and ledger. The injury is excluded from fatality totals.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Public running minimum | 500 | 501 |
+| Incident-ledger deaths | 549 | 550 |
+| Incident records | 229 | 230 |
+| Source records | 731 | 732 |
+| Revision entries | 306 | 307 |
+| Net arithmetic difference | 49 | 49 |
+
+The Dec. 5 daily incident-ledger total is one record and one death. The incident CSV and daily totals were regenerated from `incidents.json`. The chronology dashboard now shows 501 through Dec. 5.
+
 # Stage 336 — withdraw unsupported Dec. 4 morning Kyiv fatality record
 
 Date: Dec. 5, 2026

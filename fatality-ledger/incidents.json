@@ -17524,5 +17524,49 @@
         "ledger_effective_at": "2026-12-04"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
+    "incident_date": "2026-12-05",
+    "location": {
+      "settlement": null,
+      "district": "Khmelnytsky district",
+      "region": "Khmelnytsky region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a residential area in Khmelnytsky district on Dec. 5 struck a residential building and killed a woman born in 1957. Khmelnytsky Regional Military Administration reported that another person was injured. The precise settlement was not specified in the report.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHMELNYTSKY-ODA-12628-2026-12-05-0952",
+        "publisher": "Khmelnytsky Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-05T09:52:00+02:00",
+        "url": "https://t.me/khmelnytskaODA/12628",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The administration's 09:52 Telegram post reports a strike on a residential area in Khmelnytsky district, a hit on a residential building, one woman born in 1957 killed and another person injured. The exact settlement is not identified."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T09:52:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death reported by Khmelnytsky Regional Military Administration after a Russian attack struck a residential building in Khmelnytsky district. The woman was born in 1957. The official post identifies the event and death; the exact settlement is not specified. The death is added once to the public running minimum and incident ledger. The reported injury is not included in fatality totals.",
+        "source_ids": [
+          "KHMELNYTSKY-ODA-12628-2026-12-05-0952"
+        ],
+        "ledger_effective_at": "2026-12-05"
+      }
+    ]
   }
 ]

@@ -1,5 +1,33 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 338 — Zaporizhia fatalities and Kyiv alert reconciliation
+
+Date: Dec. 5, 2026
+
+Two distinct Zaporizhia Regional Military Administration reports were reconciled and added as separate incident records.
+
+- Shevchenkivsky district, Zaporizhia: OVA post 69604 at 13:59 reported two people killed and two possibly under rubble. Follow-up post 69605 at 14:39 raised the toll to three. Post 69613 at 14:59 raised it to four. The four deaths are recorded once in incident `UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES`, supported by all three successive official updates.
+- Balabyne, Zaporizhia district: OVA post 69618 at 15:45 reported that a FAB-3000 struck the radiation-protection shelter formerly used as an underground school and humanitarian hub. The facility had been closed, was empty, and all 80 families with children had been evacuated. Two people nearby were killed. The deaths are recorded in separate incident `UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER`.
+
+The two records add six civilian deaths to the public running minimum and incident ledger. The initial Shevchenkivsky toll of two, the subsequent toll of three, and the final toll of four are successive updates to one incident, not additive counts. The two Balabyne deaths are a separate event.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Public running minimum | 501 | 507 |
+| Incident-ledger deaths | 550 | 556 |
+| Incident records | 230 | 232 |
+| Source records | 732 | 736 |
+| Revision entries | 307 | 309 |
+| Net arithmetic difference | 49 | 49 |
+
+The Dec. 5 daily incident-ledger total is now three records and seven deaths, including the previously recorded Khmelnytsky district death. The incident CSV and daily totals were regenerated from `incidents.json`. The chronology dashboard now shows ≥507 through Dec. 5.
+
+### Kyiv air-alert reconciliation
+
+The previous completed baseline was 440 completed citywide alerts and 348 hours, 49 minutes, 46 seconds through the Dec. 4, 22:18 all-clear. The Dec. 5 alert beginning at 03:39 remained one continuous interval through status transitions at 06:13 and 06:42; these were not separate alerts. It ended at 09:21. Two further citywide intervals ran from 09:49 to 10:06 and from 13:50 to 14:04. The alerts.in.ua SITREP at 20:24 reports three Kyiv alerts totalling 6 hours, 13 minutes for Dec. 5 and no active Kyiv citywide alert. Adding three completed intervals and 373 minutes to the previous baseline gives 443 completed alerts and 355 hours, 2 minutes, 46 seconds (14 days, 19 hours, 2 minutes, 46 seconds) through the Dec. 5, 14:04 all-clear. The one-minute difference between the AERIS first-interval display and the alerts.in.ua daily aggregate is disclosed; the alerts.in.ua daily aggregate is retained for the dashboard duration.
+
+Sources: [Zaporizhia OVA, 13:59](https://t.me/zoda_gov_ua/69604), [14:39](https://t.me/zoda_gov_ua/69605), [14:59](https://t.me/zoda_gov_ua/69613), [15:45](https://t.me/zoda_gov_ua/69618); [alerts.in.ua SITREP, Dec. 5, 20:24](https://alerts.in.ua/llm); [AERIS Kyiv event log](https://aeris-app.com/live/kyiv).
+
 ## Stage 337 — Khmelnytsky district residential strike
 
 At 09:52 Kyiv time on Dec. 5, Khmelnytsky Regional Military Administration reported that a Russian attack on a residential area in Khmelnytsky district struck a residential building and killed a woman born in 1957. The post also reported one injured person. The exact settlement was not specified, so the incident is recorded at district level.

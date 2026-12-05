@@ -17374,5 +17374,86 @@
         "ledger_effective_at": "2026-12-04"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. One body was found under the rubble of a damaged house. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location, so both deaths are recorded once in a citywide residual.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYIV-DEC4-EVENING-KLITSCHKO-8364",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/vitaliy_klitschko/8364",
+        "supports": [
+          "incident_identity",
+          "death_count"
+        ],
+        "notes": "Mayor's post reports that a body was found under the rubble of a damaged private house in Dniprovsky district. Date-only publication precision is used."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-KMVA-23228",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/VA_Kyiv/23228",
+        "supports": [
+          "death_count",
+          "incident_identity"
+        ],
+        "notes": "KMVA reports two people killed in the Dec. 4 evening attack. The post's exact publication time is not established here."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-KLITSCHKO-8369",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-04",
+        "url": "https://t.me/vitaliy_klitschko/8369",
+        "supports": [
+          "incident_identity",
+          "corroboration"
+        ],
+        "notes": "Mayor's later update reports 12 injured in the capital after the evening attacks. Date-only publication precision is used."
+      },
+      {
+        "source_id": "KYIV-DEC4-EVENING-UKRINFORM-2301",
+        "publisher": "Ukrinform, citing Kyiv Mayor Vitali Klitschko and KMVA",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T23:01:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Ukrinform's article page shows an update at 23:01 Kyiv time. It reports two killed and 12 injured, citing Klitschko and KMVA. The timestamp applies to the article, not to the underlying Telegram posts."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK-REV-001",
+        "recorded_at": "2026-12-04T23:01:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two deaths to the public minimum after the Kyiv City Military Administration reported two people killed in the Dec. 4 evening attack. Klitschko reported a body found under rubble in Dniprovsky district, and Ukrinform's 23:01 update corroborated the two-person citywide toll. The available official updates do not establish the second victim's precise location, so the two deaths are recorded once as a citywide residual.",
+        "source_ids": [
+          "KYIV-DEC4-EVENING-KLITSCHKO-8364",
+          "KYIV-DEC4-EVENING-KMVA-23228",
+          "KYIV-DEC4-EVENING-UKRINFORM-2301"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
   }
 ]

@@ -15,6 +15,7 @@ Completed the deterministic 10-record second-review sample for ISO 2026-W51 usin
 - All ten sampled records have `last_verified_date: 2026-12-05`.
 - One linked aggregate record, Kyiv's Dec. 2 citywide residual, was also reviewed and has `last_verified_date: 2026-12-05`.
 - Added three source records: the Ukraine Evidence Hub weekly record identifying Dnipro's additional Nov. 16 victim as a 54-year-old man, and Radio Svoboda/Interfax reports documenting the Interior Ministry and State Emergency Service 10-death Kyiv aggregate.
+- Updated the linked Kyiv citywide residual's evidence classification to `official_and_media` to match its official and news-report source mix.
 - Clarified the Dnipro Nov. 16 residual description. The additional victim is identified as a 54-year-old man, but the exact strike/site and name remain unknown. No separate incident is invented.
 - Clarified the Kyiv Dec. 2 citywide residual description. The mayor's 22:08 figure remained nine; the Interior Ministry at 19:19 and SES at 21:05 reported ten. The extra death's incident attribution and civilian status remain unresolved. It is not added.
 - No death toll, revision value or public subtotal changed.

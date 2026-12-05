@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 326 — DTEK Odesa facility-overlap audit formally closed
+
+The DTEK Odesa overlap review is closed at the evidence limit. The reports support three possible repeat-site clusters (southern Odesa, northern Odesa/Podilsk, and an unnamed Odesa-city substation) but provide no common asset name, address, substation ID or direct operator confirmation. Keep the event reports separate and do not merge physical facilities. The Nov. 24 Podilsk production site is not the same identified location as the Reuters footage of a substation in Odesa city. The Chumka identification remains only a compatible lead. The facility inventory remains **157 grouped entries**, unchanged. Full disposition and source links: [Stage 326](STAGE-326-CHECKPOINT.md) and [Dec. 5 facility audit addendum](FACILITY-AUDIT-2026-12-05.md).
+
 ## Stage 325 — Oct. 8 historical-inclusion question formally closed
 
 Stage 229 had already completed the source search and concluded that the Oct. 8 Kyiv morning death's membership in the Oct. 11 ≈80 subtotal cannot be established from surviving records. Stage 325 updates the register to show **zero active investigations and one formally closed indeterminate +1 revision**. The death is established and distinct from the three Solomiansky shop victims, but its exact site and membership in the selected subtotal remain unknown. The seven selected rows sum to 82; adding the citywide row gives 83, and both fit the rounded ≈80 label. Keep `ledger_effective_at` null. Do not add or subtract a death, change the public minimum of 502, or adjust the 49-death conditional bridge. Reopen only if an unrounded Oct. 11 working tally, private project ledger or equivalent direct record is recovered. See [Stage 325](STAGE-325-CHECKPOINT.md) and [Stage 229](STAGE-229-CHECKPOINT.md).

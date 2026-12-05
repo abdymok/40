@@ -9725,13 +9725,13 @@
         "source_id": "ZOLOTA-BALKA-BERISLAV-2026-11-14",
         "publisher": "Berislav District Military Administration",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-14",
         "url": "https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini/",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Next-day district report confirms the same two Zolota Balka deaths; it is not an additional two."
+        "notes": "Suspilne Kherson's original article reports the Berislav district fatality update and states that district administration head Volodymyr Lytvynov posted it in Telegram on the morning of Nov. 14. This is the next-day report on the Nov. 13 events; date only. https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini/"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -11297,14 +11297,14 @@
         "source_id": "KHORTYTSKY-PROSECUTOR-2026-11-16",
         "publisher": "Zaporizhia Regional Prosecutor's Office",
         "source_type": "official_statement",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://zap.gp.gov.ua/ua/news.html?_m=publications&_c=view&_t=rec&id=435198",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official prosecutor report of the woman's death."
+        "notes": "The official Zaporizhia Regional Prosecutor's Office report is identified by its original publication page (id 435198). Inform.zp.ua's Nov. 16, 12:36 report independently attributes the death in Khortytsky district to the prosecutor's office. Date only. https://www.inform.zp.ua/uk/2026/11/16/406300_u-zaporizhzhi-cherez-rosijsku-ataku-zagynula-64-richna-zhinka-prokuratura-rozsliduvannya/"
       },
       {
         "source_id": "KHORTYTSKY-ZOVA-2026-11-16-69071",
@@ -11438,14 +11438,14 @@
         "source_id": "CHERVONA-KHVYLIA-PROSECUTOR-2026-11-17",
         "publisher": "Kharkiv Regional Prosecutor's Office",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-17",
         "url": "https://t.me/prokuratura_kharkiv/31364",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official prosecutor report of two deaths in the overnight UAV strike."
+        "notes": "The original Kharkiv Regional Prosecutor's Office Telegram channel page shows the matching report of two deaths in Chervona Khvylia in the Nov. 17 sequence at 10:41. The channel page does not state a timezone; date only. https://t.me/s/prokuratura_kharkiv?before=31376"
       },
       {
         "source_id": "CHERVONA-KHVYLIA-IFAX-2026-11-17",
@@ -11728,13 +11728,13 @@
         "source_id": "ZAP-INDUSTRIAL-CHANGELOG-2026-11-17",
         "publisher": "ukraine@war change log",
         "source_type": "project_record",
-        "published_at": null,
+        "published_at": "2026-11-17",
         "url": "https://abdymok.github.io/40/articles/changes.html",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "The project change log records the second death as a historical inclusion. The Evidence Hub weekly report's 42-injury figure covers the wider Zaporizhzhia attack sequence and is not used as an injury count for this incident."
+        "notes": "The project's own changes.html entry is explicitly dated Nov. 17 and records the second death in the Nov. 17 Zaporizhia industrial strike. The change-log entry's publication date is Nov. 17. https://abdymok.github.io/40/articles/changes.html"
       },
       {
         "source_id": "ZAP-INDUSTRIAL-SEMikin-2026-11-17-69101",
@@ -14051,14 +14051,14 @@
         "source_id": "ZAP-2026-11-24-CHRONOLOGY",
         "publisher": "ukraine@war chronology source audit",
         "source_type": "project_record",
-        "published_at": null,
+        "published_at": "2026-11-24",
         "url": "https://abdymok.github.io/40/articles/critical-infrastructure-damage.html",
         "supports": [
           "incident_identity",
           "death_count",
           "corroboration"
         ],
-        "notes": "Chronology records the two deaths and the residential damage, citing regional administration updates."
+        "notes": "The Nov. 24 Zaporizhia chronology entry was first added in Git commit fa571ddbfe3c92e30bbfc68180ba90b4dcad9b0e at 07:06:51 UTC on Nov. 24. The page is the project's own chronology record; publication date is recorded at date-only precision. https://github.com/abdymok/40/commit/fa571ddbfe3c92e30bbfc68180ba90b4dcad9b0e"
       }
     ],
     "last_verified_date": "2026-11-26",

@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 323 — five additional source dates
+
+Set date-only publication dates for the Kharkiv prosecutor's Chervona Khvylia post (Nov. 17), the Zaporizhia prosecutor's Khortytsky report (Nov. 16), Suspilne Kherson's Berislav district report (Nov. 14), the project's Nov. 17 change-log entry, and the Nov. 24 chronology entry (first added in commit `fa571ddb` at 07:06:51 UTC). The null source-date count falls from 17 to 12. No incident or death totals change. See [Stage 323](STAGE-323-CHECKPOINT.md).
+
 ## Stage 322 — nine November source dates
 
 Set publication dates for the four incident references sharing Filashkin post 19038 (Nov. 3), Tkachenko post 3085 (Nov. 9), Terekhov post 4988 (Nov. 11), DSNS post 20355 (Nov. 11), and Zaporizhia ODA posts 69069 and 69096 (Nov. 16). All are date-only, with no intermediary timestamps transferred. The null source-date count falls from 26 to 17. The Yahotyn Tkachenko post 3088 remains undated because the contemporaneous article links to a different Kyiv ODA post 65397. See [Stage 322](STAGE-322-CHECKPOINT.md).

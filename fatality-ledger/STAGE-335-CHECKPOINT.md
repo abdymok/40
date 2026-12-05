@@ -30,16 +30,16 @@ Completed the deterministic 10-record second-review sample for ISO 2026-W53 usin
 - Public running minimum: 502 through Dec. 4
 - Net difference: 49
 
-The incident CSV was regenerated after the source and location updates and the ten verification-date updates. No source IDs were duplicated; all 734 source IDs and 306 revision IDs are unique. Exact CSV parity and repository validation are to be confirmed before this stage is closed.
+The incident CSV was regenerated after the source and location updates and the ten verification-date updates. A fresh comparison against the committed CSV confirmed byte-for-byte parity. All 734 source IDs and 306 revision IDs are unique.
 
 ## Validation results
 
-Pending. Record workflow run IDs and outcomes here after the final repository commit has completed:
-- Fatality-ledger validation: pending
-- Chronology validation: pending
-- GitLab backup: pending
+The W53 data and documentation state at commit `cedeab20c027fb93420e36fe6f7eb2613e4efac8` passed all three repository workflows:
+- Fatality-ledger validation: run `47477058158`, success. Ledger/revision validation and CSV parity both passed.
+- Chronology validation: run `47477058151`, success.
+- GitLab backup: run `47477058146`, success. Main ancestry verification and backup of main and tags passed.
 
-Do not mark this checkpoint closed until all three workflows report success and the final CSV parity check is confirmed.
+The Stage 335 checkpoint and resume-marker updates are documentation-only. Their resulting commit workflows are checked separately before final handoff.
 
 ## Resume point
 

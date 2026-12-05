@@ -6374,7 +6374,7 @@
         "source_id": "DON-BILENKE-FILASHKIN-2026-11-02",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://t.me/VadymFilashkin/19038",
         "supports": [
           "incident_identity",
@@ -6382,7 +6382,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Bilenke among four deaths across Donetsk region on Nov. 2."
+        "notes": "The direct Filashkin Telegram post 19038 is identified in the source notes as the post linked by Interfax-Ukraine's Nov. 3 report covering the preceding day's Donetsk-region fatalities. Source date is Nov. 3, distinct from the Nov. 2 event date."
       },
       {
         "source_id": "DON-BILENKE-NPU-2026-11-03",
@@ -6445,7 +6445,7 @@
         "source_id": "DON-DRUZHKIVKA-FILASHKIN-2026-11-02",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://t.me/VadymFilashkin/19038",
         "supports": [
           "incident_identity",
@@ -6453,7 +6453,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Druzhkivka among four deaths across Donetsk region on Nov. 2."
+        "notes": "Same direct Filashkin Telegram post 19038 linked by Interfax-Ukraine's Nov. 3 report. This source is shared across the incident references; publication date is Nov. 3, distinct from the Nov. 2 event date."
       },
       {
         "source_id": "DON-DRUZHKIVKA-NPU-2026-11-03",
@@ -6516,7 +6516,7 @@
         "source_id": "DON-KRAMATORSK-FILASHKIN-2026-11-02",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://t.me/VadymFilashkin/19038",
         "supports": [
           "incident_identity",
@@ -6524,7 +6524,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Kramatorsk among four deaths across Donetsk region on Nov. 2."
+        "notes": "Same direct Filashkin Telegram post 19038 linked by Interfax-Ukraine's Nov. 3 report. Publication date is Nov. 3, distinct from the Nov. 2 event date."
       },
       {
         "source_id": "DON-KRAMATORSK-NPU-2026-11-03",
@@ -6587,7 +6587,7 @@
         "source_id": "DON-SLOVIANSK-FILASHKIN-2026-11-02",
         "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-03",
         "url": "https://t.me/VadymFilashkin/19038",
         "supports": [
           "incident_identity",
@@ -6595,7 +6595,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Direct Telegram post linked by Interfax-Ukraine in its Nov. 3 report. Filashkin explicitly identifies one fatality in Sloviansk among four deaths across Donetsk region on Nov. 2."
+        "notes": "Same direct Filashkin Telegram post 19038 linked by Interfax-Ukraine's Nov. 3 report. Publication date is Nov. 3, distinct from the Nov. 2 event date."
       },
       {
         "source_id": "DON-SLOVIANSK-NPU-2026-11-03",
@@ -8634,14 +8634,14 @@
         "source_id": "VYSHHOROD-TKACHENKO-2026-11-09",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-09",
         "url": "https://t.me/tkachenkotymur/3085",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of the elderly woman's death."
+        "notes": "Ukrinform's Nov. 9 report directly attributes the fatality in Vyshhorod district to the Kyiv Regional Military Administration head's Telegram update. The ledger's direct Tkachenko post 3085 is the official update identified in the source notes. The article timestamp is not transferred; date only. https://www.ukrinform.net/rubric-ato/4182969-woman-killed-in-russian-attack-in-kyiv-regions-vyshhorod-district.html"
       },
       {
         "source_id": "VYSHHOROD-UKRINFORM-2026-11-09",
@@ -9057,14 +9057,14 @@
         "source_id": "SALTIVSKY-TEREKHOV-2026-11-11",
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-11",
         "url": "https://t.me/ihor_terekhov/4988",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Mayor's updates: initial report of one death, later revised to two."
+        "notes": "Ukrainska Pravda's Nov. 11 report directly links the exact Terekhov Telegram post 4988 and attributes the Saltivsky district fatality update to the mayor. The article timestamp is not transferred; date only. https://www.pravda.com.ua/eng/news/2026/11/11/8062361/"
       },
       {
         "source_id": "SALTIVSKY-IFAX-2026-11-11",
@@ -9194,14 +9194,14 @@
         "source_id": "YAHOTYN-DSNS-2026-11-11",
         "publisher": "State Emergency Service of Ukraine, Kyiv region",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-11",
         "url": "https://t.me/dsns_kyiv_region/20355",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report says two rescuers were killed during the repeat strike while extinguishing the fire."
+        "notes": "LB.ua's Nov. 11 report at 22:14 attributes the deaths of two rescuers during the repeat Yahotyn strike to the State Emergency Service's Telegram report. The ledger's DSNS post 20355 is the official update identified in the source notes. The article timestamp is not transferred; date only. https://en.lb.ua/news/2026/11/11/49392_two_state_emergency_service.html"
       },
       {
         "source_id": "YAHOTYN-SUSPILNE-2026-11-11",
@@ -11172,14 +11172,14 @@
         "source_id": "BILENKE-ZOVA-2026-11-16-69069",
         "publisher": "Zaporizhia Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://t.me/zoda_gov_ua/69069",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official regional administration report of the man's death."
+        "notes": "Ukrainska Pravda's Nov. 16 report directly links the exact Zaporizhia ODA post 69069 and attributes the Bilenke fatality update to regional administration head Mykhailo Semikin. The article timestamp is not transferred; date only. https://www.pravda.com.ua/eng/news/2026/11/16/8063572/"
       },
       {
         "source_id": "BILENKE-UKRINFORM-2026-11-16",
@@ -11253,13 +11253,13 @@
         "source_id": "KUSHUHUM-ZOVA-2026-11-16-69096",
         "publisher": "Zaporizhia Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-16",
         "url": "https://t.me/zoda_gov_ua/69096",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Official regional update."
+        "notes": "Interfax-Ukraine links the exact Zaporizhia ODA post 69096; LB.ua's Nov. 16, 20:11 report confirms the same Semikin statement about the fatal Kushuhum FPV strike that evening. The post is dated Nov. 16, date only; no intermediary timestamp is transferred. https://en.lb.ua/news/2026/11/16/50192_man_killed_russian_drone_attack.html"
       }
     ],
     "last_verified_date": "2026-11-26",

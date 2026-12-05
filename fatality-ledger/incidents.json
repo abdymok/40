@@ -17526,6 +17526,187 @@
     ]
   },
   {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a vehicle belonging to the municipal utility Blahoustrii in Sloviansk on Dec. 4 as workers travelled to repair damage caused by earlier shelling. A 38-year-old employee was killed and another employee injured, according to Sloviansk City Military Administration head Vadym Liakh.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "SLOVIANSK-UKRINFORM-2026-12-04-1750",
+        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T17:50:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Ukrinform reports the city administration head's statement that an FPV drone struck the Blahoustrii municipal utility vehicle, killing a 38-year-old employee and injuring another worker."
+      },
+      {
+        "source_id": "SLOVIANSK-HROMADSKE-2026-12-04-1815",
+        "publisher": "Hromadske, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T18:15:00+02:00",
+        "url": "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Hromadske independently reports the Dec. 4 FPV drone strike on the municipal service vehicle in Sloviansk and the death of one worker."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 4 FPV drone strike on the Blahoustrii municipal utility vehicle in Sloviansk. The city administration reported that a 38-year-old employee was killed and another employee injured. The injury is excluded.",
+        "source_ids": [
+          "SLOVIANSK-UKRINFORM-2026-12-04-1750",
+          "SLOVIANSK-HROMADSKE-2026-12-04-1815"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Kremenchuk",
+      "district": null,
+      "region": "Poltava region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a roadway in Kremenchuk on Dec. 4, killing two people and injuring 12, including four children, according to the Poltava Regional Military Administration.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KREMENCHUK-UKRINFORM-2026-12-04-1933",
+        "publisher": "Ukrinform, citing Poltava Regional Military Administration head Vitalii Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T19:33:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Ukrinform reports the OVA update that a Russian drone struck a roadway in Kremenchuk, killing two people. The same update reported 12 injured, including four children."
+      },
+      {
+        "source_id": "KREMENCHUK-RBC-2026-12-04-2108",
+        "publisher": "RBC-Ukraine, citing Poltava Regional Military Administration head Vitalii Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T21:08:00+02:00",
+        "url": "https://newsukraine.rbc.ua/news/russian-drone-strikes-road-in-ukraine-s-kremenchuk-1796400975.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "RBC-Ukraine's updated report confirms two deaths in the Dec. 4 drone strike on a roadway in Kremenchuk and records the OVA's casualty updates."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 4 Russian drone strike on a roadway in Kremenchuk, as reported by the Poltava Regional Military Administration. The two deaths are counted once. The 12 reported injuries are excluded.",
+        "source_ids": [
+          "KREMENCHUK-UKRINFORM-2026-12-04-1933",
+          "KREMENCHUK-RBC-2026-12-04-2108"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE",
+    "incident_date": "2026-12-04",
+    "location": {
+      "settlement": "Shalyhyne",
+      "district": "Shostka district",
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attacked a 68-year-old man riding a bicycle in Shalyhyne community on Dec. 4. He suffered severe injuries and died in hospital, according to Sumy Regional Military Administration head Oleh Hryhorov.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "SHALYHYNE-INTERFAX-2026-12-04-2028",
+        "publisher": "Interfax-Ukraine, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T20:28:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1247484-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Interfax-Ukraine reports the OVA head's statement that a 68-year-old cyclist in Shalyhyne community was attacked by a Russian drone, suffered severe injuries and later died in hospital."
+      },
+      {
+        "source_id": "SHALYHYNE-UKRINFORM-2026-12-04-2157",
+        "publisher": "Ukrinform, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-04T21:57:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrinform independently reports the OVA's account of the death of a 68-year-old cyclist after a Russian drone attack in Shalyhyne community."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 4 drone attack on a 68-year-old cyclist in Shalyhyne community. Sumy Regional Military Administration head Oleh Hryhorov reported that the man died in hospital from his injuries.",
+        "source_ids": [
+          "SHALYHYNE-INTERFAX-2026-12-04-2028",
+          "SHALYHYNE-UKRINFORM-2026-12-04-2157"
+        ],
+        "ledger_effective_at": "2026-12-04"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
     "incident_date": "2026-12-05",
     "location": {
@@ -17681,6 +17862,185 @@
           "ZAP-OVA-69604-2026-12-05-1359",
           "ZAP-OVA-69605-2026-12-05-1439",
           "ZAP-OVA-69613-2026-12-05-1459"
+        ],
+        "ledger_effective_at": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE",
+    "incident_date": "2026-12-05",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian Lancet loitering munition struck central Izium at 14:45 on Dec. 5, killing one person and injuring two. The strike damaged a truck and windows in an apartment building. The Izium City Military Administration distinguished this from an earlier 13:15 strike that caused property damage but no reported casualties.",
+    "documented_deaths": 1,
+    "scope_classification": "unresolved",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "IZIUM-INTERFAX-2026-12-05-1624",
+        "publisher": "Interfax-Ukraine, citing Izium City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-05T16:24:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1247707.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Interfax-Ukraine reports the City Military Administration's statement that a Lancet struck central Izium at 14:45, killing one person and injuring two."
+      },
+      {
+        "source_id": "IZIUM-SUSPILNE-2026-12-05",
+        "publisher": "Suspilne Kharkiv, citing Izium City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-05",
+        "url": "https://suspilne.media/amp/kharkiv/1461678-rosiani-dvici-vdarili-lancetami-po-izumu-5-grudna-odna-ludina-zaginula/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Suspilne reports two Lancet strikes in Izium on Dec. 5. The earlier 13:15 strike caused property damage without reported casualties. The 14:45 strike killed one person and injured two."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Recorded one death in the incident ledger, but left scope_classification unresolved because the Izium City Military Administration's report does not identify the victim's civilian or military status. The death is excluded from the public civilian minimum pending clarification.",
+        "source_ids": [
+          "IZIUM-INTERFAX-2026-12-05-1624",
+          "IZIUM-SUSPILNE-2026-12-05"
+        ],
+        "ledger_effective_at": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
+    "incident_date": "2026-12-05",
+    "location": {
+      "settlement": "Kvasyliv",
+      "district": "Rivne district",
+      "region": "Rivne region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a private household in Kvasyliv, Rivne district, on Dec. 5, killing an 82-year-old man and injuring a 75-year-old woman. The National Police reported fires at the residential building and an outbuilding.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "RIVNE-KVASYLIV-NPU-2026-12-05-1725",
+        "publisher": "National Police of Ukraine, Rivne region",
+        "source_type": "official_statement",
+        "published_at": "2026-12-05T17:25:00+02:00",
+        "url": "https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Police report: a Russian drone struck a private household in Rivne district, killing an 82-year-old man and injuring a 75-year-old woman. The police statement identifies the district but not the settlement."
+      },
+      {
+        "source_id": "RIVNE-KVASYLIV-UKRINFORM-2026-12-05-1825",
+        "publisher": "Ukrinform, citing Rivne Regional Military Administration head Oleksandr Koval",
+        "source_type": "news_report",
+        "published_at": "2026-12-05T18:25:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Ukrinform reports the OVA head's later update that the second death in the region's Dec. 5 attacks occurred in Kvasyliv, identifying the settlement for the private-household incident."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in a separate Dec. 5 drone strike on a private household in Kvasyliv. Police reported an 82-year-old man killed and a 75-year-old woman injured. A later OVA update, reported by Ukrinform, identifies Kvasyliv as the location. This is distinct from the fatal strike on the service centre in Rivne city.",
+        "source_ids": [
+          "RIVNE-KVASYLIV-NPU-2026-12-05-1725",
+          "RIVNE-KVASYLIV-UKRINFORM-2026-12-05-1825"
+        ],
+        "ledger_effective_at": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE",
+    "incident_date": "2026-12-05",
+    "location": {
+      "settlement": "Rivne",
+      "district": null,
+      "region": "Rivne region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian jet-powered drone struck the grounds of a service centre in Rivne on Dec. 5, killing a 47-year-old man and injuring another person. The National Police reported that several vehicles were destroyed and the building was damaged.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "RIVNE-SERVICE-UKRINFORM-2026-12-05-1700",
+        "publisher": "Ukrinform, citing Rivne Regional Military Administration head Oleksandr Koval",
+        "source_type": "news_report",
+        "published_at": "2026-12-05T17:00:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Ukrinform reports the OVA head's initial confirmation that one person was killed and another injured after an attack on a service centre in Rivne."
+      },
+      {
+        "source_id": "RIVNE-SERVICE-NPU-2026-12-05-1725",
+        "publisher": "National Police of Ukraine, Rivne region",
+        "source_type": "official_statement",
+        "published_at": "2026-12-05T17:25:00+02:00",
+        "url": "https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Police report: a jet-powered drone struck the service centre in Rivne. A 47-year-old man was killed and another person injured. Several vehicles were destroyed and the building damaged."
+      }
+    ],
+    "last_verified_date": "2026-12-05",
+    "revision_history": [
+      {
+        "revision_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-05T20:59:01+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after the National Police reported that a 47-year-old man was killed when a Russian jet-powered drone struck the service centre in Rivne on Dec. 5. Ukrinform independently reported the regional administration's initial confirmation. The injury is excluded.",
+        "source_ids": [
+          "RIVNE-SERVICE-UKRINFORM-2026-12-05-1700",
+          "RIVNE-SERVICE-NPU-2026-12-05-1725"
         ],
         "ledger_effective_at": "2026-12-05"
       }

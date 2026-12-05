@@ -5,6 +5,12 @@
 
 This project runs through **December 31, 2026**. Its purpose is to maintain a useful, good-faith record of Russian attacks on Kyiv and critical infrastructure, while keeping a reasonable running account of reported civilian fatalities nationwide and time spent under air alerts in Kyiv. It is not expected to be perfect or exhaustive. The standard is to be accurate where the evidence permits, transparent about uncertainty and limitations, consistent in method, and willing to correct the record when better information appears.
 
+### Why we keep this record
+
+The careful recording of civilian non-combatant deaths is an act of keeping faith with the people who are gone. The work can sound morbid, and it is. But there is a responsibility in maintaining an honest record. No person should disappear from the count or be counted twice. Civilians must not be confused with combatants. Uncertainty must not be presented as fact. Every recorded death must lead back to evidence.
+
+We cannot restore the lives that have been taken. We can refuse to let their loss become an anonymous or unreliable number. We are building a record that can help people unfamiliar with the war in Ukraine understand, as far as evidence and a chronology can convey it, what has happened to the country and its people. Accuracy is not a technical nicety. It is the central responsibility of this work.
+
 ### Division of responsibility
 
 - The user is the editor and principal firsthand source. The user supplies reports, observations, corrections and editorial judgement, and decides the project's scope and priorities.

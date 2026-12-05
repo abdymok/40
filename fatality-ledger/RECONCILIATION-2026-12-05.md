@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 324 — four final source dates and one identity mismatch
+
+Set date-only publication dates for the Volyn OVA Lutsk update (Oct. 14), Lozova mayor's fifth-market-fatality update (Oct. 25), Kramatorsk City Council post 28691 (Nov. 24), and DSNS Izium post 81700 (Nov. 27). Flag Syniehubov post 27017 as an unresolved identity mismatch: Suspilne's contemporaneous page links posts 27038 and 27040 instead. The null source-date count falls from 12 to 8. The eight remaining records are documented in [Stage 324](STAGE-324-CHECKPOINT.md); they should remain null unless exact source identity/date evidence emerges.
+
 ## Stage 323 — five additional source dates
 
 Set date-only publication dates for the Kharkiv prosecutor's Chervona Khvylia post (Nov. 17), the Zaporizhia prosecutor's Khortytsky report (Nov. 16), Suspilne Kherson's Berislav district report (Nov. 14), the project's Nov. 17 change-log entry, and the Nov. 24 chronology entry (first added in commit `fa571ddb` at 07:06:51 UTC). The null source-date count falls from 17 to 12. No incident or death totals change. See [Stage 323](STAGE-323-CHECKPOINT.md).

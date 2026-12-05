@@ -1,13 +1,18 @@
 # Reconciliation resume marker — start here
 
 Date: Dec. 5, 2026  
-Current completed checkpoint: [Stage 336](STAGE-336-CHECKPOINT.md)  
+Current completed checkpoint: [Stage 338](STAGE-338-CHECKPOINT.md)  
 Latest sampled-record audit: [2026-W53 second review](reviews/2026-W53.md)  
 Previous sampled-record audits: [W52](reviews/2026-W52.md) · [W51](reviews/2026-W51.md) · [W50](reviews/2026-W50.md) · [W49](reviews/2026-W49.md)
 
 ## Do not repeat
 
-Stages 331–335 remain complete. Stage 336 corrects a separate Dec. 4 source/incident mismatch. Do not rerun the earlier historical-lead research or W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
+Stages 331–338 remain complete. Stage 336 corrects a separate Dec. 4 source/incident mismatch. Stage 338 adds two Dec. 5 Zaporizhia incidents and reconciles the Dec. 5 Kyiv alert intervals. Do not repeat these checks or the earlier historical-lead research and W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
+
+Completed through Stage 338:
+- Stage 337 added one civilian death in the Dec. 5 Khmelnytsky district residential strike, with the exact settlement left unspecified.
+- Stage 338 added four deaths in the Dec. 5 Shevchenkivsky district residential strike in Zaporizhia and two deaths near the former underground school shelter in Balabyne. The OVA's successive residential toll updates were counted once. Six deaths were added to both public and ledger totals.
+- Stage 338 reconciled the Dec. 5 Kyiv alerts: 03:39–09:21, 09:49–10:06 and 13:50–14:04. The 06:13 and 06:42 changes were transitions within the first alert. The count is 443 completed alerts and cumulative duration 355:02:46 through 14:04.
 
 Completed through Stage 335:
 - Closed the stale Kramatorsk Oct. 9 lead against the already-recorded incident and Stage 138 historical-membership finding. No additional death.
@@ -27,18 +32,18 @@ Completed through Stage 335:
 
 ## Exact resume point
 
-1. Stage 335 remains complete. Stage 336 is the latest correction; its validation and backup results are recorded after the correction commit is created.
+1. Stage 338 is complete. Do not repeat Stages 336–338 absent new evidence. The Zaporizhia ledger records, public minimum, dashboard and Kyiv alert intervals were reconciled together.
 2. The fatality-ledger workflow passed ledger/revision validation and exact CSV parity. A separate final comparison also confirmed byte-for-byte parity; all 734 source IDs and 306 revision IDs are unique.
 3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 
-## Current inventory after Stage 335
+## Current inventory after Stage 338
 
-- 228 incident records
-- 730 source records
-- 547 final documented deaths in the incident ledger
-- 305 revision entries (246 with non-null `ledger_effective_at`, 59 null)
-- Public running minimum: 498 through Dec. 4
+- 232 incident records
+- 736 source records
+- 556 final documented deaths in the incident ledger
+- 309 revision entries (250 with non-null `ledger_effective_at`, 59 null)
+- Public running minimum: 507 through Dec. 5
 - Net difference: 49 (not an itemized list of missing cases)
 
 No death toll, revision value or public subtotal changed in Stage 335. Recalculate these figures from the ledger after later stages.

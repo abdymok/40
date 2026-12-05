@@ -1,5 +1,11 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 330 — final validation and deployment
+
+Final fatality-ledger validation and CSV consistency checks passed. Chronology validation passed. GitLab backup of main and tags passed. The GitHub Pages build and deployment passed. The live [Method page](https://abdymok.github.io/40/method/) was checked after deployment and displays 502 public deaths, 551 ledger deaths, a raw difference of 49, 229 incident records, 726 source records and zero active historical-inclusion investigations. The two +1 historical-membership cases remain closed as indeterminate. No totals changed.
+
+The reconciliation is complete. Do not repeat Stages 289–330 unless new primary evidence changes one of the eight undated source identities, either indeterminate membership case or the DTEK Odesa overlap review.
+
 ## Stage 328 — independent bridge test completed, Bilenke closed indeterminate
 
 The incident data contain 306 revision entries: 247 dated and 59 null. The 59 null entries comprise 51 numeric revisions (+95 net) and eight event-date revisions. The numeric set independently reconciles as 35 established exclusions (+47), 12 interim/superseded toll revisions (+50), two downward corrections (−4) and two historical-membership cases closed as indeterminate (+2). The dated numeric revisions contribute +456. The ledger total is 456 + 95 = 551. This independently checks the ledger's internal revision arithmetic, but it does not independently reconstruct the public minimum of 502. Null-effective interim/superseded revisions and corrections cannot simply be treated as public additions. Stage 156 explicitly keeps null revision arithmetic separate from the public-to-ledger gap calculation. The 47 established exclusions plus two indeterminate +1 cases sum to 49, matching the raw difference arithmetically but not proving either indeterminate case's public membership.

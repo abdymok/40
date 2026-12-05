@@ -5181,7 +5181,7 @@
         "notes": "Official police report published Oct. 28 at 09:35 records one death in Novodonetske during the previous day, Oct. 27."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK-REV-001",
@@ -6426,7 +6426,7 @@
         "notes": "Independent report published Nov. 3 at 11:03. It allocates one of the four Nov. 2 Donetsk region fatalities to Bilenke and describes the attack there. The same report separately identifies the deaths in the other three settlements."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-BILENKE-2026-11-02-FPV-REV-001",
@@ -7601,7 +7601,7 @@
         "notes": "Reports two deaths in Yasnohirka and two in Serhiivka on Nov. 4."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-YASNOHIRKA-2026-11-04-GUIDED-BOMBS-REV-001",
@@ -9107,7 +9107,7 @@
         "notes": "Reports two people killed in the Saltivsky district strike."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE-REV-001",
@@ -9802,9 +9802,22 @@
           "corroboration"
         ],
         "notes": "Reports two deaths in Odesa and one rescuer killed in Zaporizhia."
+      },
+      {
+        "source_id": "ODESA-13-PROSECUTOR-UKRINFORM-2026-11-13-1215",
+        "publisher": "Ukrinform, citing Odesa Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-11-13T12:15:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4184271-russian-attack-on-odesa-kills-two-injures-seven.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "corroboration"
+        ],
+        "notes": "Reports the prosecutor's office confirmation that two women, aged 44 and 50, were killed in the Nov. 13 Odesa attack; seven other residents were injured. This is the same two-death residential attack, not an additional incident."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-ODE-ODESA-2026-11-13-RESIDENTIAL-STRIKE-REV-001",
@@ -10882,7 +10895,7 @@
         "notes": "Direct official Telegram post linked by Suspilne to the city administration's report on the Nov. 16 strike in central Balakliia."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE-REV-001",
@@ -13477,7 +13490,7 @@
         "notes": "Official regional summary confirms two deaths in Nikopol district."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-2026-11-23-DRONE-ARTILLERY-62YO-REV-001",
@@ -13734,7 +13747,7 @@
         "notes": "Direct official Chernihiv regional police report published Nov. 25 at 09:47. It says a drone attack on a woodworking enterprise in Horodnia killed a 61-year-old man; the same report covers other attacks in the region."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE-REV-001",
@@ -16890,7 +16903,7 @@
         "notes": "Direct mayoral post recovered. Klitschko said a person hospitalized in serious condition after the Sviatoshynsky strike had died in hospital and that four Kyiv residents had been killed in the Dec. 2 attack. This is the existing Sviatoshynsky death, not an additional casualty."
       }
     ],
-    "last_verified_date": "2026-12-02",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE-REV-001",

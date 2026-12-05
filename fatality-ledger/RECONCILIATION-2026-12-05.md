@@ -1,5 +1,9 @@
 # Public-to-ledger reconciliation — Dec. 5, 2026
 
+## Stage 313 — two Nov. 26 regional reports
+
+Set date-only `published_at: 2026-11-26` for the Odesa Regional Military Administration post 22878 and Zaporizhia Regional Military Administration post 69360. A same-day live report links each exact official post and attributes the respective fatality to the regional administration. The liveblog's displayed times are not assigned because its timezone is not stated. The null source-date count falls from 60 to 58. No incident or death totals change. See [Stage 313](STAGE-313-CHECKPOINT.md).
+
 ## Stage 312 — four additional date-only sources
 
 Added date-only publication dates for the direct Hanzha Nov. 8 Nikopol post, Tkachenko's Nov. 22 Dymer and Vyshneve updates, and Syniehubov's Nov. 25 Fedorivka post 28015 (directly linked by Ukrainska Pravda). No time is transferred from intermediary articles or uncertain channel mirrors. The null source-date count falls from 64 to 60. Incident and death totals are unchanged. The Podilskyi Klitschko source ID 8180 remains unresolved because the contemporaneous Interfax report links to 8186 instead. See [Stage 312](STAGE-312-CHECKPOINT.md).

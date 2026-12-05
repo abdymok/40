@@ -9438,14 +9438,14 @@
         "notes": "Reports one person killed and another injured in Bilenke in the previous 24 hours. The same police tally records three deaths in Kramatorsk; the city administration's later four-death Kramatorsk update is separately represented."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-05",
     "revision_history": [
       {
         "revision_id": "UA-DON-BILENKE-2026-11-12-ATTACK-REV-001",
         "recorded_at": "2026-12-04",
         "old_value": null,
         "new_value": 1,
-        "reason": "Initial incident record added after source audit confirmed one woman killed in Bilenke on Nov. 12. Suspilne, Free Radio and Interfax report the death separately from the four fatalities later reported by the Kramatorsk city administration. The historical public subtotal's Nov. 12 increment from 288 to 292 is explicitly allocated in Stage 47 to four Kramatorsk citywide deaths; the Nov. 13 increment from 292 to 297 is allocated to Odesa, Zaporizhia and the Kosmichny industrial facility. No public subtotal increment identifies the Bilenke fatality. It is therefore included in the incident ledger as a documented death but remains outside the historical public minimum. `ledger_effective_at` is null as an established exclusion, not an unresolved inclusion question.",
+        "reason": "The incident-level death is confirmed by the Donetsk Regional Prosecutor's Office and National Police, but its membership in the historical public subtotal is unresolved. Suspilne's Nov. 12 report separately reports one woman killed in Bilenke and four killed in Kramatorsk in the later city-administration update. The Nov. 13 regional police tally instead reports three deaths in Kramatorsk and one in Bilenke, four across the two settlements. The public 288→292 increment is attributed to the city administration's four-death Kramatorsk report. The surviving records do not establish whether the Bilenke victim is already included in that four-person public increment or is an additional fifth death. Do not classify this as an established exclusion. Keep ledger_effective_at null pending a direct victim-level or unrounded subtotal record. See Stage 327.",
         "source_ids": [
           "BILENKE-12-SUSPILNE-2026-11-12-1857",
           "BILENKE-12-FREERADIO-2026-11-13-1009",

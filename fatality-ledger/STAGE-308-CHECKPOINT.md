@@ -51,7 +51,7 @@ Three completed citywide intervals were added after the previous Dec. 4, 03:52 c
 - Dec. 4, 19:43–20:44 — 61 minutes
 - Dec. 4, 21:20–22:18 — 57 minutes
 
-The intervals add three alerts and 137 minutes. The revised dashboard total is **440 completed alerts** and **14 days, 12 hours, 50 minutes, 46 seconds** through the Dec. 4, 22:18 all-clear. Source-reported durations are retained.
+The intervals add three alerts and 137 minutes. The revised dashboard total is **440 completed alerts** and **14 days, 12 hours, 49 minutes, 46 seconds** through the Dec. 4, 22:18 all-clear. Source-reported durations are retained.
 
 ## Files updated
 

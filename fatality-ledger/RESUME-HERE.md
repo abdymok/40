@@ -1,46 +1,48 @@
 # Reconciliation resume marker — start here
 
 Date: Dec. 5, 2026  
-Current completed checkpoint: [Stage 334](STAGE-334-CHECKPOINT.md)  
-Latest sampled-record audit: [2026-W52 second review](reviews/2026-W52.md)  
-Previous sampled-record audits: [W51](reviews/2026-W51.md) · [W50](reviews/2026-W50.md) · [W49](reviews/2026-W49.md)
+Current completed checkpoint: [Stage 335](STAGE-335-CHECKPOINT.md)  
+Latest sampled-record audit: [2026-W53 second review](reviews/2026-W53.md)  
+Previous sampled-record audits: [W52](reviews/2026-W52.md) · [W51](reviews/2026-W51.md) · [W50](reviews/2026-W50.md) · [W49](reviews/2026-W49.md)
 
 ## Do not repeat
 
-Stages 331–334 are committed. Do not rerun their historical-lead research or W49/W50/W51/W52 samples unless new, specific evidence appears.
+Stages 331–335 are committed. Do not rerun their historical-lead research or W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
 
-Completed through Stage 334:
+Completed through Stage 335:
 - Closed the stale Kramatorsk Oct. 9 lead against the already-recorded incident and Stage 138 historical-membership finding. No additional death.
 - Closed the Kharkiv Oct. 19–25 weekly-aggregate research sweep at the evidence limit. One city death is matched to the existing Oct. 24 Novobavarsky incident; two deaths remain unallocated. No placeholder incidents or toll additions.
-- Completed the deterministic 10-record ISO 2026-W49, W50, W51 and W52 second-review samples. Exact sample IDs and findings are in their review logs.
+- Completed the deterministic 10-record ISO 2026-W49, W50, W51, W52 and W53 second-review samples. Exact sample IDs and findings are in their review logs.
 - W50 added prosecutor-sourced Ukrinform corroboration to the Odesa Nov. 13 record and retained the Balakliia Nov. 16 preliminary-death evidence exception.
 - W51 added an Evidence Hub source identifying Dnipro's additional Nov. 16 victim as a 54-year-old man, while preserving the unknown strike/site.
 - W51 documented the Dec. 2 Kyiv discrepancy: the mayor's later total was nine, while the Interior Ministry and State Emergency Service reported ten. The tenth death remains unattributed and is not added.
 - W51 reviewed the Lozova Oct. 22 market discrepancy: five local deaths versus four OHCHR-verified. No public-minimum addition.
-- W52 rechecked ten incident records. No source or revision records were added and no death toll or public subtotal changed.
 - W52 retained the unknown exact time of death for the two Zolota Balka victims, the unresolved Novobavarsky Telegram post identity and the unspecified identity/military status of the Dnipro Dec. 1 office victim.
 - W52 reconfirmed the Kramatorsk Oct. 8 car-strike deaths as an established exclusion from the historical public subtotal.
+- W53 added direct police corroboration for Orikhiv and media corroboration for the Kyiv Solomiansky and Odesa-region incidents.
+- W53 removed unsupported district specificity from the Chernihiv regional record and unsupported settlement specificity from the Odesa-region record.
+- W53 rechecked the Kramatorsk Nov. 24 off-duty rescuer against the earlier same-day regional casualty summary. The summary predates the rescuer's 13:40 fatal attack.
 - Corrected the Kramatorsk Oct. 22/23 source assignment and added the separate Oct. 23 City Council source record in Stage 331.
-- Regenerated the incident CSV after each data change. The W52 CSV passed byte-for-byte parity.
+- Regenerated the incident CSV after each data change. W53 exact parity and all validations must be confirmed before closure.
 
 ## Exact resume point
 
-1. Stage 334 is complete. The W52 data/documentation commit `33adc757490a31fa8a3cb8d43de015a59982b9a0` passed fatality-ledger validation (run 47476623099), chronology validation (run 47476623127) and GitLab backup (run 47476623105).
-2. The fatality-ledger workflow passed both ledger/revision validation and exact CSV parity. All 731 source IDs and 306 revision IDs are unique.
-3. The next scheduled deterministic weekly second-review sample is ISO 2026-W53, seed 202653, using `scripts/sample_for_review.py`. Confirm the population and the saved W52 sample before selecting it.
+1. W53 factual review and data updates are committed in Stage 335. First confirm the final W53 commit's fatality-ledger validation, chronology validation and GitLab backup workflows all succeeded.
+2. Recalculate inventory, confirm exact CSV parity, unique source IDs and unique revision IDs.
+3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
 4. Keep chronology publication work separate from ledger reconciliation.
 
-## Current inventory after Stage 334
+## Current inventory after Stage 335
 
 - 229 incident records
-- 731 source records
+- 734 source records
 - 551 final documented deaths in the incident ledger
 - 306 revision entries (247 with non-null `ledger_effective_at`, 59 null)
 - Public running minimum: 502 through Dec. 4
 - Net difference: 49 (not an itemized list of missing cases)
 
-No death toll, revision value or public subtotal changed in Stage 334. Recalculate these figures from the ledger after later stages.
+No death toll, revision value or public subtotal changed in Stage 335. Recalculate these figures from the ledger after later stages.
 
 ## Re-entry rule
 
-Start from this marker, then read Stage 334 and the W52 review log. Do not redo Stages 289–334. Reopen a closed historical lead only on new, specific evidence that could change its disposition. Keep chronology publication work separate from ledger reconciliation.
+Start from this marker, then read Stage 335 and the W53 review log. Do not redo Stages 289–335. Reopen a closed historical lead only on new, specific evidence that could change its disposition. Keep chronology publication work separate from ledger reconciliation.

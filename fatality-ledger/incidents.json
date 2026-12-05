@@ -8453,14 +8453,14 @@
         "source_id": "NIKOPOL-08-HANZHA-2026-11-08",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-08",
         "url": "https://t.me/dnipropetrovskaODA/33234",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct Hanzha post at 22:52 on Nov. 8, reporting the death in Nikopol district."
+        "notes": "Direct official Hanzha Telegram post. The existing source audit identifies the post as the 22:52 Nov. 8 update reporting the death in Nikopol district. The post's time convention is not independently established here, so only the calendar date is recorded."
       },
       {
         "source_id": "NIKOPOL-08-UKRINFORM-2026-11-08",
@@ -12917,13 +12917,13 @@
         "source_id": "DYMER-TKACHENKO-2026-11-22-3129",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-22",
         "url": "https://t.me/tkachenkotymur/3129",
         "supports": [
           "death_count",
           "count_revision"
         ],
-        "notes": "Official updates through 21:53 on Nov. 22, recording the rise to five deaths at 19:56 and six at 21:53."
+        "notes": "Direct Tkachenko Telegram source in the Nov. 22 Dymer rescue-update sequence. The existing source audit records the updates through 21:53 on Nov. 22. Because the URL is used for the sequence and the exact timestamp of post 3129 is not isolated independently, only the date is recorded."
       },
       {
         "source_id": "DYMER-TKACHENKO-2026-11-22-3138",
@@ -13203,13 +13203,13 @@
         "source_id": "VYSHNEVE-TKACHENKO-2026-11-22",
         "publisher": "Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-22",
         "url": "https://t.me/tkachenkotymur/3128",
         "supports": [
           "death_count",
           "corroboration"
         ],
-        "notes": "Direct Tkachenko post at 20:44 on Nov. 22, reporting the death in Vyshneve."
+        "notes": "Direct Tkachenko Telegram post reporting the fatal attack in Vyshneve. The existing source audit identifies the post as a Nov. 22 update; only the calendar date is retained because the displayed time conventions across channel mirrors differ."
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -14410,14 +14410,14 @@
         "source_id": "FEDORIVKA-SYNEHUBOV-2026-11-25",
         "publisher": "Kharkiv Regional Military Administration head Oleh Synehubov",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-11-25",
         "url": "https://t.me/synegubov/28015",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Official report of one death in the bus strike."
+        "notes": "Ukrainska Pravda's original Nov. 25 report (published 07:06) directly links Syniehubov's exact Telegram post 28015 and attributes the Fedorivka bus-strike fatality to that post. Only the source's calendar date is assigned; the article's 07:06 timestamp is not transferred to Telegram. https://www.pravda.com.ua/eng/news/2026/11/25/8064526/"
       },
       {
         "source_id": "FEDORIVKA-UKRINFORM-2026-11-25",

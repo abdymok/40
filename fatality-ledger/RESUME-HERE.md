@@ -21,15 +21,14 @@ Completed through Stage 334:
 - W52 retained the unknown exact time of death for the two Zolota Balka victims, the unresolved Novobavarsky Telegram post identity and the unspecified identity/military status of the Dnipro Dec. 1 office victim.
 - W52 reconfirmed the Kramatorsk Oct. 8 car-strike deaths as an established exclusion from the historical public subtotal.
 - Corrected the Kramatorsk Oct. 22/23 source assignment and added the separate Oct. 23 City Council source record in Stage 331.
-- Regenerated the incident CSV after each data change. Check exact parity after every subsequent update.
+- Regenerated the incident CSV after each data change. The W52 CSV passed byte-for-byte parity.
 
 ## Exact resume point
 
-1. W52 sample and record checks are complete. First confirm the final W52 commit's fatality-ledger validation, chronology validation and GitLab backup workflows all succeeded.
-2. If any workflow failed, inspect and fix only the failure, then rerun the relevant workflow. Do not redo the ten W52 factual checks unless new evidence appears.
-3. Recalculate the inventory and confirm exact CSV parity, unique source IDs and unique revision IDs.
-4. The next scheduled deterministic weekly second-review sample is ISO 2026-W53, seed 202653, using `scripts/sample_for_review.py`. Confirm the population and the saved W52 sample before selecting it.
-5. Keep chronology publication work separate from ledger reconciliation.
+1. Stage 334 is complete. The W52 data/documentation commit `33adc757490a31fa8a3cb8d43de015a59982b9a0` passed fatality-ledger validation (run 47476623099), chronology validation (run 47476623127) and GitLab backup (run 47476623105).
+2. The fatality-ledger workflow passed both ledger/revision validation and exact CSV parity. All 731 source IDs and 306 revision IDs are unique.
+3. The next scheduled deterministic weekly second-review sample is ISO 2026-W53, seed 202653, using `scripts/sample_for_review.py`. Confirm the population and the saved W52 sample before selecting it.
+4. Keep chronology publication work separate from ledger reconciliation.
 
 ## Current inventory after Stage 334
 

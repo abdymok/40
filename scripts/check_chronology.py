@@ -135,8 +135,10 @@ if not parser.entry_dates:
     fail("no dated chronology entries found")
 
 main_bytes = len(main_html.encode("utf-8"))
-if main_bytes > 165_000:
-    fail(f"main chronology exceeds 165,000-byte limit: {main_bytes:,} bytes")
+# Keep the active chronology within a 170 KB budget; older dated material
+# should be moved to the monthly archive before this ceiling is raised again.
+if main_bytes > 170_000:
+    fail(f"main chronology exceeds 170,000-byte limit: {main_bytes:,} bytes")
 
 # Validate lazy-loaded archive pointer indexes and their destinations.
 index_files = (

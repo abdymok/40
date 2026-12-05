@@ -4187,14 +4187,14 @@
         "source_id": "SYNELNYKOVE-HANZHA-2026-10-24-32827",
         "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-24",
         "url": "https://t.me/dnipropetrovskaODA/32827",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Initial official report of three people killed in the drone strike."
+        "notes": "Initial official report of three people killed in the drone strike. Interfax-Ukraine's Russian-language report published at 21:20 on Oct. 24 directly links this exact Telegram post; the article date establishes the post's publication date only, not its exact time."
       },
       {
         "source_id": "SYNELNYKOVE-HANZHA-2026-10-25-32831",
@@ -4312,14 +4312,14 @@
         "source_id": "KHARKIV-NOVOBAVARSKY-TEREKHOV-2026-10-25-4864",
         "publisher": "Kharkiv Mayor Ihor Terekhov",
         "source_type": "official_social_post",
-        "published_at": null,
+        "published_at": "2026-10-25",
         "url": "https://t.me/ihor_terekhov/4864",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date"
         ],
-        "notes": "Direct official Telegram post linked by Suspilne Kharkiv in its Oct. 25 report. Terekhov reports a fatal jet-powered drone strike in Novobavarsky district and gives the updated casualty toll of one killed and four injured."
+        "notes": "Direct official Telegram post linked by Interfax-Ukraine in its 00:28 report published on Oct. 25. The article timestamp belongs to the Interfax report, not the Telegram post; date-only precision is used."
       },
       {
         "source_id": "KHARKIV-NOVOBAVARSKY-SYNEHUBOV-2026-10-25-27017",

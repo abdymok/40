@@ -47,7 +47,7 @@ No existing incident was changed or merged. No historical-inclusion question was
 
 Three completed citywide intervals were added after the previous Dec. 4, 03:52 cutoff:
 
-- Dec. 4, 10:07–10:27 — 19 minutes
+- Dec. 4, 10:07–10:26 — 19 minutes
 - Dec. 4, 19:43–20:44 — 61 minutes
 - Dec. 4, 21:20–22:18 — 57 minutes
 

@@ -25,7 +25,7 @@ PERIOD_PATTERN = re.compile(
     r"(?:September|Sept\.?) 30–([A-Za-z]+)\.?(?:&nbsp;| )(\d{1,2}), (\d{4})"
 )
 UPDATED_PATTERN = re.compile(
-    r'Updated <time datetime="(\d{4}-\d{2}-\d{2})"'
+    r'Updated <time datetime="(\d{4}-\d{2}-\d{2})(?:T[^"]+)?"'
 )
 
 

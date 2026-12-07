@@ -231,7 +231,7 @@ document.querySelectorAll(".chronology-day").forEach(function(day){var summary=d
       }
       var keepHeading=hasEntry||hasArchive;
       heading.hidden=!keepHeading;
-      var link=document.querySelector('.day-jump a[href="#'+heading.id+'"]');
+      var link=Array.from(document.querySelectorAll('.day-jump a')).find(function(item){return (item.getAttribute('href')||'').split('#').pop()===heading.id;});
       if(link)link.hidden=!keepHeading;
     });
     controls.forEach(function(button){button.setAttribute('aria-pressed',String(button.getAttribute('data-scope-filter')===scope));});

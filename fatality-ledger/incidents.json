@@ -18045,5 +18045,215 @@
         "ledger_effective_at": "2026-12-05"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-RESIDENTIAL-DRONE-STRIKE",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Kryvyi Rih",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian UAV directly struck a multi-storey apartment building in Kryvyi Rih on Dec. 7. In his 03:00 update, City Defence Council head Oleksandr Vilkul reported that one man had been killed and six people injured. Fires were still being extinguished at all reported locations.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "VILKUL-KRYVYI-RIH-2026-12-07-0300",
+        "publisher": "Oleksandr Vilkul",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T03:00:00+02:00",
+        "url": "https://t.me/vilkul/18996",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Vilkul reported that a Russian UAV directly struck an apartment building in Kryvyi Rih, killing one man and injuring six people."
+      }
+    ],
+    "last_verified_date": "2026-12-07",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-KRYVYI-RIH-2026-12-07-RESIDENTIAL-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-07T16:23:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death reported by City Defence Council head Oleksandr Vilkul after a Russian UAV directly struck an apartment building in Kryvyi Rih. Six injuries are excluded.",
+        "source_ids": [
+          "VILKUL-KRYVYI-RIH-2026-12-07-0300"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-STRIKE",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack struck the private residential sector of Izium on Dec. 7. Kharkiv Regional Military Administration head Oleh Synehubov reported that two women, aged 45 and 56, were killed. By 11:25, 11 people had sustained physical injuries, including five children, and six others had acute stress reactions. Seven injured people were hospitalized.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "SYNEHUBOV-IZIUM-2026-12-07-1000-1125",
+        "publisher": "Oleh Synehubov (Kharkiv Regional Military Administration)",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T10:00:00+02:00",
+        "url": "https://t.me/synegubov/28418",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Synehubov reported two women, aged 45 and 56, killed in a Russian attack on Izium. By 11:25, 11 people had sustained physical injuries and six others had acute stress reactions."
+      }
+    ],
+    "last_verified_date": "2026-12-07",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-STRIKE-REV-001",
+        "recorded_at": "2026-12-07T16:23:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths reported by Kharkiv Regional Military Administration head Oleh Synehubov. The two women were identified as aged 45 and 56. Physical injuries and acute stress reactions are excluded.",
+        "source_ids": [
+          "SYNEHUBOV-IZIUM-2026-12-07-1000-1125"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-NAFTOGAZ-2026-12-07-GAS-PRODUCTION-FACILITY-STRIKE",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack struck a Naftogaz gas-production facility in Kharkiv region on Dec. 7. Naftogaz reported that one employee was killed at the scene and three others were injured, one seriously.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "NAFTOGAZ-TELEGRAM-2026-12-07-1107",
+        "publisher": "Naftogaz",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T11:07:00+02:00",
+        "url": "https://t.me/NaftogazUA/3074",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Naftogaz reported one employee killed at the scene of an attack on a gas-production facility in Kharkiv region and three employees injured, one seriously."
+      }
+    ],
+    "last_verified_date": "2026-12-07",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-NAFTOGAZ-2026-12-07-GAS-PRODUCTION-FACILITY-STRIKE-REV-001",
+        "recorded_at": "2026-12-07T16:23:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian employee death reported by Naftogaz after an attack on its gas-production facility in Kharkiv region. Three injured employees are excluded.",
+        "source_ids": [
+          "NAFTOGAZ-TELEGRAM-2026-12-07-1107"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-DNIPROVSKY-VOZNESENIVSKY-2026-12-07-ATTACK",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovsky and Voznesenivsky districts",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Zaporizhia on Dec. 7 killed one person in Dniprovsky district and injured two women and a 35-year-old man in Voznesenivsky district. Two cars were damaged and another caught fire.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-2026-12-07-1301-69722",
+        "publisher": "Zaporizhia Regional Military Administration, head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T13:01:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69722",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "injury_count"
+        ],
+        "notes": "Semikin reported that two women were injured in Voznesenivsky district."
+      },
+      {
+        "source_id": "ZAP-OVA-2026-12-07-1312-69723",
+        "publisher": "Zaporizhia Regional Military Administration, head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T13:12:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69723",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "injury_count",
+          "property_damage"
+        ],
+        "notes": "Semikin reported that a 35-year-old man was injured in Voznesenivsky district and a vehicle caught fire."
+      },
+      {
+        "source_id": "ZAP-OVA-2026-12-07-1449-69725",
+        "publisher": "Zaporizhia Regional Military Administration, head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T14:49:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69725",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Semikin reported that one person was killed in an attack on Dniprovsky district. Two cars were damaged."
+      }
+    ],
+    "last_verified_date": "2026-12-07",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-DNIPROVSKY-VOZNESENIVSKY-2026-12-07-ATTACK-REV-001",
+        "recorded_at": "2026-12-07T16:23:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death reported by Zaporizhia Regional Military Administration head Mykhailo Semikin in an attack on Dniprovsky district. Separate updates reported two women and a 35-year-old man injured in Voznesenivsky district. The injuries and vehicle damage are not included in the fatality count.",
+        "source_ids": [
+          "ZAP-OVA-2026-12-07-1301-69722",
+          "ZAP-OVA-2026-12-07-1312-69723",
+          "ZAP-OVA-2026-12-07-1449-69725"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
   }
 ]

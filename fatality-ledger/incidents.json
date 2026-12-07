@@ -18204,8 +18204,7 @@
         "supports": [
           "incident_identity",
           "incident_date",
-          "location",
-          "injury_count"
+          "location"
         ],
         "notes": "Semikin reported that two women were injured in Voznesenivsky district."
       },
@@ -18218,9 +18217,7 @@
         "supports": [
           "incident_identity",
           "incident_date",
-          "location",
-          "injury_count",
-          "property_damage"
+          "location"
         ],
         "notes": "Semikin reported that a 35-year-old man was injured in Voznesenivsky district and a vehicle caught fire."
       },

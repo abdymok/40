@@ -1,29 +1,29 @@
-## Stage 360 — current resume point (8 Dec. 2026)
+## Stage 361 — current resume point (8 Dec. 2026)
 
 Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed. Its integration conflict with `main` remains unresolved. Do not merge, rebase destructively or force-push.
 
-Read [Stage 360 — Nov. 27 exact transition crosswalk](STAGE-360-NOV27-RECONCILIATION.md) and its companion CSV, then [Stage 359 — Nov. 21–26 exact transition crosswalk](STAGE-359-NOV21-26-RECONCILIATION.md). Do not repeat either block.
+Read [Stage 361 — Nov. 28–30 exact transition crosswalk](STAGE-361-NOV28-30-RECONCILIATION.md) and its companion CSV, then Stage 360 and Stage 359. Do not repeat those completed blocks.
 
 ### Completed
 
 - Stages 354–357: 69 dashboard transitions reviewed through Nov. 20.
-- Stage 359: 24 exact dashboard transitions, +55, from 372 to 427. Cumulative review: 93 of 139.
-- Stage 360: nine exact dashboard transitions, net +8, from 427 to 435. Cumulative review: 102 of 139.
-- The three Stage 359 deferred contributions are now mapped: Nov. 26 Odesa-region death (+1), Horodnia enterprise death (+1) and Kramatorsk off-duty rescuer (+1).
-- The two-death Kupiansk entry was a 2022 event temporarily misfiled in the 2026 chronology. Its +2 dashboard addition was reversed when the source year was corrected. Do not create a 2026 incident record for it.
-- Salivonky was temporarily counted twice, then merged into the existing Nov. 22 Bila Tserkva district incident. Its duplicate +1 and reversal -1 cancel. Stage 359's original allocation remains the only count.
-- The Nov. 22 Sloviansk incident rose from two to five in Stage 360 (+3). Its later five-to-ten revision is a separate Dec. 2 inclusion.
-- Izium (+1) and Kryvyi Rih (+1) Nov. 27 updates are separately mapped.
+- Stage 359: 24 transitions, net +55, 372 → 427. Cumulative review: 93 of 139.
+- Stage 360: nine transitions, net +8, 427 → 435. Cumulative review: 102 of 139.
+- Stage 361: seven transitions, net +21, 435 → 456. Cumulative review: 109 of 139.
+- Stage 359's three deferred Nov. 26-effective contributions are mapped: Odesa region (+1), Horodnia enterprise (+1) and Kramatorsk off-duty rescuer (+1).
+- Stage 360 records and corrects the temporary 2022 Kupiansk misfile and the temporary duplicate Salivonky count. Neither is an additional 2026 death.
+- Stage 361 maps the Nov. 28 Kyiv attack (+2), Nov. 27 Nizhyn and Chernihiv enterprise deaths (+8), Nov. 29 Zaporizhia and Odesa attacks (+2), Nov. 29 Dnipro (+1), Nov. 29 Vinnytsia (+2), Nov. 30 Chuhuiv (+1), and the final +5 reconciliation for Krasnopillia, Kramatorsk and Krasnotorka.
+- The Nov. 22 Sloviansk incident rose from five to ten after the Nov. 28 recovery operation. The additional five deaths enter the public minimum in the Dec. 2 reconciliation and remain to be mapped to their exact dashboard commit.
 - The 45-death aggregate residual remains unallocated.
 
 ### Immediate next action
 
-Continue from the first dashboard-value change after 435, beginning Nov. 28. Inspect the exact commit patch and timestamp, then map the later Nov. 28 Sloviansk recovery update (five to ten, with five additional deaths entering the public minimum in the Dec. 2 reconciliation). Continue forward without repeating Nov. 21–27.
+Continue from the first dashboard-value change after 456, beginning Dec. 1. Trace the Nov. 28 Sloviansk five-to-ten revision to the Dec. 2 dashboard commit and preserve its five-death allocation separately. Then continue forward through Dec. 8. Do not repeat Nov. 21–30 incident research.
 
 ### Preservation
 
 - `main` remains untouched.
-- No public chronology, live total or incident toll was changed in Stages 359–360.
+- No public chronology, live total or incident toll was changed in Stages 359–361.
 - Original October history remains preserved.
 - Do not merge, force-push or deploy PR #196.
 

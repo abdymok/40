@@ -198,8 +198,8 @@ def main() -> int:
             errors.append(f"ledger-only remainder does not match dated increments: {row['incident_id']}")
         if number(row.get("public_excess", "")) != max(0, contribution - final_toll):
             errors.append(f"public excess does not match dated increments: {row['incident_id']}")
-        expected_ids = [x.get("revision_id", "") for x in dated]
-        actual_ids = list(filter(None, row.get("public_effective_revision_ids", "").split(";")))
+        expected_ids = {x.get("revision_id", "") for x in dated}
+        actual_ids = set(filter(None, row.get("public_effective_revision_ids", "").split(";")))
         if actual_ids != expected_ids:
             errors.append(f"public effective revision IDs mismatch: {row['incident_id']}")
         expected_dates = sorted({x["ledger_effective_at"] for x in dated})

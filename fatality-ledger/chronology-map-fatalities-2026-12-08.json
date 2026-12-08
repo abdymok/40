@@ -10,7 +10,7 @@
   ],
   "method": {
     "exact_chronology_link": "A chronology entry and ledger incident share at least one absolute source URL after trailing-slash normalization.",
-    "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum.",
+    "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum. Link coverage is separately classified as exact source-URL, date-and-place candidate, or no chronology candidate. Only the exact source-URL group is a confirmed technical link; candidate and no-link groups remain review work.",
     "unmatched_link": "Date-and-place matches are review leads, not confirmed links. Records without an exact or reviewed chronology link remain held from the map-ready layer.",
     "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports are not additional incidents.",
     "geography": "Coordinates are intentionally null. Map precision must not exceed the location detail supported by the record.",
@@ -28,7 +28,17 @@
     "ledger_final_documented_deaths": 563,
     "ledger_records_without_exact_chronology_source_link": 82,
     "chronology_candidates_without_exact_ledger_source_link": 57,
-    "date_and_place_candidate_links": 30
+    "date_and_place_candidate_links": 30,
+    "link_coverage": {
+      "exact_source_url_linked_public_records": 148,
+      "exact_source_url_linked_public_deaths": 377,
+      "date_and_place_candidate_public_records": 25,
+      "date_and_place_candidate_public_deaths": 38,
+      "public_records_without_chronology_candidate": 40,
+      "public_deaths_without_chronology_candidate": 53,
+      "ledger_records_without_dated_public_inclusion": 25,
+      "final_documented_deaths_in_those_records": 41
+    }
   },
   "map_records": [
     {

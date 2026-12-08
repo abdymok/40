@@ -126,7 +126,7 @@ At this draft revision:
 
 - 41 generated October dashboard-history rows.
 - 41 annotated October checkpoint rows, matched one-to-one to the generated commit history.
-- 72 incident-allocation rows, including split incidents, public-only additions, signed discrepancies and the six newly attached December allocations.
+- 95 incident-allocation rows, including split incidents, public-only additions, signed discrepancies and the six newly attached December allocations.
 - 241 incident records from the pinned ledger snapshot.
 - 2 source-update rows separating the pinned snapshot from later `main` changes.
 

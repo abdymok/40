@@ -8,7 +8,7 @@ Created [fatalities-region-summary-2026-12-08.csv](fatalities-region-summary-202
 
 - 240 canonical incident records
 - 566 map-display deaths
-- 22 distinct regional labels after normalization
+- 21 populated regional units after normalization
 - 542 deaths attributed to named settlements
 - 18 deaths attributed only to a district or community
 - 6 deaths attributed only to a region
@@ -23,7 +23,7 @@ Source labels `Kyiv` and `Kyiv City` are normalized to `Kyiv city` in this summa
 
 This is a regional attribution layer, not a record of exact impact locations. Each death is counted once through its incident record. Settlement-, district/community- and region-only attribution are retained as separate columns. The settlement and city layer is deferred.
 
-The next cartographic step is to join this regional summary to an authoritative oblast/city boundary dataset. Do not place settlement pins or imply exact strike coordinates from these regional matches.
+A first-pass choropleth SVG is available at [fatalities-regional-map-v1-2026-12-08.svg](fatalities-regional-map-v1-2026-12-08.svg). It joins the regional totals to 27 first-level administrative polygons, including Kyiv city. The regional map join reconciles to 566 deaths. This is a working visual draft and still requires visual review of label placement and boundary/name matching before publication. Do not place settlement pins or imply exact strike coordinates from these regional matches.
 
 ## Source and reproducibility
 

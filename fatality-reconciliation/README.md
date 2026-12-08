@@ -28,6 +28,7 @@ Statuses are case-specific and deliberately not reduced to a binary match:
 - `public_only_historical`: historically included in the public figure but absent from the structured incident ledger.
 - `pending_ledger_entry`: a recent public addition awaiting a ledger record.
 - `provisional_net_overcount`: an aggregate discrepancy not yet independently reconstructed.
+- `partially_included` and `excluded`: separate allocation slices for an incident whose deaths were split between included and excluded portions.
 
 Blank numeric fields mean unknown or not applicable, not zero. A zero is used only where the evidence supports zero contribution.
 
@@ -35,10 +36,10 @@ Blank numeric fields mean unknown or not applicable, not zero. A zero is used on
 
 - Do not sum the allocation file to claim a reconstructed public minimum until every checkpoint and every increment has been audited.
 - Rounded baselines are not exact arithmetic anchors. The Oct. 11 baseline is approximately 80; the seven selected rows reportedly sum to 82 and no unrounded tally survives.
-- Keep contemporaneous tolls, final ledger tolls and proposed public inclusion in separate fields.
+- Keep contemporaneous tolls, whole-incident final ledger tolls, allocation-level ledger tolls and proposed public inclusion in separate fields. `public_toll_minus_incident_final` records the contemporaneous public toll minus the whole-incident final toll. `inclusion_minus_allocation_toll` records proposed inclusion minus the ledger toll represented by that allocation row.
 - Incident slices are used where only part of a multi-death incident entered the public minimum, as with Nova Vodolaha and Saltivsky.
 - Public-only rows do not receive invented incident IDs or final tolls.
-- Aggregate adjustments must not be assigned to an incident without evidence. Their net overcount or undercount belongs in the notes/status for the aggregate row, not in an incident-level toll field.
+- Aggregate adjustments must not be assigned to an incident without evidence. Their signed value belongs in `net_public_overcount_or_undercount` on the aggregate row. Positive means a public overcount, negative means a public undercount.
 - This draft currently contains known cases, not a complete row-by-row audit of every historical dashboard step.
 
 ## Source snapshot

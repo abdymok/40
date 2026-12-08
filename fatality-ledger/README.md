@@ -181,3 +181,7 @@ Current audit checkpoints: [Stage 156](STAGE-156-CHECKPOINT.md) for the nine-dea
 ## Stage 348 — broad v1 map register
 
 The broad v1 map register now carries all 253 rows from the flat incident register, not only the 216 records with dated public-minimum contributions. It has 240 canonical records with a populated map count totalling 566 documented deaths. Three canonical records with unresolved scope and ten Oct. 1–4 external supplements remain in the file with blank map counts and explicit review statuses. Location text is preserved for geocoding, while latitude and longitude remain blank rather than guessed. Final documented deaths and dated public-minimum deaths remain separate fields. See [Stage 348](STAGE-348-CHECKPOINT.md) and [the v1 map register](fatalities-map-register-v1-2026-12-08.csv).
+
+## Stage 349 — geographic attribution coverage
+
+Of the 566 documented deaths represented by 240 canonical v1 map records, 542 are attributed to a named settlement, 18 to a named district/community, and 6 to region only. The v1 CSV now labels this source-location precision in `geographic_precision`. These are geographic attribution levels, not verified coordinates. See [Stage 349](STAGE-349-CHECKPOINT.md).

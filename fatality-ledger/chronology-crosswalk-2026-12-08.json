@@ -7,15 +7,15 @@
     "articles/critical-infrastructure-archive-2026-10.html",
     "fatality-ledger/incidents.json"
   ],
-  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two newly added archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description; these are restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
+  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description, restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
   "counts": {
     "unique_chronology_entries": 624,
     "fatality_keyword_candidates": 230,
-    "exact_url_or_manual_identity_matched_chronology_entries": 173,
-    "unmatched_chronology_entries": 57,
-    "unique_ledger_incidents_linked": 178,
-    "final_documented_deaths_in_unique_linked_ledger_incidents": 465,
-    "ledger_incident_records_total": 238,
+    "exact_url_or_manual_identity_matched_chronology_entries": 176,
+    "unmatched_chronology_entries": 54,
+    "unique_ledger_incidents_linked": 181,
+    "final_documented_deaths_in_unique_linked_ledger_incidents": 469,
+    "ledger_incident_records_total": 241,
     "manual_incident_identity_links": 22
   },
   "records": [
@@ -30,8 +30,19 @@
         "https://t.me/NaftogazUA/3074"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "exact_source_url_candidate",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE",
+          "incident_date": "2026-12-07",
+          "settlement": null,
+          "district": null,
+          "region": "Kharkiv region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        }
+      ]
     },
     {
       "chronology_id": "2026-12-07-izium-guided-aerial-attack-two-killed",
@@ -44,8 +55,19 @@
         "https://t.me/synegubov/28418"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "exact_source_url_candidate",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR",
+          "incident_date": "2026-12-07",
+          "settlement": "Izium",
+          "district": null,
+          "region": "Kharkiv region",
+          "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        }
+      ]
     },
     {
       "chronology_id": "2026-12-07-kryvyi-rih-drone-strikes-residential-infrastructure-market",
@@ -58,8 +80,19 @@
         "https://t.me/vilkul/18996"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "exact_source_url_candidate",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
+          "incident_date": "2026-12-07",
+          "settlement": "Kryvyi Rih",
+          "district": null,
+          "region": "Dnipropetrovsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        }
+      ]
     },
     {
       "chronology_id": "2026-12-05-rivne-district-kvasyliv-private-household-one-killed",
@@ -3101,7 +3134,7 @@
       "title": "Strike kills worker at food-processing plant in Vlasivka",
       "location": "Vlasivka, Svitlovodsk community, Kirovohrad region",
       "evidence_label": "Attributed",
-      "text": "Vlasivka, Svitlovodsk community, Kirovohrad region · Attributed\nRussian strike on the Korolivskyi Smak food-processing enterprise in Vlasivka, Svitlovodsk community, killed one person and injured two. The victim was reported on Nov. 17; the incident date is Nov. 16.\nSources: Ukrainska Pravda, citing the State Emergency Service and Kirovohrad Regional Military Administration · Ukrinform .",
+      "text": "Vlasivka, Svitlovodsk community, Kirovohrad region · Attributed\nRussian strike on the Korolivskyi Smak food-processing enterprise in Vlasivka, Svitlovodsk community, killed one person and injured two. The death was reported on Nov. 17 after the Nov. 16 strike.\nSources: Ukrainska Pravda, citing the State Emergency Service and Kirovohrad Regional Military Administration · Ukrinform .",
       "source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/11/17/8063247",
         "https://www.ukrinform.net/amp/rubric-economy/4185664-korolivskyi-smak-plant-in-kirovohrad-region-destroyed-following-russian-strike.html"
@@ -3434,7 +3467,7 @@
       "title": "Drone attack kills two in Zolota Balka",
       "location": "Zolota Balka, Beryslav district, Kherson region",
       "evidence_label": "Official",
-      "text": "Zolota Balka, Beryslav district, Kherson region · Official\nRussian drone attack in Zolota Balka killed two local residents, a 56-year-old man and a woman. A separate Berislav district report confirmed the same two victims; they are counted once.\nSources: Suspilne Kherson · Berislav District Military Administration .",
+      "text": "Zolota Balka, Beryslav district, Kherson region · Official\nRussian drone attack in Zolota Balka killed two local residents, a 56-year-old man and a woman. A separate Berislav district report confirmed the same two victims. They are counted once.\nSources: Suspilne Kherson · Berislav District Military Administration .",
       "source_urls": [
         "https://suspilne.media/kherson/1452475-na-hersonsini-cerez-ataku-rosijskogo-drona-zaginuli-dvoe-ziteliv-zolotoi-balki",
         "https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini"
@@ -4385,7 +4418,7 @@
       "title": "Russian attacks kill one in Dnipro district",
       "location": "Dnipro district, Dnipropetrovsk region",
       "evidence_label": "Official",
-      "text": "Dnipro district, Dnipropetrovsk region · Official\nRussian overnight drone attacks on Dnipro district communities on Oct. 31 killed one person. The regional administration reported strikes on Slobozhanske, Petrykivka and Tsarychanka communities; the victim's exact settlement was not identified.\nSources: Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · National Police of Ukraine, Dnipropetrovsk region · Suspilne Dnipro, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha .",
+      "text": "Dnipro district, Dnipropetrovsk region · Official\nRussian overnight drone attacks on Dnipro district communities on Oct. 31 killed one person. The regional administration reported strikes on Slobozhanske, Petrykivka and Tsarychanka communities. The victim's exact settlement was not identified.\nSources: Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · National Police of Ukraine, Dnipropetrovsk region · Suspilne Dnipro, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha .",
       "source_urls": [
         "https://www.ukrinform.net/amp/rubric-ato/4179952-casualties-reported-as-russian-forces-attack-dnipropetrovsk-region-overnight.html",
         "https://t.me/dnipropetrovskaODA/32971",
@@ -4462,7 +4495,7 @@
       "title": "Russian attacks kill one in Nikopol district",
       "location": "Nikopol district, Dnipropetrovsk region",
       "evidence_label": "Attributed",
-      "text": "Nikopol district, Dnipropetrovsk region · Attributed\nRussian attacks in Nikopol district on Oct. 30 killed one person. The regional administration reported attacks on Nikopol, Marhanets, Pokrov and Chervonohryhorivka communities; the victim's exact settlement was not identified.\nSources: LB.ua, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · N-911, citing Oleksandr Hanzha .",
+      "text": "Nikopol district, Dnipropetrovsk region · Attributed\nRussian attacks in Nikopol district on Oct. 30 killed one person. The regional administration reported attacks on Nikopol, Marhanets, Pokrov and Chervonohryhorivka communities. The victim's exact settlement was not identified.\nSources: LB.ua, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · N-911, citing Oleksandr Hanzha .",
       "source_urls": [
         "https://en.lb.ua/news/2026/10/30/47350_killed_three_injured_russian.html",
         "https://dnipro.n-911.com/en/news/u-dnipri-ta-oblasti-vnochi-lunaly-vybukhy-ye-zahybli-ta-poraneni-1680"
@@ -5602,7 +5635,7 @@
       "title": "Russian drone attack kills three in Kropyvnytskyi",
       "location": "Kropyvnytskyi, Kirovohrad region",
       "evidence_label": "Official",
-      "text": "Kropyvnytskyi, Kirovohrad region · Official\nRussian drone attack on Kropyvnytskyi and surrounding transport, business and logistics sites lasted more than 10 hours, killing three people and injuring six. The regional administration and State Emergency Service reported three deaths; the Faino logistics centre's statement did not specify how many of the dead were its employees.\nSources: Ukrainska Pravda, citing the State Emergency Service · Kirovohrad Regional Military Administration .",
+      "text": "Kropyvnytskyi, Kirovohrad region · Official\nRussian drone attack on Kropyvnytskyi and surrounding transport, business and logistics sites lasted more than 10 hours, killing three people and injuring six. The regional administration and State Emergency Service reported three deaths. The Faino logistics centre's statement did not specify how many of the dead were its employees.\nSources: Ukrainska Pravda, citing the State Emergency Service · Kirovohrad Regional Military Administration .",
       "source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/10/15/8058089",
         "https://t.me/kroprada/50389"

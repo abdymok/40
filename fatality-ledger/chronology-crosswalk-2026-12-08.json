@@ -11,13 +11,14 @@
   "counts": {
     "unique_chronology_entries": 624,
     "fatality_keyword_candidates": 230,
-    "exact_url_or_manual_identity_matched_chronology_entries": 176,
-    "unmatched_chronology_entries": 54,
+    "exact_url_or_manual_identity_matched_chronology_entries": 222,
+    "unmatched_chronology_entries": 8,
     "unique_ledger_incidents_linked": 212,
     "final_documented_deaths_in_unique_linked_ledger_incidents": 516,
-    "ledger_incident_records_total": 241,
-    "manual_incident_identity_links": 99,
-    "excluded_or_context_entries": 8
+    "ledger_incident_records_total": 243,
+    "manual_incident_identity_links": 100,
+    "excluded_or_context_entries": 7,
+    "unmatched_needing_review": 1
   },
   "records": [
     {

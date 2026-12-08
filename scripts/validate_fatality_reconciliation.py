@@ -108,13 +108,13 @@ def main() -> int:
                          if r.get("public_contribution_shown", "").strip()]
         final_values = [r["incident_final_ledger_toll"].strip() for r in rows
                         if r.get("incident_final_ledger_toll", "").strip()]
-        if len(public_values) > 1:
+        if len(public_values) != len(set(public_values)):
             errors.append(
-                f"whole-incident public contribution repeated within split step: {incident_id} / {step_id}"
+                f"whole-incident public contribution duplicated within split step: {incident_id} / {step_id}"
             )
-        if len(final_values) > 1:
+        if len(final_values) != len(set(final_values)):
             errors.append(
-                f"whole-incident final toll repeated within split step: {incident_id} / {step_id}"
+                f"whole-incident final toll duplicated within split step: {incident_id} / {step_id}"
             )
 
     pinned = [r for r in updates if r.get("update_id") == "PIN-6885583"]

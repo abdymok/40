@@ -190,3 +190,8 @@ Of the 566 documented deaths represented by 240 canonical v1 map records, 542 ar
 ## Stage 350 — settlement-centre coordinate lookup
 
 The 218 included canonical records with named-settlement attribution have been consolidated into 90 settlement/region groups, covering 542 documented deaths. A separate [location lookup CSV](fatalities-location-lookup-2026-12-08.csv) now holds source-attributed settlement-centre coordinates, source district context, incident counts and map-display deaths. Forty-four locality groups have sourced settlement-centre coordinates, covering 492 deaths. Coordinates remain blank for 46 groups covering 50 deaths. Every populated coordinate is a locality reference, not an attack location. Labels such as "Near" locations, administrative communities and compound location descriptions remain un-geocoded. The 18 district/community-only deaths and six region-only deaths are not plotted as settlement points. See [Stage 350](STAGE-350-CHECKPOINT.md).
+
+
+## Stage 351 — regional fatality map layer
+
+A separate [regional summary CSV](fatalities-region-summary-2026-12-08.csv) aggregates the broad v1 map register by region. It contains 240 canonical incident records and 566 map-display deaths across 22 regional labels. Of these, 542 deaths have named-settlement attribution, 18 district/community-only attribution and six region-only attribution. Source labels `Kyiv` and `Kyiv City` are normalized to `Kyiv city`, while `Kyiv region` remains separate. This is a regional attribution layer, not an exact impact-location map. The settlement/city layer is deferred. See [Stage 351](STAGE-351-CHECKPOINT.md).

@@ -7,7 +7,7 @@ Pull request: #196 (draft, not deployed)
 
 ## Result
 
-The next block after the completed Nov. 2–9 reconciliation is now matched through the dashboard update published early on 13 Nov. Eleven dashboard-value transitions are linked to 22 dated incident-revision increments. The ledger date-group sum for 10–12 Nov. is also 22.
+The next block after the completed Nov. 2–9 reconciliation is now matched through the final 13 Nov. dashboard update. Fifteen dashboard-value transitions are linked to 27 dated incident-revision increments. The ledger date-group sum for 10–13 Nov. is also 27.
 
 This block is reconciled. No change was made to incident counts or to `incidents.json`.
 
@@ -29,13 +29,14 @@ See the companion file `STAGE-354-NOV10-13-TRANSITIONS.csv` for the machine-read
 | `429df0ca` · 12 Nov 09:48 | 286→288 (+2) | Two rescuers killed in the repeat Yahotyn strike |
 | `b5db2fb1` · 13 Nov 00:37 | 288→292 (+4) | Kramatorsk attacks of 12 Nov. (+4). Dashboard commit is on 13 Nov.; displayed cutoff is through 12 Nov. |
 
-The signed dashboard changes total +22. The matching dated revision increments are:
+The signed dashboard changes total +27. The matching dated revision increments are:
 
 - 10 Nov.: +6 (three Donetsk deaths, one Vyshhorod death, two Ladyzhyn deaths).
 - 11 Nov.: +11 (two Donetsk deaths, four Dnipropetrovsk-region deaths, one Chornomorsk death, one second Kharkiv death, one initial Yahotyn death and two Yahotyn rescuers).
 - 12 Nov.: +5 (one Solomiansky death and four Kramatorsk deaths).
+- 13 Nov.: +5 (two Odesa residential-strike deaths, one Zaporizhia private-sector death, one bus passenger who died in hospital, and one worker found dead at a Zaporizhia industrial facility).
 
-The four-death Kramatorsk update was published in the dashboard on 13 Nov. at 00:37:54Z, with the public cutoff stated as through 12 Nov. The ledger's 12 Nov. effective date is therefore consistent with the snapshot date, not the Git commit's calendar date.
+The four-death Kramatorsk update was published in the dashboard on 13 Nov. at 00:37:54Z, with the public cutoff stated as through 12 Nov. The ledger's 12 Nov. effective date is therefore consistent with the snapshot date, not the Git commit's calendar date. Four further dashboard transitions on 13 Nov. then added the Odesa residential-strike deaths (+2), the Zaporizhia private-sector teenager (+1), the passenger-bus victim who died in hospital (+1), and the Kosmichny industrial-facility worker (+1), bringing the displayed minimum from 292 to 297.
 
 ## Vyshhorod date discrepancy — resolved
 
@@ -64,3 +65,15 @@ The exact incident and revision IDs were checked against the 243-record `inciden
 This is a block-level reconciliation only. It does not validate the remaining Nov. 14–Dec. 8 transitions, nor does it replace the full 139-row generated transition candidate file reported in the interrupted session.
 
 No change was made to `main`, the live chronology, or the original October history. PR #196 remains a draft.
+
+
+## Late 13 Nov. continuation added in Stage 354 revision
+
+The first Stage 354 extract stopped at the 00:37Z Kramatorsk update. Four later dashboard commits on 13 Nov. complete the day and bring the subtotal to 297:
+
+- `53f06797e1c266354bb9a56d1bb5213450a69197`: 292→294 (+2), Odesa private residential strike, `UA-ODE-ODESA-2026-11-13-RESIDENTIAL-STRIKE-REV-001` (+2).
+- `0cfd184f58702ea743f5810a5faac8b8d00b589a`: 294→295 (+1), Zaporizhia private-sector strike, `UA-ZAP-ZAPORIZHIA-2026-11-13-PRIVATE-SECTOR-TEEN-REV-001` (+1).
+- `1d0c2e53a97249f5f2d815e233b8d32660c56040`: 295→296 (+1), passenger-bus victim who died in hospital, `UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS-REV-001` (+1).
+- `cdec4d844b0e9e300e9f4005c4fb30ae7a7dd172`: 296→297 (+1), Kosmichny industrial-facility worker, `UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-INDUSTRIAL-FACILITY-REV-001` (+1).
+
+These add five deaths across four transitions. The 13 Nov. ledger increments are +5, so the complete 10–13 Nov. block is 15 transitions and +27. Commit `64fdaec99fdd5db73cfab9e1eabbfe82dd3b2b50` is a nearby wording/update-history adjustment, not a further dashboard-value transition.

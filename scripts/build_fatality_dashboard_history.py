@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Extract every historical civilian-fatality dashboard value change from Git.
+"""Extract historical civilian-fatality dashboard value changes from Git.
 
 Run from the repository root:
     python3 scripts/build_fatality_dashboard_history.py
 
-The script compares each October commit that touched the chronology page with
-its first parent. It emits only commits where the civilian-deaths lead value
-changed. It does not infer incident membership or reconcile the count.
+Each October commit touching the chronology page is compared with its first
+parent. Only commits that change the civilian-deaths lead value are emitted.
+This extracts dashboard history; it does not infer incident membership.
 """
 from __future__ import annotations
 
@@ -21,17 +21,16 @@ from pathlib import Path
 PAGE = "articles/critical-infrastructure-damage.html"
 DEFAULT_OUTPUT = Path("fatality-reconciliation/dashboard-history.csv")
 VALUE_RE = re.compile(
-    r'<div\\b[^>]*data-measure=["\\']civilian-deaths["\\'][^>]*>'
-    r'.*?<p\\b[^>]*class=["\\'][^"\\']*dashboard-value[^"\\']*["\\'][^>]*>'
-    r'(.*?)</p>',
-    re.IGNORECASE | re.DOTALL,
+    r"""<div\b[^>]*data-measure=["']civilian-deaths["'][^>]*>
+    .*?<p\b[^>]*class=["'][^"']*dashboard-value[^"']*["'][^>]*>(.*?)</p>""",
+    re.IGNORECASE | re.DOTALL | re.VERBOSE,
 )
 TAG_RE = re.compile(r"<[^>]+>")
-NUMBER_RE = re.compile(r"(?:≈|≥|>|at least)?\\s*([0-9][0-9,]*)")
+NUMBER_RE = re.compile(r"(?:≈|≥|>|at least)?\s*([0-9][0-9,]*)")
 HISTORY_RE = re.compile(
-    r'<details\\b[^>]*class=["\\'][^"\\']*update-history[^"\\']*["\\'][^>]*>'
-    r"(.*?)</details>",
-    re.IGNORECASE | re.DOTALL,
+    r"""<details\b[^>]*class=["'][^"']*update-history[^"']*["'][^>]*>
+    (.*?)</details>""",
+    re.IGNORECASE | re.DOTALL | re.VERBOSE,
 )
 
 
@@ -62,9 +61,7 @@ def numeric(value: str) -> int | None:
 
 def history_excerpt(page: str) -> str:
     match = HISTORY_RE.search(page)
-    if not match:
-        return ""
-    return clean(match.group(1))[:1600]
+    return clean(match.group(1))[:1600] if match else ""
 
 
 def main() -> None:
@@ -75,14 +72,10 @@ def main() -> None:
     args = parser.parse_args()
     start, end = date.fromisoformat(args.start), date.fromisoformat(args.end)
 
-    log = git(
-        "log", "--reverse",
-        "--format=%H%x09%P%x09%aI%x09%s",
-        "--", PAGE,
-    )
+    log = git("log", "--reverse", "--format=%H%x09%P%x09%aI%x09%s", "--", PAGE)
     rows = []
     for line in log.splitlines():
-        parts = line.split("\\t", 3)
+        parts = line.split("\t", 3)
         if len(parts) != 4:
             continue
         sha, parents, authored, message = parts
@@ -90,9 +83,8 @@ def main() -> None:
         if not (start <= commit_day < end):
             continue
         parent = parents.split()[0] if parents.strip() else ""
-        before_page = page_at(parent) if parent else ""
+        before = dashboard_value(page_at(parent)) if parent else ""
         after_page = page_at(sha)
-        before = dashboard_value(before_page)
         after = dashboard_value(after_page)
         if before == after or not after:
             continue

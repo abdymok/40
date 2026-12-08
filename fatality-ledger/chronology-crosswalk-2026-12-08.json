@@ -7,15 +7,16 @@
     "articles/critical-infrastructure-archive-2026-10.html",
     "fatality-ledger/incidents.json"
   ],
-  "method": "Candidate chronology entries are selected by death/victim terminology in the title or body. Exact matches are made only when an absolute chronology source URL equals a source URL in incidents.json after trailing-slash normalization. No fuzzy matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
+  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two newly added archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description; these are restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
   "counts": {
     "unique_chronology_entries": 624,
     "fatality_keyword_candidates": 230,
-    "exact_url_matched_chronology_entries": 173,
+    "exact_url_or_manual_identity_matched_chronology_entries": 173,
     "unmatched_chronology_entries": 57,
-    "unique_ledger_incidents_exactly_linked": 181,
-    "documented_deaths_in_unique_linked_ledger_incidents": 468,
-    "ledger_incident_records_total": 238
+    "unique_ledger_incidents_linked": 178,
+    "final_documented_deaths_in_unique_linked_ledger_incidents": 465,
+    "ledger_incident_records_total": 238,
+    "manual_incident_identity_links": 22
   },
   "records": [
     {
@@ -72,7 +73,7 @@
         "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
@@ -108,7 +109,7 @@
         "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
@@ -144,7 +145,7 @@
         "https://suspilne.media/amp/kharkiv/1461678-rosiani-dvici-vdarili-lancetami-po-izumu-5-grudna-odna-ludina-zaginula"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE",
@@ -169,7 +170,7 @@
         "https://t.me/zoda_gov_ua/69618"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER",
@@ -196,7 +197,7 @@
         "https://t.me/zoda_gov_ua/69613"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES",
@@ -221,7 +222,7 @@
         "https://t.me/khmelnytskaODA/12628"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
@@ -249,7 +250,7 @@
         "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
@@ -275,7 +276,7 @@
         "https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE",
@@ -301,7 +302,7 @@
         "https://newsukraine.rbc.ua/news/russian-drone-strikes-road-in-ukraine-s-kremenchuk-1796400975.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE",
@@ -327,7 +328,7 @@
         "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
@@ -352,7 +353,7 @@
         "https://t.me/synegubov/28354"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-MEREFA-2026-12-04-ATTACKS-TWO-KILLED",
@@ -384,7 +385,7 @@
         "https://t.me/zoda_gov_ua/69567"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
@@ -434,7 +435,7 @@
         "https://t.me/kyivpatrol"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
@@ -460,7 +461,7 @@
         "https://t.me/vitaliy_klitschko/8341"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
@@ -501,7 +502,7 @@
         "https://t.me/vitaliy_klitschko/8325"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
@@ -527,7 +528,7 @@
         "https://t.me/UA_National_Police/83603"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
@@ -566,7 +567,7 @@
         "https://t.me/vitaliy_klitschko/8322"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
@@ -603,7 +604,7 @@
         "https://t.me/zoda_gov_ua/69558"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-OLEKSANDRIVSKY-2026-12-02-PRIVATE-SECTOR-STRIKE",
@@ -633,7 +634,7 @@
         "https://t.me/sofiadunaevska/2343"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
@@ -670,7 +671,7 @@
         "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
@@ -698,7 +699,7 @@
         "https://golos.kyivcity.gov.ua/persons/sofiya-dunaevska"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
@@ -737,7 +738,7 @@
         "https://t.me/zoda_gov_ua/69543"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
@@ -763,7 +764,7 @@
         "https://t.me/sofiadunaevska/2343"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
@@ -821,7 +822,7 @@
         "https://www.ukrinform.ua/rubric-regions/4191023-u-centri-kieva-cerez-padinna-ulamkiv-poskodzeni-vikna-ditacogo-medzakladu.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
@@ -860,7 +861,7 @@
         "https://www.rbc.ua/rus/news/rf-vdarila-banderollyu-vokzalu-harkovi-6-1796199783.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE",
@@ -887,7 +888,7 @@
         "https://npu.gov.ua/news/dvoie-liudei-zahynuly-ie-poraneni-sered-nykh-dytyna-na-dnipropetrovshchyni-politseiski-zafiksuvaly-naslidky-voiennykh-zlochyniv-okupantiv"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
@@ -982,7 +983,7 @@
         "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
@@ -1009,7 +1010,7 @@
         "https://en.interfax.com.ua/news/general/1244375-amp.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-CHUHUIV-2026-11-30-ENTERPRISE-STRIKE",
@@ -1035,7 +1036,7 @@
         "https://www.ukrinform.ua/amp/rubric-economy/4190096-u-kramatorsku-bezpilotnik-atakuvav-avtomobil-troe-civilnih-zaginuli.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRASNOTORKA-2026-11-30-CIVILIAN-CAR-DRONE-STRIKE",
@@ -1062,7 +1063,7 @@
         "https://www.ukrinform.net/amp/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE",
@@ -1088,7 +1089,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/29/8065224"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK",
@@ -1129,7 +1130,7 @@
         "https://unn.ua/en/news/strike-on-zaporizhzhia-a-woman-was-killed-a-child-was-pulled-from-the-rubble"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
@@ -1156,7 +1157,7 @@
         "https://unn.ua/en/news/night-attack-on-odesa-claims-the-life-of-an-elderly-woman"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
@@ -1185,7 +1186,7 @@
         "https://www.ukrinform.ua/rubric-regions/4189635-u-kievi-kilkist-postrazdalih-cerez-rosijsku-ataku-zrosla-do-patoh-odna-ludina-zaginula.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
@@ -1222,7 +1223,7 @@
         "https://www.pravda.com.ua/news/2026/11/28/8065082"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
@@ -1260,7 +1261,7 @@
         "https://www.ukrinform.net/rubric-ato/4189520-eight-killed-ten-injured-in-russian-attacks-on-chernihiv-region-over-past-day.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
@@ -1311,7 +1312,7 @@
         "https://en.interfax.com.ua/news/general/1243234.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK",
@@ -1341,7 +1342,7 @@
         "https://suspilne.media/kharkiv/1458263-vnaslidok-nicnogo-udaru-po-izumu-zaginula-73-ricna-zinka-nacalnik-rva-maselskij"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
@@ -1378,7 +1379,7 @@
         "https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE",
@@ -1436,7 +1437,7 @@
         "https://www.ukrinform.net/rubric-ato/4189009-russian-attack-on-zaporizhzhia-kills-one-injures-four.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-26-DNIPRO-DISTRICT-ATTACK",
@@ -1462,7 +1463,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/26/8064800/index.amp"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
@@ -1490,7 +1491,7 @@
         "https://kharkivoda.gov.ua/news/138112"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
@@ -1526,7 +1527,7 @@
         "https://suspilne.media/donbas/1457740-vijska-rf-skinuli-aviabombi-na-slovansk-zaginuv-colovik"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-11-26-FAB-250-STRIKE",
@@ -1552,7 +1553,7 @@
         "https://t.me/olexandrprokudin/16770"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE",
@@ -1578,7 +1579,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/26/8064721"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL",
@@ -1604,7 +1605,7 @@
         "https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
@@ -1630,7 +1631,7 @@
         "https://www.pravda.com.ua/news/2026/11/26/8064746"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
@@ -1656,7 +1657,7 @@
         "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
@@ -1696,7 +1697,7 @@
         "https://dn.npu.gov.ua/news/aviaudar-po-sloviansku-shchonaimenshe-odna-liudyna-zahynula-shche-10-poraneni"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE",
@@ -1725,7 +1726,7 @@
         "https://lb.ua/society/2026/11/25/783614_rosiya_atakuvala_energoobiekt.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZHY-MALYN-2026-11-25-PARKING-AREA",
@@ -1750,7 +1751,7 @@
         "https://t.me/synegubov/28015"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-FEDORIVKA-2026-11-25-PASSENGER-BUS",
@@ -1777,7 +1778,7 @@
         "https://censor.net/ua/news/4035469/rashysty-vdaryly-dronamy-po-kyivshchyni-zahynuv-cholovik-horila-avtostoianka-poshkodzheno-zaklad"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT",
@@ -1804,7 +1805,7 @@
         "https://kharkivoda.gov.ua/news/138096"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-DOVZHYK-2026-11-25-ROAD-ATTACK",
@@ -1844,7 +1845,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/24/8064502"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
@@ -1886,7 +1887,7 @@
         "https://suspilne.media/donbas/1457046-vnaslidok-obstrilu-kramatorska-24-listopada-zaginuv-ratuvalnik-pid-cas-ataki-vin-buv-poza-sluzbou"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER",
@@ -1912,7 +1913,7 @@
         "https://che.cn.ua/index.php/viyna/item/rosiiany-vdaryly-po-derevoobrobnomu-pidpryiemstvu-v-horodni-zahynuv-cholovik"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
@@ -1939,7 +1940,7 @@
         "https://oda.zht.gov.ua/news/vorog-zavdav-udariv-po-tsyvilnij-infrastrukturi-vnaslidok-chogo-ye-zagyblyj-ta-travmovani-vitalij-bunechko"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZHY-KOROSTEN-2026-11-24-RAILWAY-STATION",
@@ -1965,7 +1966,7 @@
         "https://t.me/zoda_gov_ua/69297"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-24-VOZNESENIVSKY-RESIDENTIAL",
@@ -1991,7 +1992,7 @@
         "https://censor.net/ua/n4035268"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
@@ -2034,7 +2035,7 @@
         "https://en.interfax.com.ua/news/general/1240994.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-23-PRIVATE-CLINIC",
@@ -2060,7 +2061,7 @@
         "https://t.me/don_gunp/24430"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
@@ -2087,7 +2088,7 @@
         "https://en.interfax.com.ua/news/general/1240921.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-23-EVACUATION-VEHICLE",
@@ -2116,7 +2117,7 @@
         "https://t.me/tkachenkotymur/3143"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
@@ -2156,7 +2157,7 @@
         "https://t.me/tkachenkotymur/3128"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
@@ -2215,7 +2216,7 @@
         "https://suspilne.media/donbas/1457552-rosiiski-okupanti-obstrilali-spalnii-raion-slovanska-e-zagibli-dani-mva"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE",
@@ -2280,7 +2281,7 @@
         "https://en.interfax.com.ua/news/general/1240447-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
@@ -2306,7 +2307,7 @@
         "https://www.radiosvoboda.org/a/33903588.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
@@ -2349,7 +2350,7 @@
         "https://kr.purichveni.com.ua"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-KRYVYI-RIH-2026-11-20-BALLISTIC-STRIKE",
@@ -2389,7 +2390,7 @@
         "https://en.interfax.com.ua/news/general/1239968.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK",
@@ -2415,7 +2416,7 @@
         "https://www.ukrinform.ua/rubric-regions/4186672-u-lvovi-cerez-rankovoi-ataky-rosijskoi-armii-zaginuli-dvoe-liudej-e-postrazdali.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-LVI-LVIV-SKNYLIV-2026-11-20-RAILWAY-STATION",
@@ -2441,7 +2442,7 @@
         "https://en.lb.ua/news/2026/11/20/50818_russian_forces_strike.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
@@ -2469,7 +2470,7 @@
         "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstva-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE",
@@ -2510,7 +2511,7 @@
         "https://t.me/tkachenkotymur/3115"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE",
@@ -2535,7 +2536,7 @@
         "https://www.facebook.com/share/p/19D5uzHjH7"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK",
@@ -2565,7 +2566,7 @@
         "https://en.interfax.com.ua/news/general/1238488-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-2026-11-18-CENTRAL-STRIKES",
@@ -2591,7 +2592,7 @@
         "https://www.inform.zp.ua/uk/2026/11/18/406544_na-zaporizhzhi-v-kushugumi-fpv-dron-ubyv-zhinku-ova"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KUSHUHUM-2026-11-18-FPV-ATTACK",
@@ -2619,7 +2620,7 @@
         "https://en.interfax.com.ua/news/general/1238286-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-PLOSKE-2026-11-17-DRONE",
@@ -2646,7 +2647,7 @@
         "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
@@ -2713,7 +2714,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/17/8063226"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-17-INDUSTRIAL-STRIKE-CLUSTER",
@@ -2739,7 +2740,7 @@
         "https://en.interfax.com.ua/news/general/1237781-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-CHERVONA-KHVYLIA-2026-11-17-DRONE",
@@ -2765,7 +2766,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/17/8063213"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE",
@@ -2793,7 +2794,7 @@
         "https://en.interfax.com.ua/news/general/1237594.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-16-FPV-CAR",
@@ -2829,7 +2830,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/16/8063170"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -2855,7 +2856,7 @@
         "https://www.pravda.com.ua/news/2026/11/16/8063167"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KUSHUHUM-2026-11-16-FPV-70YO",
@@ -2883,7 +2884,7 @@
         "https://www.ukrinform.net/rubric-ato/4185147-russian-forces-strike-balakliia-in-kharkiv-region-killing-one-injuring-four.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE",
@@ -2910,7 +2911,7 @@
         "https://interfax.com.ua/news/general/1237028.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-SADOVE-2026-11-16-MOPED-DRONE",
@@ -2938,7 +2939,7 @@
         "https://t.me/dnipropetrovskaODA/33413"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE",
@@ -2974,7 +2975,7 @@
         "https://www.ukrinform.ua/amp/rubric-regions/4184998-na-zaporizzi-vnaslidok-dronovoi-ataki-zaginuv-colovik.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-BILENKE-2026-11-16-FPV",
@@ -3002,7 +3003,7 @@
         "https://intent.press/en/news/war/2026/the-occupiers-killed-an-employee-of-the-kherson-water-utility-who-was-repairing-the-water-mains"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KHERSON-2026-11-16-WATER-UTILITY-DRONE",
@@ -3028,7 +3029,7 @@
         "https://t.me/zoda_gov_ua/69071"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-KHORTYTSKY-2026-11-16-DRONE",
@@ -3054,7 +3055,7 @@
         "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-17-lystopada"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-16-ATTACK",
@@ -3080,7 +3081,7 @@
         "https://en.lb.ua/news/2026/11/17/50220_two_killed_russian_strike.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-MYK-MYKOLAIV-2026-11-16-PORT-INDUSTRIAL-STRIKE",
@@ -3106,7 +3107,7 @@
         "https://www.ukrinform.net/amp/rubric-economy/4185664-korolivskyi-smak-plant-in-kirovohrad-region-destroyed-following-russian-strike.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
@@ -3132,7 +3133,7 @@
         "https://www.ukrinform.ua/rubric-regions/4185022-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS",
@@ -3168,7 +3169,7 @@
         "https://www.ukrinform.net/rubric-ato/4184713-strike-on-pavlohrad-one-killed-injury-toll-rises-to-ten.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-PAVLOHRAD-2026-11-14-MISSILE-STRIKE",
@@ -3194,7 +3195,7 @@
         "https://t.me/chernigivskaODA/32777"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-MENA-2026-11-14-CRITICAL-INFRASTRUCTURE",
@@ -3220,7 +3221,7 @@
         "https://www.pravda.com.ua/news/2026/11/14/8062897"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-BOROVA-2026-11-14-STRIKE",
@@ -3247,7 +3248,7 @@
         "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
@@ -3283,7 +3284,7 @@
         "https://www.ukrinform.ua/rubric-regions/4184236-vorog-atakuvav-zaporizza-pid-zavalami-budivli-opinivsa-colovik.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-INDUSTRIAL-FACILITY",
@@ -3309,7 +3310,7 @@
         "https://en.interfax.com.ua/news/general/1235506-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS",
@@ -3336,7 +3337,7 @@
         "https://en.interfax.com.ua/news/general/1235912-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
@@ -3371,7 +3372,7 @@
         "https://t.me/odeskaODA/22676"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-2026-11-13-RESIDENTIAL-STRIKE",
@@ -3413,7 +3414,7 @@
         "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
@@ -3439,7 +3440,7 @@
         "https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-ZOLOTA-BALKA-2026-11-13-DRONE-ATTACK",
@@ -3465,7 +3466,7 @@
         "https://t.me/vitaliy_klitschko/8107"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-12-RESIDENTIAL-DRONE",
@@ -3494,7 +3495,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/11/8062304"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
@@ -3520,7 +3521,7 @@
         "https://glavnoe.in.ua/en/news-en/four-people-killed-in-russian-strikes-on-dnipropetrovsk-region/amp"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME",
@@ -3545,7 +3546,7 @@
         "https://t.me/VadymFilashkin/19205?single"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-10-ATTACKS",
@@ -3582,7 +3583,7 @@
         "https://suspilne.media/kyiv/1450797-vnaslidok-povtornih-rosijskih-udariv-pid-cas-likvidacii-pozezi-v-agotini-zaginulo-dvoe-ratuvalnikiv"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-YAHOTYN-2026-11-11-INITIAL-DRONE-STRIKE",
@@ -3617,7 +3618,7 @@
         "https://t.me/ihor_terekhov/4988"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE",
@@ -3642,7 +3643,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/10/8062091"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-VIN-LADYZHYN-2026-11-09-10-CIVILIAN-ENTERPRISE",
@@ -3667,7 +3668,7 @@
         "https://t.me/tkachenkotymur/3085"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL",
@@ -3692,7 +3693,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/09/8061916"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-2026-11-09-FOOD-WAREHOUSE",
@@ -3732,7 +3733,7 @@
         "https://www.pravda.com.ua/news/2026/11/08/8061854"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-08-ATTACK",
@@ -3759,7 +3760,7 @@
         "https://www.pravda.com.ua/news/2026/11/08/8061823"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -3801,7 +3802,7 @@
         "https://t.me/odesaMVA/3626"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-2026-11-07-INFRASTRUCTURE-STRIKE",
@@ -3827,7 +3828,7 @@
         "https://www.ukrinform.net/amp/rubric-ato/4182512-woman-killed-others-injured-in-russian-attacks-on-kharkiv-region-since-morning.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-BEZRUKY-2026-11-07-FPV-CAR",
@@ -3852,7 +3853,7 @@
         "https://t.me/tkachenkotymur/3082"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT",
@@ -3877,7 +3878,7 @@
         "https://en.interfax.com.ua/news/general/1232268.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -3903,7 +3904,7 @@
         "https://www.ukrinform.ua/rubric-regions/4181989-na-rivnensini-cerez-rankovu-ataku-rf-zaginuv-colovik-e-poskodzenna.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK",
@@ -3957,7 +3958,7 @@
         "https://freeradio.com.ua/rosiiany-atakuvaly-tsyvilnu-avtivku-v-kramatorsku-5-lystopada-ie-zahyblyi"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-05-FPV-CIVILIAN-CAR",
@@ -3983,7 +3984,7 @@
         "https://1news.zp.ua"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -4008,7 +4009,7 @@
         "https://1news.zp.ua/try-lyudyny-zagynuly-pid-vorozhymy-udaramy-buly-53-mista-ta-sela-zaporizkoyi-oblasti"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-BILENKE-2026-11-04-RSZO",
@@ -4047,7 +4048,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/04/8061293"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK",
@@ -4073,7 +4074,7 @@
         "https://t.me/zoda_gov_ua/68789"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -4100,7 +4101,7 @@
         "https://novosti.dn.ua/news/406739-za-pyat-dib-kramatorska-gromada-zaznala-34-obstriliv-devyatero-zagyblyh-i-12-poranenyh"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-03-FPV-STRIKE",
@@ -4126,7 +4127,7 @@
         "https://www.ukrinform.ua/rubric-regions/4181599-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
@@ -4162,7 +4163,7 @@
         "https://unn.ua/en/news/russian-drone-attacks-house-in-sumy-region-woman-killed-her-husband-injured"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-SUM-PUTYVL-2026-11-04-DRONE-STRIKE",
@@ -4215,7 +4216,7 @@
         "https://en.interfax.com.ua/news/general/1230254.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE",
@@ -4256,7 +4257,7 @@
         "https://t.me/zoda_gov_ua/68774"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
@@ -4283,42 +4284,12 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
           "incident_date": "2026-11-02",
           "settlement": "Bilenke",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
-          "incident_date": "2026-11-02",
-          "settlement": "Druzhkivka",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
-          "incident_date": "2026-11-02",
-          "settlement": "Kramatorsk",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
-          "incident_date": "2026-11-02",
-          "settlement": "Sloviansk",
           "district": null,
           "region": "Donetsk region",
           "documented_deaths": 1,
@@ -4340,42 +4311,12 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
-        {
-          "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
-          "incident_date": "2026-11-02",
-          "settlement": "Bilenke",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
         {
           "incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
           "incident_date": "2026-11-02",
           "settlement": "Druzhkivka",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
-          "incident_date": "2026-11-02",
-          "settlement": "Kramatorsk",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
-          "incident_date": "2026-11-02",
-          "settlement": "Sloviansk",
           "district": null,
           "region": "Donetsk region",
           "documented_deaths": 1,
@@ -4397,7 +4338,7 @@
         "https://www.ukrinform.net/rubric-ato/4180619-injury-toll-in-russian-strikes-on-izium-rises-to-27-one-killed.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS",
@@ -4424,7 +4365,7 @@
         "https://suspilne.media/donbas/1441995-poskodzeni-sonajmense-20-budinkiv-u-slovansku-cerez-rosijski-obstrili-za-dobu-zaginuv-colovik-dvoe-ludej-poraneni"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-10-31-ATTACK",
@@ -4452,7 +4393,7 @@
         "https://suspilne.media/amp/dnipro/1441465-rosijski-vijska-atakuvali-pat-rajoniv-dnipropetrovsini-zaginula-ludina-dvoe-poraneni"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
@@ -4491,7 +4432,7 @@
         "https://unn.ua/en/news/the-attack-on-kyiv-on-october-29-claimed-a-life-and-caused-destruction"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE",
@@ -4527,7 +4468,7 @@
         "https://dnipro.n-911.com/en/news/u-dnipri-ta-oblasti-vnochi-lunaly-vybukhy-ye-zahybli-ta-poraneni-1680"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
@@ -4554,7 +4495,7 @@
         "https://zp.npu.gov.ua/news/na-zaporizhzhi-cherez-vorozhi-obstrily-zahynuv-cholovik-shche-dvoie-liudei-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE",
@@ -4580,7 +4521,7 @@
         "https://www.ukrinform.net/amp/rubric-ato/4179779-russian-drone-strikes-enterprise-in-shostka-killing-one-and-injuring-eight.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE",
@@ -4605,7 +4546,7 @@
         "https://t.me/poltavskaOVA/35193"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING",
@@ -4631,7 +4572,7 @@
         "https://t.me/suspilnenews/78408"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-CHERNIHIV-2026-10-29-CENTRAL-DRONE-STRIKE",
@@ -4661,7 +4602,7 @@
         "https://t.me/suspilnenews/78407"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE",
@@ -4692,7 +4633,7 @@
         "https://t.me/synegubov"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO",
@@ -4770,7 +4711,7 @@
         "https://suspilne.media/kharkiv/1440103-rosiani-vdarili-aviabombou-po-patipoverhivci-v-izumi-pid-zavalamy-mozut-buti-ludi"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING",
@@ -4796,7 +4737,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/28/8060077"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-OSNOVIANSKY-2026-10-28-DRONE",
@@ -4822,7 +4763,7 @@
         "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
@@ -4878,7 +4819,7 @@
         "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
@@ -4927,7 +4868,7 @@
         "https://www.reuters.com/world/kyiv-under-attack-mayor-says-strike-near-underground-station-2026-10-26"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-26-ATTACK",
@@ -4954,7 +4895,7 @@
         "https://lb.ua/society/2026/10/26/776148_rosiyani_vbili_poranili_10.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
@@ -5009,7 +4950,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/25/8059602"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-SYNELNYKOVE-2026-10-24-DRONE-STRIKE",
@@ -5054,7 +4995,7 @@
         "https://t.me/synegubov/27017"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE",
@@ -5082,7 +5023,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/25/8059643"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
@@ -5108,7 +5049,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/24/8059548"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
@@ -5134,7 +5075,7 @@
         "https://en.h.ua/2026/10/25/russian-attacks-donetsk-region-casualties-evacuations"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-YAROVA-2026-10-24-SHELLING",
@@ -5160,23 +5101,13 @@
         "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE",
           "incident_date": "2026-10-23",
           "settlement": "Kramatorsk",
           "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
-          "incident_date": "2026-10-22",
-          "settlement": "Kramatorsk",
-          "district": "Kramatorsk district",
           "region": "Donetsk region",
           "documented_deaths": 1,
           "scope_classification": "civilian",
@@ -5197,7 +5128,7 @@
         "https://kyivindependent.com/russian-attacks-kill-4-injure-78-across-ukraine-over-past-day-as-drone-strikes-kyiv-residential-building-in-the-morning"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE",
@@ -5245,7 +5176,7 @@
         "https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK",
@@ -5271,7 +5202,7 @@
         "https://zmina.info/en/news-en/at-least-10-killed-and-over-100-injured-in-widespread-russian-attacks-across-ukraine-on-22-october-2026"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
@@ -5297,7 +5228,7 @@
         "https://t.me/dsns_telegram/78447"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC",
@@ -5326,7 +5257,7 @@
         "https://t.me/kpszsu"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE",
@@ -5383,7 +5314,7 @@
         "https://suspilne.media/kyiv/1432351-u-kievi-dron-vpav-bila-azs-odna-ludina-zaginula-e-poraneni-aki-naslidki-rosijskoi-ataki-na-stolicu"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL",
@@ -5411,7 +5342,7 @@
         "https://suspilne.media/amp/donbas/1432095-u-kramatorsku-vnaslidok-rosijskogo-aviaudaru-zaginuli-troe-pracivnikiv-teplopostachalnogo-pidpriemstva"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-20-HEATING-WORKERS",
@@ -5477,7 +5408,7 @@
         "https://interfax.com.ua/news/economic/1222319.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-19-BALLISTIC",
@@ -5569,7 +5500,7 @@
         "https://t.me/vitaliy_klitschko/7874"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-14-OVERNIGHT-STRIKES",
@@ -5597,7 +5528,7 @@
         "https://suspilne.media/lutsk/1427273-u-lucku-cerez-ataku-rf-travmuvalisa-sestero-ludej-dvoe-iz-nih-u-vazkomu-stani"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE",
@@ -5631,7 +5562,7 @@
         "https://t.me/vitaliy_klitschko/7874"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
@@ -5677,7 +5608,7 @@
         "https://t.me/kroprada/50389"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
@@ -5705,7 +5636,7 @@
         "https://dsns.gov.ua"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
@@ -5783,7 +5714,7 @@
         "https://suspilne.media/donbas/1425033-kilkist-poranenih-u-slovansku-zrosla-do-desati-odna-ludina-zaginula"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SLOVIANSK-2026-10-11-ATTACK",
@@ -5826,7 +5757,7 @@
         "https://www.ukrinform.ua/rubric-regions/4173032-na-dnipropetrovini-cerez-vorozu-ataku-zaginuv-hlopcik-se-dvoe-ditej-poraneni.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
@@ -5884,7 +5815,7 @@
         "https://en.interfax.com.ua/news/general/1216392.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
@@ -5937,7 +5868,7 @@
         "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
@@ -6020,7 +5951,7 @@
         "https://intent.press/news/war/2026/likar-z-khersona-potrapiv-pid-udar-rf-ta-pomer-vid-tiazhkikh-travm"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_match",
+      "match_status": "exact_source_url_candidate",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR",

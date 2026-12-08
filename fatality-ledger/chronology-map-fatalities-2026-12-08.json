@@ -23,20 +23,20 @@
     "unmatched_chronology_entries": 8,
     "unmatched_chronology_entries_requiring_review": 1,
     "classified_exclusions_or_context_entries": 7,
-    "unique_ledger_incidents_linked": 212,
+    "unique_ledger_incidents_linked": 213,
     "ledger_incident_records_total": 243,
     "ledger_incidents_with_dated_public_inclusion": 216,
     "dated_public_minimum_deaths_represented_in_ledger": 472,
     "current_public_running_minimum": 517,
     "difference_not_yet_allocated_to_incident_revisions": 45,
     "ledger_final_documented_deaths": 572,
-    "ledger_records_without_manual_or_exact_chronology_link": 31,
-    "manually_reviewed_article_to_incident_links": 100,
+    "ledger_records_without_manual_or_exact_chronology_link": 30,
+    "manually_reviewed_article_to_incident_links": 101,
     "link_coverage": {
-      "manual_or_exact_public_records": 200,
-      "manual_or_exact_public_deaths": 445,
-      "same_day_candidate_public_records": 4,
-      "same_day_candidate_public_deaths": 5,
+      "manual_or_exact_public_records": 201,
+      "manual_or_exact_public_deaths": 446,
+      "same_day_candidate_public_records": 3,
+      "same_day_candidate_public_deaths": 4,
       "within_two_day_candidate_public_records": 9,
       "within_two_day_candidate_public_deaths": 14,
       "public_records_without_location_date_candidate": 3,
@@ -6096,12 +6096,13 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "same_day_date_and_location_candidate",
-      "chronology_link_review_required": true,
+      "chronology_link_status": "manual_incident_identity_reviewed",
+      "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-25"
       ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution.",
+      "chronology_link_review_note": "Manually matched to the Nov. 24 Odesa-region chronology entry, which explicitly reports one death in Odesa district and one in Podilsk."
     },
     {
       "incident_id": "UA-SUM-SUMY-2026-11-24-CAR-FPV",
@@ -9587,27 +9588,6 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-18-donetsk-four-killed"
       ],
-      "status": "ledger_record_without_manual_or_exact_chronology_link"
-    },
-    {
-      "incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
-      "incident_date": "2026-11-24",
-      "settlement": "Podilsk",
-      "district": null,
-      "region": "Odesa region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 1,
-      "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "Evening Nov. 24 Russian jet-powered drone strike in Podilsk killed a 17-year-old boy, an eleventh-grade student. This is a separate incident from the attack in Odesa district that killed a 41-year-old man.",
-      "source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4188254-russian-strikes-on-odesa-region-kill-two-including-17year-old-boy-injure-three.html",
-        "https://ukraine-evidence.org/case-files/cf-49"
-      ],
-      "same_day_candidate_chronology_ids": [
-        "2026-11-24-odesa-evening-deaths"
-      ],
-      "near_date_candidate_chronology_ids": [],
       "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {

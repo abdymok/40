@@ -62,7 +62,7 @@ The seven selected incident/region rows and displayed values are:
 - Desniansky residential strike: 2.
 - Solomiansky shop strike: 2.
 
-The seven displayed values sum to 82. The public dashboard says approximately 80. Preserve both facts. The separate one-death Kyiv citywide row is not added to the seven-row sum because overlap with the selected incidents is unresolved. The later third Solomiansky death and later Zaporizhia revisions are not backdated to this snapshot.
+The seven displayed values sum to 82. The public dashboard says approximately 80. Preserve both facts. After capping Kramatorsk's proposed inclusion at its final ledger toll of 30, the proposed inclusion amounts across the seven rows sum to 79. The three-death difference in the Kramatorsk row is a public excess, not three additional deaths. The separate one-death Kyiv citywide row is not added to the seven-row sum because overlap with the selected incidents is unresolved. The later third Solomiansky death and later Zaporizhia revisions are not backdated to this snapshot.
 
 ## Known historical discrepancies
 

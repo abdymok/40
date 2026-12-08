@@ -69,3 +69,17 @@ Do not merge this branch or deploy any page without explicit approval. The map P
 2. If validation fails, correct only the failing issue and append a dated note below. Do not redo the source comparison unless one of the source blobs changes.
 3. Once validation passes, open a draft PR for review. Do not merge.
 4. Return to the map PR and update its reconciliation note to point to the canonical records only after the data PR is merged with approval.
+
+
+## CI results — 8 December 2026
+
+Both required GitHub Actions workflows completed successfully on PR head `695869655e110406010f91826f36d4e96c978541`:
+
+- Validate fatality ledger — run [#1505](https://github.com/abdymok/40/actions/runs/48001941805): passed. The ledger/revision-history validation and incident CSV export-freshness check both passed.
+- Validate chronology — run [#1404](https://github.com/abdymok/40/actions/runs/48001941815): passed.
+
+The three-record addition therefore passes the repository's automated fatality-ledger, revision-history, CSV parity and chronology checks. This does not independently re-fetch the three original Telegram posts. The PR remains draft and unmerged. No deployment or live-page change has occurred.
+
+## Resume point after CI
+
+The source-data reconciliation and automated checks are complete on this branch. The next action is human review of the three source descriptions and this PR. Do not repeat the ID comparison or regenerate the CSV unless a source blob changes. Do not merge without explicit approval. After any approved merge, update the separate map PR's reconciliation note with the resulting merge commit SHA. Real-browser map testing remains a separate task.

@@ -9,12 +9,12 @@
   ],
   "method": "Candidate chronology entries are selected by death/victim terminology in the title or body. Exact matches are made only when an absolute chronology source URL equals a source URL in incidents.json after trailing-slash normalization. No fuzzy matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
   "counts": {
-    "unique_chronology_entries": 602,
-    "fatality_keyword_candidates": 208,
-    "exact_url_matched_chronology_entries": 151,
+    "unique_chronology_entries": 624,
+    "fatality_keyword_candidates": 230,
+    "exact_url_matched_chronology_entries": 173,
     "unmatched_chronology_entries": 57,
-    "unique_ledger_incidents_exactly_linked": 156,
-    "documented_deaths_in_unique_linked_ledger_incidents": 439,
+    "unique_ledger_incidents_exactly_linked": 181,
+    "documented_deaths_in_unique_linked_ledger_incidents": 468,
     "ledger_incident_records_total": 238
   },
   "records": [
@@ -28,7 +28,7 @@
       "source_urls": [
         "https://t.me/NaftogazUA/3074"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -42,7 +42,7 @@
       "source_urls": [
         "https://t.me/synegubov/28418"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -56,7 +56,7 @@
       "source_urls": [
         "https://t.me/vilkul/18996"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -71,7 +71,7 @@
         "https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani",
         "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -107,7 +107,7 @@
         "https://npu.gov.ua/news/na-rivnenshchyni-vnaslidok-vorozhoi-ataky-zahynuly-dvoie-liudei-shche-dvoie-travmovani",
         "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -143,7 +143,7 @@
         "https://en.interfax.com.ua/news/general/1247707.html",
         "https://suspilne.media/amp/kharkiv/1461678-rosiani-dvici-vdarili-lancetami-po-izumu-5-grudna-odna-ludina-zaginula"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -168,7 +168,7 @@
       "source_urls": [
         "https://t.me/zoda_gov_ua/69618"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -195,7 +195,7 @@
         "https://t.me/zoda_gov_ua/69605",
         "https://t.me/zoda_gov_ua/69613"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -220,7 +220,7 @@
       "source_urls": [
         "https://t.me/khmelnytskaODA/12628"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -248,7 +248,7 @@
         "https://t.me/vitaliy_klitschko/8369",
         "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -274,7 +274,7 @@
         "https://interfax.com.ua/news/general/1247484-amp.html",
         "https://www.ukrinform.net/rubric-ato/4191865-russian-forces-deliberately-kill-cyclist-with-drone-in-sumy-region.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -300,7 +300,7 @@
         "https://www.ukrinform.net/rubric-ato/4191838-russian-strike-on-kremenchuk-kills-two-injures-12.html",
         "https://newsukraine.rbc.ua/news/russian-drone-strikes-road-in-ukraine-s-kremenchuk-1796400975.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -326,7 +326,7 @@
         "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
         "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -351,7 +351,7 @@
       "source_urls": [
         "https://t.me/synegubov/28354"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -383,7 +383,7 @@
         "https://t.me/OBiloshytskiy/3005",
         "https://t.me/zoda_gov_ua/69567"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -433,7 +433,7 @@
         "https://t.me/VA_Kyiv/23180",
         "https://t.me/kyivpatrol"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -459,7 +459,7 @@
         "https://t.me/vitaliy_klitschko/8334",
         "https://t.me/vitaliy_klitschko/8341"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -484,7 +484,7 @@
       "source_urls": [
         "https://t.me/kyivoda"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -500,7 +500,7 @@
         "https://t.me/vitaliy_klitschko/8324",
         "https://t.me/vitaliy_klitschko/8325"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -526,7 +526,7 @@
         "https://t.me/zoda_gov_ua/69567",
         "https://t.me/UA_National_Police/83603"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -565,7 +565,7 @@
         "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02",
         "https://t.me/vitaliy_klitschko/8322"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -602,7 +602,7 @@
         "https://t.me/zoda_gov_ua/69557",
         "https://t.me/zoda_gov_ua/69558"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -632,7 +632,7 @@
         "https://t.me/vitaliy_klitschko/8317",
         "https://t.me/sofiadunaevska/2343"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -669,7 +669,7 @@
         "https://en.interfax.com.ua/news/general/1246208.html",
         "https://www.reuters.com/world/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity-2026-12-02"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -697,7 +697,7 @@
         "https://t.me/sofiadunaevska/2347",
         "https://golos.kyivcity.gov.ua/persons/sofiya-dunaevska"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -722,7 +722,7 @@
       "source_urls": [
         "https://t.me/V_Zelenskiy_official/22059"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -736,7 +736,7 @@
       "source_urls": [
         "https://t.me/zoda_gov_ua/69543"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -762,7 +762,7 @@
         "https://t.me/vitaliy_klitschko/8316",
         "https://t.me/sofiadunaevska/2343"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -800,7 +800,7 @@
         "https://t.me/voice_of_major",
         "https://t.me/vitaliy_klitschko/8313"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -820,7 +820,7 @@
         "https://t.me/KyivCityOfficial/23202",
         "https://www.ukrinform.ua/rubric-regions/4191023-u-centri-kieva-cerez-padinna-ulamkiv-poskodzeni-vikna-ditacogo-medzakladu.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -859,7 +859,7 @@
         "https://t.me/ihor_terekhov/5148",
         "https://www.rbc.ua/rus/news/rf-vdarila-banderollyu-vokzalu-harkovi-6-1796199783.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -886,7 +886,7 @@
         "https://www.ukrinform.ua/rubric-regions/4190703-vorog-z-vecora-majze-20-raziv-atakuvav-dnipropetrovsinu-dvoe-zagiblih.html",
         "https://npu.gov.ua/news/dvoie-liudei-zahynuly-ie-poraneni-sered-nykh-dytyna-na-dnipropetrovshchyni-politseiski-zafiksuvaly-naslidky-voiennykh-zlochyniv-okupantiv"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -921,7 +921,7 @@
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -935,7 +935,7 @@
       "source_urls": [
         "https://t.me/V_Zelenskiy_official/22043"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -950,7 +950,7 @@
         "https://t.me/vitaliy_klitschko",
         "https://t.me/VA_Kyiv"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -966,7 +966,7 @@
         "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html",
         "https://glavcom.ua/country/incidents/unaslidok-ataki-na-zaporizhzhja-zahinuv-vijskovij-jakij-prijikhav-u-vidpustku-do-vahitnoji-druzhini-1159271.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -981,7 +981,7 @@
         "https://t.me/phogovua/11948",
         "https://www.pravda.com.ua/eng/news/2026/12/01/8065452/index.amp"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1008,7 +1008,7 @@
         "https://interfax.com.ua/news/general/1244354.html",
         "https://en.interfax.com.ua/news/general/1244375-amp.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1034,7 +1034,7 @@
         "https://krm.gov.ua/u-kramatorskurosiyany-prodovzhuyut-polyuvaty-na-tsyvilni-avtomobili-shhe-troye-lyudej-zagynuly",
         "https://www.ukrinform.ua/amp/rubric-economy/4190096-u-kramatorsku-bezpilotnik-atakuvav-avtomobil-troe-civilnih-zaginuli.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1061,7 +1061,7 @@
         "https://t.me/dnipropetrovskaODA/33677",
         "https://www.ukrinform.net/amp/rubric-ato/4189871-russian-strike-on-apartment-building-in-dnipro-kills-one-injures-two.html"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1087,7 +1087,7 @@
         "https://t.me/NataliaZabolotna_VinODA/28450",
         "https://www.pravda.com.ua/eng/news/2026/11/29/8065224"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1112,7 +1112,7 @@
       "source_urls": [
         "https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1128,7 +1128,7 @@
         "https://t.me/ivan_fedorov_zp/49302",
         "https://unn.ua/en/news/strike-on-zaporizhzhia-a-woman-was-killed-a-child-was-pulled-from-the-rubble"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1155,7 +1155,7 @@
         "https://t.me/odesaMVA/3801",
         "https://unn.ua/en/news/night-attack-on-odesa-claims-the-life-of-an-elderly-woman"
       ],
-      "archive": "current",
+      "source_page": "current",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1184,7 +1184,7 @@
         "https://interfax.com.ua/news/general/1243937.html",
         "https://www.ukrinform.ua/rubric-regions/4189635-u-kievi-kilkist-postrazdalih-cerez-rosijsku-ataku-zrosla-do-patoh-odna-ludina-zaginula.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1221,7 +1221,7 @@
         "https://en.interfax.com.ua/news/general/1243877-amp.html",
         "https://www.pravda.com.ua/news/2026/11/28/8065082"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1259,7 +1259,7 @@
         "https://en.interfax.com.ua/news/general/1243877-amp.html",
         "https://www.ukrinform.net/rubric-ato/4189520-eight-killed-ten-injured-in-russian-attacks-on-chernihiv-region-over-past-day.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1294,7 +1294,7 @@
       "source_urls": [
         "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-vorozhykh-obstryliv-sumshchyny"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1310,7 +1310,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/27/8064895/index.amp",
         "https://en.interfax.com.ua/news/general/1243234.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1340,7 +1340,7 @@
         "https://kharkivoda.gov.ua/news/138112",
         "https://suspilne.media/kharkiv/1458263-vnaslidok-nicnogo-udaru-po-izumu-zaginula-73-ricna-zinka-nacalnik-rva-maselskij"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1377,7 +1377,7 @@
         "https://zt.npu.gov.ua/news/cherez-vorozhu-ataku-na-zhytomyrshchyni-zahynuv-cholovik-shche-12-liudei-poraneni-politsiia-dokumentuie-voiennyi-zlochyn-rf",
         "https://malyn.media/novyny/viyna/u-malyni-oholosyly-den-zhaloby-zavtra-proshchatymutsia-iz-zahyblym-pid-chas-sohodnishnoi-ataky-andriiem-bernatskym"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1402,7 +1402,7 @@
       "source_urls": [
         "https://khoda.gov.ua/news/operatyvna-informatsiia-z-0600-26112026-po-0600-27112026"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1417,7 +1417,7 @@
         "https://t.me/ivan_fedorov_zp/49298",
         "https://www.ukrinform.ua/rubric-regions/4189102-rosiani-za-dobu-699-raziv-bili-po-zaporizkij-oblasti-odin-zagiblij-16-poranenih.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1435,7 +1435,7 @@
         "https://en.interfax.com.ua/news/general/1243104-amp.html",
         "https://www.ukrinform.net/rubric-ato/4189009-russian-attack-on-zaporizhzhia-kills-one-injures-four.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1461,7 +1461,7 @@
         "https://t.me/odeskaODA/22878",
         "https://www.pravda.com.ua/eng/news/2026/11/26/8064800/index.amp"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1489,7 +1489,7 @@
         "https://en.interfax.com.ua/news/general/1242895.html",
         "https://kharkivoda.gov.ua/news/138112"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1525,7 +1525,7 @@
         "https://www.ukrinform.net/rubric-ato/4188825-russian-forces-drop-two-aerial-bombs-on-sloviansk-killing-one-person-injuring-another.html",
         "https://suspilne.media/donbas/1457740-vijska-rf-skinuli-aviabombi-na-slovansk-zaginuv-colovik"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1551,7 +1551,7 @@
         "https://en.interfax.com.ua/news/general/1242736.html",
         "https://t.me/olexandrprokudin/16770"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1577,7 +1577,7 @@
         "https://t.me/ihor_terekhov/5061",
         "https://www.pravda.com.ua/eng/news/2026/11/26/8064721"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1603,7 +1603,7 @@
         "https://suspilne.media/chernihiv/1457420-na-cernigivsini-vnaslidok-ataki-rf-zagorilasa-pilorama-travm-zaznali-troe-colovikiv",
         "https://suspilne.media/chernihiv/1457979-u-likarni-pomer-odin-iz-poranenih-vnaslidok-ataki-rf-po-pilorami-u-cernigivskomu-rajoni"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1629,7 +1629,7 @@
         "https://t.me/dsns_telegram/81619",
         "https://www.pravda.com.ua/news/2026/11/26/8064746"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1655,7 +1655,7 @@
         "https://npu.gov.ua/news/piatero-liudei-zahynuly-shche-shestero-postrazhdaly-politseiski-dokumentuiut-naslidky-zbroinoi-ahresii-rf-na-kharkivshchyni",
         "https://suspilne.media/amp/kharkiv/1457557-na-avtodorozi-dergaci-zolociv-cerez-udar-rf-zaginuv-colovik"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1680,7 +1680,7 @@
       "source_urls": [
         "https://khoda.gov.ua/?article_id=48303&route=blog%2Farticle"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1695,7 +1695,7 @@
         "https://en.interfax.com.ua/news/general/1242414-amp.html",
         "https://dn.npu.gov.ua/news/aviaudar-po-sloviansku-shchonaimenshe-odna-liudyna-zahynula-shche-10-poraneni"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1724,7 +1724,7 @@
         "https://censor.net/ua/n4035517",
         "https://lb.ua/society/2026/11/25/783614_rosiya_atakuvala_energoobiekt.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1749,7 +1749,7 @@
       "source_urls": [
         "https://t.me/synegubov/28015"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1776,7 +1776,7 @@
         "https://www.pravda.com.ua/news/2026/11/25/8064520",
         "https://censor.net/ua/news/4035469/rashysty-vdaryly-dronamy-po-kyivshchyni-zahynuv-cholovik-horila-avtostoianka-poshkodzheno-zaklad"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1803,7 +1803,7 @@
         "https://times.kharkiv.ua/2026/11/25/rosiyani-znovu-vbili-dvoh-lyudej-v-avtivtsi-na-harkivshhini",
         "https://kharkivoda.gov.ua/news/138096"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1828,7 +1828,7 @@
       "source_urls": [
         "https://t.me/UA_National_Police/82881"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1843,7 +1843,7 @@
         "https://t.me/suspilneodesa/84016",
         "https://www.pravda.com.ua/eng/news/2026/11/24/8064502"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1868,7 +1868,7 @@
       "source_urls": [
         "https://oda.zht.gov.ua/news/vprodovzh-mynuloyi-doby-ta-tsiyeyi-nochi-vorog-znovu-atakuvav-tsyvilnu-ta-energetychnu-infrastrukturu-zhytomyrshhyny-vitalij-bunechko"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -1885,7 +1885,7 @@
         "https://www.facebook.com/photo/?fbid=1599433412225391&set=a.468306002004810",
         "https://suspilne.media/donbas/1457046-vnaslidok-obstrilu-kramatorska-24-listopada-zaginuv-ratuvalnik-pid-cas-ataki-vin-buv-poza-sluzbou"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1911,7 +1911,7 @@
         "https://cn.npu.gov.ua/news/politsiia-dokumentuie-naslidky-vorozhykh-atak-po-myrnomu-naselenniu-chernihivshchyny-ie-zahyblyi",
         "https://che.cn.ua/index.php/viyna/item/rosiiany-vdaryly-po-derevoobrobnomu-pidpryiemstvu-v-horodni-zahynuv-cholovik"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1938,7 +1938,7 @@
         "https://zt.npu.gov.ua/news/na-zhytomyrshchyni-vnaslidok-vorozhoi-ataky-zahynuv-cholovik-politsiia-dokumentuie-naslidky",
         "https://oda.zht.gov.ua/news/vorog-zavdav-udariv-po-tsyvilnij-infrastrukturi-vnaslidok-chogo-ye-zagyblyj-ta-travmovani-vitalij-bunechko"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1964,7 +1964,7 @@
         "https://t.me/zoda_gov_ua/69275",
         "https://t.me/zoda_gov_ua/69297"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -1990,7 +1990,7 @@
         "https://t.me/tkachenkotymur/3145",
         "https://censor.net/ua/n4035268"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2016,7 +2016,7 @@
         "https://t.me/dnipropetrovskaODA/33544",
         "https://en.interfax.com.ua/news/general/1241155.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2033,7 +2033,7 @@
         "https://www.pravda.com.ua/news/2026/11/23/8064178",
         "https://en.interfax.com.ua/news/general/1240994.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2059,7 +2059,7 @@
         "https://dn.npu.gov.ua/news/shchonaimenshe-dvi-liudyny-zahynuly-shche-piatero-zaznaly-poranen-unaslidok-obstriliv-donechchyny",
         "https://t.me/don_gunp/24430"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2086,7 +2086,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/23/8064183",
         "https://en.interfax.com.ua/news/general/1240921.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2115,7 +2115,7 @@
         "https://t.me/tkachenkotymur/3142",
         "https://t.me/tkachenkotymur/3143"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2140,7 +2140,7 @@
       "source_urls": [
         "https://t.me/UA_National_Police/82881"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2155,7 +2155,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/22/8064090",
         "https://t.me/tkachenkotymur/3128"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2181,7 +2181,7 @@
         "https://t.me/dnipropetrovskaODA/33534",
         "https://t.me/dnipropetrovskaODA/33538"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2197,7 +2197,7 @@
         "https://t.me/dsns_kyiv_region/20592",
         "https://zmina.info/news/rosiya-atakuvala-ukrayinu-153-dronamy-poshkodzheni-zhytlo-zaliznychna-ta-czyvilna-infrastruktura"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2214,7 +2214,7 @@
         "https://www.ukrinform.net/rubric-ato/4189556-sixday-search-operation-in-sloviansk-concludes-ten-bodies-recovered-from-rubble.html",
         "https://suspilne.media/donbas/1457552-rosiiski-okupanti-obstrilali-spalnii-raion-slovanska-e-zagibli-dani-mva"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2240,7 +2240,7 @@
         "https://t.me/zoda_gov_ua/69218",
         "https://t.me/police_zp_news/32855"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2255,7 +2255,7 @@
         "https://t.me/Sumy_news_ODA/45786",
         "https://suspilne.media/sumy/1456074-na-sumsini-zaginuv-14-ricnij-hlopec-cerez-vibuh-rosijskogo-drona"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2279,7 +2279,7 @@
         "https://suspilne.media/kyiv/1455980-pid-zavalami-mozut-buti-ludi-na-kiivsini-dron-rf-vluciv-u-patipoverhivku",
         "https://en.interfax.com.ua/news/general/1240447-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2295,6 +2295,32 @@
       ]
     },
     {
+      "chronology_id": "2026-11-22-bila-tserkva-district-drone-one-killed",
+      "incident_date_from_id": "2026-11-22",
+      "title": "Drone attack kills man in Bila Tserkva district",
+      "location": "Bila Tserkva district, Kyiv region",
+      "evidence_label": "Attributed",
+      "text": "Bila Tserkva district, Kyiv region · Attributed\nRussian attack damaged a private house in Bila Tserkva district and killed a man whose body was recovered from beneath the rubble. Four other people were injured. This is separate from the Nov. 25 fatal drone attack elsewhere in the district.\nSources: Ukrinform, citing Kyiv Regional Military Administration head Tymur Tkachenko · Radio Free Europe/Radio Liberty, citing Kyiv Regional Military Administration head Tymur Tkachenko .",
+      "source_urls": [
+        "https://www.ukrinform.net/amp/rubric-ato/4187458-man-killed-in-russian-attack-in-bila-tserkva-district.html",
+        "https://www.radiosvoboda.org/a/33903588.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
+          "incident_date": "2026-11-22",
+          "settlement": null,
+          "district": "Bila Tserkva district",
+          "region": "Kyiv region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-11-21-zaporizhia-region-attacks",
       "incident_date_from_id": "2026-11-21",
       "title": "Russian attacks kill two in Zaporizhia region",
@@ -2304,7 +2330,7 @@
       "source_urls": [
         "https://t.me/ivan_fedorov_zp/49261"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2322,7 +2348,7 @@
         "https://new.1kr.ua/ua/news-115022.html",
         "https://kr.purichveni.com.ua"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2347,7 +2373,7 @@
       "source_urls": [
         "https://t.me/dnipropetrovskaODA/33492"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2362,7 +2388,7 @@
         "https://t.me/vitaliy_klitschko/8194",
         "https://en.interfax.com.ua/news/general/1239968.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2388,7 +2414,7 @@
         "https://interfax.com.ua/news/general/1239621-amp.html",
         "https://www.ukrinform.ua/rubric-regions/4186672-u-lvovi-cerez-rankovoi-ataky-rosijskoi-armii-zaginuli-dvoe-liudej-e-postrazdali.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2398,6 +2424,32 @@
           "district": "Sknyliv railway station",
           "region": "Lviv region",
           "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-20-nikopol-district-one-killed",
+      "incident_date_from_id": "2026-11-20",
+      "title": "Russian attacks kill one in Nikopol district",
+      "location": "Nikopol district, Dnipropetrovsk region",
+      "evidence_label": "Attributed",
+      "text": "Nikopol district, Dnipropetrovsk region · Attributed\nRussian attacks in Nikopol district on Nov. 20 killed one person. The regional administration reported attacks on Nikopol city and the Marhanets, Myrove, Pokrovske and Chervonohryhorivka communities but did not identify the victim's exact settlement or strike site.\nSources: Ukrainska Pravda, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · LB.ua, citing Oleksandr Hanzha .",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/11/20/8063864",
+        "https://en.lb.ua/news/2026/11/20/50818_russian_forces_strike.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
+          "incident_date": "2026-11-20",
+          "settlement": null,
+          "district": "Nikopol district",
+          "region": "Dnipropetrovsk region",
+          "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
         }
@@ -2416,7 +2468,7 @@
         "https://interfax.com.ua/news/general/1239317.html",
         "https://suspilne.media/kyiv/1455038-zaginula-ludina-poskodzeni-posolstva-i-volodimirskij-sobor-nadvecir-rosiani-znovu-atakuvali-kiiv"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2443,7 +2495,7 @@
         "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-October-2026",
         "https://ukraine.un.org/en/326337-ukraine-civilians-die-alarming-rates-amid-intensifying-attacks-un-human-rights-officials-say"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2457,7 +2509,7 @@
       "source_urls": [
         "https://t.me/tkachenkotymur/3115"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2482,7 +2534,7 @@
       "source_urls": [
         "https://www.facebook.com/share/p/19D5uzHjH7"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2512,7 +2564,7 @@
         "https://suspilne.media/odesa/1454383-v-odesi-prolunav-vibuh-povitriani-sili-poperedzali-reaktivnij-bezpilotnik",
         "https://en.interfax.com.ua/news/general/1238488-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2538,7 +2590,7 @@
         "https://suspilne.media/zaporizhzhia/1454375-rosijski-obstrili-zaporizza-ta-oblasti-18-listopada-e-zagibla-ta-poranenij",
         "https://www.inform.zp.ua/uk/2026/11/18/406544_na-zaporizhzhi-v-kushugumi-fpv-dron-ubyv-zhinku-ova"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2566,7 +2618,7 @@
         "https://suspilne.media/kharkiv/1454352-cerez-udar-rf-po-velikoburluckij-gromadi-zaginula-zinka-se-odna-mala-poranenna",
         "https://en.interfax.com.ua/news/general/1238286-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2593,7 +2645,7 @@
         "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
         "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2629,7 +2681,7 @@
         "https://armyinform.com.ua/2026/11/17/u-kyyevi-zhertvamy-vorozhogo-udaru-staly-dvi-lyudyny-shhe-odnu-poraneno",
         "https://t.me/KyivCityOfficial/22753"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2643,7 +2695,7 @@
       "source_urls": [
         "https://www.vin.gov.ua/news/ostanni-novyny/80511-vnaslidok-ataky-voroha-po-m-vinnytsia-ie-vluchannia-u-stoianku-avtomobiliv"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -2660,7 +2712,7 @@
         "https://t.me/zoda_gov_ua/69102",
         "https://www.pravda.com.ua/eng/news/2026/11/17/8063226"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2686,7 +2738,7 @@
         "https://t.me/prokuratura_kharkiv/31364",
         "https://en.interfax.com.ua/news/general/1237781-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2712,7 +2764,7 @@
         "https://t.me/chernigivskaODA/32786",
         "https://www.pravda.com.ua/eng/news/2026/11/17/8063213"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2740,7 +2792,7 @@
         "https://interfax.com.ua/news/general/1237477.html",
         "https://en.interfax.com.ua/news/general/1237594.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2776,7 +2828,7 @@
         "https://www.ukrinform.net/amp/rubric-ato/4185328-search-and-rescue-operations-completed-in-komyshuvakha-death-toll-rises-to-72.html",
         "https://www.pravda.com.ua/eng/news/2026/11/16/8063170"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2802,7 +2854,7 @@
         "https://interfax.com.ua/news/general/1237403.html",
         "https://www.pravda.com.ua/news/2026/11/16/8063167"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2830,7 +2882,7 @@
         "https://interfax.com.ua/news/general/1237097.html",
         "https://www.ukrinform.net/rubric-ato/4185147-russian-forces-strike-balakliia-in-kharkiv-region-killing-one-injuring-four.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2857,7 +2909,7 @@
         "https://www.pravda.com.ua/news/2026/11/16/8063058",
         "https://interfax.com.ua/news/general/1237028.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2885,7 +2937,7 @@
         "https://t.me/dnipropetrovskaODA/33400",
         "https://t.me/dnipropetrovskaODA/33413"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2921,7 +2973,7 @@
         "https://t.me/zoda_gov_ua/69069",
         "https://www.ukrinform.ua/amp/rubric-regions/4184998-na-zaporizzi-vnaslidok-dronovoi-ataki-zaginuv-colovik.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2949,14 +3001,14 @@
         "https://www.facebook.com/share/p/1CNA2gupEx",
         "https://intent.press/en/news/war/2026/the-occupiers-killed-an-employee-of-the-kherson-water-utility-who-was-repairing-the-water-mains"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHE-KHERSON-2026-11-16-WATER-UTILITY-DRONE",
           "incident_date": "2026-11-16",
           "settlement": "Kherson",
-          "district": null,
+          "district": "",
           "region": "Kherson region",
           "documented_deaths": 1,
           "scope_classification": "civilian",
@@ -2975,7 +3027,7 @@
         "https://zap.gp.gov.ua/ua/news.html?_m=publications&_c=view&_t=rec&id=435198",
         "https://t.me/zoda_gov_ua/69071"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -2991,6 +3043,84 @@
       ]
     },
     {
+      "chronology_id": "2026-11-16-kramatorsk-one-killed",
+      "incident_date_from_id": "2026-11-16",
+      "title": "Russian attacks kill one in Kramatorsk",
+      "location": "Kramatorsk, Donetsk region",
+      "evidence_label": "Official",
+      "text": "Kramatorsk, Donetsk region · Official\nRussian attacks in Kramatorsk on Nov. 16 killed one person and injured six. The regional administration reported 11 strikes, including guided bombs and FPV drones.\nSources: Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin · Donetsk Regional Military Administration .",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1237628.html",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-17-lystopada"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-KRAMATORSK-2026-11-16-ATTACK",
+          "incident_date": "2026-11-16",
+          "settlement": "Kramatorsk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-16-mykolaiv-port-strike-two-killed",
+      "incident_date_from_id": "2026-11-16",
+      "title": "Russian strike on Mykolaiv port kills two",
+      "location": "Mykolaiv, Mykolaiv region",
+      "evidence_label": "Attributed",
+      "text": "Mykolaiv, Mykolaiv region · Attributed\nRussian attack on port and industrial infrastructure in Mykolaiv killed two men: a 41-year-old man at the scene and a 46-year-old man who died in hospital on Nov. 17. Three other men were injured.\nSources: Korabelov.info, citing Mykolaiv Regional Military Administration · LB.ua, citing acting regional administration head Heorhii Reshetilov .",
+      "source_urls": [
+        "https://korabelov.info/en/2026/11/637545/after-the-strike-on-the-port-and-a-business-in-mykolaiv-the-death-toll-has-risen-to-two",
+        "https://en.lb.ua/news/2026/11/17/50220_two_killed_russian_strike.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-MYK-MYKOLAIV-2026-11-16-PORT-INDUSTRIAL-STRIKE",
+          "incident_date": "2026-11-16",
+          "settlement": "Mykolaiv",
+          "district": null,
+          "region": "Mykolaiv region",
+          "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-16-vlasivka-food-processing-worker-killed",
+      "incident_date_from_id": "2026-11-16",
+      "title": "Strike kills worker at food-processing plant in Vlasivka",
+      "location": "Vlasivka, Svitlovodsk community, Kirovohrad region",
+      "evidence_label": "Attributed",
+      "text": "Vlasivka, Svitlovodsk community, Kirovohrad region · Attributed\nRussian strike on the Korolivskyi Smak food-processing enterprise in Vlasivka, Svitlovodsk community, killed one person and injured two. The victim was reported on Nov. 17; the incident date is Nov. 16.\nSources: Ukrainska Pravda, citing the State Emergency Service and Kirovohrad Regional Military Administration · Ukrinform .",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/11/17/8063247",
+        "https://www.ukrinform.net/amp/rubric-economy/4185664-korolivskyi-smak-plant-in-kirovohrad-region-destroyed-following-russian-strike.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
+          "incident_date": "2026-11-16",
+          "settlement": "Vlasivka",
+          "district": "Svitlovodsk community",
+          "region": "Kirovohrad region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-11-15-donetsk-four-killed",
       "incident_date_from_id": "2026-11-15",
       "title": "Russian attacks kill four in Donetsk region",
@@ -3001,7 +3131,7 @@
         "https://en.interfax.com.ua/news/general/1236999.html",
         "https://www.ukrinform.ua/rubric-regions/4185022-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3037,7 +3167,7 @@
         "https://t.me/dnipropetrovskaODA/33335",
         "https://www.ukrinform.net/rubric-ato/4184713-strike-on-pavlohrad-one-killed-injury-toll-rises-to-ten.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3063,7 +3193,7 @@
         "https://censor.net/en/news/4033745/russia-has-attacked-critical-infrastructure-in-mena-there-have-been-fatalities",
         "https://t.me/chernigivskaODA/32777"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3089,7 +3219,7 @@
         "https://t.me/prokuratura_kharkiv/31327",
         "https://www.pravda.com.ua/news/2026/11/14/8062897"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3116,7 +3246,7 @@
         "https://www.ukrinform.net/rubric-ato/4184107-four-killed-six-injured-in-russian-strikes-on-kramatorsk.html",
         "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3152,7 +3282,7 @@
         "https://interfax.com.ua/news/general/1235972-amp.html",
         "https://www.ukrinform.ua/rubric-regions/4184236-vorog-atakuvav-zaporizza-pid-zavalami-budivli-opinivsa-colovik.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3178,7 +3308,7 @@
         "https://t.me/zoda_gov_ua/68989",
         "https://en.interfax.com.ua/news/general/1235506-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3205,7 +3335,7 @@
         "https://freeradio.com.ua/u-kramatorskii-hromadi-zahynuly-chetvero-tsyvilnykh-poraneni-shche-semero-iak-mynulo-12-lystopada-na-donechchyni-zvedennyu",
         "https://en.interfax.com.ua/news/general/1235912-amp.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3240,7 +3370,7 @@
       "source_urls": [
         "https://t.me/odeskaODA/22676"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3267,9 +3397,61 @@
         "https://t.me/zoda_gov_ua/68976",
         "https://www.zoda.gov.ua/news/81251/adm%40zoda.gov.ua"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
+    },
+    {
+      "chronology_id": "2026-11-13-yasna-polyana-one-killed",
+      "incident_date_from_id": "2026-11-13",
+      "title": "Russian attack kills resident in Yasna Polyana",
+      "location": "Yasna Polyana, Donetsk region",
+      "evidence_label": "Official",
+      "text": "Yasna Polyana, Donetsk region · Official\nRussian attack in Yasna Polyana killed one resident on Nov. 13.\nSources: Donetsk Regional Military Administration head Vadym Filashkin · National Police of Ukraine, Donetsk region .",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19259",
+        "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
+          "incident_date": "2026-11-13",
+          "settlement": "Yasna Polyana",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-13-zolota-balka-drone-two-killed",
+      "incident_date_from_id": "2026-11-13",
+      "title": "Drone attack kills two in Zolota Balka",
+      "location": "Zolota Balka, Beryslav district, Kherson region",
+      "evidence_label": "Official",
+      "text": "Zolota Balka, Beryslav district, Kherson region · Official\nRussian drone attack in Zolota Balka killed two local residents, a 56-year-old man and a woman. A separate Berislav district report confirmed the same two victims; they are counted once.\nSources: Suspilne Kherson · Berislav District Military Administration .",
+      "source_urls": [
+        "https://suspilne.media/kherson/1452475-na-hersonsini-cerez-ataku-rosijskogo-drona-zaginuli-dvoe-ziteliv-zolotoi-balki",
+        "https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHE-ZOLOTA-BALKA-2026-11-13-DRONE-ATTACK",
+          "incident_date": "2026-11-13",
+          "settlement": "Zolota Balka",
+          "district": "Berislav district",
+          "region": "Kherson region",
+          "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
     },
     {
       "chronology_id": "2026-11-12-kyiv-solomiansky-drone-hit",
@@ -3282,7 +3464,7 @@
         "https://t.me/vitaliy_klitschko/8105",
         "https://t.me/vitaliy_klitschko/8107"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3311,7 +3493,7 @@
         "https://t.me/odeskaODA/22645",
         "https://www.pravda.com.ua/eng/news/2026/11/11/8062304"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3337,7 +3519,7 @@
         "https://t.me/UA_National_Police/81761",
         "https://glavnoe.in.ua/en/news-en/four-people-killed-in-russian-strikes-on-dnipropetrovsk-region/amp"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3362,7 +3544,7 @@
       "source_urls": [
         "https://t.me/VadymFilashkin/19205?single"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3399,7 +3581,7 @@
         "https://t.me/dsns_kyiv_region/20355",
         "https://suspilne.media/kyiv/1450797-vnaslidok-povtornih-rosijskih-udariv-pid-cas-likvidacii-pozezi-v-agotini-zaginulo-dvoe-ratuvalnikiv"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3434,7 +3616,7 @@
       "source_urls": [
         "https://t.me/ihor_terekhov/4988"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3459,7 +3641,7 @@
       "source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/11/10/8062091"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3484,7 +3666,7 @@
       "source_urls": [
         "https://t.me/tkachenkotymur/3085"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3509,7 +3691,7 @@
       "source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/11/09/8061916"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3534,7 +3716,7 @@
       "source_urls": [
         "https://focusua.com/uk/eksklyuzyvy/20711-rosiiany-mynuloi-doby-vbyly-shche-trokh-zhyteliv-donechchyny.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -3549,7 +3731,7 @@
         "https://t.me/dnipropetrovskaODA/33234",
         "https://www.pravda.com.ua/news/2026/11/08/8061854"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3576,7 +3758,7 @@
         "https://t.me/zoda_gov_ua/68891",
         "https://www.pravda.com.ua/news/2026/11/08/8061823"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3603,7 +3785,7 @@
         "https://t.me/VadymFilashkin/19142",
         "https://www.ukrinform.ua/rubric-regions/4182561-vijska-rf-za-dobu-vbili-patoh-ziteliv-doneccini.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -3618,7 +3800,7 @@
         "https://www.ukrinform.net/rubric-ato/4182543-russian-attack-on-odesa-kills-one.html",
         "https://t.me/odesaMVA/3626"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3644,7 +3826,7 @@
         "https://t.me/prokuratura_kharkiv/31264",
         "https://www.ukrinform.net/amp/rubric-ato/4182512-woman-killed-others-injured-in-russian-attacks-on-kharkiv-region-since-morning.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3669,7 +3851,7 @@
       "source_urls": [
         "https://t.me/tkachenkotymur/3082"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3694,7 +3876,7 @@
       "source_urls": [
         "https://en.interfax.com.ua/news/general/1232268.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3720,7 +3902,7 @@
         "https://interfax.com.ua/news/general/1232132.html",
         "https://www.ukrinform.ua/rubric-regions/4181989-na-rivnensini-cerez-rankovu-ataku-rf-zaginuv-colovik-e-poskodzenna.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3745,7 +3927,7 @@
       "source_urls": [
         "https://suspilne.media/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -3759,7 +3941,7 @@
       "source_urls": [
         "https://1news.zp.ua/vorozhyj-dron-vluchyv-v-sluzhbove-avto-zagynuly-dvoye-zaporizkyh-policzejskyh"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -3774,7 +3956,7 @@
         "https://suspilne.media/donbas/1445899-rosijski-vijska-atakuvali-avtivku-u-kramatorsku-5-listopada-zaginula-ludina",
         "https://freeradio.com.ua/rosiiany-atakuvaly-tsyvilnu-avtivku-v-kramatorsku-5-lystopada-ie-zahyblyi"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3800,7 +3982,7 @@
         "https://t.me/V_Zelenskiy_official/21668",
         "https://1news.zp.ua"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3825,7 +4007,7 @@
       "source_urls": [
         "https://1news.zp.ua/try-lyudyny-zagynuly-pid-vorozhymy-udaramy-buly-53-mista-ta-sela-zaporizkoyi-oblasti"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3864,7 +4046,7 @@
         "https://suspilne.media/kherson/1445095-u-peredmisti-hersona-antonivci-cerez-ataku-drona-rf-zaginuv-colovik",
         "https://www.pravda.com.ua/eng/news/2026/11/04/8061293"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3890,7 +4072,7 @@
         "https://portal.lviv.ua/news/2026/11/04/kilkist-zahyblykh-u-komyshuvasi-zrosla-pid-zavalamy-mozhut-buty-shche-desiatky-liudej",
         "https://t.me/zoda_gov_ua/68789"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3917,7 +4099,7 @@
         "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-4-lystopada",
         "https://novosti.dn.ua/news/406739-za-pyat-dib-kramatorska-gromada-zaznala-34-obstriliv-devyatero-zagyblyh-i-12-poranenyh"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3943,7 +4125,7 @@
         "https://dn.npu.gov.ua/news/chotyry-liudyny-zahynuly-piatero-zaznaly-poranen-naslidky-masovanykh-obstriliv-donechchyny",
         "https://www.ukrinform.ua/rubric-regions/4181599-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -3979,7 +4161,7 @@
         "https://www.pravda.com.ua/rus/news/2026/11/04/8061316",
         "https://unn.ua/en/news/russian-drone-attacks-house-in-sumy-region-woman-killed-her-husband-injured"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4004,7 +4186,7 @@
       "source_urls": [
         "https://t.me/tkachenkotymur/3075"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4018,7 +4200,7 @@
       "source_urls": [
         "https://www.youtube.com/watch?v=v_hgVy3tUZM"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4032,7 +4214,7 @@
       "source_urls": [
         "https://en.interfax.com.ua/news/general/1230254.html"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4057,7 +4239,7 @@
       "source_urls": [
         "https://dn.gov.ua/news/shchonaimenshe-1-liudyna-zahynula-i-5-distaly-poranennia-vnaslidok-rosiiskoho-aviaudaru-po-iasnohirtsi-kramatorskoi-hromady"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4073,7 +4255,7 @@
         "https://t.me/dsns_telegram/79450",
         "https://t.me/zoda_gov_ua/68774"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4084,6 +4266,147 @@
           "region": "Zaporizhia region",
           "documented_deaths": 72,
           "scope_classification": "mixed_non_combatant",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-02-bilenke-fpv-one-killed",
+      "incident_date_from_id": "2026-11-02",
+      "title": "FPV drone kills civilian in Bilenke",
+      "location": "Bilenke, Donetsk region",
+      "evidence_label": "Official",
+      "text": "Bilenke, Donetsk region · Official\nRussian FPV drones struck near a DTEK vehicle in Bilenke, killing one person.\nSources: Donetsk Regional Military Administration head Vadym Filashkin · National Police of Ukraine, Donetsk region · Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin .",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19038",
+        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "https://interfax.com.ua/news/general/1230312-amp.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
+          "incident_date": "2026-11-02",
+          "settlement": "Bilenke",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
+          "incident_date": "2026-11-02",
+          "settlement": "Druzhkivka",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
+          "incident_date": "2026-11-02",
+          "settlement": "Kramatorsk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
+          "incident_date": "2026-11-02",
+          "settlement": "Sloviansk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-02-druzhkivka-drone-one-killed",
+      "incident_date_from_id": "2026-11-02",
+      "title": "Russian drone kills resident in Druzhkivka",
+      "location": "Druzhkivka, Donetsk region",
+      "evidence_label": "Official",
+      "text": "Druzhkivka, Donetsk region · Official\nA Russian drone killed one civilian in Druzhkivka.\nSources: Donetsk Regional Military Administration head Vadym Filashkin · National Police of Ukraine, Donetsk region · Interfax-Ukraine, citing Donetsk Regional Military Administration head Vadym Filashkin .",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19038",
+        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "https://interfax.com.ua/news/general/1230312-amp.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
+          "incident_date": "2026-11-02",
+          "settlement": "Bilenke",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
+          "incident_date": "2026-11-02",
+          "settlement": "Druzhkivka",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
+          "incident_date": "2026-11-02",
+          "settlement": "Kramatorsk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
+          "incident_date": "2026-11-02",
+          "settlement": "Sloviansk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-11-02-izium-guided-bombs-one-killed",
+      "incident_date_from_id": "2026-11-02",
+      "title": "Guided bombs kill man in Izium",
+      "location": "Izium, Kharkiv region",
+      "evidence_label": "Official",
+      "text": "Izium, Kharkiv region · Official\nRussian guided aerial bombs struck residential buildings in Izium, killing one man and injuring 27 people. The injuries are excluded.\nSources: National Police of Ukraine · Ukrinform · Ukrinform, citing Kharkiv Regional Police .",
+      "source_urls": [
+        "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-27-postrazhdaly-sered-nykh-dity-politsiia-kharkivshchyny-dokumentuie-naslidky-rosiiskoho-obstrilu",
+        "https://www.ukrinform.net/rubric-ato/4180477-attack-on-izium-leaves-one-dead-and-11-injured-damaging-homes-and-stores.html",
+        "https://www.ukrinform.net/rubric-ato/4180619-injury-toll-in-russian-strikes-on-izium-rises-to-27-one-killed.html"
+      ],
+      "source_page": "november",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS",
+          "incident_date": "2026-11-02",
+          "settlement": "Izium",
+          "district": null,
+          "region": "Kharkiv region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
       ]
@@ -4100,7 +4423,7 @@
         "https://www.facebook.com/Vadymlyakh/posts/pfbid0ZhyAATVdYDZPZmCbJqTaJQvEF9K6ByLdbrc614QVdHsVchupEsXGLdvSB6r6QUNkl?locale=uk_UA",
         "https://suspilne.media/donbas/1441995-poskodzeni-sonajmense-20-budinkiv-u-slovansku-cerez-rosijski-obstrili-za-dobu-zaginuv-colovik-dvoe-ludej-poraneni"
       ],
-      "archive": "november",
+      "source_page": "november",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4109,6 +4432,34 @@
           "settlement": "Sloviansk",
           "district": null,
           "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-31-dnipro-district-one-killed",
+      "incident_date_from_id": "2026-10-31",
+      "title": "Russian attacks kill one in Dnipro district",
+      "location": "Dnipro district, Dnipropetrovsk region",
+      "evidence_label": "Official",
+      "text": "Dnipro district, Dnipropetrovsk region · Official\nRussian overnight drone attacks on Dnipro district communities on Oct. 31 killed one person. The regional administration reported strikes on Slobozhanske, Petrykivka and Tsarychanka communities; the victim's exact settlement was not identified.\nSources: Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · National Police of Ukraine, Dnipropetrovsk region · Suspilne Dnipro, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha .",
+      "source_urls": [
+        "https://www.ukrinform.net/amp/rubric-ato/4179952-casualties-reported-as-russian-forces-attack-dnipropetrovsk-region-overnight.html",
+        "https://t.me/dnipropetrovskaODA/32971",
+        "https://dp.npu.gov.ua/news/politsiia-dnipropetrovshchyny-dokumentuie-naslidky-vorozhykh-atak-zahynuly-dvi-liudyny-ie-poraneni",
+        "https://suspilne.media/amp/dnipro/1441465-rosijski-vijska-atakuvali-pat-rajoniv-dnipropetrovsini-zaginula-ludina-dvoe-poraneni"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
+          "incident_date": "2026-10-31",
+          "settlement": null,
+          "district": "Dnipro district",
+          "region": "Dnipropetrovsk region",
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
@@ -4139,7 +4490,7 @@
         "https://suspilne.media/kharkiv/1440103-rosiani-vdarili-aviabombou-po-patipoverhivci-v-izumi-pid-zavalamy-mozut-buti-ludi",
         "https://unn.ua/en/news/the-attack-on-kyiv-on-october-29-claimed-a-life-and-caused-destruction"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4165,6 +4516,85 @@
       ]
     },
     {
+      "chronology_id": "2026-10-30-nikopol-district-one-killed",
+      "incident_date_from_id": "2026-10-30",
+      "title": "Russian attacks kill one in Nikopol district",
+      "location": "Nikopol district, Dnipropetrovsk region",
+      "evidence_label": "Attributed",
+      "text": "Nikopol district, Dnipropetrovsk region · Attributed\nRussian attacks in Nikopol district on Oct. 30 killed one person. The regional administration reported attacks on Nikopol, Marhanets, Pokrov and Chervonohryhorivka communities; the victim's exact settlement was not identified.\nSources: LB.ua, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · N-911, citing Oleksandr Hanzha .",
+      "source_urls": [
+        "https://en.lb.ua/news/2026/10/30/47350_killed_three_injured_russian.html",
+        "https://dnipro.n-911.com/en/news/u-dnipri-ta-oblasti-vnochi-lunaly-vybukhy-ye-zahybli-ta-poraneni-1680"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
+          "incident_date": "2026-10-30",
+          "settlement": null,
+          "district": "Nikopol district",
+          "region": "Dnipropetrovsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-30-orikhiv-fpv-man-killed",
+      "incident_date_from_id": "2026-10-30",
+      "title": "FPV drone kills man in Orikhiv",
+      "location": "Orikhiv, Zaporizhia region",
+      "evidence_label": "Official",
+      "text": "Orikhiv, Zaporizhia region · Official\nA Russian FPV drone struck Orikhiv, killing a 53-year-old man and injuring two people in attacks on Zaporizhia and Polohy districts.\nSources: Interfax-Ukraine, citing National Police of Ukraine · Orikhiv.com.ua · National Police of Ukraine, Zaporizhia region .",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1229124-amp.html",
+        "https://orihiv.com.ua/ukr/novini/31.10.2026/zaginuv-v-orixovi-u-prifrontovomu-misti-vorozii-dron-vbiv-53-ricnogo-colovika",
+        "https://zp.npu.gov.ua/news/na-zaporizhzhi-cherez-vorozhi-obstrily-zahynuv-cholovik-shche-dvoie-liudei-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE",
+          "incident_date": "2026-10-30",
+          "settlement": "Orikhiv",
+          "district": null,
+          "region": "Zaporizhia region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-30-shostka-enterprise-woman-killed",
+      "incident_date_from_id": "2026-10-30",
+      "title": "Drone strike kills woman at enterprise in Shostka",
+      "location": "Shostka, Sumy region",
+      "evidence_label": "Attributed",
+      "text": "Shostka, Sumy region · Attributed\nRussian strike drones attacked a civilian enterprise in Shostka on Oct. 30, killing a 43-year-old woman and injuring eight people.\nSources: Ukrainska Pravda, citing Shostka Mayor Mykola Noha · Ukrinform, citing Sumy Regional Military Administration head Oleh Hryhorov .",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/30/8060443",
+        "https://www.ukrinform.net/amp/rubric-ato/4179779-russian-drone-strikes-enterprise-in-shostka-killing-one-and-injuring-eight.html"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE",
+          "incident_date": "2026-10-30",
+          "settlement": "Shostka",
+          "district": null,
+          "region": "Sumy region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-10-29-kremenchuk-apartment-building-strike",
       "incident_date_from_id": "2026-10-29",
       "title": "Russian drone hits Kremenchuk apartment block, killing two",
@@ -4174,7 +4604,7 @@
       "source_urls": [
         "https://t.me/poltavskaOVA/35193"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4200,7 +4630,7 @@
         "https://t.me/bryzynskyi/4420",
         "https://t.me/suspilnenews/78408"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4230,7 +4660,7 @@
         "https://www.ukrinform.ua/rubric-regions/4179387-udar-rf-po-vokzalu-dnipra-kilkist-zagiblih-zrosla-do-14-gospitalizovani-13-poranenih.html",
         "https://t.me/suspilnenews/78407"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4261,7 +4691,7 @@
         "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf",
         "https://t.me/synegubov"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4339,7 +4769,7 @@
         "https://suspilne.media/chernihiv/1439859-rosiani-vdarili-po-centru-cernigova-e-zagibli-ta-travmovani",
         "https://suspilne.media/kharkiv/1440103-rosiani-vdarili-aviabombou-po-patipoverhivci-v-izumi-pid-zavalamy-mozut-buti-ludi"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4365,7 +4795,7 @@
         "https://t.me/ihor_terekhov/4902",
         "https://www.pravda.com.ua/eng/news/2026/10/28/8060077"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4391,7 +4821,7 @@
         "https://t.me/VadymFilashkin/18948?single",
         "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4432,7 +4862,7 @@
         "https://t.me/dtek_ua/4706",
         "https://t.me/kiev_svettt"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4447,7 +4877,7 @@
         "https://t.me/VadymFilashkin/18922",
         "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4496,7 +4926,7 @@
         "https://t.me/KyivCityOfficial/22124",
         "https://www.reuters.com/world/kyiv-under-attack-mayor-says-strike-near-underground-station-2026-10-26"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4523,7 +4953,7 @@
         "https://dn.npu.gov.ua/news/zahynuv-cholovik-shche-10-liudei-zaznaly-poranen-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
         "https://lb.ua/society/2026/10/26/776148_rosiyani_vbili_poranili_10.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4548,7 +4978,7 @@
       "source_urls": [
         "https://www.ohchr.org/en/press-releases/2026/10/russian-authorities-committed-crimes-against-humanity-through-attacks"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4562,7 +4992,7 @@
       "source_urls": [
         "https://t.me/ihor_terekhov/4872"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4578,7 +5008,7 @@
         "https://t.me/dnipropetrovskaODA/32831",
         "https://www.pravda.com.ua/eng/news/2026/10/25/8059602"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4605,7 +5035,7 @@
         "https://t.me/dnipropetrovskaODA/32828",
         "https://interfax.com.ua/news/general/1225701-amp.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4623,7 +5053,7 @@
         "https://t.me/ihor_terekhov/4864",
         "https://t.me/synegubov/27017"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4639,10 +5069,153 @@
       ]
     },
     {
+      "chronology_id": "2026-10-25-kherson-minibus-man-dies",
+      "incident_date_from_id": "2026-10-25",
+      "title": "Man dies after drone attack on minibus in Kherson",
+      "location": "Tsentralnyi district, Kherson, Kherson region",
+      "evidence_label": "Official",
+      "text": "Tsentralnyi district, Kherson, Kherson region · Official\nA Russian drone struck a passenger minibus in Kherson's Tsentralnyi district at about 15:11 on Oct. 25, injuring six passengers. A 67-year-old man later died in hospital. The other five passengers were injured.\nSources: Kherson Regional Military Administration · Kherson Regional Military Administration head Oleksandr Prokudin · Ukrinform, citing Kherson City Military Administration head Yaroslav Shanko · Ukrainska Pravda, citing Kherson City Military Administration and its head Yaroslav Shanko .",
+      "source_urls": [
+        "https://t.me/khersonskaODA/70276",
+        "https://t.me/olexandrprokudin/16051",
+        "https://www.ukrinform.net/rubric-ato/4178031-man-injured-in-russian-drone-attack-on-minibus-dies-in-kherson-hospital.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/25/8059643"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
+          "incident_date": "2026-10-25",
+          "settlement": "Kherson",
+          "district": "Tsentralnyi district",
+          "region": "Kherson region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-24-konotop-farm-worker-killed",
+      "incident_date_from_id": "2026-10-24",
+      "title": "Drone strike kills farm worker in Sumy region",
+      "location": "Konotop district, Sumy region",
+      "evidence_label": "Attributed",
+      "text": "Konotop district, Sumy region · Attributed\nRussian drone attack struck a cattle-breeding farm in Konotop district on Oct. 24, killing a 31-year-old female farm worker and injuring four other people. The body was recovered from beneath the rubble.\nSources: Ukrinform, citing Sumy Regional State Emergency Service · Ukrainska Pravda, citing Sumy Regional Military Administration .",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4177835-russian-drones-attack-farm-in-sumy-region-one-killed-four-injured.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/24/8059548"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
+          "incident_date": "2026-10-24",
+          "settlement": null,
+          "district": "Konotop district",
+          "region": "Sumy region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-24-yarova-shelling-one-killed",
+      "incident_date_from_id": "2026-10-24",
+      "title": "Shelling kills resident in Yarova",
+      "location": "Yarova, Lyman community, Donetsk region",
+      "evidence_label": "Attributed",
+      "text": "Yarova, Lyman community, Donetsk region · Attributed\nRussian shelling killed one person in Yarova, in Lyman community, on Oct. 24. Donetsk Regional Military Administration head Vadym Filashkin reported the death in his Oct. 25 morning casualty update.\nSources: LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin · h.ua .",
+      "source_urls": [
+        "https://en.lb.ua/news/2026/10/25/46618_killed_six_wounded_russian.html",
+        "https://en.h.ua/2026/10/25/russian-attacks-donetsk-region-casualties-evacuations"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-YAROVA-2026-10-24-SHELLING",
+          "incident_date": "2026-10-24",
+          "settlement": "Yarova",
+          "district": "Lyman community",
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-23-kramatorsk-fab-250-residential-strike",
+      "incident_date_from_id": "2026-10-23",
+      "title": "Airstrike kills resident in Kramatorsk",
+      "location": "Kramatorsk, Donetsk region",
+      "evidence_label": "Official",
+      "text": "Kramatorsk, Donetsk region · Official\nRussian forces dropped three FAB-250 guided aerial bombs on a residential neighbourhood in Kramatorsk at 15:44 on Oct. 23, killing one person and injuring six, including three children.\nSources: Ukrinform, citing Donetsk Regional Prosecutor's Office · Kramatorsk City Council .",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4177691-one-killed-six-injured-in-russian-airstrike-on-kramatorsk.html",
+        "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE",
+          "incident_date": "2026-10-23",
+          "settlement": "Kramatorsk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
+          "incident_date": "2026-10-22",
+          "settlement": "Kramatorsk",
+          "district": "Kramatorsk district",
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
+      "chronology_id": "2026-10-23-sloviansk-woman-dies-after-airstrike",
+      "incident_date_from_id": "2026-10-23",
+      "title": "Woman dies after airstrike in Sloviansk",
+      "location": "Sloviansk, Donetsk region",
+      "evidence_label": "Attributed",
+      "text": "Sloviansk, Donetsk region · Attributed\nA Russian FAB-250 bomb struck a residential area of Sloviansk on Oct. 23, injuring three people. A 62-year-old woman died in hospital on Oct. 24. Sloviansk City Military Administration head Vadym Lyakh reported her death.\nSources: Radio Svoboda, citing Sloviansk City Military Administration head Vadym Lyakh · Free Radio, citing Sloviansk City Military Administration head Vadym Lyakh · Kyiv Independent, citing Sloviansk Mayor Vadym Lyakh .",
+      "source_urls": [
+        "https://www.radiosvoboda.org/amp/news-slovyansk-pomerla-poranena-zhinka/33883489.html",
+        "https://freeradio.com.ua/u-sloviansku-pomerla-zhinka-poranena-pid-chas-aviaudaru-23-zhovtnia-za-dobu-misto-atakuvaly-12-raziv",
+        "https://kyivindependent.com/russian-attacks-kill-4-injure-78-across-ukraine-over-past-day-as-drone-strikes-kyiv-residential-building-in-the-morning"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE",
+          "incident_date": "2026-10-23",
+          "settlement": "Sloviansk",
+          "district": null,
+          "region": "Donetsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-10-22-kyiv-ballistic-missile-attack",
       "incident_date_from_id": "2026-10-22",
       "title": "Russian missiles and drones target Kyiv infrastructure",
-      "location": "",
+      "location": "Kyiv / ballistic missile attack",
       "evidence_label": "Attributed",
       "text": "Kyiv / ballistic missile attack · Attributed\nKyiv Informuye reported a red air alert and ballistic threat for Kyiv and the region at 01:55. The channel posted reports of incoming targets and explosions from about 02:01, followed by a citywide all-clear at 02:28. A new red alert and ballistic warning followed at 02:55, the channel then reported further incoming missiles and explosions across the city through at least 03:33.\nAt 03:11, the channel reported that energy infrastructure on Kyiv’s right bank was under attack and, at 03:16, that smoke was rising over the city. At 03:19 it estimated that about 20–30 missiles had been launched at Kyiv, suggesting energy infrastructure was the main target. That figure and the reported target are attributed to the channel and have not been independently verified here.\nAn eyewitness in Kyiv reported hearing at least six explosions. At 03:52, Kyiv Informuye reported a jet-powered UAV heading toward Myronivka from Cherkasy region, its route does not by itself establish that it was headed for Kyiv.\nAt 06:09, Kyiv Mayor Vitali Klitschko initially reported 15 people injured, including two 15-year-olds, with eight being treated in city hospitals. A later Kyiv City Military Administration update reported one person killed and 24 injured, 16 of whom were hospitalized. The administration said consequences of the overnight attack were recorded across six districts. Klitschko reported severe damage to the private sector in Dniprovsky district, damage to an ambulance station and six vehicles in Pechersky district, and a restaurant fire in Sviatoshynsky district. Part of the metro infrastructure on the Southern Bridge was also damaged, and metro service was operating on a limited route.\nThe mapping account AMK_Mapping estimated that about 22 missiles were launched: approximately 11 Iskander-M ballistic missiles and eight modified S-400/RM-48U ballistic missiles from areas near Klintsy and Pochep in Bryansk region, and three Zircon missiles from near Millerovo in Rostov region. The account also said CHP-4 and CHP-5 were among the targets hit and claimed none of the missiles was intercepted because Ukraine had run out of Patriot PAC-3 interceptors. These are attributed estimates and claims, not independently established facts in this chronology, exact routes, the status of interceptor stocks and damage at the named plants require confirmation.\nVIDEO EVIDENCE / KYIV · OCTOBER 22, 2026\nSources: Kyiv Informuye, Telegram posts timestamped 01:55–03:52, Oct. 22, Kyiv Mayor Vitali Klitschko, Telegram update, 06:09, Oct. 22 · Kyiv City Military Administration casualty update, reported by Interfax-Ukraine, 10:15, Oct. 22 · AMK_Mapping, estimated missile routes and attack account , firsthand report from Kyiv, Oct. 22.",
       "source_urls": [
@@ -4651,7 +5224,7 @@
         "https://en.interfax.com.ua/news/general/1224309.html",
         "https://x.com/AMK_Mapping_/status/2113073825567085006"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4659,7 +5232,7 @@
       "chronology_id": "2026-10-22-kharkiv-lymanivka-civilian-death",
       "incident_date_from_id": "2026-10-22",
       "title": "Russian attack kills woman in Lymanivka, Kharkiv region",
-      "location": "",
+      "location": "Lymanivka, Lozova community / civilian death",
       "evidence_label": "Official",
       "text": "Lymanivka, Lozova community / civilian death · Official\nA Russian attack killed a 42-year-old woman in Lymanivka, in Lozova community, Kharkiv region, according to regional administration chief Oleh Synehobov. The regional administration said attacks over the preceding 24 hours had affected Kharkiv city and 11 other settlements in the region. In Lymanivka, four private houses were damaged. No images are included in this entry.\nSources: Kharkiv Regional Military Administration, Oct. 22, 09:03 · Oleh Synehubov, Oct. 22 · Kharkiv regional police, Oct. 22 · Suspilne Kharkiv, Oct. 22 · Ukrinform, Oct. 22, 09:20 · Ukrainska Pravda, Oct. 22, 06:13 · Nakypilo, Oct. 22 .",
       "source_urls": [
@@ -4671,7 +5244,7 @@
         "https://www.pravda.com.ua/news/2026/10/22/8059166",
         "https://nakypilo.ua/novyny/naslidky-obstriliv-kharkivshchyny-zahynula-zhinka-postrazhdaly-ponad-15-doroslykh-i-ditei"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4687,17 +5260,43 @@
       ]
     },
     {
+      "chronology_id": "2026-10-22-marhanets-shelling-man-killed",
+      "incident_date_from_id": "2026-10-22",
+      "title": "Shelling kills man in Marhanets community",
+      "location": "Marhanets community, Nikopol district, Dnipropetrovsk region",
+      "evidence_label": "Attributed",
+      "text": "Marhanets community, Nikopol district, Dnipropetrovsk region · Attributed\nRussian shelling in the Marhanets community of Nikopol district on Oct. 22 killed a 43-year-old man in a residential area. A separate 51-year-old man was seriously injured in another attack in the region.\nSources: Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · ZMINA .",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1224812.html",
+        "https://zmina.info/en/news-en/at-least-10-killed-and-over-100-injured-in-widespread-russian-attacks-across-ukraine-on-22-october-2026"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
+          "incident_date": "2026-10-22",
+          "settlement": null,
+          "district": "Marhanets community, Nikopol district",
+          "region": "Dnipropetrovsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-10-21-kyiv-evening-ballistic-attack",
       "incident_date_from_id": "2026-10-21",
       "title": "Ballistic attack kills one, injures 22 in Kyiv",
-      "location": "",
+      "location": "Kyiv / ballistic missile attack",
       "evidence_label": "Official",
       "text": "Kyiv / ballistic missile attack · Official\nKyiv Mayor Vitali Klitschko reported explosions in the capital during a ballistic attack at 22:12 on Oct. 21. At 22:49, he reported impacts at an auto-service building and a private house in Dniprovsky district, debris striking another private house in the district, and debris falling near a filling station. People might have been trapped under the rubble at one location, he said, and emergency services were heading to the sites.\nAt 22:53, Klitschko reported one woman injured and hospitalized. At 00:05 on Oct. 22, he reported a strike on the grounds of a transport-infrastructure facility in Darnytsky district and said six people had been injured in the previous evening’s missile attack, four had been hospitalized.\nOn Oct. 22, the State Emergency Service reported a citywide total of one person killed and 22 injured, including four children, across six districts.\nSources: Reuters, Oct. 21, reporting Klitschko’s initial update and State Emergency Service, Oct. 22, 07:55 Kyiv time, final citywide tally .",
       "source_urls": [
         "https://www.streetinsider.com/Reuters/Ukrainian%2Bcapital%2Bunder%2Bmissile%2Battack%2C%2Bexplosions%2Bseen%2Bin%2Bcity/27216445.html",
         "https://t.me/dsns_telegram/78447"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4716,7 +5315,7 @@
       "chronology_id": "2026-10-21-overnight-roundup",
       "incident_date_from_id": "2026-10-21",
       "title": "Two killed after drone hits Sviatoshynsky high-rise",
-      "location": "",
+      "location": "Kyiv / residential building, vehicles and transport infrastructure",
       "evidence_label": "Official",
       "text": "Kyiv / residential building, vehicles and transport infrastructure · Official\nAt 00:19, Klitschko reported a drone strike on a transport-infrastructure facility in Solomiansky district and a fire. At 06:09, he reported a drone falling on parked cars in Desniansky district. At 06:25, he reported a separate drone fall on open ground in Solomiansky district, with no fire reported at that stage.\nAt 06:56, Klitschko reported a hit on a 24-storey residential building in Sviatoshynsky district at the level of the 20th floor, where a fire broke out. At 09:18, the city administration reported that two people had been killed and two injured, both injured people were hospitalized. The reports do not establish that the open-ground fall and the transport-infrastructure strike were the same incident.\nThe Air Force said Russia had launched Iskander-K cruise missiles and 186 strike UAVs overnight from Oct. 20, including Shahed-type drones and other UAVs. By 08:30, air defenses had shot down or suppressed 150 UAVs, while impacts were recorded at 27 locations and debris falls at 13 locations. The figures were preliminary and covered the nationwide attack, not Kyiv alone.\nDTEK reported emergency power outages in Sviatoshynsky district and Bucha district of Kyiv region, later saying they had spread to parts of Kyiv’s Obolonsky and Shevchenkivsky districts. Scheduled outage timetables remained in effect elsewhere in the capital and region, repair crews were working to restore supply.\nSources: Kyiv Mayor Vitali Klitschko, Oct. 21, 06:56 · Kyiv Mayor Vitali Klitschko, Oct. 21, 09:18 · Kyiv City Administration, Oct. 21 · Kyiv City Health Department, Oct. 21, 10:44 · Ukrainian Air Force, official Telegram channel · DTEK, official Telegram channel (specific post link not recovered).",
       "source_urls": [
@@ -4726,7 +5325,7 @@
         "https://health.kyivcity.gov.ua/news/u-sviatoshynskomu-raioni-kyieva-vnaslidok-rankovoi-rosiiskoi-ataky-zahynuly-dvoie-liudei",
         "https://t.me/kpszsu"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4745,14 +5344,14 @@
       "chronology_id": "2026-10-21-energy-attacks-koretsky",
       "incident_date_from_id": "2026-10-21",
       "title": "Russia attacks energy sites in four regions, Koretsky says",
-      "location": "",
+      "location": "Ukraine / energy infrastructure and civilian sites",
       "evidence_label": "Official",
       "text": "Ukraine / energy infrastructure and civilian sites · Official\nRussia has attacked energy facilities in Kyiv, Volyn, Odesa and Mykolaiv regions since overnight, Prime Minister Serhiy Koretsky said. He said Russian forces had also struck railways, shopping malls and residential buildings, and targeted civilian enterprises in Volyn, Lviv, Odesa and Zhytomyr regions.\nIn a separate update on Wednesday morning, the Energy Ministry said Russian forces had attacked energy facilities in Kyiv city and Kyiv, Volyn and Odesa regions overnight and into the morning, leaving some consumers without electricity. The ministry said restoration work was continuing in Ternopil and Khmelnytsky regions after earlier attacks, with power restored to most consumers affected there. New outages had also been reported in Zaporizhia, Kharkiv and Kherson regions amid continuing shelling and fighting. Emergency repair crews were working where security conditions allowed, the ministry said, while daily attacks, prolonged air alerts and the threat of repeat strikes complicated repairs.\nA drone attacked a merchant vessel in the Black Sea, Koretsky said. In Kyiv, a drone hit a 24-storey residential building, killing two people. In Korotych, Kharkiv region, a strike destroyed private houses and killed two people. A university building in Kremenchuk and a shopping mall in Uman also came under attack. Injuries were reported in Poltava, Lviv, Cherkasy and Chernihiv regions.\nSources: Prime Minister Serhiy Koretsky, official Telegram channel · Ministry of Energy, specific Telegram post, Oct. 21 .",
       "source_urls": [
         "https://t.me/Koretsky_official/903",
         "https://t.me/energyofukraine/8122"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4767,7 +5366,7 @@
         "https://npu.gov.ua/news/u-kyievi-vnaslidok-ataky-vorozhykh-bezpilotnykiv-postrazhdaly-12-liudei-politsiia-dokumentuie-naslidky-rosiiskoho-teroru-u-piaty-raionakh-stolytsi",
         "https://www.ukrinform.ua/amp/rubric-regions/4176500-ataka-bezpilotnikiv-u-kyievi-kilkist-poranenih-zrosla-do-18-odna-ludina-zaginula.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4783,7 +5382,7 @@
         "https://interfax.com.ua/news/general/1223001.html",
         "https://suspilne.media/kyiv/1432351-u-kievi-dron-vpav-bila-azs-odna-ludina-zaginula-e-poraneni-aki-naslidki-rosijskoi-ataki-na-stolicu"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4811,7 +5410,7 @@
         "https://dn.npu.gov.ua/news/troie-zahyblykh-ta-piatero-poranenykh-politsiia-dokumentuie-naslidky-udaru-po-kramatorsku",
         "https://suspilne.media/amp/donbas/1432095-u-kramatorsku-vnaslidok-rosijskogo-aviaudaru-zaginuli-troe-pracivnikiv-teplopostachalnogo-pidpriemstva"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4841,7 +5440,7 @@
         "https://suspilne.media/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki",
         "https://www.reuters.com/world/europe/russian-drone-strike-kills-three-near-kyiv-ukrainian-prosecutors-say-2026-10-20"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4849,7 +5448,7 @@
       "chronology_id": "2026-10-20-trump-ukraine-quotes",
       "incident_date_from_id": "2026-10-20",
       "title": "Trump presses Ukraine to make a deal",
-      "location": "",
+      "location": "Washington / Ukraine peace negotiations",
       "evidence_label": "Attributed",
       "text": "Washington / Ukraine peace negotiations · Context · Attributed\nTrump called on Ukraine to agree to a settlement with Russia and argued that the balance of the war was worsening for Kyiv. His remarks included the following:\n“Ukraine has to want to settle this war.”\nSource: Reuters, Oct. 20 .\n“Russia’s a big machine. They just keep grinding forward, and that’s what they’ve done.”\nSource: Full transcript, Oct. 20 .\n“We want [Zelenskyy] to make a deal. He can make a deal.”\nSource: CNN transcript, Oct. 20 .\n“He could have made a deal two years ago when we had our little chat in the Oval Office.”\nSource: Full transcript, Oct. 20 .\n“But he’s going to have to want to make a deal, because I don’t think his people are going to stand for it any longer.”\nSource: Full transcript, Oct. 20 .\n“We’ve given a lot to Ukraine, we’ve gotten absolutely nothing back except grief, death, tremendous monetary loss.”\nSource: Full transcript, Oct. 20 .\nContext: White House, Oval Office. This entry records Trump’s statements. The claims within the quotations are not independently verified here.",
       "source_urls": [
@@ -4857,7 +5456,7 @@
         "https://trump-archive.com/item/7c941fa6-26b0-4278-9d62-a0a1d5f78a83",
         "https://prod.transcripts.cnn.com/show/cnc/date/2026-10-20/segment/10"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4877,7 +5476,7 @@
         "https://www.pravda.com.ua/news/2026/10/19/8058737",
         "https://interfax.com.ua/news/economic/1222319.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4896,11 +5495,11 @@
       "chronology_id": "2026-10-17-sloviansk-air-strike-toll",
       "incident_date_from_id": "2026-10-17",
       "title": "Russian air strike kills nine in Sloviansk",
-      "location": "",
+      "location": "Sloviansk, Donetsk region / residential buildings and civilian casualties",
       "evidence_label": "Attributed",
       "text": "Sloviansk, Donetsk region / residential buildings and civilian casualties · Attributed\nNine people were killed and 12 wounded in a Russian air strike on Sloviansk on Oct. 17. Rescuers completed clearing rubble from two destroyed five-storey buildings after five days of work, Sloviansk City Military Administration head Vadym Liakh said on Oct. 21.\nRescuers recovered seven bodies during the operation, including a State Emergency Service employee. Four people were recovered from one building and three from the other. Liakh said the bodies of three women aged 52, 77 and 55 were among those recovered. Emergency crews worked under the threat of further air strikes and drone attacks and cleared more than 200 tonnes of debris.\nSource: Interfax-Ukraine, reporting Liakh’s Oct. 21 statement and the State Emergency Service’s account of the rescue operation.",
       "source_urls": [],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4914,7 +5513,7 @@
       "source_urls": [
         "https://t.me/operativnoZSU/223732"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4928,7 +5527,7 @@
       "source_urls": [
         "https://t.me/kirovohradskaODA/50389"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4943,7 +5542,7 @@
         "https://www.facebook.com/fayno.market/posts/pfbid02QzkdhkkvqYvgAfp8E2sLSVKiE3ADvypFEM4fGwCSMrTyRrHDjejRVJuXbGYEEcZ8l",
         "https://t.me/kirovohradskaODA/50389"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4955,7 +5554,7 @@
       "evidence_label": "Editorial",
       "text": "· Ukraine / infrastructure attacks and the politics around them · Editorial\nThe first two weeks of October tell two intersecting stories. Russian attacks damage Kyiv’s bridges, kill civilians in cities across Ukraine and hit the country’s electricity and gas infrastructure. Meanwhile, Trump announces that Putin has agreed to supply diesel, declares an energy ceasefire that neither side confirms as agreed, and becomes the focus of new questions about intelligence sharing and restrictions affecting Ukrainian military technology.\nThe chronology records the events, the claims made about them and the limits of what the available evidence establishes. It does not assume that events occurring in sequence were necessarily coordinated.\nRead the full Oct. 1–14 timeline .\nAudit note: Compiled Oct. 15, 2026. Casualty figures are provisional. Attributed claims and unconfirmed connections are identified as such.\nSources: Earlier entries in this chronology, Oct. 1–14, full Oct. 1–14 timeline .",
       "source_urls": [],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -4969,7 +5568,7 @@
       "source_urls": [
         "https://t.me/vitaliy_klitschko/7874"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -4997,7 +5596,7 @@
         "https://t.me/volynskaODA/11357",
         "https://suspilne.media/lutsk/1427273-u-lucku-cerez-ataku-rf-travmuvalisa-sestero-ludej-dvoe-iz-nih-u-vazkomu-stani"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5031,7 +5630,7 @@
         "https://t.me/vitaliy_klitschko/7872",
         "https://t.me/vitaliy_klitschko/7874"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5067,10 +5666,36 @@
       ]
     },
     {
+      "chronology_id": "2026-10-14-kropyvnytskyi-drone-attack-three-killed",
+      "incident_date_from_id": "2026-10-14",
+      "title": "Russian drone attack kills three in Kropyvnytskyi",
+      "location": "Kropyvnytskyi, Kirovohrad region",
+      "evidence_label": "Official",
+      "text": "Kropyvnytskyi, Kirovohrad region · Official\nRussian drone attack on Kropyvnytskyi and surrounding transport, business and logistics sites lasted more than 10 hours, killing three people and injuring six. The regional administration and State Emergency Service reported three deaths; the Faino logistics centre's statement did not specify how many of the dead were its employees.\nSources: Ukrainska Pravda, citing the State Emergency Service · Kirovohrad Regional Military Administration .",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/15/8058089",
+        "https://t.me/kroprada/50389"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
+          "incident_date": "2026-10-14",
+          "settlement": "Kropyvnytskyi",
+          "district": null,
+          "region": "Kirovohrad region",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ]
+    },
+    {
       "chronology_id": "2026-10-13-kyiv-ballistic-strike",
       "incident_date_from_id": "2026-10-13",
       "title": "Russian ballistic strike hits residential building and CHP-4",
-      "location": "",
+      "location": "Oct. 13 · evening",
       "evidence_label": "Official",
       "text": "Oct. 13 · evening · Kyiv / Desniansky district and CHP-4 · Official\nRussian ballistic missiles struck Kyiv on the evening of Oct. 13. A nine-storey residential building in the Desniansky district caught fire, with flames reported on several floors. Emergency services worked at the scene and evacuated residents from upper floors. At 20:56, Mayor Vitali Klitschko reported one person killed and several injured. At 22:30, he reported that a second body had been found in the same building, raising the toll to two. The following morning, the Kyiv City Prosecutor's Office reported three women killed in the building, and Kyiv Police later confirmed the three-death toll.\nKlitschko also reported a strike on Kyiv’s CHP-4 combined heat and power plant. The available reports identify the plant as a principal target, but the extent of damage requires separate confirmation.\nSources: Vitali Klitschko, 20:56 · Vitali Klitschko, 22:30 · LB.ua · State Emergency Service of Ukraine",
       "source_urls": [
@@ -5079,7 +5704,7 @@
         "https://lb.ua/society/2026/10/14/773206_rosiyani_vdarili_kiievu.html",
         "https://dsns.gov.ua"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5098,7 +5723,7 @@
       "chronology_id": "2026-10-13-energy-targets-overnight-pause",
       "incident_date_from_id": "2026-10-13",
       "title": "No direct energy hits reported overnight",
-      "location": "",
+      "location": "Oct. 13 · overnight into Tuesday",
       "evidence_label": "Media",
       "text": "Oct. 13 · overnight into Tuesday · Ukraine / energy infrastructure and wider overnight attack · Media\nReuters reported on Oct. 13 that Russia’s overnight attack into Tuesday caused no reported direct hits on Ukrainian energy targets, the first such night since U.S. President Donald Trump announced an “energy ceasefire.” The same attack damaged transport and logistics infrastructure and killed four people in Kharkiv. Ukraine’s Air Force reported 108 Russian drones launched, 88 shot down or suppressed, and impacts at 17 locations, with debris reported at seven additional locations.\nThis was a narrow pause in reported energy-target hits, not evidence that a functioning ceasefire had been agreed or was being observed. On Oct. 12, Zelenskyy said Russian attacks on Ukrainian energy facilities had continued after Trump’s announcement, including strikes on six energy sites. The Kremlin said on Oct. 13 that contacts about a possible energy ceasefire were continuing, without confirming that Russia had agreed to one. Reuters said it was unclear whether Russian forces had deliberately avoided energy targets during the subsequent overnight attack. A missile fell just over a kilometre from a Lviv heating plant, but proximity alone does not establish that the plant was the intended target.\nSources: Reuters, Oct. 13, 2026, overnight attack and energy targets · Interfax-Ukraine, Oct. 13, Ukrainian Air Force report on 108 drones and 17 impact locations · President of Ukraine, Oct. 12, statement calling for pressure to establish a genuine energy ceasefire · Reuters, Oct. 13, Kremlin says contacts are continuing .",
       "source_urls": [
@@ -5107,7 +5732,7 @@
         "https://www.president.gov.ua/en/news/yevropa-ta-ssha-mayut-posilyuvati-tisk-na-rosiyu-shob-stvori-106861",
         "https://uk.marketscreener.com/news/kremlin-says-contacts-on-trump-s-russia-ukraine-energy-ceasefire-are-continuing-ce785ddddc8ff225"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5115,7 +5740,7 @@
       "chronology_id": "2026-10-12-13-kharkiv-strikes",
       "incident_date_from_id": "2026-10-12",
       "title": "Russian strikes damage Kharkiv homes, kill four",
-      "location": "",
+      "location": "Oct. 12–13 · morning and evening",
       "evidence_label": "Media",
       "text": "Oct. 12–13 · morning and evening · Kharkiv / residential buildings and civilian facilities in three districts · Media\nRussian forces struck Kharkiv in separate morning and evening waves on Oct. 12. Suspilne Kharkiv reported at least 14 impacts across three city districts during the day. The incidents below are kept separate because casualty figures and damage reports were updated at different times.\nIn the morning, a Russian attack drone struck a high-rise residential building in Kyivsky district, destroying several upper floors in one entrance section and starting a fire. Mayor Ihor Terekhov initially reported five injured. Further strikes were reported in the district, including damage to another residential building and a sports facility. Local reports updated the number of people affected as emergency work continued, the morning toll should not be conflated with the evening attack.\nThe evening attack began at about 21:00–21:15, with strikes reported in Kholodnohirsky and Shevchenkivsky districts. Regional military administration head Oleh Synehobov said preliminary information indicated the use of about 10 Russian Banderol-type missiles or jet-powered munitions. The weapon identification remains attributed to the official account.\nIn Kholodnohirsky district, a strike hit a four-storey apartment building and destroyed an entire entrance section. Rescuers recovered three bodies from the rubble by the morning of Oct. 13. At 11:41, Kharkiv Mayor Ihor Terekhov reported that a fourth body had been recovered, bringing the death toll from the evening strike on the four-storey building to four. The State Emergency Service reported that three people had been rescued and that a rescuer was injured during the response. Subsequent reporting put the evening attack’s toll at four killed, with at least 15 injured across the reported strike locations. At least 10 private houses in the district were also damaged. On Oct. 14, the State Emergency Service said the search-and-rescue operation at the four-storey building had ended after more than 36 hours. The reported toll for that building remained four killed and 10 injured. State Emergency Service update, Oct. 14 .\nIn Shevchenkivsky district, a separate strike hit a five-storey apartment building. A ground-floor bank office and six cars caught fire, while windows were damaged in three nearby apartment buildings. Rescue and search operations continued into Oct. 13.\nSources: Suspilne Kharkiv, Oct. 12, report on strikes in three districts · Suspilne Kharkiv, Oct. 13, evening strikes and rescue operation Interfax-Ukraine, Oct. 13, fourth body recovered and death toll rises to four · RBC-Ukraine, Oct. 12, morning drone attack on a residential high-rise .",
       "source_urls": [
@@ -5125,7 +5750,7 @@
         "https://en.interfax.com.ua/news/general/1219028-amp.html",
         "https://newsukraine.rbc.ua/news/russian-drone-strikes-apartment-building-1791786300.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5133,7 +5758,7 @@
       "chronology_id": "2026-10-12-13-kyiv-overnight-attack",
       "incident_date_from_id": "2026-10-12",
       "title": "Kyiv attacks kill two women as ballistic strike is probed",
-      "location": "",
+      "location": "Oct. 12–13 · overnight",
       "evidence_label": "Official",
       "text": "Oct. 12–13 · overnight · Kyiv / residential, transport and warehouse facilities · Official\nA Russian drone struck the courtyard of a residential complex in Kyiv’s Darnytsky district on Oct. 12, killing two women aged 39 and 59 and injuring nine other people, including a minor, Ukraine’s National Police reported . The strike caused fires on the fourth and fifth floors of the building and set parked vehicles alight.\nLater that evening, Ukraine’s Air Force reported that approximately six ballistic missiles had targeted Kyiv at around 22:10. The Air Force said radar detected the incoming missiles during the attack, but the military had received no advance information about launches from Russian territory. The circumstances were under investigation and the missile types had not been established. Ukrainska Pravda reported the Air Force account .\nKyiv Mayor Vitali Klitschko reported impacts on a transport-infrastructure facility in Dniprovsky district and a four-storey warehouse in Desniansky district.\nThe chronology records earlier city-authority reports concerning transport and warehouse facilities at approximately 19:33–19:45, as well as the later ballistic attack reported at around 22:10. The relationship between those reports remains unresolved. Their original reported times are retained rather than assuming they describe either one incident or two.\nSources: National Police of Ukraine, Oct. 12, 2026, casualty and damage report · Ukrainska Pravda, Oct. 12, 2026, Air Force account of the ballistic attack · Kyiv City Administration, official Telegram archive, Oct. 12 reports on the missile threat and impacts .",
       "source_urls": [
@@ -5141,7 +5766,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/12/8057711",
         "https://t.me/s/KyivCityOfficial?before=21641"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5149,7 +5774,7 @@
       "chronology_id": "2026-10-11-sloviansk-residential-strike",
       "incident_date_from_id": "2026-10-11",
       "title": "Russian strike kills one, injures 10 in Sloviansk",
-      "location": "",
+      "location": "Oct. 11 · reported Oct. 12",
       "evidence_label": "Official",
       "text": "Oct. 11 · reported Oct. 12 · Sloviansk, Donetsk region / residential buildings · Official\nRussian forces struck residential buildings in Sloviansk, according to reporting published on Oct. 12. Head of the Donetsk Regional Military Administration Vadym Filashkin reported one person killed and 10 injured in the city, with damage to 10 apartment blocks, five private houses, a shop and two kiosks. The National Police and the regional prosecutor's spokeswoman identified the person killed as a 71-year-old man. The initial report attributed the attack to three FAB-250 bombs fitted with glide-and-correction modules and said one apartment building’s entrance section had almost completely collapsed. Filashkin’s regional casualty and damage report corroborates the impact on residential buildings and the casualty toll, it does not independently identify the weapons.\nSources: Vadym Filashkin, head of the Donetsk Regional Military Administration, Oct. 12, 09:45 · National Police of Ukraine, Donetsk region, Oct. 12, 09:33 · Suspilne Donbas, Oct. 11 · Initial report, Oct. 12, 09:47 (private Telegram post, not publicly accessible).",
       "source_urls": [
@@ -5157,7 +5782,7 @@
         "https://dn.npu.gov.ua/news/unaslidok-masovanykh-obstriliv-donechchyny-ie-zahyblyi-shche-18-liudei-zaznaly-poranen",
         "https://suspilne.media/donbas/1425033-kilkist-poranenih-u-slovansku-zrosla-do-desati-odna-ludina-zaginula"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5176,7 +5801,7 @@
       "chronology_id": "2026-10-10-zaporizhia-strike",
       "incident_date_from_id": "2026-10-10",
       "title": "Russian guided bombs hit Zaporizhia residential area",
-      "location": "",
+      "location": "Oct. 10",
       "evidence_label": "Attributed",
       "text": "Oct. 10 · Zaporizhia / residential buildings · Attributed\nRussian guided aerial bombs struck a residential neighborhood in Zaporizhia. Regional authorities reported that at least 26 residential buildings were damaged: 23 apartment buildings and three private houses in the Shevchenkivsky and Voznesenivsky districts. Three buildings sustained significant damage. Authorities also reported damage to non-residential buildings and premises, without identifying or counting them. The latest regional-authority update located reported 20 people killed, including three children. Ukrinform reported 32 injured, including three children, on Oct. 10, that injury figure is attributed here specifically to Ukrinform. Search-and-rescue operations were continuing and the casualty figures remained subject to further update.\nSources: Ukrinform, Oct. 10, reporting residential-building damage · Ukrainska Pravda, Oct. 10, reporting residential-building damage · Ukrinform, Oct. 10, reporting 20 killed and 32 injured · Ukrainska Pravda, citing the State Emergency Service, Oct. 10 .",
       "source_urls": [
@@ -5185,21 +5810,47 @@
         "https://www.ukrinform.net/rubric-ato/4173122-russian-guided-bomb-attack-on-zaporizhzhia-kills-20-injures-32.html",
         "https://www.pravda.com.ua/eng/news/2026/10/10/8057385"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
+    },
+    {
+      "chronology_id": "2026-10-10-pokrovske-drone-kills-boy",
+      "incident_date_from_id": "2026-10-10",
+      "title": "Drone strike kills boy in Pokrovske community",
+      "location": "Pokrovske community, Nikopol district, Dnipropetrovsk region",
+      "evidence_label": "Attributed",
+      "text": "Pokrovske community, Nikopol district, Dnipropetrovsk region · Attributed\nRussian drone dropped a munition on the Pokrovske community in Nikopol district on Oct. 10, killing an 11-year-old boy and injuring two other children, aged 12 and 10.\nSources: Ukrainska Pravda, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha · Ukrinform, citing Oleksandr Hanzha .",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/10/8057359",
+        "https://www.ukrinform.ua/rubric-regions/4173032-na-dnipropetrovini-cerez-vorozu-ataku-zaginuv-hlopcik-se-dvoe-ditej-poraneni.html"
+      ],
+      "source_page": "october",
+      "match_status": "exact_source_url_match",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
+          "incident_date": "2026-10-10",
+          "settlement": "Pokrovske",
+          "district": "Pokrovske community, Nikopol district",
+          "region": "Dnipropetrovsk region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ]
     },
     {
       "chronology_id": "2026-10-08-solomiansky-shop-1220",
       "incident_date_from_id": "2026-10-08",
       "title": "Mayor reports two killed in Solomiansky shop-building strike",
-      "location": "",
+      "location": "Oct. 8",
       "evidence_label": "Official",
       "text": "Oct. 8 · Kyiv, Solomiansky district / shop building · Official\nKyiv Mayor Vitali Klitschko later reported that two people were killed and two injured in the UAV strike on the four-storey shop building first reported at 11:32.\nSource: Vitali Klitschko, Telegram .",
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5207,13 +5858,13 @@
       "chronology_id": "2026-10-08-kyiv-casualties-1052",
       "incident_date_from_id": "2026-10-08",
       "title": "Mayor reports 11 injured and one killed in Kyiv attacks",
-      "location": "",
+      "location": "Oct. 8",
       "evidence_label": "Official",
       "text": "Oct. 8 · Kyiv / citywide casualties · Official\nAt 10:52, Kyiv Mayor Vitali Klitschko reported that, since the start of the day on Oct. 8, one person had been killed in Kyiv as a result of Russian attacks. Eleven city residents were injured, and medics hospitalized nine of the injured.\nSource: Vitali Klitschko, Telegram .",
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5221,7 +5872,7 @@
       "chronology_id": "2026-10-08-kramatorsk-1000",
       "incident_date_from_id": "2026-10-08",
       "title": "Russian strike on buses kills 30 in Kramatorsk",
-      "location": "",
+      "location": "Oct. 8",
       "evidence_label": "Attributed",
       "text": "Oct. 8 · Kramatorsk / Donetsk region · Attributed\nAt about 10:00, Russian forces struck a street where two scheduled passenger buses were travelling. The National Police reported that both buses and a multi-storey residential building were damaged. The Donetsk Regional Prosecutor's Office reported 30 people killed and 18 injured. The State Emergency Service later reported 33 killed and 18 injured in the same strike. A subsequent Kramatorsk City Council itemization and an Oct. 26 police response establish a final toll of 30 killed and 20 injured. The three-death discrepancy between the official reports remains unresolved. The same SES report separately noted three people killed in Bilenke, in a different attack. Filashkin ordered the Kramatorsk and Sloviansk city military administrations to suspend public transport because of the deteriorating security situation.\nSources: National Police report via Interfax-Ukraine · Ukrinform, Oct. 8, reporting Prosecutor's Office and SES figures · State Emergency Service report via Interfax-Ukraine · Kramatorsk City Council, Oct. 9 · Suspilne Donbas, Oct. 26, citing police · Filashkin's transport-suspension announcement via Interfax-Ukraine .",
       "source_urls": [
@@ -5232,7 +5883,7 @@
         "https://suspilne.media/donbas/1438409-sered-zagiblih-e-ne-vstanovleni-v-policii-doneccini-povidomili-dani-sodo-zertv-udaru-po-avtobusah-v-kramatorsku",
         "https://en.interfax.com.ua/news/general/1216392.html"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5271,7 +5922,7 @@
       "chronology_id": "2026-10-07-pryluky",
       "incident_date_from_id": "2026-10-07",
       "title": "Russian missile strike kills 22 in Pryluky, damages homes",
-      "location": "",
+      "location": "Oct. 7",
       "evidence_label": "Official",
       "text": "Oct. 7 · Pryluky, Chernihiv region · Official\nA Russian missile strike hit a five-storey residential building in Pryluky during the overnight mass attack, destroying part of the building. Chernihiv Regional Military Administration head Viacheslav Chaus initially reported 14 people killed. Hromadske reported 16 at 16:47. The State Emergency Service raised the toll to 18 at 17:23, and regional police reported 19 by 18:30. The toll reached 20 that evening and 22 by the morning of Oct. 8, including five children. The State Emergency Service reported 54 injured, including seven children. The search-and-rescue operation is still continuing. Police said 15 apartment buildings and 16 private houses were damaged. The Ukrainian Air Force had reported cruise missiles in the Pryluky area during the attack. VIDEO — missile impact on the residential building . The video is retained here as documentary evidence of the strike and is not used to infer the missile’s precise type beyond the official reporting of cruise-missile activity in the area.\nSources: Viacheslav Chaus, Chernihiv Regional Military Administration · Hromadske, 16:47 · Interfax, 17:23 · Interfax, 19:38 · Ukrainska Pravda, 20 deaths, 21:55 · Ukrainska Pravda, 22 deaths, Oct. 8 · Suspilne Chernihiv · President of Ukraine · UN Human Rights Monitoring Mission, October update .",
       "source_urls": [
@@ -5285,7 +5936,7 @@
         "https://president.gov.ua/en/news/u-prilukah-prezident-razom-iz-ministrom-zakordonnih-sprav-ve-106789",
         "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {
@@ -5344,7 +5995,7 @@
       "chronology_id": "2026-10-07-obolon-podil",
       "incident_date_from_id": "2026-10-07",
       "title": "Related dispatch: Indian summer",
-      "location": "",
+      "location": "Oct. 7",
       "evidence_label": "Official",
       "text": "Oct. 7 · Kyiv, four districts · Official\nImpacts and damage were reported in Obolonsky, Podilsky, Darnytsky and Shevchenkivsky districts. Obolonsky: impact on non-residential development. Podilsky: warehouse facilities were hit and damaged. Darnytsky: debris fell in an open area. Shevchenkivsky: impact on non-residential development. According to Kyiv Mayor Vitali Klitschko, at least two people were killed in the Darnytsky district.\nSources: Vitali Klitschko, Telegram · Ukrainska Pravda, Oct. 7 .\nRelated dispatch: Indian summer .",
       "source_urls": [
@@ -5352,7 +6003,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/07/8056913/index.amp",
         "https://abdymok.substack.com/p/day-1687"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "unmatched_needs_review",
       "matched_ledger_incidents": []
     },
@@ -5368,7 +6019,7 @@
         "https://most.ks.ua/news/url/pomer-hersonskij-likar-jurij-zimin-jakogo-poraniv-rosijskij-dron",
         "https://intent.press/news/war/2026/likar-z-khersona-potrapiv-pid-udar-rf-ta-pomer-vid-tiazhkikh-travm"
       ],
-      "archive": "october",
+      "source_page": "october",
       "match_status": "exact_source_url_match",
       "matched_ledger_incidents": [
         {

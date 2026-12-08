@@ -73,7 +73,7 @@ Multiple methods are separated by semicolons. The separate `evidence_strength` f
 - Chabany appears as three deaths at 99→102, is removed at 103→100, then re-enters at 118→121. Each dashboard-changing commit has its own row. No structured incident record exists.
 - The 82→85 step repeats two Desniansky deaths already in the ≈82 baseline.
 - The 85→89 step names five distinct new deaths against a displayed increase of four.
-- The 105→107 step repeats two Sviatoshynsky deaths already named in the preceding 100→105 step.
+- The 100→103 step adds three Kramatorsk heating-network workers. The 103→105 step adds two Sviatoshynsky deaths. The 105→107 step repeats those same two Sviatoshynsky deaths.
 - The 107→116 update text names nine deaths in Sloviansk and two in Korotych, while the displayed figure rises by nine. The −2 remainder is retained, not reassigned.
 - The 121→123 movement is a scope/method change. No two incident deaths have been assigned to it.
 - The 143→146 movement names three Donetsk-region deaths but does not identify the incidents in the update text. They remain unmatched rather than being assigned by guess.

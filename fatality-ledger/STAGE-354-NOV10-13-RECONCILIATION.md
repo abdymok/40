@@ -60,7 +60,7 @@ Disposition: the Nov. 9 dashboard increment was provisional and reversed before 
 
 ## Validation and limits
 
-The exact incident and revision IDs were checked against the 243-record `incidents.json` in the working branch. The dated revision increments for 10–12 Nov. sum to 22, matching the 11 dashboard transitions in this block.
+The exact incident and revision IDs were checked against the 243-record `incidents.json` in the working branch. The dated revision increments for 10–13 Nov. sum to 27, matching the 15 dashboard transitions in this block.
 
 This is a block-level reconciliation only. It does not validate the remaining Nov. 14–Dec. 8 transitions, nor does it replace the full 139-row generated transition candidate file reported in the interrupted session.
 

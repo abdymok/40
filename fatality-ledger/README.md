@@ -185,3 +185,8 @@ The broad v1 map register now carries all 253 rows from the flat incident regist
 ## Stage 349 — geographic attribution coverage
 
 Of the 566 documented deaths represented by 240 canonical v1 map records, 542 are attributed to a named settlement, 18 to a named district/community, and 6 to region only. The v1 CSV now labels this source-location precision in `geographic_precision`. These are geographic attribution levels, not verified coordinates. See [Stage 349](STAGE-349-CHECKPOINT.md).
+
+
+## Stage 350 — settlement-centre coordinate lookup
+
+The 218 included canonical records with named-settlement attribution have been consolidated into 90 settlement/region groups, covering 542 documented deaths. A separate [location lookup CSV](fatalities-location-lookup-2026-12-08.csv) now holds source-attributed settlement-centre coordinates, source district context, incident counts and map-display deaths. Seventeen locality groups have sourced settlement-centre coordinates, covering 413 deaths. Coordinates remain blank for 73 groups covering 129 deaths. Every populated coordinate is a locality reference, not an attack location. Labels such as "Near" locations, administrative communities and compound location descriptions remain un-geocoded. The 18 district/community-only deaths and six region-only deaths are not plotted as settlement points. See [Stage 350](STAGE-350-CHECKPOINT.md).

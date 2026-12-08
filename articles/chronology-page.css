@@ -197,7 +197,7 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
   body.infrastructure-page .day-heading{scroll-margin-top:50px}
 }
 @media (min-width:900px){
-  body.infrastructure-page main>.source-cutline{max-width:520px}
+  body.infrastructure-page main>.source-cutline{max-width:720px}
 }
 body.infrastructure-page .chrono-bar .day-jump .month-label{font-size:12px}
 body.infrastructure-page .dashboard-value .u{font-size:12px}

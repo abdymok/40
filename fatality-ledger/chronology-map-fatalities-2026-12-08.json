@@ -11,7 +11,7 @@
   "method": {
     "exact_chronology_link": "A chronology entry and ledger incident share at least one absolute source URL after trailing-slash normalization.",
     "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum. Link coverage is separately classified as exact source-URL, date-and-place candidate, or no chronology candidate. Only the exact source-URL group is a confirmed technical link; candidate and no-link groups remain review work.",
-    "unmatched_link": "Date-and-place matches are review leads, not confirmed links. Records without an exact or reviewed chronology link remain held from the map-ready layer. A secondary discovery pass also records settlement-text candidates within two days of the ledger incident date. These are lower-confidence leads only; broad regional articles, daily roundups and delayed death reports can create false matches.",
+    "unmatched_link": "Unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only; broad regional articles, daily roundups and delayed death reports can create false matches. They must be reviewed before being treated as links.",
     "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports are not additional incidents.",
     "geography": "Coordinates are intentionally null. Map precision must not exceed the location detail supported by the record.",
     "residual": "The difference between the public running minimum and the sum of dated inclusion revisions is retained as an unallocated reconciliation residual. It is not distributed across locations or converted into invented markers."
@@ -32,12 +32,12 @@
     "link_coverage": {
       "exact_source_url_linked_public_records": 148,
       "exact_source_url_linked_public_deaths": 377,
-      "same_day_date_and_place_candidate_public_records": 25,
-      "same_day_date_and_place_candidate_public_deaths": 38,
-      "near_date_1_to_2_day_candidate_public_records": 18,
-      "near_date_1_to_2_day_candidate_public_deaths": 27,
-      "public_records_without_any_date_place_candidate": 22,
-      "public_deaths_without_any_date_place_candidate": 26,
+      "same_day_date_and_location_candidate_public_records": 25,
+      "same_day_date_and_location_candidate_public_deaths": 33,
+      "within_two_day_date_and_location_candidate_public_records": 18,
+      "within_two_day_date_and_location_candidate_public_deaths": 27,
+      "public_records_without_date_location_candidate": 22,
+      "public_deaths_without_date_location_candidate": 31,
       "ledger_records_without_dated_public_inclusion": 25,
       "final_documented_deaths_in_those_records": 41
     }
@@ -169,7 +169,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -188,9 +188,7 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_only",
       "incident_description": "Russian drone strike hit a 12-storey residential building in Kyiv's Desniansky district, killing two people and injuring 11. Emergency workers rescued 14 people from the building.",
-      "chronology_ids": [
-        "2026-10-07-obolon-podil"
-      ],
+      "chronology_ids": [],
       "chronology_titles": [
         "Related dispatch: Indian summer"
       ],
@@ -206,7 +204,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -269,8 +267,7 @@
       "evidence_classification": "media_reported",
       "incident_description": "Russian drone struck a four-storey commercial building in Kyiv's Solomiansky district, killing three people and injuring two. The initial update reported two bodies found; a third victim later died in hospital. This is separate from the one person killed in an earlier citywide attack update on the morning of Oct. 8.",
       "chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220",
-        "2026-10-08-kyiv-casualties-1052"
+        "2026-10-08-solomiansky-shop-1220"
       ],
       "chronology_titles": [
         "Mayor reports two killed in Solomiansky shop-building strike",
@@ -287,7 +284,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -316,7 +313,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -452,7 +449,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-15"
@@ -580,7 +577,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-16"
@@ -791,7 +788,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -896,7 +893,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -943,7 +940,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1008,7 +1005,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian forces attacked Zaporizhia with four Banderol missiles on Oct. 22. A strike near a private residential area killed a 37-year-old man, his 38-year-old wife and a 69-year-old woman, according to the regional administration and police.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-21-energy-attacks-koretsky"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1021,7 +1020,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-22"
@@ -1040,7 +1039,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian forces attacked enterprises in Chernihiv on Oct. 23, killing one person and injuring 25. Chernihiv City Military Administration head Dmytro Bryzhynskyi reported the fatality. Initial reports identified a Nova Poshta terminal among the targeted facilities; later reporting described damage to an industrial enterprise. The victim's identity and exact facility are not established in the available reports.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-21-energy-attacks-koretsky"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1053,7 +1054,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1072,7 +1073,12 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian attack on Dnipro on Oct. 23 damaged infrastructure, businesses, private homes and cars, killing one person and injuring eight. The regional administration confirmed the death in its Oct. 23 casualty update.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-25-dnipropetrovsk-synelnykove-strike",
+        "2026-10-25-russia-answers-diplomacy",
+        "2026-10-22-kyiv-ballistic-missile-attack",
+        "2026-10-21-kyiv-evening-ballistic-attack"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1082,7 +1088,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1111,7 +1117,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1141,7 +1147,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1198,7 +1204,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian shelling killed one person in Yarova, in Lyman community, on Oct. 24. Donetsk Regional Military Administration head Vadym Filashkin reported the death in his Oct. 25 morning casualty update.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-22-kharkiv-lymanivka-civilian-death"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1208,7 +1216,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1278,7 +1286,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1348,7 +1356,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1367,7 +1375,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_only",
       "incident_description": "Russian drone attack on Pavlohrad killed DTEK miner Valentyn Kotelevskyi, 41. DTEK confirmed the death on Oct. 26; the project methodology says this corresponds to the Pavlohrad death already reported by the regional administration and included in the baseline.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-28-power-cuts"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1377,7 +1387,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1468,7 +1478,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian forces launched four strikes on Yasnohirka on Oct. 26, killing one person and injuring 10, including a 13-year-old girl. The Kramatorsk City Military Administration and Donetsk Regional Military Administration reported the fatality.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-27-donetsk-region-attacks"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1479,7 +1491,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1821,7 +1833,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-10-30"
@@ -1910,7 +1922,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -1929,7 +1941,10 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian aerial bombs struck two parts of Sloviansk on Oct. 30, damaging about 30 private houses, an apartment building, a post office and a petrol station. A Russian FPV drone also struck a car carrying a 16-year-old railway-college student and his parents. Two people were killed: the boy and a 73-year-old man. Twelve people were injured.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-01-kramatorsk-strikes",
+        "2026-10-28-donetsk-civilian-casualties"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -1940,7 +1955,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -1969,7 +1984,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -1999,7 +2014,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2018,7 +2033,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian overnight drone attacks on Dnipro district communities on Oct. 31 killed one person. The regional administration reported strikes on Slobozhanske, Petrykivka and Tsarychanka communities; the victim's exact settlement was not identified.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-10-30-day-of-mourning"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2030,7 +2047,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2049,7 +2066,10 @@
       "scope_classification": "non_combatant_emergency_personnel",
       "evidence_classification": "media_reported",
       "incident_description": "A Russian drone struck a police service vehicle near Komyshuvakha on Nov. 1, seriously injuring two police officers, Oleh Dubetskyi and Serhii Berezhko. Both officers died in hospital on Nov. 4. This is a separate incident from the Nov. 2 humanitarian-hub strike in Komyshuvakha and is not included in that incident's 72 deaths.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-03-komyshuvakha-death-toll",
+        "2026-10-30-day-of-mourning"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2060,7 +2080,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2090,7 +2110,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2120,7 +2140,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2139,7 +2159,11 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian FPV drone attacks in Kramatorsk killed one civilian and damaged four civilian vehicles.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-03-yasnohirka-woman-killed",
+        "2026-11-01-kramatorsk-strikes"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2150,7 +2174,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2169,7 +2193,10 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian guided aerial bombs struck residential areas in Sloviansk, killing one woman and injuring six people.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-01-kramatorsk-strikes"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2180,7 +2207,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2210,7 +2237,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-02"
@@ -2391,7 +2418,9 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian forces dropped four guided aerial bombs on a residential area in Yasnohirka, killing a 48-year-old woman and injuring five people.",
       "chronology_ids": [
-        "2026-11-03-yasnohirka-woman-killed"
+        "2026-11-03-yasnohirka-woman-killed",
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-04-donetsk-four-killed"
       ],
       "chronology_titles": [
         "Russian bombs kill woman in Yasnohirka, injure five"
@@ -2406,7 +2435,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2441,7 +2470,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2787,7 +2816,10 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian guided-bomb strikes in Bilenke killed one person on Nov. 7 and injured two. The regional administration described two strikes in the settlement.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-08-donetsk-region-attacks-five-killed",
+        "2026-11-05-zaporizhia-attacks"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2797,7 +2829,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -2816,7 +2848,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "A Russian guided aerial bomb killed one person in Druzhkivka on Nov. 7.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-08-donetsk-region-attacks-five-killed"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2826,7 +2860,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -2845,7 +2879,11 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian attacks in Kramatorsk on Nov. 7 killed three people. The regional administration's next-morning report describes six strikes in the city, including guided bombs and an FPV drone; the source does not allocate the three deaths to individual strikes.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-09-donetsk-three-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed",
+        "2026-11-05-kramatorsk-fpv-kills-man"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2855,7 +2893,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -2946,7 +2984,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian drone attack in Lypova Dolyna community killed a 52-year-old man during the Nov. 6–7 reporting period.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-06-lypova-dolyna-man-killed"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -2956,7 +2996,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-07"
@@ -2992,7 +3032,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -3049,7 +3089,9 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian attacks in Kramatorsk on Nov. 9 killed two people. The regional administration's next-morning report describes seven strikes, including FPV-drone attacks. The source does not allocate the two deaths to individual strikes.",
       "chronology_ids": [
-        "2026-11-09-donetsk-three-killed"
+        "2026-11-09-donetsk-three-killed",
+        "2026-11-11-donetsk-two-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed"
       ],
       "chronology_titles": [
         "Russian attacks kill three in Donetsk region"
@@ -3064,7 +3106,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-10"
@@ -3084,7 +3126,9 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian attacks in Sloviansk on Nov. 9 killed one person and injured one. The regional administration's next-morning report identifies this death separately from two deaths in Kramatorsk.",
       "chronology_ids": [
-        "2026-11-09-donetsk-three-killed"
+        "2026-11-09-donetsk-three-killed",
+        "2026-11-11-donetsk-two-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed"
       ],
       "chronology_titles": [
         "Russian attacks kill three in Donetsk region"
@@ -3099,7 +3143,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-10"
@@ -3224,7 +3268,10 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian attacks on Dnipro city on Nov. 10 killed three people and injured others. National Police reported damage to enterprises, infrastructure and a private house; the available summary does not allocate the three deaths to individual strikes.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-11-dnipropetrovsk-four-killed",
+        "2026-11-08-dnipropetrovsk-attacks-two-killed"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -3234,7 +3281,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3639,7 +3686,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -3668,7 +3715,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -3749,7 +3796,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-13"
@@ -3831,7 +3878,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -4158,7 +4205,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4215,7 +4262,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
       "incident_description": "Russian attacks on Sloviansk on Nov. 16 killed two people. The National Police's Nov. 18 regional report identifies two deaths in Sloviansk, one in Yasnohirka and one in Shabelkivka.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-18-donetsk-four-killed"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -4225,7 +4274,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -4411,7 +4460,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4440,7 +4489,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4690,7 +4739,8 @@
       "evidence_classification": "media_reported",
       "incident_description": "Russian attack on a non-residential building in Kyiv's Obolonsky district killed two people and injured one. Rescuers freed a person trapped under the rubble. This incident is separate from the Nov. 16 ballistic attack on Kyiv's bridges and from the later Nov. 20 ballistic strike.",
       "chronology_ids": [
-        "2026-11-17-kyiv-obolon-warehouse-fatalities"
+        "2026-11-17-kyiv-obolon-warehouse-fatalities",
+        "2026-11-19-kyiv-drone-attack"
       ],
       "chronology_titles": [
         "Russian attack kills two in Obolonsky district of Kyiv"
@@ -4707,7 +4757,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4743,7 +4793,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -5035,7 +5085,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian attacks in Nikopol district on Nov. 20 killed one person. The regional administration reported attacks on Nikopol city and the Marhanets, Myrove, Pokrovske and Chervonohryhorivka communities but did not identify the victim's exact settlement or strike site.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-20-nikopol-district-fatality"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -5045,7 +5097,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5142,7 +5194,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian attacks across Zaporizhia city and Zaporizhia district during the 24 hours before the Nov. 21 regional bulletin killed two people and injured 22. The regional report covered 489 strikes on 48 settlements and did not allocate the two deaths to individual locations or strikes; this record preserves that source-defined attack cluster.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-22-zaporizhia-enterprise-fatality"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -5152,7 +5206,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5208,7 +5262,10 @@
       "evidence_classification": "media_reported",
       "incident_description": "Russian attacks on Dnipro on Nov. 22 killed a woman and damaged residential buildings and infrastructure. This is separate from the Nov. 3, Nov. 10 and Nov. 16 Dnipro incidents.",
       "chronology_ids": [
-        "2026-11-22-dnipro-energy-infrastructure-attack"
+        "2026-11-22-dnipro-energy-infrastructure-attack",
+        "2026-11-23-dnipropetrovsk-two-killed",
+        "2026-11-21-kryvyi-rih-ballistic-strike",
+        "2026-11-20-nikopol-district-fatality"
       ],
       "chronology_titles": [
         "Russian attacks kill woman, damage Dnipro energy site"
@@ -5224,7 +5281,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5286,7 +5343,9 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "Russian attack damaged a private house in Bila Tserkva district and killed a man whose body was recovered from beneath the rubble. Four other people were injured. This is separate from the Nov. 25 fatal drone attack elsewhere in the district.",
-      "chronology_ids": [],
+      "chronology_ids": [
+        "2026-11-22-bila-tserkva-district-drone-strike"
+      ],
       "chronology_titles": [],
       "chronology_source_urls": [],
       "ledger_source_urls": [
@@ -5296,7 +5355,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5437,7 +5496,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5457,7 +5516,10 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian guided aerial bomb struck an enterprise in Zaporizhia, killing a 40-year-old man and injuring a 36-year-old man. This is the fatality reported in the separate Zavodskyi-district update and is counted once, not as an additional sixth incident.",
       "chronology_ids": [
-        "2026-11-22-zaporizhia-enterprise-fatality"
+        "2026-11-22-zaporizhia-enterprise-fatality",
+        "2026-11-24-zaporizhia-residential-strike",
+        "2026-11-23-zaporizhia-clinic-strike",
+        "2026-11-21-zaporizhia-region-attacks"
       ],
       "chronology_titles": [
         "Russian bomb on Zaporizhia enterprise kills worker"
@@ -5473,7 +5535,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5510,7 +5572,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-23"
@@ -5547,7 +5609,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-23"
@@ -5605,7 +5667,8 @@
       "evidence_classification": "official_and_media",
       "incident_description": "A 69-year-old man died in hospital on Nov. 25 after being wounded in a Russian drone attack in Seredyno-Budska community on Nov. 23.",
       "chronology_ids": [
-        "2026-11-23-sumy-seredyno-budska-casualties"
+        "2026-11-23-sumy-seredyno-budska-casualties",
+        "2026-11-25-sumy-drone-attacks"
       ],
       "chronology_titles": [
         "Man dies after Nov. 23 drone attack in Sumy region"
@@ -5620,7 +5683,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -5808,7 +5871,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -5838,7 +5901,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "no_chronology_link_found",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -6611,7 +6674,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-28"
@@ -6785,7 +6848,8 @@
       "evidence_classification": "official_and_media",
       "incident_description": "A Russian FPV drone struck a shop in Kramatorsk on Nov. 29, killing a woman, according to Donetsk Regional Police.",
       "chronology_ids": [
-        "2026-11-29-kramatorsk-shop-fpv-woman-killed"
+        "2026-11-29-kramatorsk-shop-fpv-woman-killed",
+        "2026-11-30-krasnotorka-drone-car-three-killed"
       ],
       "chronology_titles": [
         "Russian FPV drone kills woman in Kramatorsk"
@@ -6800,7 +6864,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "same_day_date_and_location_candidate",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-29"
@@ -7117,11 +7181,7 @@
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
       "incident_description": "A Russian combined missile and drone attack on Kyiv on Dec. 1 killed five people. Kyiv Mayor Vitali Klitschko confirmed the final toll of five; earlier interim reports of four were superseded.",
-      "chronology_ids": [
-        "2026-12-01-kyiv-afternoon-casualties",
-        "2026-12-01-zelenskyy-attack-aftermath",
-        "2026-12-01-kyiv-mayor-morning-attack"
-      ],
+      "chronology_ids": [],
       "chronology_titles": [
         "Klitschko reports 58 injured in Kyiv attacks",
         "Z reports five killed in Kyiv, bridge hit in Cherkasy",
@@ -7139,7 +7199,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "date_and_place_candidate",
+      "chronology_link_status": "no_chronology_candidate_found",
       "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-12-01"
@@ -9221,10 +9281,7 @@
         "2026-10-07-obolon-podil"
       ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220",
-        "2026-10-08-kyiv-casualties-1052"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
@@ -9240,14 +9297,9 @@
         "https://t.me/dsns_telegram/76916",
         "https://t.me/dsns_telegram/76920"
       ],
-      "candidate_chronology_ids": [
-        "2026-10-07-obolon-podil"
-      ],
+      "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220",
-        "2026-10-08-kyiv-casualties-1052"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
@@ -9285,14 +9337,9 @@
         "https://kyiv.npu.gov.ua/news/troie-liudei-zahynuly-unaslidok-rosiiskoho-udaru-po-budivli-mahazynu-u-solomianskomu-raioni",
         "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-8-zhovtnia-informatsiia-onovliuietsia"
       ],
-      "candidate_chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220",
-        "2026-10-08-kyiv-casualties-1052"
-      ],
+      "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-07-obolon-podil"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
@@ -9310,13 +9357,10 @@
         "https://en.interfax.com.ua/news/general/1216340.html"
       ],
       "candidate_chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220",
-        "2026-10-08-kyiv-casualties-1052"
+        "2026-10-08-solomiansky-shop-1220"
       ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-07-obolon-podil"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
@@ -9437,15 +9481,10 @@
         "https://www.ukrinform.net/amp/rubric-ato/4173748-death-toll-rises-to-two-after-strike-on-25-storey-building-in-kyivs-darnytskyi-district.html"
       ],
       "candidate_chronology_ids": [
-        "2026-10-12-13-kharkiv-strikes",
         "2026-10-12-13-kyiv-overnight-attack"
       ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-14-kyiv-ballistic-threat-explosions-0643",
-        "2026-10-14-kyiv-overnight-attack-casualties-energy",
-        "2026-10-13-kyiv-ballistic-strike"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
@@ -9551,9 +9590,7 @@
         "https://ck-oda.gov.ua/novyny-cherkaskoyi-oblasti/naslidky-rosijskyh-atak-na-uman-postrazhdala-czyvilna-infrastruktura/",
         "https://interfax.com.ua/news/general/1223704.html"
       ],
-      "candidate_chronology_ids": [
-        "2026-10-21-energy-attacks-koretsky"
-      ],
+      "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
       "near_date_candidate_chronology_ids": []
     },
@@ -9824,7 +9861,9 @@
       ],
       "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": []
+      "near_date_candidate_chronology_ids": [
+        "2026-10-22-kharkiv-lymanivka-civilian-death"
+      ]
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
@@ -9963,10 +10002,7 @@
       ],
       "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-10-30-day-of-mourning",
-        "2026-10-28-power-cuts"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
@@ -10063,7 +10099,9 @@
       ],
       "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": []
+      "near_date_candidate_chronology_ids": [
+        "2026-10-30-day-of-mourning"
+      ]
     },
     {
       "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
@@ -10083,7 +10121,8 @@
       "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
       "near_date_candidate_chronology_ids": [
-        "2026-11-03-komyshuvakha-death-toll"
+        "2026-11-03-komyshuvakha-death-toll",
+        "2026-10-30-day-of-mourning"
       ]
     },
     {
@@ -10576,8 +10615,7 @@
       ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
       "near_date_candidate_chronology_ids": [
-        "2026-11-19-kyiv-drone-attack",
-        "2026-11-19-horenychi-woman-killed"
+        "2026-11-19-kyiv-drone-attack"
       ]
     },
     {
@@ -10615,7 +10653,9 @@
         "https://www.pravda.com.ua/eng/news/2026/11/20/8063864/",
         "https://en.lb.ua/news/2026/11/20/50818_russian_forces_strike.html"
       ],
-      "candidate_chronology_ids": [],
+      "candidate_chronology_ids": [
+        "2026-11-20-nikopol-district-fatality"
+      ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
       "near_date_candidate_chronology_ids": []
     },
@@ -10677,7 +10717,9 @@
         "https://www.ukrinform.net/amp/rubric-ato/4187458-man-killed-in-russian-attack-in-bila-tserkva-district.html",
         "https://www.radiosvoboda.org/a/33903588.html"
       ],
-      "candidate_chronology_ids": [],
+      "candidate_chronology_ids": [
+        "2026-11-22-bila-tserkva-district-drone-strike"
+      ],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
       "near_date_candidate_chronology_ids": []
     },
@@ -10826,11 +10868,7 @@
       ],
       "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-11-25-sumy-drone-attacks",
-        "2026-11-23-sumy-seredyno-budska-casualties",
-        "2026-11-22-novoslobidska-drone-explosion"
-      ]
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
@@ -10888,26 +10926,9 @@
         "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
         "https://en.interfax.com.ua/news/general/1245299-amp.html"
       ],
-      "candidate_chronology_ids": [
-        "2026-12-01-kyiv-afternoon-casualties",
-        "2026-12-01-zelenskyy-attack-aftermath",
-        "2026-12-01-kyiv-mayor-morning-attack"
-      ],
+      "candidate_chronology_ids": [],
       "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
-      "near_date_candidate_chronology_ids": [
-        "2026-12-03-kyiv-attack-toll-rises-five",
-        "2026-12-03-kyiv-day-of-mourning-dec-4",
-        "2026-12-03-kyiv-region-attack-kills-one",
-        "2026-12-03-oasis-shopping-centre-four-killed",
-        "2026-12-03-dec-2-attack-wrap-up",
-        "2026-12-02-kyiv-attack-toll-eight",
-        "2026-12-02-national-opera-german-embassy-damaged",
-        "2026-12-02-holosiivsky-district-three-killed",
-        "2026-12-02-z-statement-eight-killed",
-        "2026-12-02-kyiv-holosiivsky-debris-strike-two-killed",
-        "2026-12-02-russian-warning-german-embassy-strike",
-        "2026-12-02-kyiv-attack-four-killed"
-      ]
+      "near_date_candidate_chronology_ids": []
     }
   ]
 }

@@ -13,10 +13,10 @@
     "fatality_keyword_candidates": 230,
     "exact_url_or_manual_identity_matched_chronology_entries": 222,
     "unmatched_chronology_entries": 8,
-    "unique_ledger_incidents_linked": 212,
-    "final_documented_deaths_in_unique_linked_ledger_incidents": 516,
+    "unique_ledger_incidents_linked": 213,
+    "final_documented_deaths_in_unique_linked_ledger_incidents": 517,
     "ledger_incident_records_total": 243,
-    "manual_incident_identity_links": 100,
+    "manual_incident_identity_links": 101,
     "excluded_or_context_entries": 7,
     "unmatched_needing_review": 1
   },
@@ -2048,7 +2048,7 @@
         "https://www.pravda.com.ua/eng/news/2026/11/24/8064502"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
@@ -2059,8 +2059,19 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
+        },
+        {
+          "incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
+          "incident_date": "2026-11-24",
+          "settlement": "Podilsk",
+          "district": null,
+          "region": "Odesa region",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "The chronology text explicitly identifies two deaths in the Nov. 24 evening Odesa-region attacks: a 41-year-old man in Odesa district and a 17-year-old boy in Podilsk. The ledger records these as separate incidents. This entry is therefore linked to both records, not just the Odesa district death."
     },
     {
       "chronology_id": "2026-11-24-zhytomyr-civilian-energy-attacks",

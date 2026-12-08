@@ -13,7 +13,7 @@ Read [Stage 359 — Nov. 21–26 exact transition crosswalk](STAGE-359-NOV21-26-
 - Dymer's successive tolls remain one incident with separate revisions. The first two deaths share one ledger revision and are split across two dashboard transitions.
 - The Nov. 22 Zaporizhia enterprise worker is a delayed dashboard catch-up at 402→403 on Nov. 24, while its ledger effective date is Nov. 22.
 - The 45-death aggregate residual remains unallocated.
-- Three Nov. 26-effective contributions still need later dashboard-transition mapping: the Kharkiv Kyivskyi-district private-house death, the Nov. 24 Horodnia enterprise death and the Kramatorsk off-duty rescuer. The separate Nov. 25 Horodnia sawmill death remains excluded.
+- Three Nov. 26-effective contributions still need later dashboard-transition mapping: the Nov. 26 Odesa-region overnight death, the Nov. 24 Horodnia enterprise death and the Kramatorsk off-duty rescuer. The Kharkiv 86-year-old woman's single death is already allocated to 421→426 after the location correction to the private house. The separate Nov. 25 Horodnia sawmill death remains excluded.
 
 ### Immediate next action
 

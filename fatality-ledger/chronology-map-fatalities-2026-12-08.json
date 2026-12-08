@@ -11,7 +11,7 @@
   "method": {
     "exact_chronology_link": "A chronology entry and ledger incident share at least one absolute source URL after trailing-slash normalization.",
     "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum. Link coverage is separately classified as exact source-URL, date-and-place candidate, or no chronology candidate. Only the exact source-URL group is a confirmed technical link; candidate and no-link groups remain review work.",
-    "unmatched_link": "Date-and-place matches are review leads, not confirmed links. Records without an exact or reviewed chronology link remain held from the map-ready layer.",
+    "unmatched_link": "Date-and-place matches are review leads, not confirmed links. Records without an exact or reviewed chronology link remain held from the map-ready layer. A secondary discovery pass also records settlement-text candidates within two days of the ledger incident date. These are lower-confidence leads only; broad regional articles, daily roundups and delayed death reports can create false matches.",
     "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports are not additional incidents.",
     "geography": "Coordinates are intentionally null. Map precision must not exceed the location detail supported by the record.",
     "residual": "The difference between the public running minimum and the sum of dated inclusion revisions is retained as an unallocated reconciliation residual. It is not distributed across locations or converted into invented markers."
@@ -32,10 +32,12 @@
     "link_coverage": {
       "exact_source_url_linked_public_records": 148,
       "exact_source_url_linked_public_deaths": 377,
-      "date_and_place_candidate_public_records": 25,
-      "date_and_place_candidate_public_deaths": 38,
-      "public_records_without_chronology_candidate": 40,
-      "public_deaths_without_chronology_candidate": 53,
+      "same_day_date_and_place_candidate_public_records": 25,
+      "same_day_date_and_place_candidate_public_deaths": 38,
+      "near_date_1_to_2_day_candidate_public_records": 18,
+      "near_date_1_to_2_day_candidate_public_deaths": 27,
+      "public_records_without_any_date_place_candidate": 22,
+      "public_deaths_without_any_date_place_candidate": 26,
       "ledger_records_without_dated_public_inclusion": 25,
       "final_documented_deaths_in_those_records": 41
     }
@@ -9198,7 +9200,8 @@
         "https://censor.net/en/news/4026876/russia-struck-ambulances-in-kramatorsk-with-fpv-drones-one-dead-and-several-injured"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-07-ATTACK",
@@ -9217,7 +9220,11 @@
       "candidate_chronology_ids": [
         "2026-10-07-obolon-podil"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-08-solomiansky-shop-1220",
+        "2026-10-08-kyiv-casualties-1052"
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
@@ -9236,7 +9243,11 @@
       "candidate_chronology_ids": [
         "2026-10-07-obolon-podil"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-08-solomiansky-shop-1220",
+        "2026-10-08-kyiv-casualties-1052"
+      ]
     },
     {
       "incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
@@ -9255,7 +9266,8 @@
         "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
@@ -9277,7 +9289,10 @@
         "2026-10-08-solomiansky-shop-1220",
         "2026-10-08-kyiv-casualties-1052"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-07-obolon-podil"
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
@@ -9298,7 +9313,10 @@
         "2026-10-08-solomiansky-shop-1220",
         "2026-10-08-kyiv-casualties-1052"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-07-obolon-podil"
+      ]
     },
     {
       "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
@@ -9316,7 +9334,8 @@
         "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
@@ -9335,7 +9354,10 @@
         "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-08-kramatorsk-1000"
+      ]
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
@@ -9353,7 +9375,10 @@
         "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-10-zaporizhia-strike"
+      ]
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
@@ -9370,7 +9395,8 @@
         "https://www.ukrinform.ua/rubric-regions/4173032-na-dnipropetrovini-cerez-vorozu-ataku-zaginuv-hlopcik-se-dvoe-ditej-poraneni.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
@@ -9390,7 +9416,10 @@
       "candidate_chronology_ids": [
         "2026-10-12-13-kharkiv-strikes"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-13-energy-targets-overnight-pause"
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
@@ -9411,7 +9440,12 @@
         "2026-10-12-13-kharkiv-strikes",
         "2026-10-12-13-kyiv-overnight-attack"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-14-kyiv-ballistic-threat-explosions-0643",
+        "2026-10-14-kyiv-overnight-attack-casualties-energy",
+        "2026-10-13-kyiv-ballistic-strike"
+      ]
     },
     {
       "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
@@ -9428,7 +9462,8 @@
         "https://t.me/kroprada/50389"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE",
@@ -9448,7 +9483,8 @@
       "candidate_chronology_ids": [
         "2026-10-16-russian-attacks-across-ukraine"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
@@ -9468,7 +9504,8 @@
       "candidate_chronology_ids": [
         "2026-10-17-sloviansk-air-strike-toll"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
@@ -9491,7 +9528,8 @@
         "https://ukraine-evidence.org/case-files/cf-15"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
@@ -9516,7 +9554,8 @@
       "candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
@@ -9535,7 +9574,8 @@
         "https://dn.gov.ua/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-22-zhovtnia"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
@@ -9556,7 +9596,8 @@
       "candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
@@ -9573,7 +9614,8 @@
         "https://t.me/police_zp_news/27348"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
@@ -9590,7 +9632,8 @@
         "https://t.me/police_zp_news/27348"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
@@ -9607,7 +9650,8 @@
         "https://zmina.info/en/news-en/at-least-10-killed-and-over-100-injured-in-widespread-russian-attacks-across-ukraine-on-22-october-2026/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
@@ -9627,7 +9671,10 @@
         "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-23-zhovtnia"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-20-kramatorsk-chp-workers-killed"
+      ]
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
@@ -9652,7 +9699,8 @@
       "candidate_chronology_ids": [
         "2026-10-22-kharkiv-lymanivka-civilian-death"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
@@ -9672,7 +9720,10 @@
         "https://t.me/zoda_gov_ua/68556"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-21-energy-attacks-koretsky"
+      ]
     },
     {
       "incident_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE",
@@ -9692,7 +9743,10 @@
         "https://www.ukrinform.net/rubric-ato/4177732-one-killed-18-injured-in-russian-attacks-in-chernihiv-region-over-past-day.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-21-energy-attacks-koretsky"
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
@@ -9709,7 +9763,13 @@
         "https://en.lb.ua/news/2026/10/24/46422_occupiers_launch_nearly_10_drone.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-25-dnipropetrovsk-synelnykove-strike",
+        "2026-10-25-russia-answers-diplomacy",
+        "2026-10-22-kyiv-ballistic-missile-attack",
+        "2026-10-21-kyiv-evening-ballistic-attack"
+      ]
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE",
@@ -9726,7 +9786,8 @@
         "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE",
@@ -9744,7 +9805,8 @@
         "https://kyivindependent.com/russian-attacks-kill-4-injure-78-across-ukraine-over-past-day-as-drone-strikes-kyiv-residential-building-in-the-morning/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-YAROVA-2026-10-24-SHELLING",
@@ -9761,7 +9823,8 @@
         "https://en.h.ua/2026/10/25/russian-attacks-donetsk-region-casualties-evacuations"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
@@ -9778,7 +9841,11 @@
         "https://www.ukrinform.net/amp/rubric-ato/4177789-russian-missile-strike-on-lozova-kills-one-person-and-injures-two-others.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-25-kharkiv-strikes",
+        "2026-10-22-kharkiv-lymanivka-civilian-death"
+      ]
     },
     {
       "incident_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
@@ -9795,7 +9862,8 @@
         "https://www.pravda.com.ua/eng/news/2026/10/24/8059548/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
@@ -9812,7 +9880,8 @@
         "https://interfax.com.ua/news/general/1225739.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
@@ -9832,7 +9901,8 @@
         "https://ukraine-evidence.org/case-files/cf-26"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-PAVLOHRAD-2026-10-26-DTEK-MINER",
@@ -9849,7 +9919,10 @@
         "https://energo.dtek.com/media-center/press/vnaslidok-vorozhoi-ataki-na-pavlograd-zaginuv-shakhtar-vugilnogo-pidpriemstva-dtek-energo-valentin-kotelevsk/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-28-power-cuts"
+      ]
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES",
@@ -9867,7 +9940,10 @@
         "https://euromaidanpress.com/2026/10/26/guided-bombs-on-izium-strikes-on-zaporizhzhia-russian-overnight-attacks-wound-six-later-strikes-kill-three/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-27-donetsk-region-attacks"
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY",
@@ -9886,7 +9962,11 @@
         "https://www.reuters.com/world/ukrainian-capital-kyiv-under-attack-russian-ballistic-missiles-mayor-says-2026-10-29/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-10-30-day-of-mourning",
+        "2026-10-28-power-cuts"
+      ]
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
@@ -9903,7 +9983,8 @@
         "https://dnipro.n-911.com/en/news/u-dnipri-ta-oblasti-vnochi-lunaly-vybukhy-ye-zahybli-ta-poraneni-1680"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-30-ATTACKS",
@@ -9921,7 +10002,11 @@
         "https://en.lb.ua/news/2026/10/31/47398_russian_occupiers_kill_two.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-01-kramatorsk-strikes",
+        "2026-10-28-donetsk-civilian-casualties"
+      ]
     },
     {
       "incident_id": "UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE",
@@ -9938,7 +10023,8 @@
         "https://www.ukrinform.net/amp/rubric-ato/4179779-russian-drone-strikes-enterprise-in-shostka-killing-one-and-injuring-eight.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE",
@@ -9956,7 +10042,8 @@
         "https://zp.npu.gov.ua/news/na-zaporizhzhi-cherez-vorozhi-obstrily-zahynuv-cholovik-shche-dvoie-liudei-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
@@ -9975,7 +10062,8 @@
         "https://suspilne.media/amp/dnipro/1441465-rosijski-vijska-atakuvali-pat-rajoniv-dnipropetrovsini-zaginula-ludina-dvoe-poraneni/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
@@ -9993,7 +10081,10 @@
         "https://www.ukrinform.net/rubric-factcheck/4185957-russians-manipulate-ukrinform-publication-to-cover-up-war-crime-in-komyshuvakha.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-03-komyshuvakha-death-toll"
+      ]
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
@@ -10011,7 +10102,8 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
@@ -10029,7 +10121,8 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
@@ -10047,7 +10140,12 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-03-yasnohirka-woman-killed",
+        "2026-11-01-kramatorsk-strikes"
+      ]
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
@@ -10065,7 +10163,11 @@
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-01-kramatorsk-strikes"
+      ]
     },
     {
       "incident_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS",
@@ -10083,7 +10185,8 @@
         "https://www.ukrinform.net/rubric-ato/4180619-injury-toll-in-russian-strikes-on-izium-rises-to-27-one-killed.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-11-03-FAB-STRIKE",
@@ -10102,7 +10205,11 @@
       "candidate_chronology_ids": [
         "2026-11-03-yasnohirka-woman-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-04-donetsk-four-killed"
+      ]
     },
     {
       "incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
@@ -10121,7 +10228,8 @@
       "candidate_chronology_ids": [
         "2026-11-03-hotiv-child-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-07-GUIDED-BOMBS",
@@ -10138,7 +10246,11 @@
         "https://www.pravda.com.ua/eng/news/2026/11/08/8061775/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-08-donetsk-region-attacks-five-killed",
+        "2026-11-05-zaporizhia-attacks"
+      ]
     },
     {
       "incident_id": "UA-DON-DRUZHKIVKA-2026-11-07-GUIDED-BOMB",
@@ -10155,7 +10267,10 @@
         "https://www.pravda.com.ua/eng/news/2026/11/08/8061775/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-08-donetsk-region-attacks-five-killed"
+      ]
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-07-ATTACK-CLUSTER",
@@ -10172,7 +10287,12 @@
         "https://www.pravda.com.ua/eng/news/2026/11/08/8061775/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-09-donetsk-three-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed",
+        "2026-11-05-kramatorsk-fpv-kills-man"
+      ]
     },
     {
       "incident_id": "UA-SUM-LYPOVA-DOLYNA-2026-11-07-DRONE",
@@ -10189,7 +10309,10 @@
         "https://en.interfax.com.ua/news/general/1232835.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-06-lypova-dolyna-man-killed"
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
@@ -10208,7 +10331,8 @@
       "candidate_chronology_ids": [
         "2026-11-08-dnipropetrovsk-attacks-two-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-09-ATTACKS",
@@ -10227,7 +10351,11 @@
       "candidate_chronology_ids": [
         "2026-11-09-donetsk-three-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-11-donetsk-two-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed"
+      ]
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-09-ATTACKS",
@@ -10246,7 +10374,11 @@
       "candidate_chronology_ids": [
         "2026-11-09-donetsk-three-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-11-donetsk-two-killed",
+        "2026-11-08-donetsk-region-attacks-five-killed"
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
@@ -10263,7 +10395,11 @@
         "https://www.ukrinform.net/rubric-ato/4183486-russian-forces-attack-dnipropetrovsk-region-more-than-30-times-in-one-day-killing-three-and-injuring-five.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-11-dnipropetrovsk-four-killed",
+        "2026-11-08-dnipropetrovsk-attacks-two-killed"
+      ]
     },
     {
       "incident_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
@@ -10280,7 +10416,8 @@
         "https://dn.npu.gov.ua/news/zahynula-liudyna-politsiia-donechchyny-zadokumentuvala-naslidky-rosiiskykh-obstriliv"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KHE-ZOLOTA-BALKA-2026-11-13-DRONE-ATTACK",
@@ -10297,7 +10434,8 @@
         "https://suspilne.media/kherson/1452733-berislavskij-rajon-pid-atakami-rf-dvoe-ludej-zaginuli-se-dvoe-pidirvalisa-na-mini/"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-13-PRIVATE-SECTOR-TEEN",
@@ -10318,7 +10456,8 @@
         "2026-11-13-zaporizhia-bus-woman-dies",
         "2026-11-13-zaporizhia-teen-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER",
@@ -10340,7 +10479,8 @@
         "2026-11-13-zaporizhia-bus-woman-dies",
         "2026-11-13-zaporizhia-teen-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-16-ATTACK",
@@ -10357,7 +10497,8 @@
         "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-17-lystopada"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
@@ -10374,7 +10515,10 @@
         "https://censor.net/ua/n4034334"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-18-donetsk-four-killed"
+      ]
     },
     {
       "incident_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
@@ -10391,7 +10535,8 @@
         "https://www.ukrinform.net/amp/rubric-economy/4185664-korolivskyi-smak-plant-in-kirovohrad-region-destroyed-following-russian-strike.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-MYK-MYKOLAIV-2026-11-16-PORT-INDUSTRIAL-STRIKE",
@@ -10408,7 +10553,8 @@
         "https://en.lb.ua/news/2026/11/17/50220_two_killed_russian_strike.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-KYI-KYIV-OBOLONSKY-2026-11-17-NONRESIDENTIAL-STRIKE",
@@ -10428,7 +10574,11 @@
       "candidate_chronology_ids": [
         "2026-11-17-kyiv-obolon-warehouse-fatalities"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-19-kyiv-drone-attack",
+        "2026-11-19-horenychi-woman-killed"
+      ]
     },
     {
       "incident_id": "UA-VIN-VINNYTSIA-2026-11-17-PARKING-LOT",
@@ -10448,7 +10598,8 @@
       "candidate_chronology_ids": [
         "2026-11-17-vinnytsia-parking-area-fatality"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
@@ -10465,7 +10616,8 @@
         "https://en.lb.ua/news/2026/11/20/50818_russian_forces_strike.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-REGION-2026-11-20-ATTACK-CLUSTER",
@@ -10482,7 +10634,10 @@
         "https://en.lb.ua/news/2026/11/21/50858_two_killed_22_injured_shelling.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-22-zaporizhia-enterprise-fatality"
+      ]
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-22-ATTACKS-WOMAN",
@@ -10501,7 +10656,12 @@
       "candidate_chronology_ids": [
         "2026-11-22-dnipro-energy-infrastructure-attack"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-23-dnipropetrovsk-two-killed",
+        "2026-11-21-kryvyi-rih-ballistic-strike",
+        "2026-11-20-nikopol-district-fatality"
+      ]
     },
     {
       "incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
@@ -10518,7 +10678,8 @@
         "https://www.radiosvoboda.org/a/33903588.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-SUM-NOVOSLOBIDSKA-MAZIVKA-2026-11-22-DRONE-EXPLOSION",
@@ -10537,7 +10698,8 @@
       "candidate_chronology_ids": [
         "2026-11-22-novoslobidska-drone-explosion"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-ZAVODSKY-2026-11-22-ENTERPRISE-GUIDED-BOMB",
@@ -10556,7 +10718,12 @@
       "candidate_chronology_ids": [
         "2026-11-22-zaporizhia-enterprise-fatality"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-24-zaporizhia-residential-strike",
+        "2026-11-23-zaporizhia-clinic-strike",
+        "2026-11-21-zaporizhia-region-attacks"
+      ]
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-2026-11-23-ARTILLERY-45YO",
@@ -10576,7 +10743,8 @@
       "candidate_chronology_ids": [
         "2026-11-23-dnipropetrovsk-two-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-2026-11-23-DRONE-ARTILLERY-62YO",
@@ -10596,7 +10764,8 @@
       "candidate_chronology_ids": [
         "2026-11-23-dnipropetrovsk-two-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE",
@@ -10615,7 +10784,10 @@
       "candidate_chronology_ids": [
         "2026-11-23-sumy-seredyno-budska-casualties"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-25-sumy-drone-attacks"
+      ]
     },
     {
       "incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
@@ -10634,7 +10806,8 @@
       "candidate_chronology_ids": [
         "2026-11-24-odesa-evening-deaths"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-SUM-SUMY-2026-11-24-CAR-FPV",
@@ -10652,7 +10825,12 @@
         "https://en.interfax.com.ua/news/general/1241893.html"
       ],
       "candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-25-sumy-drone-attacks",
+        "2026-11-23-sumy-seredyno-budska-casualties",
+        "2026-11-22-novoslobidska-drone-explosion"
+      ]
     },
     {
       "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
@@ -10671,7 +10849,8 @@
       "candidate_chronology_ids": [
         "2026-11-27-krasnopillia-guided-bomb-woman-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": []
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE",
@@ -10690,7 +10869,10 @@
       "candidate_chronology_ids": [
         "2026-11-29-kramatorsk-shop-fpv-woman-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-11-30-krasnotorka-drone-car-three-killed"
+      ]
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
@@ -10711,7 +10893,21 @@
         "2026-12-01-zelenskyy-attack-aftermath",
         "2026-12-01-kyiv-mayor-morning-attack"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item",
+      "near_date_candidate_chronology_ids": [
+        "2026-12-03-kyiv-attack-toll-rises-five",
+        "2026-12-03-kyiv-day-of-mourning-dec-4",
+        "2026-12-03-kyiv-region-attack-kills-one",
+        "2026-12-03-oasis-shopping-centre-four-killed",
+        "2026-12-03-dec-2-attack-wrap-up",
+        "2026-12-02-kyiv-attack-toll-eight",
+        "2026-12-02-national-opera-german-embassy-damaged",
+        "2026-12-02-holosiivsky-district-three-killed",
+        "2026-12-02-z-statement-eight-killed",
+        "2026-12-02-kyiv-holosiivsky-debris-strike-two-killed",
+        "2026-12-02-russian-warning-german-embassy-strike",
+        "2026-12-02-kyiv-attack-four-killed"
+      ]
     }
   ]
 }

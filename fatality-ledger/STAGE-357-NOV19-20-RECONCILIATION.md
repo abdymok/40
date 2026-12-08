@@ -49,7 +49,7 @@ Several commits in this period only revised update-history wording or brought th
 
 ## Resume point
 
-The reviewed dashboard transition count is now 65 of the 139 Nov.–Dec. candidates: 24 through 9 Nov., 11 in Stage 354, 16 in Stage 355, seven in Stage 356 and seven in Stage 357.
+The reviewed dashboard transition count is now 69 of the 139 Nov.–Dec. candidates: 24 through 9 Nov., 15 in Stage 354, 16 in Stage 355, seven in Stage 356 and seven in Stage 357.
 
 Continue from 21 Nov. Preserve the distinction between incident date, ledger effective date, dashboard snapshot date and Git commit date. Do not merge successive toll revisions into separate incidents.
 

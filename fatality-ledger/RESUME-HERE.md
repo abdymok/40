@@ -1,5 +1,41 @@
 # Reconciliation resume marker — start here
 
+## Stage 358 — current resume point (8 Dec. 2026)
+
+Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed and its integration conflict with `main` is unresolved. Do not merge, rebase destructively or force-push.
+
+Read [Stage 358 — Nov. 21–26 integration](STAGE-358-NOV21-26-INTEGRATION.md), then the existing `NOV21-23-BASELINE-GAP.md`, `NOV22-23-RECONCILIATION.md`, `NOV23-26-RECONCILIATION.md` and `UNRESOLVED-NIKOPOL-2026-11-23.md`. These source-level reconciliations are already saved and should not be repeated.
+
+### Completed and do not repeat
+
+- Stage 353 preserves the interrupted-session handoff: the 165-record revision-history audit was reported complete (159 full, two partial, four supported exclusions), and the increment-based method yields 472 dated public-minimum contributions.
+- Nov. 2–9: 24 transitions, +98 (prior-session completion).
+- Stage 354, Nov. 10–13: 15 transitions, +27. This includes the four late Nov. 13 updates and ends at 297.
+- Stage 355, Nov. 14–17: 16 transitions, +48. Komyshuvakha is one +17 revision, 55→72.
+- Stage 356, Nov. 18: seven transitions, +15.
+- Stage 357, Nov. 19–20: seven transitions, +12. The Nov. 20 Kyiv ballistic attack is one incident with successive +3, +3 and +1 revisions; Lviv is a separate +2 incident.
+- Total commit-level transitions reviewed: 69 of the 139 Nov.–Dec. candidates (24 + 15 + 16 + 7 + 7).
+- Existing Nov. 21–26 source reconciliations establish the method-page subtotal sequence through 421. They are adopted as completed source work, but do not add to the 69 commit-level transition count until the exact Git-history rows are extracted.
+- The method page's corrected Nov. 22 subtotal is 391, not 390. The chronology change log still contains stale intermediate arithmetic (including 392→394 instead of 391→393→395). Do not use those stale values for allocation.
+- The public-minimum bridge contains 216 incident-contribution rows totaling 472, plus a separate unallocated aggregate residual of 45. Do not assign that residual to incidents or people.
+- The historical-inclusion register records zero active investigations and two formally closed indeterminate cases (Oct. 8 Kyiv +1 and Nov. 12 Bilenke +1). Do not reopen without new direct evidence.
+- Chornomorsk remains a partial contribution: one of four. Later deaths remain excluded from the public minimum.
+- The 2 Dec. Kharkiv bus-station dashboard change remains one +6 transition, not two +3 additions.
+
+### Immediate next step
+
+Locate or reconstruct the full 139-row November–December dashboard transition file from Git history. Continue from 21 Nov. using the method page and `public-minimum-bridge-2026-12-08.csv` as allocation references. Preserve commit SHA, commit timestamp, old/new displayed values, sign, snapshot date and linked incident IDs for every row. Keep corrections, reversals, partial contributions and exclusions distinct.
+
+### Preservation and validation
+
+- `main` remains untouched.
+- Original October history remains preserved.
+- Stage 353 records prior validator and GitLab-backup results as reported, not rerun.
+- Stage 352 branch totals (243 canonical incidents / 572 deaths / 759 sources / 320 revisions) and older validator counts (241 pinned incidents) must not be mixed without naming the artifact/version.
+- The complete 139-row transition candidate file is not present in the tracked repository tree. Stage 354–357 CSVs are verified block extracts, not replacements for that full file.
+
+---
+
 ## Stage 357 — current resume point (8 Dec. 2026)
 
 Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed and its integration conflict with `main` is unresolved. Do not merge, rebase destructively or force-push.

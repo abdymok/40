@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import re
 import sys
 from pathlib import Path
@@ -14,6 +15,8 @@ ALLOCATIONS = BASE / "incident-allocations.csv"
 INCIDENTS = BASE / "incident-register.csv"
 UPDATES = BASE / "source-updates.csv"
 GENERATED_HISTORY = BASE / "dashboard-history.csv"
+EFFECTIVE_HISTORY = BASE / "public-effective-date-history.csv"
+LEDGER_JSON = ROOT / "fatality-ledger/incidents.json"
 
 
 def read(path: Path) -> list[dict[str, str]]:
@@ -94,6 +97,121 @@ def main() -> int:
         incident_id = (row.get("incident_id") or "").strip()
         if incident_id and incident_id not in incident_ids:
             errors.append(f"unknown incident ID in allocation {row['allocation_id']}: {incident_id}")
+
+    # Verify the daily effective-date roll-up against every non-null ledger
+    # revision. A revision is an increment, not a cumulative incident toll:
+    # contribution = new_value - old_value.
+    ledger = json.loads(LEDGER_JSON.read_text(encoding="utf-8"))
+    expected_by_date: dict[str, dict] = {}
+    expected_revision_ids: dict[str, set[str]] = {}
+    expected_incident_deltas: dict[str, dict[str, int]] = {}
+    for incident in ledger:
+        incident_id = incident["incident_id"]
+        for revision in incident.get("revision_history", []):
+            effective_date = revision.get("ledger_effective_at")
+            if not effective_date:
+                continue
+            old = number(str(revision.get("old_value") or "0"))
+            new = number(str(revision.get("new_value") or ""))
+            if old is None or new is None:
+                errors.append(f"non-numeric dated revision: {revision.get('revision_id')}")
+                continue
+            delta = new - old
+            bucket = expected_by_date.setdefault(effective_date, {
+                "revision_count": 0, "incident_ids": set(),
+                "positive_delta": 0, "negative_delta": 0, "net_delta": 0,
+            })
+            bucket["revision_count"] += 1
+            bucket["incident_ids"].add(incident_id)
+            bucket["positive_delta"] += max(delta, 0)
+            bucket["negative_delta"] += min(delta, 0)
+            bucket["net_delta"] += delta
+            expected_revision_ids.setdefault(effective_date, set()).add(revision.get("revision_id", ""))
+            expected_incident_deltas.setdefault(effective_date, {})
+            expected_incident_deltas[effective_date][incident_id] = (
+                expected_incident_deltas[effective_date].get(incident_id, 0) + delta
+            )
+
+    effective_rows = read(EFFECTIVE_HISTORY)
+    actual_dates = [r["ledger_effective_date"] for r in effective_rows]
+    if actual_dates != sorted(expected_by_date) or len(actual_dates) != len(set(actual_dates)):
+        errors.append("public-effective-date-history.csv dates do not match pinned ledger dates")
+    cumulative = 0
+    for row in effective_rows:
+        day = row["ledger_effective_date"]
+        expected = expected_by_date.get(day)
+        if expected is None:
+            errors.append(f"unexpected effective-date row: {day}")
+            continue
+        cumulative += expected["net_delta"]
+        checks = {
+            "revision_count": expected["revision_count"],
+            "incident_count": len(expected["incident_ids"]),
+            "positive_delta": expected["positive_delta"],
+            "negative_delta": expected["negative_delta"],
+            "net_public_contribution": expected["net_delta"],
+            "cumulative_dated_contribution": cumulative,
+        }
+        for field, value in checks.items():
+            if number(row.get(field, "")) != value:
+                errors.append(f"effective-date roll-up mismatch {day}: {field}")
+        actual_revision_ids = set(filter(None, row.get("revision_ids", "").split(";")))
+        if actual_revision_ids != expected_revision_ids.get(day, set()):
+            errors.append(f"effective-date revision IDs mismatch: {day}")
+        expected_deltas = {
+            key: value for key, value in expected_incident_deltas.get(day, {}).items() if value
+        }
+        actual_deltas = {}
+        for item in filter(None, row.get("incident_deltas", "").split(";")):
+            if ":" not in item:
+                errors.append(f"malformed incident delta on {day}: {item}")
+                continue
+            key, value = item.rsplit(":", 1)
+            actual_deltas[key] = number(value)
+        if actual_deltas != expected_deltas:
+            errors.append(f"effective-date incident deltas mismatch: {day}")
+
+    # Verify every row classified from pinned revision history. The sum of
+    # dated increments, not the last cumulative new_value, is the contribution.
+    for row in incidents:
+        if row.get("verification") != "pinned_ledger_revision_history":
+            continue
+        incident = next((x for x in ledger if x["incident_id"] == row["incident_id"]), None)
+        if incident is None:
+            errors.append(f"missing pinned ledger incident: {row['incident_id']}")
+            continue
+        dated = [x for x in incident.get("revision_history", []) if x.get("ledger_effective_at")]
+        contribution = sum(
+            number(str(x.get("new_value", ""))) -
+            (number(str(x.get("old_value") or "0")) or 0)
+            for x in dated
+        )
+        final_toll = number(row.get("final_ledger_toll", ""))
+        if contribution is None or final_toll is None:
+            errors.append(f"missing numeric revision contribution: {row['incident_id']}")
+            continue
+        if number(row.get("public_contribution_shown", "")) != contribution:
+            errors.append(f"public contribution does not match dated increments: {row['incident_id']}")
+        if number(row.get("proposed_public_inclusion", "")) != min(contribution, final_toll):
+            errors.append(f"proposed inclusion does not match dated increments: {row['incident_id']}")
+        if number(row.get("ledger_only_remainder", "")) != max(0, final_toll - contribution):
+            errors.append(f"ledger-only remainder does not match dated increments: {row['incident_id']}")
+        if number(row.get("public_excess", "")) != max(0, contribution - final_toll):
+            errors.append(f"public excess does not match dated increments: {row['incident_id']}")
+        expected_ids = [x.get("revision_id", "") for x in dated]
+        actual_ids = list(filter(None, row.get("public_effective_revision_ids", "").split(";")))
+        if actual_ids != expected_ids:
+            errors.append(f"public effective revision IDs mismatch: {row['incident_id']}")
+        expected_dates = sorted({x["ledger_effective_at"] for x in dated})
+        actual_dates = list(filter(None, row.get("public_effective_dates", "").split(";")))
+        if actual_dates != expected_dates:
+            errors.append(f"public effective dates mismatch: {row['incident_id']}")
+        if contribution == final_toll and row.get("public_inclusion_status") != "included_final_toll":
+            errors.append(f"full inclusion status mismatch: {row['incident_id']}")
+        elif 0 < contribution < final_toll and row.get("public_inclusion_status") != "partially_included_ledger_remainder":
+            errors.append(f"partial inclusion status mismatch: {row['incident_id']}")
+        elif contribution == 0 and not row.get("public_inclusion_status", "").startswith("established_exclusion"):
+            errors.append(f"zero-contribution exclusion status mismatch: {row['incident_id']}")
 
     # Split incident slices may not repeat a whole-incident public contribution
     # or whole-incident final toll on every slice.

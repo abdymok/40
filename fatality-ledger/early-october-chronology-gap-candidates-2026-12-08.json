@@ -27,7 +27,8 @@
       "status": "official_source_found",
       "sop_scope": "non-combatant_emergency_personnel",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by direct State Emergency Service report dated Oct. 1: Yevhen Konovalov, a firefighter-rescuer, was killed by an FPV drone while off duty in Marhanets. This is non-combatant emergency personnel under the SOP."
     },
     {
       "candidate_id": "EXT-2026-10-01-VESNIANE-DRONE",
@@ -43,7 +44,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Ukrinform reports the Oct. 1 death of a 50-year-old man in Vesniane community, attributing the information to the acting head of Mykolaiv Regional Military Administration."
     },
     {
       "candidate_id": "EXT-2026-10-01-SLOVIANSK-ROCKET",
@@ -60,7 +62,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Ukrainska Pravda reports the Oct. 1 Smerch strike killed a 26-year-old civilian man, citing Sloviansk City Military Administration head Vadym Liakh."
     },
     {
       "candidate_id": "EXT-2026-10-02-KYIV-DARNYTSKY-DRONE",
@@ -77,7 +80,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by the Kyiv City Police and Interfax-Ukraine: a 24-year-old woman was killed when a drone struck a residential building in Darnytsky district on Oct. 2."
     },
     {
       "candidate_id": "EXT-2026-10-02-MYRONIVKA-DRONE-CAR",
@@ -93,7 +97,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Ukrinform reports the Oct. 2 drone strike on a passenger car near Myronivka killed a 66-year-old man, citing the head of Zolochiv community."
     },
     {
       "candidate_id": "EXT-2026-10-02-ZOLOCHIV-TRACTOR",
@@ -109,7 +114,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Ukrinform reports a separate Oct. 2 FPV strike on a tractor in Zolochiv community killed a 50-year-old tractor operator. Keep separate from the Myronivka car death."
     },
     {
       "candidate_id": "EXT-2026-10-02-PISKY-RADKIVSKY-MOTORCYCLE",
@@ -125,7 +131,8 @@
       "status": "media_report_with_official_attribution_direct_source_pending",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Fatality reported by Gwara Media citing regional police, but event-date conflict remains: Gwara dates the attack Oct. 2, while 2day.kh.ua says the motorcycle attack occurred on Oct. 1 and the victim later died in hospital. Direct police source and event date remain unverified. Do not assign an event date or add until resolved."
     },
     {
       "candidate_id": "EXT-2026-10-04-VELYKYI-BURLUK-POLICE",
@@ -142,7 +149,8 @@
       "status": "official_source_found",
       "sop_scope": "non-combatant_security_personnel",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by Kharkiv regional police: Captain Ihor Halinzovskyi was killed on duty in the Oct. 4 drone attack on an administrative building in Velykyi Burluk."
     },
     {
       "candidate_id": "EXT-2026-10-04-KHARKIV-INDUSTRIALNYI",
@@ -159,7 +167,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by Suspilne Kharkiv and other reporting citing the regional prosecutor and regional administration: a 42-year-old man driving near the Oct. 4 Banderol strike site in Industrialnyi district was killed. Separate from the Nikopol regional casualty report."
     },
     {
       "candidate_id": "EXT-2026-10-04-NIKOPOL-ARTILLERY",
@@ -168,7 +177,7 @@
       "district": "Nikopol district",
       "region": "Dnipropetrovsk region",
       "documented_deaths": 1,
-      "description": "A 64-year-old man was killed in Russian artillery attacks on Nikopol, according to the regional administration head. Later regional reporting appears to include the same death in a broader daily total.",
+      "description": "A person was killed in Russian attacks in Nikopol district on Oct. 4, according to regional reporting. The victim's identity is not established. One source identifies a 64-year-old man among the injured, so he must not be described as the person killed without further evidence.",
       "sources": [
         "https://censor.net/en/news/4026596/russia-shelled-nikopol-with-artillery-one-person-has-been-killed-and-another-injured",
         "https://www.ukrinform.net/amp/rubric-ato/4171016-russian-shelling-damages-infrastructure-in-dnipropetrovsk-region-killing-one-and-injuring-four-others.html"
@@ -176,7 +185,8 @@
       "status": "official_attributed_media_report_overlap_check_required",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Regional reports confirm one death in Nikopol district on Oct. 4, but the candidate's identification of the victim as a 64-year-old man is contradicted by Ukrinform's same-day report, which identifies a 64-year-old man among the injured. Keep victim identity unresolved and do not treat the 64-year-old as confirmed killed. Check overlap with the Oct. 5 regional roundup before adding."
     },
     {
       "candidate_id": "EXT-2026-10-04-KUSHUHUM-FPV",
@@ -192,7 +202,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by Ukrinform and Radio Svoboda citing Zaporizhia Regional Military Administration: an FPV drone killed a 79-year-old man in Kushuhum on Oct. 4."
     },
     {
       "candidate_id": "EXT-2026-10-04-NOVOSTEPNIANSKE-FPV",
@@ -208,7 +219,8 @@
       "status": "official_attributed_media_report",
       "sop_scope": "civilian",
       "chronology_match": null,
-      "ledger_match": null
+      "ledger_match": null,
+      "review_note": "Confirmed by Ukrinform and Radio Svoboda citing Zaporizhia Regional Military Administration: a separate FPV strike on a KAMAZ truck in Novostepnianske killed the driver on Oct. 4."
     }
   ],
   "uncertain_or_out_of_scope": [

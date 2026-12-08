@@ -8893,7 +8893,8 @@
       ],
       "candidate_ledger_incidents": [],
       "status": "unmatched_needs_review",
-      "review_required": true
+      "review_required": true,
+      "review_note": "Source review confirms that the one-death regional tally covers 06:00 Nov. 25 to 06:00 Nov. 26 (official Prokudin Telegram post, published 05:44 on Nov. 26). The separate Komyshany death was announced in a later post on Nov. 26 at 09:05, after that reporting window, and is a distinct incident. It cannot be used to identify or allocate the earlier regional death. Keep the regional tally unmatched and do not add a second record without incident-level evidence."
     }
   ],
   "classified_non_map_chronology_entries": [

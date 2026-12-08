@@ -119,3 +119,17 @@ python3 scripts/validate_fatality_reconciliation.py
 Check continuity mechanically. Where the source jumps, resets, rounds or changes scope, label the break rather than smoothing it. Do not force the figures to balance.
 
 Stopping rule: when archived dashboard history and repository notes cannot settle historical membership, mark it indeterminate and move on. This first version does not promise original-source re-verification for every row.
+
+## Current build state
+
+At this draft revision:
+
+- 41 generated October dashboard-history rows.
+- 41 annotated October checkpoint rows, matched one-to-one to the generated commit history.
+- 66 incident-allocation rows, including split incidents, public-only additions and signed discrepancies.
+- 241 incident records from the pinned ledger snapshot.
+- 2 source-update rows separating the pinned snapshot from later `main` changes.
+
+The 41-row history includes the initial non-numeric dashboard placeholder, the first approximately 100 estimate, the 100→80 baseline reconciliation, the provisional 80→90+ editorial estimate and its reversal. These early changes were missing from the hand-picked checkpoint draft.
+
+The all-incident register is broader than the October dashboard audit. At this revision, 191 of the 241 incident records remain `not_yet_audited` for historical public-minimum membership. They are deliberately not presumed included or excluded. This is a defensible first version of the dashboard-history reconstruction, not a fully source-reverified incident-by-incident reconciliation.

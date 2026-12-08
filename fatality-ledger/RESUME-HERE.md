@@ -1,5 +1,35 @@
 # Reconciliation resume marker — start here
 
+## Stage 354 — current resume point (8 Dec. 2026)
+
+Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed and its integration conflict with `main` is unresolved. Do not merge, rebase destructively or force-push.
+
+Read [Stage 354 — Nov. 10–13 reconciliation](STAGE-354-NOV10-13-RECONCILIATION.md) and its companion CSV before continuing. This block is reconciled: 11 dashboard transitions, +22 displayed deaths, matched to 22 dated incident-revision increments.
+
+### Completed and do not repeat
+
+- Stage 353 preserves the interrupted-session handoff: 165-record revision-history audit reported complete (159 full, two partial, four supported exclusions), increment-based accounting method, 139 Nov.–Dec. candidate transitions and original 41-row October history.
+- The first November block through Nov. 9 is reported reconciled: 24 transitions, 98 deaths and 43 incident allocations.
+- Stage 354 reconciles Nov. 10–13. The signed transition increments match 22 dated revision increments.
+- Vyshhorod is resolved: the Nov. 9 +1 was reversed by commit `757ced8799221a747b0d1fece73ae7d384bbb6ca`; the death was finally included on Nov. 10 by `1ad34cdf25906ea6cc1c99c2d6720e55fcf69adc`. Keep `ledger_effective_at: 2026-11-10`.
+- Chornomorsk remains a partial contribution: one of four. The later three deaths remain excluded from the public minimum.
+- Kramatorsk, 12 Nov., +4 was committed on 13 Nov. with a dashboard cutoff through 12 Nov.
+- The 2 Dec. Kharkiv bus-station dashboard change remains one +6 transition, not two +3 additions.
+
+### Immediate next step
+
+Continue with Nov. 14–17 dashboard transitions. Match each signed change to dated revision increments and exact incident/revision IDs. Keep corrections, reversals, partial contributions and exclusions distinct. Do not force the 45-death aggregate residual into incident allocations.
+
+### Preservation and validation
+
+- `main` remains untouched.
+- Original October history remains preserved.
+- Stage 353 records prior validator and GitLab-backup results as reported, not rerun.
+- Stage 352 branch totals (243 canonical incidents / 572 deaths / 759 sources / 320 revisions) and older validator counts (241 pinned incidents) must not be mixed without naming the artifact/version.
+- The complete 139-row Nov.–Dec. transition candidate artifact still needs to be located or reconstructed. Stage 354's CSV is a verified block extract, not a replacement for that full file.
+
+---
+
 ## Stage 353 — current resume point (8 Dec. 2026)
 
 Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed and its integration conflict with `main` is unresolved. Do not merge, rebase destructively or force-push.

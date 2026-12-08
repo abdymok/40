@@ -16438,6 +16438,77 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED",
+    "incident_date": "2026-12-01",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks struck residential and other civilian sites in Kyiv on Dec. 1. Kyiv Mayor Vitali Klitschko and the Kyiv City Military Administration reported four people killed. Z's 13:14 statement gave five killed. The conflicting fifth death remains unresolved, so this record retains the four deaths confirmed by the city administration and does not include the disputed fifth.",
+    "documented_deaths": 4,
+    "scope_classification": "unresolved",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-KLICHKO-2026-12-01-MORNING-ATTACK",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-01T11:57:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Klitschko's updates reported two people killed in Obolon and 11 injured across the capital."
+      },
+      {
+        "source_id": "KYIV-KMVA-2026-12-01-FOUR-DEATHS",
+        "publisher": "Kyiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-01T12:11:00+02:00",
+        "url": "https://t.me/VA_Kyiv",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date"
+        ],
+        "notes": "The administration reported two deaths at 11:59 and two more at 12:04, bringing its total to four."
+      },
+      {
+        "source_id": "KYIV-Z-2026-12-01-FIVE-DEATH-STATEMENT",
+        "publisher": "Z, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-01T13:14:00+02:00",
+        "url": "https://t.me/V_Zelenskiy_official/22043",
+        "supports": [
+          "death_count",
+          "conflicting_report"
+        ],
+        "notes": "Z's statement gave five killed in Kyiv. The fifth death is not reconciled with the four reported by the city administration and is not included in the record's documented_deaths value."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED-REV-001",
+        "recorded_at": "2026-12-08T04:51:20.926+02:00",
+        "old_value": null,
+        "new_value": 4,
+        "reason": "Added the four deaths confirmed by Kyiv Mayor Vitali Klitschko and the Kyiv City Military Administration. Z later reported five. The fifth remains disputed and the record is held outside the public minimum pending victim-level reconciliation.",
+        "source_ids": [
+          "KYIV-KLICHKO-2026-12-01-MORNING-ATTACK",
+          "KYIV-KMVA-2026-12-01-FOUR-DEATHS",
+          "KYIV-Z-2026-12-01-FIVE-DEATH-STATEMENT"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE",
     "incident_date": "2026-12-02",
     "location": {
@@ -17202,6 +17273,50 @@
           "ZAP-ZAPORIZHIA-2026-12-02-LB-PRIVATE-SECTOR-DEATH"
         ],
         "ledger_effective_at": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-FASTIV-DISTRICT-2026-12-03-APARTMENT-BUILDING-STRIKE",
+    "incident_date": "2026-12-03",
+    "location": {
+      "settlement": null,
+      "district": "Fastiv district",
+      "region": "Kyiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck an apartment building in Fastiv district on Dec. 3, killing one person and injuring 10, including two children, according to the Kyiv Regional Military Administration. The available report does not identify the victim's exact settlement or confirm civilian status, so the record remains outside the public minimum pending verification.",
+    "documented_deaths": 1,
+    "scope_classification": "unresolved",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "FASTIV-KYIV-OVA-2026-12-03-ONE-KILLED",
+        "publisher": "Kyiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-03T13:12:00+02:00",
+        "url": "https://t.me/kyivoda",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "district"
+        ],
+        "notes": "The administration's 13:12 update reported one person killed in an apartment building in Fastiv district and 10 injured, including two children. The post is linked at channel level in the chronology, not to a direct post permalink."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-FASTIV-DISTRICT-2026-12-03-APARTMENT-BUILDING-STRIKE-REV-001",
+        "recorded_at": "2026-12-08T04:51:20.926+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the one death reported by Kyiv Regional Military Administration. The exact settlement and victim status are not established in the available report, so no public-minimum inclusion date is assigned.",
+        "source_ids": [
+          "FASTIV-KYIV-OVA-2026-12-03-ONE-KILLED"
+        ],
+        "ledger_effective_at": null
       }
     ]
   },

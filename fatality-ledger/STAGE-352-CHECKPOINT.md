@@ -1,0 +1,91 @@
+# Stage 352 checkpoint — source verification and regional-map attribution
+
+Date: 8 December 2026  
+Repository: `abdymok/40`  
+Branch: `fatality-chronology-crosswalk-2026-12-08`  
+Pull request: #196, draft
+
+## Summary
+
+This checkpoint resumes the interrupted source-verification pass. It records the completed district and regional attribution review, four official source additions, workplace-status assessment, and validation of the v2 regional dot map. No fatality count or public-minimum contribution changed.
+
+## Geographic attribution corrections
+
+Three records were upgraded from district-only to named-settlement precision:
+
+| Incident date | Settlement | Deaths | Evidence |
+|---|---|---:|---|
+| 22 Nov. | Salivonky, Bila Tserkva district | 1 | Official DSNS Kyiv-region Telegram post 20592 identifies the fatal house fire and reports one man killed. |
+| 12 Nov. | Novooleksandrivka, Zaporizhia district | 1 | National Police report of 13 Nov. identifies the passenger-bus FPV strike in Novooleksandrivka. It reports seven injured but does not report the later death. The one death remains supported by the regional-administration update and Ukrainska Pravda follow-up. |
+| 1 Dec. | Nikopol | 1 | National Police report identifies the fatal FPV strike on a garage cooperative in Nikopol and the victim as a 26-year-old security guard. |
+
+These corrections change geographic precision only. They do not add deaths or alter the public-minimum contribution.
+
+The 21 Oct. car strike remains district/community precision. Police reporting places it on the road between Komyshuvakha and Shchaslyve. Neither settlement is assigned as the incident location.
+
+## Region-only attribution decisions
+
+- Odesa, 26 Nov.: one death remains Odesa-region-only. Reports describe attacks on Odesa and Odesa district but do not identify the victim's exact settlement.
+- Vinnytsia, 29 Nov.: two deaths remain Vinnytsia-region-only. The official regional police report confirms a 34-year-old man and a 53-year-old woman were killed, and describes the damaged home and two minibuses that caught fire. It does not name the settlement or community.
+
+The Vinnytsia source queue now includes the official National Police report published 29 Nov. at 18:07. It strengthens the death and victim-detail evidence but does not justify a more precise location.
+
+## Workplace evidence
+
+The following classifications were reviewed and retained:
+
+- DTEK driver killed on 25 Oct.: DTEK and Interfax identify him as an on-duty driver at a coal-mining enterprise. The sources report no military role. Retain civilian.
+- Konotop district farm worker killed on 24 Oct.: sources identify the victim as a farm worker at a cattle-breeding enterprise. The sources report no military role. Retain civilian. The exact settlement is not named.
+- Naftogaz employee killed on 7 Dec.: the company identifies one employee killed at a gas-production facility in Kharkiv region. The official company web statement was added alongside the Telegram source. Retain civilian. The settlement and district are not identified.
+
+The 25 Oct. DTEK driver and the separate 26 Oct. Pavlohrad DTEK miner are distinct incidents.
+
+## Unresolved scope records
+
+The following remain unresolved and excluded from the map layer:
+
+- Kyiv, 1 Dec.: four deaths are supported. A conflicting fifth report is not counted. Victim-level status for the four remains unresolved.
+- Fastiv district, 3 Dec.: one death is reported in a residential building, but available sources do not establish victim status.
+- Izium, 5 Dec.: one death is reported, but available sources do not establish victim status. The earlier strike with no reported casualties is separate.
+
+Total unresolved scope: three records, six deaths. They are not plotted.
+
+## Sources added
+
+1. DSNS Kyiv region, 22 Nov., post 20592: `https://t.me/dsns_kyiv_region/20592`
+2. National Police of Ukraine, 13 Nov., 10:20: `https://npu.gov.ua/news/na-zaporizhzhi-poraneno-18-liudei-sered-nykh-dvoie-ditei-politsiia-dokumentuie-naslydky-voiennykh-zlochyniv-okupantiv`
+3. National Police of Ukraine, Vinnytsia region, 29 Nov., 18:07: `https://vn.npu.gov.ua/news/vnaslidok-vorozhoi-ataky-na-vinnychchyni-ie-zahybli-ta-poranena-politsiia-pratsiuie-na-mistsi-podii`
+4. Naftogaz, 7 Dec., 11:03: `https://www.naftogaz.com/en/news/russia-attacks-naftogaz-facilities-in-two-regions-killing-one-employee-and-injuring-three`
+
+Canonical source count rises from 755 to 759. Revision-history count remains 320. The incident schema currently records fatality-count and event-date revisions only, so location corrections are recorded in this checkpoint and the register review notes rather than added as unsupported revision types.
+
+## Map validation
+
+- Regional SVG v2 contains 566 crimson dots.
+- Each dot represents one map-display death. Placement is illustrative within regional polygons, not an incident coordinate.
+- Dot counts match the regional summary for every region.
+- 21 regional units have deaths represented across 27 administrative polygons.
+- Updated precision totals: 545 settlement-level deaths, 15 district/community-only deaths and six region-only deaths.
+- Settlement lookup: 91 groups / 545 deaths. Forty-four groups / 493 deaths have sourced settlement-centre references. Forty-seven groups / 52 deaths remain pending. Coordinates are settlement-centre references only, not attack locations.
+
+## Accounting snapshot
+
+- Public chronology dashboard: 517 minimum through 7 Dec.
+- Dated public-minimum revision sum: 472 across 216 incidents. The 45-death residual remains unallocated.
+- Canonical ledger: 243 records / 572 final documented deaths.
+- Flat register: 253 rows / 582 documented deaths, including 10 external discovery supplements (eight civilian and two non-combatant personnel deaths).
+- Eligible map layer: 240 canonical records / 566 map-display deaths.
+- Twenty-seven canonical records lack dated public-minimum inclusion and carry 46 final documented deaths. Twenty-four are map-eligible (40 deaths); three are scope-unresolved (six deaths).
+- The 55 raw ledger/dashboard difference (572 minus 517) includes the 49-death historical arithmetic bridge plus six unresolved-scope deaths. It is distinct from the 45-death public-minimum revision residual.
+
+## Remaining work
+
+1. Reconcile the 45-death public-minimum residual date by date against method-page revisions.
+2. Resolve the 30 canonical records still lacking exact or manually reviewed chronology links.
+3. Complete the outstanding Kherson regional-tally incident-level identification and overlap review.
+4. Decide chronology/public-inclusion treatment for the 10 Oct. 1–4 external supplements. Pisky-Radkivsky and Nikopol remain held.
+5. Resolve PR #196's conflict with the advancing `main` branch. The PR remains draft. Do not merge, rebase destructively or force-push.
+
+## Immediate next action
+
+Begin the independent, date-by-date 45-death bridge reconciliation. Keep the 45 residual separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.

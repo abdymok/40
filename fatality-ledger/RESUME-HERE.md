@@ -1,5 +1,47 @@
 # Reconciliation resume marker — start here
 
+## Stage 352 — current resume point (8 Dec 2026)
+
+Work is on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The PR is currently conflicting with `main`. Do not merge, rebase destructively or force-push. The branch is not deployed.
+
+### Do not repeat
+
+- The 566-dot regional SVG was checked: all dots are present and every region's dot count matches the regional summary.
+- The district-gap audit upgraded three records to named settlements: Salivonky, Nikopol and Novooleksandrivka. The map totals did not change.
+- Odesa (Nov. 26) and Vinnytsia (Nov. 29) were reviewed and remain region-only. Neither source set identifies the victim's exact settlement.
+- Workplace evidence was reviewed for the DTEK driver, Konotop farm worker and Naftogaz employee. Their roles remain civilian; no military affiliation is reported.
+- The three unresolved-scope records remain excluded: Kyiv four confirmed deaths (disputed fifth not counted), Fastiv one and Izium one.
+- Four official source records were added: DSNS Salivonky, NPU Novooleksandrivka bus, NPU Vinnytsia and Naftogaz's Dec. 7 web statement.
+
+### Current branch totals
+
+- 243 canonical records / 572 deaths / 759 sources / 320 revisions.
+- 253 flat-register rows / 582 documented deaths including 10 external supplements.
+- 240 eligible map records / 566 map-display deaths.
+- 517 public dashboard minimum through Dec. 7; 472 dated public-minimum revision deaths; 45 residual still unallocated.
+- 55 raw ledger/dashboard difference includes 49 historical bridge plus six unresolved-scope deaths. This is not the same as the 45 residual.
+- Geographic precision: 545 settlement / 15 district-community / 6 region-only.
+- Location lookup: 91 groups / 545 deaths; 44 groups / 493 deaths with settlement-centre references; 47 groups / 52 deaths pending.
+
+### Outstanding work
+
+1. Independent date-by-date reconciliation of the 45-death public-minimum residual.
+2. Thirty canonical records still need exact or manually reviewed chronology links.
+3. One Kherson regional tally still needs incident-level identification and overlap review.
+4. Ten Oct. 1–4 external supplements still need chronology/public-inclusion decisions. Pisky-Radkivsky and Nikopol remain held.
+5. PR #196 integration conflict with `main` must be resolved later, without force-push.
+
+### Immediate next step
+
+Start the 45-death bridge reconciliation from the method-page revisions, date by date. Keep it separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.
+
+Full detail: [Stage 352 checkpoint](STAGE-352-CHECKPOINT.md). Previous handover preserved below.
+
+
+
+---
+
+
 Date: Dec. 5, 2026  
 Current completed checkpoint: [Stage 339](STAGE-339-CHECKPOINT.md)  
 Latest sampled-record audit: [2026-W53 second review](reviews/2026-W53.md)  

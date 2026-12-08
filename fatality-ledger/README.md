@@ -1,3 +1,47 @@
+## Current checkpoint — Stage 352 (8 Dec 2026)
+
+This status applies to branch `fatality-chronology-crosswalk-2026-12-08` and draft PR #196. It is not yet deployed to `main`.
+
+### Accounting
+
+- Public chronology dashboard: 517 minimum through Dec. 7.
+- Dated public-minimum revision sum: 472 deaths across 216 incidents. The 45-death difference to the dashboard remains unallocated.
+- Canonical incident ledger: 243 records, 572 final documented deaths, 759 source records and 320 revisions.
+- The flat register contains 253 rows and 582 documented deaths: 243 canonical records plus 10 external discovery supplements.
+- The v1 map layer contains 240 eligible canonical records and 566 map-display deaths. Three unresolved-scope records (six deaths) and 10 external supplements (10 deaths) are not plotted.
+- Of the 243 canonical records, 216 have dated public-minimum inclusion (472 minimum deaths, 526 final deaths). The other 27 have 46 final deaths without dated public-minimum inclusion. Of those, 24 are map-eligible (40 deaths) and three remain scope-unresolved (six deaths).
+- The raw ledger/dashboard difference is 55 (572 minus 517). It includes the 49-death historical arithmetic bridge plus six unresolved-scope deaths. This is a different comparison from the 45-death revision residual. Do not conflate them.
+
+### Regional map and location precision
+
+- The v2 SVG contains 566 crimson dots, one per map-display death. Per-region dot counts match the regional summary exactly.
+- The map has 27 administrative polygons and 21 populated regional units. Dot placement is illustrative within regions, not incident geolocation.
+- After the Stage 352 review: 545 deaths have named-settlement attribution, 15 are district/community-only, and six are region-only.
+- The settlement lookup contains 91 groups and 545 deaths. Forty-four groups covering 493 deaths have sourced settlement-centre references. Forty-seven groups covering 52 deaths remain pending. These coordinates are settlement references, not attack locations.
+
+### Stage 352 corrections and source review
+
+- Settlement-level attribution added for Salivonky, Nikopol and Novooleksandrivka.
+- Four official source records added: DSNS Salivonky, National Police on the Novooleksandrivka bus strike, National Police on the Vinnytsia-region deaths, and Naftogaz's Dec. 7 web statement.
+- Odesa (26 November) and Vinnytsia (29 November) remain region-only because the sources do not identify the victim's exact settlement.
+- Workplace evidence was reviewed for the DTEK driver, Konotop farm worker and Naftogaz employee. Their documented roles are civilian and no military affiliation is reported.
+- Three scope-unresolved records remain excluded: four deaths in Kyiv (the disputed fifth is not counted), one in Fastiv district and one in Izium.
+
+Full detail: [Stage 352 checkpoint](STAGE-352-CHECKPOINT.md).
+
+### Remaining work
+
+- Reconcile the 45-death public-minimum residual date by date.
+- Resolve the 30 canonical records still lacking exact or manually reviewed chronology links.
+- Complete the outstanding Kherson regional-tally incident-level identification and overlap review.
+- Decide chronology/public-inclusion treatment for the 10 Oct. 1–4 external supplements. Pisky-Radkivsky and Nikopol remain held.
+- Resolve the PR's integration conflict with the advancing `main` branch.
+
+PR #196 remains draft and GitHub currently marks it conflicting with `main`. Do not merge it or force-push. The dashboard remains at 517; the draft branch's ledger is 572 / 243 records, while `main` still carries the earlier 567 / 241 ledger snapshot.
+
+
+---
+
 ## Stage 347 — OHCHR October cross-check
 
 OHCHR/HRMMU's October 2026 report records at least 372 civilian deaths. The canonical incident ledger currently has 218 documented civilian deaths dated in October. The ten Oct. 1–4 external supplement rows add eight, for a working register subtotal of 226. The numerical difference of 146 is a reconciliation signal only, not a proven count of omitted deaths. Do not add it as an aggregate or assign it to locations. The Nov. 17 UN press release separately confirms the 72-death Komyshuvakha humanitarian-hub toll, with four missing excluded and victim status still under HRMMU verification. See [Stage 347](STAGE-347-CHECKPOINT.md).

@@ -23,6 +23,39 @@ These corrections change geographic precision only. They do not add deaths or al
 
 The 21 Oct. car strike remains district/community precision. Police reporting places it on the road between Komyshuvakha and Shchaslyve. Neither settlement is assigned as the incident location.
 
+## Remaining district/community-only records reviewed
+
+All 15 deaths across these 14 records were checked against the available official and media sources. No further named-settlement attribution is supported.
+
+| Date | Location precision | Deaths | Why no settlement was assigned |
+|---|---|---:|---|
+| 9 Oct. | Synelnykove district | 1 | Two communities are named, but the fatality is not attributed to either. |
+| 21 Oct. | Zaporizhia district | 2 | The fatal strike is located on the road between Komyshuvakha and Shchaslyve, not within either settlement. |
+| 22 Oct. | Marhanets community | 1 | The source identifies an unnamed village. |
+| 24 Oct. | Konotop district | 1 | The farm is identified, but not its settlement. |
+| 30 Oct. | Nikopol district | 1 | The regional report covers several communities and Nikopol city without tying the fatality to one locality. |
+| 31 Oct. | Dnipro district | 1 | Three communities are named, but the fatality is not linked to one. |
+| 6 Nov. | Brovary district | 1 | Sources identify the district but not the settlement. |
+| 6 Nov. | Sarny district | 1 | Sources identify a village but do not name it. |
+| 8 Nov. | Nikopol district | 1 | The regional roundup covers Nikopol city and several communities without identifying the fatality's locality. |
+| 9 Nov. | Vyshhorod district | 1 | The fatal house strike is located only to the district. |
+| 10 Nov. | Marhanets community | 1 | Police identifies an unnamed village in the community. |
+| 20 Nov. | Nikopol district | 1 | The regional summary covers several communities and Nikopol city, without a fatality-specific settlement. |
+| 24 Nov. | Odesa district | 1 | Sources identify the district but not the victim's settlement. |
+| 5 Dec. | Khmelnytsky district | 1 | The administration identifies a residential-area strike but not the settlement. |
+
+## Region-only records reviewed
+
+All six deaths across these five records were checked. The sources establish the region but do not support a district or settlement assignment.
+
+| Date | Region | Deaths | Why precision remains regional |
+|---|---|---:|---|
+| 25 Oct. | Dnipropetrovsk region | 1 | DTEK identifies the on-duty driver and coal-mining enterprise but not the settlement or district. |
+| 19 Nov. | Chernihiv region | 1 | The Prime Minister's multi-region report attributes one death to Chernihiv region but does not identify the victim's settlement or facility. |
+| 26 Nov. | Odesa region | 1 | Official and media reports describe attacks on Odesa and Odesa district but do not identify the victim's exact settlement. |
+| 29 Nov. | Vinnytsia region | 2 | Official regional administration and police confirm the deaths and victim details but do not name the settlement or community. |
+| 7 Dec. | Kharkiv region | 1 | Naftogaz confirms an employee killed at a gas-production facility but does not identify the settlement or district. |
+
 ## Region-only attribution decisions
 
 - Odesa, 26 Nov.: one death remains Odesa-region-only. Reports describe attacks on Odesa and Odesa district but do not identify the victim's exact settlement.

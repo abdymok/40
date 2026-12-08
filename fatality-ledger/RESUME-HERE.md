@@ -12,6 +12,7 @@ Work is on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draf
 - Workplace evidence was reviewed for the DTEK driver, Konotop farm worker and Naftogaz employee. Their roles remain civilian; no military affiliation is reported.
 - The three unresolved-scope records remain excluded: Kyiv four confirmed deaths (disputed fifth not counted), Fastiv one and Izium one.
 - Four official source records were added: DSNS Salivonky, NPU Novooleksandrivka bus, NPU Vinnytsia and Naftogaz's Dec. 7 web statement.
+- All 15 remaining district/community-only deaths across 14 records and all six region-only deaths across five records were individually reviewed. No further settlement upgrade is supported.
 
 ### Current branch totals
 

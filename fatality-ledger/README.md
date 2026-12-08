@@ -20,7 +20,7 @@ This status applies to branch `fatality-chronology-crosswalk-2026-12-08` and dra
 
 - The v2 SVG contains 566 crimson dots, one per map-display death. Per-region dot counts match the regional summary exactly.
 - The map has 27 administrative polygons and 21 populated regional units. Dot placement is illustrative within regions, not incident geolocation.
-- After the Stage 352 review: 545 deaths have named-settlement attribution, 15 are district/community-only, and six are region-only.
+- After the Stage 352 review: 545 deaths have named-settlement attribution, 15 are district/community-only, and six are region-only. All 15 district/community-only deaths across 14 records and all six region-only deaths across five records were individually reviewed. No further settlement attribution is supported by the available sources.
 - The settlement lookup contains 91 groups and 545 deaths. Forty-four groups covering 493 deaths have sourced settlement-centre references. Forty-seven groups covering 52 deaths remain pending. These coordinates are settlement references, not attack locations.
 
 ### Stage 352 corrections and source review

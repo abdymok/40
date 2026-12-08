@@ -111,9 +111,28 @@ Canonical source count rises from 755 to 759. Revision-history count remains 320
 - Twenty-seven canonical records lack dated public-minimum inclusion and carry 46 final documented deaths. Twenty-four are map-eligible (40 deaths); three are scope-unresolved (six deaths).
 - The 55 raw ledger/dashboard difference (572 minus 517) includes the 49-death historical arithmetic bridge plus six unresolved-scope deaths. It is distinct from the 45-death public-minimum revision residual.
 
+## Public-minimum bridge — accounting, not attribution
+
+The dated public-minimum register contains 216 incident contributions totaling 472. The public dashboard minimum is 517. The bridge file, `public-minimum-bridge-2026-12-08.csv`, preserves the 216 incident rows and adds one aggregate residual row of 45. That residual is not 45 identified people or incidents. It remains unallocated and must not be assigned without evidence.
+
+Chronology-link statuses across the 216 incident rows:
+
+- Confirmed: 201 (200 manual/exact source links and one manual incident-identity review).
+- Probable: three same-day date-and-location candidates.
+- Needs review: nine within-two-day date-and-location candidates.
+- Unmatched: three with no chronology candidate found.
+
+For the 216 incident rows, 203 public-minimum contributions equal the final incident toll, 12 are lower than the final toll, and one is a preliminary public overhang. The 12 lower contributions account for 55 additional final deaths. The one overhang reduces the net final-minus-public difference to 54 (526 final deaths minus 472 public contribution).
+
+The overhang is the 16 Oct. Kharkiv market strike. The preliminary report raised the public running subtotal by three. Later official reporting corrected the final incident toll to two after a man initially reported dead was resuscitated. No -1 subtraction appeared in the public sequence. Preserve `public_minimum_deaths=3` and `documented_deaths=2` as separate historical values. This is not an additional confirmed death.
+
+The remaining 27 canonical records have 46 final deaths without dated public-minimum inclusion. Thus the ledger is 572 (526 + 46). The dashboard is 517 (472 + 45). The raw difference is 55. This identity is accounting only. It does not assign the 45 residual to incidents or people. The separate 49-death historical bridge plus six unresolved-scope deaths is a different reconciliation and must not be conflated with the 45.
+
+The companion `daily-totals.csv` was regenerated from `incidents.json` through 7 Dec. It now matches the Markdown table. This incident-date summary is not a method for allocating the 45 residual.
+
 ## Remaining work
 
-1. Reconcile the 45-death public-minimum residual date by date against method-page revisions.
+1. Review the 12 candidate and three unmatched chronology links in the bridge table. Keep the 45-death residual aggregate and unassigned.
 2. Resolve the 30 canonical records still lacking exact or manually reviewed chronology links.
 3. Complete the outstanding Kherson regional-tally incident-level identification and overlap review.
 4. Decide chronology/public-inclusion treatment for the 10 Oct. 1–4 external supplements. Pisky-Radkivsky and Nikopol remain held.
@@ -121,4 +140,4 @@ Canonical source count rises from 755 to 759. Revision-history count remains 320
 
 ## Immediate next action
 
-Begin the independent, date-by-date 45-death bridge reconciliation. Keep the 45 residual separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.
+Review the candidate and unmatched chronology links in the bridge table. Do not assign the 45-death aggregate residual to people or incidents. Keep it separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.

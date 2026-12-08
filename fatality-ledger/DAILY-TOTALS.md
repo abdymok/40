@@ -2,7 +2,15 @@
 
 Position as of Dec. 7, 2026.
 
-This table aggregates final `documented_deaths` values in `incidents.json` by incident date. It covers 243 incident records and totals 572 documented deaths. It is the incident-ledger total, not the public running minimum of 517. The three Dec. 7 incidents add four civilian deaths already reflected in the public minimum. Two additional records, for the Dec. 1 Kyiv attack and Dec. 3 Fastiv district strike, remain outside the public minimum because of an unresolved count discrepancy or unconfirmed victim status. The raw ledger/public difference is 55. See `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
+This table aggregates final `documented_deaths` values in `incidents.json` by incident date. It covers 243 incident records and totals 572 documented deaths. It is the incident-ledger total, not the public running minimum of 517.
+
+The three scope-unresolved records remain outside the public minimum: the Dec. 1 Kyiv attack (four confirmed deaths; the disputed fifth is not counted), the Dec. 3 Fastiv district strike (one death), and the Dec. 5 Izium strike (one death). Total unresolved scope: three records and six deaths.
+
+Separately, the 216 dated public-minimum incident contributions sum to 472. The public dashboard minimum is 517, leaving a 45-death aggregate accounting residual. This residual is not 45 identified people or incidents and must not be assigned without evidence. The companion `public-minimum-bridge-2026-12-08.csv` records the 216 incident contributions and one aggregate residual row, with chronology-link match statuses.
+
+The 472 contribution total is a historical public-count measure, not necessarily a subset of final incident deaths. For example, the Oct. 16 Kharkiv market strike was initially reported as three deaths, then officially corrected to two after a man was resuscitated. No -1 subtraction appeared in the public running subtotal. The bridge therefore preserves a public contribution of three and a final incident toll of two as separate values.
+
+The raw ledger/public difference is 55. It includes the 49-death historical arithmetic bridge plus the six scope-unresolved deaths. This is distinct from the 45-death residual. See `METHOD-TO-LEDGER-RECONCILIATION.md` and `HISTORICAL-INCLUSION-QUEUE.md`.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -69,4 +77,4 @@ This table aggregates final `documented_deaths` values in `incidents.json` by in
 | 2026-12-07 | 3 | 4 |
 | **Total** | **243** | **572** |
 
-Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.
+Source: `incidents.json`. The companion CSV is generated from the same records. This daily incident-date table is not a method for allocating the 45-death public-minimum residual.

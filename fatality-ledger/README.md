@@ -16,6 +16,17 @@ This status applies to branch `fatality-chronology-crosswalk-2026-12-08` and dra
 - Of the 243 canonical records, 216 have dated public-minimum inclusion (472 minimum deaths, 526 final deaths). The other 27 have 46 final deaths without dated public-minimum inclusion. Of those, 24 are map-eligible (40 deaths) and three remain scope-unresolved (six deaths).
 - The raw ledger/dashboard difference is 55 (572 minus 517). It includes the 49-death historical arithmetic bridge plus six unresolved-scope deaths. This is a different comparison from the 45-death revision residual. Do not conflate them.
 
+### Public-minimum bridge (accounting, not attribution)
+
+- The 216 dated incident contributions sum to 472. The bridge CSV contains those 216 incident rows plus one aggregate residual row of 45, which reconciles to the 517 dashboard minimum.
+- Chronology-link status across the 216 rows: 201 confirmed, three probable same-day candidates, nine within-two-day candidates needing review, and three unmatched.
+- The 45 is an aggregate accounting residual, not 45 identified people or incidents. It is not assigned to any incident and must not be allocated without evidence.
+- In 13 records, the historical public contribution differs from the final incident toll: 203 records match exactly, 12 have a lower public contribution than final toll, and one has a preliminary public overhang.
+- The overhang is the 16 Oct. Kharkiv market strike: the preliminary +3 remained in the public running subtotal after the official final toll was corrected to two following resuscitation. No -1 subtraction was recorded. Preserve the public contribution of three and final incident toll of two as separate values.
+- The 45 residual is distinct from the 55 raw ledger/dashboard difference and the separate 49-death historical bridge plus six unresolved-scope deaths.
+
+The companion daily incident totals CSV has also been regenerated from `incidents.json` through 7 Dec. It now matches the Markdown table, including the corrected 1 Dec and 3 Dec totals and the 7 Dec entries. It is an incident-date summary, not a method for allocating the 45 residual.
+
 ### Regional map and location precision
 
 - The v2 SVG contains 566 crimson dots, one per map-display death. Per-region dot counts match the regional summary exactly.
@@ -35,7 +46,7 @@ Full detail: [Stage 352 checkpoint](STAGE-352-CHECKPOINT.md).
 
 ### Remaining work
 
-- Reconcile the 45-death public-minimum residual date by date.
+- Review the 12 candidate and three unmatched chronology links in the public-minimum bridge. Keep the 45-death residual as an aggregate and do not assign it to people or incidents.
 - Resolve the 30 canonical records still lacking exact or manually reviewed chronology links.
 - Complete the outstanding Kherson regional-tally incident-level identification and overlap review.
 - Decide chronology/public-inclusion treatment for the 10 Oct. 1–4 external supplements. Pisky-Radkivsky and Nikopol remain held.

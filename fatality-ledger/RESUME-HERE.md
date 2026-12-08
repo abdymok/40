@@ -14,6 +14,13 @@ Work is on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draf
 - Four official source records were added: DSNS Salivonky, NPU Novooleksandrivka bus, NPU Vinnytsia and Naftogaz's Dec. 7 web statement.
 - All 15 remaining district/community-only deaths across 14 records and all six region-only deaths across five records were individually reviewed. No further settlement upgrade is supported.
 
+### Public-minimum bridge — do not allocate the residual
+
+- 216 dated incident contributions sum to 472. The bridge CSV adds one aggregate residual row of 45 to reconcile to the 517 dashboard minimum.
+- Match statuses: 201 confirmed, three probable same-day candidates, nine within-two-day candidates needing review, and three unmatched.
+- The 45 is not 45 identified people or incidents. It remains an aggregate accounting residual and must not be assigned without evidence.
+- The 16 Oct. Kharkiv market strike retains a historical public contribution of three after the preliminary report was corrected to a final toll of two. No -1 subtraction appeared in the public running subtotal.
+
 ### Current branch totals
 
 - 243 canonical records / 572 deaths / 759 sources / 320 revisions.
@@ -26,7 +33,7 @@ Work is on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draf
 
 ### Outstanding work
 
-1. Independent date-by-date reconciliation of the 45-death public-minimum residual.
+1. Review the 12 candidate and three unmatched chronology links in the bridge table. Keep the 45 residual aggregate and unassigned.
 2. Thirty canonical records still need exact or manually reviewed chronology links.
 3. One Kherson regional tally still needs incident-level identification and overlap review.
 4. Ten Oct. 1–4 external supplements still need chronology/public-inclusion decisions. Pisky-Radkivsky and Nikopol remain held.
@@ -34,7 +41,7 @@ Work is on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draf
 
 ### Immediate next step
 
-Start the 45-death bridge reconciliation from the method-page revisions, date by date. Keep it separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.
+Review the candidate and unmatched chronology links in the bridge table. Do not assign the 45-death aggregate residual to people or incidents. Keep it separate from the 55 raw ledger/dashboard difference and the 49-death historical bridge.
 
 Full detail: [Stage 352 checkpoint](STAGE-352-CHECKPOINT.md). Previous handover preserved below.
 

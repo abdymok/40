@@ -1,3 +1,7 @@
+## Stage 347 — OHCHR October cross-check
+
+OHCHR/HRMMU's October 2026 report records at least 372 civilian deaths. The canonical incident ledger currently has 218 documented civilian deaths dated in October. The ten Oct. 1–4 external supplement rows add eight, for a working register subtotal of 226. The numerical difference of 146 is a reconciliation signal only, not a proven count of omitted deaths. Do not add it as an aggregate or assign it to locations. The Nov. 17 UN press release separately confirms the 72-death Komyshuvakha humanitarian-hub toll, with four missing excluded and victim status still under HRMMU verification. See [Stage 347](STAGE-347-CHECKPOINT.md).
+
 ## Stage 346 — Oct. 1–4 supplement
 
 The flat incident register now contains ten externally sourced Oct. 1–4 fatality leads as clearly labelled `external_discovery_supplement` rows. These are not yet canonical ledger incidents, are not counted in the public running minimum and are not part of the dated map feed. The chronology crosswalk begins Oct. 6, so Oct. 1–4 incidents require an editorial decision and chronology entries before they can become chronology-linked map markers. Two leads remain held: Pisky-Radkivsky (event-date/source conflict) and Nikopol (victim identity/overlap review). The flat register contains 253 rows / 582 documented deaths across all scope classifications, including 10 supplemental leads. See [Stage 346](STAGE-346-CHECKPOINT.md).

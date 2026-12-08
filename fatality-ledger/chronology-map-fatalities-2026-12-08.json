@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-08",
-  "purpose": "Working incident register for the fatalities layer of the chronology illustration. The chronology is the editorial source of truth. The ledger's dated inclusion revisions distinguish deaths represented in the public running minimum from later, excluded, superseded or unresolved deaths.",
+  "purpose": "Working incident register for the fatalities layer of the chronology illustration. The chronology is the editorial source of truth. Dated inclusion revisions distinguish deaths represented in the public running minimum from later, excluded, superseded or unresolved deaths.",
   "source_files": [
     "articles/critical-infrastructure-damage.html",
     "articles/critical-infrastructure-archive-2026-11.html",
@@ -9,37 +9,40 @@
     "method/index.html"
   ],
   "method": {
-    "incident_link": "Exact shared source URLs are discovery evidence, not sufficient by themselves to prove incident identity when a source is a regional roundup. Eighty-eight article-to-incident links have been manually reviewed, including 22 new archive entries, 31 shared-source collisions and 35 date/location candidates.",
-    "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum.",
-    "unmatched_link": "Unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only and must be reviewed.",
-    "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports may link to several underlying incident records but are not additional incidents.",
+    "incident_link": "Exact shared source URLs are discovery evidence, not sufficient by themselves to prove incident identity when a source is a regional roundup. One hundred article-to-incident links have been manually reviewed, including archive additions, shared-source collisions and date/location candidates.",
+    "public_minimum_contribution": "Sum only revision deltas with a non-null ledger_effective_at for each incident. Do not substitute final documented_deaths where later revisions were not included in the public minimum.",
+    "unmatched_link": "Remaining unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only and must be reviewed.",
+    "deduplication": "Each incident_id appears once. Multiple chronology updates link to the same incident. Aggregate city/region reports may link to several underlying incident records but are not additional incidents.",
     "geography": "Coordinates are intentionally null. Map precision must not exceed the location detail supported by the record.",
     "residual": "The difference between the public running minimum and the sum of dated inclusion revisions is retained as an unallocated reconciliation residual. It is not distributed across locations or converted into invented markers."
   },
   "totals": {
     "chronology_entries_reviewed": 624,
     "chronology_fatality_keyword_candidates": 230,
-    "exact_or_manual_linked_chronology_entries": 176,
-    "exact_or_manual_linked_ledger_incidents": 207,
+    "linked_chronology_entries": 222,
+    "unmatched_chronology_entries": 8,
+    "unmatched_chronology_entries_requiring_review": 1,
+    "classified_exclusions_or_context_entries": 7,
+    "unique_ledger_incidents_linked": 212,
+    "ledger_incident_records_total": 243,
     "ledger_incidents_with_dated_public_inclusion": 216,
     "dated_public_minimum_deaths_represented_in_ledger": 472,
     "current_public_running_minimum": 517,
     "difference_not_yet_allocated_to_incident_revisions": 45,
-    "ledger_final_documented_deaths": 567,
-    "ledger_records_without_exact_or_manual_chronology_link": 34,
-    "chronology_candidates_without_exact_or_manual_ledger_link": 19,
-    "manual_incident_identity_links": 88,
+    "ledger_final_documented_deaths": 572,
+    "ledger_records_without_manual_or_exact_chronology_link": 31,
+    "manually_reviewed_article_to_incident_links": 100,
     "link_coverage": {
-      "reviewed_or_exact_public_records": 198,
-      "reviewed_or_exact_public_deaths": 441,
-      "same_day_candidate_public_records": 5,
-      "same_day_candidate_public_deaths": 7,
-      "within_two_day_candidate_public_records": 10,
-      "within_two_day_candidate_public_deaths": 16,
+      "manual_or_exact_public_records": 200,
+      "manual_or_exact_public_deaths": 445,
+      "same_day_candidate_public_records": 4,
+      "same_day_candidate_public_deaths": 5,
+      "within_two_day_candidate_public_records": 9,
+      "within_two_day_candidate_public_deaths": 14,
       "public_records_without_location_date_candidate": 3,
       "public_deaths_without_location_date_candidate": 8,
-      "ledger_records_without_dated_public_inclusion": 25,
-      "final_documented_deaths_in_those_records": 41
+      "ledger_records_without_dated_public_inclusion": 27,
+      "final_documented_deaths_in_those_records": 46
     }
   },
   "map_records": [
@@ -269,8 +272,8 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "same_day_date_and_location_candidate",
-      "chronology_link_review_required": true,
+      "chronology_link_status": "manual_or_exact_source_link",
+      "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-11"
       ],
@@ -419,12 +422,18 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian drone attack on Kropyvnytskyi and surrounding transport, business and logistics sites lasted more than 10 hours, killing three people and injuring six. The regional administration and State Emergency Service reported three deaths; the Faino logistics centre's statement did not specify how many of the dead were its employees.",
       "chronology_ids": [
+        "2026-10-15-kirovohrad-mass-attack",
+        "2026-10-15-faino-market-logistics-center",
         "2026-10-14-kropyvnytskyi-drone-attack-three-killed"
       ],
       "chronology_titles": [
+        "Kirovohrad reports largest Russian attack of full-scale war",
+        "Russian attack destroys Faino Market logistics center",
         "Russian drone attack kills three in Kropyvnytskyi"
       ],
       "chronology_source_urls": [
+        "https://t.me/kirovohradskaODA/50389",
+        "https://www.facebook.com/fayno.market/posts/pfbid02QzkdhkkvqYvgAfp8E2sLSVKiE3ADvypFEM4fGwCSMrTyRrHDjejRVJuXbGYEEcZ8l",
         "https://www.pravda.com.ua/eng/news/2026/10/15/8058089",
         "https://t.me/kroprada/50389"
       ],
@@ -780,12 +789,18 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian ballistic attack on Kyiv on Oct. 21 killed one person and injured 22 across six districts. The State Emergency Service's next-morning citywide report confirmed one death.",
       "chronology_ids": [
+        "2026-10-22-kyiv-ballistic-missile-attack",
         "2026-10-21-kyiv-evening-ballistic-attack"
       ],
       "chronology_titles": [
+        "Russian missiles and drones target Kyiv infrastructure",
         "Ballistic attack kills one, injures 22 in Kyiv"
       ],
       "chronology_source_urls": [
+        "https://github.com/abdymok/40/blob/main/evidence/ballistic.mp4",
+        "https://t.me/vitaliy_klitschko/7956",
+        "https://en.interfax.com.ua/news/general/1224309.html",
+        "https://x.com/AMK_Mapping_/status/2113073825567085006",
         "https://www.streetinsider.com/Reuters/Ukrainian%2Bcapital%2Bunder%2Bmissile%2Battack%2C%2Bexplosions%2Bseen%2Bin%2Bcity/27216445.html",
         "https://t.me/dsns_telegram/78447"
       ],
@@ -2166,35 +2181,13 @@
       "evidence_classification": "media_reported",
       "incident_description": "A Russian drone struck a police service vehicle near Komyshuvakha on Nov. 1, seriously injuring two police officers, Oleh Dubetskyi and Serhii Berezhko. Both officers died in hospital on Nov. 4. This is a separate incident from the Nov. 2 humanitarian-hub strike in Komyshuvakha and is not included in that incident's 72 deaths.",
       "chronology_ids": [
-        "2026-11-03-komyshuvakha-death-toll",
-        "2026-10-30-day-of-mourning",
-        "2026-10-30-orikhiv-fpv-man-killed"
+        "2026-11-05-komyshuvakha-police-killed"
       ],
       "chronology_titles": [
-        "Komyshuvakha strike toll rises to 31, nearly 50 missing",
-        "Day of mourning",
-        "FPV drone kills man in Orikhiv"
+        "Russian drone kills two police officers near Komyshuvakha"
       ],
       "chronology_source_urls": [
-        "https://www.youtube.com/watch?v=v_hgVy3tUZM",
-        "https://www.reuters.com/world/europe/russian-drone-attack-train-station-kills-13-ukraines-dnipro-2026-10-29",
-        "https://suspilne.media/poltava/1440359-u-kremencuci-zbilshilas-kilkist-postrazdalih-vnaslidok-rosijskogo-obstrilu",
-        "https://en.interfax.com.ua/news/general/1228083.html",
-        "https://www.ukrinform.net/rubric-ato/4179371-death-toll-from-russian-attack-on-kremenchuk-rises-to-three-15-injured.html",
-        "https://pl.npu.gov.ua/news/troie-liudei-zahynuly-deviatnadtsiat-otrymaly-poranennia-politsiia-ta-sbu-poltavshchyny-dokumentuiut-naslidky-vorozhoho-obstrilu",
-        "https://t.me/vitalii_maletskyi/1315",
-        "https://interfax.com.ua/news/general/1228317.html",
-        "https://t.me/dnipropetrovskaODA/32950",
-        "https://www.ukrinform.ua/rubric-regions/4179589-u-dnipri-kilkist-zagiblih-cerez-udar-rf-po-zaliznicnomu-vokzalu-zrosla-do-15.html",
-        "https://www.pravda.com.ua/eng/news/2026/10/30/8060394",
-        "https://t.me/s/chernigivskaODA",
-        "https://www.ukrinform.net/amp/rubric-ato/4179281-russian-fpv-drone-strikes-bus-in-central-zaporizhzhia-injuring-four.html",
-        "https://www.ukrinform.net/amp/rubric-ato/4179410-russian-forces-again-target-public-transport-in-zaporizhzhia-injuring-civilians.html",
-        "https://suspilne.media/kharkiv/1440103-rosiani-vdarili-aviabombou-po-patipoverhivci-v-izumi-pid-zavalamy-mozut-buti-ludi",
-        "https://unn.ua/en/news/the-attack-on-kyiv-on-october-29-claimed-a-life-and-caused-destruction",
-        "https://en.interfax.com.ua/news/general/1229124-amp.html",
-        "https://orihiv.com.ua/ukr/novini/31.10.2026/zaginuv-v-orixovi-u-prifrontovomu-misti-vorozii-dron-vbiv-53-ricnogo-colovika",
-        "https://zp.npu.gov.ua/news/na-zaporizhzhi-cherez-vorozhi-obstrily-zahynuv-cholovik-shche-dvoie-liudei-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian"
+        "https://1news.zp.ua/vorozhyj-dron-vluchyv-v-sluzhbove-avto-zagynuly-dvoye-zaporizkyh-policzejskyh"
       ],
       "ledger_source_urls": [
         "https://www.pravda.com.ua/eng/news/2026/11/05/8061366/",
@@ -2204,8 +2197,8 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "within_two_day_date_and_location_candidate",
-      "chronology_link_review_required": true,
+      "chronology_link_status": "manual_or_exact_source_link",
+      "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
       ],
@@ -8516,8 +8509,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
@@ -8528,8 +8522,11 @@
       "final_documented_deaths": 3,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-08-kramatorsk-1000"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
@@ -8540,8 +8537,9 @@
       "final_documented_deaths": 2,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
@@ -8552,8 +8550,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "non_combatant_security_personnel",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
@@ -8564,8 +8563,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-08-kyiv-casualties-1052"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
@@ -8576,8 +8578,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
@@ -8588,8 +8591,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
@@ -8600,8 +8604,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-11-ATTACK",
@@ -8612,8 +8617,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-11-sloviansk-residential-strike"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
@@ -8624,8 +8632,12 @@
       "final_documented_deaths": 4,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-13-energy-targets-overnight-pause",
+        "2026-10-12-13-kharkiv-strikes"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
@@ -8636,8 +8648,11 @@
       "final_documented_deaths": 2,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-12-13-kyiv-overnight-attack"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
@@ -8648,8 +8663,9 @@
       "final_documented_deaths": 3,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
@@ -8660,8 +8676,9 @@
       "final_documented_deaths": 2,
       "scope_classification": "non_combatant_emergency_personnel",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
@@ -8672,8 +8689,9 @@
       "final_documented_deaths": 6,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
@@ -8684,8 +8702,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
@@ -8696,8 +8715,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
@@ -8708,8 +8728,9 @@
       "final_documented_deaths": 2,
       "scope_classification": "civilian",
       "evidence_classification": "official_only",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
@@ -8720,8 +8741,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_only",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
@@ -8732,8 +8754,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
@@ -8744,8 +8767,9 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [],
+      "status": "no_dated_public_minimum_inclusion_and_no_confirmed_chronology_link",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
@@ -8756,8 +8780,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-28-power-cuts"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO",
@@ -8768,8 +8795,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-10-29-kharkiv-region-strikes"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-31-ATTACK",
@@ -8780,8 +8810,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "official_and_media",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-11-01-kramatorsk-strikes"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
@@ -8792,8 +8825,11 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-11-13-bilenke-fatality"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     },
     {
       "incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
@@ -8804,140 +8840,46 @@
       "final_documented_deaths": 1,
       "scope_classification": "civilian",
       "evidence_classification": "media_reported",
-      "status": "no_dated_public_minimum_inclusion_revision",
-      "note": "Do not include in the public-minimum layer unless a chronology-linked inclusion is established. This may be an established exclusion, a superseded toll, or an indeterminate case."
+      "chronology_ids": [
+        "2026-11-25-horodnia-sawmill-fatality-update"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
+    },
+    {
+      "incident_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED",
+      "incident_date": "2026-12-01",
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "final_documented_deaths": 4,
+      "scope_classification": "unresolved",
+      "evidence_classification": "official_only",
+      "chronology_ids": [
+        "2026-12-01-kyiv-afternoon-casualties",
+        "2026-12-01-zelenskyy-attack-aftermath",
+        "2026-12-01-kyiv-mayor-morning-attack"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
+    },
+    {
+      "incident_id": "UA-KYI-FASTIV-DISTRICT-2026-12-03-APARTMENT-BUILDING-STRIKE",
+      "incident_date": "2026-12-03",
+      "settlement": null,
+      "district": "Fastiv district",
+      "region": "Kyiv region",
+      "final_documented_deaths": 1,
+      "scope_classification": "unresolved",
+      "evidence_classification": "official_only",
+      "chronology_ids": [
+        "2026-12-03-kyiv-region-attack-kills-one"
+      ],
+      "status": "linked_but_no_dated_public_minimum_inclusion",
+      "note": "Do not include in the public-minimum map layer. Retain as a separate documented or unresolved record until scope and historical inclusion are settled."
     }
   ],
   "chronology_review_queue": [
-    {
-      "chronology_id": "2026-12-03-kyiv-region-attack-kills-one",
-      "incident_date_from_id": "2026-12-03",
-      "title": "One killed, 10 injured in attack on Kyiv region",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Kyiv region · Official\nAt 13:12, the Kyiv Regional Military Administration reported that one person had been killed in an apartment building in Fastiv district and 10 people injured, including two children. Three people were injured in Vyshhorod district, where production and warehouse premises were damaged. A private residence was damaged in Brovary district. The three injured in Vyshhorod are included in the regional total of 10.\nAt 13:14, the administration forwarded a DTEK notice that emergency power cuts, ordered by Ukrenergo, were in effect in Vyshhorod, Bucha, Boryspil and Brovary districts. Scheduled outage timetables were temporarily suspended. The notice did not specify whether the outages were caused by physical damage from the attack.\nSources: Kyiv Regional Military Administration, Dec. 3, 13:12 and 13:14 (the latter forwarding a DTEK notice).",
-      "source_urls": [
-        "https://t.me/kyivoda"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-01-kyiv-afternoon-casualties",
-      "incident_date_from_id": "2026-12-01",
-      "title": "Klitschko reports 58 injured in Kyiv attacks",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Kyiv · Official\nKlitschko's afternoon updates put the injury toll at 58, with 25 hospitalized, while retaining four killed. Z's 13:14 statement gave five killed. The discrepancy remains unresolved.\nFurther impacts were reported in Desniansky and Solomiansky districts.\nKlitschko reported a hit on the territory of an infrastructure facility in Desniansky district.\nThe citywide number of injured had risen to 58. Twenty-five people had been hospitalized.\nKlitschko reported a hit on a kindergarten in Solomiansky district and damage to a nearby residential building.\nA drone hit a nine-storey residential building in Solomiansky district.\nThe number of injured had risen to 50, with 24 hospitalized.\nThe number of injured had risen to 43, with 21 hospitalized, including a 16-year-old girl.\nThe number of injured had risen to 35, with 14 hospitalized.\nKlitschko reported 32 injured, 12 hospitalized, one in serious condition. The death toll remained four.\nFalling drone debris caused a fire on the roof of a non-residential building in Desniansky district.\nKlitschko reported 22 injured, eight hospitalized, and four killed.\nSource: Kyiv Mayor Vitali Klitschko, official Telegram updates, Dec. 1, 12:38–15:37 .",
-      "source_urls": [
-        "https://t.me/vitaliy_klitschko"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-01-zelenskyy-attack-aftermath",
-      "incident_date_from_id": "2026-12-01",
-      "title": "Z reports five killed in Kyiv, bridge hit in Cherkasy",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Ukraine · Official\nIn a statement at 13:14, Z said preliminary information indicated that Russia had used four ballistic missiles, 36 cruise missiles and nearly 100 drones in the attack. Some were intercepted, but there were also impacts.\nIn Kyiv, five people had been killed and dozens injured, according to Z. He also said a bridge crossing in Cherkasy had been hit. Authorities were arranging detours and assessing the damage and repair time.\nSource: Z, 13:14 .",
-      "source_urls": [
-        "https://t.me/V_Zelenskiy_official/22043"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-01-kyiv-mayor-morning-attack",
-      "incident_date_from_id": "2026-12-01",
-      "title": "Morning attack on Kyiv kills four",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Kyiv · Official\nKyiv Mayor Vitali Klitschko reported a drone falling onto a private house in Shevchenkivsky district and several impacts in Obolon district, where debris struck a 25-storey residential building and another residential building caught fire.\nAn educational institution and a municipal hospital were also damaged. About 15 cars caught fire in an open area, and nearby buildings were damaged.\nKlitschko reported two people killed in Obolon and 11 injured across the capital, four of whom were hospitalized.\nAt 11:59, the Kyiv City Military Administration reported two people killed in the capital. At 12:04, it confirmed two more deaths, bringing the total to four, and reported 13 injured. The air alert ended at 12:08. At 12:11, the administration said traffic on Kyiv's bridges had resumed under their previous operating arrangements.\nSources: Kyiv Mayor Vitali Klitschko, official Telegram updates, 11:07–11:57 , Kyiv City Military Administration, official Telegram updates, 11:08–12:11 .",
-      "source_urls": [
-        "https://t.me/vitaliy_klitschko",
-        "https://t.me/VA_Kyiv"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
-          "incident_date": "2026-12-02",
-          "settlement": "Kyiv",
-          "district": "Shevchenkivsky district",
-          "region": "Kyiv",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        },
-        {
-          "incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
-          "incident_date": "2026-12-03",
-          "settlement": "Kyiv",
-          "district": "Obolon district",
-          "region": "Kyiv city",
-          "documented_deaths": 4,
-          "public_minimum_deaths": 4
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-01-zaporizhia-voznesenivsky-residential-strike",
-      "incident_date_from_id": "2026-12-01",
-      "title": "Russian strike kills man in Zaporizhia residential building",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Zaporizhia · Official\nAt about 05:00, Russian forces struck a three-storey residential building in Voznesenivsky district, partially destroying it and collapsing structural elements and floors between storeys. Acting head of the Zaporizhia Regional Military Administration Mykhailo Semikin reported one man killed and two women injured, one of them seriously. Subsequent reporting, citing neighbours, identified the man as a serviceman who had come home on leave, so his death is excluded from the civilian fatality count.\nSources: Zaporizhia Regional Military Administration, Dec. 1 , Ukrinform, Dec. 1, 06:20 , Glavcom, citing Radio Svoboda's reporting from neighbours, Dec. 1 .",
-      "source_urls": [
-        "https://t.me/zoda_gov_ua/69472",
-        "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html",
-        "https://glavcom.ua/country/incidents/unaslidok-ataki-na-zaporizhzhja-zahinuv-vijskovij-jakij-prijikhav-u-vidpustku-do-vahitnoji-druzhini-1159271.html"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
-          "incident_date": "2026-11-29",
-          "settlement": "Zaporizhia",
-          "district": null,
-          "region": "Zaporizhia region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        },
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
-          "incident_date": "2026-12-02",
-          "settlement": "Zaporizhia",
-          "district": "Dniprovsky district",
-          "region": "Zaporizhia region",
-          "documented_deaths": 5,
-          "public_minimum_deaths": 5
-        },
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-OLEKSANDRIVSKY-2026-12-02-PRIVATE-SECTOR-STRIKE",
-          "incident_date": "2026-12-02",
-          "settlement": "Zaporizhia",
-          "district": "Oleksandrivsky district",
-          "region": "Zaporizhia region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        },
-        {
-          "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
-          "incident_date": "2026-12-03",
-          "settlement": "Novooleksandrivka",
-          "district": "Zaporizhia district",
-          "region": "Zaporizhia region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
     {
       "chronology_id": "2026-11-25-kherson-region-25-26-roundup",
       "incident_date_from_id": "2026-11-25",
@@ -8949,275 +8891,75 @@
         "https://khoda.gov.ua/?article_id=48303&route=blog%2Farticle"
       ],
       "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-11-19-un-civilian-fatalities",
-      "incident_date_from_id": "2026-11-19",
-      "title": "Lubinets cites UN tally of 17,994 civilian deaths",
-      "location_text": "Ukraine",
-      "evidence_label": "Official",
-      "body_text": "Ukraine · Official · Context\nHuman Rights Commissioner Dmytro Lubinets cited United Nations figures recording 17,994 civilians killed and 57,854 injured in Ukraine since Russia launched its full-scale invasion in February 2022. The UN Human Rights Monitoring Mission separately verified at least 372 civilian deaths and 1,981 injuries in October 2026, its highest October toll since the invasion began.\nThese UN figures are not directly comparable with our dashboard. We maintain a separate, provisional minimum of deaths reported in selected incidents recorded in this project since Oct. 1. We include people reported killed unless identified as military personnel, including police officers, rescuers and other emergency workers. We exclude injuries and missing people, check for overlap between incident and broader regional totals, and do not add cases that cannot be reconciled. Our figure is not a complete national count or a UN-style verification exercise.\nSources: ThePublic, Nov. 19 , UN Human Rights Monitoring Mission in Ukraine, Protection of Civilians in Armed Conflict — October 2026, Nov. 16 , United Nations in Ukraine, Nov. 17 .",
-      "source_urls": [
-        "https://thepublic.info/en/news/the-number-of-civilian-deaths-in-ukraine-is-rising-there-have-been-more-casualties-in-the-first-10-months-than-in-the-whole-of-2025",
-        "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-October-2026",
-        "https://ukraine.un.org/en/326337-ukraine-civilians-die-alarming-rates-amid-intensifying-attacks-un-human-rights-officials-say"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-11-05-komyshuvakha-police-killed",
-      "incident_date_from_id": "2026-11-05",
-      "title": "Russian drone kills two police officers near Komyshuvakha",
-      "location_text": "Near Komyshuvakha, Zaporizhia region",
-      "evidence_label": "Attributed",
-      "body_text": "Near Komyshuvakha, Zaporizhia region · Attributed\nA Russian drone struck a police service vehicle near Komyshuvakha in Zaporizhia district on Nov. 1, seriously wounding two officers. Both died in hospital on Nov. 4 despite medical efforts, according to the National Police.\nThe officers were Police Major Oleh Dubetsky, head of the duty unit at Police Department No. 4 of the Polohy District Police Department in Orikhiv, and Police Major Serhiy Berezhko, deputy head for preventive activities in the same unit. Both had served in law enforcement for more than 20 years. These two deaths are separate from the 43 people killed in the Nov. 2 strike on the educational institution in Komyshuvakha.\nSource: 1News, Nov. 5, 10:35 .",
-      "source_urls": [
-        "https://1news.zp.ua/vorozhyj-dron-vluchyv-v-sluzhbove-avto-zagynuly-dvoye-zaporizkyh-policzejskyh"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-26-un-commission-energy-trafficking",
-      "incident_date_from_id": "2026-10-26",
-      "title": "UN commission finds crimes in energy attacks",
-      "location_text": "Ukraine",
-      "evidence_label": "Official",
-      "body_text": "Ukraine · Official\nThe UN Independent International Commission of Inquiry on Ukraine concluded that Russian authorities committed war crimes by intentionally directing attacks against civilian objects and crimes against humanity through systematic attacks on Ukraine’s energy infrastructure. The Commission said the attacks, which have continued since autumn 2022, were intended to deprive civilians of electricity and other essential energy-dependent services and cause suffering.\nDuring the winter of 2025–2026, when temperatures fell to minus 21°C, millions faced prolonged outages of heating, electricity, water and gas. The Commission based its assessment in part on interviews with 255 people who endured the conditions in Kyiv and seven other regions. A 53-year-old Kyiv resident described fearing that sleep would mean freezing to death. A 74-year-old woman said she lay cold and hungry without medicine.\nThe report also found compelling evidence that Russian authorities trafficked people from 29 countries, using deception or coercion and coordinating with recruiters abroad. Men recruited with promises of civilian employment were taken to Russia, pressured into signing military contracts in Russian and sent to dangerous assignments on the front in Ukraine. Many were killed or went missing.\nThe Commission also examined Ukrainian attacks on energy infrastructure in Russia and occupied parts of Ukraine, but said it could not investigate their impact further because Russia denied access and did not respond to its requests for information. It called for attacks on civilians and civilian objects to stop and for trafficked persons to be discharged from Russia’s armed forces.\nSource: UN Independent International Commission of Inquiry on Ukraine, Oct. 26, 2026 .",
-      "source_urls": [
-        "https://www.ohchr.org/en/press-releases/2026/10/russian-authorities-committed-crimes-against-humanity-through-attacks"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-26-kharkiv-epicentr",
-      "incident_date_from_id": "2026-10-26",
-      "title": "Kharkiv loses last operating Epicentr hypermarket",
-      "location_text": "Kharkiv",
-      "evidence_label": "Official",
-      "body_text": "Kharkiv · Official\nTerekhov said Russian forces destroyed the city’s last operating Epicentr hypermarket on Oct. 24, after attacking it three times in two months. Jet-powered drones caused a fire that engulfed the store’s trading halls and warehouses.\nThe store provided hundreds of jobs and supplied materials for residents repairing homes damaged by Russian attacks, including through the state eVidnovlennia recovery program.\nKharkiv endured 36 attacks last week, 28 involving jet-powered Shahed drones. Three people were killed and 28 injured, including three children. Six city districts came under attack, damaging homes, businesses, railway and energy infrastructure, the television tower and the Kharkiv circus.\nThree emergency workers were injured by attacks while fighting fires on Oct. 24, and a fire engine was destroyed. On Oct. 26, Terekhov reported another strike on the Kholodnohirsky district, with the consequences still being assessed.\nSource: Ihor Terekhov, Telegram, Oct. 26 .",
-      "source_urls": [
-        "https://t.me/ihor_terekhov/4872"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE",
-          "incident_date": "2026-10-24",
-          "settlement": "Kharkiv",
-          "district": "Novobavarsky district",
-          "region": "Kharkiv region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        },
-        {
-          "incident_id": "UA-KHA-KHARKIV-OSNOVIANSKY-2026-10-28-DRONE",
-          "incident_date": "2026-10-28",
-          "settlement": "Kharkiv",
-          "district": "Osnoviansky district",
-          "region": "Kharkiv region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-22-kyiv-ballistic-missile-attack",
-      "incident_date_from_id": "2026-10-22",
-      "title": "Russian missiles and drones target Kyiv infrastructure",
-      "location_text": "Kyiv / ballistic missile attack",
-      "evidence_label": "Attributed",
-      "body_text": "Kyiv / ballistic missile attack · Attributed\nKyiv Informuye reported a red air alert and ballistic threat for Kyiv and the region at 01:55. The channel posted reports of incoming targets and explosions from about 02:01, followed by a citywide all-clear at 02:28. A new red alert and ballistic warning followed at 02:55, the channel then reported further incoming missiles and explosions across the city through at least 03:33.\nAt 03:11, the channel reported that energy infrastructure on Kyiv’s right bank was under attack and, at 03:16, that smoke was rising over the city. At 03:19 it estimated that about 20–30 missiles had been launched at Kyiv, suggesting energy infrastructure was the main target. That figure and the reported target are attributed to the channel and have not been independently verified here.\nAn eyewitness in Kyiv reported hearing at least six explosions. At 03:52, Kyiv Informuye reported a jet-powered UAV heading toward Myronivka from Cherkasy region, its route does not by itself establish that it was headed for Kyiv.\nAt 06:09, Kyiv Mayor Vitali Klitschko initially reported 15 people injured, including two 15-year-olds, with eight being treated in city hospitals. A later Kyiv City Military Administration update reported one person killed and 24 injured, 16 of whom were hospitalized. The administration said consequences of the overnight attack were recorded across six districts. Klitschko reported severe damage to the private sector in Dniprovsky district, damage to an ambulance station and six vehicles in Pechersky district, and a restaurant fire in Sviatoshynsky district. Part of the metro infrastructure on the Southern Bridge was also damaged, and metro service was operating on a limited route.\nThe mapping account AMK_Mapping estimated that about 22 missiles were launched: approximately 11 Iskander-M ballistic missiles and eight modified S-400/RM-48U ballistic missiles from areas near Klintsy and Pochep in Bryansk region, and three Zircon missiles from near Millerovo in Rostov region. The account also said CHP-4 and CHP-5 were among the targets hit and claimed none of the missiles was intercepted because Ukraine had run out of Patriot PAC-3 interceptors. These are attributed estimates and claims, not independently established facts in this chronology, exact routes, the status of interceptor stocks and damage at the named plants require confirmation.\nVIDEO EVIDENCE / KYIV · OCTOBER 22, 2026\nSources: Kyiv Informuye, Telegram posts timestamped 01:55–03:52, Oct. 22, Kyiv Mayor Vitali Klitschko, Telegram update, 06:09, Oct. 22 · Kyiv City Military Administration casualty update, reported by Interfax-Ukraine, 10:15, Oct. 22 · AMK_Mapping, estimated missile routes and attack account , firsthand report from Kyiv, Oct. 22.",
-      "source_urls": [
-        "https://github.com/abdymok/40/blob/main/evidence/ballistic.mp4",
-        "https://t.me/vitaliy_klitschko/7956",
-        "https://en.interfax.com.ua/news/general/1224309.html",
-        "https://x.com/AMK_Mapping_/status/2113073825567085006"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC",
-          "incident_date": "2026-10-21",
-          "settlement": "Kyiv",
-          "district": "Dniprovsky district",
-          "region": "Kyiv city",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        },
-        {
-          "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE",
-          "incident_date": "2026-10-21",
-          "settlement": "Kyiv",
-          "district": "Sviatoshynsky district",
-          "region": "Kyiv city",
-          "documented_deaths": 2,
-          "public_minimum_deaths": 2
-        },
-        {
-          "incident_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
-          "incident_date": "2026-10-23",
-          "settlement": "Dnipro",
-          "district": null,
-          "region": "Dnipropetrovsk region",
-          "documented_deaths": 1,
-          "public_minimum_deaths": 1
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-20-chabany-drone-attack",
-      "incident_date_from_id": "2026-10-20",
-      "title": "Drone strike near Chabany kills three",
-      "location_text": null,
-      "evidence_label": "Official",
-      "body_text": "· Chabany, Kyiv region / civilian casualties · Official\nVIDEO EVIDENCE / CHABANY, KYIV REGION · OCT. 20\nKyiv Regional Police reported that cars caught fire at the scene. Suspilne Kyiv, citing the State Emergency Service, reported that two cars caught fire on the road. The three deaths and four injuries were reported by the Kyiv Regional Military Administration and regional police and corroborated by independent reporting.\nSources: Kyiv Regional Military Administration, Oct. 20 · Kyiv regional police, Oct. 20 · Ukrainska Pravda, Oct. 20 · Suspilne Kyiv, Oct. 20, citing the State Emergency Service on two cars catching fire · Reuters, Oct. 20 .",
-      "source_urls": [
-        "https://github.com/abdymok/40/blob/main/evidence/chabany.MP4",
-        "https://koda.gov.ua/troye-lyudej-zagynuly-shhe-chetvero-distaly-poranennya-vnaslidok-udaru-vorozhogo-drona-po-dorozi-poblyzu-chabaniv",
-        "https://npu.gov.ua/news/troie-liudei-zahynuly-chetvero-postrazhdaly-politsiia-kyivshchyny-dokumentuie-naslidky-vorozhoho-udaru-po-trasi-u-chabanakh",
-        "https://www.pravda.com.ua/eng/news/2026/10/20/8058860",
-        "https://suspilne.media/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki",
-        "https://www.reuters.com/world/europe/russian-drone-strike-kills-three-near-kyiv-ukrainian-prosecutors-say-2026-10-20"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-20-trump-ukraine-quotes",
-      "incident_date_from_id": "2026-10-20",
-      "title": "Trump presses Ukraine to make a deal",
-      "location_text": "Washington / Ukraine peace negotiations",
-      "evidence_label": "Attributed",
-      "body_text": "Washington / Ukraine peace negotiations · Context · Attributed\nTrump called on Ukraine to agree to a settlement with Russia and argued that the balance of the war was worsening for Kyiv. His remarks included the following:\n“Ukraine has to want to settle this war.”\nSource: Reuters, Oct. 20 .\n“Russia’s a big machine. They just keep grinding forward, and that’s what they’ve done.”\nSource: Full transcript, Oct. 20 .\n“We want [Zelenskyy] to make a deal. He can make a deal.”\nSource: CNN transcript, Oct. 20 .\n“He could have made a deal two years ago when we had our little chat in the Oval Office.”\nSource: Full transcript, Oct. 20 .\n“But he’s going to have to want to make a deal, because I don’t think his people are going to stand for it any longer.”\nSource: Full transcript, Oct. 20 .\n“We’ve given a lot to Ukraine, we’ve gotten absolutely nothing back except grief, death, tremendous monetary loss.”\nSource: Full transcript, Oct. 20 .\nContext: White House, Oval Office. This entry records Trump’s statements. The claims within the quotations are not independently verified here.",
-      "source_urls": [
-        "https://www.reuters.com/world/europe/trump-says-ukraine-has-want-settle-war-2026-10-20",
-        "https://trump-archive.com/item/7c941fa6-26b0-4278-9d62-a0a1d5f78a83",
-        "https://prod.transcripts.cnn.com/show/cnc/date/2026-10-20/segment/10"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-15-kirovohrad-mass-attack",
-      "incident_date_from_id": "2026-10-15",
-      "title": "Kirovohrad reports largest Russian attack of full-scale war",
-      "location_text": null,
-      "evidence_label": "Official",
-      "body_text": "· Kirovohrad region / Kropyvnytsky, Znamianka, Oleksandriia, Pomichna and other communities · Official\nThe Kirovohrad Regional Military Administration said the region had experienced its largest Russian attack since the start of the full-scale invasion. Nearly 360 Russian unmanned aerial vehicles were recorded over the region, with impacts reported at 26 locations.\nThe administration said Russian forces deliberately targeted critical infrastructure, transport enterprises, logistics facilities and residential buildings. The greatest destruction and damage was reported in Kropyvnytsky. Znamianka, Oleksandriia, Pomichna and other communities were also hit.\nThree residents of Kropyvnytsky were killed and six people injured, the administration said. Medical assistance had been provided, while emergency services continued working at impact sites. Special commissions were to assess damage and losses to determine what assistance affected residents would need.\nThe report identifies categories of targets and 26 impact locations but does not enumerate the individual facilities. It is therefore recorded here as a regional attack report, not as 26 separately verified infrastructure sites.\nSource: Kirovohrad Regional Military Administration, Telegram, 08:32, Oct. 15, 2026 .",
-      "source_urls": [
-        "https://t.me/kirovohradskaODA/50389"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-15-faino-market-logistics-center",
-      "incident_date_from_id": "2026-10-15",
-      "title": "Russian attack destroys Faino Market logistics center",
-      "location_text": null,
-      "evidence_label": "Operator",
-      "body_text": "· Kropyvnytsky, Kirovohrad region / Faino Market logistics center · Operator\nFaino Market said a Russian attack on the evening of Oct. 14 destroyed the logistics center at the heart of its grocery-store network. The company said employees were killed and injured but did not specify numbers. The Kirovohrad Regional Military Administration separately reported three people killed and six injured in Kropyvnytsky during the region’s largest Russian attack since the full-scale invasion began. The available statements do not establish whether those figures include the logistics-center employees.\nThe company said it was rebuilding its logistics processes and establishing new supply chains, warning of possible delivery delays and shortages of some products. It was also working to restore its mobile application.\nSource: Faino Market, Facebook, Oct. 15 statement on the Oct. 14 attack · Kirovohrad Regional Military Administration, Oct. 15 .",
-      "source_urls": [
-        "https://www.facebook.com/fayno.market/posts/pfbid02QzkdhkkvqYvgAfp8E2sLSVKiE3ADvypFEM4fGwCSMrTyRrHDjejRVJuXbGYEEcZ8l",
-        "https://t.me/kirovohradskaODA/50389"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-15-retrospective-october-1-14",
-      "incident_date_from_id": "2026-10-15",
-      "title": "Oct. 1–14: infrastructure war and the politics around it",
-      "location_text": null,
-      "evidence_label": "Editorial",
-      "body_text": "· Ukraine / infrastructure attacks and the politics around them · Editorial\nThe first two weeks of October tell two intersecting stories. Russian attacks damage Kyiv’s bridges, kill civilians in cities across Ukraine and hit the country’s electricity and gas infrastructure. Meanwhile, Trump announces that Putin has agreed to supply diesel, declares an energy ceasefire that neither side confirms as agreed, and becomes the focus of new questions about intelligence sharing and restrictions affecting Ukrainian military technology.\nThe chronology records the events, the claims made about them and the limits of what the available evidence establishes. It does not assume that events occurring in sequence were necessarily coordinated.\nRead the full Oct. 1–14 timeline .\nAudit note: Compiled Oct. 15, 2026. Casualty figures are provisional. Attributed claims and unconfirmed connections are identified as such.\nSources: Earlier entries in this chronology, Oct. 1–14, full Oct. 1–14 timeline .",
-      "source_urls": [],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-12-13-kharkiv-strikes",
-      "incident_date_from_id": "2026-10-12",
-      "title": "Russian strikes damage Kharkiv homes, kill four",
-      "location_text": "Oct. 12–13 · morning and evening",
-      "evidence_label": "Media",
-      "body_text": "Oct. 12–13 · morning and evening · Kharkiv / residential buildings and civilian facilities in three districts · Media\nRussian forces struck Kharkiv in separate morning and evening waves on Oct. 12. Suspilne Kharkiv reported at least 14 impacts across three city districts during the day. The incidents below are kept separate because casualty figures and damage reports were updated at different times.\nIn the morning, a Russian attack drone struck a high-rise residential building in Kyivsky district, destroying several upper floors in one entrance section and starting a fire. Mayor Ihor Terekhov initially reported five injured. Further strikes were reported in the district, including damage to another residential building and a sports facility. Local reports updated the number of people affected as emergency work continued, the morning toll should not be conflated with the evening attack.\nThe evening attack began at about 21:00–21:15, with strikes reported in Kholodnohirsky and Shevchenkivsky districts. Regional military administration head Oleh Synehobov said preliminary information indicated the use of about 10 Russian Banderol-type missiles or jet-powered munitions. The weapon identification remains attributed to the official account.\nIn Kholodnohirsky district, a strike hit a four-storey apartment building and destroyed an entire entrance section. Rescuers recovered three bodies from the rubble by the morning of Oct. 13. At 11:41, Kharkiv Mayor Ihor Terekhov reported that a fourth body had been recovered, bringing the death toll from the evening strike on the four-storey building to four. The State Emergency Service reported that three people had been rescued and that a rescuer was injured during the response. Subsequent reporting put the evening attack’s toll at four killed, with at least 15 injured across the reported strike locations. At least 10 private houses in the district were also damaged. On Oct. 14, the State Emergency Service said the search-and-rescue operation at the four-storey building had ended after more than 36 hours. The reported toll for that building remained four killed and 10 injured. State Emergency Service update, Oct. 14 .\nIn Shevchenkivsky district, a separate strike hit a five-storey apartment building. A ground-floor bank office and six cars caught fire, while windows were damaged in three nearby apartment buildings. Rescue and search operations continued into Oct. 13.\nSources: Suspilne Kharkiv, Oct. 12, report on strikes in three districts · Suspilne Kharkiv, Oct. 13, evening strikes and rescue operation Interfax-Ukraine, Oct. 13, fourth body recovered and death toll rises to four · RBC-Ukraine, Oct. 12, morning drone attack on a residential high-rise .",
-      "source_urls": [
-        "https://t.me/DSNS_Kharkiv/26470",
-        "https://suspilne.media/kharkiv/1425975-ataki-rf-12-zovtna-po-harkovu-14-vlucan-u-troh-rajonah-mista-i-desatki-postrazdalih",
-        "https://suspilne.media/kharkiv/1425983-tri-hvili-udariv-po-harkovu-za-vecir-use-pro-naslidki-atak-rf-u-holodnohirskomu-ta-sevcenkivskomu-rajonah-12-zovtna",
-        "https://en.interfax.com.ua/news/general/1219028-amp.html",
-        "https://newsukraine.rbc.ua/news/russian-drone-strikes-apartment-building-1791786300.html"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
-          "incident_date": "2026-10-12",
-          "settlement": "Kharkiv",
-          "district": "Kholodnohirsky district",
-          "region": "Kharkiv region",
-          "documented_deaths": 4,
-          "public_minimum_deaths": 0
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-08-solomiansky-shop-1220",
-      "incident_date_from_id": "2026-10-08",
-      "title": "Mayor reports two killed in Solomiansky shop-building strike",
-      "location_text": "Oct. 8",
-      "evidence_label": "Official",
-      "body_text": "Oct. 8 · Kyiv, Solomiansky district / shop building · Official\nKyiv Mayor Vitali Klitschko later reported that two people were killed and two injured in the UAV strike on the four-storey shop building first reported at 11:32.\nSource: Vitali Klitschko, Telegram .",
-      "source_urls": [
-        "https://t.me/vitaliy_klitschko"
-      ],
-      "candidate_ledger_incidents": [
-        {
-          "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
-          "incident_date": "2026-10-08",
-          "settlement": "Kyiv",
-          "district": "Solomiansky district",
-          "region": "Kyiv city",
-          "documented_deaths": 3,
-          "public_minimum_deaths": 2
-        }
-      ],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-10-08-kyiv-casualties-1052",
-      "incident_date_from_id": "2026-10-08",
-      "title": "Mayor reports 11 injured and one killed in Kyiv attacks",
-      "location_text": "Oct. 8",
-      "evidence_label": "Official",
-      "body_text": "Oct. 8 · Kyiv / citywide casualties · Official\nAt 10:52, Kyiv Mayor Vitali Klitschko reported that, since the start of the day on Oct. 8, one person had been killed in Kyiv as a result of Russian attacks. Eleven city residents were injured, and medics hospitalized nine of the injured.\nSource: Vitali Klitschko, Telegram .",
-      "source_urls": [
-        "https://t.me/vitaliy_klitschko"
-      ],
-      "candidate_ledger_incidents": [],
-      "status": "fatality_keyword_candidate_without_manual_or_exact_ledger_link",
+      "status": "unmatched_needs_review",
       "review_required": true
     }
   ],
+  "classified_non_map_chronology_entries": [
+    {
+      "chronology_id": "2026-12-01-zaporizhia-voznesenivsky-residential-strike",
+      "title": "Russian strike kills man in Zaporizhia residential building",
+      "status": "excluded_non_civilian",
+      "note": "The chronology's later reporting identifies the person killed as a serviceman home on leave. Excluded from the civilian fatalities ledger and map."
+    },
+    {
+      "chronology_id": "2026-11-19-un-civilian-fatalities",
+      "title": "Lubinets cites UN tally of 17,994 civilian deaths",
+      "status": "external_benchmark_not_incident",
+      "note": "UN national and monthly figures are a benchmark, not an incident-level event."
+    },
+    {
+      "chronology_id": "2026-10-26-un-commission-energy-trafficking",
+      "title": "UN commission finds crimes in energy attacks",
+      "status": "context_only_not_fatality_incident",
+      "note": "UN findings and contextual reporting, not an incident-level fatality entry."
+    },
+    {
+      "chronology_id": "2026-10-26-kharkiv-epicentr",
+      "title": "Kharkiv loses last operating Epicentr hypermarket",
+      "status": "regional_aggregate_not_incident",
+      "note": "This entry reports a three-death citywide weekly tally. It is not a distinct incident and must not be counted as an additional fatality record."
+    },
+    {
+      "chronology_id": "2026-10-20-chabany-drone-attack",
+      "title": "Drone strike near Chabany kills three",
+      "status": "known_historical_public_only_exclusion",
+      "note": "The three Chabany deaths remain excluded from the current structured ledger under the prior historical-inclusion decision. Do not reintroduce them unless that decision is explicitly changed."
+    },
+    {
+      "chronology_id": "2026-10-20-trump-ukraine-quotes",
+      "title": "Trump presses Ukraine to make a deal",
+      "status": "context_only_not_fatality_incident",
+      "note": "Context entry. No incident-level fatality report."
+    },
+    {
+      "chronology_id": "2026-10-15-retrospective-october-1-14",
+      "title": "Oct. 1–14: infrastructure war and the politics around it",
+      "status": "retrospective_aggregate_not_new_incident",
+      "note": "Retrospective summary of earlier chronology entries. Do not count it as a new incident."
+    }
+  ],
   "ledger_review_queue": [
+    {
+      "incident_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE",
+      "incident_date": "2026-10-05",
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "media_reported",
+      "incident_description": "Russian FPV drones struck ambulances and a multi-storey apartment building in Kramatorsk on the evening of Oct. 5. A 49-year-old woman was killed in the residential-building strike; three medical workers were injured while trying to save the ambulances.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4171431-russian-strike-hits-highrise-building-and-ambulance-in-kramatorsk-killing-one-woman-and-injuring-four-people.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/06/8056649/",
+        "https://censor.net/en/news/4026876/russia-struck-ambulances-in-kramatorsk-with-fpv-drones-one-dead-and-several-injured"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
     {
       "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
       "incident_date": "2026-10-07",
@@ -9233,31 +8975,296 @@
         "https://t.me/dsns_telegram/76916",
         "https://t.me/dsns_telegram/76920"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
-      "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
+      "incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
       "incident_date": "2026-10-08",
-      "settlement": "Kyiv",
-      "district": "Solomiansky district",
-      "region": "Kyiv city",
-      "final_documented_deaths": 3,
-      "public_minimum_deaths": 2,
+      "settlement": "Kramatorsk",
+      "district": "Central Kramatorsk",
+      "region": "Donetsk region",
+      "final_documented_deaths": 2,
+      "public_minimum_deaths": 0,
       "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "Russian drone struck a four-storey commercial building in Kyiv's Solomiansky district, killing three people and injuring two. The initial update reported two bodies found; a third victim later died in hospital. This is separate from the one person killed in an earlier citywide attack update on the morning of Oct. 8.",
+      "evidence_classification": "official_and_media",
+      "incident_description": "At about 18:40 on Oct. 8, a Russian FPV drone struck a civilian car in central Kramatorsk, killing two men born in 1979 and 1987. Kramatorsk City Council reported the two deaths in its Oct. 8 memorial statement and Oct. 9 incident-by-incident recap; Suspilne Donbas also reported two people killed in the separate drone attack on a civilian car. This is distinct from the 10:00 bus strike and the 10:10 Bilenke attack.",
       "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/10/08/8057019/",
-        "https://www.ukrinform.net/rubric-ato/4172407-russian-strike-on-kyiv-store-kills-three-injures-two.html",
-        "https://en.interfax.com.ua/news/general/1216340.html"
+        "https://krm.gov.ua/35-lyudej-vbyla-rosiya-u-kramatorsku-8-zhovtnya-zavtra-u-gromadi-ogolosheno-den-zhaloby/",
+        "https://krm.gov.ua/mynuloyi-doby-8-zhovtnya-kramatorsk-zaznav-18-obstriliv-35-zagyblyh-ta-22-poranenyh/",
+        "https://suspilne.media/donbas/1423309-fragmenti-treba-zbirati-vsi-dokupi-u-kramatorsku-trivae-identifikacia-30-zagiblih-cerez-udar-po-avtobusah/"
       ],
-      "candidate_chronology_ids": [
-        "2026-10-08-solomiansky-shop-1220"
+      "same_day_candidate_chronology_ids": [
+        "2026-10-08-kramatorsk-1000"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
+      "incident_date": "2026-10-08",
+      "settlement": "Ivano-Frankivsk",
+      "district": null,
+      "region": "Ivano-Frankivsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "non_combatant_security_personnel",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Falling debris from a Russian drone struck an outbuilding in Ivano-Frankivsk on the evening of Oct. 8, killing a civilian security guard, a man born in 1959, and starting a fire.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4172528-drone-attack-in-ivanofrankivsk-kills-one-man.html",
+        "https://www.pravda.com.ua/eng/news/2026/10/09/8057142/",
+        "https://hromadske.ua/en/war/272211-falling-debris-from-intercepted-russian-drone-kills-man-in-western-ukraine",
+        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
+      "incident_date": "2026-10-09",
+      "settlement": null,
+      "district": "Synelnykove district",
+      "region": "Dnipropetrovsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian attacks on Zaitseve and Petropavlivka communities in Synelnykove district on Oct. 9 killed one person and damaged an agricultural business and infrastructure. The regional administration did not identify the victim's exact settlement.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/09/8057257/index.amp",
+        "https://www.ukrinform.net/rubric-ato/4172561-russian-forces-attack-dnipropetrovsk-region-more-than-30-times-since-evening-injuring-one-person.html",
+        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
+      "incident_date": "2026-10-09",
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian FPV drones struck two nine-storey residential buildings in Kramatorsk on Oct. 9, causing fires. Rescuers saved a woman born in 1972 and took her to hospital. They also found the body of a man born in 1941 in one of the buildings. The Donetsk regional State Emergency Service reported the incident; Ukrainian reporting and the October UN documentation record one man killed.",
+      "source_urls": [
+        "https://novosti.dn.ua/vijna/401922-rosijski-bezpilotnyky-vdaryly-po-bahatopoverhivkah-u-kramatorsku-vynykly-pozhezhi-ye-zagyblyj-ta-poranena/",
+        "https://news.dn.ua/news/fpv-droni-atakuvali-kramatorsk-ta-viklikali-pozhezh-u-bagatopoverh-vkah.html",
+        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf",
+        "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-10-08-kramatorsk-1000"
+      ],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
+      "incident_date": "2026-10-09",
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian guided aerial bombs struck civilian infrastructure in Zaporizhia from 04:50 to 05:59 on Oct. 9, killing a 48-year-old man and injuring nine people, including a 14-year-old girl.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4172576-russian-kab-strikes-on-zaporizhzhia-at-dawn-kill-one-person-and-injure-nine-others.html",
+        "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-s-zaporizhzhia-fatality-1791524072.html",
+        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-10-10-zaporizhia-strike"
+      ],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
+      "incident_date": "2026-10-17",
+      "settlement": "Sloviansk",
+      "district": "Private residential sector",
+      "region": "Donetsk region",
+      "final_documented_deaths": 3,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "A separate Russian airstrike hit private homes in Sloviansk at about 09:20 on Oct. 17, several hours after the 03:40 strike on two five-storey apartment buildings. Four FAB-250 bombs struck the private sector, damaging 22 homes. The State Emergency Service reported three people killed and two injured. This is a distinct incident from the nine-death high-rise strike. Together, the two Sloviansk incidents account for the 12 deaths listed by OHCHR for Oct. 17.",
+      "source_urls": [
+        "https://t.me/dsns_telegram/78029",
+        "https://suspilne.media/donbas/1430075-okupanti-povtorno-atakuvali-slovansk-aviabombami-vidomo-pro-dvoh-zagiblih-ta-troh-poranenih/",
+        "https://www.pravda.com.ua/news/2026/10/18/8058595/"
+      ],
+      "same_day_candidate_chronology_ids": [
+        "2026-10-17-sloviansk-air-strike-toll"
+      ],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
+      "incident_date": "2026-10-17",
+      "settlement": "Kherson",
+      "district": "Korabelnyi district",
+      "region": "Kherson region",
+      "final_documented_deaths": 2,
+      "public_minimum_deaths": 0,
+      "scope_classification": "non_combatant_emergency_personnel",
+      "evidence_classification": "media_reported",
+      "incident_description": "Russian aircraft carried out two strikes on residential areas in Kherson's Korabelnyi district within an hour on Oct. 17. The second strike killed a 64-year-old emergency medical services driver responding to the first strike. A 58-year-old resident who was critically injured at home in the attack died in hospital on Oct. 18. Local reporting citing the heads of the Kherson city and regional administrations confirms both deaths; OHCHR's October report also records two men killed in the Kherson airstrikes.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/17/8058453/",
+        "https://www.ukrinform.net/rubric-ato/4175320-family-with-infant-injured-in-morning-airstrike-in-kherson-another-person-killed.html",
+        "https://interfax.com.ua/news/general/1221781.html",
+        "https://most.ks.ua/en/news/url/u-likarni-pomer-cholovik-travmovanij-aviaudarom-po-korabelnomu-rajonu/",
+        "https://most.ks.ua/en/news/url/u-likarni-pomer-poranenij-pislja-aviaudariv-po-korabelnomu-rajonu-hersona/",
+        "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
+      "incident_date": "2026-10-19",
+      "settlement": "Nova Vodolaha",
+      "district": null,
+      "region": "Kharkiv region",
+      "final_documented_deaths": 6,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "media_reported",
+      "incident_description": "A Russian Geran-3 drone struck the central park in Nova Vodolaha at about 16:30 on Oct. 19 while families with children were present. Five people were ultimately confirmed killed at the time: three women and two girls, one an infant. On Oct. 26, a 12-year-old boy died in a Kyiv hospital, bringing the final toll to six. Fifteen people were injured, including seven children. The initial six-death report was corrected to five on Oct. 19 before the boy's later death.",
+      "source_urls": [
+        "https://www.pravda.com.ua/eng/news/2026/10/19/8058772/",
+        "https://www.ukrinform.ua/rubric-regions/4176027-udar-po-parku-na-harkivsini-kilkist-zagiblih-zrosla-do-sesti-troe-z-nih-diti.html",
+        "https://newsukraine.rbc.ua/news/russian-drone-strike-on-kharkiv-region-park-1792423658.html",
+        "https://hromadske.ua/en/war/272811-russian-drone-strike-kills-baby-in-stroller-and-two-women-at-park-in-kharkiv-region",
+        "https://en.interfax.com.ua/news/general/1222801.html",
+        "https://www.ukrinform.net/rubric-ato/4178335-death-toll-from-russian-strike-on-park-in-kharkiv-region-rises-as-third-child-dies-in-hospital.html",
+        "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_UKR.pdf",
+        "https://ukraine-evidence.org/case-files/cf-15"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
+      "incident_date": "2026-10-21",
+      "settlement": "Uman",
+      "district": null,
+      "region": "Cherkasy region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "A Russian drone struck a private house in Uman on Oct. 21, injuring 86-year-old Tamara Yasynska. She was hospitalized with burns and died in hospital on Oct. 26. Cherkasy Regional Military Administration and Uman city authorities confirmed her death.",
+      "source_urls": [
+        "https://ck-oda.gov.ua/novyny-cherkaskoyi-oblasti/rosijskyj-obstril-zabrav-zhyttya-zhytelky-umani/",
+        "https://t.me/cherkaskaODA/24519",
+        "https://t.me/vykonkomumr/48109",
+        "https://suspilne.media/amp/cherkasy/1436937-pomerla-zitelka-umani-aka-otrimala-travmi-unaslidok-ataki-rf-21-zovtna/",
+        "https://www.radiosvoboda.org/a/news/33884421.html",
+        "https://interfax.com.ua/news/general/1226041.html",
+        "https://ck-oda.gov.ua/novyny-cherkaskoyi-oblasti/naslidky-rosijskyh-atak-na-uman-postrazhdala-czyvilna-infrastruktura/",
+        "https://interfax.com.ua/news/general/1223704.html"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
+      "incident_date": "2026-10-21",
+      "settlement": "Druzhkivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "A Russian attack killed one resident in Druzhkivka on Oct. 21, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+      "source_urls": [
+        "https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "https://zmina.info/news/rosijski-obstrily-21-zhovtnya-shhonajmenshe-12-zagyblyh-i-ponad-40-postrazhdalyh-v-ukrayini-sered-nyh-dity/",
+        "https://interfax.com.ua/news/general/1224340-amp.html",
+        "https://dn.gov.ua/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-22-zhovtnia"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
+      "incident_date": "2026-10-21",
+      "settlement": null,
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "final_documented_deaths": 2,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "A Russian FPV drone struck a civilian car on the road between Komyshuvakha and Shchaslyve on Oct. 21, killing a man and a woman, according to Zaporizhia regional authorities and police.",
+      "source_urls": [
+        "https://t.me/ivan_fedorov_zp/49091",
+        "https://t.me/police_zp_news/27348"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
+      "incident_date": "2026-10-21",
+      "settlement": "Kushuhum",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "A Russian guided aerial bomb killed a 68-year-old man in Kushuhum on Oct. 21, according to Zaporizhia regional authorities and police.",
+      "source_urls": [
+        "https://t.me/ivan_fedorov_zp/49091",
+        "https://t.me/police_zp_news/27348"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
+      "incident_date": "2026-10-22",
+      "settlement": "Kramatorsk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "One person was killed in the private sector of Kramatorsk overnight into Oct. 22. Donetsk Regional Military Administration head Vadym Filashkin included one Kramatorsk death in his Oct. 21 regional toll; the National Police reported the overnight death on Oct. 22.",
+      "source_urls": [
+        "https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
+        "https://dn.gov.ua/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-22-zhovtnia",
+        "https://interfax.com.ua/news/general/1224340-amp.html",
+        "https://krm.gov.ua/za-mynuli-dvi-doby-kramatorska-gromada-zaznala-38-obstriliv-dvoye-zagyblyh-dev-yatnadtsyat-poranenyh/",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-23-zhovtnia"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-10-23-kramatorsk-fab-250-residential-strike",
+        "2026-10-20-kramatorsk-chp-workers-killed"
+      ],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
@@ -9280,11 +9287,11 @@
         "https://www.ukrinform.ua/rubric-regions/4177908-u-likarni-pomer-colovik-akij-zaznav-poranen-unaslidok-udaru-po-rynku-v-lozovij.html",
         "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf"
       ],
-      "candidate_chronology_ids": [
+      "same_day_candidate_chronology_ids": [
         "2026-10-22-kharkiv-lymanivka-civilian-death"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
@@ -9304,11 +9311,11 @@
         "https://t.me/suspilnezaporizhzhya/63846",
         "https://t.me/zoda_gov_ua/68556"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE",
@@ -9328,11 +9335,11 @@
         "https://en.interfax.com.ua/news/general/1225502-amp.html",
         "https://www.ukrinform.net/rubric-ato/4177732-one-killed-18-injured-in-russian-attacks-in-chernihiv-region-over-past-day.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
@@ -9349,7 +9356,7 @@
         "https://en.lb.ua/news/2026/10/23/46374_russian_attacks_dnipropetrovsk.html",
         "https://en.lb.ua/news/2026/10/24/46422_occupiers_launch_nearly_10_drone.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-10-25-dnipropetrovsk-synelnykove-strike",
         "2026-10-25-russia-answers-diplomacy",
@@ -9357,7 +9364,29 @@
         "2026-10-22-marhanets-shelling-man-killed",
         "2026-10-21-kyiv-evening-ballistic-attack"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
+    },
+    {
+      "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
+      "incident_date": "2026-10-24",
+      "settlement": "Lozova",
+      "district": null,
+      "region": "Kharkiv region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 0,
+      "scope_classification": "civilian",
+      "evidence_classification": "media_reported",
+      "incident_description": "Russian missile strike hit a warehouse building in Lozova on Oct. 24, killing a 45-year-old man and injuring two men aged 26 and 43. A 37-year-old woman also required medical attention for an acute stress reaction.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1225605.html",
+        "https://www.ukrinform.net/amp/rubric-ato/4177789-russian-missile-strike-on-lozova-kills-one-person-and-injures-two-others.html"
+      ],
+      "same_day_candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-10-25-kharkiv-strikes",
+        "2026-10-22-kharkiv-lymanivka-civilian-death"
+      ],
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES",
@@ -9375,11 +9404,11 @@
         "https://hromadske.ua/en/war/273207-russian-strikes-on-donetsk-oblast-kill-one-injure-10-including-13-year-old-girl",
         "https://euromaidanpress.com/2026/10/26/guided-bombs-on-izium-strikes-on-zaporizhzhia-russian-overnight-attacks-wound-six-later-strikes-kill-three/"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-10-27-donetsk-region-attacks"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY",
@@ -9398,9 +9427,9 @@
         "https://www.ukrinform.net/rubric-ato/4179604-russian-strikes-on-kyiv-kill-one-injure-another-damage-homes-and-businesses.html",
         "https://www.reuters.com/world/ukrainian-capital-kyiv-under-attack-russian-ballistic-missiles-mayor-says-2026-10-29/"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-30-ATTACKS",
@@ -9418,36 +9447,12 @@
         "https://www.pravda.com.ua/eng/news/2026/10/31/8060604/index.amp",
         "https://en.lb.ua/news/2026/10/31/47398_russian_occupiers_kill_two.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-11-01-kramatorsk-strikes",
         "2026-10-28-donetsk-civilian-casualties"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
-      "incident_date": "2026-11-01",
-      "settlement": "Near Komyshuvakha",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "final_documented_deaths": 2,
-      "public_minimum_deaths": 2,
-      "scope_classification": "non_combatant_emergency_personnel",
-      "evidence_classification": "media_reported",
-      "incident_description": "A Russian drone struck a police service vehicle near Komyshuvakha on Nov. 1, seriously injuring two police officers, Oleh Dubetskyi and Serhii Berezhko. Both officers died in hospital on Nov. 4. This is a separate incident from the Nov. 2 humanitarian-hub strike in Komyshuvakha and is not included in that incident's 72 deaths.",
-      "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/11/05/8061366/",
-        "https://en.lb.ua/news/2026/11/05/48100_two_police_officers_wounded.html",
-        "https://www.ukrinform.net/rubric-factcheck/4185957-russians-manipulate-ukrinform-publication-to-cover-up-war-crime-in-komyshuvakha.html"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [
-        "2026-11-03-komyshuvakha-death-toll",
-        "2026-10-30-day-of-mourning",
-        "2026-10-30-orikhiv-fpv-man-killed"
-      ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
@@ -9465,13 +9470,13 @@
         "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-11-04-donetsk-police-casualties",
         "2026-11-03-yasnohirka-woman-killed",
         "2026-11-01-kramatorsk-strikes"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
@@ -9489,12 +9494,12 @@
         "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
         "https://interfax.com.ua/news/general/1230312-amp.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-11-04-donetsk-police-casualties",
         "2026-11-01-kramatorsk-strikes"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
@@ -9511,11 +9516,11 @@
         "https://www.pravda.com.ua/eng/news/2026/11/08/8061782/",
         "https://www.ukrinform.net/rubric-ato/4182728-two-killed-seven-injured-in-russian-attacks-on-dnipropetrovsk-region.html"
       ],
-      "candidate_chronology_ids": [
+      "same_day_candidate_chronology_ids": [
         "2026-11-08-dnipropetrovsk-attacks-two-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
@@ -9532,12 +9537,12 @@
         "https://npu.gov.ua/news/chotyry-liudyny-zahynuly-vnaslidok-vorozhykh-udariv-poshkodzheno-infrastrukturu-politsiia-fiksuie-naslidky-rosiiskykh-atak-po-dnipropetrovshchyni",
         "https://www.ukrinform.net/rubric-ato/4183486-russian-forces-attack-dnipropetrovsk-region-more-than-30-times-in-one-day-killing-three-and-injuring-five.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-11-11-dnipropetrovsk-four-killed",
         "2026-11-08-dnipropetrovsk-attacks-two-killed"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER",
@@ -9555,13 +9560,13 @@
         "https://www.pravda.com.ua/news/2026/11/13/8062793/",
         "https://www.inform.zp.ua/uk/2026/11/13/405972_u-zaporizhzhi-pid-chas-rozbyrannya-zavaliv-zagynuv-ryatuvalnyk-kobry/"
       ],
-      "candidate_chronology_ids": [
+      "same_day_candidate_chronology_ids": [
         "2026-11-13-zaporizhia-industrial-facility-death",
         "2026-11-13-zaporizhia-bus-woman-dies",
         "2026-11-13-zaporizhia-teen-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
@@ -9578,11 +9583,11 @@
         "https://npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
         "https://censor.net/ua/n4034334"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [
         "2026-11-18-donetsk-four-killed"
       ],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
@@ -9599,11 +9604,11 @@
         "https://www.ukrinform.net/rubric-ato/4188254-russian-strikes-on-odesa-region-kill-two-including-17year-old-boy-injure-three.html",
         "https://ukraine-evidence.org/case-files/cf-49"
       ],
-      "candidate_chronology_ids": [
+      "same_day_candidate_chronology_ids": [
         "2026-11-24-odesa-evening-deaths"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
@@ -9620,9 +9625,9 @@
         "https://www.ukrinform.net/rubric-ato/4190591-kyiv-attack-toll-rises-to-62-injured-five-killed.html",
         "https://en.interfax.com.ua/news/general/1245299-amp.html"
       ],
-      "candidate_chronology_ids": [],
+      "same_day_candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+      "status": "ledger_record_without_manual_or_exact_chronology_link"
     }
   ]
 }

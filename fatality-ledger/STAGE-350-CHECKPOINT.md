@@ -10,11 +10,11 @@ The new [location lookup CSV](fatalities-location-lookup-2026-12-08.csv) records
 
 | Status | Location groups | Documented deaths |
 |---|---:|---:|
-| Settlement-centre coordinates sourced | 17 | 413 |
-| Coordinates still pending | 73 | 129 |
+| Settlement-centre coordinates sourced | 44 | 492 |
+| Coordinates still pending | 46 | 50 |
 | Total named-settlement attribution groups | 90 | 542 |
 
-The 17 sourced coordinates cover the highest-fatality localities, including Komyshuvakha, Kramatorsk, Kyiv, Zaporizhia, Sloviansk, Dnipro, Pryluky, Kharkiv, Dymer, Odesa, Izium, Chernihiv, Nizhyn, Kherson, Bilenke (Donetsk region), Lutsk and Nova Vodolaha. The 413 figure is the sum of the map-display deaths attached to these locality groups.
+The 44 sourced coordinates cover the highest-fatality localities and the next tier of settlements, including Komyshuvakha, Kramatorsk, Kyiv, Zaporizhia, Sloviansk, Dnipro, Pryluky, Kharkiv, Dymer, Odesa, Izium, Chernihiv, Nizhyn, Kherson, Bilenke (both Donetsk and Zaporizhia regions), Lutsk, Nova Vodolaha, Druzhkivka, Lozova, Kremenchuk, Yasnohirka, Chornomorsk, Kryvyi Rih, Synelnykove, Kropyvnytskyi, Kushuhum, Yahotyn, Balabyne, Horodnia, Ladyzhyn, Lviv, Malyn, Mena, Merefa, Mykolaiv, Nikopol, Pavlohrad, Serhiivka, Vilniansk and Zolota Balka. The 492 figure is the sum of the map-display deaths attached to these locality groups.
 
 ## Precision and limitations
 
@@ -24,6 +24,6 @@ Coordinates are sourced from Visicom, GeoNames, Mapcarta/OpenStreetMap or the ge
 
 The lookup retains labels that need more careful treatment. Entries beginning with "Near", administrative community labels and compound labels are not silently converted into settlement points. They remain un-geocoded until a specific locality is established. Duplicate Kyiv region labels were normalized to Kyiv city for lookup aggregation. Bilenke in Donetsk region and Bilenke in Zaporizhia region remain separate.
 
-The remaining 129 deaths in 73 groups have no coordinates assigned yet. No coordinates are inferred for the 18 district/community-only deaths or six region-only deaths. The three unresolved-scope canonical records and ten Oct. 1–4 external supplement rows remain outside the 566-death v1 map count.
+The remaining 50 deaths in 46 groups have no coordinates assigned yet. No coordinates are inferred for the 18 district/community-only deaths or six region-only deaths. The three unresolved-scope canonical records and ten Oct. 1–4 external supplement rows remain outside the 566-death v1 map count.
 
 This stage does not change incident totals, scope classifications, public-minimum values or chronology links. It adds a reusable geographic lookup only.

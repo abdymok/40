@@ -1,36 +1,46 @@
-## Stage 362 — current resume point (8 Dec. 2026)
+## Stage 363 — current resume point (8 Dec. 2026)
 
 Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed. Its integration conflict with `main` remains unresolved. Do not merge, rebase destructively or force-push.
 
-Read [Stage 362 — Dec. 1–3 exact transition crosswalk](STAGE-362-DEC1-3-RECONCILIATION.md) and its companion CSV, then Stages 361, 360 and 359. Do not repeat those completed blocks.
+Read [Stage 363 — Dec. 4–8 exact transition crosswalk](STAGE-363-DEC4-8-RECONCILIATION.md) and its companion CSV, then Stages 362, 361, 360 and 359. Do not repeat those completed blocks.
 
 ### Completed
 
 - Stages 354–357: 69 dashboard transitions reviewed through Nov. 20.
-- Stage 359: 24 transitions, net +55, 372 → 427. Cumulative review: 93 of 139.
-- Stage 360: nine transitions, net +8, 427 → 435. Cumulative review: 102 of 139.
-- Stage 361: seven transitions, net +21, 435 → 456. Cumulative review: 109 of 139.
-- Stage 362: 16 transitions, net +39, 456 → 495. Cumulative review: 125 of 139.
-- Stage 359's three deferred Nov. 26-effective contributions are mapped: Odesa region (+1), Horodnia enterprise (+1) and Kramatorsk off-duty rescuer (+1).
-- Stage 360 preserves and corrects the temporary 2022 Kupiansk misfile and duplicate Salivonky count. Neither is an additional 2026 death.
-- Stage 361 maps Nov. 28–30, including the Nizhyn and Chernihiv enterprise deaths and the final +5 reconciliation for Krasnopillia, Kramatorsk and Krasnotorka.
-- Stage 362 maps Dec. 1–3, including the Dec. 1 Kyiv five-death sequence, the civilian exclusion in Zaporizhia, the Dec. 2 Sloviansk five-death revision, Kyiv and Kharkiv incidents, Zaporizhia revisions, the National Opera death, the Holosiivsky district residual and the fifth Dec. 3 Kyiv death.
-- The 45-death aggregate residual remains unallocated.
+- Stage 359: 24 transitions, net +55, 372 → 427.
+- Stage 360: nine transitions, net +8, 427 → 435.
+- Stage 361: seven transitions, net +21, 435 → 456.
+- Stage 362: 16 transitions, net +39, 456 → 495.
+- Stage 363: 14 transitions, net +26, 495 → 521 through Dec. 8.
+- Cumulative review: 139 of 139 dashboard transitions.
+- The unsupported Dec. 4 Kyiv four-death entry is preserved as a temporary +4 and -4 correction. The Kryvyi Rih Dec. 7 death is preserved as a provisional +1, a -1 withdrawal, then its final ledger-backed +1.
+- The two Izium deaths were included in the Dec. 7 transition. Their Dec. 8 repetition is not a further addition.
+- The Dec. 8 Donetsk regional +1 remains unallocated because no matching incident record was present in either ledger snapshot checked. It is not assigned to the 45-death aggregate residual.
+- The Dec. 8 Vinnytsia +3 has an exact incident and revision on `main`, but that record is absent from the PR-branch ledger snapshot. Do not copy it across before conflict review.
+- The 45-death aggregate residual remains unallocated and distinct from the 49-death historical arithmetic bridge and six unresolved-scope deaths.
+
+### Current branch/main distinction
+
+- PR branch chronology: 517 through Dec. 7. Branch ledger: 243 records and 572 documented deaths.
+- Current `main` chronology: 521 through Dec. 8. Main ledger: 242 records and 570 documented deaths.
+- These snapshots differ. Stage 363 records the main-branch Dec. 8 transitions without silently synchronizing the branch ledger.
+- PR #196 remains open, draft, conflicting with `main` and not deployed. No public chronology, ledger or `main` content was changed in Stage 363.
 
 ### Immediate next action
 
-Continue from the first dashboard-value change after 495, beginning Dec. 4. Extract the remaining 14 exact transitions through Dec. 8, preserving SHA, UTC timestamp, old/new value, signed change and incident revision allocation. Do not repeat Dec. 1–3 incident research already represented in the ledger.
+Recover the exact 24 Nov. 2–9 transition rows from the prior-session work or Git history, then assemble the single 139-row CSV from those rows and the verified Stage 354–363 block files. The first 24 were reported complete in Stage 353, but their row-level CSV is not in the tracked repository. Do not redo the 115 later transitions or fabricate the missing rows.
 
 ### Preservation
 
 - `main` remains untouched.
-- No public chronology, live total or incident toll was changed in Stages 359–362.
 - Original October history remains preserved.
-- Do not merge, force-push or deploy PR #196.
+- No force-push, destructive rebase, merge or deployment.
+- The 45-death aggregate residual remains unassigned.
+
 
 ---
 
-# Reconciliation resume marker — start here
+# Historical handoff archive — superseded by Stage 363
 
 ## Stage 358 — current resume point (8 Dec. 2026)
 

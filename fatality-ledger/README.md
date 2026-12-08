@@ -177,3 +177,7 @@ For the `main` branch, enable a branch protection rule in GitHub settings. Requi
 
 
 Current audit checkpoints: [Stage 156](STAGE-156-CHECKPOINT.md) for the nine-death widening, [Stage 159](STAGE-159-GAP-BRIDGE.md) for the current conditional gap bridge, [Stage 157](STAGE-157-CHECKPOINT.md) for the earlier facility-inventory correction, [Stage 158](STAGE-158-HANDOVER.md) for the remaining-work handover and [Stage 186](STAGE-186-CHECKPOINT.md) for the current 157-group facility inventory and [Stage 187](STAGE-187-CHECKPOINT.md) for the Kirovohrad overlap check.
+
+## Stage 348 — broad v1 map register
+
+The broad v1 map register now carries all 253 rows from the flat incident register, not only the 216 records with dated public-minimum contributions. It has 240 canonical records with a populated map count totalling 566 documented deaths. Three canonical records with unresolved scope and ten Oct. 1–4 external supplements remain in the file with blank map counts and explicit review statuses. Location text is preserved for geocoding, while latitude and longitude remain blank rather than guessed. Final documented deaths and dated public-minimum deaths remain separate fields. See [Stage 348](STAGE-348-CHECKPOINT.md) and [the v1 map register](fatalities-map-register-v1-2026-12-08.csv).

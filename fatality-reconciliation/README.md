@@ -1,55 +1,89 @@
 # Historical public-minimum reconciliation register (draft)
 
-Status: working draft, not a final reconstruction.
+Status: working draft. Not a final reconstruction.
 
-This register records how the chronology's historical public fatality minimum relates to the incident-level ledger. It is separate from the incident ledger and from the Near and Far presentation dataset.
+This register compares three distinct measures:
+
+1. The public figure shown at a historical dashboard checkpoint.
+2. The final documented toll in the current incident ledger.
+3. The portion of that incident toll supported as included in the historical public minimum.
+
+The three measures must never be collapsed into one number. A dashboard change is not automatically a new incident toll. A final ledger toll is not automatically the amount historically included. Public-only historical contributions may lack a current structured incident record.
 
 ## Files
 
-- `checkpoints.csv`: one row per known public-figure checkpoint or increment.
-- `incident-allocations.csv`: incident-level or incident-slice contributions assigned to those checkpoints, plus public-only additions and aggregate adjustments.
+- `checkpoints.csv`: one row per known dashboard transition/commit, including reversals and scope changes.
+- `incident-allocations.csv`: incident-level and incident-slice allocations, including the seven October 11 baseline rows and known excesses.
+- `README.md`: definitions, scope and safeguards.
 
-## Three distinct measures
+## Verification field
 
-1. **Public figure shown then**: the number or rounded figure displayed by the chronology at a historical checkpoint.
-2. **Final ledger toll**: the current final documented death toll in the incident ledger.
-3. **Proposed public inclusion**: the number of deaths from that incident that the evidence supports as having entered the historical public minimum.
+Verification strength is separate from audit status:
 
-These are not interchangeable. In particular, an incident's final toll must not be substituted for its historical public contribution. The allocation file distinguishes the whole-incident final toll from the ledger toll represented by an individual allocation row. This allows partial inclusion to be represented without implying that the whole incident was counted.
+- `read_in_page_history`: the relevant archived page snapshot or commit diff was directly inspected.
+- `repository_notes`: the value or attribution is supported by an existing repository checkpoint or audit note, but the original page history was not independently reread in this pass.
+- `not_rechecked`: no current verification of the source trail has been completed.
 
-## Status vocabulary
+Audit status describes the conclusion (for example reviewed, partially audited, indeterminate or pending). Do not use status as a proxy for source verification.
 
-Statuses are case-specific and deliberately not reduced to a binary match:
+## Arithmetic rules
 
-- `included`, `included_rounded_baseline`, `included_final_toll`: supported public inclusion.
-- `included_with_disputed_excess`, `partially_included_other_excluded`, `preliminary_toll_retained`: a known discrepancy remains alongside an established contribution.
-- `indeterminate`: evidence does not establish historical membership.
-- `excluded_scope_pending`: excluded from the public minimum pending or because scope is unresolved.
-- `public_only_historical`: historically included in the public figure but absent from the structured incident ledger.
-- `pending_ledger_entry`: a recent public addition awaiting a ledger record.
-- `provisional_net_overcount`: an aggregate discrepancy not yet independently reconstructed.
-- `partially_included` and `excluded`: separate allocation slices for an incident whose deaths were split between included and excluded portions.
+- Proposed public inclusion cannot exceed the final documented toll allocated to that incident slice.
+- If a historical public toll exceeds the final ledger toll, preserve the excess in `public_toll_minus_incident_final`. Do not allocate the excess to deaths.
+- If a historical public toll is below the final incident toll, do not backdate the later deaths. Keep the snapshot toll and final ledger toll separate.
+- For split incidents, do not repeat the whole-incident public toll on each slice. Saltivsky split rows leave the whole-incident toll blank.
+- A negative remainder is allowed. It may show that a dashboard increment was smaller than the distinct deaths described in the update.
+- Temporary additions and removals are separate commit rows. Chabany has an Oct. 20 temporary addition, removal and Oct. 22 renewed inclusion.
+- One row per commit. Never combine sequential changes just because they concern the same incident or date.
+- Rounded baselines are not exact arithmetic anchors. The Oct. 11 dashboard says approximately 80. Seven selected rows sum to 82. Preserve both facts. A separate Kyiv citywide row gives a gross visible-row sum of 83 but is not part of the seven-row selected subtotal unless independently established.
+- A scope/method change is not an incident-level increment. The 121→123 transition is retained as a scope change with no invented incident allocation.
 
-Blank numeric fields mean unknown or not applicable, not zero. A zero is used only where the evidence supports zero contribution.
+## October 11 baseline
 
-## Important cautions
+The seven selected incident/region rows and snapshot values are:
 
-- Do not sum the allocation file to claim a reconstructed public minimum until every checkpoint and every increment has been audited.
-- Rounded baselines are not exact arithmetic anchors. The Oct. 11 baseline is approximately 80; the seven selected rows reportedly sum to 82 and no unrounded tally survives.
-- Keep contemporaneous tolls, whole-incident final ledger tolls, allocation-level ledger tolls and proposed public inclusion in separate fields. `public_toll_minus_incident_final` records the contemporaneous public toll minus the whole-incident final toll. `inclusion_minus_allocation_toll` records proposed inclusion minus the ledger toll represented by that allocation row.
-- Incident slices are used where only part of a multi-death incident entered the public minimum, as with Nova Vodolaha and Saltivsky.
-- Public-only rows do not receive invented incident IDs or final tolls.
-- Aggregate adjustments must not be assigned to an incident without evidence. Their signed value belongs in `net_public_overcount_or_undercount` on the aggregate row. Positive means a public overcount, negative means a public undercount.
-- This draft currently contains known cases, not a complete row-by-row audit of every historical dashboard step.
+- Pryluky: 22.
+- Kramatorsk bus strike: 33 shown, final ledger toll 30. Proposed inclusion capped at 30, excess 3 separate.
+- Zaporizhia residential strike: 20.
+- Pokrovske: 1.
+- Darnytsky district: 2.
+- Desniansky residential strike: 2.
+- Solomiansky shop strike: 2.
 
-## Source snapshot
+The seven values sum to 82. The public dashboard's displayed baseline remains approximately 80. The one-death Kyiv citywide row is recorded separately as an indeterminate candidate, not added to the seven-row sum. The later third Solomiansky death and later Zaporizhia revision are not backdated to this snapshot.
 
-The incident ledger on `main` was fetched on 2026-12-08:
-- Path: `fatality-ledger/incidents.json`
-- Blob SHA: `715e1f35f0242189d96cd1e224a5d551231237ab`
-- Inventory at that snapshot: 241 incidents and 567 final documented deaths
-- Latest incident date: 2026-12-07
+## Known historical discrepancies
 
-The current public chronology reported at least 518 through Dec. 8. The historical 517 checkpoint through Dec. 7 is retained as a separate measure.
+- 82→85: two Desniansky deaths had already appeared in 80→81→82. The +3 description therefore contains a duplicate component.
+- 85→89: the update describes five distinct additions (one further Desniansky death plus four Lutsk deaths), while the dashboard moves by four. The net remainder is −1.
+- 95→98: Kharkiv market public toll 3, final incident toll 2. Proposed inclusion is 2, excess 1 separate.
+- 99→102 and 103→100: Chabany's three deaths were temporarily included and then removed. 118→121 is a later, distinct renewed inclusion after corroboration.
+- 105→107: dashboard-only +2 duplicates Sviatoshynsky deaths already in the 105 snapshot.
+- 107→116: update text names 11 deaths (Sloviansk 9 and Korotych 2) while the dashboard increases by 9. Attribution of both named components to this step is marked inferred. Together, the +2 duplicate and +9 step produce the net +11 from 105 to 116.
+- 121→123: scope/method change from selected incidents to a nationwide documented minimum. No incident-level +2 is asserted.
+- 132→137, 137→138 and 138→141 are separate rows and commits. Do not merge them into one October 26 line.
 
-All work is on a separate draft branch. No source ledger, chronology page, Method page or main-branch file has been changed.
+## Snapshot pin
+
+The draft's historical source snapshot is pinned to commit `6885583`, corresponding to 567 ledger deaths in the inspected Dec. 7 snapshot. Later main-branch changes, including the Dec. 8 additions, are separate updates and must not silently alter this baseline.
+
+The original incident ledger, derived datasets, chronology and Method page are not modified by this draft.
+
+## October history workflow
+
+The complete October dashboard change history must be generated from repository history, not selected checkpoints. Each candidate change requires:
+
+- commit SHA and parent SHA;
+- date/time;
+- displayed value before and after;
+- signed dashboard change;
+- exact changed dashboard fragment;
+- named deaths in the update text;
+- matched incident IDs;
+- unmatched remainder (positive or negative);
+- verification method;
+- audit status.
+
+Check continuity mechanically: each row's starting figure must equal the preceding row's ending figure. Where the source jumps, resets, rounds or changes scope, label the break rather than smoothing it. Commits that alter only styling, alert counts or unrelated dashboard fields must not be misclassified as fatality changes.
+
+Stopping rule: when the archived dashboard history and repository notes cannot settle historical membership, mark it indeterminate and move on. This first version does not promise original-source re-verification for every row.

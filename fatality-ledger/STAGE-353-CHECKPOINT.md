@@ -82,3 +82,8 @@ The interrupted session reported that GitHub Actions passed the structural valid
 The Stage 352 branch checkpoint separately records 243 canonical incidents, 572 final documented deaths, 759 source records and 320 revisions. Do not mix these branch-level totals with the older validator counts without identifying the exact artifact/version validated.
 
 `main` remains untouched. PR #196 remains a draft and is not deployed.
+
+
+## Stage 354 addendum — Vyshhorod discrepancy resolved
+
+The apparent 9/10 Nov. mismatch is resolved by the dashboard commit sequence. Commit `f4549c3de7dcbb044610be7b9a97b3c694628f36` temporarily changed 270→271 on 9 Nov. Commit `757ced8799221a747b0d1fece73ae7d384bbb6ca` reset 271→270 later on 9 Nov. The death was finally added on 10 Nov. by `1ad34cdf25906ea6cc1c99c2d6720e55fcf69adc`, changing 273→274. The ledger's `ledger_effective_at: 2026-11-10` is therefore supported. The earlier 9 Nov. increment is superseded and must not be counted again. Full block details are in `STAGE-354-NOV10-13-RECONCILIATION.md`.

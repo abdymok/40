@@ -1,3 +1,5 @@
+> SUPERSEDED WORKING COPY — do not merge this branch. The canonical reconciliation already exists in [PR #197](https://github.com/abdymok/40/pull/197), on branch `reconcile-dec-7-civilian-incidents-2026-12-08`. PR #197 includes the same three incident records, the generated `incident-ledger.csv`, a detailed checkpoint and passing CI. Use PR #197 as the sole review and merge path. This branch was created during a parallel continuation and is retained only as an audit breadcrumb. No PR was opened from this branch.
+
 # Dec. 7 civilian incident reconciliation — 8 December 2026
 
 ## Purpose and scope

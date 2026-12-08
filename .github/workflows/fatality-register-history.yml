@@ -12,6 +12,8 @@ on:
       - "fatality-reconciliation/checkpoints.csv"
       - "fatality-reconciliation/incident-allocations.csv"
       - "fatality-reconciliation/incident-register.csv"
+      - "fatality-reconciliation/public-effective-date-history.csv"
+      - "fatality-ledger/incidents.json"
       - "fatality-reconciliation/source-updates.csv"
 
 permissions:

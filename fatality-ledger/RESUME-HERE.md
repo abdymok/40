@@ -10,11 +10,11 @@ Read [Stage 357 — Nov. 19–20 reconciliation](STAGE-357-NOV19-20-RECONCILIATI
 
 - Stage 353 preserves the interrupted-session handoff: 165-record revision-history audit reported complete (159 full, two partial, four supported exclusions), increment-based accounting method, 139 Nov.–Dec. candidate transitions and original 41-row October history.
 - Nov. 2–9: 24 transitions, +98 (prior-session completion).
-- Stage 354, Nov. 10–13: 11 transitions, +22. Vyshhorod's Nov. 9 provisional +1 was reversed; final inclusion is Nov. 10.
+- Stage 354, Nov. 10–13: 15 transitions, +27. Four late Nov. 13 updates add Odesa (+2), a Zaporizhia teenager (+1), a passenger-bus victim who died in hospital (+1), and an industrial-facility worker (+1). Vyshhorod's Nov. 9 provisional +1 was reversed; final inclusion is Nov. 10.
 - Stage 355, Nov. 14–17: 16 transitions, +48. Komyshuvakha is one +17 revision, 55→72.
 - Stage 356, Nov. 18: seven transitions, +15. The five previously uncounted deaths, four Odesa deaths, four Donetsk deaths, Ploske and Kushuhum are separately accounted for.
 - Stage 357, Nov. 19–20: seven transitions, +12. The Nov. 20 Kyiv ballistic attack is one incident with successive +3, +3 and +1 revisions; Lviv is a separate +2 incident.
-- Total reviewed: 65 of the 139 Nov.–Dec. dashboard transitions (24 + 11 + 16 + 7 + 7).
+- Total reviewed: 69 of the 139 Nov.–Dec. dashboard transitions (24 + 15 + 16 + 7 + 7).
 - Chornomorsk remains a partial contribution: one of four. Later deaths remain excluded from the public minimum.
 - The 2 Dec. Kharkiv bus-station dashboard change remains one +6 transition, not two +3 additions.
 

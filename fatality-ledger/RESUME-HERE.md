@@ -1,3 +1,26 @@
+## Stage 359 — current resume point (8 Dec. 2026)
+
+Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed and its integration conflict with `main` remains unresolved. Do not merge, rebase destructively or force-push.
+
+Read [Stage 359 — Nov. 21–26 exact transition crosswalk](STAGE-359-NOV21-26-RECONCILIATION.md) and its companion CSV first.
+
+### Completed
+
+- Stages 354–357: 69 dashboard transitions reviewed through Nov. 20.
+- Stage 359: 24 exact dashboard-value commits extracted and linked for Nov. 21–26.
+- Cumulative reviewed: 93 of 139 transitions.
+- The Nov. 21–26 block adds 55, from 372 to 427.
+- Dymer's successive tolls remain one incident with separate revisions. The first two deaths share one ledger revision and are split across two dashboard transitions.
+- The Nov. 22 Zaporizhia enterprise worker is a delayed dashboard catch-up at 402→403 on Nov. 24, while its ledger effective date is Nov. 22.
+- The 45-death aggregate residual remains unallocated.
+- Three Nov. 26-effective contributions still need later dashboard-transition mapping: the Kharkiv Kyivskyi-district private-house death, the Nov. 24 Horodnia enterprise death and the Kramatorsk off-duty rescuer. The separate Nov. 25 Horodnia sawmill death remains excluded.
+
+### Immediate next action
+
+Find the first dashboard-value change after 427, beginning Nov. 27. Continue extracting exact commit SHAs, timestamps, displayed values and revision allocations. Do not repeat the completed Nov. 21–26 source research.
+
+---
+
 # Reconciliation resume marker — start here
 
 ## Stage 358 — current resume point (8 Dec. 2026)

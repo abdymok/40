@@ -9,9 +9,9 @@
     "method/index.html"
   ],
   "method": {
-    "exact_chronology_link": "A chronology entry and ledger incident share at least one absolute source URL after trailing-slash normalization.",
+    "incident_link": "An exact shared source URL is a discovery link, not sufficient by itself to prove incident identity when a source is a regional roundup. The 22 newly added entries have been manually linked to one ledger incident each by checking date, settlement and incident description.",
     "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum.",
-    "unmatched_link": "Unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only; broad regional articles, daily roundups and delayed death reports can create false matches. They must be reviewed before being treated as links.",
+    "unmatched_link": "Unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only and must be reviewed.",
     "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports are not additional incidents.",
     "geography": "Coordinates are intentionally null. Map precision must not exceed the location detail supported by the record.",
     "residual": "The difference between the public running minimum and the sum of dated inclusion revisions is retained as an unallocated reconciliation residual. It is not distributed across locations or converted into invented markers."
@@ -19,24 +19,25 @@
   "totals": {
     "chronology_entries_reviewed": 624,
     "chronology_fatality_keyword_candidates": 230,
-    "exact_source_linked_chronology_entries": 173,
-    "exact_source_linked_ledger_incidents": 181,
+    "exact_or_manual_linked_chronology_entries": 173,
+    "exact_or_manual_linked_ledger_incidents": 178,
     "ledger_incidents_with_dated_public_inclusion": 213,
     "dated_public_minimum_deaths_represented_in_ledger": 468,
     "current_public_running_minimum": 513,
     "difference_not_yet_allocated_to_incident_revisions": 45,
     "ledger_final_documented_deaths": 563,
-    "ledger_records_without_exact_chronology_source_link": 57,
-    "chronology_candidates_without_exact_ledger_source_link": 57,
+    "ledger_records_without_exact_or_manual_chronology_link": 60,
+    "chronology_candidates_without_exact_or_manual_ledger_link": 57,
+    "manual_incident_identity_links": 22,
     "link_coverage": {
-      "exact_source_url_linked_public_records": 172,
-      "exact_source_url_linked_public_deaths": 405,
-      "same_day_date_and_location_candidate_public_records": 23,
-      "same_day_date_and_location_candidate_public_deaths": 31,
-      "within_two_day_date_and_location_candidate_public_records": 14,
-      "within_two_day_date_and_location_candidate_public_deaths": 23,
-      "public_records_without_date_location_candidate": 4,
-      "public_deaths_without_date_location_candidate": 9,
+      "reviewed_or_exact_public_records": 170,
+      "reviewed_or_exact_public_deaths": 403,
+      "same_day_candidate_public_records": 23,
+      "same_day_candidate_public_deaths": 31,
+      "within_two_day_candidate_public_records": 16,
+      "within_two_day_candidate_public_deaths": 25,
+      "public_records_without_location_date_candidate": 4,
+      "public_deaths_without_location_date_candidate": 9,
       "ledger_records_without_dated_public_inclusion": 25,
       "final_documented_deaths_in_those_records": 41
     }
@@ -73,7 +74,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -131,7 +132,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -240,7 +241,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -312,7 +313,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -365,7 +366,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-11"
@@ -419,7 +420,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-14"
@@ -455,7 +456,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-15"
@@ -507,7 +508,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-14"
@@ -547,7 +548,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-14"
@@ -637,7 +638,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -678,7 +679,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -718,7 +719,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -756,7 +757,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -830,7 +831,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-22"
@@ -870,7 +871,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-21"
@@ -906,7 +907,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -999,7 +1000,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-22"
@@ -1169,7 +1170,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1207,7 +1208,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1245,7 +1246,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1281,7 +1282,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1322,7 +1323,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-25"
@@ -1358,7 +1359,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1396,7 +1397,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1437,7 +1438,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-26"
@@ -1514,7 +1515,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-27"
@@ -1550,7 +1551,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-27"
@@ -1626,7 +1627,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-27"
@@ -1667,7 +1668,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-27"
@@ -1703,7 +1704,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-28"
@@ -1742,7 +1743,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-28"
@@ -1781,7 +1782,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-29"
@@ -1843,7 +1844,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-29",
@@ -1898,7 +1899,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-30"
@@ -1989,7 +1990,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-10-29"
@@ -2025,7 +2026,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2103,7 +2104,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2141,7 +2142,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2181,7 +2182,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2259,12 +2260,10 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian FPV drones struck near a DTEK vehicle in Bilenke, killing one person.",
       "chronology_ids": [
-        "2026-11-02-bilenke-fpv-one-killed",
-        "2026-11-02-druzhkivka-drone-one-killed"
+        "2026-11-02-bilenke-fpv-one-killed"
       ],
       "chronology_titles": [
-        "FPV drone kills civilian in Bilenke",
-        "Russian drone kills resident in Druzhkivka"
+        "FPV drone kills civilian in Bilenke"
       ],
       "chronology_source_urls": [
         "https://t.me/VadymFilashkin/19038",
@@ -2279,7 +2278,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2299,11 +2298,9 @@
       "evidence_classification": "official_and_media",
       "incident_description": "A Russian drone killed one civilian in Druzhkivka.",
       "chronology_ids": [
-        "2026-11-02-bilenke-fpv-one-killed",
         "2026-11-02-druzhkivka-drone-one-killed"
       ],
       "chronology_titles": [
-        "FPV drone kills civilian in Bilenke",
         "Russian drone kills resident in Druzhkivka"
       ],
       "chronology_source_urls": [
@@ -2319,7 +2316,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2339,17 +2336,23 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian FPV drone attacks in Kramatorsk killed one civilian and damaged four civilian vehicles.",
       "chronology_ids": [
-        "2026-11-02-bilenke-fpv-one-killed",
-        "2026-11-02-druzhkivka-drone-one-killed"
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-03-yasnohirka-woman-killed",
+        "2026-11-01-kramatorsk-strikes"
       ],
       "chronology_titles": [
-        "FPV drone kills civilian in Bilenke",
-        "Russian drone kills resident in Druzhkivka"
+        "Russian attacks kill two and wound eight in Donetsk region",
+        "Russian bombs kill woman in Yasnohirka, injure five",
+        "Russian strikes wound six in Kramatorsk"
       ],
       "chronology_source_urls": [
-        "https://t.me/VadymFilashkin/19038",
-        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
-        "https://interfax.com.ua/news/general/1230312-amp.html"
+        "https://t.me/UA_National_Police/81279",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-4-lystopada",
+        "https://novosti.dn.ua/news/406739-za-pyat-dib-kramatorska-gromada-zaznala-34-obstriliv-devyatero-zagyblyh-i-12-poranenyh",
+        "https://dn.gov.ua/news/shchonaimenshe-1-liudyna-zahynula-i-5-distaly-poranennia-vnaslidok-rosiiskoho-aviaudaru-po-iasnohirtsi-kramatorskoi-hromady",
+        "https://t.me/VadymFilashkin/19012",
+        "https://www.facebook.com/Vadymlyakh/posts/pfbid0ZhyAATVdYDZPZmCbJqTaJQvEF9K6ByLdbrc614QVdHsVchupEsXGLdvSB6r6QUNkl?locale=uk_UA",
+        "https://suspilne.media/donbas/1441995-poskodzeni-sonajmense-20-budinkiv-u-slovansku-cerez-rosijski-obstrili-za-dobu-zaginuv-colovik-dvoe-ludej-poraneni"
       ],
       "ledger_source_urls": [
         "https://t.me/VadymFilashkin/19038",
@@ -2359,8 +2362,8 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
-      "chronology_link_review_required": false,
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
+      "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
       ],
@@ -2379,17 +2382,20 @@
       "evidence_classification": "official_and_media",
       "incident_description": "Russian guided aerial bombs struck residential areas in Sloviansk, killing one woman and injuring six people.",
       "chronology_ids": [
-        "2026-11-02-bilenke-fpv-one-killed",
-        "2026-11-02-druzhkivka-drone-one-killed"
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-01-kramatorsk-strikes"
       ],
       "chronology_titles": [
-        "FPV drone kills civilian in Bilenke",
-        "Russian drone kills resident in Druzhkivka"
+        "Russian attacks kill two and wound eight in Donetsk region",
+        "Russian strikes wound six in Kramatorsk"
       ],
       "chronology_source_urls": [
-        "https://t.me/VadymFilashkin/19038",
-        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
-        "https://interfax.com.ua/news/general/1230312-amp.html"
+        "https://t.me/UA_National_Police/81279",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-4-lystopada",
+        "https://novosti.dn.ua/news/406739-za-pyat-dib-kramatorska-gromada-zaznala-34-obstriliv-devyatero-zagyblyh-i-12-poranenyh",
+        "https://t.me/VadymFilashkin/19012",
+        "https://www.facebook.com/Vadymlyakh/posts/pfbid0ZhyAATVdYDZPZmCbJqTaJQvEF9K6ByLdbrc614QVdHsVchupEsXGLdvSB6r6QUNkl?locale=uk_UA",
+        "https://suspilne.media/donbas/1441995-poskodzeni-sonajmense-20-budinkiv-u-slovansku-cerez-rosijski-obstrili-za-dobu-zaginuv-colovik-dvoe-ludej-poraneni"
       ],
       "ledger_source_urls": [
         "https://t.me/VadymFilashkin/19038",
@@ -2399,8 +2405,8 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
-      "chronology_link_review_required": false,
+      "chronology_link_status": "within_two_day_date_and_location_candidate",
+      "chronology_link_review_required": true,
       "ledger_effective_dates": [
         "2026-11-03"
       ],
@@ -2437,7 +2443,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-02"
@@ -2518,7 +2524,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-02",
@@ -2560,7 +2566,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-03"
@@ -2598,7 +2604,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-04"
@@ -2713,7 +2719,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -2749,7 +2755,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -2791,7 +2797,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -2827,7 +2833,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -2862,7 +2868,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2897,7 +2903,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-05"
@@ -2933,7 +2939,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -2968,7 +2974,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-07"
@@ -3004,7 +3010,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-06"
@@ -3161,7 +3167,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -3197,7 +3203,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -3305,7 +3311,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-08"
@@ -3427,7 +3433,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-10"
@@ -3462,7 +3468,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-09"
@@ -3497,7 +3503,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-10"
@@ -3574,7 +3580,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3609,7 +3615,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3644,7 +3650,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3680,7 +3686,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3717,7 +3723,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3755,7 +3761,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3798,7 +3804,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-11"
@@ -3839,7 +3845,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-12"
@@ -3876,7 +3882,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-12"
@@ -3913,7 +3919,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-13"
@@ -3949,7 +3955,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -3985,7 +3991,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -4021,7 +4027,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-13"
@@ -4102,7 +4108,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-13"
@@ -4184,7 +4190,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-15"
@@ -4220,7 +4226,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-14"
@@ -4256,7 +4262,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-15"
@@ -4293,7 +4299,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4330,7 +4336,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4368,7 +4374,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16",
@@ -4407,7 +4413,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4446,7 +4452,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -4482,7 +4488,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4520,7 +4526,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -4595,7 +4601,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -4636,7 +4642,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4676,7 +4682,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -4714,7 +4720,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4750,7 +4756,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4786,7 +4792,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4822,7 +4828,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4865,7 +4871,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4901,7 +4907,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-16"
@@ -4941,7 +4947,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -4977,7 +4983,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -5016,7 +5022,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -5137,7 +5143,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
@@ -5178,7 +5184,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -5214,7 +5220,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
@@ -5251,7 +5257,7 @@
       "geographic_precision": "region",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-19"
@@ -5288,7 +5294,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-19"
@@ -5328,7 +5334,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-19"
@@ -5368,7 +5374,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-21"
@@ -5404,7 +5410,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5446,7 +5452,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-20"
@@ -5482,7 +5488,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-20"
@@ -5554,7 +5560,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-23"
@@ -5648,7 +5654,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-23",
@@ -5686,7 +5692,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5753,7 +5759,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-22",
@@ -5791,7 +5797,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-22"
@@ -5988,7 +5994,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-24"
@@ -6064,7 +6070,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-23"
@@ -6100,7 +6106,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6140,7 +6146,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6177,7 +6183,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -6279,7 +6285,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-24"
@@ -6317,7 +6323,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-24"
@@ -6353,7 +6359,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6389,7 +6395,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6427,7 +6433,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6463,7 +6469,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -6499,7 +6505,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6537,7 +6543,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -6578,7 +6584,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-25"
@@ -6616,7 +6622,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-27"
@@ -6652,7 +6658,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6699,7 +6705,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6735,7 +6741,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6771,7 +6777,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6808,7 +6814,7 @@
       "geographic_precision": "region",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6850,7 +6856,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-26"
@@ -6893,7 +6899,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-28"
@@ -6935,7 +6941,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-28"
@@ -6981,7 +6987,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-27"
@@ -7054,7 +7060,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -7093,7 +7099,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-28"
@@ -7132,7 +7138,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-28"
@@ -7170,7 +7176,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-30"
@@ -7247,7 +7253,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-29"
@@ -7284,7 +7290,7 @@
       "geographic_precision": "region",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-29"
@@ -7322,7 +7328,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-29"
@@ -7358,7 +7364,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-30"
@@ -7395,7 +7401,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-30"
@@ -7433,7 +7439,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7471,7 +7477,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7507,7 +7513,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-01"
@@ -7580,7 +7586,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7629,7 +7635,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -7670,7 +7676,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7730,7 +7736,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -7766,7 +7772,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7808,7 +7814,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -7850,7 +7856,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02"
@@ -7899,7 +7905,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-02",
@@ -7949,7 +7955,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -7992,7 +7998,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -8030,7 +8036,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -8074,7 +8080,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-03"
@@ -8114,7 +8120,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -8148,7 +8154,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -8184,7 +8190,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -8220,7 +8226,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -8256,7 +8262,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-04"
@@ -8290,7 +8296,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8324,7 +8330,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8362,7 +8368,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8398,7 +8404,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8437,7 +8443,7 @@
       "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8476,7 +8482,7 @@
       "geographic_precision": "settlement",
       "latitude": null,
       "longitude": null,
-      "chronology_link_status": "exact_shared_source_url",
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
@@ -8797,7 +8803,7 @@
       "source_urls": [
         "https://t.me/NaftogazUA/3074"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8810,7 +8816,7 @@
       "source_urls": [
         "https://t.me/synegubov/28418"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8823,7 +8829,7 @@
       "source_urls": [
         "https://t.me/vilkul/18996"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8836,7 +8842,7 @@
       "source_urls": [
         "https://t.me/kyivoda"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8849,7 +8855,7 @@
       "source_urls": [
         "https://t.me/V_Zelenskiy_official/22059"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8865,7 +8871,7 @@
         "https://t.me/voice_of_major",
         "https://t.me/vitaliy_klitschko/8313"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8878,7 +8884,7 @@
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8891,7 +8897,7 @@
       "source_urls": [
         "https://t.me/V_Zelenskiy_official/22043"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8905,7 +8911,7 @@
         "https://t.me/vitaliy_klitschko",
         "https://t.me/VA_Kyiv"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8920,7 +8926,7 @@
         "https://www.ukrinform.net/rubric-ato/4190254-russian-strike-on-zaporizhzhia-apartment-building-kills-man-injures-two-women.html",
         "https://glavcom.ua/country/incidents/unaslidok-ataki-na-zaporizhzhja-zahinuv-vijskovij-jakij-prijikhav-u-vidpustku-do-vahitnoji-druzhini-1159271.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8933,7 +8939,7 @@
       "source_urls": [
         "https://npu.gov.ua/news/zahynula-zhinka-dvoie-liudei-zaznaly-poranen-na-donechchyni-vnaslidok-rosiiskoi-ahresii"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8946,7 +8952,7 @@
       "source_urls": [
         "https://npu.gov.ua/news/odna-liudyna-zahynula-shche-odna-poranena-politsiia-dokumentuie-naslidky-vorozhykh-obstryliv-sumshchyny"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8959,7 +8965,7 @@
       "source_urls": [
         "https://khoda.gov.ua/news/operatyvna-informatsiia-z-0600-26112026-po-0600-27112026"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8973,7 +8979,7 @@
         "https://t.me/ivan_fedorov_zp/49298",
         "https://www.ukrinform.ua/rubric-regions/4189102-rosiani-za-dobu-699-raziv-bili-po-zaporizkij-oblasti-odin-zagiblij-16-poranenih.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8986,7 +8992,7 @@
       "source_urls": [
         "https://khoda.gov.ua/?article_id=48303&route=blog%2Farticle"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -8999,7 +9005,7 @@
       "source_urls": [
         "https://t.me/UA_National_Police/82881"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9012,7 +9018,7 @@
       "source_urls": [
         "https://oda.zht.gov.ua/news/vprodovzh-mynuloyi-doby-ta-tsiyeyi-nochi-vorog-znovu-atakuvav-tsyvilnu-ta-energetychnu-infrastrukturu-zhytomyrshhyny-vitalij-bunechko"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9026,7 +9032,7 @@
         "https://t.me/dnipropetrovskaODA/33544",
         "https://en.interfax.com.ua/news/general/1241155.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9039,7 +9045,7 @@
       "source_urls": [
         "https://t.me/UA_National_Police/82881"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9053,7 +9059,7 @@
         "https://t.me/dnipropetrovskaODA/33534",
         "https://t.me/dnipropetrovskaODA/33538"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9068,7 +9074,7 @@
         "https://t.me/dsns_kyiv_region/20592",
         "https://zmina.info/news/rosiya-atakuvala-ukrayinu-153-dronamy-poshkodzheni-zhytlo-zaliznychna-ta-czyvilna-infrastruktura"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9082,7 +9088,7 @@
         "https://t.me/zoda_gov_ua/69218",
         "https://t.me/police_zp_news/32855"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9096,7 +9102,7 @@
         "https://t.me/Sumy_news_ODA/45786",
         "https://suspilne.media/sumy/1456074-na-sumsini-zaginuv-14-ricnij-hlopec-cerez-vibuh-rosijskogo-drona"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9109,7 +9115,7 @@
       "source_urls": [
         "https://t.me/ivan_fedorov_zp/49261"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9122,7 +9128,7 @@
       "source_urls": [
         "https://t.me/dnipropetrovskaODA/33492"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9137,7 +9143,7 @@
         "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-October-2026",
         "https://ukraine.un.org/en/326337-ukraine-civilians-die-alarming-rates-amid-intensifying-attacks-un-human-rights-officials-say"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9151,7 +9157,7 @@
         "https://armyinform.com.ua/2026/11/17/u-kyyevi-zhertvamy-vorozhogo-udaru-staly-dvi-lyudyny-shhe-odnu-poraneno",
         "https://t.me/KyivCityOfficial/22753"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9164,7 +9170,7 @@
       "source_urls": [
         "https://www.vin.gov.ua/news/ostanni-novyny/80511-vnaslidok-ataky-voroha-po-m-vinnytsia-ie-vluchannia-u-stoianku-avtomobiliv"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9179,7 +9185,7 @@
         "https://t.me/zoda_gov_ua/68976",
         "https://www.zoda.gov.ua/news/81251/adm%40zoda.gov.ua"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9192,7 +9198,7 @@
       "source_urls": [
         "https://focusua.com/uk/eksklyuzyvy/20711-rosiiany-mynuloi-doby-vbyly-shche-trokh-zhyteliv-donechchyny.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9207,7 +9213,7 @@
         "https://t.me/VadymFilashkin/19142",
         "https://www.ukrinform.ua/rubric-regions/4182561-vijska-rf-za-dobu-vbili-patoh-ziteliv-doneccini.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9220,7 +9226,7 @@
       "source_urls": [
         "https://suspilne.media/sumy/1447099-cerez-udar-rosijskogo-drona-u-lipovodolinskij-gromadi-zaginuv-colovik"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9233,7 +9239,7 @@
       "source_urls": [
         "https://1news.zp.ua/vorozhyj-dron-vluchyv-v-sluzhbove-avto-zagynuly-dvoye-zaporizkyh-policzejskyh"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9246,7 +9252,7 @@
       "source_urls": [
         "https://t.me/tkachenkotymur/3075"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9259,7 +9265,7 @@
       "source_urls": [
         "https://www.youtube.com/watch?v=v_hgVy3tUZM"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9272,7 +9278,7 @@
       "source_urls": [
         "https://dn.gov.ua/news/shchonaimenshe-1-liudyna-zahynula-i-5-distaly-poranennia-vnaslidok-rosiiskoho-aviaudaru-po-iasnohirtsi-kramatorskoi-hromady"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9291,7 +9297,7 @@
         "https://t.me/dtek_ua/4706",
         "https://t.me/kiev_svettt"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9304,7 +9310,7 @@
       "source_urls": [
         "https://www.ohchr.org/en/press-releases/2026/10/russian-authorities-committed-crimes-against-humanity-through-attacks"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9317,7 +9323,7 @@
       "source_urls": [
         "https://t.me/ihor_terekhov/4872"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9332,7 +9338,7 @@
         "https://t.me/dnipropetrovskaODA/32828",
         "https://interfax.com.ua/news/general/1225701-amp.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9348,7 +9354,7 @@
         "https://en.interfax.com.ua/news/general/1224309.html",
         "https://x.com/AMK_Mapping_/status/2113073825567085006"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9362,7 +9368,7 @@
         "https://t.me/Koretsky_official/903",
         "https://t.me/energyofukraine/8122"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9376,7 +9382,7 @@
         "https://npu.gov.ua/news/u-kyievi-vnaslidok-ataky-vorozhykh-bezpilotnykiv-postrazhdaly-12-liudei-politsiia-dokumentuie-naslidky-rosiiskoho-teroru-u-piaty-raionakh-stolytsi",
         "https://www.ukrinform.ua/amp/rubric-regions/4176500-ataka-bezpilotnikiv-u-kyievi-kilkist-poranenih-zrosla-do-18-odna-ludina-zaginula.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9394,7 +9400,7 @@
         "https://suspilne.media/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki",
         "https://www.reuters.com/world/europe/russian-drone-strike-kills-three-near-kyiv-ukrainian-prosecutors-say-2026-10-20"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9409,7 +9415,7 @@
         "https://trump-archive.com/item/7c941fa6-26b0-4278-9d62-a0a1d5f78a83",
         "https://prod.transcripts.cnn.com/show/cnc/date/2026-10-20/segment/10"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9420,7 +9426,7 @@
       "evidence_label": "Attributed",
       "body_text": "Sloviansk, Donetsk region / residential buildings and civilian casualties · Attributed\nNine people were killed and 12 wounded in a Russian air strike on Sloviansk on Oct. 17. Rescuers completed clearing rubble from two destroyed five-storey buildings after five days of work, Sloviansk City Military Administration head Vadym Liakh said on Oct. 21.\nRescuers recovered seven bodies during the operation, including a State Emergency Service employee. Four people were recovered from one building and three from the other. Liakh said the bodies of three women aged 52, 77 and 55 were among those recovered. Emergency crews worked under the threat of further air strikes and drone attacks and cleared more than 200 tonnes of debris.\nSource: Interfax-Ukraine, reporting Liakh’s Oct. 21 statement and the State Emergency Service’s account of the rescue operation.",
       "source_urls": [],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9433,7 +9439,7 @@
       "source_urls": [
         "https://t.me/operativnoZSU/223732"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9446,7 +9452,7 @@
       "source_urls": [
         "https://t.me/kirovohradskaODA/50389"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9460,7 +9466,7 @@
         "https://www.facebook.com/fayno.market/posts/pfbid02QzkdhkkvqYvgAfp8E2sLSVKiE3ADvypFEM4fGwCSMrTyRrHDjejRVJuXbGYEEcZ8l",
         "https://t.me/kirovohradskaODA/50389"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9471,7 +9477,7 @@
       "evidence_label": "Editorial",
       "body_text": "· Ukraine / infrastructure attacks and the politics around them · Editorial\nThe first two weeks of October tell two intersecting stories. Russian attacks damage Kyiv’s bridges, kill civilians in cities across Ukraine and hit the country’s electricity and gas infrastructure. Meanwhile, Trump announces that Putin has agreed to supply diesel, declares an energy ceasefire that neither side confirms as agreed, and becomes the focus of new questions about intelligence sharing and restrictions affecting Ukrainian military technology.\nThe chronology records the events, the claims made about them and the limits of what the available evidence establishes. It does not assume that events occurring in sequence were necessarily coordinated.\nRead the full Oct. 1–14 timeline .\nAudit note: Compiled Oct. 15, 2026. Casualty figures are provisional. Attributed claims and unconfirmed connections are identified as such.\nSources: Earlier entries in this chronology, Oct. 1–14, full Oct. 1–14 timeline .",
       "source_urls": [],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9487,7 +9493,7 @@
         "https://www.president.gov.ua/en/news/yevropa-ta-ssha-mayut-posilyuvati-tisk-na-rosiyu-shob-stvori-106861",
         "https://uk.marketscreener.com/news/kremlin-says-contacts-on-trump-s-russia-ukraine-energy-ceasefire-are-continuing-ce785ddddc8ff225"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9504,7 +9510,7 @@
         "https://en.interfax.com.ua/news/general/1219028-amp.html",
         "https://newsukraine.rbc.ua/news/russian-drone-strikes-apartment-building-1791786300.html"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9519,7 +9525,7 @@
         "https://www.pravda.com.ua/eng/news/2026/10/12/8057711",
         "https://t.me/s/KyivCityOfficial?before=21641"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9535,7 +9541,7 @@
         "https://www.ukrinform.net/rubric-ato/4173122-russian-guided-bomb-attack-on-zaporizhzhia-kills-20-injures-32.html",
         "https://www.pravda.com.ua/eng/news/2026/10/10/8057385"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9548,7 +9554,7 @@
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9561,7 +9567,7 @@
       "source_urls": [
         "https://t.me/vitaliy_klitschko"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     },
     {
@@ -9576,31 +9582,11 @@
         "https://www.pravda.com.ua/eng/news/2026/10/07/8056913/index.amp",
         "https://abdymok.substack.com/p/day-1687"
       ],
-      "status": "fatality_keyword_candidate_without_exact_ledger_link",
+      "status": "fatality_keyword_candidate_without_ledger_link",
       "review_required": true
     }
   ],
   "ledger_review_queue": [
-    {
-      "incident_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE",
-      "incident_date": "2026-10-05",
-      "settlement": "Kramatorsk",
-      "district": null,
-      "region": "Donetsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "Russian FPV drones struck ambulances and a multi-storey apartment building in Kramatorsk on the evening of Oct. 5. A 49-year-old woman was killed in the residential-building strike; three medical workers were injured while trying to save the ambulances.",
-      "source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4171431-russian-strike-hits-highrise-building-and-ambulance-in-kramatorsk-killing-one-woman-and-injuring-four-people.html",
-        "https://www.pravda.com.ua/eng/news/2026/10/06/8056649/",
-        "https://censor.net/en/news/4026876/russia-struck-ambulances-in-kramatorsk-with-fpv-drones-one-dead-and-several-injured"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
     {
       "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-07-ATTACK",
       "incident_date": "2026-10-07",
@@ -9620,7 +9606,7 @@
         "2026-10-07-obolon-podil"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
@@ -9639,49 +9625,7 @@
       ],
       "candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
-      "incident_date": "2026-10-08",
-      "settlement": "Ivano-Frankivsk",
-      "district": null,
-      "region": "Ivano-Frankivsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "non_combatant_security_personnel",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Falling debris from a Russian drone struck an outbuilding in Ivano-Frankivsk on the evening of Oct. 8, killing a civilian security guard, a man born in 1959, and starting a fire.",
-      "source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4172528-drone-attack-in-ivanofrankivsk-kills-one-man.html",
-        "https://www.pravda.com.ua/eng/news/2026/10/09/8057142/",
-        "https://hromadske.ua/en/war/272211-falling-debris-from-intercepted-russian-drone-kills-man-in-western-ukraine",
-        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
-      "incident_date": "2026-10-08",
-      "settlement": "Kyiv",
-      "district": null,
-      "region": "Kyiv city",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Kyiv Mayor Vitali Klitschko's 10:38 update recorded one person killed and five injured in the morning attack on Oct. 8. The 10:52 citywide update repeated one death and reported 11 injured. The same official live timeline records drone debris falling on open ground in Holosiivsky district at 09:31, but does not explicitly locate the fatality at that site. Later that day, Kyiv Police reported three people killed in the separate Solomiansky shop strike and four killed across the day's attack on Kyiv overall. The morning death is distinct from the three shop victims; its exact site remains unidentified.",
-      "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/10/08/8057043/",
-        "https://www.ukrinform.net/rubric-ato/4172319-three-killed-14-injured-in-russian-attack-on-kyiv.html",
-        "https://kyiv.npu.gov.ua/news/troie-liudei-zahynuly-unaslidok-rosiiskoho-udaru-po-budivli-mahazynu-u-solomianskomu-raioni",
-        "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-8-zhovtnia-informatsiia-onovliuietsia"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
@@ -9703,118 +9647,7 @@
         "2026-10-08-solomiansky-shop-1220"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
-      "incident_date": "2026-10-09",
-      "settlement": null,
-      "district": "Synelnykove district",
-      "region": "Dnipropetrovsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian attacks on Zaitseve and Petropavlivka communities in Synelnykove district on Oct. 9 killed one person and damaged an agricultural business and infrastructure. The regional administration did not identify the victim's exact settlement.",
-      "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/10/09/8057257/index.amp",
-        "https://www.ukrinform.net/rubric-ato/4172561-russian-forces-attack-dnipropetrovsk-region-more-than-30-times-since-evening-injuring-one-person.html",
-        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
-      "incident_date": "2026-10-09",
-      "settlement": "Kramatorsk",
-      "district": null,
-      "region": "Donetsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian FPV drones struck two nine-storey residential buildings in Kramatorsk on Oct. 9, causing fires. Rescuers saved a woman born in 1972 and took her to hospital. They also found the body of a man born in 1941 in one of the buildings. The Donetsk regional State Emergency Service reported the incident; Ukrainian reporting and the October UN documentation record one man killed.",
-      "source_urls": [
-        "https://novosti.dn.ua/vijna/401922-rosijski-bezpilotnyky-vdaryly-po-bahatopoverhivkah-u-kramatorsku-vynykly-pozhezhi-ye-zagyblyj-ta-poranena/",
-        "https://news.dn.ua/news/fpv-droni-atakuvali-kramatorsk-ta-viklikali-pozhezh-u-bagatopoverh-vkah.html",
-        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf",
-        "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG_0.pdf"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [
-        "2026-10-08-kramatorsk-1000"
-      ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
-      "incident_date": "2026-10-09",
-      "settlement": "Zaporizhia",
-      "district": null,
-      "region": "Zaporizhia region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian guided aerial bombs struck civilian infrastructure in Zaporizhia from 04:50 to 05:59 on Oct. 9, killing a 48-year-old man and injuring nine people, including a 14-year-old girl.",
-      "source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4172576-russian-kab-strikes-on-zaporizhzhia-at-dawn-kill-one-person-and-injure-nine-others.html",
-        "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-s-zaporizhzhia-fatality-1791524072.html",
-        "https://digitallibrary.un.org/record/4131019/files/A_81_436--S_2026_819-EN.pdf"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [
-        "2026-10-10-zaporizhia-strike"
-      ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
-      "incident_date": "2026-10-12",
-      "settlement": "Kharkiv",
-      "district": "Kholodnohirsky district",
-      "region": "Kharkiv region",
-      "final_documented_deaths": 4,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian strike on a four-storey residential building in Kharkiv's Kholodnohirsky district on the evening of Oct. 12 killed four people. The fourth body was recovered after rescue operations continued overnight.",
-      "source_urls": [
-        "https://en.interfax.com.ua/news/general/1219028.html",
-        "https://suspilne.media/kharkiv/1425983-cetvero-ludej-zaginuli-u-harkovi-vnaslidok-rosijskogo-udaru-po-bagatopoverhivci/",
-        "https://kharkivoda.gov.ua/news/137561"
-      ],
-      "candidate_chronology_ids": [
-        "2026-10-12-13-kharkiv-strikes"
-      ],
-      "near_date_candidate_chronology_ids": [
-        "2026-10-13-energy-targets-overnight-pause"
-      ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
-      "incident_date": "2026-10-12",
-      "settlement": "Kyiv",
-      "district": "Darnytsky district",
-      "region": "Kyiv city",
-      "final_documented_deaths": 2,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "Russian drone struck a 25-storey residential building in Kyiv's Darnytsky district on the evening of Oct. 12, killing two people, a 59-year-old woman and a person in a car near the building.",
-      "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/10/12/8057686/",
-        "https://kyivindependent.com/a-miracle-that-dad-didnt-die-today-russian-daytime-drone-attack-on-kyiv-injures-at-least-three/",
-        "https://www.ukrinform.net/amp/rubric-ato/4173748-death-toll-rises-to-two-after-strike-on-25-storey-building-in-kyivs-darnytskyi-district.html"
-      ],
-      "candidate_chronology_ids": [
-        "2026-10-12-13-kyiv-overnight-attack"
-      ],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE",
@@ -9836,100 +9669,7 @@
         "2026-10-16-russian-attacks-across-ukraine"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
-      "incident_date": "2026-10-17",
-      "settlement": "Sloviansk",
-      "district": "Private residential sector",
-      "region": "Donetsk region",
-      "final_documented_deaths": 3,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "A separate Russian airstrike hit private homes in Sloviansk at about 09:20 on Oct. 17, several hours after the 03:40 strike on two five-storey apartment buildings. Four FAB-250 bombs struck the private sector, damaging 22 homes. The State Emergency Service reported three people killed and two injured. This is a distinct incident from the nine-death high-rise strike. Together, the two Sloviansk incidents account for the 12 deaths listed by OHCHR for Oct. 17.",
-      "source_urls": [
-        "https://t.me/dsns_telegram/78029",
-        "https://suspilne.media/donbas/1430075-okupanti-povtorno-atakuvali-slovansk-aviabombami-vidomo-pro-dvoh-zagiblih-ta-troh-poranenih/",
-        "https://www.pravda.com.ua/news/2026/10/18/8058595/"
-      ],
-      "candidate_chronology_ids": [
-        "2026-10-17-sloviansk-air-strike-toll"
-      ],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
-      "incident_date": "2026-10-19",
-      "settlement": "Nova Vodolaha",
-      "district": null,
-      "region": "Kharkiv region",
-      "final_documented_deaths": 6,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "A Russian Geran-3 drone struck the central park in Nova Vodolaha at about 16:30 on Oct. 19 while families with children were present. Five people were ultimately confirmed killed at the time: three women and two girls, one an infant. On Oct. 26, a 12-year-old boy died in a Kyiv hospital, bringing the final toll to six. Fifteen people were injured, including seven children. The initial six-death report was corrected to five on Oct. 19 before the boy's later death.",
-      "source_urls": [
-        "https://www.pravda.com.ua/eng/news/2026/10/19/8058772/",
-        "https://www.ukrinform.ua/rubric-regions/4176027-udar-po-parku-na-harkivsini-kilkist-zagiblih-zrosla-do-sesti-troe-z-nih-diti.html",
-        "https://newsukraine.rbc.ua/news/russian-drone-strike-on-kharkiv-region-park-1792423658.html",
-        "https://hromadske.ua/en/war/272811-russian-drone-strike-kills-baby-in-stroller-and-two-women-at-park-in-kharkiv-region",
-        "https://en.interfax.com.ua/news/general/1222801.html",
-        "https://www.ukrinform.net/rubric-ato/4178335-death-toll-from-russian-strike-on-park-in-kharkiv-region-rises-as-third-child-dies-in-hospital.html",
-        "https://ukraine.un.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_UKR.pdf",
-        "https://ukraine-evidence.org/case-files/cf-15"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
-      "incident_date": "2026-10-21",
-      "settlement": "Uman",
-      "district": null,
-      "region": "Cherkasy region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "A Russian drone struck a private house in Uman on Oct. 21, injuring 86-year-old Tamara Yasynska. She was hospitalized with burns and died in hospital on Oct. 26. Cherkasy Regional Military Administration and Uman city authorities confirmed her death.",
-      "source_urls": [
-        "https://ck-oda.gov.ua/novyny-cherkaskoyi-oblasti/rosijskyj-obstril-zabrav-zhyttya-zhytelky-umani/",
-        "https://t.me/cherkaskaODA/24519",
-        "https://t.me/vykonkomumr/48109",
-        "https://suspilne.media/amp/cherkasy/1436937-pomerla-zitelka-umani-aka-otrimala-travmi-unaslidok-ataki-rf-21-zovtna/",
-        "https://www.radiosvoboda.org/a/news/33884421.html",
-        "https://interfax.com.ua/news/general/1226041.html",
-        "https://ck-oda.gov.ua/novyny-cherkaskoyi-oblasti/naslidky-rosijskyh-atak-na-uman-postrazhdala-czyvilna-infrastruktura/",
-        "https://interfax.com.ua/news/general/1223704.html"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
-      "incident_date": "2026-10-21",
-      "settlement": "Druzhkivka",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "A Russian attack killed one resident in Druzhkivka on Oct. 21, according to Donetsk Regional Military Administration head Vadym Filashkin.",
-      "source_urls": [
-        "https://dn.npu.gov.ua/news/dvi-liudyny-zahynuly-sered-9-poranenykh-dity-politsiia-donechchyny-dokumentuie-naslidky-rosiiskykh-atak",
-        "https://zmina.info/news/rosijski-obstrily-21-zhovtnya-shhonajmenshe-12-zagyblyh-i-ponad-40-postrazhdalyh-v-ukrayini-sered-nyh-dity/",
-        "https://interfax.com.ua/news/general/1224340-amp.html",
-        "https://dn.gov.ua/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-22-zhovtnia"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
@@ -9952,45 +9692,7 @@
         "2026-10-21-energy-attacks-koretsky"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
-      "incident_date": "2026-10-21",
-      "settlement": null,
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "final_documented_deaths": 2,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_only",
-      "incident_description": "A Russian FPV drone struck a civilian car on the road between Komyshuvakha and Shchaslyve on Oct. 21, killing a man and a woman, according to Zaporizhia regional authorities and police.",
-      "source_urls": [
-        "https://t.me/ivan_fedorov_zp/49091",
-        "https://t.me/police_zp_news/27348"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
-      "incident_date": "2026-10-21",
-      "settlement": "Kushuhum",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_only",
-      "incident_description": "A Russian guided aerial bomb killed a 68-year-old man in Kushuhum on Oct. 21, according to Zaporizhia regional authorities and police.",
-      "source_urls": [
-        "https://t.me/ivan_fedorov_zp/49091",
-        "https://t.me/police_zp_news/27348"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
@@ -10017,7 +9719,7 @@
         "2026-10-22-kharkiv-lymanivka-civilian-death"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
@@ -10041,7 +9743,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE",
@@ -10065,7 +9767,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-10-21-energy-attacks-koretsky"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
@@ -10090,48 +9792,7 @@
         "2026-10-22-marhanets-shelling-man-killed",
         "2026-10-21-kyiv-evening-ballistic-attack"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
-      "incident_date": "2026-10-24",
-      "settlement": "Lozova",
-      "district": null,
-      "region": "Kharkiv region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "Russian missile strike hit a warehouse building in Lozova on Oct. 24, killing a 45-year-old man and injuring two men aged 26 and 43. A 37-year-old woman also required medical attention for an acute stress reaction.",
-      "source_urls": [
-        "https://en.interfax.com.ua/news/general/1225605.html",
-        "https://www.ukrinform.net/amp/rubric-ato/4177789-russian-missile-strike-on-lozova-kills-one-person-and-injures-two-others.html"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [
-        "2026-10-25-kharkiv-strikes",
-        "2026-10-22-kharkiv-lymanivka-civilian-death"
-      ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
-    },
-    {
-      "incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
-      "incident_date": "2026-10-25",
-      "settlement": null,
-      "district": null,
-      "region": "Dnipropetrovsk region",
-      "final_documented_deaths": 1,
-      "public_minimum_deaths": 0,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian drone struck a lorry at one of DTEK Energy's coal-mining enterprises in Dnipropetrovsk region overnight on Oct. 25, killing driver Vitalii Shcherbyna while he was on duty. DTEK's public statement does not identify the settlement or district.",
-      "source_urls": [
-        "https://energo.dtek.com/media-center/press/vnaslidok-ataki-na-vugledobuvne-pidpriemstvo-dtek-energo-zaginuv-pratsivnik/",
-        "https://interfax.com.ua/news/general/1225739.html"
-      ],
-      "candidate_chronology_ids": [],
-      "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-PAVLOHRAD-2026-10-26-DTEK-MINER",
@@ -10152,7 +9813,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-10-28-power-cuts"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES",
@@ -10174,7 +9835,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-10-27-donetsk-region-attacks"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY",
@@ -10195,7 +9856,7 @@
       ],
       "candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-10-30-ATTACKS",
@@ -10218,7 +9879,7 @@
         "2026-11-01-kramatorsk-strikes",
         "2026-10-28-donetsk-civilian-casualties"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
@@ -10242,7 +9903,54 @@
         "2026-10-30-day-of-mourning",
         "2026-10-30-orikhiv-fpv-man-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+    },
+    {
+      "incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
+      "incident_date": "2026-11-02",
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian FPV drone attacks in Kramatorsk killed one civilian and damaged four civilian vehicles.",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19038",
+        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "https://interfax.com.ua/news/general/1230312-amp.html"
+      ],
+      "candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-03-yasnohirka-woman-killed",
+        "2026-11-01-kramatorsk-strikes"
+      ],
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
+    },
+    {
+      "incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
+      "incident_date": "2026-11-02",
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "final_documented_deaths": 1,
+      "public_minimum_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian guided aerial bombs struck residential areas in Sloviansk, killing one woman and injuring six people.",
+      "source_urls": [
+        "https://t.me/VadymFilashkin/19038",
+        "https://dn.npu.gov.ua/news/cherez-masovani-obstrily-donechchyny-zahynuly-chotyry-liudyny-shestero-zaznaly-poranen",
+        "https://interfax.com.ua/news/general/1230312-amp.html"
+      ],
+      "candidate_chronology_ids": [],
+      "near_date_candidate_chronology_ids": [
+        "2026-11-04-donetsk-police-casualties",
+        "2026-11-01-kramatorsk-strikes"
+      ],
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-YASNOHIRKA-2026-11-03-FAB-STRIKE",
@@ -10266,7 +9974,7 @@
         "2026-11-04-donetsk-police-casualties",
         "2026-11-04-donetsk-four-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
@@ -10287,7 +9995,7 @@
         "2026-11-03-hotiv-child-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-BILENKE-2026-11-07-GUIDED-BOMBS",
@@ -10309,7 +10017,7 @@
         "2026-11-08-donetsk-region-attacks-five-killed",
         "2026-11-05-zaporizhia-attacks"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-DRUZHKIVKA-2026-11-07-GUIDED-BOMB",
@@ -10330,7 +10038,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-08-donetsk-region-attacks-five-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-07-ATTACK-CLUSTER",
@@ -10353,7 +10061,7 @@
         "2026-11-08-donetsk-region-attacks-five-killed",
         "2026-11-05-kramatorsk-fpv-kills-man"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-SUM-LYPOVA-DOLYNA-2026-11-07-DRONE",
@@ -10374,7 +10082,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-06-lypova-dolyna-man-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
@@ -10395,7 +10103,7 @@
         "2026-11-08-dnipropetrovsk-attacks-two-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-09-ATTACKS",
@@ -10419,7 +10127,7 @@
         "2026-11-11-donetsk-two-killed",
         "2026-11-08-donetsk-region-attacks-five-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-09-ATTACKS",
@@ -10443,7 +10151,7 @@
         "2026-11-11-donetsk-two-killed",
         "2026-11-08-donetsk-region-attacks-five-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
@@ -10465,7 +10173,7 @@
         "2026-11-11-dnipropetrovsk-four-killed",
         "2026-11-08-dnipropetrovsk-attacks-two-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-13-PRIVATE-SECTOR-TEEN",
@@ -10488,7 +10196,7 @@
         "2026-11-13-zaporizhia-teen-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER",
@@ -10512,7 +10220,7 @@
         "2026-11-13-zaporizhia-teen-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
@@ -10533,7 +10241,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-18-donetsk-four-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-KYIV-OBOLONSKY-2026-11-17-NONRESIDENTIAL-STRIKE",
@@ -10557,7 +10265,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-19-kyiv-drone-attack"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-VIN-VINNYTSIA-2026-11-17-PARKING-LOT",
@@ -10579,7 +10287,7 @@
         "2026-11-17-vinnytsia-parking-area-fatality"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-REGION-2026-11-20-ATTACK-CLUSTER",
@@ -10600,7 +10308,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-22-zaporizhia-enterprise-fatality"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-DNIPRO-2026-11-22-ATTACKS-WOMAN",
@@ -10626,7 +10334,7 @@
         "2026-11-20-nikopol-district-fatality",
         "2026-11-20-nikopol-district-one-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-SUM-NOVOSLOBIDSKA-MAZIVKA-2026-11-22-DRONE-EXPLOSION",
@@ -10647,7 +10355,7 @@
         "2026-11-22-novoslobidska-drone-explosion"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ZAP-ZAPORIZHIA-ZAVODSKY-2026-11-22-ENTERPRISE-GUIDED-BOMB",
@@ -10672,7 +10380,7 @@
         "2026-11-23-zaporizhia-clinic-strike",
         "2026-11-21-zaporizhia-region-attacks"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-2026-11-23-ARTILLERY-45YO",
@@ -10694,7 +10402,7 @@
         "2026-11-23-dnipropetrovsk-two-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DNE-NIKOPOL-2026-11-23-DRONE-ARTILLERY-62YO",
@@ -10716,7 +10424,7 @@
         "2026-11-23-dnipropetrovsk-two-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE",
@@ -10739,7 +10447,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-25-sumy-drone-attacks"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
@@ -10760,7 +10468,7 @@
         "2026-11-24-odesa-evening-deaths"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-SUM-SUMY-2026-11-24-CAR-FPV",
@@ -10780,7 +10488,7 @@
       ],
       "candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
@@ -10801,7 +10509,7 @@
         "2026-11-27-krasnopillia-guided-bomb-woman-killed"
       ],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE",
@@ -10824,7 +10532,7 @@
       "near_date_candidate_chronology_ids": [
         "2026-11-30-krasnotorka-drone-car-three-killed"
       ],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     },
     {
       "incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
@@ -10843,7 +10551,7 @@
       ],
       "candidate_chronology_ids": [],
       "near_date_candidate_chronology_ids": [],
-      "status": "no_exact_source_link_review_for_missing_or_different_chronology_item"
+      "status": "no_exact_or_manual_source_link_review_for_missing_or_different_chronology_item"
     }
   ]
 }

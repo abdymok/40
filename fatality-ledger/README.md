@@ -1,3 +1,7 @@
+## Stage 346 — Oct. 1–4 supplement
+
+The flat incident register now contains ten externally sourced Oct. 1–4 fatality leads as clearly labelled `external_discovery_supplement` rows. These are not yet canonical ledger incidents, are not counted in the public running minimum and are not part of the dated map feed. The chronology crosswalk begins Oct. 6, so Oct. 1–4 incidents require an editorial decision and chronology entries before they can become chronology-linked map markers. Two leads remain held: Pisky-Radkivsky (event-date/source conflict) and Nikopol (victim identity/overlap review). The flat register contains 253 rows / 582 documented deaths across all scope classifications, including 10 supplemental leads. See [Stage 346](STAGE-346-CHECKPOINT.md).
+
 # Stage 345 — flat register exports
 
 Date: 2026-12-08

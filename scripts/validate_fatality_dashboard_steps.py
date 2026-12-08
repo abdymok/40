@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 PATH = Path("fatality-reconciliation/checkpoints.csv")
-NUMERIC = re.compile(r"([0-9][0-9,]*)")
+NUMERIC = re.compile(r"(-?[0-9][0-9,]*)")
 
 def number(value: str):
     match = NUMERIC.search(value or "")

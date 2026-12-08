@@ -1,3 +1,25 @@
+# Stage 345 — flat register exports
+
+Date: 2026-12-08
+
+The canonical incident ledger is now available in two flat CSV forms:
+
+- [Complete incident register](fatalities-incident-register-2026-12-08.csv): all 243 canonical incident records, including scope classifications and records not yet allocated to the dated public minimum.
+- [Map register](fatalities-map-register-2026-12-08.csv): the 216 incidents with dated public-minimum inclusion, with both final documented deaths and public-minimum contribution shown separately.
+
+The complete register totals 572 documented deaths across all scope classifications. Scope breakdown:
+- civilian: 236 incidents, 489 deaths
+- non_combatant_security_personnel: 1 incidents, 1 deaths
+- non_combatant_emergency_personnel: 2 incidents, 4 deaths
+- mixed_non_combatant: 1 incidents, 72 deaths
+- unresolved: 3 incidents, 6 deaths
+
+The map register contains 216 rows, 472 dated public-minimum deaths and 526 final documented deaths. The public running minimum is 517, leaving 45 deaths not yet allocated to dated incident revisions. The map register currently has no verified coordinates. Do not treat blank coordinates as zero or geocode beyond the supported precision.
+
+Both CSVs are derived from `incidents.json` and `chronology-map-fatalities-2026-12-08.json`. The Oct. 1–4 external discovery leads are still held separately and are not silently merged into the canonical ledger. The map feed currently begins Oct. 6. The register is therefore a usable export of the reconciled data, not yet a complete Oct. 1–Dec. 31 map dataset.
+
+---
+
 # Incident ledger
 
 This directory contains the working incident-level dataset for the provisional non-combatant fatality count.

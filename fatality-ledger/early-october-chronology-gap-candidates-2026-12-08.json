@@ -1,0 +1,278 @@
+{
+  "generated_on": "2026-12-08",
+  "purpose": "External discovery queue for possible Oct. 1–4 fatality incidents absent from the October chronology archive and the current incident ledger. These are candidates for chronology and ledger reconciliation, not additions to the public minimum or map.",
+  "discovery_sources": [
+    "https://ukraine24h.com/2026-10-01",
+    "https://ukraine24h.com/2026-10-02",
+    "https://ukraine24h.com/2026-10-05"
+  ],
+  "caution": "24 Hours of Ukraine uses rolling 24-hour windows that can overlap. Do not add its daily totals. Each candidate below is a separate incident lead with its own source links; confirm identity, event date, inclusion in historical public snapshots and overlap before adding.",
+  "counts": {
+    "candidate_incidents": 12,
+    "candidate_deaths": 12,
+    "date_window_or_out_of_scope_leads": 4
+  },
+  "candidates": [
+    {
+      "candidate_id": "EXT-2026-10-01-MARHANETS-RESCUER",
+      "event_date": "2026-10-01",
+      "settlement": "Marhanets",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "documented_deaths": 1,
+      "description": "Firefighter-rescuer Yevhen Konovalov was killed by a Russian FPV drone while off duty, according to the State Emergency Service.",
+      "sources": [
+        "https://indcz.dsns.gov.ua/en/news/kontakti-pressluzbi-foto-video-na-dnipropetrovshhini-vid-rosiiskogo-fpv-drona-zaginuv-pozeznii-riatuvalnik-jevgen-konovalov"
+      ],
+      "status": "official_source_found",
+      "sop_scope": "non-combatant_emergency_personnel",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by direct State Emergency Service report dated Oct. 1: Yevhen Konovalov, a firefighter-rescuer, was killed by an FPV drone while off duty in Marhanets. This is non-combatant emergency personnel under the SOP."
+    },
+    {
+      "candidate_id": "EXT-2026-10-01-VESNIANE-DRONE",
+      "event_date": "2026-10-01",
+      "settlement": "Vesniane community",
+      "district": "Mykolaiv district",
+      "region": "Mykolaiv region",
+      "documented_deaths": 1,
+      "description": "A 50-year-old man was killed in a morning Shahed-type UAV attack, according to the acting head of Mykolaiv Regional Military Administration.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4169855-man-killed-in-russian-drone-attack-on-mykolaiv-region-this-morning.html"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Ukrinform reports the Oct. 1 death of a 50-year-old man in Vesniane community, attributing the information to the acting head of Mykolaiv Regional Military Administration."
+    },
+    {
+      "candidate_id": "EXT-2026-10-01-SLOVIANSK-ROCKET",
+      "event_date": "2026-10-01",
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "documented_deaths": 1,
+      "description": "A 26-year-old civilian man was killed in a Smerch rocket strike at about 11:00, according to Sloviansk City Military Administration head Vadym Liakh.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/10/01/8055990/",
+        "https://dn.gov.ua/en/news/operatyvna-sytuatsiia-po-oblasti-stanom-na-ranok-2-zhovtnia"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Ukrainska Pravda reports the Oct. 1 Smerch strike killed a 26-year-old civilian man, citing Sloviansk City Military Administration head Vadym Liakh."
+    },
+    {
+      "candidate_id": "EXT-2026-10-02-KYIV-DARNYTSKY-DRONE",
+      "event_date": "2026-10-02",
+      "settlement": "Kyiv",
+      "district": "Darnytsky district",
+      "region": "Kyiv city",
+      "documented_deaths": 1,
+      "description": "A 24-year-old woman was killed when a Russian drone struck a 25-storey apartment building, according to Kyiv City Prosecutor's Office.",
+      "sources": [
+        "https://en.interfax.com.ua/news/general/1213269.html",
+        "https://english.nv.ua/nation/russian-drone-strike-hits-25-story-apartment-building-in-kyiv-killing-one-50646448.html"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by the Kyiv City Police and Interfax-Ukraine: a 24-year-old woman was killed when a drone struck a residential building in Darnytsky district on Oct. 2."
+    },
+    {
+      "candidate_id": "EXT-2026-10-02-MYRONIVKA-DRONE-CAR",
+      "event_date": "2026-10-02",
+      "settlement": "Near Myronivka",
+      "district": "Bohodukhiv district",
+      "region": "Kharkiv region",
+      "documented_deaths": 1,
+      "description": "A 66-year-old man was killed when a drone attacked a passenger car on the Zolochiv-Derhachi road, according to the head of Zolochiv community.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4170403-two-people-killed-in-russian-drone-strikes-in-kharkiv-region.html"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Ukrinform reports the Oct. 2 drone strike on a passenger car near Myronivka killed a 66-year-old man, citing the head of Zolochiv community."
+    },
+    {
+      "candidate_id": "EXT-2026-10-02-ZOLOCHIV-TRACTOR",
+      "event_date": "2026-10-02",
+      "settlement": "Zolochiv",
+      "district": "Bohodukhiv district",
+      "region": "Kharkiv region",
+      "documented_deaths": 1,
+      "description": "A 50-year-old tractor operator was killed in a separate FPV-drone attack on an agricultural company's tractor, according to the head of Zolochiv community.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4170403-two-people-killed-in-russian-drone-strikes-in-kharkiv-region.html"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Ukrinform reports a separate Oct. 2 FPV strike on a tractor in Zolochiv community killed a 50-year-old tractor operator. Keep separate from the Myronivka car death."
+    },
+    {
+      "candidate_id": "EXT-2026-10-02-PISKY-RADKIVSKY-MOTORCYCLE",
+      "event_date": "2026-10-02",
+      "settlement": "Pisky-Radkivsky",
+      "district": "Izium district",
+      "region": "Kharkiv region",
+      "documented_deaths": 1,
+      "description": "A young man was killed when a Russian drone struck a motorcycle, according to a report citing Kharkiv regional police. A direct official source and overlap check remain to be recovered.",
+      "sources": [
+        "https://gwaramedia.com/en/russian-drone-hits-motorcycle-in-izium-district-kills-1-injures-1/"
+      ],
+      "status": "media_report_with_official_attribution_direct_source_pending",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Fatality reported by Gwara Media citing regional police, but event-date conflict remains: Gwara dates the attack Oct. 2, while 2day.kh.ua says the motorcycle attack occurred on Oct. 1 and the victim later died in hospital. Direct police source and event date remain unverified. Do not assign an event date or add until resolved."
+    },
+    {
+      "candidate_id": "EXT-2026-10-04-VELYKYI-BURLUK-POLICE",
+      "event_date": "2026-10-04",
+      "settlement": "Velykyi Burluk",
+      "district": "Kupiansk district",
+      "region": "Kharkiv region",
+      "documented_deaths": 1,
+      "description": "Police officer Ihor Halinzovskyi was killed while on duty when Russian drones struck an administrative building, according to the Ministry of Internal Affairs. Police are included under the SOP unless identified as military.",
+      "sources": [
+        "https://mvs.gov.ua/news/nazavzdi-v-stroiu-na-xarkivshhini-vnaslidok-udaru-rosiiskogo-drona-zaginuv-policeiskii-igor-galinzovskii",
+        "https://suspilne.media/kharkiv/1419377-u-velikomu-burluku-cerez-rosijskij-udar-zaginuv-policejskij-se-odin-poranenij/"
+      ],
+      "status": "official_source_found",
+      "sop_scope": "non-combatant_security_personnel",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by Kharkiv regional police: Captain Ihor Halinzovskyi was killed on duty in the Oct. 4 drone attack on an administrative building in Velykyi Burluk."
+    },
+    {
+      "candidate_id": "EXT-2026-10-04-KHARKIV-INDUSTRIALNYI",
+      "event_date": "2026-10-04",
+      "settlement": "Kharkiv",
+      "district": "Industrialnyi district",
+      "region": "Kharkiv region",
+      "documented_deaths": 1,
+      "description": "A 42-year-old man was killed while driving near the impact site during a Russian Banderol missile strike, according to the regional governor and mayor, with the regional prosecutor's office also cited in follow-up reporting.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/10/05/8056465/",
+        "https://glavnoe.in.ua/en/news-en/man-killed-in-car-two-police-officers-injured-new-details-of-banderol-missile-strike-on-kharkiv"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by Suspilne Kharkiv and other reporting citing the regional prosecutor and regional administration: a 42-year-old man driving near the Oct. 4 Banderol strike site in Industrialnyi district was killed. Separate from the Nikopol regional casualty report."
+    },
+    {
+      "candidate_id": "EXT-2026-10-04-NIKOPOL-ARTILLERY",
+      "event_date": "2026-10-04",
+      "settlement": "Nikopol",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "documented_deaths": 1,
+      "description": "A person was killed in Russian attacks in Nikopol district on Oct. 4, according to regional reporting. The victim's identity is not established. One source identifies a 64-year-old man among the injured, so he must not be described as the person killed without further evidence.",
+      "sources": [
+        "https://censor.net/en/news/4026596/russia-shelled-nikopol-with-artillery-one-person-has-been-killed-and-another-injured",
+        "https://www.ukrinform.net/amp/rubric-ato/4171016-russian-shelling-damages-infrastructure-in-dnipropetrovsk-region-killing-one-and-injuring-four-others.html"
+      ],
+      "status": "official_attributed_media_report_overlap_check_required",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Regional reports confirm one death in Nikopol district on Oct. 4, but the candidate's identification of the victim as a 64-year-old man is contradicted by Ukrinform's same-day report, which identifies a 64-year-old man among the injured. Keep victim identity unresolved and do not treat the 64-year-old as confirmed killed. Check overlap with the Oct. 5 regional roundup before adding."
+    },
+    {
+      "candidate_id": "EXT-2026-10-04-KUSHUHUM-FPV",
+      "event_date": "2026-10-04",
+      "settlement": "Kushuhum",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "documented_deaths": 1,
+      "description": "A 79-year-old man was killed when an FPV drone struck a gardening association, according to the acting head of Zaporizhia Regional Military Administration.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/10/04/8056445/"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by Ukrinform and Radio Svoboda citing Zaporizhia Regional Military Administration: an FPV drone killed a 79-year-old man in Kushuhum on Oct. 4."
+    },
+    {
+      "candidate_id": "EXT-2026-10-04-NOVOSTEPNIANSKE-FPV",
+      "event_date": "2026-10-04",
+      "settlement": "Novostepnianske",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "documented_deaths": 1,
+      "description": "A lorry driver was killed in a separate FPV-drone strike on a KAMAZ truck travelling along a street, according to the acting head of Zaporizhia Regional Military Administration.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/10/04/8056445/"
+      ],
+      "status": "official_attributed_media_report",
+      "sop_scope": "civilian",
+      "chronology_match": null,
+      "ledger_match": null,
+      "review_note": "Confirmed by Ukrinform and Radio Svoboda citing Zaporizhia Regional Military Administration: a separate FPV strike on a KAMAZ truck in Novostepnianske killed the driver on Oct. 4."
+    }
+  ],
+  "uncertain_or_out_of_scope": [
+    {
+      "candidate_id": "EXT-2026-10-01-SEREDYNA-BUDA-2",
+      "event_date": null,
+      "possible_event_date": "2026-09-30 or 2026-10-01",
+      "settlement": "Seredyna-Buda",
+      "region": "Sumy region",
+      "documented_deaths": 2,
+      "description": "A daily report published on Oct. 1 records two men killed by mortar fire in the Seredyna-Buda community during the preceding 24 hours. The exact incident date needs primary-source confirmation before applying the Oct. 1 cutoff.",
+      "sources": [
+        "https://en.lb.ua/news/2026/10/01/43670_two_killed_15_injured_russian.html",
+        "https://ukraine24h.com/2026-10-01"
+      ],
+      "status": "date_window_unresolved"
+    },
+    {
+      "candidate_id": "EXT-2026-09-30-NOVOVORONTSOVKA",
+      "event_date": "2026-09-30",
+      "settlement": "Novovorontsovka",
+      "region": "Kherson region",
+      "documented_deaths": 1,
+      "description": "A 77-year-old woman was killed by shelling on Sept. 30. Excluded from an Oct. 1 onward register by event date.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4169690-russians-strike-settlement-in-kherson-region-one-killed-three-injured.html"
+      ],
+      "status": "outside_date_scope"
+    },
+    {
+      "candidate_id": "EXT-2026-09-30-DNIPRO-MISSILE",
+      "event_date": "2026-09-30",
+      "settlement": "Dnipro",
+      "region": "Dnipropetrovsk region",
+      "documented_deaths": 1,
+      "description": "A man was killed in a missile strike on Sept. 30. Excluded from an Oct. 1 onward register by event date.",
+      "sources": [
+        "https://ukraine24h.com/2026-10-01"
+      ],
+      "status": "outside_date_scope"
+    },
+    {
+      "candidate_id": "EXT-2026-09-30-KYIV-WAREHOUSE",
+      "event_date": "2026-09-30",
+      "settlement": "Kyiv",
+      "region": "Kyiv city",
+      "documented_deaths": 1,
+      "description": "A worker was killed in a drone strike on a Kyiv warehouse on Sept. 30. Excluded from an Oct. 1 onward register by event date.",
+      "sources": [
+        "https://ukraine24h.com/2026-10-01"
+      ],
+      "status": "outside_date_scope"
+    }
+  ]
+}

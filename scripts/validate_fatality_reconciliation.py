@@ -248,8 +248,10 @@ def main() -> int:
         return 1
 
     history_note = (
-        f"{len(read(GENERATED_HISTORY))} generated dashboard-history rows"
-        if GENERATED_HISTORY.exists() else "dashboard-history.csv not yet generated"
+        f"{len(read(GENERATED_HISTORY))} generated October dashboard-history rows; "
+        f"{len(read(BASE / 'dashboard-history-nov-dec.csv'))} generated November–December rows"
+        if GENERATED_HISTORY.exists() and (BASE / "dashboard-history-nov-dec.csv").exists()
+        else "dashboard-history files not yet generated"
     )
     print(
         "Fatality reconciliation validation passed: "

@@ -18045,5 +18045,139 @@
         "ledger_effective_at": "2026-12-05"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Kryvyi Rih",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian UAV struck a multi-storey apartment building in Kryvyi Rih on Dec. 7, killing one man and injuring six people. The same overnight attack included reported impacts at other apartment buildings, an infrastructure facility and a market. This record counts the death in the apartment-building strike.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KRYVYI-RIH-VILKUL-2026-12-07-0300",
+        "publisher": "Oleksandr Vilkul, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T03:00:00+02:00",
+        "url": "https://t.me/vilkul/18996",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Vilkul's 03:00 update reports one man killed and six injured after a direct hit on a multi-storey apartment building. His earlier 01:45 and 02:21 updates describe other impacts during the same overnight attack. The update times are not treated as impact times."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-07T03:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Recorded the one civilian death reported in Vilkul's 03:00 update after a direct hit on a multi-storey apartment building. The other impacts and six reported injuries are not counted as additional fatalities in this record.",
+        "source_ids": [
+          "KRYVYI-RIH-VILKUL-2026-12-07-0300"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian guided aerial bomb struck the private residential sector of Izium on Dec. 7, killing two women aged 45 and 56. Kharkiv Regional Military Administration reported the deaths in successive updates.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "IZIUM-SYNEHUBOV-2026-12-07-1000",
+        "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T10:00:00+02:00",
+        "url": "https://t.me/synegubov/28418",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The 10:00 update reports a guided aerial bomb strike on the private residential sector and two deaths. The 10:31 update identified the dead as women aged 45 and 56. Later updates revised the number of injured and people affected, not the death toll."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR-REV-001",
+        "recorded_at": "2026-12-07T10:00:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Recorded the two deaths reported by the regional administration after a guided aerial bomb struck the private residential sector. A later update identified both victims as women. Subsequent updates changed injury and affected-person figures, not the death toll.",
+        "source_ids": [
+          "IZIUM-SYNEHUBOV-2026-12-07-1000"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck a Naftogaz gas-production facility in Kharkiv region on Dec. 7. The company reported that one employee was killed at the scene and three others were injured, one seriously. The precise settlement was not specified in the source.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "NAFTOGAZ-KHARKIV-EMPLOYEE-2026-12-07-1107",
+        "publisher": "Naftogaz Group, official company Telegram channel",
+        "source_type": "official_company_statement",
+        "published_at": "2026-12-07T11:07:00+02:00",
+        "url": "https://t.me/NaftogazUA/3074",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Naftogaz reported a strike on one of its gas-production facilities in Kharkiv region, one employee killed at the scene and three employees injured, one seriously. The post does not identify the settlement."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE-REV-001",
+        "recorded_at": "2026-12-07T11:07:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Recorded one non-combatant employee death reported by Naftogaz after a strike on its gas-production facility in Kharkiv region. The three reported injuries are excluded. The source does not identify a more precise settlement.",
+        "source_ids": [
+          "NAFTOGAZ-KHARKIV-EMPLOYEE-2026-12-07-1107"
+        ],
+        "ledger_effective_at": "2026-12-07"
+      }
+    ]
   }
 ]

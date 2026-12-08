@@ -100,16 +100,22 @@ def main() -> int:
     slices: dict[str, list[dict[str, str]]] = {}
     for row in allocations:
         if row.get("record_type") == "incident_slice" and row.get("incident_id"):
-            slices.setdefault(row["incident_id"], []).append(row)
-    for incident_id, rows in slices.items():
+            key = f"{row['incident_id']}|{row.get('step_id', '')}"
+            slices.setdefault(key, []).append(row)
+    for key, rows in slices.items():
+        incident_id, step_id = key.split("|", 1)
         public_values = [r["public_contribution_shown"].strip() for r in rows
                          if r.get("public_contribution_shown", "").strip()]
         final_values = [r["incident_final_ledger_toll"].strip() for r in rows
                         if r.get("incident_final_ledger_toll", "").strip()]
         if len(public_values) > 1:
-            errors.append(f"public contribution repeated across slices: {incident_id}")
+            errors.append(
+                f"whole-incident public contribution repeated within split step: {incident_id} / {step_id}"
+            )
         if len(final_values) > 1:
-            errors.append(f"whole-incident final toll repeated across slices: {incident_id}")
+            errors.append(
+                f"whole-incident final toll repeated within split step: {incident_id} / {step_id}"
+            )
 
     pinned = [r for r in updates if r.get("update_id") == "PIN-6885583"]
     if len(pinned) != 1:

@@ -46,6 +46,47 @@ def main() -> int:
     # Every October transition is kept in commit order. Rounded values are
     # compared numerically, while scope changes remain explicitly labelled.
     october = [r for r in checkpoints if r["step_date"].startswith("2026-10-")]
+    # The consolidated checkpoint register is commit-ordered across October,
+    # November, December and the separately labelled post-snapshot update.
+    all_step_ids = [r["step_id"] for r in checkpoints]
+    if len(all_step_ids) != len(set(all_step_ids)):
+        errors.append("checkpoints.csv contains duplicate step_id values")
+    all_commit_shas = [r.get("commit_sha", "").strip() for r in checkpoints if r.get("commit_sha", "").strip()]
+    if len(all_commit_shas) != len(set(all_commit_shas)):
+        errors.append("checkpoints.csv contains duplicate commit SHAs")
+    if len(all_commit_shas) != len(checkpoints):
+        errors.append("a checkpoint row is missing its commit SHA")
+    timestamps = [r.get("commit_timestamp", "").strip() for r in checkpoints]
+    if any(not value for value in timestamps):
+        errors.append("a checkpoint row is missing commit_timestamp")
+    elif timestamps != sorted(timestamps):
+        errors.append("checkpoints.csv is not sorted by commit_timestamp")
+
+    for previous, current in zip(checkpoints, checkpoints[1:]):
+        after = number(previous.get("displayed_after", ""))
+        before = number(current.get("displayed_before", ""))
+        if after is not None and before is not None and after != before:
+            errors.append(
+                f"full-history continuity break {previous['step_id']} → {current['step_id']}: "
+                f"{after} != {before}"
+            )
+
+    checkpoint_by_sha = {r.get("commit_sha", "").strip(): r for r in checkpoints}
+    for generated_path in (GENERATED_HISTORY, BASE / "dashboard-history-nov-dec.csv"):
+        generated_rows = read(generated_path)
+        for generated in generated_rows:
+            sha = generated.get("commit_sha", "").strip()
+            checkpoint = checkpoint_by_sha.get(sha)
+            if checkpoint is None:
+                errors.append(f"generated dashboard change missing from checkpoints.csv: {sha}")
+                continue
+            if checkpoint.get("displayed_before") != generated.get("public_figure_before"):
+                errors.append(f"checkpoint before-value mismatch: {sha}")
+            if checkpoint.get("displayed_after") != generated.get("public_figure_after"):
+                errors.append(f"checkpoint after-value mismatch: {sha}")
+            if number(checkpoint.get("dashboard_change", "")) != number(generated.get("numeric_change", "")):
+                errors.append(f"checkpoint delta mismatch: {sha}")
+
     step_ids = [r["step_id"] for r in october]
     if len(step_ids) != len(set(step_ids)):
         errors.append("duplicate October step_id")
@@ -255,8 +296,9 @@ def main() -> int:
     )
     print(
         "Fatality reconciliation validation passed: "
-        f"{len(october)} October dashboard steps, {len(allocations)} allocation rows, "
-        f"{len(incidents)} pinned incident records, {len(commit_refs)} unique linked commits."
+        f"{len(october)} October dashboard steps, {len(checkpoints)} total checkpoint rows, "
+        f"{len(allocations)} allocation rows, {len(incidents)} pinned incident records, "
+        f"{len(all_commit_shas)} unique linked commits."
     )
     print(history_note)
     print("Negative remainders, scope changes and indeterminate membership are preserved.")

@@ -7,16 +7,17 @@
     "articles/critical-infrastructure-archive-2026-10.html",
     "fatality-ledger/incidents.json"
   ],
-  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description, restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total. Thirty-one multi-incident source-URL collisions were manually resolved against each article's actual text and event locations. Aggregate updates may link to multiple underlying incident records, but each record remains counted once. Thirty-six additional chronology candidates have been manually resolved against ledger incidents, including retrospective updates and regional summaries. The Komyshuvakha Nov. 3 entry is explicitly an interim toll; the linked ledger record carries the final 72-death toll.",
+  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description, restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total. Thirty-one multi-incident source-URL collisions were manually resolved against each article's actual text and event locations. Aggregate updates may link to multiple underlying incident records, but each record remains counted once. Thirty-six additional chronology candidates have been manually resolved against ledger incidents, including retrospective updates and regional summaries. The Komyshuvakha Nov. 3 entry is explicitly an interim toll; the linked ledger record carries the final 72-death toll. Additional manual matches connect the Dec. 1 Kyiv updates, Fastiv, the Nov. 5 Komyshuvakha police deaths, the Oct. 15 Kropyvnytskyi reports, Oct. 12–13 Kharkiv, Oct. 8 Kyiv and the Oct. 22 Kyiv death to their ledger records. The Dec. 1 Zaporizhia serviceman, Chabany historical exclusion, regional-only Kherson tally and context/retrospective entries are explicitly classified rather than treated as missing civilian incidents.",
   "counts": {
     "unique_chronology_entries": 624,
     "fatality_keyword_candidates": 230,
     "exact_url_or_manual_identity_matched_chronology_entries": 176,
     "unmatched_chronology_entries": 54,
-    "unique_ledger_incidents_linked": 207,
-    "final_documented_deaths_in_unique_linked_ledger_incidents": 505,
+    "unique_ledger_incidents_linked": 212,
+    "final_documented_deaths_in_unique_linked_ledger_incidents": 516,
     "ledger_incident_records_total": 241,
-    "manual_incident_identity_links": 88
+    "manual_incident_identity_links": 99,
+    "excluded_or_context_entries": 8
   },
   "records": [
     {
@@ -492,8 +493,20 @@
         "https://t.me/kyivoda"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-FASTIV-DISTRICT-2026-12-03-APARTMENT-BUILDING-STRIKE",
+          "incident_date": "2026-12-03",
+          "settlement": null,
+          "district": "Fastiv district",
+          "region": "Kyiv region",
+          "documented_deaths": 1,
+          "scope_classification": "unresolved",
+          "evidence_classification": "official_only"
+        }
+      ],
+      "manual_match_note": "Linked to the Fastiv district apartment-building strike. The victim's exact settlement and civilian status remain unresolved, so the record is held outside the public minimum."
     },
     {
       "chronology_id": "2026-12-03-oasis-shopping-centre-four-killed",
@@ -1039,8 +1052,20 @@
         "https://t.me/vitaliy_klitschko"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED",
+          "incident_date": "2026-12-01",
+          "settlement": "Kyiv",
+          "district": null,
+          "region": "Kyiv city",
+          "documented_deaths": 4,
+          "scope_classification": "unresolved",
+          "evidence_classification": "official_only"
+        }
+      ],
+      "manual_match_note": "These are multiple chronology updates for the same Dec. 1 Kyiv incident. The city administration confirmed four deaths. Z reported five, so the fifth remains unresolved and is not included in the ledger count."
     },
     {
       "chronology_id": "2026-12-01-zelenskyy-attack-aftermath",
@@ -1053,8 +1078,20 @@
         "https://t.me/V_Zelenskiy_official/22043"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED",
+          "incident_date": "2026-12-01",
+          "settlement": "Kyiv",
+          "district": null,
+          "region": "Kyiv city",
+          "documented_deaths": 4,
+          "scope_classification": "unresolved",
+          "evidence_classification": "official_only"
+        }
+      ],
+      "manual_match_note": "These are multiple chronology updates for the same Dec. 1 Kyiv incident. The city administration confirmed four deaths. Z reported five, so the fifth remains unresolved and is not included in the ledger count."
     },
     {
       "chronology_id": "2026-12-01-kyiv-mayor-morning-attack",
@@ -1068,8 +1105,20 @@
         "https://t.me/VA_Kyiv"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-2026-12-01-MORNING-ATTACK-FOUR-CONFIRMED",
+          "incident_date": "2026-12-01",
+          "settlement": "Kyiv",
+          "district": null,
+          "region": "Kyiv city",
+          "documented_deaths": 4,
+          "scope_classification": "unresolved",
+          "evidence_classification": "official_only"
+        }
+      ],
+      "manual_match_note": "These are multiple chronology updates for the same Dec. 1 Kyiv incident. The city administration confirmed four deaths. Z reported five, so the fifth remains unresolved and is not included in the ledger count."
     },
     {
       "chronology_id": "2026-12-01-zaporizhia-voznesenivsky-residential-strike",
@@ -1084,8 +1133,10 @@
         "https://glavcom.ua/country/incidents/unaslidok-ataki-na-zaporizhzhja-zahinuv-vijskovij-jakij-prijikhav-u-vidpustku-do-vahitnoji-druzhini-1159271.html"
       ],
       "source_page": "current",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "excluded_non_civilian",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "The chronology's later reporting identifies the person killed as a serviceman home on leave. Excluded from the civilian fatalities ledger and map.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-12-01-kherson-korabelny-residential-drone-fatality",
@@ -2766,8 +2817,10 @@
         "https://ukraine.un.org/en/326337-ukraine-civilians-die-alarming-rates-amid-intensifying-attacks-un-human-rights-officials-say"
       ],
       "source_page": "november",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "external_benchmark_not_incident",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "UN national and monthly figures are a benchmark, not an incident-level event.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-11-19-horenychi-woman-killed",
@@ -4292,8 +4345,20 @@
         "https://1news.zp.ua/vorozhyj-dron-vluchyv-v-sluzhbove-avto-zagynuly-dvoye-zaporizkyh-policzejskyh"
       ],
       "source_page": "november",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
+          "incident_date": "2026-11-01",
+          "settlement": "Near Komyshuvakha",
+          "district": "Zaporizhia district",
+          "region": "Zaporizhia region",
+          "documented_deaths": 2,
+          "scope_classification": "non_combatant_emergency_personnel",
+          "evidence_classification": "media_reported"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-11-05-kramatorsk-fpv-kills-man",
@@ -5293,8 +5358,10 @@
         "https://www.ohchr.org/en/press-releases/2026/10/russian-authorities-committed-crimes-against-humanity-through-attacks"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "context_only_not_fatality_incident",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "UN findings and contextual reporting, not an incident-level fatality entry.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-10-26-kharkiv-epicentr",
@@ -5307,8 +5374,10 @@
         "https://t.me/ihor_terekhov/4872"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "regional_aggregate_not_incident",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "This entry reports a three-death citywide weekly tally. It is not a distinct incident and must not be counted as an additional fatality record.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-10-25-dnipropetrovsk-synelnykove-strike",
@@ -5541,8 +5610,20 @@
         "https://x.com/AMK_Mapping_/status/2113073825567085006"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC",
+          "incident_date": "2026-10-21",
+          "settlement": "Kyiv",
+          "district": "Dniprovsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-22-kharkiv-lymanivka-civilian-death",
@@ -5791,8 +5872,10 @@
         "https://www.reuters.com/world/europe/russian-drone-strike-kills-three-near-kyiv-ukrainian-prosecutors-say-2026-10-20"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "known_historical_public_only_exclusion",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "The three Chabany deaths remain excluded from the current structured ledger under the prior historical-inclusion decision. Do not reintroduce them unless that decision is explicitly changed.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-10-20-trump-ukraine-quotes",
@@ -5807,8 +5890,10 @@
         "https://prod.transcripts.cnn.com/show/cnc/date/2026-10-20/segment/10"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "context_only_not_fatality_incident",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "Context entry. No incident-level fatality report.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-10-19-kyiv-ballistic-attack",
@@ -5902,8 +5987,20 @@
         "https://t.me/kirovohradskaODA/50389"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
+          "incident_date": "2026-10-14",
+          "settlement": "Kropyvnytskyi",
+          "district": null,
+          "region": "Kirovohrad region",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-15-faino-market-logistics-center",
@@ -5917,8 +6014,20 @@
         "https://t.me/kirovohradskaODA/50389"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
+          "incident_date": "2026-10-14",
+          "settlement": "Kropyvnytskyi",
+          "district": null,
+          "region": "Kirovohrad region",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-15-retrospective-october-1-14",
@@ -5929,8 +6038,10 @@
       "text": "· Ukraine / infrastructure attacks and the politics around them · Editorial\nThe first two weeks of October tell two intersecting stories. Russian attacks damage Kyiv’s bridges, kill civilians in cities across Ukraine and hit the country’s electricity and gas infrastructure. Meanwhile, Trump announces that Putin has agreed to supply diesel, declares an energy ceasefire that neither side confirms as agreed, and becomes the focus of new questions about intelligence sharing and restrictions affecting Ukrainian military technology.\nThe chronology records the events, the claims made about them and the limits of what the available evidence establishes. It does not assume that events occurring in sequence were necessarily coordinated.\nRead the full Oct. 1–14 timeline .\nAudit note: Compiled Oct. 15, 2026. Casualty figures are provisional. Attributed claims and unconfirmed connections are identified as such.\nSources: Earlier entries in this chronology, Oct. 1–14, full Oct. 1–14 timeline .",
       "source_urls": [],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "retrospective_aggregate_not_new_incident",
+      "matched_ledger_incidents": [],
+      "manual_match_note": "Retrospective summary of earlier chronology entries. Do not count it as a new incident.",
+      "review_required": false
     },
     {
       "chronology_id": "2026-10-14-kyiv-ballistic-threat-explosions-0643",
@@ -6128,8 +6239,20 @@
         "https://newsukraine.rbc.ua/news/russian-drone-strikes-apartment-building-1791786300.html"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
+          "incident_date": "2026-10-12",
+          "settlement": "Kharkiv",
+          "district": "Kholodnohirsky district",
+          "region": "Kharkiv region",
+          "documented_deaths": 4,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-12-13-kyiv-overnight-attack",
@@ -6252,8 +6375,20 @@
         "https://t.me/vitaliy_klitschko"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
+          "incident_date": "2026-10-08",
+          "settlement": "Kyiv",
+          "district": "Solomiansky district",
+          "region": "Kyiv city",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "media_reported"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-08-kyiv-casualties-1052",
@@ -6266,8 +6401,20 @@
         "https://t.me/vitaliy_klitschko"
       ],
       "source_page": "october",
-      "match_status": "unmatched_needs_review",
-      "matched_ledger_incidents": []
+      "match_status": "manual_incident_identity_reviewed",
+      "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
+          "incident_date": "2026-10-08",
+          "settlement": "Kyiv",
+          "district": null,
+          "region": "Kyiv city",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        }
+      ],
+      "manual_match_note": "Manual incident identity match based on the chronology text, date, location and source context. The same ledger incident may be referenced by multiple chronology updates and is counted only once."
     },
     {
       "chronology_id": "2026-10-08-kramatorsk-1000",

@@ -35,6 +35,9 @@ jobs:
       - name: Generate October dashboard history
         run: python3 scripts/build_fatality_dashboard_history.py --start 2026-10-01 --end 2026-11-01
 
+      - name: Generate November–December dashboard history
+        run: python3 scripts/build_fatality_dashboard_history.py --start 2026-11-01 --end 2026-12-09 --output fatality-reconciliation/dashboard-history-nov-dec.csv
+
       - name: Validate reconciliation structure
         run: python3 scripts/validate_fatality_reconciliation.py
 
@@ -44,10 +47,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fatality-reconciliation/dashboard-history.csv
+          git add fatality-reconciliation/dashboard-history.csv fatality-reconciliation/dashboard-history-nov-dec.csv
           if git diff --cached --quiet; then
             echo "Dashboard history is already current."
             exit 0
           fi
-          git commit -m "Generate October fatality dashboard history"
+          git commit -m "Generate October–December fatality dashboard history"
           git push origin HEAD:fatality-register-draft-2026-12-08

@@ -15,7 +15,7 @@ This register records how the chronology's historical public fatality minimum re
 2. **Final ledger toll**: the current final documented death toll in the incident ledger.
 3. **Proposed public inclusion**: the number of deaths from that incident that the evidence supports as having entered the historical public minimum.
 
-These are not interchangeable. In particular, an incident's final toll must not be substituted for its historical public contribution.
+These are not interchangeable. In particular, an incident's final toll must not be substituted for its historical public contribution. The allocation file distinguishes the whole-incident final toll from the ledger toll represented by an individual allocation row. This allows partial inclusion to be represented without implying that the whole incident was counted.
 
 ## Status vocabulary
 
@@ -38,7 +38,7 @@ Blank numeric fields mean unknown or not applicable, not zero. A zero is used on
 - Keep contemporaneous tolls, final ledger tolls and proposed public inclusion in separate fields.
 - Incident slices are used where only part of a multi-death incident entered the public minimum, as with Nova Vodolaha and Saltivsky.
 - Public-only rows do not receive invented incident IDs or final tolls.
-- Aggregate adjustments must not be assigned to an incident without evidence.
+- Aggregate adjustments must not be assigned to an incident without evidence. Their net overcount or undercount belongs in the notes/status for the aggregate row, not in an incident-level toll field.
 - This draft currently contains known cases, not a complete row-by-row audit of every historical dashboard step.
 
 ## Source snapshot

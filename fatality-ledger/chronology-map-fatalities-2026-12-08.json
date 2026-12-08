@@ -9,7 +9,7 @@
     "method/index.html"
   ],
   "method": {
-    "incident_link": "An exact shared source URL is a discovery link, not sufficient by itself to prove incident identity when a source is a regional roundup. The 22 newly added entries have been manually linked to one ledger incident each by checking date, settlement and incident description.",
+    "incident_link": "An exact shared source URL is a discovery link, not sufficient by itself to prove incident identity when a source is a regional roundup. Twenty-two archive entries have manually reviewed incident-identity links, and the three Dec. 7 fatality entries now link to their new ledger records.",
     "public_minimum_contribution": "Sum only the revision deltas with a non-null ledger_effective_at for each incident. Do not substitute the final documented_deaths value where later revisions were not included in the public minimum.",
     "unmatched_link": "Unmatched records receive discovery leads by matching settlement or district text against chronology entries dated on the same day or within two days. These are lower-confidence candidates only and must be reviewed.",
     "deduplication": "Each incident_id appears once. Multiple chronology updates are linked to the same incident. Aggregate city/region reports are not additional incidents.",
@@ -19,19 +19,19 @@
   "totals": {
     "chronology_entries_reviewed": 624,
     "chronology_fatality_keyword_candidates": 230,
-    "exact_or_manual_linked_chronology_entries": 173,
-    "exact_or_manual_linked_ledger_incidents": 178,
-    "ledger_incidents_with_dated_public_inclusion": 213,
-    "dated_public_minimum_deaths_represented_in_ledger": 468,
-    "current_public_running_minimum": 513,
+    "exact_or_manual_linked_chronology_entries": 176,
+    "exact_or_manual_linked_ledger_incidents": 181,
+    "ledger_incidents_with_dated_public_inclusion": 216,
+    "dated_public_minimum_deaths_represented_in_ledger": 472,
+    "current_public_running_minimum": 517,
     "difference_not_yet_allocated_to_incident_revisions": 45,
-    "ledger_final_documented_deaths": 563,
+    "ledger_final_documented_deaths": 567,
     "ledger_records_without_exact_or_manual_chronology_link": 60,
-    "chronology_candidates_without_exact_or_manual_ledger_link": 57,
+    "chronology_candidates_without_exact_or_manual_ledger_link": 54,
     "manual_incident_identity_links": 22,
     "link_coverage": {
-      "reviewed_or_exact_public_records": 170,
-      "reviewed_or_exact_public_deaths": 403,
+      "reviewed_or_exact_public_records": 173,
+      "reviewed_or_exact_public_deaths": 407,
       "same_day_candidate_public_records": 23,
       "same_day_candidate_public_deaths": 31,
       "within_two_day_candidate_public_records": 16,
@@ -4496,44 +4496,6 @@
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     },
     {
-      "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
-      "incident_date": "2026-11-17",
-      "settlement": "Shabelkivka",
-      "district": "Kramatorsk community",
-      "region": "Donetsk region",
-      "country": "Ukraine",
-      "public_minimum_deaths": 1,
-      "final_documented_deaths": 1,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian FPV drone killed a man on the doorstep of a private house in Shabelkivka on Nov. 17.",
-      "chronology_ids": [
-        "2026-11-18-donetsk-four-killed"
-      ],
-      "chronology_titles": [
-        "Russian attacks kill four in Donetsk region"
-      ],
-      "chronology_source_urls": [
-        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
-        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
-        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
-      ],
-      "ledger_source_urls": [
-        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
-        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
-        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
-      ],
-      "geographic_precision": "district",
-      "latitude": null,
-      "longitude": null,
-      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
-      "chronology_link_review_required": false,
-      "ledger_effective_dates": [
-        "2026-11-18"
-      ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
-    },
-    {
       "incident_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
       "incident_date": "2026-11-16",
       "settlement": "Sloviansk",
@@ -4565,44 +4527,6 @@
       "longitude": null,
       "chronology_link_status": "within_two_day_date_and_location_candidate",
       "chronology_link_review_required": true,
-      "ledger_effective_dates": [
-        "2026-11-18"
-      ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
-    },
-    {
-      "incident_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
-      "incident_date": "2026-11-17",
-      "settlement": "Yasnohirka",
-      "district": "Kramatorsk community",
-      "region": "Donetsk region",
-      "country": "Ukraine",
-      "public_minimum_deaths": 1,
-      "final_documented_deaths": 1,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "Russian forces dropped two FAB-250 bombs on Yasnohirka on Nov. 17, killing one person and destroying six private houses. This is separate from the earlier Nov. 3 Yasnohirka fatality.",
-      "chronology_ids": [
-        "2026-11-18-donetsk-four-killed"
-      ],
-      "chronology_titles": [
-        "Russian attacks kill four in Donetsk region"
-      ],
-      "chronology_source_urls": [
-        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
-        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
-        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
-      ],
-      "ledger_source_urls": [
-        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
-        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
-        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
-      ],
-      "geographic_precision": "district",
-      "latitude": null,
-      "longitude": null,
-      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
-      "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-18"
       ],
@@ -4951,6 +4875,82 @@
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-11-17"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
+      "incident_date": "2026-11-17",
+      "settlement": "Shabelkivka",
+      "district": "Kramatorsk community",
+      "region": "Donetsk region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian FPV drone killed a man on the doorstep of a private house in Shabelkivka on Nov. 17.",
+      "chronology_ids": [
+        "2026-11-18-donetsk-four-killed"
+      ],
+      "chronology_titles": [
+        "Russian attacks kill four in Donetsk region"
+      ],
+      "chronology_source_urls": [
+        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
+        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
+      ],
+      "ledger_source_urls": [
+        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
+        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
+      ],
+      "geographic_precision": "district",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-11-18"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
+      "incident_date": "2026-11-17",
+      "settlement": "Yasnohirka",
+      "district": "Kramatorsk community",
+      "region": "Donetsk region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "incident_description": "Russian forces dropped two FAB-250 bombs on Yasnohirka on Nov. 17, killing one person and destroying six private houses. This is separate from the earlier Nov. 3 Yasnohirka fatality.",
+      "chronology_ids": [
+        "2026-11-18-donetsk-four-killed"
+      ],
+      "chronology_titles": [
+        "Russian attacks kill four in Donetsk region"
+      ],
+      "chronology_source_urls": [
+        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
+        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
+      ],
+      "ledger_source_urls": [
+        "https://dn.npu.gov.ua/news/obstrily-zabraly-zhyttia-chotyrokh-liudei-na-donechchyni",
+        "https://www.ukrinform.ua/rubric-regions/4185846-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html",
+        "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
+      ],
+      "geographic_precision": "district",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-11-18"
       ],
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     },
@@ -8088,34 +8088,30 @@
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     },
     {
-      "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+      "incident_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
       "incident_date": "2026-12-04",
-      "settlement": "Kyiv",
+      "settlement": "Sloviansk",
       "district": null,
-      "region": "Kyiv city",
+      "region": "Donetsk region",
       "country": "Ukraine",
-      "public_minimum_deaths": 2,
-      "final_documented_deaths": 2,
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
       "scope_classification": "civilian",
-      "evidence_classification": "official_and_media",
-      "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. Klitschko reported that one person was found dead under the rubble of a damaged private house in Dniprovsky district. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location. This record therefore captures one death at the identified house and one citywide residual, counted once and not assigned to a specific site.",
+      "evidence_classification": "media_reported",
+      "incident_description": "A Russian FPV drone struck a vehicle belonging to the municipal utility Blahoustrii in Sloviansk on Dec. 4 as workers travelled to repair damage caused by earlier shelling. A 38-year-old employee was killed and another employee injured, according to Sloviansk City Military Administration head Vadym Liakh.",
       "chronology_ids": [
-        "2026-12-04-kyiv-dniprovsky-ballistic-attack-two-killed"
+        "2026-12-04-sloviansk-utility-vehicle-fpv-one-killed"
       ],
       "chronology_titles": [
-        "Two killed in Kyiv ballistic attack"
+        "FPV drone kills municipal worker in Sloviansk"
       ],
       "chronology_source_urls": [
-        "https://t.me/vitaliy_klitschko/8364",
-        "https://t.me/VA_Kyiv/23228",
-        "https://t.me/vitaliy_klitschko/8369",
-        "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
+        "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
+        "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
       ],
       "ledger_source_urls": [
-        "https://t.me/vitaliy_klitschko/8364",
-        "https://t.me/VA_Kyiv/23228",
-        "https://t.me/vitaliy_klitschko/8369",
-        "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
+        "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
+        "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
       ],
       "geographic_precision": "settlement",
       "latitude": null,
@@ -8162,30 +8158,34 @@
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     },
     {
-      "incident_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
+      "incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
       "incident_date": "2026-12-04",
-      "settlement": "Sloviansk",
+      "settlement": "Kyiv",
       "district": null,
-      "region": "Donetsk region",
+      "region": "Kyiv city",
       "country": "Ukraine",
-      "public_minimum_deaths": 1,
-      "final_documented_deaths": 1,
+      "public_minimum_deaths": 2,
+      "final_documented_deaths": 2,
       "scope_classification": "civilian",
-      "evidence_classification": "media_reported",
-      "incident_description": "A Russian FPV drone struck a vehicle belonging to the municipal utility Blahoustrii in Sloviansk on Dec. 4 as workers travelled to repair damage caused by earlier shelling. A 38-year-old employee was killed and another employee injured, according to Sloviansk City Military Administration head Vadym Liakh.",
+      "evidence_classification": "official_and_media",
+      "incident_description": "A Russian ballistic attack on Kyiv on the evening of Dec. 4 damaged private homes in Dniprovsky district. Klitschko reported that one person was found dead under the rubble of a damaged private house in Dniprovsky district. The Kyiv City Military Administration later reported two people killed citywide. The available official updates do not identify the second victim's location. This record therefore captures one death at the identified house and one citywide residual, counted once and not assigned to a specific site.",
       "chronology_ids": [
-        "2026-12-04-sloviansk-utility-vehicle-fpv-one-killed"
+        "2026-12-04-kyiv-dniprovsky-ballistic-attack-two-killed"
       ],
       "chronology_titles": [
-        "FPV drone kills municipal worker in Sloviansk"
+        "Two killed in Kyiv ballistic attack"
       ],
       "chronology_source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
-        "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
+        "https://t.me/vitaliy_klitschko/8364",
+        "https://t.me/VA_Kyiv/23228",
+        "https://t.me/vitaliy_klitschko/8369",
+        "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
       ],
       "ledger_source_urls": [
-        "https://www.ukrinform.net/rubric-ato/4191793-russian-drone-strikes-municipal-workers-vehicle-in-sloviansk-killing-one-injuring-another.html",
-        "https://hromadske.ua/en/rehiony/275525-russian-drone-kills-municipal-worker-heading-to-repair-war-damage-in-sloviansk"
+        "https://t.me/vitaliy_klitschko/8364",
+        "https://t.me/VA_Kyiv/23228",
+        "https://t.me/vitaliy_klitschko/8369",
+        "https://www.ukrinform.ua/rubric-regions/4191877-balisticnij-udar-po-kievu-kilkist-zagiblih-zrosla-do-dvoh-postrazdalih-do-vosmi.html"
       ],
       "geographic_precision": "settlement",
       "latitude": null,
@@ -8270,112 +8270,6 @@
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     },
     {
-      "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
-      "incident_date": "2026-12-05",
-      "settlement": null,
-      "district": "Khmelnytsky district",
-      "region": "Khmelnytsky region",
-      "country": "Ukraine",
-      "public_minimum_deaths": 1,
-      "final_documented_deaths": 1,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_only",
-      "incident_description": "A Russian attack on a residential area in Khmelnytsky district on Dec. 5 struck a residential building and killed a woman born in 1957. Khmelnytsky Regional Military Administration reported that another person was injured. The precise settlement was not specified in the report.",
-      "chronology_ids": [
-        "ua-khm-khmelnytsky-district-2026-12-05-residential-strike"
-      ],
-      "chronology_titles": [
-        "Russian strike kills woman in Khmelnytsky district"
-      ],
-      "chronology_source_urls": [
-        "https://t.me/khmelnytskaODA/12628"
-      ],
-      "ledger_source_urls": [
-        "https://t.me/khmelnytskaODA/12628"
-      ],
-      "geographic_precision": "district",
-      "latitude": null,
-      "longitude": null,
-      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
-      "chronology_link_review_required": false,
-      "ledger_effective_dates": [
-        "2026-12-05"
-      ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
-    },
-    {
-      "incident_id": "UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER",
-      "incident_date": "2026-12-05",
-      "settlement": "Balabyne",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine",
-      "public_minimum_deaths": 2,
-      "final_documented_deaths": 2,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_only",
-      "incident_description": "Russian forces struck a radiation-protection shelter in Balabyne with a three-tonne FAB-3000 aerial bomb. The site had previously operated as an underground school and later as a humanitarian hub. Its operation had been suspended in November because of intensified attacks. The shelter was empty at the time, and all 80 families with children had been evacuated from the settlement. Two people who were near the shelter were killed.",
-      "chronology_ids": [
-        "2026-12-05-balabyne-fab-3000-shelter-two-killed"
-      ],
-      "chronology_titles": [
-        "FAB-3000 strike on shelter in Balabyne kills two"
-      ],
-      "chronology_source_urls": [
-        "https://t.me/zoda_gov_ua/69618"
-      ],
-      "ledger_source_urls": [
-        "https://t.me/zoda_gov_ua/69618"
-      ],
-      "geographic_precision": "district",
-      "latitude": null,
-      "longitude": null,
-      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
-      "chronology_link_review_required": false,
-      "ledger_effective_dates": [
-        "2026-12-05"
-      ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
-    },
-    {
-      "incident_id": "UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES",
-      "incident_date": "2026-12-05",
-      "settlement": "Zaporizhia",
-      "district": "Shevchenkivsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine",
-      "public_minimum_deaths": 4,
-      "final_documented_deaths": 4,
-      "scope_classification": "civilian",
-      "evidence_classification": "official_only",
-      "incident_description": "Russian strikes hit the private residential sector of Shevchenkivsky district in Zaporizhia on Dec. 5, partially destroying two two-storey residential buildings and damaging private homes and vehicles. One vehicle caught fire. Zaporizhia Regional Military Administration initially reported two people killed, then raised the toll to three and finally four as search-and-rescue operations continued.",
-      "chronology_ids": [
-        "2026-12-05-zaporizhia-shevchenkivsky-residential-strike-four-killed"
-      ],
-      "chronology_titles": [
-        "Four killed in Russian attack on residential area of Zaporizhia"
-      ],
-      "chronology_source_urls": [
-        "https://t.me/zoda_gov_ua/69604",
-        "https://t.me/zoda_gov_ua/69605",
-        "https://t.me/zoda_gov_ua/69613"
-      ],
-      "ledger_source_urls": [
-        "https://t.me/zoda_gov_ua/69604",
-        "https://t.me/zoda_gov_ua/69605",
-        "https://t.me/zoda_gov_ua/69613"
-      ],
-      "geographic_precision": "district",
-      "latitude": null,
-      "longitude": null,
-      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
-      "chronology_link_review_required": false,
-      "ledger_effective_dates": [
-        "2026-12-05"
-      ],
-      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
-    },
-    {
       "incident_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE",
       "incident_date": "2026-12-05",
       "settlement": "Izium",
@@ -8402,6 +8296,40 @@
         "https://suspilne.media/amp/kharkiv/1461678-rosiani-dvici-vdarili-lancetami-po-izumu-5-grudna-odna-ludina-zaginula/"
       ],
       "geographic_precision": "settlement",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-05"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
+      "incident_date": "2026-12-05",
+      "settlement": null,
+      "district": "Khmelnytsky district",
+      "region": "Khmelnytsky region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "A Russian attack on a residential area in Khmelnytsky district on Dec. 5 struck a residential building and killed a woman born in 1957. Khmelnytsky Regional Military Administration reported that another person was injured. The precise settlement was not specified in the report.",
+      "chronology_ids": [
+        "ua-khm-khmelnytsky-district-2026-12-05-residential-strike"
+      ],
+      "chronology_titles": [
+        "Russian strike kills woman in Khmelnytsky district"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/khmelnytskaODA/12628"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/khmelnytskaODA/12628"
+      ],
+      "geographic_precision": "district",
       "latitude": null,
       "longitude": null,
       "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
@@ -8486,6 +8414,180 @@
       "chronology_link_review_required": false,
       "ledger_effective_dates": [
         "2026-12-05"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER",
+      "incident_date": "2026-12-05",
+      "settlement": "Balabyne",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 2,
+      "final_documented_deaths": 2,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "Russian forces struck a radiation-protection shelter in Balabyne with a three-tonne FAB-3000 aerial bomb. The site had previously operated as an underground school and later as a humanitarian hub. Its operation had been suspended in November because of intensified attacks. The shelter was empty at the time, and all 80 families with children had been evacuated from the settlement. Two people who were near the shelter were killed.",
+      "chronology_ids": [
+        "2026-12-05-balabyne-fab-3000-shelter-two-killed"
+      ],
+      "chronology_titles": [
+        "FAB-3000 strike on shelter in Balabyne kills two"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/zoda_gov_ua/69618"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/zoda_gov_ua/69618"
+      ],
+      "geographic_precision": "district",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-05"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES",
+      "incident_date": "2026-12-05",
+      "settlement": "Zaporizhia",
+      "district": "Shevchenkivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 4,
+      "final_documented_deaths": 4,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "Russian strikes hit the private residential sector of Shevchenkivsky district in Zaporizhia on Dec. 5, partially destroying two two-storey residential buildings and damaging private homes and vehicles. One vehicle caught fire. Zaporizhia Regional Military Administration initially reported two people killed, then raised the toll to three and finally four as search-and-rescue operations continued.",
+      "chronology_ids": [
+        "2026-12-05-zaporizhia-shevchenkivsky-residential-strike-four-killed"
+      ],
+      "chronology_titles": [
+        "Four killed in Russian attack on residential area of Zaporizhia"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/zoda_gov_ua/69604",
+        "https://t.me/zoda_gov_ua/69605",
+        "https://t.me/zoda_gov_ua/69613"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/zoda_gov_ua/69604",
+        "https://t.me/zoda_gov_ua/69605",
+        "https://t.me/zoda_gov_ua/69613"
+      ],
+      "geographic_precision": "district",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-05"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
+      "incident_date": "2026-12-07",
+      "settlement": "Kryvyi Rih",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "A Russian UAV struck a multi-storey apartment building in Kryvyi Rih at about 01:45 on Dec. 7, killing one man and injuring six. The city also reported a separate strike on an infrastructure facility and a later UAV hit at a market. Kryvyi Rih Defence Council head Oleksandr Vilkul reported the incidents.",
+      "chronology_ids": [
+        "2026-12-07-kryvyi-rih-drone-strikes-residential-infrastructure-market"
+      ],
+      "chronology_titles": [
+        "Drone strikes hit residential building, infrastructure and market"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/vilkul/18996"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/vilkul/18996"
+      ],
+      "geographic_precision": "settlement",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-08"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR",
+      "incident_date": "2026-12-07",
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 2,
+      "final_documented_deaths": 2,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "A Russian guided aerial bomb struck the private residential sector of Izium on Dec. 7, killing two women aged 45 and 56 and injuring at least eight. Kharkiv Regional Military Administration head Oleh Synehubov reported the attack and subsequent casualty updates.",
+      "chronology_ids": [
+        "2026-12-07-izium-guided-aerial-attack-two-killed"
+      ],
+      "chronology_titles": [
+        "Aerial attack kills two women in Izium"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/synegubov/28418"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/synegubov/28418"
+      ],
+      "geographic_precision": "settlement",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-08"
+      ],
+      "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
+    },
+    {
+      "incident_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE",
+      "incident_date": "2026-12-07",
+      "settlement": null,
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine",
+      "public_minimum_deaths": 1,
+      "final_documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_only",
+      "incident_description": "Russian forces struck a Naftogaz gas-production facility in Kharkiv region on Dec. 7, killing one employee at the scene and injuring three others, one seriously, the company reported.",
+      "chronology_ids": [
+        "2026-12-07-naftogaz-kharkiv-gas-production-facility-employee-killed"
+      ],
+      "chronology_titles": [
+        "Strike on gas-production facility kills Naftogaz employee"
+      ],
+      "chronology_source_urls": [
+        "https://t.me/NaftogazUA/3074"
+      ],
+      "ledger_source_urls": [
+        "https://t.me/NaftogazUA/3074"
+      ],
+      "geographic_precision": "region",
+      "latitude": null,
+      "longitude": null,
+      "chronology_link_status": "reviewed_incident_identity_or_exact_source_link",
+      "chronology_link_review_required": false,
+      "ledger_effective_dates": [
+        "2026-12-08"
       ],
       "map_inclusion_note": "Final incident toll equals dated public-minimum contribution."
     }
@@ -8793,45 +8895,6 @@
     }
   ],
   "chronology_review_queue": [
-    {
-      "chronology_id": "2026-12-07-naftogaz-kharkiv-gas-production-facility-employee-killed",
-      "incident_date_from_id": "2026-12-07",
-      "title": "Strike on gas-production facility kills Naftogaz employee",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Kharkiv region · Official\nNaftogaz reported that Russian forces struck one of its gas-production facilities in Kharkiv region. One employee was killed at the scene and three others were injured, one seriously. The company said medical assistance was being provided to the injured.\nSource: Naftogaz, official Telegram statement, Dec. 7, 11:07.",
-      "source_urls": [
-        "https://t.me/NaftogazUA/3074"
-      ],
-      "status": "fatality_keyword_candidate_without_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-07-izium-guided-aerial-attack-two-killed",
-      "incident_date_from_id": "2026-12-07",
-      "title": "Aerial attack kills two women in Izium",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Izium, Kharkiv region · Official\nAt 10:00, Kharkiv Regional Military Administration head Oleh Synehubov reported that a Russian guided aerial bomb had struck the private residential sector of Izium, killing two people and injuring at least eight. In a 10:31 update, he identified the dead as women aged 45 and 56. By 11:25, the number of people affected had risen to 17: 11 people had sustained physical injuries, including five children, and six others had acute stress reactions. Seven of the injured were hospitalized, including four young children. Medical personnel were treating those affected. The figures distinguish physical injuries from acute stress reactions.\nSource: Oleh Synehubov, head of the Kharkiv Regional Military Administration, Telegram updates, Dec. 7, 10:00–11:25.",
-      "source_urls": [
-        "https://t.me/synegubov/28418"
-      ],
-      "status": "fatality_keyword_candidate_without_ledger_link",
-      "review_required": true
-    },
-    {
-      "chronology_id": "2026-12-07-kryvyi-rih-drone-strikes-residential-infrastructure-market",
-      "incident_date_from_id": "2026-12-07",
-      "title": "Drone strikes hit residential building, infrastructure and market",
-      "location_text": null,
-      "evidence_label": null,
-      "body_text": "Kryvyi Rih, Dnipropetrovsk region · Official\nAt 01:45, Oleksandr Vilkul reported that a Russian UAV had struck a multi-storey apartment building, starting a fire. An emergency rescue operation was under way. He said several other apartment buildings were visibly damaged. He also reported a strike on an infrastructure facility in another district. At 02:21, Vilkul reported a further UAV hit at one of the city’s markets, where a fire was being extinguished. In his 03:00 update, he said the direct hit on the apartment building had killed one man and injured six people. He described the injuries as not serious. Fires were still being extinguished at all reported locations. The times above are the times of Vilkul’s updates, not confirmed impact times.\nSource: Oleksandr Vilkul, Telegram update, Dec. 7, 03:00 ; earlier updates at 01:45 and 02:21.",
-      "source_urls": [
-        "https://t.me/vilkul/18996"
-      ],
-      "status": "fatality_keyword_candidate_without_ledger_link",
-      "review_required": true
-    },
     {
       "chronology_id": "2026-12-03-kyiv-region-attack-kills-one",
       "incident_date_from_id": "2026-12-03",

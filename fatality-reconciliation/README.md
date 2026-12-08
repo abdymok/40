@@ -1,90 +1,121 @@
-# Fatality reconciliation register (draft)
+# Historical public-minimum reconciliation register (draft)
 
-Status: working draft. This is a historical dashboard-to-ledger reconciliation, not a fresh verification of every original incident source. The public-minimum reconstruction is not complete.
+Status: working draft. Not a final reconstruction.
 
-## Pinned source snapshot
+This register compares three distinct measures:
 
-This draft is pinned to `abdymok/40` commit:
+1. The public figure shown at a historical dashboard checkpoint.
+2. The final documented toll in the incident ledger at the pinned snapshot.
+3. The portion of that incident toll supported as included in the historical public minimum.
 
-- Commit: `68855837c35f465ff0401ca0467486eb43a3c81a`
-- Source file: `fatality-ledger/incidents.json`
-- Source blob SHA: `715e1f35f0242189d96cd1e224a5d551231237ab`
-- Inventory: 241 incident records and 567 final documented deaths
-- Latest incident date: Dec. 7, 2026
-- Chronology at this snapshot: at least 518 through Dec. 8
-
-The 517 figure is retained as the historical Dec. 7 checkpoint. The Dec. 8 Sloviansk/Raihorodok death raises the public figure to 518 but has no matching incident record in this pinned ledger snapshot.
-
-### Later main-branch update, kept separate
-
-Main subsequently advanced to commit `e54a8a903a09d13fc25f6001282958cb3853ce24`:
-
-- 242 incident records
-- 570 final documented deaths
-- Public minimum at least 521 through Dec. 8
-- Three additional deaths near Vinnytsia account for the increase from 518 to 521
-
-That later update is recorded in `source-updates.csv`. It is not folded into the 241-record / 567-death source snapshot. The Sloviansk public addition was already present in the 518 figure.
+These measures must not be collapsed into one number. A dashboard change is not automatically a new incident toll. A final ledger toll is not automatically the amount historically included. Public-only historical contributions may lack a current structured incident record.
 
 ## Files
 
-- `checkpoints.csv`: one row per identified dashboard-changing commit, with the before/after figure, named deaths, matched incident IDs, unmatched named deaths, arithmetic remainder, status, verification method and evidence strength. It contains the October sequence and selected later anchor steps. The November history has not yet been fully enumerated.
-- `incident-allocations.csv`: incident-level and partial-incident allocations, including public-only additions, revisions, duplicates and exclusions. On split incidents, the whole-incident final toll is recorded only on the first allocation row. Later slices leave it blank to prevent accidental double-counting.
-- `incident-register.csv`: all 241 incidents from the pinned ledger. At this draft stage, 47 have a historical public-inclusion annotation; the remaining records are explicitly marked `not_yet_audited`, not treated as excluded.
-- `source-updates.csv`: later source snapshots kept separate from the pinned dataset.
-- `scripts/extract_fatality_dashboard_history.py`: reproducible first-parent Git-history extractor for the fatality dashboard value.
+- `checkpoints.csv`: one row per known dashboard transition/commit, including reversals, late revisions and scope changes.
+- `incident-allocations.csv`: step-level allocations, incident slices, public-only additions and aggregate remainders.
+- `incident-register.csv`: one row for each of the 241 incidents in the pinned ledger snapshot, including source trail, scope/evidence classification and historical public allocation where established.
+- `source-updates.csv`: immutable pinned snapshot and separately recorded later main-branch changes.
+- `dashboard-history.csv`: generated candidate list of every commit that changes the civilian-fatality dashboard value. Create it with `python3 scripts/build_fatality_dashboard_history.py`.
+- `scripts/build_fatality_dashboard_history.py`: compares each chronology-page commit with its first parent and extracts the dashboard value change.
+- `scripts/validate_fatality_reconciliation.py`: checks step continuity, arithmetic remainders, incident references, allocation caps and the snapshot pin.
 
-## Measurement rules
+## Three measures and field meanings
 
-Three measures remain distinct:
+In `checkpoints.csv`:
 
-1. **Public figure shown then**: the number displayed by the chronology at a historical checkpoint. Approximation and minimum qualifiers are retained.
-2. **Final ledger toll**: the current final documented toll for the incident in the pinned ledger.
-3. **Proposed public inclusion**: the number of deaths that the historical evidence supports as included in the public minimum.
+- `displayed_before` and `displayed_after` preserve the public figure as displayed, including approximation or minimum symbols.
+- `dashboard_change` is the signed change in the displayed figure.
+- `named_death_units` records the number of deaths named in the update text, including repeated or revised tolls.
+- `distinct_new_death_units` records the distinct death contribution supported for that step.
+- `unmatched_remainder` is dashboard change minus distinct new deaths. Positive values indicate a dashboard increase not supported by distinct new deaths; negative values indicate more named new deaths than the displayed increase.
+- `matched_incident_ids` lists linked ledger incidents. Unmatched or uncertain contributions remain visible.
 
-Proposed inclusion must never exceed the ledger toll allocated to that row. If the public page showed a higher preliminary figure, the excess is recorded separately. This is applied consistently to Kramatorsk buses and the Kharkiv market.
+In `incident-register.csv` and `incident-allocations.csv`:
 
-The 11 October selected rows sum to 82 against a displayed label of approximately 80. The seven rows are listed individually in `incident-allocations.csv`. A separate one-death Kyiv citywide row is not part of that seven-row sum and may overlap. The baseline is approximate; do not force it to an exact total.
+- `final_ledger_toll` / `incident_final_ledger_toll` is the final documented incident toll at the pinned snapshot.
+- `public_contribution_shown` is the contemporaneous public contribution for the incident or allocated slice.
+- `proposed_public_inclusion` is the portion supported as included in the public minimum.
+- `public_excess` is a displayed amount above the final ledger toll. It is not an extra death allocation.
+- `ledger_only_remainder` is a final ledger portion not established as included in the historical public figure.
+- For split incidents, whole-incident values must not be repeated across every slice. Saltivsky records the whole-incident final toll only once.
 
-## Checkpoint arithmetic
+## Verification
 
-In `checkpoints.csv`, `unmatched_remainder` is:
+Verification strength is separate from audit status:
 
-`dashboard_change - distinct_new_death_units`
+- `read_in_page_history`: the relevant archived page snapshot or commit diff was directly inspected.
+- `repository_notes`: the value or attribution is supported by an existing repository checkpoint or audit note, but the original source/page trail was not independently rechecked in this pass.
+- `not_rechecked`: no current verification of the source trail has been completed.
 
-- Positive: the displayed figure rose by more than the distinct new deaths identified in the update, as with repeated Sviatoshynsky and Desniansky deaths.
-- Negative: the update text names more new deaths than the displayed figure change, as with the 107→116 Sloviansk/Korotych step.
-- `not_applicable`: the dashboard changed scope or method rather than adding a named incident contribution.
+`status` describes the conclusion (for example included, duplicate, partially included, scope change or indeterminate). `evidence_strength` describes why that conclusion is supported. Do not use status as a proxy for source verification.
 
-`unmatched_named_death_units` records named deaths that have not been matched to a ledger incident ID. It is not the same as the arithmetic remainder.
+## October 11 baseline
 
-## Verification and evidence strength
+The seven selected incident/region rows and displayed values are:
 
-The `verification` field describes how the item was checked:
+- Pryluky: 22.
+- Kramatorsk bus strike: 33 shown, final ledger toll 30. Proposed inclusion is capped at 30, with excess 3 separate.
+- Zaporizhia residential strike: 20.
+- Pokrovske: 1.
+- Darnytsky district: 2.
+- Desniansky residential strike: 2.
+- Solomiansky shop strike: 2.
 
-- `read_in_page_history`
-- `repository_notes`
-- `not_rechecked`
+The seven displayed values sum to 82. The public dashboard says approximately 80. Preserve both facts. The separate one-death Kyiv citywide row is not added to the seven-row sum because overlap with the selected incidents is unresolved. The later third Solomiansky death and later Zaporizhia revisions are not backdated to this snapshot.
 
-Multiple methods are separated by semicolons. The separate `evidence_strength` field describes the nature of the support, for example direct update text, a repeated count inferred from adjacent snapshots, or an unresolved match. Verification method and evidence strength are not interchangeable.
+## Known historical discrepancies
 
-## Important findings already preserved
+- 82→85: two Desniansky deaths had already appeared in 80→81→82. The +3 description therefore contains a duplicate component.
+- 85→89: the update describes five distinct additions (one further Desniansky death plus four Lutsk deaths), while the dashboard moves by four. The unmatched remainder is −1.
+- 95→98: Kharkiv market public toll 3, final incident toll 2. Proposed public inclusion is 2, excess 1 separate.
+- 99→102 and 103→100: Chabany's three deaths were temporarily included and then removed. 118→121 is a later, distinct renewed inclusion after corroboration.
+- 100→103 and 103→105 are separate commit rows: three Kramatorsk heating-network workers, then two Sviatoshynsky deaths.
+- 105→107: dashboard-only +2 repeats the Sviatoshynsky deaths already in the 105 snapshot.
+- 107→116: update text names 11 deaths (Sloviansk 9 and Korotych 2) while the dashboard increases by 9. The step allocation is marked inferred. The −2 remainder is preserved.
+- 121→123: scope/method change from selected incidents to a nationwide documented minimum. No incident-level +2 is asserted.
+- 132→137, 137→138 and 138→141 are separate rows and commits.
+- 143→146 is now mapped to one death each in Sukhanivka, Kramatorsk and Iverske from the repository's Oct. 26–27 reconstruction. Original-source re-verification remains distinct from this mapping.
 
-- Chabany appears as three deaths at 99→102, is removed at 103→100, then re-enters at 118→121. Each dashboard-changing commit has its own row. No structured incident record exists.
-- The 82→85 step repeats two Desniansky deaths already in the ≈82 baseline.
-- The 85→89 step names five distinct new deaths against a displayed increase of four.
-- The 100→103 step adds three Kramatorsk heating-network workers. The 103→105 step adds two Sviatoshynsky deaths. The 105→107 step repeats those same two Sviatoshynsky deaths.
-- The 107→116 update text names nine deaths in Sloviansk and two in Korotych, while the displayed figure rises by nine. The −2 remainder is retained, not reassigned.
-- The 121→123 movement is a scope/method change. No two incident deaths have been assigned to it.
-- The 143→146 movement names three Donetsk-region deaths but does not identify the incidents in the update text. They remain unmatched rather than being assigned by guess.
-- The first five Nova Vodolaha deaths remain indeterminate. The sixth is included at 142→143.
-- The 507→513 step includes six of seven new deaths and excludes the unresolved Izium death. The six included incident IDs still need to be attached.
-- The Saltivsky two-death incident contributes one death to the public figure. Its two allocation slices are separate and do not repeat the whole incident toll.
+## Pinned snapshot and later changes
 
-## October extraction and stopping rule
+The pinned input is commit `68855837c35f465ff0401ca0467486eb43a3c81a`, captured on Dec. 8, 2026 at 09:32 UTC:
 
-The October rows are an initial commit-by-commit extraction and annotation from the chronology page history and repository reconciliation notes. The reusable script extracts every fatality-dashboard value transition from the first-parent history of the chronology file. The completeness pass still needs to be run against the full repository history before October is labelled closed.
+- 241 incident records.
+- 567 final documented deaths in the incident ledger.
+- Public minimum at least 518 through Dec. 8.
 
-Do not continue debating a case once the page history and repository notes cannot settle it. Mark it `indeterminate`, preserve the evidence gap and move to the next checkpoint. Original-source verification is a separate phase and is not included in this draft's completion estimate.
+The public 517 checkpoint is retained as the figure through Dec. 7. The one-death Sloviansk/Raihorodok public addition raises it to at least 518, but that death has no matching incident record in the pinned ledger snapshot.
 
-All files are on the separate `fatality-register-draft-2026-12-08` branch. Main, the original incident ledger, the chronology and the Method page have not been changed.
+At 11:14 UTC on Dec. 8, `main` advanced separately to 242 incidents, 570 ledger deaths and a public minimum of at least 521 after three deaths near Vinnytsia. This is recorded as `POST-PIN-MAIN` in `source-updates.csv`. It must not be folded into the 241-record/567-death snapshot or used to silently rewrite the October audit.
+
+All work is on `fatality-register-draft-2026-12-08`. The original incident ledger, derived datasets, chronology, Method page and `main` are not modified by this draft.
+
+## October history workflow
+
+Run the history extractor first:
+
+```sh
+python3 scripts/build_fatality_dashboard_history.py
+```
+
+It compares each commit that touched the chronology page with its first parent and emits every commit where the civilian-fatality lead value changed. It preserves reversals and numeric resets. Commits that alter only styling, alert counts or unrelated dashboard fields are excluded.
+
+Then annotate each generated row with:
+
+- named deaths in the update text;
+- matched incident IDs;
+- distinct new deaths;
+- unmatched remainder, which may be positive or negative;
+- verification method and evidence strength;
+- audit status.
+
+Run the structural validator:
+
+```sh
+python3 scripts/validate_fatality_reconciliation.py
+```
+
+Check continuity mechanically. Where the source jumps, resets, rounds or changes scope, label the break rather than smoothing it. Do not force the figures to balance.
+
+Stopping rule: when archived dashboard history and repository notes cannot settle historical membership, mark it indeterminate and move on. This first version does not promise original-source re-verification for every row.

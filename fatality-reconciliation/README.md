@@ -12,7 +12,7 @@ These measures must not be collapsed into one number. A dashboard change is not 
 
 ## Files
 
-- `checkpoints.csv`: one row per known dashboard transition/commit, including reversals, late revisions and scope changes.
+- `checkpoints.csv`: consolidated 181-row register of dashboard-changing commits: 41 October transitions, 139 November–December transitions and one separately labelled post-snapshot update. The 139 generated November–December candidates are joined by commit SHA. Four already-reviewed December rows are retained rather than duplicated.
 - `incident-allocations.csv`: step-level allocations, incident slices, public-only additions and aggregate remainders.
 - `incident-register.csv`: one row for each of the 241 incidents in the pinned ledger snapshot, including source trail, scope/evidence classification, dated revision provenance and historical public allocation where established.
 - `public-effective-date-history.csv`: daily roll-up of all non-null `ledger_effective_at` revision increments. It records incident contributions by effective date, not the full public dashboard value.
@@ -138,4 +138,4 @@ The all-incident register is broader than the October dashboard audit. The 165 r
 
 The new date roll-up contains 259 dated revision records across 217 incidents on 47 effective dates. Their positive increments total 473 and one downward correction contributes −1, for a net dated incident contribution of 472. This is not the full public minimum. Aggregate residuals and public-only historical contributions remain separate and must not be distributed across dates without evidence.
 
-The November–December commit scan is distinct from the ledger-effective-date roll-up. Commit dates and the period covered by a public update are not always the same day, so the two histories must be aligned from the update text and evidence, not compared by date alone. The 139 generated transitions are a candidate set, not 139 proven incident allocations.
+The November–December commit scan is distinct from the ledger-effective-date roll-up. Commit dates and the period covered by a public update are not always the same day, so the two histories must be aligned from the update text and evidence, not compared by date alone. The 139 generated transitions are all present in the consolidated checkpoint register. Four were already reviewed in the manual December rows; the other 135 remain unreviewed for incident allocation.

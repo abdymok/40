@@ -18179,5 +18179,49 @@
         "ledger_effective_at": "2026-12-07"
       }
     ]
+  },
+  {
+    "incident_id": "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK",
+    "incident_date": "2026-12-08",
+    "location": {
+      "settlement": "Vinnytsia",
+      "district": null,
+      "region": "Vinnytsia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "An attack on a civilian infrastructure facility on the outskirts of Vinnytsia on Dec. 8 killed three people and injured seven. Nearby buildings and vehicles were damaged. The Vinnytsia Regional Military Administration said one injured person was in critical condition, three in moderate condition and three in light condition.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "VINNYTSIA-OVA-2026-12-08-85017",
+        "publisher": "Vinnytsia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-08T13:04:00+02:00",
+        "url": "https://t.me/VinnytsiaODA/85017",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The administration reported three people killed and seven injured in an attack on a civilian infrastructure facility on the outskirts of Vinnytsia. The post was supplied with a 13:04 Kyiv-time timestamp."
+      }
+    ],
+    "last_verified_date": "2026-12-08",
+    "revision_history": [
+      {
+        "revision_id": "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK-REV-001",
+        "recorded_at": "2026-12-08T13:04:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "The Vinnytsia Regional Military Administration reported three people killed in an attack on a civilian infrastructure facility on the outskirts of Vinnytsia. No matching Dec. 8 Vinnytsia incident was present in the ledger. This is distinct from the one-person Sloviansk incident already included in the Dec. 8 public minimum. The three deaths are added to the public minimum on Dec. 8.",
+        "source_ids": [
+          "VINNYTSIA-OVA-2026-12-08-85017"
+        ],
+        "ledger_effective_at": "2026-12-08"
+      }
+    ]
   }
 ]

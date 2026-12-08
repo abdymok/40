@@ -7,16 +7,16 @@
     "articles/critical-infrastructure-archive-2026-10.html",
     "fatality-ledger/incidents.json"
   ],
-  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description, restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total.",
+  "method": "Death/victim terminology identifies candidate chronology entries. Automatic exact-source matches are checked for shared-source collisions. Twenty-two archive entries have manually reviewed incident-identity links based on matching incident date, settlement and description, restricted to one ledger incident each even where a regional source URL is shared. Remaining exact URL matches are first-pass links and may require review. No fuzzy date/location matches are asserted. Repeated chronology entries may resolve to the same ledger incident. This is a review crosswalk, not a fatality total. Thirty-one multi-incident source-URL collisions were manually resolved against each article's actual text and event locations. Aggregate updates may link to multiple underlying incident records, but each record remains counted once.",
   "counts": {
     "unique_chronology_entries": 624,
     "fatality_keyword_candidates": 230,
     "exact_url_or_manual_identity_matched_chronology_entries": 176,
     "unmatched_chronology_entries": 54,
-    "unique_ledger_incidents_linked": 181,
-    "final_documented_deaths_in_unique_linked_ledger_incidents": 469,
+    "unique_ledger_incidents_linked": 177,
+    "final_documented_deaths_in_unique_linked_ledger_incidents": 433,
     "ledger_incident_records_total": 241,
-    "manual_incident_identity_links": 22
+    "manual_incident_identity_links": 53
   },
   "records": [
     {
@@ -106,7 +106,7 @@
         "https://www.ukrinform.net/rubric-ato/4192075-death-toll-from-russian-attacks-in-rivne-region-rises-to-two.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
@@ -117,18 +117,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE",
-          "incident_date": "2026-12-05",
-          "settlement": "Rivne",
-          "district": null,
-          "region": "Rivne region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-05-rivne-service-centre-drone-one-killed",
@@ -142,18 +133,8 @@
         "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
-        {
-          "incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
-          "incident_date": "2026-12-05",
-          "settlement": "Kvasyliv",
-          "district": "Rivne district",
-          "region": "Rivne region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
         {
           "incident_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE",
           "incident_date": "2026-12-05",
@@ -164,7 +145,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-05-izium-lancet-strike-one-killed",
@@ -418,7 +400,7 @@
         "https://t.me/zoda_gov_ua/69567"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
@@ -439,18 +421,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
-          "incident_date": "2026-12-03",
-          "settlement": "Novooleksandrivka",
-          "district": "Zaporizhia district",
-          "region": "Zaporizhia region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-03-kyiv-attack-toll-rises-five",
@@ -561,7 +534,7 @@
         "https://t.me/UA_National_Police/83603"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
@@ -572,18 +545,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
-          "incident_date": "2026-12-02",
-          "settlement": "Zaporizhia",
-          "district": "Dniprovsky district",
-          "region": "Zaporizhia region",
-          "documented_deaths": 5,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-03-dec-2-attack-wrap-up",
@@ -600,8 +564,48 @@
         "https://t.me/vitaliy_klitschko/8322"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
+        {
+          "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Dniprovsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Sviatoshynsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Holosiivsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Holosiivsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        },
         {
           "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
           "incident_date": "2026-12-02",
@@ -622,7 +626,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-02-zaporizhia-private-sector-one-killed",
@@ -667,17 +672,37 @@
         "https://t.me/sofiadunaevska/2343"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
-          "incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
+          "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
           "incident_date": "2026-12-02",
           "settlement": "Kyiv",
-          "district": null,
+          "district": "Dniprovsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 3,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Sviatoshynsky district",
           "region": "Kyiv city",
           "documented_deaths": 1,
           "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
+          "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Holosiivsky district",
+          "region": "Kyiv city",
+          "documented_deaths": 2,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_only"
         },
         {
           "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
@@ -688,8 +713,29 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": "Shevchenkivsky district",
+          "region": "Kyiv",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
+        },
+        {
+          "incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
+          "incident_date": "2026-12-02",
+          "settlement": "Kyiv",
+          "district": null,
+          "region": "Kyiv city",
+          "documented_deaths": 1,
+          "scope_classification": "civilian",
+          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-02-national-opera-german-embassy-damaged",
@@ -797,7 +843,7 @@
         "https://t.me/sofiadunaevska/2343"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
@@ -819,7 +865,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-02-russian-warning-german-embassy-strike",
@@ -855,7 +902,7 @@
         "https://www.ukrinform.ua/rubric-regions/4191023-u-centri-kieva-cerez-padinna-ulamkiv-poskodzeni-vikna-ditacogo-medzakladu.html"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
@@ -877,7 +924,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-02-kharkiv-bus-station-six-killed",
@@ -921,7 +969,7 @@
         "https://npu.gov.ua/news/dvoie-liudei-zahynuly-ie-poraneni-sered-nykh-dytyna-na-dnipropetrovshchyni-politseiski-zafiksuvaly-naslidky-voiennykh-zlochyniv-okupantiv"
       ],
       "source_page": "current",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
@@ -943,7 +991,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-12-01-kyiv-afternoon-casualties",
@@ -1219,7 +1268,7 @@
         "https://www.ukrinform.ua/rubric-regions/4189635-u-kievi-kilkist-postrazdalih-cerez-rosijsku-ataku-zrosla-do-patoh-odna-ludina-zaginula.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
@@ -1241,7 +1290,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-27-nizhyn-enterprise-strike-seven-killed",
@@ -1256,18 +1306,8 @@
         "https://www.pravda.com.ua/news/2026/11/28/8065082"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
-        {
-          "incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
-          "incident_date": "2026-11-27",
-          "settlement": "Chernihiv",
-          "district": null,
-          "region": "Chernihiv region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
-        },
         {
           "incident_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
           "incident_date": "2026-11-27",
@@ -1278,7 +1318,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-27-chernihiv-enterprise-strike-one-killed",
@@ -1294,7 +1335,7 @@
         "https://www.ukrinform.net/rubric-ato/4189520-eight-killed-ten-injured-in-russian-attacks-on-chernihiv-region-over-past-day.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
@@ -1305,18 +1346,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
-          "incident_date": "2026-11-27",
-          "settlement": "Nizhyn",
-          "district": null,
-          "region": "Chernihiv region",
-          "documented_deaths": 7,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-27-krasnopillia-guided-bomb-woman-killed",
@@ -1375,7 +1407,7 @@
         "https://suspilne.media/kharkiv/1458263-vnaslidok-nicnogo-udaru-po-izumu-zaginula-73-ricna-zinka-nacalnik-rva-maselskij"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
@@ -1386,18 +1418,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
-        },
-        {
-          "incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
-          "incident_date": "2026-11-26",
-          "settlement": "Kharkiv",
-          "district": "Kyivskyi district",
-          "region": "Kharkiv region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-27-malyn-banknote-paper-factory",
@@ -1524,7 +1547,7 @@
         "https://kharkivoda.gov.ua/news/138112"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
@@ -1535,18 +1558,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
-          "incident_date": "2026-11-27",
-          "settlement": "Izium",
-          "district": null,
-          "region": "Kharkiv region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-26-sloviansk-fab-250-strike",
@@ -2680,7 +2694,7 @@
         "https://www.facebook.com/vadym.filashkin/posts/pfbid0irdYDdTro1gS3CD81GeNe7G29Nk6AgSzpiiyhsycb3sFui5mTfHAR3LAUgveyc6Ql"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
@@ -2702,7 +2716,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-17-kyiv-obolon-warehouse-fatalities",
@@ -2827,7 +2842,7 @@
         "https://en.interfax.com.ua/news/general/1237594.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-16-FPV-CAR",
@@ -2838,18 +2853,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-ZAP-KUSHUHUM-2026-11-16-FPV-70YO",
-          "incident_date": "2026-11-16",
-          "settlement": "Kushuhum",
-          "district": null,
-          "region": "Zaporizhia region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-16-komyshuvakha-search-concludes",
@@ -2972,7 +2978,7 @@
         "https://t.me/dnipropetrovskaODA/33413"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE",
@@ -2994,7 +3000,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-16-bilenke-fpv-fatality",
@@ -3166,7 +3173,7 @@
         "https://www.ukrinform.ua/rubric-regions/4185022-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS",
@@ -3188,7 +3195,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-14-pavlohrad-strike",
@@ -3281,7 +3289,7 @@
         "https://suspilne.media/donbas/1451609-cetvero-zagiblih-ta-sestero-poranenih-vnaslidok-obstriliv-kramatorska-12-listopada"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
@@ -3292,18 +3300,9 @@
           "documented_deaths": 4,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
-          "incident_date": "2026-11-12",
-          "settlement": "Bilenke",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-13-zaporizhia-industrial-facility-death",
@@ -3370,7 +3369,7 @@
         "https://en.interfax.com.ua/news/general/1235912-amp.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
@@ -3381,18 +3380,9 @@
           "documented_deaths": 1,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
-          "incident_date": "2026-11-12",
-          "settlement": "Kramatorsk",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 4,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-13-odesa-attacks",
@@ -3579,7 +3569,7 @@
         "https://t.me/VadymFilashkin/19205?single"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-11-10-ATTACKS",
@@ -3601,7 +3591,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-11-yahotyn-one-killed",
@@ -3616,7 +3607,7 @@
         "https://suspilne.media/kyiv/1450797-vnaslidok-povtornih-rosijskih-udariv-pid-cas-likvidacii-pozezi-v-agotini-zaginulo-dvoe-ratuvalnikiv"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-YAHOTYN-2026-11-11-INITIAL-DRONE-STRIKE",
@@ -3638,7 +3629,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-11-kharkiv-saltivsky-two-killed",
@@ -4042,7 +4034,7 @@
         "https://1news.zp.ua/try-lyudyny-zagynuly-pid-vorozhymy-udaramy-buly-53-mista-ta-sela-zaporizkoyi-oblasti"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-ZAP-BILENKE-2026-11-04-RSZO",
@@ -4064,7 +4056,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-04-antonivka-man-killed",
@@ -4160,7 +4153,7 @@
         "https://www.ukrinform.ua/rubric-regions/4181599-rosiani-minuloi-dobi-vbili-cotiroh-ziteliv-doneccini.html"
       ],
       "source_page": "november",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
@@ -4182,7 +4175,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-11-04-putyvl-woman-killed",
@@ -4465,7 +4459,7 @@
         "https://unn.ua/en/news/the-attack-on-kyiv-on-october-29-claimed-a-life-and-caused-destruction"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE",
@@ -4487,7 +4481,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-30-nikopol-district-one-killed",
@@ -4666,7 +4661,7 @@
         "https://t.me/synegubov"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO",
@@ -4687,48 +4682,9 @@
           "documented_deaths": 5,
           "scope_classification": "civilian",
           "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
-          "incident_date": "2026-10-07",
-          "settlement": "Pryluky",
-          "district": null,
-          "region": "Chernihiv region",
-          "documented_deaths": 22,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
-          "incident_date": "2026-10-10",
-          "settlement": "Zaporizhia",
-          "district": null,
-          "region": "Zaporizhia region",
-          "documented_deaths": 23,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
-          "incident_date": "2026-10-17",
-          "settlement": "Sloviansk",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 9,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
-          "incident_date": "2026-10-17",
-          "settlement": "Kherson",
-          "district": "Korabelnyi district",
-          "region": "Kherson region",
-          "documented_deaths": 2,
-          "scope_classification": "non_combatant_emergency_personnel",
-          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-29-casualty-updates-four-cities",
@@ -4796,7 +4752,7 @@
         "https://dn.npu.gov.ua/news/vnaslidok-obstriliv-donechchyny-zahynulo-dvoie-liudei-shche-troie-zaznaly-poranen"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
@@ -4818,7 +4774,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-28-power-cuts",
@@ -4852,7 +4809,7 @@
         "https://dn.npu.gov.ua/news/troie-zahyblykh-i-22-poraneni-zokrema-dytyna-naslidky-rosiiskykh-obstriliv-donechchyny-za-dobu"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
@@ -4884,7 +4841,8 @@
           "scope_classification": "civilian",
           "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-26-kyiv-attack",
@@ -5595,7 +5553,7 @@
         "https://t.me/vitaliy_klitschko/7874"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
@@ -5616,18 +5574,9 @@
           "documented_deaths": 2,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
-          "incident_date": "2026-12-02",
-          "settlement": "Kyiv",
-          "district": "Holosiivsky district",
-          "region": "Kyiv city",
-          "documented_deaths": 1,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_only"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-14-kropyvnytskyi-drone-attack-three-killed",
@@ -5848,7 +5797,7 @@
         "https://en.interfax.com.ua/news/general/1216392.html"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
@@ -5869,18 +5818,9 @@
           "documented_deaths": 3,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
-          "incident_date": "2026-10-08",
-          "settlement": "Kramatorsk",
-          "district": "Central Kramatorsk",
-          "region": "Donetsk region",
-          "documented_deaths": 2,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-07-pryluky",
@@ -5901,7 +5841,7 @@
         "https://ukraine.ohchr.org/sites/default/files/2026-11/Ukraine%20-%20protection%20of%20civilians%20in%20armed%20conflict%20%28October%29_ENG.pdf"
       ],
       "source_page": "october",
-      "match_status": "exact_source_url_candidate",
+      "match_status": "manual_incident_identity_reviewed",
       "matched_ledger_incidents": [
         {
           "incident_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
@@ -5912,48 +5852,9 @@
           "documented_deaths": 22,
           "scope_classification": "civilian",
           "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
-          "incident_date": "2026-10-10",
-          "settlement": "Zaporizhia",
-          "district": null,
-          "region": "Zaporizhia region",
-          "documented_deaths": 23,
-          "scope_classification": "civilian",
-          "evidence_classification": "official_and_media"
-        },
-        {
-          "incident_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
-          "incident_date": "2026-10-17",
-          "settlement": "Sloviansk",
-          "district": null,
-          "region": "Donetsk region",
-          "documented_deaths": 9,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
-          "incident_date": "2026-10-17",
-          "settlement": "Kherson",
-          "district": "Korabelnyi district",
-          "region": "Kherson region",
-          "documented_deaths": 2,
-          "scope_classification": "non_combatant_emergency_personnel",
-          "evidence_classification": "media_reported"
-        },
-        {
-          "incident_id": "UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION",
-          "incident_date": "2026-10-29",
-          "settlement": "Izium",
-          "district": null,
-          "region": "Kharkiv region",
-          "documented_deaths": 5,
-          "scope_classification": "civilian",
-          "evidence_classification": "media_reported"
         }
-      ]
+      ],
+      "manual_match_note": "Source-sharing collision manually resolved against the chronology text, incident date and location. This article is linked only to the listed incident records."
     },
     {
       "chronology_id": "2026-10-07-obolon-podil",

@@ -1,0 +1,53 @@
+name: Build fatality dashboard history
+
+on:
+  push:
+    branches:
+      - fatality-register-draft-2026-12-08
+    paths:
+      - ".github/workflows/fatality-register-history.yml"
+      - "scripts/build_fatality_dashboard_history.py"
+      - "scripts/validate_fatality_reconciliation.py"
+      - "articles/critical-infrastructure-damage.html"
+      - "fatality-reconciliation/checkpoints.csv"
+      - "fatality-reconciliation/incident-allocations.csv"
+      - "fatality-reconciliation/incident-register.csv"
+      - "fatality-reconciliation/source-updates.csv"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out full repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: fatality-register-draft-2026-12-08
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate October dashboard history
+        run: python3 scripts/build_fatality_dashboard_history.py --start 2026-10-01 --end 2026-11-01
+
+      - name: Validate reconciliation structure
+        run: python3 scripts/validate_fatality_reconciliation.py
+
+      - name: Commit generated history to the draft branch
+        env:
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fatality-reconciliation/dashboard-history.csv
+          if git diff --cached --quiet; then
+            echo "Dashboard history is already current."
+            exit 0
+          fi
+          git commit -m "Generate October fatality dashboard history"
+          git push origin HEAD:fatality-register-draft-2026-12-08

@@ -19,6 +19,13 @@ Both records have `ledger_effective_at: null` and `scope_classification: unresol
 - Nov. 25 Kherson region daily report: one death remains a regional tally without an incident-level match. It stays in the chronology review queue and is not added as a new incident record.
 - Oct. 20 Chabany: three deaths remain excluded from the current structured ledger under the prior historical-inclusion decision. Do not reintroduce them.
 
+## Sources
+
+- [Kyiv Mayor Vitali Klitschko, Dec. 1 updates](https://t.me/vitaliy_klitschko)
+- [Kyiv City Military Administration, Dec. 1 casualty updates](https://t.me/VA_Kyiv)
+- [Z, Dec. 1 statement](https://t.me/V_Zelenskiy_official/22043)
+- [Kyiv Regional Military Administration, Dec. 3 update](https://t.me/kyivoda)
+
 ## Reconciliation
 
 - Public running minimum remains 517 through Dec. 7.

@@ -1,8 +1,8 @@
-## Stage 361 — current resume point (8 Dec. 2026)
+## Stage 362 — current resume point (8 Dec. 2026)
 
 Work remains on `abdymok/40`, branch `fatality-chronology-crosswalk-2026-12-08`, draft PR #196. The branch is not deployed. Its integration conflict with `main` remains unresolved. Do not merge, rebase destructively or force-push.
 
-Read [Stage 361 — Nov. 28–30 exact transition crosswalk](STAGE-361-NOV28-30-RECONCILIATION.md) and its companion CSV, then Stage 360 and Stage 359. Do not repeat those completed blocks.
+Read [Stage 362 — Dec. 1–3 exact transition crosswalk](STAGE-362-DEC1-3-RECONCILIATION.md) and its companion CSV, then Stages 361, 360 and 359. Do not repeat those completed blocks.
 
 ### Completed
 
@@ -10,20 +10,21 @@ Read [Stage 361 — Nov. 28–30 exact transition crosswalk](STAGE-361-NOV28-30-
 - Stage 359: 24 transitions, net +55, 372 → 427. Cumulative review: 93 of 139.
 - Stage 360: nine transitions, net +8, 427 → 435. Cumulative review: 102 of 139.
 - Stage 361: seven transitions, net +21, 435 → 456. Cumulative review: 109 of 139.
+- Stage 362: 16 transitions, net +39, 456 → 495. Cumulative review: 125 of 139.
 - Stage 359's three deferred Nov. 26-effective contributions are mapped: Odesa region (+1), Horodnia enterprise (+1) and Kramatorsk off-duty rescuer (+1).
-- Stage 360 records and corrects the temporary 2022 Kupiansk misfile and the temporary duplicate Salivonky count. Neither is an additional 2026 death.
-- Stage 361 maps the Nov. 28 Kyiv attack (+2), Nov. 27 Nizhyn and Chernihiv enterprise deaths (+8), Nov. 29 Zaporizhia and Odesa attacks (+2), Nov. 29 Dnipro (+1), Nov. 29 Vinnytsia (+2), Nov. 30 Chuhuiv (+1), and the final +5 reconciliation for Krasnopillia, Kramatorsk and Krasnotorka.
-- The Nov. 22 Sloviansk incident rose from five to ten after the Nov. 28 recovery operation. The additional five deaths enter the public minimum in the Dec. 2 reconciliation and remain to be mapped to their exact dashboard commit.
+- Stage 360 preserves and corrects the temporary 2022 Kupiansk misfile and duplicate Salivonky count. Neither is an additional 2026 death.
+- Stage 361 maps Nov. 28–30, including the Nizhyn and Chernihiv enterprise deaths and the final +5 reconciliation for Krasnopillia, Kramatorsk and Krasnotorka.
+- Stage 362 maps Dec. 1–3, including the Dec. 1 Kyiv five-death sequence, the civilian exclusion in Zaporizhia, the Dec. 2 Sloviansk five-death revision, Kyiv and Kharkiv incidents, Zaporizhia revisions, the National Opera death, the Holosiivsky district residual and the fifth Dec. 3 Kyiv death.
 - The 45-death aggregate residual remains unallocated.
 
 ### Immediate next action
 
-Continue from the first dashboard-value change after 456, beginning Dec. 1. Trace the Nov. 28 Sloviansk five-to-ten revision to the Dec. 2 dashboard commit and preserve its five-death allocation separately. Then continue forward through Dec. 8. Do not repeat Nov. 21–30 incident research.
+Continue from the first dashboard-value change after 495, beginning Dec. 4. Extract the remaining 14 exact transitions through Dec. 8, preserving SHA, UTC timestamp, old/new value, signed change and incident revision allocation. Do not repeat Dec. 1–3 incident research already represented in the ledger.
 
 ### Preservation
 
 - `main` remains untouched.
-- No public chronology, live total or incident toll was changed in Stages 359–361.
+- No public chronology, live total or incident toll was changed in Stages 359–362.
 - Original October history remains preserved.
 - Do not merge, force-push or deploy PR #196.
 

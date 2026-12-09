@@ -68,7 +68,7 @@ A blank checkpoint value means the source assessment did not provide a numeric c
 
 ## Builder and validator
 
-Build from the frozen v1.0.1 source:
+Build from the frozen v1.0.2 source:
 
 ```bash
 python3 scripts/build_derived_public_inclusion_v1_0_3.py

@@ -77,8 +77,8 @@
     }
   ],
   "measure_definitions": {
-    "final_documented_deaths": "Sum of documented_deaths in the pinned ledger. Includes unresolved-scope records and is not the civilian public-minimum count.",
-    "raw_dated_revision_delta": "Sum of new_value minus old_value for every pinned ledger revision with non-null ledger_effective_at. This mechanically reproduces the existing 472 total, but includes the unresolved Izium revision whose reason explicitly excludes it from the public civilian minimum.",
+    "final_documented_deaths": "Sum of documented_deaths in the immutable pinned ledger. This includes every pinned record regardless of later derived-layer scope adjudications and is not a corrected eligible public-minimum count.",
+    "raw_dated_revision_delta": "Mechanical sum of new_value minus old_value for every pinned ledger revision with non-null ledger_effective_at. It equals 472 and includes the preliminary Kharkiv market +3 and the Izium +1. It is not a corrected fatality total.",
     "scope_adjusted_public_minimum_contribution": "Corrected sum of incident-supported civilian and other non-combatant fatalities represented by dated revisions, with accepted later scope adjudications applied and preliminary toll overstatements corrected. This is not the historical dashboard display.",
     "historical_inclusion_assessment": "The incident-register proposed_public_inclusion field. It includes baseline and manually assessed historical inclusion and is not interchangeable with the dated revision sum or dashboard total.",
     "aggregate_residual": "An unallocated accounting remainder. It must not be assigned to incidents or people without evidence.",

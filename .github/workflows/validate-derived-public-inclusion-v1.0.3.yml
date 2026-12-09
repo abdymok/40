@@ -40,3 +40,4 @@ jobs:
         run: git diff --exit-code -- fatality-reconciliation/derived-public-inclusion-v1.0.3-2026-12-09.json
 
 # Review-fix branch uses the same deterministic build and semantic checks.
+# Re-run after deterministic summary key ordering was aligned.

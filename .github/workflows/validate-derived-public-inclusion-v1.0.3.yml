@@ -1,0 +1,39 @@
+name: Validate derived public inclusion v1.0.3
+
+on:
+  push:
+    branches:
+      - derived-public-inclusion-v1.0.3-2026-12-09
+    paths:
+      - 'fatality-reconciliation/derived-public-inclusion-v1.0.2-2026-12-09.json'
+      - 'fatality-reconciliation/derived-public-inclusion-v1.0.3-2026-12-09.json'
+      - 'scripts/build_derived_public_inclusion_v1_0_3.py'
+      - 'scripts/validate_derived_public_inclusion_v1_0_3.py'
+      - '.github/workflows/validate-derived-public-inclusion-v1.0.3.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compile builder and validator
+        run: python -m py_compile scripts/build_derived_public_inclusion_v1_0_3.py scripts/validate_derived_public_inclusion_v1_0_3.py
+      - name: Rebuild from frozen v1.0.2 input
+        run: python scripts/build_derived_public_inclusion_v1_0_3.py
+      - name: Validate v1.0.3 semantic invariants
+        run: python scripts/validate_derived_public_inclusion_v1_0_3.py
+      - name: Verify committed dataset matches builder output
+        run: git diff --exit-code -- fatality-reconciliation/derived-public-inclusion-v1.0.3-2026-12-09.json

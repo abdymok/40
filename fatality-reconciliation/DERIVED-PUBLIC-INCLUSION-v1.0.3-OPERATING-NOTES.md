@@ -49,6 +49,8 @@ The 7 indeterminate deaths include the five earlier deaths in the Nova Vodolaha 
 
 The 43 explicitly excluded deaths include 34 deaths in wholly excluded incidents and nine deaths explicitly excluded within partially included incidents. Exclusion does not mean the deaths are absent from the fatality ledger. It describes the historical public-inclusion assessment only.
 
+The summary key `historical_inclusion_status_incident_counts` counts incidents by historical status, not deaths.
+
 ## Source-assessment amounts are not verified dashboard displays
 
 The legacy `public_contribution_shown` and `proposed_public_inclusion` values are retained as:
@@ -57,6 +59,10 @@ The legacy `public_contribution_shown` and `proposed_public_inclusion` values ar
 - `source_assessment_proposed_inclusion`
 
 They are provenance from the v1.0.1 assessment. They must not automatically be described as the amount displayed on a particular dashboard snapshot. Saltivsky demonstrates why: two deaths were reported, but the documented 283→284 step added one and the other death was identified as excluded.
+
+The Saltivsky district Kharkiv record has one death included and one explicitly excluded. Its exclusion evidence is bounded at dashboard checkpoint 421. Later checkpoints have not been rechecked, so the record must not be described as a confirmed exclusion from every later dashboard state.
+
+The Sloviansk high-rise and Korotych incidents share dashboard step 107→116. The update names nine Sloviansk deaths and two Korotych deaths, while the dashboard increased by nine. All 11 remain marked as inferred, and a structured warning preserves the unresolved two-death difference. Possible explanations are earlier baseline inclusion or incomplete allocation. No reallocation is made.
 
 The Izium freight-forwarder case is also deliberately separated. The legacy proposed value of one reflected the later accepted scope decision. Historical inclusion remains zero because the person was excluded from the contemporaneous Dec. 5 display while status was unresolved.
 
@@ -77,7 +83,7 @@ python3 scripts/validate_derived_public_inclusion_v1_0_3.py
 
 The builder fails on unknown historical assessment statuses, invalid numeric inputs, missing partial amounts and component arithmetic that does not reconcile. It does not silently convert malformed historical values to zero.
 
-The validator checks component arithmetic, inferred-versus-demonstrable inclusion, incident status consistency, summary totals, accepted contribution, checkpoint boundaries, source URLs and globally unique source/revision IDs. Python execution in a full repository clone is still required before claiming the scripts have passed.
+The validator checks component arithmetic, inferred-versus-demonstrable inclusion, incident status consistency, summary totals, accepted contribution, checkpoint boundaries, source URLs and globally unique source/revision IDs. The v1.0.3 GitHub Actions workflow compiles the scripts, rebuilds the dataset and checks that the committed JSON matches builder output. The review-fix branch adds explicit tests for the Kyiv city region label, Saltivsky checkpoint boundary, shared Sloviansk/Korotych warning and incident-count summary key.
 
 ## Visualization guidance
 
@@ -85,7 +91,7 @@ The validator checks component arithmetic, inferred-versus-demonstrable inclusio
 - A pinned-ledger reference view should use `final_ledger_toll.value`.
 - Historical inclusion views should use the component fields and evidence boundary. Do not use the legacy bridge totals as operational totals.
 - Do not merge indeterminate and unreconciled amounts. Do not display inferred inclusion as directly demonstrated.
-- A regional map can use the existing region field. A point map still requires a separate, traceable location-precision and geocoding task.
+- A regional map can use the existing region field. Kyiv city records use the canonical region label `Kyiv city`. A point map still requires a separate, traceable location-precision and geocoding task.
 
 ## Legacy bridge
 

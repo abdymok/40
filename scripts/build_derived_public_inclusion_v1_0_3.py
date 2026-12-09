@@ -202,10 +202,10 @@ def main() -> int:
         field: sum(x["historical_dashboard_inclusion"][field] for x in data["incidents"])
         for field in component_fields
     }
-    status_counts: dict[str, int] = {}
+    status_counts: dict[str, int] = {"included": 0, "excluded": 0, "indeterminate": 0}
     for incident in data["incidents"]:
         status = incident["historical_dashboard_inclusion"]["status"]
-        status_counts[status] = status_counts.get(status, 0) + 1
+        status_counts[status] += 1
 
     included = component_totals["included_amount"]
     excluded = component_totals["explicitly_excluded_amount"]

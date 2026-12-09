@@ -180,6 +180,12 @@ def main() -> None:
     )
 
     definitions = data["measure_definitions"]
+    definitions["final_documented_deaths"] = (
+        "Sum of documented_deaths in the immutable pinned ledger. This includes every pinned record regardless of later derived-layer scope adjudications and is not a corrected eligible public-minimum count."
+    )
+    definitions["raw_dated_revision_delta"] = (
+        "Mechanical sum of new_value minus old_value for every pinned ledger revision with non-null ledger_effective_at. It equals 472 and includes the preliminary Kharkiv market +3 and the Izium +1. It is not a corrected fatality total."
+    )
     definitions["scope_adjusted_public_minimum_contribution"] = (
         "Corrected sum of incident-supported civilian and other non-combatant "
         "fatalities represented by dated revisions, with accepted later scope "

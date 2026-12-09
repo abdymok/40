@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build the v1.0.3 component-based historical inclusion register.
 
+Review-fix branch includes canonical Kyiv labels and explicit shared-step uncertainty.
+
 Run from repository root:
     python3 scripts/build_derived_public_inclusion_v1_0_3.py
 """

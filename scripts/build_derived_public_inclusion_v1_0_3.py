@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "fatality-reconciliation" / "derived-public-inclusion-v1.0.1-2026-12-09.json"
+SOURCE = ROOT / "fatality-reconciliation" / "derived-public-inclusion-v1.0.2-2026-12-09.json"
 OUTPUT = ROOT / "fatality-reconciliation" / "derived-public-inclusion-v1.0.3-2026-12-09.json"
 ACCEPTED_SCOPES = {
     "civilian",
@@ -151,8 +151,8 @@ def historical_components(incident: dict[str, Any]) -> dict[str, Any]:
 
 def main() -> int:
     data = json.loads(SOURCE.read_text(encoding="utf-8"))
-    if data.get("dataset_version") != "1.0.1":
-        raise ValueError("Builder input must be the frozen v1.0.1 dataset.")
+    if data.get("dataset_version") != "1.0.2":
+        raise ValueError("Builder input must be the frozen v1.0.2 dataset.")
 
     for incident in data["incidents"]:
         adjudication = incident.get("scope_adjudication", {})
@@ -254,6 +254,8 @@ def main() -> int:
         "indeterminate": indeterminate,
         "unreconciled": unreconciled,
     }
+    data["summary"].pop("historical_indeterminate_death_remainder", None)
+    data["summary"].pop("historical_dashboard_displayed_contribution_sum", None)
     data["summary"]["historical_indeterminate_deaths"] = indeterminate
     data["summary"]["historical_unreconciled_deaths"] = unreconciled
     data["measures_status"] = "legacy_under_review_not_operational"

@@ -171,11 +171,6 @@
     "operational_incidents": 241,
     "operational_final_ledger_deaths": 567,
     "operational_accepted_incident_contribution": 567,
-    "historical_inclusion_status_counts": {
-      "included": 216,
-      "excluded": 23,
-      "indeterminate": 2
-    },
     "historical_inclusion_component_totals": {
       "included": 512,
       "demonstrably_included": 500,
@@ -185,7 +180,12 @@
       "unreconciled": 5
     },
     "historical_indeterminate_deaths": 7,
-    "historical_unreconciled_deaths": 5
+    "historical_unreconciled_deaths": 5,
+    "historical_inclusion_status_incident_counts": {
+      "included": 216,
+      "excluded": 23,
+      "indeterminate": 2
+    }
   },
   "incidents": [
     {
@@ -4386,7 +4386,20 @@
           "STEP-107-116"
         ],
         "source_assessment_status": "included_step_assignment_inferred",
-        "notes": "Nine deaths are explicitly named in the same update as two Korotych deaths. Assignment of the Sloviansk nine to the 107→116 step is inferred from the commit sequence and update text; the dashboard change is +9 while the named total is 11."
+        "notes": "Nine deaths are explicitly named in the same update as two Korotych deaths. Assignment of the Sloviansk nine to the 107→116 step is inferred from the commit sequence and update text; the dashboard change is +9 while the named total is 11.",
+        "shared_step_allocation_warning": {
+          "warning_id": "SHARED-STEP-107-116-SLOVIANSK-KOROTYCH",
+          "checkpoint_step_id": "STEP-107-116",
+          "dashboard_increment": 9,
+          "combined_named_deaths": 11,
+          "unresolved_difference": 2,
+          "status": "inferred_allocation_difference_unresolved",
+          "possible_explanations": [
+            "Earlier baseline inclusion",
+            "Incomplete allocation of the shared dashboard step"
+          ],
+          "note": "The update names nine Sloviansk deaths and two Korotych deaths, while the dashboard step increased by nine. The two-death difference is unresolved. Both incident contributions remain inferred. Do not reallocate or treat the difference as settled."
+        }
       }
     },
     {
@@ -5785,7 +5798,20 @@
           "STEP-107-116"
         ],
         "source_assessment_status": "included_step_assignment_inferred",
-        "notes": "Two deaths explicitly named in the 105/107→116 update text. The dashboard rose by nine while the text named 11 deaths. Keep the -2 step remainder visible."
+        "notes": "Two deaths explicitly named in the 105/107→116 update text. The dashboard rose by nine while the text named 11 deaths. Keep the -2 step remainder visible.",
+        "shared_step_allocation_warning": {
+          "warning_id": "SHARED-STEP-107-116-SLOVIANSK-KOROTYCH",
+          "checkpoint_step_id": "STEP-107-116",
+          "dashboard_increment": 9,
+          "combined_named_deaths": 11,
+          "unresolved_difference": 2,
+          "status": "inferred_allocation_difference_unresolved",
+          "possible_explanations": [
+            "Earlier baseline inclusion",
+            "Incomplete allocation of the shared dashboard step"
+          ],
+          "note": "The update names nine Sloviansk deaths and two Korotych deaths, while the dashboard step increased by nine. The two-death difference is unresolved. Both incident contributions remain inferred. Do not reallocate or treat the difference as settled."
+        }
       }
     },
     {
@@ -10847,7 +10873,7 @@
       "location": {
         "settlement": "Kyiv",
         "district": "Dniprovskyi district",
-        "region": "Kyiv City",
+        "region": "Kyiv city",
         "country": "Ukraine"
       },
       "incident_description": "Russian ballistic missile attack on Kyiv late on Oct. 29. A man was killed in Dniprovskyi district, where missile debris fell near a residential complex and damaged a shop building. A 35-year-old woman was injured. The Kyiv City Military Administration confirmed one death at 23:48; the city prosecutor's office and police later confirmed the fatality and identified the district.",
@@ -17923,8 +17949,8 @@
         "unreconciled_amount": 0,
         "source_assessment_reported_excess": null,
         "component_accounting_status": "reconciled",
-        "evidence_through_checkpoint": null,
-        "evidence_boundary_status": "not_recorded",
+        "evidence_through_checkpoint": "421",
+        "evidence_boundary_status": "later_checkpoints_not_rechecked",
         "evidence_status": "repository_notes",
         "evidence_strength": "dashboard_step_and_stage_notes",
         "checkpoint_step_ids": [
@@ -33821,7 +33847,7 @@
       "location": {
         "settlement": "Kyiv",
         "district": "Shevchenkivsky district",
-        "region": "Kyiv",
+        "region": "Kyiv city",
         "country": "Ukraine"
       },
       "incident_description": "A Russian drone strike near the National Opera damaged the theatre's windows and walls and killed an 80-year-old orchestra member, double bassist Oleksandr Melnyk. Several other theatre employees were injured. The German Embassy's facade and windows were also damaged in the same attack; no embassy staff were injured.",

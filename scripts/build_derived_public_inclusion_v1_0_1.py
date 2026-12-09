@@ -387,7 +387,7 @@ def main() -> None:
             f"ledger_only={ledger_only}"
         )
 
-    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + chr(10), encoding="utf-8")
     print(f"Built {OUTPUT.relative_to(ROOT)}")
     print(
         f"Sources {sources}; revisions {len(revisions)}; raw dated delta {raw_delta}; "

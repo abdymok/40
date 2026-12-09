@@ -185,6 +185,39 @@ def main() -> int:
         }
         incident["historical_dashboard_inclusion"] = historical_components(incident)
 
+        # Normalize the city label for reliable regional aggregation.
+        if incident.get("location", {}).get("settlement") == "Kyiv" and incident["location"].get("region") in {"Kyiv", "Kyiv City", "Kyiv city"}:
+            incident["location"]["region"] = "Kyiv city"
+
+        # Saltivsky exclusion is supported through checkpoint 421 only.
+        if incident["incident_id"] == "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE":
+            historical = incident["historical_dashboard_inclusion"]
+            historical["evidence_through_checkpoint"] = "421"
+            historical["evidence_boundary_status"] = "later_checkpoints_not_rechecked"
+
+        # Preserve the unresolved difference in the shared Sloviansk/Korotych step.
+        if incident["incident_id"] in {
+            "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
+            "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
+        }:
+            incident["historical_dashboard_inclusion"]["shared_step_allocation_warning"] = {
+                "warning_id": "SHARED-STEP-107-116-SLOVIANSK-KOROTYCH",
+                "checkpoint_step_id": "STEP-107-116",
+                "dashboard_increment": 9,
+                "combined_named_deaths": 11,
+                "unresolved_difference": 2,
+                "status": "inferred_allocation_difference_unresolved",
+                "possible_explanations": [
+                    "Earlier baseline inclusion",
+                    "Incomplete allocation of the shared dashboard step",
+                ],
+                "note": (
+                    "The update names nine Sloviansk deaths and two Korotych deaths, while the dashboard "
+                    "step increased by nine. The two-death difference is unresolved. Both incident "
+                    "contributions remain inferred. Do not reallocate or treat the difference as settled."
+                ),
+            }
+
     ledger_total = sum(x["final_ledger_toll"]["value"] for x in data["incidents"])
     accepted_total = sum(x["accepted_incident_contribution"]["value"] for x in data["incidents"])
     if len(data["incidents"]) != 241 or ledger_total != 567 or accepted_total != 567:
@@ -245,7 +278,8 @@ def main() -> int:
         "Historical bridge totals and residuals in legacy measures remain under review and must not be presented as validated aggregate findings.",
         "This version is a working dataset, not the final December 31 closure release.",
     ]
-    data["summary"]["historical_inclusion_status_counts"] = status_counts
+    data["summary"]["historical_inclusion_status_incident_counts"] = status_counts
+    data["summary"].pop("historical_inclusion_status_counts", None)
     data["summary"]["historical_inclusion_component_totals"] = {
         "included": included,
         "demonstrably_included": component_totals["demonstrably_included_amount"],

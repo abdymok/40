@@ -37086,7 +37086,7 @@
       {
         "check": "existing derived dataset comparison",
         "status": "pass_with_scope_conflict",
-        "result": "241 common records match final tolls; 2 comparison-only unresolved records / 5 deaths; one Izium scope conflict"
+        "result": "241 common records match final tolls; 2 comparison-only unresolved records / 5 deaths; Kharkiv market retains a one-death historical preliminary overstatement; Izium scope adjudication accepted in derived layer."
       },
       {
         "check": "pinned source updates",
@@ -37117,6 +37117,11 @@
         "check": "derived-layer calculated totals",
         "status": "pass",
         "result": "751 sources; 318 revisions; raw dated delta 472; corrected eligible contribution 471; proposed inclusion sum 513; ledger-only remainder 10."
+      },
+      {
+        "check": "pinned ledger byte-level identity",
+        "status": "pass",
+        "result": "Validator compares every incident ID and final toll with the immutable 6885583 ledger and verifies its Git blob SHA."
       }
     ],
     "reference_gaps": {

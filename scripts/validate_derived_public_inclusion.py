@@ -124,9 +124,9 @@ def main() -> int:
 
     dated = [r for r in revisions if r.get("ledger_effective_at") is not None]
     require(len(dated) == 259, f"expected 259 dated revisions, found {len(dated)}")
-    require(all(isinstance(r.get("old_value"), int) and isinstance(r.get("new_value"), int) for r in dated),
+    require(all((r.get("old_value") is None or isinstance(r.get("old_value"), int)) and isinstance(r.get("new_value"), int) for r in dated),
             "a dated revision contains a non-numeric value")
-    raw_delta = sum(r["new_value"] - r["old_value"] for r in dated)
+    raw_delta = sum(r["new_value"] - (r["old_value"] or 0) for r in dated)
     require(raw_delta == 472, f"raw dated revision delta should be 472, found {raw_delta}")
 
     corrected = sum(

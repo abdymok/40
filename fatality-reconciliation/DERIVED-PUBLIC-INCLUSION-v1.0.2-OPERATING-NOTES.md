@@ -38,6 +38,10 @@ The inherited v1.0.1 bridge figures, including 471 and 46, remain in the file fo
 - Show indeterminate cases distinctly. Do not silently turn uncertainty into zero or exclusion.
 - Always label the measure, date range and as-of date.
 
+## Rebuilding and validating
+
+The migration builder is `scripts/build_derived_public_inclusion_v1_0_2.py`. It rebuilds the v1.0.2 JSON from the frozen v1.0.1 JSON. The operational validator is `scripts/validate_derived_public_inclusion_v1_0_2.py`. Run both from the repository root in a full clone. The validator checks carried-forward counts, IDs, source URL syntax, revision IDs, measure separation and legacy-bridge status. A successful structural validation does not independently verify every historical snapshot assessment.
+
 ## Updating the working record
 
 1. Add an incident with a stable unique `incident_id`.

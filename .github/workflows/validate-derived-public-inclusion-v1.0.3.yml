@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - derived-public-inclusion-v1.0.3-2026-12-09
+      - derived-public-inclusion-v1.0.3-review-fixes-2026-12-09
     paths:
       - 'fatality-reconciliation/derived-public-inclusion-v1.0.2-2026-12-09.json'
       - 'fatality-reconciliation/derived-public-inclusion-v1.0.3-2026-12-09.json'

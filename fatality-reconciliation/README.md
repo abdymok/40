@@ -128,11 +128,13 @@ At this draft revision:
 
 - 41 generated October dashboard-history rows.
 - 41 annotated October checkpoint rows, matched one-to-one to the generated commit history.
-- 95 incident-allocation rows, including split incidents, public-only additions, signed discrepancies and the six newly attached December allocations.
+- 138 incident-allocation rows: the original 95 rows plus 43 allocations added on Dec. 8 for the 24 positive Nov. 2–9 dashboard updates. The 43 additions comprise 34 whole-incident allocations and nine incident slices. Their proposed public inclusions total 98, matching the 24 positive dashboard changes. The six December allocations already present in the original 95 rows are retained.
 - 241 incident records from the pinned ledger snapshot.
 - 2 source-update rows separating the pinned snapshot from later `main` changes.
 
 The 41-row history includes the initial non-numeric dashboard placeholder, the first approximately 100 estimate, the 100→80 baseline reconciliation, the provisional 80→90+ editorial estimate and its reversal. These early changes were missing from the hand-picked checkpoint draft.
+
+The allocation count was refreshed after the Nov. 2–9 crosswalk recovery. The previous 95-row figure predates three Dec. 8 allocation commits (`4315db1`, `a186a0c` and `7a2ec3e`). Together they add 43 rows for 24 positive dashboard updates, with proposed public inclusions totalling 98. The additional rows are allocation records, not 43 additional deaths. The 140-row transition crosswalk separately retains the Nov. 9 temporary Vyshhorod addition and its same-day withdrawal; that withdrawal has no negative incident allocation because the valid incident contribution is effective Nov. 10 and is recorded in Stage 354.
 
 The all-incident register is broader than the October dashboard audit. The 165 records that were previously `not_yet_audited` have now been reviewed against the pinned `incidents.json` revision history: 159 have dated revision increments accounting for the full final toll, two are partially included (Dnipro Nov. 3: 1 of 2; Chornomorsk Nov. 11: 1 of 4), and four have explicit null-effective historical-exclusion findings. For each record, the public contribution is calculated as the sum of `new_value - old_value` across all revisions with non-null `ledger_effective_at`. Do not use the latest `new_value` alone because revisions are cumulative incident tolls. The register carries the effective dates and revision IDs supporting each contribution. A date-level inclusion does not by itself assign the contribution to an exact dashboard commit. Existing statuses explicitly limited to the 421 carry-forward remain limited to that boundary unless separately rechecked. This is a revision-history membership pass, not a substitute for the remaining commit-level reconstruction or original-source re-verification.
 

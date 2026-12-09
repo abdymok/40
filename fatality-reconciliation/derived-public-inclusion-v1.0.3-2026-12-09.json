@@ -171,6 +171,11 @@
     "operational_incidents": 241,
     "operational_final_ledger_deaths": 567,
     "operational_accepted_incident_contribution": 567,
+    "historical_inclusion_status_incident_counts": {
+      "included": 216,
+      "excluded": 23,
+      "indeterminate": 2
+    },
     "historical_inclusion_component_totals": {
       "included": 512,
       "demonstrably_included": 500,
@@ -180,12 +185,7 @@
       "unreconciled": 5
     },
     "historical_indeterminate_deaths": 7,
-    "historical_unreconciled_deaths": 5,
-    "historical_inclusion_status_incident_counts": {
-      "included": 216,
-      "excluded": 23,
-      "indeterminate": 2
-    }
+    "historical_unreconciled_deaths": 5
   },
   "incidents": [
     {

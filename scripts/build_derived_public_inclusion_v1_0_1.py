@@ -371,7 +371,7 @@ def main() -> None:
     sources = sum(len(x.get("sources", [])) for x in data["incidents"])
     revisions = [r for x in data["incidents"] for r in x.get("revision_history", [])]
     dated = [r for r in revisions if r.get("ledger_effective_at") is not None]
-    raw_delta = sum(r["new_value"] - r["old_value"] for r in dated)
+    raw_delta = sum(r["new_value"] - (r["old_value"] or 0) for r in dated)
     corrected = sum(
         x.get("derived_public_minimum", {}).get("scope_adjusted_public_minimum_contribution", 0) or 0
         for x in data["incidents"]

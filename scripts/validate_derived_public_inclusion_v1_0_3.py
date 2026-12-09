@@ -50,6 +50,8 @@ def main() -> int:
     revision_ids: list[str] = []
     totals = {field: 0 for field in COMPONENTS + SUBCOMPONENTS}
     status_counts = {status: 0 for status in ALLOWED_HISTORICAL}
+    kyiv_region_records = 0
+    warning_records: set[str] = set()
 
     for incident in incidents:
         incident_id = incident["incident_id"]
@@ -67,6 +69,11 @@ def main() -> int:
                 fail(f"indeterminate accepted contribution must be zero: {incident_id}")
         else:
             fail(f"unknown accepted contribution status: {incident_id}")
+
+        if incident.get("location", {}).get("settlement") == "Kyiv":
+            kyiv_region_records += 1
+            if incident["location"].get("region") != "Kyiv city":
+                fail(f"Kyiv city region label is not canonical: {incident_id}")
 
         historical = incident.get("historical_dashboard_inclusion", {})
         status = historical.get("status")
@@ -112,6 +119,24 @@ def main() -> int:
             if not historical.get("evidence_through_checkpoint"):
                 fail(f"checkpoint-limited exclusion lacks its checkpoint number: {incident_id}")
 
+        warning = historical.get("shared_step_allocation_warning")
+        if warning is not None:
+            warning_records.add(incident_id)
+            if warning.get("warning_id") != "SHARED-STEP-107-116-SLOVIANSK-KOROTYCH":
+                fail(f"unknown shared-step warning: {incident_id}")
+            if (warning.get("checkpoint_step_id") != "STEP-107-116"
+                or warning.get("dashboard_increment") != 9
+                or warning.get("combined_named_deaths") != 11
+                or warning.get("unresolved_difference") != 2
+                or warning.get("status") != "inferred_allocation_difference_unresolved"):
+                fail(f"shared-step allocation warning is incomplete or inconsistent: {incident_id}")
+            if historical.get("inferred_included_amount") != incident.get("documented_deaths"):
+                fail(f"shared-step records must remain wholly inferred: {incident_id}")
+
+        if incident_id == "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE":
+            if historical.get("evidence_through_checkpoint") != "421" or historical.get("evidence_boundary_status") != "later_checkpoints_not_rechecked":
+                fail("Saltivsky evidence boundary must be checkpoint 421 with later checkpoints not rechecked")
+
         if "displayed_contribution" in historical or "indeterminate_remainder" in historical:
             fail(f"deprecated ambiguous historical fields remain: {incident_id}")
 
@@ -139,6 +164,15 @@ def main() -> int:
     if totals["demonstrably_included_amount"] + totals["inferred_included_amount"] != totals["included_amount"]:
         fail("demonstrable and inferred included amounts do not reconcile")
 
+    expected_warning_records = {
+        "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
+        "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
+    }
+    if warning_records != expected_warning_records:
+        fail("shared-step warning must appear on exactly the Sloviansk and Korotych records")
+    if kyiv_region_records == 0:
+        fail("expected Kyiv city records for region-label validation")
+
     summary = data.get("summary", {})
     expected_components = {
         "included": totals["included_amount"],
@@ -150,8 +184,10 @@ def main() -> int:
     }
     if summary.get("historical_inclusion_component_totals") != expected_components:
         fail("summary historical component totals do not match incident records")
-    if summary.get("historical_inclusion_status_counts") != status_counts:
-        fail("summary historical status counts do not match incident records")
+    if "historical_inclusion_status_counts" in summary:
+        fail("deprecated ambiguous incident-status summary key remains")
+    if summary.get("historical_inclusion_status_incident_counts") != status_counts:
+        fail("summary historical incident-status counts do not match incident records")
     if summary.get("historical_indeterminate_deaths") != totals["indeterminate_amount"]:
         fail("summary indeterminate total does not match incident records")
     if summary.get("historical_unreconciled_deaths") != totals["unreconciled_amount"]:

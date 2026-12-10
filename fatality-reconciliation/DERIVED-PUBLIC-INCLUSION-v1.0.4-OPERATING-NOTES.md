@@ -28,12 +28,12 @@ Do not use the old 471/46 bridge figures as operational totals. Do not turn an a
 
 ## Current v1.0.4 working totals
 
-- Incidents: 244.
-- Documented deaths: 572.
-- Accepted incident contribution: 572.
-- Historical inclusion: 517 included (505 demonstrable, 12 inferred), 43 explicitly excluded, 7 indeterminate, 5 unreconciled.
+- Main-ledger continuation snapshot: 244 incidents, 572 documented deaths, 757 sources and 321 revisions.
+- Current v1.0.4 working register: 245 incidents, 573 documented deaths, 760 sources and 322 revisions.
+- Accepted incident contribution: 573.
+- Historical inclusion: 517 included (505 demonstrable, 12 inferred), 43 explicitly excluded, 8 indeterminate, 5 unreconciled.
 
-The five new deaths are reconciled to the public-minimum sequence: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522) and Kanivske +1 (522→523). They are therefore demonstrably included, not indeterminate. The original seven indeterminate and five unreconciled deaths are unchanged.
+Five new deaths are reconciled to the public-minimum sequence: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522) and Kanivske +1 (522→523). A further Dec. 9 Chernihiv shopping-centre death was reported by the city administration at 22:23 and is accepted in the working register. Its membership in the public dashboard is not yet established, so it is held as indeterminate rather than excluded.
 
 ## Next work
 

@@ -8,7 +8,7 @@ There are three distinct fatality data states in `40`. Do not merge their totals
 2. The current `main` incident ledger now includes the Dec. 9 Chernihiv shopping-centre fatality: 245 incidents / 573 documented deaths / 759 sources / 322 revisions. The Method page records a provisional public minimum of 523 through Dec. 9. The Chernihiv death's historical public-minimum contribution remains indeterminate.
 3. PR #196 is a separate draft crosswalk branch, not merged and currently conflicting with `main`: 243 incidents / 572 documented deaths / 759 sources / 320 revisions through Dec. 7.
 
-The five-death difference between the current main ledger and PR #196 is not a simple additive update. The two versions contain different records. Do not merge the PR or copy its data into main without a record-level decision.
+The current main ledger is two records and one documented death larger than PR #196. Their 241 common incident IDs retain matching documented-death values. PR #196 has two records absent from main (Kyiv Dec. 1, four unresolved deaths; Fastiv district Dec. 3, one unresolved death). Main has four records absent from the PR (Vinnytsia Dec. 8, three deaths; Zaporizhia Dec. 8, one; Kanivske Dec. 9, one; Chernihiv Dec. 9, one). Thus PR-only records total five deaths and main-only records total six. Do not net these differences or merge the PR blindly.
 
 ## 1. Immutable v1.0.3 snapshot
 

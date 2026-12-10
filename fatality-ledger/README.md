@@ -2,7 +2,15 @@
 
 This directory contains the working incident-level dataset for the provisional non-combatant fatality count.
 
-## Source of truth and current inventory
+
+
+## Current status — 10 December 2026
+
+The current `main` ledger contains **244 incident records, 572 final documented deaths, 757 source records and 321 revisions**, with the latest incident dated Dec. 9. The Method page records a provisional public minimum of **523 through Dec. 9**. These are separate measures. The ledger validator passed on the latest data commits ([run 48453357501](https://github.com/abdymok/40/actions/runs/48453357501), [run 48453759740](https://github.com/abdymok/40/actions/runs/48453759740)). Start with [RESUME-HERE.md](RESUME-HERE.md) and the [Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md). The v1.0.3 review release remains an immutable, earlier 241-record / 567-death snapshot. PR #196 remains a conflicting draft and must not be merged or force-pushed until its five divergent records are reconciled.
+
+The detailed reconciliation narrative below includes historical snapshots and counts that have since been superseded. It is retained as an audit trail, not as the current inventory.
+
+## Historical reconciliation notes and prior inventories (superseded)
 
 Latest update: [Stage 339](STAGE-339-CHECKPOINT.md) adds six previously omitted fatality incidents from Dec. 4–5: separate deaths in Rivne and Kvasyliv, one in Izium, two in Kremenchuk, one in Shalyhyne and one in Sloviansk. Six confirmed civilian deaths raise the public minimum from 507 to 513 through Dec. 5. One additional Izium death is recorded in the ledger with unresolved civilian/military status and remains outside the public minimum. Current inventory: 238 incidents, 748 source records, 563 final documented deaths and 315 revisions. The raw public-to-ledger difference is 50, comprising the pre-existing 49-death arithmetic bridge plus one scope-unresolved Izium death.
 

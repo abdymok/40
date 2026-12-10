@@ -5,18 +5,19 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- Current blob: `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`
-- 244 incident records
-- 572 final documented deaths
-- 757 source records
-- 321 revision records
+- Current blob: updated by the Dec. 10 Chernihiv fatality commit (see Stage 364)
+- 245 incident records
+- 573 final documented deaths
+- 759 source records
+- 322 revision records
 - Latest incident date: Dec. 9, 2026
 - Provisional public minimum: 523 through Dec. 9, 2026, as recorded on the [Method page](../method/index.html).
 
-The Dec. 8–9 additions are in the main-branch commits:
+The Dec. 8–10 additions are in the main-branch commits:
 - [Vinnytsia civilian infrastructure attack, Dec. 8](https://github.com/abdymok/40/commit/e54a8a903a09d13fc25f6001282958cb3853ce24)
 - [Dec. 9 fatality reconciliation and chronology advance](https://github.com/abdymok/40/commit/14d1bda0ef030a6af17670dd2dd69ca4a27bc55d)
 - [Separate Dec. 8 Zaporizhia death from Dec. 9 Kanivske fatality](https://github.com/abdymok/40/commit/b99ebce311571b1c78c1d202fae6d3d90342616d)
+- Dec. 9 Chernihiv shopping-centre fatality: see [Stage 364](STAGE-364-CHECKPOINT.md)
 
 The fatality-ledger validator passed on the last two ledger commits:
 - [Run 48453357501](https://github.com/abdymok/40/actions/runs/48453357501)
@@ -25,9 +26,13 @@ The fatality-ledger validator passed on the last two ledger commits:
 ## Do not conflate these datasets
 
 - The v1.0.3 review release is immutable and pinned to 241 incidents / 567 deaths / 751 sources / 318 revisions. It is not the current main ledger. See [the fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md).
-- The current main ledger is 244 / 572 / 757 / 321.
+- The current main ledger is 245 / 573 / 759 / 322. The Dec. 9 Chernihiv fatality is documented in the ledger, but its historical public-minimum contribution remains indeterminate; the public minimum remains 523.
 - The public running minimum is a separate historical measure: 523 through Dec. 9.
 - PR #196 is an open draft, conflicting with main. It contains two unresolved records absent from main; main contains three later confirmed civilian records absent from the PR. Do not merge or force-push. The exact five-record comparison is documented in the crosswalk note.
+
+## Dec. 10 update — Stage 364
+
+The Chernihiv shopping-centre death reported by Reuters has been added as a separate Dec. 9 incident. The National Police's 20:15 update is recorded as earlier incident corroboration, not as the source of the death count. The exact Bryzhynskyi Telegram post is still unrecovered. `evidence_classification` is `official_and_media`. `ledger_effective_at` is null because historical public-minimum membership is unresolved. The public minimum remains 523; the raw ledger-minus-public difference is 50. The two older closed indeterminate cases remain closed, and Chernihiv is one new open membership question.
 
 ## Next work
 

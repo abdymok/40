@@ -11,7 +11,7 @@
 - Location: Chernihiv, Chernihiv region
 - Documented deaths: 1 (a woman)
 - Scope: `civilian`
-- Evidence classification: `official_and_media`
+- Evidence classification: `media_reported`
 - Sources: [Reuters, Dec. 9](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/) and [National Police of Ukraine, Dec. 9 at 20:15](https://npu.gov.ua/news/politsiia-dokumentuie-naslidky-rosiiskoho-udaru-po-tsentru-chernihova-ie-poraneni).
 
 Reuters reports that one person was killed and that a woman's body was recovered from the rubble after several hours of rescue operations, attributing the update to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's 20:15 update reported 16 injured as of 19:30 and damage to the shopping centre, pharmacy and other premises, but did not yet report a death. Reuters' page supplies a date but no precise publication time. The exact Bryzhynskyi Telegram post has not yet been recovered.
@@ -20,7 +20,7 @@ Reuters reports that one person was killed and that a woman's body was recovered
 
 - No matching Dec. 9 Chernihiv fatality existed in the 244-record main ledger.
 - The incident is distinct from the Dec. 2 Chernihiv-region multi-site group.
-- `official_and_media` is required by the validator's source-type rule: one `official_statement` plus one `news_report`.
+- The fatality is supported by one `news_report` (Reuters). The National Police `official_statement` supports attack identity, date and location, and documents the earlier injury and damage picture, but does not support the death count.
 - The existing Ladder v1.0.4 record is reconciled to this same incident ID; the ledger is now the canonical source record.
 
 ## Historical public-minimum treatment

@@ -16,7 +16,7 @@ Three incident records absent from v1.0.3 were carried into v1.0.4 from the curr
 - Dec. 8, Zaporizhia city attacks: 1 death.
 - Dec. 9, Kanivske civilian-car strike: 1 death.
 
-The source records and revision histories are carried forward from the current main ledger. Their accepted incident contributions are included in the working register. The five deaths are provisionally classified as indeterminate in the historical-dashboard-inclusion layer until their incident-specific membership is reconciled to dated dashboard checkpoints. This is not an exclusion and does not reduce the accepted register contribution.
+The source records and revision histories are carried forward from the current main ledger. Their accepted incident contributions are included in the working register. The three additions are also reconciled to the dated public-minimum progression: Vinnytsia +3 from 518 to 521, Zaporizhia city +1 from 521 to 522, and Kanivske +1 from 522 to 523. The first step is documented in the source-update register. The later two steps are documented in the Dec. 9 method-page and chronology commit history. All five are classified as demonstrably included.
 
 ## Measures remain separate
 
@@ -31,9 +31,9 @@ Do not use the old 471/46 bridge figures as operational totals. Do not turn an a
 - Incidents: 244.
 - Documented deaths: 572.
 - Accepted incident contribution: 572.
-- Historical inclusion: 512 included (500 demonstrable, 12 inferred), 43 explicitly excluded, 12 indeterminate, 5 unreconciled.
+- Historical inclusion: 517 included (505 demonstrable, 12 inferred), 43 explicitly excluded, 7 indeterminate, 5 unreconciled.
 
-The five new deaths are the only change to the historical component totals at this stage: they are held as indeterminate pending checkpoint reconciliation.
+The five new deaths are reconciled to the public-minimum sequence: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522) and Kanivske +1 (522→523). They are therefore demonstrably included, not indeterminate. The original seven indeterminate and five unreconciled deaths are unchanged.
 
 ## Next work
 

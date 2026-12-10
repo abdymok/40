@@ -42,4 +42,4 @@ This was a structural cross-file comparison using the committed JSON and HTML co
 
 ## Resume point
 
-Proceed to the fatality dataset audit: inspect the immutable v1.0.3 release asset against the working `fatality-ledger/incidents.json`, establish their distinct schemas and intended consumers, and record any differences without overwriting the release snapshot. Do not treat the infrastructure pointer indexes as the Ladder's underlying site inventory.
+The fatality dataset audit is complete and documented in [FATALITY-DATASET-CROSSWALK-2026-12-10.md](FATALITY-DATASET-CROSSWALK-2026-12-10.md). The current main ledger, PR #196 draft and immutable v1.0.3 release are distinct snapshots with different incident membership. The Dec. 10 resume marker and ledger README have been refreshed. Next, reconcile the two unresolved PR-only records against current main before deciding whether to build a new dated derived snapshot for the Ladder. Do not treat the infrastructure pointer indexes as the Ladder's underlying site inventory.

@@ -6,7 +6,7 @@ Date: 2026-12-10
 
 v1.0.4 is a working continuation of the immutable v1.0.3 review snapshot. It is built on branch `fatality-register-v1.0.4-continuation-2026-12-10` from tag `v1.0.3-review-2026-12-09`. The v1.0.3 tag, release asset, pinned source ledger and earlier derived versions are not changed.
 
-The v1.0.3 pinned baseline remains 241 incidents and 567 documented deaths. The v1.0.4 continuation uses the current main incident ledger at commit `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`, which contains 244 incidents, 572 documented deaths, 757 source records and 321 revision records.
+The v1.0.3 pinned baseline remains 241 incidents and 567 documented deaths. The v1.0.4 continuation uses the current main snapshot at commit `7c203c560df306703fe02cc238073c09915a0149`, which contains 244 incidents, 572 documented deaths, 757 source records and 321 revision records.
 
 ## Continuation additions
 
@@ -35,10 +35,10 @@ Do not use the old 471/46 bridge figures as operational totals. Do not turn an a
 
 Five new deaths are reconciled to the public-minimum sequence: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522) and Kanivske +1 (522→523). A further Dec. 9 Chernihiv shopping-centre death was reported by the city administration at 22:23 and is accepted in the working register. Its membership in the public dashboard is not yet established, so it is held as indeterminate rather than excluded.
 
-## Next work
+## Checkpoint status — Dec. 10
 
-1. Reconcile the three new records against dated dashboard transitions and public minimum updates.
-2. Review all post-v1.0.3 source and revision updates through Dec. 10, including any new records or count changes.
-3. Rebuild and validate the v1.0.4 dataset and update this note with each accepted checkpoint.
-4. Keep the October, November and December infrastructure archive indexes separate from the fatality register. Those JSONs are archive indexes, not complete monthly exports.
-5. Do not connect the data to the Ladder illustration until the data feeds and their scope are explicitly settled.
+1. Reconciled the three additions from the current main ledger against the public-minimum sequence: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522), and Kanivske +1 (522→523). Each is supported by incident-level source evidence and the cited commit or method-page checkpoint.
+2. Reviewed the post-v1.0.3 additions through the Dec. 9 reporting window. The Chernihiv shopping-centre death is supported by the city administration and corroborating reports. It is accepted in the working register, but remains indeterminate for historical dashboard inclusion because no later dashboard checkpoint has yet been reconciled.
+3. The v1.0.4 semantic validator passes: 245 incidents, 573 documented deaths, 573 accepted contributions, 760 source records and 322 revisions. The four additions preserve all 241 v1.0.3 baseline incident records without changes.
+4. The reconciled public minimum is at least 523 through Dec. 9. The Chernihiv death is not added to that historical dashboard figure without evidence of its inclusion.
+5. Keep the October, November and December infrastructure archive indexes separate from the fatality register. They are archive indexes, not complete monthly exports. Ladder integration must preserve the distinction between infrastructure chronology records and fatality contributions.

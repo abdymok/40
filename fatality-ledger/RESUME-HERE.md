@@ -36,7 +36,7 @@ The Chernihiv shopping-centre death reported by Reuters has been added as a sepa
 
 ## Next work
 
-1. Reconcile the two PR #196-only unresolved records against current main and the available evidence. Keep the five-record difference explicit; do not net the counts.
+1. Reconcile the two PR #196-only unresolved records against current main and the available evidence. The PR has two records / five deaths absent from main; main has four records / six deaths absent from the PR. Keep all six divergent records explicit; do not net the counts.
 2. Review the chronology-to-ledger crosswalk against the current main incident IDs and Dec. 8–9 additions.
 3. Decide whether to create a new dated derived public-inclusion snapshot from current main for the Ladder. Keep v1.0.3 unchanged.
 4. Before changing ledger data, inspect the exact source and revision chain. Preserve final toll, public contribution and historical inclusion as separate measures.

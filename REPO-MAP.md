@@ -11,7 +11,7 @@ One repository, one job. Keep the current public URLs and source history stable 
 | Repository | Intended role | Current rule |
 |---|---|---|
 | [`40`](https://github.com/abdymok/40) | Live chronology, evidence media, source scripts and working fatality records. | Do not rename or move before Dec. 31. Public Pages URLs are established and cited. |
-| [`the-ladder`](https://github.com/abdymok/the-ladder) | Ladder illustration and its design variants. | Designate one canonical version only after comparing the live variants. Do not delete/archive alternatives yet. |
+| [`the-ladder`](https://github.com/abdymok/the-ladder) | Ladder illustration and its design variants. | README and data-source handover now added. Main has `the-ladder-v1.0.4.html` (245 incidents / 573 accepted contributions through Dec. 9); the v1.0.3 crimson `index.html` remains on the preview branch. Main has no root `index.html`, and the Pages publishing source is not verified. See the [Ladder data reconciliation](https://github.com/abdymok/the-ladder/blob/main/DATA-SOURCE-RECONCILIATION-2026-12-10.md). Do not merge/delete variants yet. |
 | [`ukraine-war-roll`](https://github.com/abdymok/ukraine-war-roll) | Separate Roll illustration repository. | Compare with the `the-roll.html` copy in a `the-ladder` branch before choosing one home. |
 | [`ukraine_war_atlas`](https://github.com/abdymok/ukraine_war_atlas) | Geographic atlas and regional pin visualization. | Keep separate from chronology and fatality source records. |
 | `ukraine-war-register` | Private working notes, audits and reconciliation workspace. | Do not treat as the public source of record. |
@@ -19,7 +19,7 @@ One repository, one job. Keep the current public URLs and source history stable 
 
 ## Views and unresolved inventory
 
-- Ladder: `the-ladder`; current candidate is the crimson `index.html` on branch `preview-v1.0.3-2026-12-09`. The two numbered/revised HTML files are retained as variants until visual and data-source checks are complete.
+- Ladder: `the-ladder`. Main now contains `the-ladder-v1.0.4.html`, a self-contained inline snapshot of 245 incidents / 573 accepted contributions through Dec. 9. It contains all 244 current-main fatality-ledger IDs plus one Chernihiv Dec. 9 fatality not yet in the `40` main ledger. Its historical dashboard membership is marked indeterminate. The earlier crimson `index.html` remains on `preview-v1.0.3-2026-12-09` (241 / 567 through Dec. 7). Main has no root `index.html`; the active Pages publishing source is unverified. The v1.0.4 Chernihiv description was corrected from “girl” to “woman” based on Reuters. See the Ladder repo's README and [data-source reconciliation](https://github.com/abdymok/the-ladder/blob/main/DATA-SOURCE-RECONCILIATION-2026-12-10.md). Do not merge or delete the duplicate branch/variants yet.
 - Roll: duplicate copies are reported in `the-ladder` (branch copy `the-roll.html`) and the separate `ukraine-war-roll` repository. No copy is designated canonical yet.
 - Wall: authoritative repository and live URL have not yet been verified. Find and record them; do not guess.
 - Atlas: repository name is `ukraine_war_atlas` (not `ukraine_war_atlast`). Its data is currently embedded in its own files; it is not yet confirmed as a consumer of the four JSON streams.

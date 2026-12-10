@@ -18509,5 +18509,37 @@
         "ledger_effective_at": "2026-12-10"
       }
     ]
+  },
+  {
+    "incident_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE",
+    "incident_date": "2026-12-10",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a civilian family car in Krasnopillia community on Dec. 10 as the family was returning to Sumy after visiting relatives. Sumy Regional Military Administration head Oleh Hryhorov reported preliminarily that there were deaths and injuries while a rescue operation was under way. The source did not give a death toll or identify victims. This provisional record documents the reported incident only; it does not establish a confirmed number of deaths.",
+    "documented_deaths": 0,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-10-1732",
+        "publisher": "Oleh Hryhorov, head of Sumy Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10T17:32:00+02:00",
+        "url": "https://t.me/hryhorov_oleg/3757",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location",
+          "verification_status"
+        ],
+        "notes": "The 17:32 Dec. 10 Telegram update says a Russian drone struck a civilian car carrying a family from Sumy in Krasnopillia community. Hryhorov attributes the account to the community head and says there are preliminarily deaths and injuries while rescue work continues. No number of deaths, victim identities or confirmed toll is supplied. The record's documented_deaths value remains 0 pending confirmation; this means no death has yet been entered as confirmed, not that the source reports zero deaths."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": []
   }
 ]

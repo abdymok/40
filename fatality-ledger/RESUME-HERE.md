@@ -5,7 +5,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- Current blob: updated by the Dec. 10 Chernihiv fatality commit (see Stage 364)
+- Current blob: `2a697c6557bf64eab8daf1779af2912145b3b89a` ([data commit](https://github.com/abdymok/40/commit/ec051c6b9d9a01cb1e6c9997b91405a80fbcd3b8))
 - 245 incident records
 - 573 final documented deaths
 - 759 source records
@@ -19,9 +19,10 @@ The Dec. 8–10 additions are in the main-branch commits:
 - [Separate Dec. 8 Zaporizhia death from Dec. 9 Kanivske fatality](https://github.com/abdymok/40/commit/b99ebce311571b1c78c1d202fae6d3d90342616d)
 - Dec. 9 Chernihiv shopping-centre fatality: see [Stage 364](STAGE-364-CHECKPOINT.md)
 
-The fatality-ledger validator passed on the last two ledger commits:
-- [Run 48453357501](https://github.com/abdymok/40/actions/runs/48453357501)
-- [Run 48453759740](https://github.com/abdymok/40/actions/runs/48453759740)
+The Dec. 10 update passed the fatality-ledger validator and deterministic CSV parity check:
+- [Validate fatality ledger — run 48467263385](https://github.com/abdymok/40/actions/runs/48467263385)
+- [GitLab backup, main ancestry verified — run 48467293388](https://github.com/abdymok/40/actions/runs/48467293388)
+- [Chronology validation — run 48467293337](https://github.com/abdymok/40/actions/runs/48467293337)
 
 ## Do not conflate these datasets
 

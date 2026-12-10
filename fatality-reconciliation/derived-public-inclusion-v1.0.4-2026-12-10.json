@@ -2,8 +2,8 @@
   "dataset_id": "ukraine-war-register-derived-fatality-register",
   "dataset_version": "1.0.4",
   "generated_on": "2026-12-10",
-  "status": "working_continuation_pending_reconciliation_validation",
-  "purpose": "Working continuation of the v1.0.3 incident-level fatality register through the 2026-12-31 project closure. Preserves the separate final ledger toll, accepted incident contribution and historical dashboard inclusion assessment. New incident records are accepted only on source evidence; historical dashboard membership remains separately classified and is not inferred from the current aggregate.",
+  "status": "operational_working_version_pending_dashboard_reconciliation",
+  "purpose": "Working continuation of the v1.0.3 incident-level fatality register through the 2026-12-31 project closure. Preserves separate final ledger toll, accepted incident contribution and historical dashboard inclusion. Post-snapshot source updates are identified and reconciled separately.",
   "source_snapshot": {
     "repository": "abdymok/40",
     "commit_sha": "68855837c35f465ff0401ca0467486eb43a3c81a",
@@ -174,35 +174,35 @@
     "existing_dataset_only_deaths": 5,
     "historical_public_dashboard_incident_contribution": 471,
     "corrected_arithmetic_residual": 46,
-    "operational_incidents": 244,
-    "operational_final_ledger_deaths": 572,
-    "operational_accepted_incident_contribution": 572,
+    "operational_incidents": 245,
+    "operational_final_ledger_deaths": 573,
+    "operational_accepted_incident_contribution": 573,
     "historical_inclusion_status_incident_counts": {
       "included": 219,
       "excluded": 23,
-      "indeterminate": 2
+      "indeterminate": 3
     },
     "historical_inclusion_component_totals": {
       "included": 517,
       "demonstrably_included": 505,
       "inferred_included": 12,
       "explicitly_excluded": 43,
-      "indeterminate": 7,
+      "indeterminate": 8,
       "unreconciled": 5
     },
-    "historical_indeterminate_deaths": 7,
+    "historical_indeterminate_deaths": 8,
     "historical_unreconciled_deaths": 5,
     "continuation_additions": {
-      "incidents": 3,
-      "documented_deaths": 5,
-      "source_records": 6,
-      "revision_records": 3,
-      "historical_dashboard_membership": "included",
+      "incidents": 4,
+      "documented_deaths": 6,
+      "source_records": 9,
+      "revision_records": 4,
+      "historical_dashboard_membership": "five demonstrably included; one indeterminate pending dashboard checkpoint reconciliation",
       "public_minimum": "at least 523 through 2026-12-09",
-      "notes": "All five additions are reconciled to public-minimum updates: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522), Kanivske +1 (522→523)."
+      "notes": "The three main-ledger additions are reconciled to public-minimum updates: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522), Kanivske +1 (522→523). A further Chernihiv shopping-centre death was reported by the city administration at 22:23 on Dec. 9 and is accepted in the register, but its dashboard membership is not yet established."
     },
-    "operational_source_records": 757,
-    "operational_revision_records": 321
+    "operational_source_records": 760,
+    "operational_revision_records": 322
   },
   "incidents": [
     {
@@ -37255,6 +37255,146 @@
       "allocation_record_ids": [],
       "transition_references": [],
       "checkpoint_references": []
+    },
+    {
+      "incident_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE",
+      "incident_date": "2026-12-09",
+      "location": {
+        "settlement": "Chernihiv",
+        "district": null,
+        "region": "Chernihiv region",
+        "country": "Ukraine"
+      },
+      "incident_description": "A Russian strike drone hit a shopping centre in central Chernihiv on Dec. 9, killing a girl whose body was recovered from the rubble. Chernihiv City Military Administration head Dmytro Bryzhynskyi reported the death. The strike occurred near a public transport stop. Other Russian strikes on Chernihiv that evening hit residential property and a kindergarten; their injuries are not assigned to this incident.",
+      "documented_deaths": 1,
+      "scope_classification": "civilian",
+      "evidence_classification": "official_and_media",
+      "sources": [
+        {
+          "source_id": "CHERNIHIV-BRYZHYNSKYI-2026-12-09-2223",
+          "publisher": "Dmytro Bryzhynskyi, head of Chernihiv City Military Administration",
+          "source_type": "official_social_post",
+          "published_at": "2026-12-09T22:23:00+02:00",
+          "url": "https://t.me/bryzynskyi/4483",
+          "supports": [
+            "incident_identity",
+            "death_count",
+            "incident_date",
+            "location",
+            "victim_status"
+          ],
+          "notes": "Bryzhynskyi reported that a girl had been killed in the attack and that rescuers had recovered her body from the rubble of the shopping centre."
+        },
+        {
+          "source_id": "CHERNIHIV-NPU-2026-12-09-2015",
+          "publisher": "National Police of Ukraine, Chernihiv region",
+          "source_type": "official_statement",
+          "published_at": "2026-12-09T20:15:00+02:00",
+          "url": "https://npu.gov.ua/news/politsiia-dokumentuie-naslidky-rosiiskoho-udaru-po-tsentru-chernihova-ie-poraneni",
+          "supports": [
+            "incident_identity",
+            "incident_date",
+            "location",
+            "civilian_context"
+          ],
+          "notes": "Police confirmed the strike on central Chernihiv, damage to a shopping centre and other premises, and 16 injured by 19:30. This post predates the death confirmation and is used for incident context, not as the source of the fatality."
+        },
+        {
+          "source_id": "CHERNIHIV-REUTERS-2026-12-09-2000",
+          "publisher": "Reuters, citing Chernihiv City Military Administration head Dmytro Bryzhynskyi",
+          "source_type": "news_report",
+          "published_at": "2026-12-09T20:00:30+02:00",
+          "url": "https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/",
+          "supports": [
+            "incident_identity",
+            "death_count",
+            "incident_date",
+            "location",
+            "corroboration"
+          ],
+          "notes": "Reuters later updated its report to say one person had been killed after the body was recovered from the rubble. It describes the victim as a woman; the direct city-administration post at 22:23 identifies the victim as a girl. The direct official description is retained."
+        }
+      ],
+      "last_verified_date": "2026-12-10",
+      "revision_history": [
+        {
+          "revision_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE-REV-001",
+          "recorded_at": "2026-12-09T22:23:00+02:00",
+          "old_value": null,
+          "new_value": 1,
+          "reason": "Added one civilian death after Chernihiv City Military Administration head Dmytro Bryzhynskyi reported that a girl had been killed and rescuers had recovered her body from the rubble of the shopping centre. Police had earlier documented the strike and injuries. Reuters independently reported one person killed at the site, although it described the victim as a woman. The wider evening injury total includes multiple strikes and is not assigned to this incident.",
+          "source_ids": [
+            "CHERNIHIV-BRYZHYNSKYI-2026-12-09-2223",
+            "CHERNIHIV-NPU-2026-12-09-2015",
+            "CHERNIHIV-REUTERS-2026-12-09-2000"
+          ],
+          "ledger_effective_at": "2026-12-09"
+        }
+      ],
+      "derived_public_minimum": {
+        "raw_dated_revision_delta": 1,
+        "existing_dataset_public_minimum_deaths": 0,
+        "scope_adjusted_public_minimum_contribution": 1,
+        "adjustment_reason": null
+      },
+      "historical_inclusion_assessment": {
+        "public_contribution_shown": null,
+        "proposed_public_inclusion": null,
+        "public_excess": null,
+        "ledger_only_remainder": null,
+        "status": "indeterminate",
+        "verification": "awaiting_dashboard_checkpoint_reconciliation",
+        "evidence_strength": "direct_city_administration_report",
+        "checkpoint_step_ids": [],
+        "notes": "The death was reported after the latest reconciled public-minimum step of 523 through Dec. 9. No later incident-specific dashboard update or checkpoint has yet been reconciled. The death is accepted in the working register but remains indeterminate in historical dashboard inclusion.",
+        "ledger_effective_at": "2026-12-09",
+        "public_effective_revision_ids": [],
+        "public_effective_dates": []
+      },
+      "existing_derived_dataset_comparison": {
+        "public_minimum_deaths": null,
+        "map_inclusion_status": "not_yet_reconciled",
+        "chronology_link_status": "source_linked",
+        "latitude": null,
+        "longitude": null,
+        "comparison_status": "post_snapshot_addition"
+      },
+      "final_ledger_toll": {
+        "value": 1,
+        "source": "post_snapshot_official_source_update",
+        "source_commit": null
+      },
+      "accepted_incident_contribution": {
+        "value": 1,
+        "status": "accepted",
+        "scope_classification": "civilian",
+        "basis": "Direct report by the head of Chernihiv City Military Administration, corroborated by Reuters.",
+        "note": "Accepted in the v1.0.4 working continuation. Historical dashboard membership is assessed separately."
+      },
+      "historical_dashboard_inclusion": {
+        "status": "indeterminate",
+        "source_assessment_reported_amount": null,
+        "source_assessment_proposed_inclusion": null,
+        "included_amount": 0,
+        "demonstrably_included_amount": 0,
+        "inferred_included_amount": 0,
+        "explicitly_excluded_amount": 0,
+        "indeterminate_amount": 1,
+        "unreconciled_amount": 0,
+        "source_assessment_reported_excess": null,
+        "component_accounting_status": "reconciled",
+        "evidence_through_checkpoint": null,
+        "evidence_boundary_status": "not_recorded",
+        "evidence_status": "official_post_after_last_reconciled_dashboard_snapshot",
+        "evidence_strength": "direct_city_administration_report",
+        "checkpoint_step_ids": [],
+        "source_assessment_status": "awaiting_dashboard_checkpoint_reconciliation",
+        "dashboard_commit_evidence": [],
+        "notes": "The death was reported after the latest reconciled public-minimum step of 523 through Dec. 9. No later incident-specific dashboard update or checkpoint has yet been reconciled. The death is accepted in the working register but remains indeterminate in historical dashboard inclusion."
+      },
+      "allocation_record_ids": [],
+      "transition_references": [],
+      "checkpoint_references": []
     }
   ],
   "allocation_records": [
@@ -45575,5 +45715,17 @@
     "note": "Current main branch head at the time of the continuation. The v1.0.3 pinned source snapshot and its historical component assessments remain preserved.",
     "public_minimum": "at least 523",
     "public_minimum_as_of": "2026-12-09"
+  },
+  "post_snapshot_updates": {
+    "incidents": 1,
+    "documented_deaths": 1,
+    "source_records": 3,
+    "revision_records": 1,
+    "incident_ids": [
+      "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE"
+    ],
+    "as_of": "2026-12-10",
+    "historical_dashboard_membership": "indeterminate_pending_checkpoint_reconciliation",
+    "evidence": "https://t.me/bryzynskyi/4483"
   }
 }

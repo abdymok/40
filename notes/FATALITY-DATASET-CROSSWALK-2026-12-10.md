@@ -37,8 +37,9 @@ The embedded JSON validation summary reports structural pass with documented sem
 ## 2. Current main working ledger
 
 - File: `fatality-ledger/incidents.json`
-- Blob on `main`: `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`
-- Current structural inventory before the Dec. 10 Chernihiv addition: 244 records, 572 final documented deaths, 757 source records and 321 revisions. This is the pre-Stage-364 comparison baseline, not the current inventory.
+- Blob on `main`: `2befa1fca79c71587ea0bdd158d04c52bca4f345`
+- Pre-Stage-364 comparison baseline: 244 records, 572 final documented deaths, 757 source records and 321 revisions. This is historical context, not the current inventory.
+- Current inventory after Stage 365: 247 records / 575 documented deaths / 761 source records / 324 revisions.
 - Latest incident date: Dec. 9, 2026.
 - Current Method page: provisional public minimum 525 through Dec. 10.
 
@@ -97,24 +98,24 @@ A fresh record-level comparison after Stage 364 shows exact parity:
 
 The v1.0.4 record description originally called the victim a girl. Reuters reports that a woman's body was recovered from the rubble. The main HTML and the working-branch copy have been corrected to say woman. See [Reuters, Dec. 9](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/).
 
-The Ladder repository now has a [README](https://github.com/abdymok/the-ladder/blob/main/README.md) and a [data-source reconciliation note](https://github.com/abdymok/the-ladder/blob/main/DATA-SOURCE-RECONCILIATION-2026-12-10.md). The v1.0.4 file on main and the file on branch `ladder-v1.0.4-data-refresh-2026-12-10` now have identical content, although their branch histories remain diverged. The v1.0.3 crimson `index.html` remains on `preview-v1.0.3-2026-12-09` and contains 241 / 567 through Dec. 7. Main has no root `index.html`, and the active Pages publishing source has not been verified.
+The Ladder now publishes a BETA JSON-connected root index at https://abdymok.github.io/the-ladder/?v=20261210f. It loads the three monthly infrastructure observation feeds, the current fatality-register JSON and supporting source inventory v1.3 from same-origin local copies. The canonical files are in ukraine-war-register main commit ed8a595586cc46d343fd9218d5d492873ef8dd0b; the source chronology and fatality ledger are from 40/main commit 853fe5f471ab36603bc0fd50f1ba59f5db91e178. The root page's synchronized toggle, BETA label and GA4 tag are preserved. The older embedded v1.0.4 HTML and v1.0.3 crimson preview remain historical experiments.
 
 The v1.0.4 embedded snapshot now has exact incident-ID and count parity with the current ledger, but remains an inline HTML data array rather than a reproducible, pinned JSON release. Reuters directly reports the death and attributes recovery of the woman's body to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 official update confirms the shopping-centre strike and 16 injuries but predates confirmation of the death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered. The incident is classified `media_reported`: Reuters supports the death, while the earlier National Police item supports the attack, date, location, injuries and damage but not the fatality. The validator now classifies evidence using source records that explicitly support the death count, not merely the presence of an official source. Only historical public-minimum membership remains indeterminate.
 
 ## 6. Illustration rules
 
-- If the Ladder is intentionally a v1.0.3 historical snapshot, pin the exact release/tag and display its date and measure. Use `accepted_incident_contribution.value` for its accepted incident layer, or `final_ledger_toll.value` for a pinned-ledger view. State which one is being shown.
-- Do not use v1.0.3 to imply the current Dec. 9 public minimum is 518; the current Method page says 523.
+- The current Ladder fatality view uses the current working-register JSON, with 247 incidents and 575 accepted contributions through Dec. 10.
+- The historical public minimum is 525 through Dec. 10. Keep it separate from the 575 current accepted contributions.
+- The immutable v1.0.3 review snapshot remains 241 incidents / 567 deaths / 751 sources / 318 revisions. It is not the current Ladder input.
 - Do not use the v1.0.3 legacy 471 / 46 bridge fields as visualization totals.
-- If the Ladder is meant to show the latest working ledger, use a separately versioned and validated derived snapshot built from the current ledger, not a silent edit to v1.0.3.
-- Keep the public minimum (523), the current incident-ledger final toll (573) and the immutable v1.0.3 pinned snapshot (567) as separate measures.
+- The raw arithmetic difference 575 − 525 = 50 is not a list of 50 individually identified deaths.
+- The current Ladder bundle contains four primary JSON feeds and source inventory v1.3. The combined infrastructure export is not loaded alongside the monthly files.
 
 ## Next steps
 
-1. Reconcile PR #196's two unresolved records against current `main` and preserve the evidence-based disposition.
-2. Pin the Ladder to an explicit current data snapshot and link its Chernihiv detail to the canonical incident record. Keep historical dashboard membership separate.
-3. Create a new dated derived snapshot only after the record-level crosswalk is reconciled. Keep v1.0.3 immutable.
-4. Pin the Ladder to one explicitly named measure and snapshot date.
+1. Reconcile the two unresolved PR #196-only records against current `main` and preserve the evidence-based disposition. Do not merge or force-push.
+2. Continue the Dec. 10–31 chronology and daily source reconciliation.
+3. Keep the v1.0.3 release immutable and issue a new dated snapshot only when a deliberate review checkpoint is needed.
 
 
 ## Stage 365 addendum — Dec. 10 Sloviansk reconciliation

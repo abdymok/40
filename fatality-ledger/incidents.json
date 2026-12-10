@@ -18148,10 +18148,10 @@
     "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "IZIUM-SYNEHUBOV-2026-12-07-1000",
+        "source_id": "IZIUM-SYNEHUBOV-2026-12-07-1000-1125",
         "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-07T10:00:00+02:00",
+        "published_at": "2026-12-07T11:25:00+02:00",
         "url": "https://t.me/synegubov/28418",
         "supports": [
           "incident_identity",
@@ -18160,7 +18160,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "The 10:00 update reports a guided aerial bomb strike on the private residential sector and two deaths. The 10:31 update identified the dead as women aged 45 and 56. Subsequent regional-administration updates through 11:25 revised injury and affected-person figures, including at least eight injured; they did not change the death toll. The original 10:00 publication time is retained."
+        "notes": "Synehubov's updates identify the two people killed as women aged 45 and 56 in a guided aerial bomb strike on the private residential sector of Izium."
       }
     ],
     "last_verified_date": "2026-12-08",
@@ -18187,7 +18187,7 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian forces struck a Naftogaz gas-production facility in Kharkiv region on Dec. 7. The company reported that one employee was killed at the scene and three others were injured, one seriously. The precise settlement was not specified in the source.",
+    "incident_description": "Russian forces struck a Naftogaz gas-production facility in Kharkiv region on Dec. 7, killing one employee at the scene and injuring three others, one seriously, the company reported.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -18222,21 +18222,6 @@
           "corroboration"
         ],
         "notes": "Official Naftogaz website report, published Dec. 7 at 11:03, confirms one employee killed at a gas-production facility in Kharkiv region and three injured. It does not identify the facility's settlement or district; geographic precision remains region-only. This corroborates the civilian workplace role."
-      },
-      {
-        "source_id": "NAFTOGAZ-KHARKIV-2026-12-07-1107",
-        "publisher": "Naftogaz, official Telegram statement",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-07T11:07:00+02:00",
-        "url": "https://t.me/NaftogazUA/3074",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Naftogaz reported one employee killed at the scene of the strike on its Kharkiv-region gas-production facility."
       }
     ],
     "last_verified_date": "2026-12-08",

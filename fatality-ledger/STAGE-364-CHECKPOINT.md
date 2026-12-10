@@ -41,3 +41,8 @@ The deterministic incident CSV and daily totals were regenerated from `incidents
 ## Re-entry
 
 Start with [RESUME-HERE.md](RESUME-HERE.md), [the historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [the Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md). Keep v1.0.3 immutable. Reconcile Ladder v1.0.4 to this ledger before generating a new dated derived snapshot.
+
+
+## Evidence-classification clarification — Dec. 10
+
+The Chernihiv incident's `evidence_classification` is `media_reported`, not `official_and_media`. Reuters is the source supporting the death. The National Police's earlier update supports the attack's identity, date and location and documents 16 injuries and property damage, but does not report a death. Its presence as an official source must not upgrade the classification of the fatality itself. The exact Bryzhynskyi Telegram post remains unrecovered. The validator now determines evidence classification from sources that explicitly support `death_count` or `count_revision`, rather than from the mere presence of an official source in the incident record. This preserves official context without implying official confirmation of the death.

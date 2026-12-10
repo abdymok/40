@@ -200,7 +200,9 @@
       "historical_dashboard_membership": "included",
       "public_minimum": "at least 523 through 2026-12-09",
       "notes": "All five additions are reconciled to public-minimum updates: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522), Kanivske +1 (522→523)."
-    }
+    },
+    "operational_source_records": 757,
+    "operational_revision_records": 321
   },
   "incidents": [
     {
@@ -36936,7 +36938,7 @@
       "final_ledger_toll": {
         "value": 3,
         "source": "continuation_main_fatality_ledger",
-        "source_commit": "6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d"
+        "source_commit": "7c203c560df306703fe02cc238073c09915a0149"
       },
       "accepted_incident_contribution": {
         "value": 3,
@@ -37085,7 +37087,7 @@
       "final_ledger_toll": {
         "value": 1,
         "source": "continuation_main_fatality_ledger",
-        "source_commit": "6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d"
+        "source_commit": "7c203c560df306703fe02cc238073c09915a0149"
       },
       "accepted_incident_contribution": {
         "value": 1,
@@ -37217,7 +37219,7 @@
       "final_ledger_toll": {
         "value": 1,
         "source": "continuation_main_fatality_ledger",
-        "source_commit": "6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d"
+        "source_commit": "7c203c560df306703fe02cc238073c09915a0149"
       },
       "accepted_incident_contribution": {
         "value": 1,

@@ -86,21 +86,24 @@ The cleanup now:
 
 The old counts remain in the historical log for audit continuity. They are not current.
 
-## 5. Ladder v1.0.4 crosswalk
+## 5. Ladder data handoff
 
-The current `the-ladder` main-branch candidate, [`the-ladder-v1.0.4.html`](https://github.com/abdymok/the-ladder/blob/main/the-ladder-v1.0.4.html), embeds its own data array. It contains 245 incidents and 573 accepted contributions through Dec. 9. It is not consuming the three infrastructure archive-pointer JSON files.
+The embedded v1.0.4 HTML is now a historical experiment, not the current publication. It retains its earlier 245-incident / 573-contribution inline snapshot and should not be treated as current data.
 
-A fresh record-level comparison after Stage 364 shows exact parity:
-- All 245 current-main ledger incident IDs are present in the Ladder.
-- All 245 Ladder IDs match the ledger's `documented_deaths` values exactly.
-- Both datasets contain 245 records and 573 deaths/contributions.
-- The Chernihiv record is now present in the canonical `40/main:fatality-ledger/incidents.json` with Reuters and National Police source URLs. Its historical public-minimum membership remains indeterminate and it is not added to the public minimum.
+The current root index is the BETA JSON-connected Ladder page. It loads four primary feeds from same-origin local files: October, November and December infrastructure observations, plus the current fatality-register input. The source inventory v1.3 is a fifth supporting file for chronology-date joins. The combined infrastructure export is not loaded alongside the monthly feeds.
 
-The v1.0.4 record description originally called the victim a girl. Reuters reports that a woman's body was recovered from the rubble. The main HTML and the working-branch copy have been corrected to say woman. See [Reuters, Dec. 9](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/).
+Current handoff:
+- Canonical register repo: [ukraine-war-register main commit ed8a595](https://github.com/abdymok/ukraine-war-register/commit/ed8a595586cc46d343fd9218d5d492873ef8dd0b).
+- Source chronology and fatality ledger: [40 main commit 853fe5f](https://github.com/abdymok/40/commit/853fe5f471ab36603bc0fd50f1ba59f5db91e178).
+- Source inventory v1.3: 612 entries.
+- Infrastructure observations: October 321, November 770, December 153; 1,244 total, 1,228 approved and 16 review.
+- QC: 274 of 1,228 approved observations sampled (22.3%).
+- Current fatality input: 247 incidents / 575 accepted contributions; public minimum 525 through Dec. 10.
+- All four primary JSON feeds and the source inventory in The Ladder were verified byte-for-byte against the canonical register files.
+- The immutable v1.0.3 review release remains 241 / 567 / 751 / 318 and is not the current Ladder input.
+- Published URL remains https://abdymok.github.io/the-ladder/?v=20261210f.
 
-The Ladder now publishes a BETA JSON-connected root index at https://abdymok.github.io/the-ladder/?v=20261210f. It loads the three monthly infrastructure observation feeds, the current fatality-register JSON and supporting source inventory v1.3 from same-origin local copies. The canonical files are in ukraine-war-register main commit ed8a595586cc46d343fd9218d5d492873ef8dd0b; the source chronology and fatality ledger are from 40/main commit 853fe5f471ab36603bc0fd50f1ba59f5db91e178. The root page's synchronized toggle, BETA label and GA4 tag are preserved. The older embedded v1.0.4 HTML and v1.0.3 crimson preview remain historical experiments.
-
-The v1.0.4 embedded snapshot now has exact incident-ID and count parity with the current ledger, but remains an inline HTML data array rather than a reproducible, pinned JSON release. Reuters directly reports the death and attributes recovery of the woman's body to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 official update confirms the shopping-centre strike and 16 injuries but predates confirmation of the death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered. The incident is classified `media_reported`: Reuters supports the death, while the earlier National Police item supports the attack, date, location, injuries and damage but not the fatality. The validator now classifies evidence using source records that explicitly support the death count, not merely the presence of an official source. Only historical public-minimum membership remains indeterminate.
+The Dec. 9 Sloviansk addition is represented in the current fatality feed as one identified death in the FAB-250 residential strikes and one additional citywide residual supported by the Dec. 10 Donetsk Regional Military Administration total. The residual is not assigned to the identified strike or to a damaged asset. The GA4 tag and cross-domain configuration were preserved during this data refresh.
 
 ## 6. Illustration rules
 

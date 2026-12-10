@@ -1,25 +1,27 @@
-# Mural 1–40
+# ukraine@war
 
-A responsive, interactive mural of 40 image/text slides.
+A source-led chronology of Russian attacks on Kyiv and critical infrastructure in Ukraine, with supporting evidence, a provisional civilian-fatality register and Kyiv air-alert accounting. The project is maintained through 31 December 2026.
 
-## Deploy on GitHub Pages
+## Start here
 
-1. Create a GitHub repository.
-2. Upload `index.html` and the `images/` folder.
-3. Enable **Settings → Pages → Deploy from a branch**.
-4. Select the branch and the root folder.
+- [Repository and cleanup map](REPO-MAP.md) — repository roles, canonical-view decisions still open, and deferred cleanup.
+- [Dataset map](DATASETS.md) — the four JSON streams, exact paths, pinned versions and known discrepancies.
+- [Standard operating procedure](SOP.md) — editorial and evidence rules.
+- [Live chronology](https://abdymok.github.io/40/articles/critical-infrastructure-damage.html).
+- [Fatality method](https://abdymok.github.io/40/method/).
 
-The mural uses relative image paths, so it works from GitHub Pages without any server-side setup.
+## What this repository is
 
-## Interaction
+The public chronology and evidence source of record. It also contains working fatality-ledger files, reconciliation records, validation scripts and the chronology archive.
 
-- Desktop: 8 columns × 5 rows.
-- Phone portrait: 5 columns × 8 rows.
-- The opening begins with the small Abdymok walking figure centered on white for about five seconds.
-- The mural then emerges gradually through mist.
-- All populated tiles begin as small breathing images.
-- Clicking a populated tile enlarges it to a 3×3 hero and dissolves to its text side.
-- The mural pauses while the text is read.
-- Clicking the hero returns it to the image wall and resumes recomposition.
-- The wall periodically recomposes with slow dissolves and multiple hero tiles.
-- Slides 39 and 40 are currently reserved placeholders.
+## What this repository is not
+
+It is not the canonical home for every illustration or atlas, and its monthly chronology index JSON files are not a normalized infrastructure-site database. See [DATASETS.md](DATASETS.md) for those distinctions.
+
+## Stability
+
+Do not rename this repository, move its datasets or migrate evidence-media paths before 31 December 2026. Existing Pages URLs are cited elsewhere. Do not force-push. Keep changes traceable through commits and checkpoints.
+
+## Legacy mural notes
+
+The earlier root README described a separate 40-slide mural. Its deployment and interaction notes have been preserved in [MURAL-DEPLOYMENT.md](MURAL-DEPLOYMENT.md) rather than discarded.

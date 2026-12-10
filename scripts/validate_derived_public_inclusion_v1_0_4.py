@@ -43,8 +43,8 @@ def main() -> int:
         fail("dataset_version must be 1.0.4")
     incidents = data.get("incidents", [])
     ids = [x.get("incident_id") for x in incidents]
-    if len(ids) != 244 or len(ids) != len(set(ids)) or not all(ids):
-        fail("expected 244 incidents with present, unique IDs")
+    if len(ids) != 245 or len(ids) != len(set(ids)) or not all(ids):
+        fail("expected 245 incidents with present, unique IDs")
 
     source_ids: list[str] = []
     revision_ids: list[str] = []
@@ -150,10 +150,10 @@ def main() -> int:
             if not revision.get("revision_id"):
                 fail(f"missing revision ID: {incident_id}")
 
-    if len(source_ids) != 757 or len(source_ids) != len(set(source_ids)):
-        fail("expected 757 globally unique source IDs")
-    if len(revision_ids) != 321 or len(revision_ids) != len(set(revision_ids)):
-        fail("expected 321 globally unique revision IDs")
+    if len(source_ids) != 760 or len(source_ids) != len(set(source_ids)):
+        fail("expected 760 globally unique source IDs")
+    if len(revision_ids) != 322 or len(revision_ids) != len(set(revision_ids)):
+        fail("expected 322 globally unique revision IDs")
 
     continuation_ids = {
         "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK",
@@ -170,6 +170,13 @@ def main() -> int:
             or historical.get("demonstrably_included_amount") != incident["documented_deaths"]
             or historical.get("indeterminate_amount") != 0):
             fail(f"continuation addition lacks demonstrable public-minimum inclusion: {incident_id}")
+    cher = by_id.get("UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE")
+    if (cher is None
+        or cher.get("documented_deaths") != 1
+        or cher.get("accepted_incident_contribution", {}).get("value") != 1
+        or cher.get("historical_dashboard_inclusion", {}).get("status") != "indeterminate"
+        or cher.get("historical_dashboard_inclusion", {}).get("indeterminate_amount") != 1):
+        fail("late Chernihiv fatality must be accepted while historical dashboard membership remains indeterminate")
     continuation = data.get("continuation_snapshot", {})
     if (continuation.get("commit_sha") != "7c203c560df306703fe02cc238073c09915a0149"
         or continuation.get("incident_count") != 244
@@ -177,12 +184,12 @@ def main() -> int:
         or continuation.get("public_minimum") != "at least 523"):
         fail("v1.0.4 continuation snapshot metadata does not match the reconciled source")
 
-    if sum(x["final_ledger_toll"]["value"] for x in incidents) != 572:
-        fail("final ledger tolls must sum to 572")
-    if sum(x["accepted_incident_contribution"]["value"] for x in incidents) != 572:
-        fail("accepted incident contribution must sum to 572")
-    if sum(totals[field] for field in COMPONENTS) != 572:
-        fail("historical inclusion components must sum to 572")
+    if sum(x["final_ledger_toll"]["value"] for x in incidents) != 573:
+        fail("final ledger tolls must sum to 573")
+    if sum(x["accepted_incident_contribution"]["value"] for x in incidents) != 573:
+        fail("accepted incident contribution must sum to 573")
+    if sum(totals[field] for field in COMPONENTS) != 573:
+        fail("historical inclusion components must sum to 573")
     if totals["demonstrably_included_amount"] + totals["inferred_included_amount"] != totals["included_amount"]:
         fail("demonstrable and inferred included amounts do not reconcile")
 
@@ -215,11 +222,11 @@ def main() -> int:
     if summary.get("historical_unreconciled_deaths") != totals["unreconciled_amount"]:
         fail("summary unreconciled total does not match incident records")
 
-    if (summary.get("operational_incidents") != 244
-        or summary.get("operational_final_ledger_deaths") != 572
-        or summary.get("operational_accepted_incident_contribution") != 572
-        or summary.get("operational_source_records") != 757
-        or summary.get("operational_revision_records") != 321):
+    if (summary.get("operational_incidents") != 245
+        or summary.get("operational_final_ledger_deaths") != 573
+        or summary.get("operational_accepted_incident_contribution") != 573
+        or summary.get("operational_source_records") != 760
+        or summary.get("operational_revision_records") != 322):
         fail("v1.0.4 operational working-register totals do not match")
 
     licence = data.get("licence", {})

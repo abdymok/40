@@ -1,3 +1,17 @@
+## Stage 364 amendment — Dec. 9 Chernihiv shopping-centre fatality
+
+Reuters reported that a Russian strike on a shopping centre in central Chernihiv on Dec. 9 killed one woman. It reported that her body was recovered from rubble after several hours of rescue operations and attributed the update to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 update, published at 20:15 Kyiv time, reported 16 injured as of 19:30 and damage to the shopping centre, a pharmacy and other premises. That earlier update did not yet report a death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered.
+
+The death is added to the canonical incident ledger as `UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE`, one civilian death, with evidence classification `official_and_media`. The incident is distinct from the Dec. 2 Chernihiv-region multi-site group. No matching Dec. 9 Chernihiv fatality was present in the prior ledger. The direct Reuters and National Police URLs are stored as separate source records.
+
+The death's historical public-minimum membership cannot be established from the available dated snapshots. Keep `ledger_effective_at: null` and do not increase the public minimum. The public minimum remains **523 through Dec. 9**. The incident ledger rises from **244 records / 572 deaths / 757 sources / 321 revisions** to **245 records / 573 deaths / 759 sources / 322 revisions**. The raw arithmetic difference is now **50**. The historical-inclusion register has one open membership question (Chernihiv) and two formally closed indeterminate cases (Oct. 8 Kyiv and Nov. 12 Bilenke). No balancing adjustment is made.
+
+Validation: fatality-ledger validation and deterministic CSV parity passed in [run 48467263385](https://github.com/abdymok/40/actions/runs/48467263385). Chronology validation passed in [run 48467293337](https://github.com/abdymok/40/actions/runs/48467293337). GitLab backup with main ancestry verification passed in [run 48467293388](https://github.com/abdymok/40/actions/runs/48467293388).
+
+See [Stage 364](STAGE-364-CHECKPOINT.md), [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md).
+
+---
+
 ## Stage 339 amendment — Dec. 4–5 fatality incidents
 
 Six previously unrecorded incidents add seven documented deaths, six confirmed civilian or other non-combatant deaths and one scope-unresolved death: separate attacks in Rivne and Kvasyliv on Dec. 5, a Dec. 5 Lancet strike in Izium, a Dec. 4 roadway strike in Kremenchuk, a Dec. 4 drone attack on a cyclist in Shalyhyne community, and a Dec. 4 FPV strike on a municipal utility vehicle in Sloviansk. The new records are supported by National Police, regional/city administration reporting and corroborating news reports. The two Rivne deaths are separate incidents. The earlier 13:15 Izium strike is not assigned a death. The Dec. 4 event dates are preserved despite later reporting.

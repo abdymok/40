@@ -18532,6 +18532,7 @@
         "url": "https://t.me/hryhorov_oleg/3757",
         "supports": [
           "incident_identity",
+          "death_count",
           "incident_date",
           "location",
           "verification_status"
@@ -18540,6 +18541,18 @@
       }
     ],
     "last_verified_date": "2026-12-10",
-    "revision_history": []
+    "revision_history": [
+      {
+        "revision_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-10T17:32:00+02:00",
+        "old_value": null,
+        "new_value": 0,
+        "reason": "Open a provisional incident record from Sumy Regional Military Administration head Oleh Hryhorov's 17:32 report, which says there are preliminarily deaths and injuries but gives no number and identifies no victims. The initial documented_deaths value of 0 is a placeholder indicating that no death has yet been confirmed and entered in this register; it is not a finding that nobody was killed. Keep ledger_effective_at null. Revise the count only when an attributable official or otherwise qualifying source confirms the toll.",
+        "source_ids": [
+          "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-10-1732"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
   }
 ]

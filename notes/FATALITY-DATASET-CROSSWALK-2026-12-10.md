@@ -72,11 +72,16 @@ The two sets each total five documented deaths, but their scope classifications 
 
 The crosswalk branch contains a different two-record set from current `main`. Preserve the branch and PR history. Reconcile the two unresolved PR-only records against the current source-of-record treatment before considering any merge. Do not force-push or merge as part of this repository cleanup.
 
-## 4. Stale handover documents
+## 4. Handover documents refreshed
 
-The current-main `fatality-ledger/README.md` and `fatality-ledger/RESUME-HERE.md` still describe Stage 339 and a Dec. 5 inventory of 238 records / 563 deaths / 748 sources / 315 revisions. Those figures are superseded by the Dec. 8–9 main-branch additions. Do not use the stale README or resume marker as the current inventory.
+The previous current-main `fatality-ledger/README.md` and `RESUME-HERE.md` described Stage 339 and the Dec. 5 inventory of 238 records / 563 deaths / 748 sources / 315 revisions. Those figures are superseded by the Dec. 8–9 main-branch additions.
 
-The current Method page is the better public accounting reference for the 523 provisional public minimum through Dec. 9. The current JSON is the source for the 244 / 572 / 757 / 321 ledger inventory. A dated checkpoint/resume update is still needed to make the ledger directory's handover documents agree with the current main state. Do not invent a stage number or backfill missing stage history while doing that repair.
+The cleanup now:
+- refreshed [`fatality-ledger/RESUME-HERE.md`](../fatality-ledger/RESUME-HERE.md) with the Dec. 10 main-branch inventory, current public minimum, latest data commits, validator runs and the PR #196 divergence;
+- preserved the previous resume marker as [`RESUME-2026-12-05-ARCHIVE.md`](../fatality-ledger/RESUME-2026-12-05-ARCHIVE.md);
+- added a current-status banner to [`fatality-ledger/README.md`](../fatality-ledger/README.md) and clearly labelled the older detailed inventory and reconciliation narrative as historical.
+
+The old counts remain in the historical log for audit continuity. They are not current.
 
 ## 5. Illustration rules
 
@@ -89,5 +94,5 @@ The current Method page is the better public accounting reference for the 523 pr
 ## Next steps
 
 1. Reconcile PR #196's two unresolved records against current `main` and preserve the evidence-based disposition.
-2. Bring `fatality-ledger/README.md` and `RESUME-HERE.md` up to date using a real dated checkpoint, without inventing stage numbering.
-3. Decide whether to create a new dated derived snapshot from current `main` for the Ladder. Keep v1.0.3 immutable.
+2. Decide whether to create a new dated derived snapshot from current `main` for the Ladder. Keep v1.0.3 immutable.
+3. Once the crosswalk is reconciled, pin the Ladder to one explicitly named measure and snapshot date.

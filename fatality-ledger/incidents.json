@@ -18313,7 +18313,7 @@
     "incident_description": "A Russian strike on a shopping centre in central Chernihiv on Dec. 9 killed one woman. Her body was recovered from the rubble after several hours of rescue operations, according to Chernihiv City Military Administration head Dmytro Bryzhynskyi, as reported by Reuters. The National Police's 20:15 update that evening reported 16 injured and damage to the shopping centre, a pharmacy and nearby premises, but did not yet report a death.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "REUTERS-CHERNIHIV-SHOPPING-CENTRE-2026-12-09",
@@ -18341,7 +18341,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Published at 20:15 Kyiv time, the police reported 16 injured as of 19:30 and damage to a shopping centre, pharmacy and other premises. This earlier same-evening update did not report a death; Reuters' later account records the fatality after rescue operations."
+        "notes": "Published at 20:15 Kyiv time, the police reported 16 injured as of 19:30 and damage to a shopping centre, pharmacy and other premises. It supports identification, date and location of the attack and records the earlier injury and damage picture. It predates Reuters' later report of the death and does not confirm a fatality."
       }
     ],
     "last_verified_date": "2026-12-10",

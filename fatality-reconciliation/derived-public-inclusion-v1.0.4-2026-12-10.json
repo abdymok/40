@@ -2,7 +2,7 @@
   "dataset_id": "ukraine-war-register-derived-fatality-register",
   "dataset_version": "1.0.4",
   "generated_on": "2026-12-10",
-  "status": "operational_working_version_pending_dashboard_reconciliation",
+  "status": "operational_working_version_reconciled_through_2026-12-09_with_one_indeterminate_dashboard_membership",
   "purpose": "Working continuation of the v1.0.3 incident-level fatality register through the 2026-12-31 project closure. Preserves separate final ledger toll, accepted incident contribution and historical dashboard inclusion. Post-snapshot source updates are identified and reconciled separately.",
   "source_snapshot": {
     "repository": "abdymok/40",

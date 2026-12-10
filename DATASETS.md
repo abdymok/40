@@ -22,7 +22,7 @@ The existing `fatality-ledger/README.md` contains historical stage/count summari
 
 ## Important distinction: infrastructure indexes are archive pointers
 
-The three infrastructure JSON files are not comprehensive daily event datasets or normalized inventories of damaged infrastructure sites. They are lazy-loaded archive pointer indexes. Each item contains an entry ID, a local archive URL, display-title HTML and its date.
+The three infrastructure JSON files are not comprehensive daily event datasets or normalized inventories of damaged infrastructure sites. They are lazy-loaded archive pointer indexes. Each item contains an entry ID, a local archive URL, display-title HTML and its date. The current Ladder v1.0.4 does not consume these indexes: it embeds a separate fatality-contribution array directly in its HTML. Do not mistake the three chronology indexes for the Ladder's source dataset.
 
 The main chronology page currently carries full entries dated Dec. 3–9 (48 entries). The December archive contains the 30 full entries dated Dec. 1–2. Its index therefore correctly has only two date keys. The page loader and validator require the JSON date keys and counts to match the archive-pointer headings on the main chronology page, and require every pointer ID and destination to resolve in the monthly archive.
 

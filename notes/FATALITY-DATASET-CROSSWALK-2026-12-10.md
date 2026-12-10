@@ -38,7 +38,7 @@ The embedded JSON validation summary reports structural pass with documented sem
 
 - File: `fatality-ledger/incidents.json`
 - Blob on `main`: `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`
-- Current structural inventory: 244 records, 572 final documented deaths, 757 source records and 321 revisions.
+- Current structural inventory before the Dec. 10 Chernihiv addition: 244 records, 572 final documented deaths, 757 source records and 321 revisions. This is the pre-Stage-364 comparison baseline, not the current inventory.
 - Latest incident date: Dec. 9, 2026.
 - Current Method page: provisional public minimum 523 through Dec. 9.
 

@@ -18302,6 +18302,65 @@
     ]
   },
   {
+    "incident_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Chernihiv",
+      "district": null,
+      "region": "Chernihiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on a shopping centre in central Chernihiv on Dec. 9 killed one woman. Her body was recovered from the rubble after several hours of rescue operations, according to Chernihiv City Military Administration head Dmytro Bryzhynskyi, as reported by Reuters. The National Police's 20:15 update that evening reported 16 injured and damage to the shopping centre, a pharmacy and nearby premises, but did not yet report a death.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "REUTERS-CHERNIHIV-SHOPPING-CENTRE-2026-12-09",
+        "publisher": "Reuters, citing Chernihiv City Military Administration head Dmytro Bryzhynskyi",
+        "source_type": "news_report",
+        "published_at": "2026-12-09",
+        "url": "https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reuters reports that the Dec. 9 strike on a shopping centre in Chernihiv killed one person and injured more than 30. It says Bryzhynskyi reported on Telegram that a woman's body had been recovered from rubble after several hours of rescue operations. The article page provides the date but no precise publication time."
+      },
+      {
+        "source_id": "NPU-CHERNIHIV-CENTRE-2026-12-09-2015",
+        "publisher": "National Police of Ukraine, Chernihiv region communication department",
+        "source_type": "official_statement",
+        "published_at": "2026-12-09T20:15:00+02:00",
+        "url": "https://npu.gov.ua/news/politsiia-dokumentuie-naslidky-rosiiskoho-udaru-po-tsentru-chernihova-ie-poraneni",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Published at 20:15 Kyiv time, the police reported 16 injured as of 19:30 and damage to a shopping centre, pharmacy and other premises. This earlier same-evening update did not report a death; Reuters' later account records the fatality after rescue operations."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE-REV-001",
+        "recorded_at": "2026-12-10",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death on the strength of Reuters' report that a woman's body was recovered from the rubble after several hours of rescue operations, attributed to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's 20:15 Dec. 9 update independently identifies the same shopping-centre attack and records the earlier injury toll, but predates the reported death. No matching Dec. 9 Chernihiv fatality exists in the ledger, and this is distinct from the Dec. 2 regional incident group. The death is documented in the incident ledger. Whether it was included in the historical public running minimum cannot be established from the available dated snapshots, so ledger_effective_at remains null and the public minimum is not increased.",
+        "source_ids": [
+          "REUTERS-CHERNIHIV-SHOPPING-CENTRE-2026-12-09",
+          "NPU-CHERNIHIV-CENTRE-2026-12-09-2015"
+        ],
+        "ledger_effective_at": null
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
     "incident_date": "2026-12-09",
     "location": {

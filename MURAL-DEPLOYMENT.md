@@ -1,6 +1,6 @@
-# Mural 1–40
+# Legacy 40-slide mural — deployment notes
 
-A responsive, interactive mural of 40 image/text slides.
+Historical notes for a separate 40-slide image/text mural. This is not the current Wall project in [abdymok/mural](https://github.com/abdymok/mural).
 
 ## Deploy on GitHub Pages
 

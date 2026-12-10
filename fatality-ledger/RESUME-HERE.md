@@ -33,7 +33,7 @@ The Dec. 10 update passed the fatality-ledger validator and deterministic CSV pa
 
 ## Dec. 10 update — Stage 364
 
-The Chernihiv shopping-centre death reported by Reuters has been added as a separate Dec. 9 incident. The National Police's 20:15 update is recorded as earlier incident corroboration, not as the source of the death count. The exact Bryzhynskyi Telegram post is still unrecovered. `evidence_classification` is `official_and_media`. `ledger_effective_at` is null because historical public-minimum membership is unresolved. The public minimum remains 523; the raw ledger-minus-public difference is 50. The two older closed indeterminate cases remain closed, and Chernihiv is one new open membership question.
+The Chernihiv shopping-centre death reported by Reuters has been added as a separate Dec. 9 incident. The National Police's 20:15 update is recorded as earlier incident corroboration, not as the source of the death count. The exact Bryzhynskyi Telegram post is still unrecovered. `evidence_classification` is `media_reported`: Reuters supports the death, while the earlier National Police item supports attack identity, date and location and documents injuries and damage only. `ledger_effective_at` is null because historical public-minimum membership is unresolved. The public minimum remains 523; the raw ledger-minus-public difference is 50. The two older closed indeterminate cases remain closed, and Chernihiv is one new open membership question.
 
 ## Next work
 

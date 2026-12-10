@@ -144,6 +144,7 @@ if main_bytes > 175_000:
 index_files = (
     "articles/critical-infrastructure-archive-index-2026-10.json",
     "articles/critical-infrastructure-archive-index-2026-11.json",
+    "articles/critical-infrastructure-archive-index-2026-12.json",
 )
 archive_headings = {item["archive_day"]: item for item in parser.archive_days if item.get("archive_day")}
 indexed_pointer_ids = set()

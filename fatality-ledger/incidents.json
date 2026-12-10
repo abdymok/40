@@ -1051,7 +1051,7 @@
         "notes": "Ukraine's official letter to the UN, dated Oct. 14 and circulated Oct. 15, states that Oct. 9 Russian attacks killed one person in Zaporizhia and one in Dnipropetrovsk region, and that a Russian strike in Ivano-Frankivsk reportedly killed one person. This is an official Ukrainian government submission, not an OHCHR verification or an independent UN finding; it corroborates reported totals but does not establish inclusion in the project's historical subtotal."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS-REV-001",
@@ -2080,7 +2080,7 @@
         "notes": "Updated information reported two people, not three, killed in Shevchenkivsky district; Syniehubov said a man initially reported dead had been resuscitated."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE-REV-001",
@@ -3275,7 +3275,7 @@
         "notes": "The police report says a civilian car was struck by an FPV drone between Komyshuvakha and Shchaslyve, killing a couple."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE-REV-001",
@@ -3387,7 +3387,7 @@
         "notes": "Identifies a 43-year-old man killed by shelling in a village of Marhanets community."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING-REV-001",
@@ -4487,7 +4487,7 @@
         "notes": "Identifies the victim as a 31-year-old female farm worker."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE-REV-001",
@@ -4545,7 +4545,7 @@
         "notes": "Reports DTEK's confirmation of Shcherbyna's death in the lorry strike at a coal-mining enterprise."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER-REV-001",
@@ -5947,7 +5947,7 @@
         "notes": "Reports the fatality in Nikopol district in the Oct. 30 regional attack roundup."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK-REV-001",
@@ -6227,7 +6227,7 @@
         "notes": "Reports that overnight attacks on Oct. 31 killed one person in the Dnipro district after strikes on Slobozhanske, Petrykivka and Tsarychanka communities."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK-REV-001",
@@ -7999,7 +7999,7 @@
         "notes": "Reports the man died in hospital after being seriously wounded the previous evening."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT-REV-001",
@@ -8055,7 +8055,7 @@
         "notes": "Reports one man killed in the morning attack."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK-REV-001",
@@ -8515,7 +8515,7 @@
         "notes": "Confirms one person killed in Nikopol district in the Nov. 8 regional attack roundup."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-08-ATTACK-REV-001",
@@ -8696,7 +8696,7 @@
         "notes": "Corroborates one death and two injured."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL-REV-001",
@@ -8940,7 +8940,7 @@
         "notes": "English-language report published Nov. 11 at 12:47. It describes the drone-dropped munition striking a private home's grounds in an unnamed village in Marhanets community and confirms that a 43-year-old man died in hospital. It cites the National Police, so it is a media relay rather than an independent eyewitness source."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME-REV-001",
@@ -9614,12 +9614,12 @@
     "incident_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS",
     "incident_date": "2026-11-12",
     "location": {
-      "settlement": null,
+      "settlement": "Novooleksandrivka",
       "district": "Zaporizhia district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian drone struck a regular passenger bus in Zaporizhia district on Nov. 12, injuring three women. One woman who was critically injured died in hospital on Nov. 13.",
+    "incident_description": "A Russian drone struck a regular passenger bus in Novooleksandrivka, Zaporizhia district, on Nov. 12. One woman critically injured in the attack died in hospital on Nov. 13.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
@@ -9660,9 +9660,22 @@
           "count_revision"
         ],
         "notes": "Reports that the critically injured woman died in hospital on Nov. 13."
+      },
+      {
+        "source_id": "ZAP-BUS-NPU-2026-11-13-1020",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_statement",
+        "published_at": "2026-11-13T10:20:00+02:00",
+        "url": "https://npu.gov.ua/news/na-zaporizhzhi-poraneno-18-liudei-sered-nykh-dvoie-ditei-politsiia-dokumentuie-naslydky-voiennykh-zlochyniv-okupantiv",
+        "supports": [
+          "incident_identity",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Official National Police report, published Nov. 13 at 10:20, identifies the passenger-bus FPV strike as occurring in Novooleksandrivka and reports seven injured. Used for incident identity and settlement attribution only. The police report does not report the later death; the one death remains supported by the Nov. 13 regional-administration update and Ukrainska Pravda follow-up."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS-REV-001",
@@ -12079,7 +12092,7 @@
         "notes": "Reports the one death and eight injured in the overnight attack across 12 regions, citing Koretsky. It confirms the Chernihiv regional attribution but does not identify the victim's settlement or facility."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK-REV-001",
@@ -12379,7 +12392,7 @@
         "notes": "Confirms one death in Nikopol district."
       }
     ],
-    "last_verified_date": "2026-11-26",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK-REV-001",
@@ -12900,15 +12913,15 @@
     "incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
     "incident_date": "2026-11-22",
     "location": {
-      "settlement": null,
+      "settlement": "Salivonky",
       "district": "Bila Tserkva district",
       "region": "Kyiv region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attack damaged a private house in Bila Tserkva district and killed a man whose body was recovered from beneath the rubble. Four other people were injured. This is separate from the Nov. 25 fatal drone attack elsewhere in the district.",
+    "incident_description": "Russian attack struck a private house in Salivonky, Bila Tserkva district, on Nov. 22, killing a man whose body was recovered from beneath the rubble. A woman was rescued from the house; four other people were injured.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "BILA-22-UKRINFORM-2026-11-22",
@@ -12936,9 +12949,24 @@
           "corroboration"
         ],
         "notes": "Reports one man killed in the Nov. 22 attack in Bila Tserkva district and four injured. Distinguishes the Nov. 22 district fatality from the separate Nov. 25 attack in Bila Tserkva."
+      },
+      {
+        "source_id": "BILA-22-DSNS-SALIVONKY-2026-11-22",
+        "publisher": "State Emergency Service of Ukraine, Kyiv region",
+        "source_type": "official_social_post",
+        "published_at": "2026-11-22",
+        "url": "https://t.me/dsns_kyiv_region/20592",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Official Kyiv region DSNS Telegram post. Identifies Salivonky, Bila Tserkva district, as the site of the fatal house fire and reports one man killed and a woman rescued. Used to establish the settlement-level location and corroborate the one-death toll."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE-REV-001",
@@ -13944,7 +13972,7 @@
         "notes": "Ukraine Evidence Hub's original case-file page identifies the dossier as version 1, dated 24 November 2026. The explicit dossier version date is used as publication-date evidence; no publication time is stated."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING-REV-001",
@@ -15134,7 +15162,7 @@
         "notes": "Reports the daytime Nov. 26 attack on Odesa and its suburbs, the death of a 70-year-old man in hospital, and the prosecutor's update. It does not identify the victim's exact settlement."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK-REV-001",
@@ -15906,7 +15934,7 @@
       "region": "Vinnytsia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack in Vinnytsia region on Nov. 29 killed a man and a woman. A residential building was damaged and two minibuses caught fire nearby. The report did not identify the community or settlement.",
+    "incident_description": "Russian attack in Vinnytsia region on Nov. 29 killed a 34-year-old man and a 53-year-old woman, the mother of an injured woman. A residential building was damaged and two minibuses caught fire nearby. Official reports do not identify the settlement or community.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -15949,9 +15977,24 @@
           "incident_date"
         ],
         "notes": "Reuters' original article page displays November 29, 2026, 4:50 PM, with an update on Nov. 30. The page does not specify the timezone, so publication metadata is recorded at date-only precision."
+      },
+      {
+        "source_id": "VINNYTSIA-2026-11-29-NPU-1807",
+        "publisher": "National Police of Ukraine, Vinnytsia region",
+        "source_type": "official_statement",
+        "published_at": "2026-11-29T18:07:00+02:00",
+        "url": "https://vn.npu.gov.ua/news/vnaslidok-vorozhoi-ataky-na-vinnychchyni-ie-zahybli-ta-poranena-politsiia-pratsiuie-na-mistsi-podii",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration",
+          "location"
+        ],
+        "notes": "Official Vinnytsia regional police report, published Nov. 29 at 18:07, confirms two deaths, identifies a 34-year-old man and a 53-year-old woman, and describes the damaged home and two minibuses that caught fire. It does not name the settlement or community; geographic precision remains region-only."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK-REV-001",
@@ -16242,7 +16285,7 @@
     "incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS",
     "incident_date": "2026-12-01",
     "location": {
-      "settlement": null,
+      "settlement": "Nikopol",
       "district": "Nikopol district",
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
@@ -16295,7 +16338,7 @@
         "notes": "Reports one person killed in Nikopol district in the same regional attack sequence that began on the evening of Dec. 1, citing Hanzha."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS-REV-001",
@@ -17750,7 +17793,7 @@
         "notes": "Suspilne reports two Lancet strikes in Izium on Dec. 5. The earlier 13:15 strike caused property damage without reported casualties. The 14:45 strike killed one person and injured two."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE-REV-001",
@@ -17795,7 +17838,7 @@
         "notes": "The administration's 09:52 Telegram post reports a strike on a residential area in Khmelnytsky district, a hit on a residential building, one woman born in 1957 killed and another person injured. The exact settlement is not identified."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2026-12-08",
     "revision_history": [
       {
         "revision_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE-REV-001",
@@ -18099,7 +18142,7 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian guided aerial bomb struck the private residential sector of Izium on Dec. 7, killing two women aged 45 and 56. Kharkiv Regional Military Administration reported the deaths in successive updates.",
+    "incident_description": "A Russian guided aerial bomb struck the private residential sector of Izium on Dec. 7, killing two women aged 45 and 56 and injuring at least eight. Kharkiv Regional Military Administration head Oleh Synehubov reported the attack and subsequent casualty updates.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -18117,7 +18160,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "The 10:00 update reports a guided aerial bomb strike on the private residential sector and two deaths. The 10:31 update identified the dead as women aged 45 and 56. Later updates revised the number of injured and people affected, not the death toll."
+        "notes": "The 10:00 update reports a guided aerial bomb strike on the private residential sector and two deaths. The 10:31 update identified the dead as women aged 45 and 56. Subsequent regional-administration updates through 11:25 revised injury and affected-person figures, including at least eight injured; they did not change the death toll. The original 10:00 publication time is retained."
       }
     ],
     "last_verified_date": "2026-12-08",
@@ -18163,6 +18206,37 @@
           "victim_status"
         ],
         "notes": "Naftogaz reported a strike on one of its gas-production facilities in Kharkiv region, one employee killed at the scene and three employees injured, one seriously. The post does not identify the settlement."
+      },
+      {
+        "source_id": "NAFTOGAZ-KHARKIV-2026-12-07-WEB-1103",
+        "publisher": "Naftogaz",
+        "source_type": "official_company_statement",
+        "published_at": "2026-12-07T11:03:00+02:00",
+        "url": "https://www.naftogaz.com/en/news/russia-attacks-naftogaz-facilities-in-two-regions-killing-one-employee-and-injuring-three",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Official Naftogaz website report, published Dec. 7 at 11:03, confirms one employee killed at a gas-production facility in Kharkiv region and three injured. It does not identify the facility's settlement or district; geographic precision remains region-only. This corroborates the civilian workplace role."
+      },
+      {
+        "source_id": "NAFTOGAZ-KHARKIV-2026-12-07-1107",
+        "publisher": "Naftogaz, official Telegram statement",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-07T11:07:00+02:00",
+        "url": "https://t.me/NaftogazUA/3074",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Naftogaz reported one employee killed at the scene of the strike on its Kharkiv-region gas-production facility."
       }
     ],
     "last_verified_date": "2026-12-08",

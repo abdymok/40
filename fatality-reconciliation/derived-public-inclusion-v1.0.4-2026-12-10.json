@@ -178,26 +178,28 @@
     "operational_final_ledger_deaths": 572,
     "operational_accepted_incident_contribution": 572,
     "historical_inclusion_status_incident_counts": {
-      "included": 216,
+      "included": 219,
       "excluded": 23,
-      "indeterminate": 5
+      "indeterminate": 2
     },
     "historical_inclusion_component_totals": {
-      "included": 512,
-      "demonstrably_included": 500,
+      "included": 517,
+      "demonstrably_included": 505,
       "inferred_included": 12,
       "explicitly_excluded": 43,
-      "indeterminate": 12,
+      "indeterminate": 7,
       "unreconciled": 5
     },
-    "historical_indeterminate_deaths": 12,
+    "historical_indeterminate_deaths": 7,
     "historical_unreconciled_deaths": 5,
     "continuation_additions": {
       "incidents": 3,
       "documented_deaths": 5,
       "source_records": 6,
       "revision_records": 3,
-      "historical_dashboard_membership": "indeterminate_pending_checkpoint_reconciliation"
+      "historical_dashboard_membership": "included",
+      "public_minimum": "at least 523 through 2026-12-09",
+      "notes": "All five additions are reconciled to public-minimum updates: Vinnytsia +3 (518→521), Zaporizhia city +1 (521→522), Kanivske +1 (522→523)."
     }
   },
   "incidents": [
@@ -36904,18 +36906,24 @@
         "adjustment_reason": null
       },
       "historical_inclusion_assessment": {
-        "public_contribution_shown": null,
-        "proposed_public_inclusion": null,
-        "public_excess": null,
-        "ledger_only_remainder": null,
-        "status": "indeterminate",
-        "verification": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
-        "checkpoint_step_ids": [],
-        "notes": "Added to the v1.0.4 continuation from the current main incident ledger. The incident and death toll are source-supported. Incident-specific historical dashboard membership has not yet been reconciled to a dated checkpoint. The deaths are therefore kept indeterminate in this historical-inclusion layer, not excluded from the current accepted register.",
+        "public_contribution_shown": 3,
+        "proposed_public_inclusion": 3,
+        "public_excess": 0,
+        "ledger_only_remainder": 0,
+        "status": "included",
+        "verification": "method_page_and_commit_history",
+        "evidence_strength": "direct_update_text_and_ledger_record",
+        "checkpoint_step_ids": [
+          "STEP-518-521"
+        ],
+        "notes": "Three deaths were explicitly assigned to the Dec. 8 518→521 public-minimum increase. The source-updates register identifies the Vinnytsia incident and records a +3 public addition.",
         "ledger_effective_at": "2026-12-08",
-        "public_effective_revision_ids": [],
-        "public_effective_dates": []
+        "public_effective_revision_ids": [
+          "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK-REV-001"
+        ],
+        "public_effective_dates": [
+          "2026-12-08"
+        ]
       },
       "existing_derived_dataset_comparison": {
         "public_minimum_deaths": null,
@@ -36938,24 +36946,29 @@
         "note": "Accepted in the v1.0.4 continuation. Historical dashboard membership is assessed separately."
       },
       "historical_dashboard_inclusion": {
-        "status": "indeterminate",
-        "source_assessment_reported_amount": null,
-        "source_assessment_proposed_inclusion": null,
-        "included_amount": 0,
-        "demonstrably_included_amount": 0,
+        "status": "included",
+        "source_assessment_reported_amount": 3,
+        "source_assessment_proposed_inclusion": 3,
+        "included_amount": 3,
+        "demonstrably_included_amount": 3,
         "inferred_included_amount": 0,
         "explicitly_excluded_amount": 0,
-        "indeterminate_amount": 3,
+        "indeterminate_amount": 0,
         "unreconciled_amount": 0,
-        "source_assessment_reported_excess": null,
+        "source_assessment_reported_excess": 0,
         "component_accounting_status": "reconciled",
         "evidence_through_checkpoint": null,
-        "evidence_boundary_status": "not_recorded",
-        "evidence_status": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
-        "checkpoint_step_ids": [],
-        "source_assessment_status": "awaiting_historical_dashboard_checkpoint_reconciliation",
-        "notes": "The current main ledger supports the incident and death toll. No incident-specific dated dashboard checkpoint allocation has yet been reconciled for this continuation. The deaths remain indeterminate in historical dashboard inclusion and are not treated as excluded."
+        "evidence_boundary_status": "commit_level_step_reconciled",
+        "evidence_status": "source-updates.csv and direct chronology update text",
+        "evidence_strength": "direct_update_text_and_ledger_record",
+        "checkpoint_step_ids": [
+          "STEP-518-521"
+        ],
+        "source_assessment_status": "included_in_public_minimum",
+        "dashboard_commit_evidence": [
+          "e54a8a903a09d13fc25f6001282958cb3853ce24"
+        ],
+        "notes": "Three deaths were explicitly assigned to the Dec. 8 518→521 public-minimum increase. The source-updates register identifies the Vinnytsia incident and records a +3 public addition."
       },
       "allocation_record_ids": [],
       "transition_references": [],
@@ -37044,18 +37057,22 @@
         "adjustment_reason": null
       },
       "historical_inclusion_assessment": {
-        "public_contribution_shown": null,
-        "proposed_public_inclusion": null,
-        "public_excess": null,
-        "ledger_only_remainder": null,
-        "status": "indeterminate",
-        "verification": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
+        "public_contribution_shown": 1,
+        "proposed_public_inclusion": 1,
+        "public_excess": 0,
+        "ledger_only_remainder": 0,
+        "status": "included",
+        "verification": "method_page_and_commit_history",
+        "evidence_strength": "direct_update_text_and_ledger_record",
         "checkpoint_step_ids": [],
-        "notes": "Added to the v1.0.4 continuation from the current main incident ledger. The incident and death toll are source-supported. Incident-specific historical dashboard membership has not yet been reconciled to a dated checkpoint. The deaths are therefore kept indeterminate in this historical-inclusion layer, not excluded from the current accepted register.",
+        "notes": "The Dec. 8 Zaporizhia city death was separated from the Dec. 9 Kanivske fatality. The method-page update records the public minimum moving from 521 through Dec. 8 to 522, with this one-person incident.",
         "ledger_effective_at": "2026-12-08",
-        "public_effective_revision_ids": [],
-        "public_effective_dates": []
+        "public_effective_revision_ids": [
+          "UA-ZAP-ZAPORIZHIA-2026-12-08-REGIONAL-STRIKES-FATALITY-REV-001"
+        ],
+        "public_effective_dates": [
+          "2026-12-08"
+        ]
       },
       "existing_derived_dataset_comparison": {
         "public_minimum_deaths": null,
@@ -37078,24 +37095,27 @@
         "note": "Accepted in the v1.0.4 continuation. Historical dashboard membership is assessed separately."
       },
       "historical_dashboard_inclusion": {
-        "status": "indeterminate",
-        "source_assessment_reported_amount": null,
-        "source_assessment_proposed_inclusion": null,
-        "included_amount": 0,
-        "demonstrably_included_amount": 0,
+        "status": "included",
+        "source_assessment_reported_amount": 1,
+        "source_assessment_proposed_inclusion": 1,
+        "included_amount": 1,
+        "demonstrably_included_amount": 1,
         "inferred_included_amount": 0,
         "explicitly_excluded_amount": 0,
-        "indeterminate_amount": 1,
+        "indeterminate_amount": 0,
         "unreconciled_amount": 0,
-        "source_assessment_reported_excess": null,
+        "source_assessment_reported_excess": 0,
         "component_accounting_status": "reconciled",
         "evidence_through_checkpoint": null,
-        "evidence_boundary_status": "not_recorded",
-        "evidence_status": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
+        "evidence_boundary_status": "commit_level_step_reconciled",
+        "evidence_status": "method page and chronology commit history",
+        "evidence_strength": "direct_update_text_and_ledger_record",
         "checkpoint_step_ids": [],
-        "source_assessment_status": "awaiting_historical_dashboard_checkpoint_reconciliation",
-        "notes": "The current main ledger supports the incident and death toll. No incident-specific dated dashboard checkpoint allocation has yet been reconciled for this continuation. The deaths remain indeterminate in historical dashboard inclusion and are not treated as excluded."
+        "source_assessment_status": "included_in_public_minimum",
+        "dashboard_commit_evidence": [
+          "b99ebce311571b1c78c1d202fae6d3d90342616d"
+        ],
+        "notes": "The Dec. 8 Zaporizhia city death was separated from the Dec. 9 Kanivske fatality. The method-page update records the public minimum moving from 521 through Dec. 8 to 522, with this one-person incident."
       },
       "allocation_record_ids": [],
       "transition_references": [],
@@ -37169,18 +37189,22 @@
         "adjustment_reason": null
       },
       "historical_inclusion_assessment": {
-        "public_contribution_shown": null,
-        "proposed_public_inclusion": null,
-        "public_excess": null,
-        "ledger_only_remainder": null,
-        "status": "indeterminate",
-        "verification": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
+        "public_contribution_shown": 1,
+        "proposed_public_inclusion": 1,
+        "public_excess": 0,
+        "ledger_only_remainder": 0,
+        "status": "included",
+        "verification": "method_page_and_commit_history",
+        "evidence_strength": "direct_update_text_and_ledger_record",
         "checkpoint_step_ids": [],
-        "notes": "Added to the v1.0.4 continuation from the current main incident ledger. The incident and death toll are source-supported. Incident-specific historical dashboard membership has not yet been reconciled to a dated checkpoint. The deaths are therefore kept indeterminate in this historical-inclusion layer, not excluded from the current accepted register.",
+        "notes": "The Dec. 9 Kanivske driver is distinct from the Dec. 8 Zaporizhia city fatality. The method-page update records the public minimum moving from 522 to 523 through Dec. 9.",
         "ledger_effective_at": "2026-12-09",
-        "public_effective_revision_ids": [],
-        "public_effective_dates": []
+        "public_effective_revision_ids": [
+          "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE-REV-001"
+        ],
+        "public_effective_dates": [
+          "2026-12-09"
+        ]
       },
       "existing_derived_dataset_comparison": {
         "public_minimum_deaths": null,
@@ -37203,24 +37227,28 @@
         "note": "Accepted in the v1.0.4 continuation. Historical dashboard membership is assessed separately."
       },
       "historical_dashboard_inclusion": {
-        "status": "indeterminate",
-        "source_assessment_reported_amount": null,
-        "source_assessment_proposed_inclusion": null,
-        "included_amount": 0,
-        "demonstrably_included_amount": 0,
+        "status": "included",
+        "source_assessment_reported_amount": 1,
+        "source_assessment_proposed_inclusion": 1,
+        "included_amount": 1,
+        "demonstrably_included_amount": 1,
         "inferred_included_amount": 0,
         "explicitly_excluded_amount": 0,
-        "indeterminate_amount": 1,
+        "indeterminate_amount": 0,
         "unreconciled_amount": 0,
-        "source_assessment_reported_excess": null,
+        "source_assessment_reported_excess": 0,
         "component_accounting_status": "reconciled",
         "evidence_through_checkpoint": null,
-        "evidence_boundary_status": "not_recorded",
-        "evidence_status": "awaiting_dashboard_checkpoint_reconciliation",
-        "evidence_strength": "official_or_corroborated_incident_sources",
+        "evidence_boundary_status": "commit_level_step_reconciled",
+        "evidence_status": "method page and chronology commit history",
+        "evidence_strength": "direct_update_text_and_ledger_record",
         "checkpoint_step_ids": [],
-        "source_assessment_status": "awaiting_historical_dashboard_checkpoint_reconciliation",
-        "notes": "The current main ledger supports the incident and death toll. No incident-specific dated dashboard checkpoint allocation has yet been reconciled for this continuation. The deaths remain indeterminate in historical dashboard inclusion and are not treated as excluded."
+        "source_assessment_status": "included_in_public_minimum",
+        "dashboard_commit_evidence": [
+          "14d1bda0ef030a6af17670dd2dd69ca4a27bc55d",
+          "b99ebce311571b1c78c1d202fae6d3d90342616d"
+        ],
+        "notes": "The Dec. 9 Kanivske driver is distinct from the Dec. 8 Zaporizhia city fatality. The method-page update records the public minimum moving from 522 to 523 through Dec. 9."
       },
       "allocation_record_ids": [],
       "transition_references": [],
@@ -45536,12 +45564,14 @@
   "continuation_snapshot": {
     "repository": "abdymok/40",
     "branch": "main",
-    "commit_sha": "6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d",
+    "commit_sha": "7c203c560df306703fe02cc238073c09915a0149",
     "captured_date": "2026-12-10",
     "incident_count": 244,
     "documented_deaths": 572,
     "source_records": 757,
     "revision_records": 321,
-    "note": "Continuation source ledger. The v1.0.3 pinned source snapshot and all its historical component assessments remain preserved."
+    "note": "Current main branch head at the time of the continuation. The v1.0.3 pinned source snapshot and its historical component assessments remain preserved.",
+    "public_minimum": "at least 523",
+    "public_minimum_as_of": "2026-12-09"
   }
 }

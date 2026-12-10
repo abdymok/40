@@ -1,0 +1,30 @@
+name: Validate v1.0.4 fatality register
+
+on:
+  push:
+    branches:
+      - fatality-register-v1.0.4-continuation-2026-12-10
+    paths:
+      - 'fatality-reconciliation/derived-public-inclusion-v1.0.4-2026-12-10.json'
+      - 'scripts/validate_derived_public_inclusion_v1_0_4.py'
+      - '.github/workflows/validate-fatality-v1.0.4.yml'
+  pull_request:
+    paths:
+      - 'fatality-reconciliation/derived-public-inclusion-v1.0.4-2026-12-10.json'
+      - 'scripts/validate_derived_public_inclusion_v1_0_4.py'
+      - '.github/workflows/validate-fatality-v1.0.4.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate v1.0.4 semantic invariants
+        run: python3 scripts/validate_derived_public_inclusion_v1_0_4.py

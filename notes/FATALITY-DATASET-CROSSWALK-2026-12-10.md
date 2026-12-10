@@ -5,10 +5,10 @@
 There are three distinct fatality data states in `40`. Do not merge their totals or use their files interchangeably.
 
 1. The v1.0.3 derived public-inclusion dataset is an immutable Dec. 9 review snapshot, pinned to a Dec. 8 ledger snapshot: 241 incidents / 567 documented deaths / 751 sources / 318 revisions.
-2. The current `main` incident ledger now includes the Dec. 9 Chernihiv shopping-centre fatality: 245 incidents / 573 documented deaths / 759 sources / 322 revisions. The Method page records a provisional public minimum of 523 through Dec. 9. The Chernihiv death's historical public-minimum contribution remains indeterminate.
+2. The current `main` incident ledger now includes the Dec. 9 Chernihiv and Sloviansk fatality additions: 247 incidents / 575 documented deaths / 761 sources / 324 revisions. The Method page records a provisional public minimum of 525 through Dec. 10. The Chernihiv death's historical public-minimum contribution remains indeterminate.
 3. PR #196 is a separate draft crosswalk branch, not merged and currently conflicting with `main`: 243 incidents / 572 documented deaths / 759 sources / 320 revisions through Dec. 7.
 
-The current main ledger is two records and one documented death larger than PR #196. Their 241 common incident IDs retain matching documented-death values. PR #196 has two records absent from main (Kyiv Dec. 1, four unresolved deaths; Fastiv district Dec. 3, one unresolved death). Main has four records absent from the PR (Vinnytsia Dec. 8, three deaths; Zaporizhia Dec. 8, one; Kanivske Dec. 9, one; Chernihiv Dec. 9, one). Thus PR-only records total five deaths and main-only records total six. Do not net these differences or merge the PR blindly.
+The current main ledger has six records / eight deaths absent from PR #196, while PR #196 has two records / five deaths absent from main. Their 241 common incident IDs retain matching documented-death values. The main-only records are Vinnytsia (three deaths), Zaporizhia (one), Kanivske (one), Chernihiv (one), and two separate Sloviansk accounting records (one identified FAB-250-strike death and one citywide residual). Do not net these differences or merge the PR blindly.
 
 ## 1. Immutable v1.0.3 snapshot
 
@@ -40,16 +40,18 @@ The embedded JSON validation summary reports structural pass with documented sem
 - Blob on `main`: `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`
 - Current structural inventory before the Dec. 10 Chernihiv addition: 244 records, 572 final documented deaths, 757 source records and 321 revisions. This is the pre-Stage-364 comparison baseline, not the current inventory.
 - Latest incident date: Dec. 9, 2026.
-- Current Method page: provisional public minimum 523 through Dec. 9.
+- Current Method page: provisional public minimum 525 through Dec. 10.
 
-The three records present in current `main` but absent from PR #196 are:
+The six records present in current `main` but absent from PR #196 are:
 
 | Incident | Date | Deaths | Classification |
 |---|---|---:|---|
 | Vinnytsia civilian infrastructure attack | Dec. 8 | 3 | Civilian |
 | Zaporizhia city fatality | Dec. 8 | 1 | Civilian |
 | Kanivske civilian car strike | Dec. 9 | 1 | Civilian |
-| **Total** | | **5** | |
+| Sloviansk FAB-250 residential airstrikes | Dec. 9 | 1 | Civilian |
+| Sloviansk citywide residual | Dec. 9 | 1 | Civilian |
+| **Total** | | **8** | |
 
 The two records present in PR #196 but absent from current `main` are:
 
@@ -59,7 +61,7 @@ The two records present in PR #196 but absent from current `main` are:
 | Fastiv district apartment-building strike | Dec. 3 | 1 | Unresolved |
 | **Total** | | **5** | |
 
-The two sets each total five documented deaths, but their scope classifications and evidentiary treatment differ. The 241 shared incident IDs have no documented-death toll differences in the comparison performed. This check did not assert that every other field in the shared records is byte-identical.
+The PR-only set totals five deaths; the main-only set totals eight. Their scope classifications and evidentiary treatment differ. The 241 shared incident IDs have no documented-death toll differences in the comparison performed. This check did not assert that every other field in the shared records is byte-identical.
 
 ## 3. PR #196 — do not merge blindly
 
@@ -113,3 +115,12 @@ The v1.0.4 embedded snapshot now has exact incident-ID and count parity with the
 2. Pin the Ladder to an explicit current data snapshot and link its Chernihiv detail to the canonical incident record. Keep historical dashboard membership separate.
 3. Create a new dated derived snapshot only after the record-level crosswalk is reconciled. Keep v1.0.3 immutable.
 4. Pin the Ladder to one explicitly named measure and snapshot date.
+
+
+## Stage 365 addendum — Dec. 10 Sloviansk reconciliation
+
+The current main ledger is 247 incidents / 575 documented deaths / 761 sources / 324 revisions. The public minimum is 525 through Dec. 10. Two Dec. 9 Sloviansk deaths were added: one woman killed in the FAB-250 strikes on residential areas, reported by Ukrinform citing Sloviansk City Military Administration head Vadym Liakh; and one additional death retained as a citywide residual from the Donetsk Regional Military Administration's Dec. 10 two-death total. The residual is not assigned to the known strike or a damaged asset because the regional post does not identify its site or attack. The Chernihiv death remains a separate indeterminate historical-membership question. The immutable v1.0.3 release remains 241 / 567 / 751 / 318.
+
+The raw arithmetic difference is 575 − 525 = 50. It remains an arithmetic difference, not an identified list of missing deaths.
+
+The current fatality dataset consumed by The Ladder is the working-register snapshot, not v1.0.3. The Ladder bundle was refreshed from ukraine-war-register main commit ed8a595586cc46d343fd9218d5d492873ef8dd0b; all four primary JSON feeds and source inventory v1.3 were copied byte-for-byte. The current public URL remains https://abdymok.github.io/the-ladder/?v=20261210f.

@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "fatality-reconciliation" / "derived-public-inclusion-v1.0.4-2026-12-09.json"
+DATA = ROOT / "fatality-reconciliation" / "derived-public-inclusion-v1.0.4-2026-12-10.json"
 ALLOWED_HISTORICAL = {"included", "excluded", "indeterminate"}
 ALLOWED_SCOPE = {
     "civilian",

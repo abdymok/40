@@ -140,22 +140,43 @@ def validate(path):
             if published is not None and not valid_date(published, allow_datetime=True):
                 errors.append(f"{label}/{sid}: invalid published_at date/time")
 
-        source_types = {source.get("source_type") for source in sources}
-        has_official = bool(source_types & {
-            "official_statement", "official_social_post", "official_company_statement"
-        })
-        has_media = "news_report" in source_types
-        has_monitoring = bool(source_types & {"international_monitoring_report", "case_file"})
-        has_project_record = "project_record" in source_types
-        if has_official and has_media:
+        # Evidence classification describes the sources that support the
+        # fatality count, not every source that documents the wider incident.
+        # A police or other official report may establish the attack, date,
+        # and location without confirming a death. Such a source must not
+        # upgrade a media-reported fatality to official_and_media.
+        death_supports = {"death_count", "count_revision"}
+        official_death = any(
+            source.get("source_type") in {
+                "official_statement", "official_social_post",
+                "official_company_statement"
+            } and bool(set(source.get("supports", [])) & death_supports)
+            for source in sources
+        )
+        media_death = any(
+            source.get("source_type") == "news_report"
+            and bool(set(source.get("supports", [])) & death_supports)
+            for source in sources
+        )
+        monitoring_death = any(
+            source.get("source_type") in {"international_monitoring_report", "case_file"}
+            and bool(set(source.get("supports", [])) & death_supports)
+            for source in sources
+        )
+        project_death = any(
+            source.get("source_type") == "project_record"
+            and bool(set(source.get("supports", [])) & death_supports)
+            for source in sources
+        )
+        if official_death and media_death:
             expected_evidence = "official_and_media"
-        elif has_official:
+        elif official_death:
             expected_evidence = "official_only"
-        elif has_media:
+        elif media_death:
             expected_evidence = "media_reported"
-        elif has_monitoring:
+        elif monitoring_death:
             expected_evidence = "monitoring_or_case_file"
-        elif has_project_record:
+        elif project_death:
             expected_evidence = "project_record_only"
         else:
             expected_evidence = "unverified"

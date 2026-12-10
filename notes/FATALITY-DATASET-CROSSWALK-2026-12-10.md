@@ -74,7 +74,7 @@ The crosswalk branch contains a different two-record set from current `main`. Pr
 
 ## 4. Handover documents refreshed
 
-The previous current-main `fatality-ledger/README.md` and `RESUME-HERE.md` described Stage 339 and the Dec. 5 inventory of 238 records / 563 deaths / 748 sources / 315 revisions. Those figures are superseded by the Dec. 8–9 main-branch additions.
+The previous current-main `fatality-ledger/README.md` and `RESUME-HERE.md` described Stage 339 and the Dec. 5 inventory of 238 records / 563 deaths / 748 sources / 315 revisions. Those figures are superseded by the Dec. 8–10 main-branch additions.
 
 The cleanup now:
 - refreshed [`fatality-ledger/RESUME-HERE.md`](../fatality-ledger/RESUME-HERE.md) with the Dec. 10 main-branch inventory, current public minimum, latest data commits, validator runs and the PR #196 divergence;
@@ -87,17 +87,17 @@ The old counts remain in the historical log for audit continuity. They are not c
 
 The current `the-ladder` main-branch candidate, [`the-ladder-v1.0.4.html`](https://github.com/abdymok/the-ladder/blob/main/the-ladder-v1.0.4.html), embeds its own data array. It contains 245 incidents and 573 accepted contributions through Dec. 9. It is not consuming the three infrastructure archive-pointer JSON files.
 
-A record-level ID comparison shows:
-- All 244 current-main ledger incident IDs are present in the Ladder.
-- For those 244 shared records, the Ladder's accepted-contribution values match the main ledger's documented-death values.
-- The Ladder has one additional record: `UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE`, one accepted contribution, absent from current `40/main:fatality-ledger/incidents.json` and the current chronology/Method page.
-- The Ladder marks this Chernihiv death as accepted in the working register while historical dashboard membership remains indeterminate. It must not be silently added to the public minimum.
+A fresh record-level comparison after Stage 364 shows exact parity:
+- All 245 current-main ledger incident IDs are present in the Ladder.
+- All 245 Ladder IDs match the ledger's `documented_deaths` values exactly.
+- Both datasets contain 245 records and 573 deaths/contributions.
+- The Chernihiv record is now present in the canonical `40/main:fatality-ledger/incidents.json` with Reuters and National Police source URLs. Its historical public-minimum membership remains indeterminate and it is not added to the public minimum.
 
 The v1.0.4 record description originally called the victim a girl. Reuters reports that a woman's body was recovered from the rubble. The main HTML and the working-branch copy have been corrected to say woman. See [Reuters, Dec. 9](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/).
 
 The Ladder repository now has a [README](https://github.com/abdymok/the-ladder/blob/main/README.md) and a [data-source reconciliation note](https://github.com/abdymok/the-ladder/blob/main/DATA-SOURCE-RECONCILIATION-2026-12-10.md). The v1.0.4 file on main and the file on branch `ladder-v1.0.4-data-refresh-2026-12-10` now have identical content, although their branch histories remain diverged. The v1.0.3 crimson `index.html` remains on `preview-v1.0.3-2026-12-09` and contains 241 / 567 through Dec. 7. Main has no root `index.html`, and the active Pages publishing source has not been verified.
 
-The v1.0.4 embedded snapshot is therefore a useful working view, not yet a fully reconciled, reproducible data release. Reuters directly reports the death and attributes recovery of the woman's body to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 official update confirms the shopping-centre strike and 16 injuries but predates confirmation of the death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered. Decide whether to add the record to the canonical source ledger on the strength of Reuters plus the official police incident report. Keep its historical dashboard membership indeterminate unless a later dated checkpoint supports inclusion.
+The v1.0.4 embedded snapshot now has exact incident-ID and count parity with the current ledger, but remains an inline HTML data array rather than a reproducible, pinned JSON release. Reuters directly reports the death and attributes recovery of the woman's body to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 official update confirms the shopping-centre strike and 16 injuries but predates confirmation of the death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered. The incident is in the canonical ledger; only its historical public-minimum membership remains indeterminate.
 
 ## 6. Illustration rules
 
@@ -105,11 +105,11 @@ The v1.0.4 embedded snapshot is therefore a useful working view, not yet a fully
 - Do not use v1.0.3 to imply the current Dec. 9 public minimum is 518; the current Method page says 523.
 - Do not use the v1.0.3 legacy 471 / 46 bridge fields as visualization totals.
 - If the Ladder is meant to show the latest working ledger, use a separately versioned and validated derived snapshot built from the current ledger, not a silent edit to v1.0.3.
-- Keep the public minimum (523), the incident-ledger final toll (572) and the v1.0.3 pinned snapshot (567) as separate measures.
+- Keep the public minimum (523), the current incident-ledger final toll (573) and the immutable v1.0.3 pinned snapshot (567) as separate measures.
 
 ## Next steps
 
 1. Reconcile PR #196's two unresolved records against current `main` and preserve the evidence-based disposition.
-2. Reconcile the existing Ladder v1.0.4 Chernihiv Dec. 9 record against the newly updated canonical ledger and pin the Ladder to an explicit current data snapshot. Keep historical dashboard membership separate.
+2. Pin the Ladder to an explicit current data snapshot and link its Chernihiv detail to the canonical incident record. Keep historical dashboard membership separate.
 3. Create a new dated derived snapshot only after the record-level crosswalk is reconciled. Keep v1.0.3 immutable.
 4. Pin the Ladder to one explicitly named measure and snapshot date.

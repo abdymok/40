@@ -2,7 +2,7 @@
 """Validate semantic invariants of the v1.0.4 operational derived register.
 
 Run from repository root:
-    python3 scripts/validate_derived_public_inclusion_v1_0_3.py
+    python3 scripts/validate_derived_public_inclusion_v1_0_4.py
 """
 from __future__ import annotations
 
@@ -39,12 +39,12 @@ def integer(value: object) -> bool:
 
 def main() -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
-    if data.get("dataset_version") != "1.0.3":
-        fail("dataset_version must be 1.0.3")
+    if data.get("dataset_version") != "1.0.4":
+        fail("dataset_version must be 1.0.4")
     incidents = data.get("incidents", [])
     ids = [x.get("incident_id") for x in incidents]
     if len(ids) != 244 or len(ids) != len(set(ids)) or not all(ids):
-        fail("expected 241 incidents with present, unique IDs")
+        fail("expected 244 incidents with present, unique IDs")
 
     source_ids: list[str] = []
     revision_ids: list[str] = []
@@ -151,16 +151,38 @@ def main() -> int:
                 fail(f"missing revision ID: {incident_id}")
 
     if len(source_ids) != 757 or len(source_ids) != len(set(source_ids)):
-        fail("expected 751 globally unique source IDs")
+        fail("expected 757 globally unique source IDs")
     if len(revision_ids) != 321 or len(revision_ids) != len(set(revision_ids)):
-        fail("expected 318 globally unique revision IDs")
+        fail("expected 321 globally unique revision IDs")
+
+    continuation_ids = {
+        "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK",
+        "UA-ZAP-ZAPORIZHIA-2026-12-08-REGIONAL-STRIKES-FATALITY",
+        "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
+    }
+    by_id = {x["incident_id"]: x for x in incidents}
+    if not continuation_ids.issubset(by_id):
+        fail("one or more v1.0.4 continuation additions are missing")
+    for incident_id in continuation_ids:
+        incident = by_id[incident_id]
+        historical = incident["historical_dashboard_inclusion"]
+        if (historical.get("status") != "included"
+            or historical.get("demonstrably_included_amount") != incident["documented_deaths"]
+            or historical.get("indeterminate_amount") != 0):
+            fail(f"continuation addition lacks demonstrable public-minimum inclusion: {incident_id}")
+    continuation = data.get("continuation_snapshot", {})
+    if (continuation.get("commit_sha") != "7c203c560df306703fe02cc238073c09915a0149"
+        or continuation.get("incident_count") != 244
+        or continuation.get("documented_deaths") != 572
+        or continuation.get("public_minimum") != "at least 523"):
+        fail("v1.0.4 continuation snapshot metadata does not match the reconciled source")
 
     if sum(x["final_ledger_toll"]["value"] for x in incidents) != 572:
-        fail("final ledger tolls must sum to 567")
-    if sum(x["accepted_incident_contribution"]["value"] for x in incidents) != 567:
-        fail("accepted incident contribution must sum to 567")
-    if sum(totals[field] for field in COMPONENTS) != 567:
-        fail("historical inclusion components must sum to 567")
+        fail("final ledger tolls must sum to 572")
+    if sum(x["accepted_incident_contribution"]["value"] for x in incidents) != 572:
+        fail("accepted incident contribution must sum to 572")
+    if sum(totals[field] for field in COMPONENTS) != 572:
+        fail("historical inclusion components must sum to 572")
     if totals["demonstrably_included_amount"] + totals["inferred_included_amount"] != totals["included_amount"]:
         fail("demonstrable and inferred included amounts do not reconcile")
 
@@ -192,6 +214,13 @@ def main() -> int:
         fail("summary indeterminate total does not match incident records")
     if summary.get("historical_unreconciled_deaths") != totals["unreconciled_amount"]:
         fail("summary unreconciled total does not match incident records")
+
+    if (summary.get("operational_incidents") != 244
+        or summary.get("operational_final_ledger_deaths") != 572
+        or summary.get("operational_accepted_incident_contribution") != 572
+        or summary.get("operational_source_records") != 757
+        or summary.get("operational_revision_records") != 321):
+        fail("v1.0.4 operational working-register totals do not match")
 
     licence = data.get("licence", {})
     if licence.get("short_name") != "CC BY 4.0" or licence.get("url") != "https://creativecommons.org/licenses/by/4.0/":

@@ -18223,5 +18223,82 @@
         "ledger_effective_at": "2026-12-08"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Kanivske",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck a civilian car in Kanivske, Bilenkivska community, Zaporizhia district, on Dec. 9, killing its 70-year-old driver. The car burned out completely. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin reported the death. Ivan Fedorov's regional daily summary the same morning reported one person killed and 11 injured in attacks on Zaporizhia and the surrounding district. The two reports are treated as the same death, not separate casualties.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-FEDOROV-2026-12-09-49432",
+        "publisher": "Ivan Fedorov, head of Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-09T06:59:00+02:00",
+        "url": "https://t.me/ivan_fedorov_zp/49432",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Fedorov's regional daily summary reported one person killed and 11 injured in attacks on Zaporizhia and Zaporizhia district. The subsequent report by acting head Mykhailo Semikin identifies the fatality as a 70-year-old man killed in Kanivske. The two reports are treated as the same death."
+      },
+      {
+        "source_id": "ZAP-KANIVSKE-INTERFAX-2026-12-09-1015",
+        "publisher": "Interfax-Ukraine, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-09T10:15:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1249379.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports that Russian forces struck a civilian car in Kanivske, killing its 70-year-old driver. The vehicle burned completely. The report attributes the information to acting head of Zaporizhia Regional Military Administration Mykhailo Semikin."
+      },
+      {
+        "source_id": "ZAP-KANIVSKE-UP-2026-12-09-1029",
+        "publisher": "Ukrainska Pravda, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-09T10:29:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/12/09/8066828/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independently published the regional administration's report that a 70-year-old man was killed when Russian forces struck his civilian car in Kanivske on Dec. 9."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE-REV-001",
+        "recorded_at": "2026-12-09T10:15:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after the acting head of Zaporizhia Regional Military Administration reported that Russian forces struck a civilian car in Kanivske, killing its 70-year-old driver. Fedorov's regional daily summary reported one death and 11 injuries the same morning. The later specific report identifies that same death. The two reports are not counted separately.",
+        "source_ids": [
+          "ZAP-OVA-FEDOROV-2026-12-09-49432",
+          "ZAP-KANIVSKE-INTERFAX-2026-12-09-1015",
+          "ZAP-KANIVSKE-UP-2026-12-09-1029"
+        ],
+        "ledger_effective_at": "2026-12-09"
+      }
+    ]
   }
 ]

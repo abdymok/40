@@ -1,54 +1,48 @@
-# Reconciliation resume marker — start here
+# Reconciliation resume marker — 10 December 2026
 
-Date: Dec. 5, 2026  
-Current completed checkpoint: [Stage 339](STAGE-339-CHECKPOINT.md)  
-Latest sampled-record audit: [2026-W53 second review](reviews/2026-W53.md)  
-Previous sampled-record audits: [W52](reviews/2026-W52.md) · [W51](reviews/2026-W51.md) · [W50](reviews/2026-W50.md) · [W49](reviews/2026-W49.md)
+This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
-## Do not repeat
+## Current main inventory
 
-Stages 331–339 remain complete. Stage 336 corrects a separate Dec. 4 source/incident mismatch. Stage 338 adds two Dec. 5 Zaporizhia incidents and reconciles the Dec. 5 Kyiv alert intervals. Do not repeat these checks or the earlier historical-lead research and W49/W50/W51/W52/W53 samples unless new, specific evidence appears.
+- Canonical file: [`incidents.json`](incidents.json)
+- Current blob: `6de9d26f107bd5b7875af2a1ba3e7a7aa8f61c1d`
+- 244 incident records
+- 572 final documented deaths
+- 757 source records
+- 321 revision records
+- Latest incident date: Dec. 9, 2026
+- Provisional public minimum: 523 through Dec. 9, 2026, as recorded on the [Method page](../method/index.html).
 
-Completed through Stage 339:
-- Stage 339 adds six previously omitted fatality incidents from Dec. 4–5. Six confirmed civilian deaths raise the public minimum to 513. One Izium death remains scope unresolved and is recorded in the ledger but excluded from the public minimum. The ledger contains 563 deaths across 238 records and 748 sources. Six revisions bring the revision history to 315 entries. The raw difference is 50. See [Stage 339](STAGE-339-CHECKPOINT.md).
-- Stage 337 added one civilian death in the Dec. 5 Khmelnytsky district residential strike, with the exact settlement left unspecified.
-- Stage 338 added four deaths in the Dec. 5 Shevchenkivsky district residential strike in Zaporizhia and two deaths near the former underground school shelter in Balabyne. The OVA's successive residential toll updates were counted once. Six deaths were added to both public and ledger totals.
-- Stage 338 reconciled the Dec. 5 Kyiv alerts: 03:39–09:21, 09:49–10:06 and 13:50–14:04. The 06:13 and 06:42 changes were transitions within the first alert. The count is 443 completed alerts and cumulative duration 355:02:46 through 14:04.
+The Dec. 8–9 additions are in the main-branch commits:
+- [Vinnytsia civilian infrastructure attack, Dec. 8](https://github.com/abdymok/40/commit/e54a8a903a09d13fc25f6001282958cb3853ce24)
+- [Dec. 9 fatality reconciliation and chronology advance](https://github.com/abdymok/40/commit/14d1bda0ef030a6af17670dd2dd69ca4a27bc55d)
+- [Separate Dec. 8 Zaporizhia death from Dec. 9 Kanivske fatality](https://github.com/abdymok/40/commit/b99ebce311571b1c78c1d202fae6d3d90342616d)
 
-Completed through Stage 335:
-- Closed the stale Kramatorsk Oct. 9 lead against the already-recorded incident and Stage 138 historical-membership finding. No additional death.
-- Closed the Kharkiv Oct. 19–25 weekly-aggregate research sweep at the evidence limit. One city death is matched to the existing Oct. 24 Novobavarsky incident; two deaths remain unallocated. No placeholder incidents or toll additions.
-- Completed the deterministic 10-record ISO 2026-W49, W50, W51, W52 and W53 second-review samples. Exact sample IDs and findings are in their review logs.
-- W50 added prosecutor-sourced Ukrinform corroboration to the Odesa Nov. 13 record and retained the Balakliia Nov. 16 preliminary-death evidence exception.
-- W51 added an Evidence Hub source identifying Dnipro's additional Nov. 16 victim as a 54-year-old man, while preserving the unknown strike/site.
-- W51 documented the Dec. 2 Kyiv discrepancy: the mayor's later total was nine, while the Interior Ministry and State Emergency Service reported ten. The tenth death remains unattributed and is not added.
-- W51 reviewed the Lozova Oct. 22 market discrepancy: five local deaths versus four OHCHR-verified. No public-minimum addition.
-- W52 retained the unknown exact time of death for the two Zolota Balka victims, the unresolved Novobavarsky Telegram post identity and the unspecified identity/military status of the Dnipro Dec. 1 office victim.
-- W52 reconfirmed the Kramatorsk Oct. 8 car-strike deaths as an established exclusion from the historical public subtotal.
-- W53 added direct police corroboration for Orikhiv and media corroboration for the Kyiv Solomiansky and Odesa-region incidents.
-- W53 removed unsupported district specificity from the Chernihiv regional record and unsupported settlement specificity from the Odesa-region record.
-- W53 rechecked the Kramatorsk Nov. 24 off-duty rescuer against the earlier same-day regional casualty summary. The summary predates the rescuer's 13:40 fatal attack.
-- Corrected the Kramatorsk Oct. 22/23 source assignment and added the separate Oct. 23 City Council source record in Stage 331.
-- Regenerated the incident CSV after each data change. W53 exact parity and all validations must be confirmed before closure.
+The fatality-ledger validator passed on the last two ledger commits:
+- [Run 48453357501](https://github.com/abdymok/40/actions/runs/48453357501)
+- [Run 48453759740](https://github.com/abdymok/40/actions/runs/48453759740)
 
-## Exact resume point
+## Do not conflate these datasets
 
-1. Stage 339 is complete. Do not repeat the six fatality additions or Stages 336–338 absent new evidence. The six new incidents, ledger records, CSV exports, daily totals and public minimum were reconciled together. Stage 338's Zaporizhia records and Kyiv alert intervals remain complete.
-2. The final PR #182 head passed fatality-ledger and revision-history validation, exact CSV parity, chronology validation and the GitLab backup. All 748 source IDs and 315 revision IDs are unique. The PR remains open and unmerged, so Pages deployment has not run.
-3. The next scheduled deterministic weekly second-review sample is ISO 2027-W01, seed 202701, using `scripts/sample_for_review.py`. Confirm the population and saved W53 sample before selecting it.
-4. Keep chronology publication work separate from ledger reconciliation.
+- The v1.0.3 review release is immutable and pinned to 241 incidents / 567 deaths / 751 sources / 318 revisions. It is not the current main ledger. See [the fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md).
+- The current main ledger is 244 / 572 / 757 / 321.
+- The public running minimum is a separate historical measure: 523 through Dec. 9.
+- PR #196 is an open draft, conflicting with main. It contains two unresolved records absent from main; main contains three later confirmed civilian records absent from the PR. Do not merge or force-push. The exact five-record comparison is documented in the crosswalk note.
 
-## Current inventory after Stage 339
+## Next work
 
-- 238 incident records
-- 748 source records
-- 563 final documented deaths in the incident ledger
-- 315 revision entries (256 with non-null `ledger_effective_at`, 59 null)
-- Public running minimum: 513 through Dec. 5
-- Net difference: 50 (the pre-existing 49-death arithmetic bridge plus one scope-unresolved Izium death)
-
-No death toll, revision value or public subtotal changed in Stage 335. Recalculate these figures from the ledger after later stages.
+1. Reconcile the two PR #196-only unresolved records against current main and the available evidence. Keep the five-record difference explicit; do not net the counts.
+2. Review the chronology-to-ledger crosswalk against the current main incident IDs and Dec. 8–9 additions.
+3. Decide whether to create a new dated derived public-inclusion snapshot from current main for the Ladder. Keep v1.0.3 unchanged.
+4. Before changing ledger data, inspect the exact source and revision chain. Preserve final toll, public contribution and historical inclusion as separate measures.
+5. Regenerate the CSV exports after any ledger edit. Run:
+   ```bash
+   python3 scripts/validate_fatality_ledger.py
+   python3 scripts/export_fatality_ledger.py --check
+   python3 scripts/check_chronology.py
+   ```
+   Then verify the corresponding GitHub Actions checks and any deployment.
 
 ## Re-entry rule
 
-Start from this marker, then read Stage 335 and the W53 review log. Do not redo Stages 289–335. Reopen a closed historical lead only on new, specific evidence that could change its disposition. Keep chronology publication work separate from ledger reconciliation.
+Start with this file, then read [the Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md) and [PR #196](https://github.com/abdymok/40/pull/196). Do not use the superseded Dec. 5 inventory in the archived resume marker or the historical sections of the README as current figures.

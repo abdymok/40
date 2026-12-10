@@ -28,7 +28,7 @@ The fatality-ledger validator passed on the last two ledger commits:
 - The v1.0.3 review release is immutable and pinned to 241 incidents / 567 deaths / 751 sources / 318 revisions. It is not the current main ledger. See [the fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md).
 - The current main ledger is 245 / 573 / 759 / 322. The Dec. 9 Chernihiv fatality is documented in the ledger, but its historical public-minimum contribution remains indeterminate; the public minimum remains 523.
 - The public running minimum is a separate historical measure: 523 through Dec. 9.
-- PR #196 is an open draft, conflicting with main. It contains two unresolved records absent from main; main contains three later confirmed civilian records absent from the PR. Do not merge or force-push. The exact five-record comparison is documented in the crosswalk note.
+- PR #196 is an open draft, conflicting with main. It contains two unresolved records / five deaths absent from main; main contains four later confirmed civilian records / six deaths absent from the PR, including the Dec. 9 Chernihiv addition. The 241 shared IDs have matching death values. Do not merge or force-push. The six-record divergence is documented in the crosswalk note.
 
 ## Dec. 10 update — Stage 364
 

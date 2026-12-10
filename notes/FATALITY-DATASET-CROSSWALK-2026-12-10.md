@@ -5,7 +5,7 @@
 There are three distinct fatality data states in `40`. Do not merge their totals or use their files interchangeably.
 
 1. The v1.0.3 derived public-inclusion dataset is an immutable Dec. 9 review snapshot, pinned to a Dec. 8 ledger snapshot: 241 incidents / 567 documented deaths / 751 sources / 318 revisions.
-2. The current `main` incident ledger is later and includes the Dec. 8–9 additions: 244 incidents / 572 documented deaths / 757 sources / 321 revisions. The Method page records a provisional public minimum of 523 through Dec. 9.
+2. The current `main` incident ledger now includes the Dec. 9 Chernihiv shopping-centre fatality: 245 incidents / 573 documented deaths / 759 sources / 322 revisions. The Method page records a provisional public minimum of 523 through Dec. 9. The Chernihiv death's historical public-minimum contribution remains indeterminate.
 3. PR #196 is a separate draft crosswalk branch, not merged and currently conflicting with `main`: 243 incidents / 572 documented deaths / 759 sources / 320 revisions through Dec. 7.
 
 The five-death difference between the current main ledger and PR #196 is not a simple additive update. The two versions contain different records. Do not merge the PR or copy its data into main without a record-level decision.
@@ -110,6 +110,6 @@ The v1.0.4 embedded snapshot is therefore a useful working view, not yet a fully
 ## Next steps
 
 1. Reconcile PR #196's two unresolved records against current `main` and preserve the evidence-based disposition.
-2. Recover and validate the direct source for the Ladder-only Chernihiv Dec. 9 fatality, then decide whether to add it to the canonical ledger. Keep historical dashboard membership separate.
+2. Reconcile the existing Ladder v1.0.4 Chernihiv Dec. 9 record against the newly updated canonical ledger and pin the Ladder to an explicit current data snapshot. Keep historical dashboard membership separate.
 3. Create a new dated derived snapshot only after the record-level crosswalk is reconciled. Keep v1.0.3 immutable.
 4. Pin the Ladder to one explicitly named measure and snapshot date.

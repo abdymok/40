@@ -83,7 +83,23 @@ The cleanup now:
 
 The old counts remain in the historical log for audit continuity. They are not current.
 
-## 5. Illustration rules
+## 5. Ladder v1.0.4 crosswalk
+
+The current `the-ladder` main-branch candidate, [`the-ladder-v1.0.4.html`](https://github.com/abdymok/the-ladder/blob/main/the-ladder-v1.0.4.html), embeds its own data array. It contains 245 incidents and 573 accepted contributions through Dec. 9. It is not consuming the three infrastructure archive-pointer JSON files.
+
+A record-level ID comparison shows:
+- All 244 current-main ledger incident IDs are present in the Ladder.
+- For those 244 shared records, the Ladder's accepted-contribution values match the main ledger's documented-death values.
+- The Ladder has one additional record: `UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE`, one accepted contribution, absent from current `40/main:fatality-ledger/incidents.json` and the current chronology/Method page.
+- The Ladder marks this Chernihiv death as accepted in the working register while historical dashboard membership remains indeterminate. It must not be silently added to the public minimum.
+
+The v1.0.4 record description originally called the victim a girl. Reuters reports that a woman's body was recovered from the rubble. The main HTML and the working-branch copy have been corrected to say woman. See [Reuters, Dec. 9](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/).
+
+The Ladder repository now has a [README](https://github.com/abdymok/the-ladder/blob/main/README.md) and a [data-source reconciliation note](https://github.com/abdymok/the-ladder/blob/main/DATA-SOURCE-RECONCILIATION-2026-12-10.md). The v1.0.4 file on main and the file on branch `ladder-v1.0.4-data-refresh-2026-12-10` now have identical content, although their branch histories remain diverged. The v1.0.3 crimson `index.html` remains on `preview-v1.0.3-2026-12-09` and contains 241 / 567 through Dec. 7. Main has no root `index.html`, and the active Pages publishing source has not been verified.
+
+The v1.0.4 embedded snapshot is therefore a useful working view, not yet a fully reconciled, reproducible data release. Add the Chernihiv record to the canonical source ledger only after its direct source record is recovered and checked under project rules. Keep its historical dashboard membership indeterminate unless a later dated checkpoint supports inclusion.
+
+## 6. Illustration rules
 
 - If the Ladder is intentionally a v1.0.3 historical snapshot, pin the exact release/tag and display its date and measure. Use `accepted_incident_contribution.value` for its accepted incident layer, or `final_ledger_toll.value` for a pinned-ledger view. State which one is being shown.
 - Do not use v1.0.3 to imply the current Dec. 9 public minimum is 518; the current Method page says 523.
@@ -94,5 +110,6 @@ The old counts remain in the historical log for audit continuity. They are not c
 ## Next steps
 
 1. Reconcile PR #196's two unresolved records against current `main` and preserve the evidence-based disposition.
-2. Decide whether to create a new dated derived snapshot from current `main` for the Ladder. Keep v1.0.3 immutable.
-3. Once the crosswalk is reconciled, pin the Ladder to one explicitly named measure and snapshot date.
+2. Recover and validate the direct source for the Ladder-only Chernihiv Dec. 9 fatality, then decide whether to add it to the canonical ledger. Keep historical dashboard membership separate.
+3. Create a new dated derived snapshot only after the record-level crosswalk is reconciled. Keep v1.0.3 immutable.
+4. Pin the Ladder to one explicitly named measure and snapshot date.

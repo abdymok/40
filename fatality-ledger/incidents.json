@@ -18421,5 +18421,93 @@
         "ledger_effective_at": "2026-12-09"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, according to Sloviansk City Military Administration head Vadym Liakh, as reported by Ukrinform. The Donetsk Regional Military Administration's Dec. 10 morning summary reported two people killed in Sloviansk over the preceding day. This record captures only the one death specifically attributed to the Dec. 9 FAB-250 strikes.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927",
+        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-09T19:27:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports that morning FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, citing city military administration head Vadym Liakh. Liakh reported at least 50 private homes damaged or destroyed. This source supports one identified death, not the full two-death regional total."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES-REV-001",
+        "recorded_at": "2026-12-09T19:27:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the one woman reported killed in the Dec. 9 morning FAB-250 airstrikes on residential areas of Sloviansk. Ukrinform cited Sloviansk City Military Administration head Vadym Liakh. The Dec. 10 Donetsk Regional Military Administration summary reports two deaths in Sloviansk over the preceding day; this record retains only the one death specifically identified with the FAB-250 strikes. The additional death is represented separately as an unallocated citywide residual, not assigned to this strike.",
+        "source_ids": [
+          "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927"
+        ],
+        "ledger_effective_at": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "The Donetsk Regional Military Administration's Dec. 10 morning operational update reported two people killed in Sloviansk over the preceding day. One death is separately assigned to the Dec. 9 FAB-250 airstrikes on residential areas, which Sloviansk City Military Administration head Vadym Liakh reported had killed a 48-year-old woman. This record captures only the additional one-person residual in the regional total. The available source does not establish whether the death occurred in the same attack or a separate strike, and does not identify the site. It is not assigned to the FAB-250 incident or any damaged building.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933",
+        "publisher": "Vadym Filashkin, Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10T09:33:00+02:00",
+        "url": "https://t.me/VadymFilashkin/19954",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Morning operational update reports two people killed and six injured in Sloviansk in the preceding day. It establishes the regional total but does not identify the second death's site or attack. After matching one death to the Dec. 9 FAB-250 strikes reported by the city administration, one additional death remains unallocated. No police or prosecutor incident-level report for that residual was located in this pass."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-10T09:33:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Dec. 10, 09:33 Donetsk Regional Military Administration operational update reports two people killed in Sloviansk over the preceding day. One is separately identified in the Dec. 9 FAB-250 airstrikes. The remaining one death is retained as a citywide residual because the regional post does not identify its site or attack. It is not merged into the known FAB-250 incident or assigned to any damaged asset. The public minimum rises by two on Dec. 10, when the two-person regional total is reported.",
+        "source_ids": [
+          "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933"
+        ],
+        "ledger_effective_at": "2026-12-10"
+      }
+    ]
   }
 ]

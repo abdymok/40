@@ -977,3 +977,12 @@ The final ledger remains 176 incidents, 430 sources, 452 documented deaths and 2
 
 
 Stage 200 adds the Nov. 12 Bilenke fatality as an established exclusion from the historical public minimum. The public increment 288→292 is allocated to four Kramatorsk citywide deaths; the Bilenke death is separately reported and not identified in any public-minimum increment. The incident ledger is now 549 deaths, the public minimum remains 500, and the 49-death conditional bridge matches the observed arithmetic difference. This is not a balancing adjustment.
+
+
+## Stage 365 amendment — Dec. 9 Sloviansk deaths
+
+The Donetsk Regional Military Administration's Dec. 10, 09:33 operational update reports two people killed and six injured in Sloviansk over the preceding day. Ukrinform reported on Dec. 9 at 19:27 that Sloviansk City Military Administration head Vadym Liakh had identified one death, a 48-year-old woman, in the morning FAB-250 airstrikes on residential areas; two people were injured. The regional total establishes one additional death beyond the identified woman. No Dec. 9 Sloviansk fatality record was present in the current ledger before this amendment.
+
+The known woman is recorded as UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES, one death, with media_reported evidence classification. The additional death is recorded separately as UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL, one death, with official_only evidence classification. The regional OVA post supports the two-person total but does not identify the residual's site or attack. It is not merged into the FAB-250 record or assigned to a damaged building. No police or prosecutor incident-level report identifying the residual was located in this pass. Both are classified as civilian under the register's reporting convention; no source identifies either victim as military.
+
+The two deaths are first included in the public minimum on Dec. 10, when the regional two-person total was reported. The minimum rises from 523 through Dec. 9 to 525 through Dec. 10. The ledger rises from 245 to 247 records and from 573 to 575 documented deaths, with 761 sources and 324 revisions. The raw arithmetic difference remains 50. The Dec. 9 Chernihiv membership question remains indeterminate and unchanged.

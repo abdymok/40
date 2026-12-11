@@ -142,7 +142,7 @@ document.querySelectorAll(".chronology-day").forEach(function(day){var summary=d
   var photo={
     src:'../evidence/drainage_trubizh.jpg',
     alt:'Photograph of the Trubizh River taken from the new bridge on October 18, 2026',
-    caption:'Photograph by <a href="https://abdymok.github.io/">ukraine@war</a>, October 18, 2026, taken while standing on the new bridge over the river.',
+    caption:'Photograph by <a href="https://abdymok.github.io/">ukraine<span style="color:#a51f35">@</span>war</a>, October 18, 2026, taken while standing on the new bridge over the river.',
     hint:'Click the photograph to return to the map.',
     next:'Show map of Rusaniv and Peremoha'
   };

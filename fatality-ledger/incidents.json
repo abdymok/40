@@ -18554,5 +18554,69 @@
         "ledger_effective_at": null
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Oleksandrivskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a municipal bus in Zaporizhia on Dec. 11 killed 20 people and injured 11, including a child. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin reported the toll at 15:56. Suspilne independently reported the same figures at 16:02, citing Semikin. The 20-death toll supersedes the administration's earlier report of five deaths; it is one incident, not an additional 20 deaths.",
+    "documented_deaths": 20,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-MUNICIPAL-BUS-2026-12-11-1556",
+        "publisher": "Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T15:56:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/69852",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision"
+        ],
+        "notes": "Semikin reports 20 people killed and 11 injured, including a child, in a Russian attack on a municipal bus in Zaporizhia. This supersedes the earlier five-death report for the same incident."
+      },
+      {
+        "source_id": "SUSPILNE-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1602",
+        "publisher": "Suspilne, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T16:02:00+02:00",
+        "url": "https://suspilne.media/zaporizhzhia/1464048-rosijski-obstrili-zaporizza-ta-oblasti-11-grudna-so-vidomo/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports 20 killed and 11 injured, including a child, in the attack on a municipal bus, citing Semikin. Confirms the revised toll for the same incident."
+      }
+    ],
+    "last_verified_date": "2026-12-11",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE-REV-001",
+        "recorded_at": "2026-12-11T16:02:00+02:00",
+        "old_value": null,
+        "new_value": 20,
+        "reason": "Opened the incident record at the confirmed 20-death toll after the acting head of Zaporizhia Regional Military Administration reported 20 killed and 11 injured at 15:56. Suspilne independently carried the same figures at 16:02, citing Semikin. The earlier five-death report refers to this same bus attack and is superseded, not counted as a separate incident. The public minimum had already included the earlier five; this revision therefore contributes a net 15 to the public minimum.",
+        "source_ids": [
+          "ZAP-OVA-MUNICIPAL-BUS-2026-12-11-1556",
+          "SUSPILNE-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1602"
+        ],
+        "ledger_effective_at": "2026-12-11"
+      }
+    ]
   }
 ]

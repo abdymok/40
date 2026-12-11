@@ -4,9 +4,9 @@ This directory contains the working incident-level dataset for the provisional n
 
 
 
-## Current status — 10 December 2026
+## Current status — 11 December 2026
 
-The current `main` ledger contains **245 incident records, 573 final documented deaths, 759 source records and 322 revisions**, with the latest incident dated Dec. 9. The Method page records a provisional public minimum of **523 through Dec. 9**. The Dec. 9 Chernihiv shopping-centre death is now in the ledger, with historical public-minimum contribution indeterminate. These are separate measures. See [Stage 364](STAGE-364-CHECKPOINT.md) and the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md). Start with [RESUME-HERE.md](RESUME-HERE.md) and the [Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md). The v1.0.3 review release remains an immutable, earlier 241-record / 567-death snapshot. PR #196 remains a conflicting draft and must not be merged or force-pushed until its six divergent records (two PR-only and four main-only) are reconciled.
+The current working ledger contains **249 incident records, 595 final documented deaths, 764 source records and 326 revisions**, with the latest incident dated Dec. 11. The Method page records a provisional public minimum of **550 through Dec. 11**. The Dec. 9 Chernihiv shopping-centre death remains in the ledger with historical public-minimum contribution indeterminate. The Dec. 11 Zaporizhia municipal-bus incident is recorded at the revised toll of 20 deaths. These are separate measures. See [Stage 364](STAGE-364-CHECKPOINT.md) and the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md). Start with [RESUME-HERE.md](RESUME-HERE.md) and the [Dec. 10 fatality dataset crosswalk](../notes/FATALITY-DATASET-CROSSWALK-2026-12-10.md). The v1.0.3 review release remains an immutable, earlier 241-record / 567-death snapshot. PR #196 remains a conflicting draft and must not be merged or force-pushed until its six divergent records (two PR-only and four main-only) are reconciled.
 
 The detailed reconciliation narrative below includes historical snapshots and counts that have since been superseded. It is retained as an audit trail, not as the current inventory.
 

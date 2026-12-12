@@ -18560,11 +18560,11 @@
     "incident_date": "2026-12-11",
     "location": {
       "settlement": "Zaporizhia",
-      "district": "Oleksandrivskyi district",
+      "district": null,
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on a municipal bus in Zaporizhia on Dec. 11 killed 20 people and injured 11, including a child. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin reported the toll at 15:56. Suspilne independently reported the same figures at 16:02, citing Semikin. The 20-death toll supersedes the administration's earlier report of five deaths; it is one incident, not an additional 20 deaths.",
+    "incident_description": "A Russian attack on a municipal bus in Zaporizhia on Dec. 11 killed 20 people and injured 16, including a child. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin reported the 20-death toll at 15:56. The injury count was later raised from 11 to 16. This attack was separate from an earlier strike on a minibus in Oleksandrivskyi district, which killed six people. The district of the municipal-bus strike is not identified in the reports reviewed.",
     "documented_deaths": 20,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -18583,7 +18583,7 @@
           "victim_status",
           "count_revision"
         ],
-        "notes": "Semikin reports 20 people killed and 11 injured, including a child, in a Russian attack on a municipal bus in Zaporizhia. This supersedes the earlier five-death report for the same incident."
+        "notes": "Semikin reported 20 people killed and 11 injured, including a child, in the municipal-bus attack. A later update raised the injury count to 16."
       },
       {
         "source_id": "SUSPILNE-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1602",
@@ -18600,22 +18600,119 @@
           "count_revision",
           "corroboration"
         ],
-        "notes": "Reports 20 killed and 11 injured, including a child, in the attack on a municipal bus, citing Semikin. Confirms the revised toll for the same incident."
+        "notes": "Reports 20 killed and 11 injured, including a child, in the municipal-bus attack, citing Semikin. A later Ukrinform update reported that the injury count had risen to 16."
+      },
+      {
+        "source_id": "UKRINFORM-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1705",
+        "publisher": "Ukrinform, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T17:05:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4194309-vorog-udariv-po-avtobusu-v-zaporizzi-20-zagiblih-11-poranenih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Ukrinform's 17:05 update reports that Semikin raised the number of injured from 11 to 16. The report does not identify a district for the municipal-bus strike."
       }
     ],
-    "last_verified_date": "2026-12-11",
+    "last_verified_date": "2026-12-12",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE-REV-001",
         "recorded_at": "2026-12-11T16:02:00+02:00",
         "old_value": null,
         "new_value": 20,
-        "reason": "Opened the incident record at the confirmed 20-death toll after the acting head of Zaporizhia Regional Military Administration reported 20 killed and 11 injured at 15:56. Suspilne independently carried the same figures at 16:02, citing Semikin. The earlier five-death report refers to this same bus attack and is superseded, not counted as a separate incident. The public minimum had already included the earlier five; this revision therefore contributes a net 15 to the public minimum.",
+        "reason": "Opened the municipal-bus incident at the confirmed 20-death toll after Semikin reported 20 killed at 15:56 and Suspilne carried the update at 16:02. Subsequent source comparison established that the earlier five-death report referred to a separate minibus attack in Oleksandrivskyi district, not to this municipal-bus attack. The minibus is recorded separately. The municipal-bus district is left unspecified because the reports reviewed do not establish it.",
         "source_ids": [
           "ZAP-OVA-MUNICIPAL-BUS-2026-12-11-1556",
           "SUSPILNE-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1602"
         ],
         "ledger_effective_at": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-OLEKSANDRIVSKYI-MINIBUS-STRIKE",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Oleksandrivskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a passenger minibus in Zaporizhia's Oleksandrivskyi district on Dec. 11 killed six people and injured 17. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin initially reported five deaths and seven injuries, then revised the toll to six deaths and 17 injuries in an update on Dec. 12. This was separate from the later attack on a municipal bus in Zaporizhia, which killed 20 people.",
+    "documented_deaths": 6,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-MINIBUS-2026-12-11-1257",
+        "publisher": "Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11",
+        "url": "https://t.me/zoda_gov_ua/69845",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Initial report of five people killed and seven injured in an attack on public transport in Oleksandrivskyi district. The report was later updated."
+      },
+      {
+        "source_id": "ZAP-OVA-MINIBUS-2026-12-12-UPDATE",
+        "publisher": "Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-12",
+        "url": "https://t.me/zoda_gov_ua/69877",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision"
+        ],
+        "notes": "Semikin updated the toll to six killed and 17 injured in the attack on public transport in Oleksandrivskyi district."
+      },
+      {
+        "source_id": "INTERFAX-ZAP-MINIBUS-2026-12-12-0044",
+        "publisher": "Interfax-Ukraine, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-12T00:44:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1251269.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports Semikin's update to six killed and 17 injured. It distinguishes the minibus attack in Oleksandrivskyi district from the later municipal-bus attack, which killed 20 people."
+      }
+    ],
+    "last_verified_date": "2026-12-12",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-OLEKSANDRIVSKYI-MINIBUS-STRIKE-REV-001",
+        "recorded_at": "2026-12-12",
+        "old_value": 5,
+        "new_value": 6,
+        "reason": "The initial Dec. 11 report recorded five killed and seven injured. On Dec. 12, Semikin revised the toll in the Oleksandrivskyi district minibus attack to six killed and 17 injured. This is a separate incident from the later municipal-bus attack, which killed 20 people.",
+        "source_ids": [
+          "ZAP-OVA-MINIBUS-2026-12-11-1257",
+          "ZAP-OVA-MINIBUS-2026-12-12-UPDATE",
+          "INTERFAX-ZAP-MINIBUS-2026-12-12-0044"
+        ],
+        "ledger_effective_at": "2026-12-12",
+        "revision_type": "fatality_count"
       }
     ]
   }

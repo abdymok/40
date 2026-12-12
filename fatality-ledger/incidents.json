@@ -18715,5 +18715,165 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": null,
+      "district": "Bucha district",
+      "region": "Kyiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack in Bucha district, Kyiv region, on Dec. 11 killed two people and injured seven, including two children. Head of Kyiv Regional Military Administration Tymur Tkachenko initially reported six injured, then raised the injury toll to seven in a later update. The sources reviewed do not identify the exact settlement of the two deaths.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0243",
+        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T00:43:00+02:00",
+        "url": "https://t.me/tkachenkotymur/3178",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Tkachenko reported two people killed and six injured in Bucha district. Two children were among those injured."
+      },
+      {
+        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0612",
+        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T06:12:00+02:00",
+        "url": "https://t.me/tkachenkotymur/3179",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision"
+        ],
+        "notes": "Later update raised the number of injured from six to seven. The death toll remained two."
+      },
+      {
+        "source_id": "RBC-KYIV-BUCHA-2026-12-11-0945",
+        "publisher": "RBC-Ukraine, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T09:45:00+02:00",
+        "url": "https://newsukraine.rbc.ua/news/russia-strikes-kyiv-region-leaving-people-1796972837.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports two killed and seven injured in Bucha district. It also reports destruction and damage to private houses and vehicles."
+      }
+    ],
+    "last_verified_date": "2026-12-12",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-11T02:43:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Tkachenko reported two people killed in Bucha district in his Dec. 11 update. A later official update raised the injury count from six to seven without changing the death toll. RBC-Ukraine corroborated two killed and seven injured.",
+        "source_ids": [
+          "KYIV-OVA-BUCHA-2026-12-11-0243",
+          "KYIV-OVA-BUCHA-2026-12-11-0612",
+          "RBC-KYIV-BUCHA-2026-12-11-0945"
+        ],
+        "ledger_effective_at": "2026-12-11",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian missile strike on a farm in Velykooleksandrivska community, Kherson region, on Dec. 11 killed three men aged 62, 60 and 50, one of whom was a manager of the farm enterprise, acting head of Kherson Regional Military Administration Oleksandr Prokudin reported. The sources do not identify the farm's settlement or exact location.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KH-OVA-FARM-2026-12-11-1124",
+        "publisher": "Head of Kherson Regional Military Administration Oleksandr Prokudin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T11:24:00+02:00",
+        "url": "https://t.me/olexandrprokudin/17198",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Prokudin reported three men killed in a missile attack on a farm in Velykooleksandrivska community. One was a farm enterprise manager."
+      },
+      {
+        "source_id": "INTERFAX-KH-FARM-2026-12-11-1359",
+        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T13:59:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1250950.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports three men aged 62, 60 and 50 killed in a missile strike on a farm in Velykooleksandrivska community."
+      },
+      {
+        "source_id": "UP-KH-FARM-2026-12-11-1336",
+        "publisher": "Ukrainska Pravda, citing Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T13:36:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067294/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports three people killed in a missile strike on a farm in Velykooleksandrivska community, citing Prokudin."
+      }
+    ],
+    "last_verified_date": "2026-12-12",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE-REV-001",
+        "recorded_at": "2026-12-11",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Prokudin reported three men killed in a missile strike on a farm in Velykooleksandrivska community. Interfax-Ukraine and Ukrainska Pravda separately reported the same death toll and attribution.",
+        "source_ids": [
+          "KH-OVA-FARM-2026-12-11-1124",
+          "INTERFAX-KH-FARM-2026-12-11-1359",
+          "UP-KH-FARM-2026-12-11-1336"
+        ],
+        "ledger_effective_at": "2026-12-11",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

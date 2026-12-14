@@ -18361,6 +18361,94 @@
     ]
   },
   {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "The Donetsk Regional Military Administration's Dec. 10 morning operational update reported two people killed in Sloviansk over the preceding day. One death is separately assigned to the Dec. 9 FAB-250 airstrikes on residential areas, which Sloviansk City Military Administration head Vadym Liakh reported had killed a 48-year-old woman. This record captures only the additional one-person residual in the regional total. The available source does not establish whether the death occurred in the same attack or a separate strike, and does not identify the site. It is not assigned to the FAB-250 incident or any damaged building.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933",
+        "publisher": "Vadym Filashkin, Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10T09:33:00+02:00",
+        "url": "https://t.me/VadymFilashkin/19954",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Morning operational update reports two people killed and six injured in Sloviansk in the preceding day. It establishes the regional total but does not identify the second death's site or attack. After matching one death to the Dec. 9 FAB-250 strikes reported by the city administration, one additional death remains unallocated. No police or prosecutor incident-level report for that residual was located in this pass."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-10T09:33:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "The Dec. 10, 09:33 Donetsk Regional Military Administration operational update reports two people killed in Sloviansk over the preceding day. One is separately identified in the Dec. 9 FAB-250 airstrikes. The remaining one death is retained as a citywide residual because the regional post does not identify its site or attack. It is not merged into the known FAB-250 incident or assigned to any damaged asset. The public minimum rises by two on Dec. 10, when the two-person regional total is reported.",
+        "source_ids": [
+          "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933"
+        ],
+        "ledger_effective_at": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES",
+    "incident_date": "2026-12-09",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, according to Sloviansk City Military Administration head Vadym Liakh, as reported by Ukrinform. The Donetsk Regional Military Administration's Dec. 10 morning summary reported two people killed in Sloviansk over the preceding day. This record captures only the one death specifically attributed to the Dec. 9 FAB-250 strikes.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927",
+        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-09T19:27:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports that morning FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, citing city military administration head Vadym Liakh. Liakh reported at least 50 private homes damaged or destroyed. This source supports one identified death, not the full two-death regional total."
+      }
+    ],
+    "last_verified_date": "2026-12-10",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES-REV-001",
+        "recorded_at": "2026-12-09T19:27:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the one woman reported killed in the Dec. 9 morning FAB-250 airstrikes on residential areas of Sloviansk. Ukrinform cited Sloviansk City Military Administration head Vadym Liakh. The Dec. 10 Donetsk Regional Military Administration summary reports two deaths in Sloviansk over the preceding day; this record retains only the one death specifically identified with the FAB-250 strikes. The additional death is represented separately as an unallocated citywide residual, not assigned to this strike.",
+        "source_ids": [
+          "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927"
+        ],
+        "ledger_effective_at": "2026-12-10"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
     "incident_date": "2026-12-09",
     "location": {
@@ -18423,94 +18511,6 @@
     ]
   },
   {
-    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES",
-    "incident_date": "2026-12-09",
-    "location": {
-      "settlement": "Sloviansk",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, according to Sloviansk City Military Administration head Vadym Liakh, as reported by Ukrinform. The Donetsk Regional Military Administration's Dec. 10 morning summary reported two people killed in Sloviansk over the preceding day. This record captures only the one death specifically attributed to the Dec. 9 FAB-250 strikes.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927",
-        "publisher": "Ukrinform, citing Sloviansk City Military Administration head Vadym Liakh",
-        "source_type": "news_report",
-        "published_at": "2026-12-09T19:27:00+02:00",
-        "url": "https://www.ukrinform.net/rubric-ato/4193508-russian-fab-strikes-damage-50-buildings-in-sloviansk-killing-one-and-injuring-several.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Reports that morning FAB-250 airstrikes on residential areas of Sloviansk on Dec. 9 killed a 48-year-old woman and injured two people, citing city military administration head Vadym Liakh. Liakh reported at least 50 private homes damaged or destroyed. This source supports one identified death, not the full two-death regional total."
-      }
-    ],
-    "last_verified_date": "2026-12-10",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES-REV-001",
-        "recorded_at": "2026-12-09T19:27:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the one woman reported killed in the Dec. 9 morning FAB-250 airstrikes on residential areas of Sloviansk. Ukrinform cited Sloviansk City Military Administration head Vadym Liakh. The Dec. 10 Donetsk Regional Military Administration summary reports two deaths in Sloviansk over the preceding day; this record retains only the one death specifically identified with the FAB-250 strikes. The additional death is represented separately as an unallocated citywide residual, not assigned to this strike.",
-        "source_ids": [
-          "UKRINFORM-SLOVIANSK-FAB250-2026-12-09-1927"
-        ],
-        "ledger_effective_at": "2026-12-10"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL",
-    "incident_date": "2026-12-09",
-    "location": {
-      "settlement": "Sloviansk",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "The Donetsk Regional Military Administration's Dec. 10 morning operational update reported two people killed in Sloviansk over the preceding day. One death is separately assigned to the Dec. 9 FAB-250 airstrikes on residential areas, which Sloviansk City Military Administration head Vadym Liakh reported had killed a 48-year-old woman. This record captures only the additional one-person residual in the regional total. The available source does not establish whether the death occurred in the same attack or a separate strike, and does not identify the site. It is not assigned to the FAB-250 incident or any damaged building.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933",
-        "publisher": "Vadym Filashkin, Donetsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-10T09:33:00+02:00",
-        "url": "https://t.me/VadymFilashkin/19954",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Morning operational update reports two people killed and six injured in Sloviansk in the preceding day. It establishes the regional total but does not identify the second death's site or attack. After matching one death to the Dec. 9 FAB-250 strikes reported by the city administration, one additional death remains unallocated. No police or prosecutor incident-level report for that residual was located in this pass."
-      }
-    ],
-    "last_verified_date": "2026-12-10",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL-REV-001",
-        "recorded_at": "2026-12-10T09:33:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "The Dec. 10, 09:33 Donetsk Regional Military Administration operational update reports two people killed in Sloviansk over the preceding day. One is separately identified in the Dec. 9 FAB-250 airstrikes. The remaining one death is retained as a citywide residual because the regional post does not identify its site or attack. It is not merged into the known FAB-250 incident or assigned to any damaged asset. The public minimum rises by two on Dec. 10, when the two-person regional total is reported.",
-        "source_ids": [
-          "FILASHKIN-SLOVIANSK-DAILY-TOLL-2026-12-10-0933"
-        ],
-        "ledger_effective_at": "2026-12-10"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE",
     "incident_date": "2026-12-10",
     "location": {
@@ -18552,6 +18552,166 @@
           "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-10-1732"
         ],
         "ledger_effective_at": null
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian missile strike on a farm in Velykooleksandrivska community, Kherson region, on Dec. 11 killed three men aged 62, 60 and 50, one of whom was a manager of the farm enterprise, acting head of Kherson Regional Military Administration Oleksandr Prokudin reported. The sources do not identify the farm's settlement or exact location.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KH-OVA-FARM-2026-12-11-1124",
+        "publisher": "Head of Kherson Regional Military Administration Oleksandr Prokudin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T11:24:00+02:00",
+        "url": "https://t.me/olexandrprokudin/17198",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Prokudin reported three men killed in a missile attack on a farm in Velykooleksandrivska community. One was a farm enterprise manager."
+      },
+      {
+        "source_id": "INTERFAX-KH-FARM-2026-12-11-1359",
+        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T13:59:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1250950.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports three men aged 62, 60 and 50 killed in a missile strike on a farm in Velykooleksandrivska community."
+      },
+      {
+        "source_id": "UP-KH-FARM-2026-12-11-1336",
+        "publisher": "Ukrainska Pravda, citing Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T13:36:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067294/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports three people killed in a missile strike on a farm in Velykooleksandrivska community, citing Prokudin."
+      }
+    ],
+    "last_verified_date": "2026-12-12",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE-REV-001",
+        "recorded_at": "2026-12-11",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Prokudin reported three men killed in a missile strike on a farm in Velykooleksandrivska community. Interfax-Ukraine and Ukrainska Pravda separately reported the same death toll and attribution.",
+        "source_ids": [
+          "KH-OVA-FARM-2026-12-11-1124",
+          "INTERFAX-KH-FARM-2026-12-11-1359",
+          "UP-KH-FARM-2026-12-11-1336"
+        ],
+        "ledger_effective_at": "2026-12-11",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED",
+    "incident_date": "2026-12-11",
+    "location": {
+      "settlement": null,
+      "district": "Bucha district",
+      "region": "Kyiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack in Bucha district, Kyiv region, on Dec. 11 killed two people and injured seven, including two children. Head of Kyiv Regional Military Administration Tymur Tkachenko initially reported six injured, then raised the injury toll to seven in a later update. The sources reviewed do not identify the exact settlement of the two deaths.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0243",
+        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T00:43:00+02:00",
+        "url": "https://t.me/tkachenkotymur/3178",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Tkachenko reported two people killed and six injured in Bucha district. Two children were among those injured."
+      },
+      {
+        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0612",
+        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11T06:12:00+02:00",
+        "url": "https://t.me/tkachenkotymur/3179",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision"
+        ],
+        "notes": "Later update raised the number of injured from six to seven. The death toll remained two."
+      },
+      {
+        "source_id": "RBC-KYIV-BUCHA-2026-12-11-0945",
+        "publisher": "RBC-Ukraine, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-12-11T09:45:00+02:00",
+        "url": "https://newsukraine.rbc.ua/news/russia-strikes-kyiv-region-leaving-people-1796972837.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports two killed and seven injured in Bucha district. It also reports destruction and damage to private houses and vehicles."
+      }
+    ],
+    "last_verified_date": "2026-12-12",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-11T02:43:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Tkachenko reported two people killed in Bucha district in his Dec. 11 update. A later official update raised the injury count from six to seven without changing the death toll. RBC-Ukraine corroborated two killed and seven injured.",
+        "source_ids": [
+          "KYIV-OVA-BUCHA-2026-12-11-0243",
+          "KYIV-OVA-BUCHA-2026-12-11-0612",
+          "RBC-KYIV-BUCHA-2026-12-11-0945"
+        ],
+        "ledger_effective_at": "2026-12-11",
+        "revision_type": "fatality_count"
       }
     ]
   },
@@ -18717,161 +18877,136 @@
     ]
   },
   {
-    "incident_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED",
-    "incident_date": "2026-12-11",
+    "incident_id": "UA-DON-KRAMATORSK-2026-12-13-REGIONAL-STRIKE",
+    "incident_date": "2026-12-13",
     "location": {
-      "settlement": null,
-      "district": "Bucha district",
-      "region": "Kyiv region",
+      "settlement": "Kramatorsk",
+      "district": null,
+      "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack in Bucha district, Kyiv region, on Dec. 11 killed two people and injured seven, including two children. Head of Kyiv Regional Military Administration Tymur Tkachenko initially reported six injured, then raised the injury toll to seven in a later update. The sources reviewed do not identify the exact settlement of the two deaths.",
-    "documented_deaths": 2,
+    "incident_description": "A Russian attack in Kramatorsk on Dec. 13 killed one person, according to Donetsk Regional Military Administration head Vadym Filashkin's Dec. 14 operational update. The source does not identify the specific attack, exact site or victim. The death is recorded at settlement level without finer attribution.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0243",
-        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
+        "source_id": "DON-OVA-KRAMATORSK-2026-12-13-FATALITY-2026-12-14-1016",
+        "publisher": "Vadym Filashkin, head of Donetsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-11T00:43:00+02:00",
-        "url": "https://t.me/tkachenkotymur/3178",
+        "published_at": "2026-12-14T10:16:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20079",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_status"
+          "location"
         ],
-        "notes": "Tkachenko reported two people killed and six injured in Bucha district. Two children were among those injured."
-      },
-      {
-        "source_id": "KYIV-OVA-BUCHA-2026-12-11-0612",
-        "publisher": "Head of Kyiv Regional Military Administration Tymur Tkachenko",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-11T06:12:00+02:00",
-        "url": "https://t.me/tkachenkotymur/3179",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "count_revision"
-        ],
-        "notes": "Later update raised the number of injured from six to seven. The death toll remained two."
-      },
-      {
-        "source_id": "RBC-KYIV-BUCHA-2026-12-11-0945",
-        "publisher": "RBC-Ukraine, citing Kyiv Regional Military Administration head Tymur Tkachenko",
-        "source_type": "news_report",
-        "published_at": "2026-12-11T09:45:00+02:00",
-        "url": "https://newsukraine.rbc.ua/news/russia-strikes-kyiv-region-leaving-people-1796972837.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Reports two killed and seven injured in Bucha district. It also reports destruction and damage to private houses and vehicles."
+        "notes": "The Dec. 14, 10:16 operational update reports one person killed in Kramatorsk during the preceding day. It does not identify the attack mechanism, exact site or victim."
       }
     ],
-    "last_verified_date": "2026-12-12",
+    "last_verified_date": "2026-12-14",
     "revision_history": [
       {
-        "revision_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-11T02:43:00+02:00",
+        "revision_id": "UA-DON-KRAMATORSK-2026-12-13-REGIONAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-14T10:16:00+02:00",
         "old_value": null,
-        "new_value": 2,
-        "reason": "Tkachenko reported two people killed in Bucha district in his Dec. 11 update. A later official update raised the injury count from six to seven without changing the death toll. RBC-Ukraine corroborated two killed and seven injured.",
+        "new_value": 1,
+        "reason": "Added the one death attributed to Kramatorsk in the Donetsk Regional Military Administration's Dec. 14 operational update. The death occurred on Dec. 13 and entered the public minimum on Dec. 14, together with the two deaths reported in Yasnohirka.",
         "source_ids": [
-          "KYIV-OVA-BUCHA-2026-12-11-0243",
-          "KYIV-OVA-BUCHA-2026-12-11-0612",
-          "RBC-KYIV-BUCHA-2026-12-11-0945"
+          "DON-OVA-KRAMATORSK-2026-12-13-FATALITY-2026-12-14-1016"
         ],
-        "ledger_effective_at": "2026-12-11",
+        "ledger_effective_at": "2026-12-14",
         "revision_type": "fatality_count"
       }
     ]
   },
   {
-    "incident_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE",
-    "incident_date": "2026-12-11",
+    "incident_id": "UA-DON-YASNOHIRKA-2026-12-13-REGIONAL-STRIKES",
+    "incident_date": "2026-12-13",
     "location": {
-      "settlement": null,
+      "settlement": "Yasnohirka",
       "district": null,
-      "region": "Kherson region",
+      "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian missile strike on a farm in Velykooleksandrivska community, Kherson region, on Dec. 11 killed three men aged 62, 60 and 50, one of whom was a manager of the farm enterprise, acting head of Kherson Regional Military Administration Oleksandr Prokudin reported. The sources do not identify the farm's settlement or exact location.",
-    "documented_deaths": 3,
+    "incident_description": "Russian attacks in Yasnohirka, Kramatorsk community, on Dec. 13 killed two people, according to Donetsk Regional Military Administration head Vadym Filashkin's Dec. 14 operational update. The source establishes the settlement-level toll but does not identify the specific attack, exact site or victims. The two deaths are recorded as one incident-level total without finer attribution.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "KH-OVA-FARM-2026-12-11-1124",
-        "publisher": "Head of Kherson Regional Military Administration Oleksandr Prokudin",
+        "source_id": "DON-OVA-YASNOHIRKA-2026-12-13-FATALITIES-2026-12-14-1016",
+        "publisher": "Vadym Filashkin, head of Donetsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-11T11:24:00+02:00",
-        "url": "https://t.me/olexandrprokudin/17198",
+        "published_at": "2026-12-14T10:16:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20079",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_status"
+          "location"
         ],
-        "notes": "Prokudin reported three men killed in a missile attack on a farm in Velykooleksandrivska community. One was a farm enterprise manager."
-      },
-      {
-        "source_id": "INTERFAX-KH-FARM-2026-12-11-1359",
-        "publisher": "Interfax-Ukraine, citing Kherson Regional Military Administration head Oleksandr Prokudin",
-        "source_type": "news_report",
-        "published_at": "2026-12-11T13:59:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1250950.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Reports three men aged 62, 60 and 50 killed in a missile strike on a farm in Velykooleksandrivska community."
-      },
-      {
-        "source_id": "UP-KH-FARM-2026-12-11-1336",
-        "publisher": "Ukrainska Pravda, citing Oleksandr Prokudin",
-        "source_type": "news_report",
-        "published_at": "2026-12-11T13:36:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067294/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Reports three people killed in a missile strike on a farm in Velykooleksandrivska community, citing Prokudin."
+        "notes": "The Dec. 14, 10:16 operational update reports two people killed in Yasnohirka during the preceding day. It does not identify the attack mechanism, exact site or victims."
       }
     ],
-    "last_verified_date": "2026-12-12",
+    "last_verified_date": "2026-12-14",
     "revision_history": [
       {
-        "revision_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE-REV-001",
-        "recorded_at": "2026-12-11",
+        "revision_id": "UA-DON-YASNOHIRKA-2026-12-13-REGIONAL-STRIKES-REV-001",
+        "recorded_at": "2026-12-14T10:16:00+02:00",
         "old_value": null,
-        "new_value": 3,
-        "reason": "Prokudin reported three men killed in a missile strike on a farm in Velykooleksandrivska community. Interfax-Ukraine and Ukrainska Pravda separately reported the same death toll and attribution.",
+        "new_value": 2,
+        "reason": "Added the two deaths attributed to Yasnohirka in the Donetsk Regional Military Administration's Dec. 14 operational update. The deaths occurred on Dec. 13 and entered the public minimum on Dec. 14, raising it from 557 to 560 together with the separately recorded Kramatorsk death.",
         "source_ids": [
-          "KH-OVA-FARM-2026-12-11-1124",
-          "INTERFAX-KH-FARM-2026-12-11-1359",
-          "UP-KH-FARM-2026-12-11-1336"
+          "DON-OVA-YASNOHIRKA-2026-12-13-FATALITIES-2026-12-14-1016"
         ],
-        "ledger_effective_at": "2026-12-11",
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNP-DNIPRO-2026-12-14-ELECTRIC-LOCOMOTIVE-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on an electric locomotive in Dnipro on Dec. 14 killed one woman and injured two other women, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The death had already been included in the provisional public minimum when it rose from 556 to 557 on Dec. 14. This ledger entry backfills the incident record and does not add the death to the public minimum a second time.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-ELECTRIC-LOCOMOTIVE-2026-12-14-0906",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T09:06:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33983",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "At 09:06 on Dec. 14, Hanzha reported one woman killed and two other women injured in a Russian attack on an electric locomotive in Dnipro."
+      }
+    ],
+    "last_verified_date": "2026-12-14",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-DNIPRO-2026-12-14-ELECTRIC-LOCOMOTIVE-STRIKE-REV-001",
+        "recorded_at": "2026-12-14T09:06:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the woman reported killed in the Dec. 14 attack on an electric locomotive in Dnipro. The death was already included in the public minimum when it rose from 556 to 557 on Dec. 14. This is a ledger backfill, not a further public-minimum addition.",
+        "source_ids": [
+          "DNP-OVA-ELECTRIC-LOCOMOTIVE-2026-12-14-0906"
+        ],
+        "ledger_effective_at": "2026-12-14",
         "revision_type": "fatality_count"
       }
     ]

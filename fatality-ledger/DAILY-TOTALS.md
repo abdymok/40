@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 10, 2026.
+Position as of Dec. 14, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 245 incident records and totals 573 deaths. It is the incident-ledger total, not the public running minimum of 523 through Dec. 9. The raw arithmetic difference is 50. The Dec. 9 Chernihiv shopping-centre death is recorded in the incident ledger, but its historical public-minimum contribution remains indeterminate and is not added to 523. The two Dnipropetrovsk fatalities reported on Dec. 2 are dated to Dec. 1, when the attacks began. Their public-minimum additions remain effective Dec. 2. See `HISTORICAL-INCLUSION-QUEUE.md` for the three unresolved membership cases (one open, two formally closed).
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 255 incident records and totals 610 documented deaths. It is the incident-ledger total, not the provisional public minimum of 560 through Dec. 14. The raw arithmetic difference is 50 (610 − 560). This is a comparison of datasets with different membership, not a list of 50 individually identified missing deaths. The Dec. 14 Dnipro electric-locomotive death was already included in the public minimum before its incident record was backfilled. The three Dec. 13 Donetsk deaths, two in Yasnohirka and one in Kramatorsk, raised the public minimum from 557 to 560 on Dec. 14.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -68,6 +68,11 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-05 | 6 | 10 |
 | 2026-12-07 | 3 | 4 |
 | 2026-12-08 | 2 | 4 |
-| 2026-12-09 | 2 | 2 |
-| **Total** | **245** | **573** |
+| 2026-12-09 | 4 | 4 |
+| 2026-12-10 | 1 | 0 |
+| 2026-12-11 | 4 | 31 |
+| 2026-12-13 | 2 | 3 |
+| 2026-12-14 | 1 | 1 |
+| **Total** | **255** | **610** |
+
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 14, 2026.
+Position as of Dec. 15, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 255 incident records and totals 610 documented deaths. It is the incident-ledger total, not the provisional public minimum of 560 through Dec. 14. The raw arithmetic difference is 50 (610 − 560). This is a comparison of datasets with different membership, not a list of 50 individually identified missing deaths. The Dec. 14 Dnipro electric-locomotive death was already included in the public minimum before its incident record was backfilled. The three Dec. 13 Donetsk deaths, two in Yasnohirka and one in Kramatorsk, raised the public minimum from 557 to 560 on Dec. 14.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 256 incident records and totals 611 documented deaths. It is the incident-ledger total, not the provisional public minimum of 564 through Dec. 15. The raw arithmetic difference is 47 (611 − 564). This is a comparison of datasets with different membership, not a list of 47 individually identified missing deaths. The public minimum through Dec. 14 had reached 563 after later reports of one death in Nikopol district and two in Dnipro. The Sumy fatality was reported at 23:29 on Dec. 14 and is dated Dec. 14 in the ledger, although the chronology places it under Dec. 15.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -72,7 +72,7 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-10 | 1 | 0 |
 | 2026-12-11 | 4 | 31 |
 | 2026-12-13 | 2 | 3 |
-| 2026-12-14 | 1 | 1 |
-| **Total** | **255** | **610** |
+| 2026-12-14 | 2 | 2 |
+| **Total** | **256** | **611** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

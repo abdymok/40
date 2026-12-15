@@ -1,17 +1,26 @@
-# Reconciliation resume marker — 14 December 2026
+# Reconciliation resume marker — 15 December 2026
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 255 incident records
-- 610 final documented deaths
-- 777 source records
-- 332 revision records
+- 256 incident records
+- 611 final documented deaths
+- 778 source records
+- 333 revision records
 - Latest incident date: Dec. 14, 2026
-- Provisional public minimum: ≥560 through Dec. 14, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (610 − 560). This is not a list of 50 individually identified missing deaths.
+- Provisional public minimum: ≥564 through Dec. 15, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 47 (611 − 564). This is not a list of 47 individually identified missing deaths.
+
+## Dec. 15 Sumy fatality — Stage 367
+
+- Sumy Regional Military Administration head Oleh Hryhorov reported that a Russian drone struck a private house in Richky community, Sumy district. A 51-year-old man was found dead during the response. His 13-year-old daughter suffered severe burns and was hospitalized.
+- Official post: [Telegram post 3790](https://t.me/hryhorov_oleg/3790), published Dec. 14 at 23:29 Kyiv time.
+- The event date is Dec. 14 in the incident ledger. The chronology entry is placed under Dec. 15 because the report was missed in the previous day's update.
+- The public minimum rises from ≥563 through Dec. 14 to ≥564 through Dec. 15. The daughter's injuries are excluded from the death count.
+- One record and one death are added to the ledger: 256 records / 611 deaths / 778 sources / 333 revisions.
+- See [Stage 367](STAGE-367-CHECKPOINT.md) for the evidence and accounting note.
 
 ## Dec. 14 reconciliation — Stage 366
 

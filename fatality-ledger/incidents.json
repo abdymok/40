@@ -19010,5 +19010,50 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Richky community",
+      "district": "Sumy district",
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a private house in Richky community, Sumy district, on Dec. 14, causing a fire. A 51-year-old man was found dead during the response. His 13-year-old daughter suffered severe burns and was hospitalized, according to Sumy Regional Military Administration head Oleh Hryhorov.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "SUM-OVA-RICHKY-2026-12-14-2329",
+        "publisher": "Oleh Hryhorov, head of Sumy Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T23:29:00+02:00",
+        "url": "https://t.me/hryhorov_oleg/3790",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Hryhorov reported that a Russian drone hit a private house in Richky community, Sumy district, causing a fire. During the response, officials found the body of a 51-year-old man. His 13-year-old daughter suffered severe burns and was hospitalized. The daughter's injuries are not included in the fatality count."
+      }
+    ],
+    "last_verified_date": "2026-12-15",
+    "revision_history": [
+      {
+        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-15",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 51-year-old civilian man reported killed after a Russian drone struck a private house in Richky community. The incident occurred on Dec. 14 and is dated accordingly in the ledger. The public minimum rises from ≥563 through Dec. 14 to ≥564 through Dec. 15. The 13-year-old daughter's severe injuries are excluded from the death count.",
+        "source_ids": [
+          "SUM-OVA-RICHKY-2026-12-14-2329"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

@@ -19163,6 +19163,70 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv City",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian ballistic missile strike on Kyiv on Dec. 15 killed seven people and injured 20, including four children, according to Kyiv city authorities. One of the seven killed died in hospital. The seven deaths are recorded as one incident-level total.",
+    "documented_deaths": 7,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYI-CITY-KYIV-2026-12-15-2101",
+        "publisher": "Vitali Klitschko, Mayor of Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-15T21:01:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8446",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Klitschko reported seven people killed in the Dec. 15 attack, including one person who died in hospital. His update at that time reported 10 injured."
+      },
+      {
+        "source_id": "UKR-KYI-KYIV-2026-12-16-0620",
+        "publisher": "Ukrinform, citing Kyiv City Military Administration and the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T06:20:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported the later Kyiv City Military Administration update of seven killed and 20 injured. It also quoted an earlier State Emergency Service count of five dead and five injured at one site; this earlier site count is not added separately."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T06:20:00+02:00",
+        "old_value": null,
+        "new_value": 7,
+        "reason": "Added the seven deaths reported in the Dec. 15 Russian ballistic missile attack on Kyiv. The total includes one injured person who later died in hospital. The public civilian minimum rises from ≥564 through Dec. 14 to ≥571.",
+        "source_ids": [
+          "KYI-CITY-KYIV-2026-12-15-2101",
+          "UKR-KYI-KYIV-2026-12-16-0620"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE",
     "incident_date": "2026-12-16",
     "location": {
@@ -19212,11 +19276,11 @@
     "incident_date": "2026-12-16",
     "location": {
       "settlement": "Kharkiv",
-      "district": "Kyivskyi district",
+      "district": "Kyivsky district",
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian missile strike on Kharkiv's Kyivskyi district on Dec. 16 killed one person and injured eight. One 39-year-old woman was rescued from under rubble. Two buildings and two cars were affected, with two buildings and one car catching fire, according to Kharkiv Regional Military Administration head Oleh Syniehubov.",
+    "incident_description": "A Russian missile strike on Kharkiv's Kyivsky district on Dec. 16 killed one person and injured eight. One 39-year-old woman was rescued from under rubble. Two buildings and two cars were affected, with two buildings and one car catching fire, according to Kharkiv Regional Military Administration head Oleh Syniehubov.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -19226,7 +19290,7 @@
         "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
         "source_type": "official_social_post",
         "published_at": "2026-12-16T10:18:00+02:00",
-        "url": "https://t.me/synegubov",
+        "url": "https://t.me/synegubov/28679",
         "supports": [
           "incident_identity",
           "death_count",
@@ -19234,7 +19298,7 @@
           "victim_status",
           "location"
         ],
-        "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivskyi district. The injured included a 39-year-old woman rescued from under rubble."
+        "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivsky district. The injured included a 39-year-old woman rescued from under rubble."
       }
     ],
     "last_verified_date": "2026-12-16",
@@ -19244,7 +19308,7 @@
         "recorded_at": "2026-12-16T10:18:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added the death confirmed by Syniehubov in the Dec. 16 missile strike on Kharkiv's Kyivskyi district. The death was not included in the previous provisional public minimum of at least 573 and raises it to at least 574.",
+        "reason": "Added the death confirmed by Syniehubov in the Dec. 16 missile strike on Kharkiv's Kyivsky district. The death was not included in the previous provisional public minimum of at least 573 and raises it to at least 574.",
         "source_ids": [
           "KHA-OVA-KYIVSKYI-2026-12-16-1018"
         ],

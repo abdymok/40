@@ -207,7 +207,7 @@ document.querySelectorAll(".chronology-day").forEach(function(day){var summary=d
     var location=entry.querySelector('.meta-location');
     var value=location?location.textContent.trim():'';
     var isKyiv=value==='Kyiv'||/, Kyiv$/.test(value);
-    entry.setAttribute('data-geo-scope',entry.hasAttribute('data-national-scope')?'national':(isKyiv?'kyiv':'regions'));
+    entry.setAttribute('data-geo-scope',isKyiv?'kyiv':(entry.hasAttribute('data-national-scope')?'national':'regions'));
     entry.setAttribute('data-context-scope',String(!!entry.querySelector('.meta-context')));
   });
   function apply(scope){

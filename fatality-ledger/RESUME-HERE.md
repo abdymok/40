@@ -5,23 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 267 incident records
-- 633 final documented deaths
-- 806 source records
+- 266 incident records
+- 631 final documented deaths
+- 804 source records
 - 346 revision records
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 52 (633 − 581).
-- Two deaths from a separate Dec. 16 drone attack on Kamianske district are recorded as unresolved and excluded from the public minimum. The railway fatality in Piatykhatky and Saksahanska communities is a separate incident and remains civilian. See [Stage 372](STAGE-372-CHECKPOINT.md). This is not a list of 52 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- Raw ledger-minus-public arithmetic difference: 50 (631 − 581).
+- The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
 
-## Dec. 16 Kamianske district drone attack — Stage 372
+## Dec. 15–16 Kamianske railway source reconciliation — Stage 373
 
-- Hanzha's 06:38 post reported a UAV strike on Kamianske district. His 07:26 post reported that a man and a woman were killed. His 12:05 follow-up confirmed two deaths and 12 injured, with damage to administrative buildings, a school, five private houses, an outbuilding, four shops and infrastructure. Nine cars were damaged and four destroyed.
-- Official sources: [Hanzha, 06:38](https://t.me/dnipropetrovskaODA/22976), [07:26](https://t.me/dnipropetrovskaODA/22978) and [12:05](https://t.me/dnipropetrovskaODA/22980).
-- The two deaths are recorded as one new incident with scope classification `unresolved`. The reports do not identify the victims' civilian or non-combatant status. `ledger_effective_at` remains null, so the two deaths are excluded from the public minimum.
-- This is separate from the railway-infrastructure attack in Piatykhatky and Saksahanska communities. Its one death remains classified civilian and included in the public minimum after the victim was identified as a commuter-train assistant driver.
-- Inventory after Stage 372: 267 records / 633 deaths / 806 sources / 346 revisions. Public minimum remains ≥581. Raw difference: 52 (633 − 581).
-- See [Stage 372](STAGE-372-CHECKPOINT.md) for the full evidence and accounting note.
+- Hanzha's Dec. 15, 20:08 post reported a drone attack on railway infrastructure in Kamianske district and said casualty information was being clarified. [Official post](https://t.me/dnipropetrovskaODA/34027).
+- Hanzha's Dec. 16, 07:32 regional summary reported two deaths across Dnipropetrovsk region: one person killed in the Kamianske district railway attack and a 37-year-old woman killed in Dnipro. The Dnipro woman is already recorded separately under Dec. 15. [Official summary](https://t.me/dnipropetrovskaODA/34032).
+- The prior Stage 372 entry describing an additional two-death Kamianske drone attack was unsupported by this source sequence. Its record and three mismatched source references have been removed. The railway fatality remains one civilian death, and its incident date is corrected to Dec. 15.
+- Current inventory: 266 records / 631 documented deaths / 804 sources / 346 revisions. Public minimum remains ≥581. Raw difference: 50 (631 − 581).
+- Stage 372 is retained as a superseded historical checkpoint. See [Stage 373](STAGE-373-CHECKPOINT.md).
 
 ## Dec. 16 source and inclusion closeout — Stage 371
 

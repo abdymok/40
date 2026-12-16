@@ -1,3 +1,5 @@
+> **Superseded by Stage 373.** The separate two-death Kamianske drone incident described below was based on an incorrect source crosswalk. It has been removed from the canonical ledger. The Dec. 16, 07:32 regional summary reports one Kamianske railway fatality and one Dnipro woman already recorded separately. The railway attack was first reported Dec. 15 at 20:08, and its incident date is now Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md) for the correction and current totals.
+
 # Stage 372 checkpoint — Dec. 16 Kamianske district drone attack
 
 Date: Dec. 16, 2026

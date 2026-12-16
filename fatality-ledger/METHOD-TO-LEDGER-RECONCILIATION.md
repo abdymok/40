@@ -1,3 +1,17 @@
+## Stage 370 amendment — Dec. 16 public-to-ledger gap bridge and three Dec. 14 backfills
+
+The Dec. 16, 08:41:55 UTC snapshot was 615 ledger deaths against a public minimum of ≥574, a raw difference of 41. The seven Dec. 15 Kyiv deaths were already included in the public minimum but had not yet been entered in `incidents.json`. The next commit added the seven-death Kyiv incident to the ledger, raising the gap by seven without changing the public minimum. Kropyvnytsky (+3), Mariivka (+1) and the Dec. 10 Krasnopillia family-car incident (+2) were subsequently added to both datasets, leaving the gap unchanged at 48 (628 − 580).
+
+A further comparison found that three deaths already included in the Dec. 14 public minimum were absent from the incident ledger: Oksana Holoveshkina in Pokrovske community, a 50-year-old man killed in a separate railway-infrastructure strike in Dnipro, and a man killed in a private-enterprise strike in Dnipro. The official regional administration posts distinguish the three incidents. They are added as separate Dec. 14 civilian incident records with `ledger_effective_at: 2026-12-14`. The public minimum remains ≥580. The ledger rises to 266 records / 631 deaths / 798 sources / 345 revisions. The raw difference becomes 51 (631 − 580).
+
+The inherited gap is not a list of missing people. Stage 366 recorded 610 / 560 (gap 50). Stage 367 recorded 611 / 564 (gap 47) after three deaths were added to the public minimum but were not represented in the ledger. The 615 / 574 snapshot then reflected seven Kyiv deaths counted publicly but not yet in the ledger, three matched additions (Dnipro, Zaporizhia and Kharkiv), and one unresolved Kamianske death in the ledger only. The subsequent seven-death Kyiv ledger backfill restored seven to the difference. The six Kropyvnytsky, Mariivka and Krasnopillia deaths were added to both totals. Stage 370 backfills the three Dec. 14 public-only deaths, increasing the ledger-only side by three.
+
+The earlier Stage 328 conditional historical bridge remains conditional. It totals 49 if the Nov. 12 Bilenke death was already represented in the public 288→292 increment. If it was not, the bridge would be one higher and leave a one-death residual. The Oct. 8 Kyiv morning death remains formally closed as indeterminate. The Dec. 9 Chernihiv shopping-centre death remains the one open historical-membership question. The Dec. 5 Izium and Dec. 16 Kamianske deaths remain scope unresolved and outside the public minimum. No balancing adjustment is made.
+
+See [Stage 370](STAGE-370-GAP-BRIDGE.md), [Stage 328](STAGE-328-CHECKPOINT.md), [Stage 339](STAGE-339-CHECKPOINT.md), [Stage 366](STAGE-366-CHECKPOINT.md), [Stage 367](STAGE-367-CHECKPOINT.md), [Stage 368](STAGE-368-CHECKPOINT.md) and [Stage 369](STAGE-369-CHECKPOINT.md).
+
+---
+
 ## Stage 369 amendment — Dec. 10 Krasnopillia family-car deaths
 
 Sumy Regional Military Administration head Oleh Hryhorov's Dec. 10 preliminary report said a Russian drone struck a civilian family car in Krasnopillia community and that there were deaths and injuries, without giving a toll. In a Dec. 11 follow-up, Hryhorov confirmed that two women aged 41 and 22 had been killed and two men aged 18 and 20 injured. The event remains one Dec. 10 incident. The two deaths are added to the existing provisional record, not entered as a second incident.

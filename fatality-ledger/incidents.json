@@ -19055,5 +19055,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNP-DNIPRO-2026-12-15-CIVILIAN-STRIKE-WOMAN-KILLED",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Dnipro on Dec. 15 killed a 37-year-old woman. A car caught fire, windows were blown out at an educational institution and a dormitory, and a tram was damaged, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-DNIPRO-2026-12-15-2229",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-15T22:29:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34030",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Hanzha reported that a 37-year-old woman was killed in a Russian attack on Dnipro. The post also reported a car fire, blown-out windows at an educational institution and dormitory, and damage to a tram."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-DNIPRO-2026-12-15-CIVILIAN-STRIKE-WOMAN-KILLED-REV-001",
+        "recorded_at": "2026-12-16T04:36:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 37-year-old woman reported killed in the Dec. 15 Russian attack on Dnipro. This death was not included in the previous provisional public minimum of at least 571 and raises it to at least 572.",
+        "source_ids": [
+          "DNP-OVA-DNIPRO-2026-12-15-2229"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

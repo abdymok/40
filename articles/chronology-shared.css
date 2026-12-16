@@ -1068,3 +1068,15 @@ body.infrastructure-page .dashboard-row-detail{display:none}
 
 /* Align timeline update text with its timestamp. */
 body.infrastructure-page .timeline-update>div{position:relative;top:-5px}
+
+
+/* Desktop chronology dates: wrap into compact rows; retain mobile swipe navigation. */
+@media (min-width: 681px) {
+  body.infrastructure-page .day-jump {
+    flex-wrap: wrap;
+    white-space: normal;
+    overflow-x: visible;
+    overflow-y: visible;
+    touch-action: auto;
+  }
+}

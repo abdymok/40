@@ -103,24 +103,25 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 ## Closure notice
 
-On January 1, 2027, replace the active chronology presentation at `articles/critical-infrastructure-damage.html` with the project's closing page. Prepare and check the change in advance; do not leave the implementation or copy to be improvised on December 31.
+The December 31, 2026 close freezes the chronology as a completed historical record. It does not remove, replace, empty, truncate or hide the chronology.
 
-- Retain the page heading and the final dashboard, frozen at the December 31, 2026 close. The dashboard is the final measurement and must not be recalculated or advanced after closure.
-- Place the closing notice immediately below the dashboard, separated by generous blank space and aligned to the existing content-column margins. Keep it as live HTML text, not an image containing text, so it remains sharp, accessible, searchable and linkable.
-- The notice is the only substantive content below the dashboard. Remove the active chronology entries, reporting/update notes and other operational page furniture from this visitor-facing page. Do not delete or alter the underlying chronology, evidence, archives, datasets, methodology or illustrations. They remain available in the repository and through the project collection.
-- Keep the presentation deliberately spare: no decorative image, cards, additional navigation, farewell flourish or list of individual project links. Use one clear link to the collection at `https://abdymok.github.io/`; visitors can explore the work independently.
-- Use this exact copy and punctuation:
+**Preservation is a hard requirement.** The full chronology covering October 1 through December 31, 2026, must remain published and accessible after reporting ends. All dated entries, stable anchor IDs, source links, archive pages and pointers, evidence, datasets, methodology, audit trails and illustrations must be preserved. Do not delete or overwrite these materials as part of closure. Do not replace the chronology page with a blank page, a notice-only page, a redirect or a reduced summary. Do not remove the entries from the visitor-facing chronology.
 
-  > The record is closed.
-  >
-  > Observations from October 1, 2026 to December 31, 2026 remain available, as do the illustrations they informed.
-  >
-  > The wider body of work remains at [abdymok.github.io](https://abdymok.github.io/). It includes the chronology, the Black Square, Kyiv, interrupted, the Ladder, Audio Archive and others.
+Any proposed closure change that would remove, overwrite, detach or make inaccessible any part of the three-month record is a destructive change. Stop before making it. Inspect the complete diff and verify the preservation of the record before proceeding. If a tool, workflow, validator or deployment step appears to require removing chronology entries, treat that as a defect to fix; never alter or discard the record merely to make publication pass.
 
-- Keep the notice left-aligned and within the existing page measure. The opening sentence is the statement, not a separate promotional headline. The collection link is the single deliberate point of departure.
-- Verify that the final dashboard values and cutoff are correct, that the collection link resolves, that the archived chronology and its evidence remain intact, and that the closed page renders correctly on desktop and mobile. Run the chronology validator and all relevant checks before publishing. Verify the deployment and the rendered page after publication.
+On January 1, 2027, retain the existing chronology page and all its entries, with the final dashboard frozen at the December 31, 2026 figures. The page must state clearly that reporting ended on December 31, 2026 and that the record is not updated beyond that date. Add the following notice immediately below the dashboard, separated by generous blank space and aligned to the existing content-column margins:
 
+> Reporting ended December 31, 2026.
+>
+> This chronology documents the 92-day period from October 1 to December 31, 2026. It is preserved as a historical record and will not be updated beyond that date.
 
+The notice is the only new substantive closure copy. Retain the chronology, its existing navigation and archive furniture, and the links needed to explore the record. Do not add a farewell flourish, decorative image, cards, gradients or unnecessary navigation. Preserve the established minimalist black-and-white editorial design.
+
+The final dashboard is a frozen measurement, not a figure to be recalculated or advanced after closure. Verify its values and cutoff against the final reconciled records before freezing it. After closure, scheduled or manual publication workflows must not silently advance the reporting cutoff, dashboard figures or wording in a way that suggests reporting is continuing. The page's technical modification timestamp may reflect a later maintenance publication only if it is clearly distinguished from the reporting cutoff and does not imply new reporting.
+
+Prepare and test closure-related workflow and validator changes in advance, on a separate branch. The normal chronology validator must continue to validate the complete historical record, its entries, IDs, links and archive pointers. Do not introduce an empty-chronology mode or weaken validation to accommodate closure. Add explicit checks for the closure notice, frozen December 31 cutoff and dashboard where appropriate. Keep the underlying chronology and archives intact.
+
+Before and after publication, verify that the full chronology and archives remain accessible, that the final dashboard is correct and frozen, that the closure notice is visible, that source links and anchors still work, and that the page renders correctly on desktop and mobile. Run the chronology validator and all relevant checks, inspect the complete diff, verify the deployment and inspect the rendered page.
 ## Fatality validation before editing HTML
 
 This is a mandatory gate for every operator who adds or edits a fatality entry, dashboard figure, archive pointer or methodology note. Do not update the displayed total first and look for supporting evidence afterwards.

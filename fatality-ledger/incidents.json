@@ -19316,5 +19316,79 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Kropyvnytskyi",
+      "district": null,
+      "region": "Kirovohrad region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian overnight attack on Kropyvnytsky on Dec. 16 damaged an industrial facility and caused a fire in a residential building. Rescuers found two people dead while extinguishing the fire. Kirovohrad Regional Military Administration head Andrii Raikovych later reported that a child was the third person killed, saying the attack had taken the lives of an entire family.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KIR-OVA-KROPYVNYTSKY-2026-12-16-1147",
+        "publisher": "Kirovohrad Regional Military Administration, citing head Andrii Raikovych",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T11:47:00+02:00",
+        "url": "https://t.me/kroprada",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision"
+        ],
+        "notes": "At 11:47, Raikovych reported that a child was the third person killed in the overnight attack, saying the attack had taken the lives of an entire family. The message was posted in the administration's Telegram channel."
+      },
+      {
+        "source_id": "KIR-INTERFAX-KROPYVNYTSKY-2026-12-16-0753",
+        "publisher": "Interfax-Ukraine, citing Kirovohrad Regional Military Administration head Andrii Raikovych",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T07:53:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1252825-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports two people killed in the overnight attack, damage to an industrial facility and a residential-building fire. DSNS said rescuers found the two bodies while extinguishing the fire."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T07:39:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Kirovohrad Regional Military Administration head Andrii Raikovych reported two people killed in the overnight attack. The two deaths were included in the provisional public civilian minimum on Dec. 16.",
+        "source_ids": [
+          "KIR-INTERFAX-KROPYVNYTSKY-2026-12-16-0753"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE-REV-002",
+        "recorded_at": "2026-12-16T11:47:00+02:00",
+        "old_value": 2,
+        "new_value": 3,
+        "reason": "Raikovych reported that a child was the third person killed, bringing the toll in the same incident to three. This raises the provisional public civilian minimum from ≥576 to ≥577.",
+        "source_ids": [
+          "KIR-OVA-KROPYVNYTSKY-2026-12-16-1147"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

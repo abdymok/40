@@ -2,7 +2,7 @@
 
 Position as of Dec. 16, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 261 incident records and totals 622 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥574 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Dec. 16 ledger includes one death in Kamianske district whose civilian or non-combatant status was not established in the source report; it remains unresolved and is excluded from the public civilian minimum.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 262 incident records and totals 625 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥577 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Dec. 16 ledger includes one death in Kamianske district whose civilian or non-combatant status was not established in the source report; it remains unresolved and is excluded from the public civilian minimum.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -74,7 +74,7 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-13 | 2 | 3 |
 | 2026-12-14 | 2 | 2 |
 | 2026-12-15 | 3 | 9 |
-| 2026-12-16 | 2 | 2 |
-| **Total** | **261** | **622** |
+| 2026-12-16 | 3 | 5 |
+| **Total** | **262** | **625** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

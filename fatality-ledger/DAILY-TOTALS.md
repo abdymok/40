@@ -2,7 +2,7 @@
 
 Position as of Dec. 16, 2026.
 
-This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 266 incident records and totals 631 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥581 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske district death is now classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum.
+This table aggregates the final `documented_deaths` values in `incidents.json` by incident date. It covers 267 incident records and totals 633 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥581 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske railway death is classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train. Two deaths in a separate Kamianske district drone attack are recorded as unresolved and excluded from the public minimum. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -74,7 +74,7 @@ This table aggregates the final `documented_deaths` values in `incidents.json` b
 | 2026-12-13 | 2 | 3 |
 | 2026-12-14 | 5 | 5 |
 | 2026-12-15 | 3 | 9 |
-| 2026-12-16 | 4 | 6 |
-| **Total** | **266** | **631** |
+| 2026-12-16 | 5 | 8 |
+| **Total** | **267** | **633** |
 
 Source: `incidents.json`. Regenerate the companion CSV from the same records whenever the ledger changes.

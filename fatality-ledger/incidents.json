@@ -19177,10 +19177,10 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KYI-CITY-KYIV-2026-12-15-2101",
+        "source_id": "KYI-CITY-KYIV-2026-12-15-2325",
         "publisher": "Vitali Klitschko, Mayor of Kyiv",
         "source_type": "official_social_post",
-        "published_at": "2026-12-15T21:01:00+02:00",
+        "published_at": "2026-12-15T23:25:00+02:00",
         "url": "https://t.me/vitaliy_klitschko/8446",
         "supports": [
           "incident_identity",
@@ -19189,7 +19189,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "Klitschko reported seven people killed in the Dec. 15 attack, including one person who died in hospital. His update at that time reported 10 injured."
+        "notes": "Klitschko's Dec. 15, 23:25 update reported seven people killed in the attack. One of the seven had died in hospital."
       },
       {
         "source_id": "UKR-KYI-KYIV-2026-12-16-0620",
@@ -19218,7 +19218,7 @@
         "new_value": 7,
         "reason": "Added the seven deaths reported in the Dec. 15 Russian ballistic missile attack on Kyiv. The total includes one injured person who later died in hospital. The public civilian minimum rises from ≥564 through Dec. 14 to ≥571.",
         "source_ids": [
-          "KYI-CITY-KYIV-2026-12-15-2101",
+          "KYI-CITY-KYIV-2026-12-15-2325",
           "UKR-KYI-KYIV-2026-12-16-0620"
         ],
         "ledger_effective_at": "2026-12-15",

@@ -1,3 +1,15 @@
+## Stage 369 amendment — Dec. 10 Krasnopillia family-car deaths
+
+Sumy Regional Military Administration head Oleh Hryhorov's Dec. 10 preliminary report said a Russian drone struck a civilian family car in Krasnopillia community and that there were deaths and injuries, without giving a toll. In a Dec. 11 follow-up, Hryhorov confirmed that two women aged 41 and 22 had been killed and two men aged 18 and 20 injured. The event remains one Dec. 10 incident. The two deaths are added to the existing provisional record, not entered as a second incident.
+
+The follow-up is [Hryhorov's direct Telegram post 3758](https://t.me/hryhorov_oleg/3758). [Suspilne Sumy](https://suspilne.media/sumy/1463907-rosijskij-dron-atakuvav-civilnu-avtivku-z-rodinou-u-krasnopilskij-gromadi-poperedno-e-zagibli-ta-poraneni/) independently reports the two deaths and two injuries and cites the OVA clarification.
+
+The deaths are first included in the public minimum on Dec. 11, not in the Dec. 10 cutoff. The Dec. 11 running minimum is corrected from 555 to 557 after the two deaths are added to the other reported incidents for that date. Later running minimums are increased by two. The current public minimum rises from ≥578 to **≥580 through Dec. 16**. The incident ledger remains at 263 records and rises from 626 to **628 documented deaths**, with 790 sources and 342 revisions. The raw arithmetic difference remains **48 (628 − 580)**. No balancing adjustment is made.
+
+See [Stage 369](STAGE-369-CHECKPOINT.md) and the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md).
+
+---
+
 ## Stage 364 amendment — Dec. 9 Chernihiv shopping-centre fatality
 
 Reuters reported that a Russian strike on a shopping centre in central Chernihiv on Dec. 9 killed one woman. It reported that her body was recovered from rubble after several hours of rescue operations and attributed the update to Chernihiv City Military Administration head Dmytro Bryzhynskyi. The National Police's Dec. 9 update, published at 20:15 Kyiv time, reported 16 injured as of 19:30 and damage to the shopping centre, a pharmacy and other premises. That earlier update did not yet report a death. The exact Bryzhynskyi Telegram post containing the final death update has not yet been recovered.

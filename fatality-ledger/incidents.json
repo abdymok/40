@@ -18313,7 +18313,7 @@
     "incident_description": "A Russian strike on a shopping centre in central Chernihiv on Dec. 9 killed one woman. Her body was recovered from the rubble after several hours of rescue operations, according to Chernihiv City Military Administration head Dmytro Bryzhynskyi, as reported by Reuters. The National Police's 20:15 update that evening reported 16 injured and damage to the shopping centre, a pharmacy and nearby premises, but did not yet report a death.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "REUTERS-CHERNIHIV-SHOPPING-CENTRE-2026-12-09",
@@ -18342,9 +18342,54 @@
           "location"
         ],
         "notes": "Published at 20:15 Kyiv time, the police reported 16 injured as of 19:30 and damage to a shopping centre, pharmacy and other premises. It supports identification, date and location of the attack and records the earlier injury and damage picture. It predates Reuters' later report of the death and does not confirm a fatality."
+      },
+      {
+        "source_id": "CHERNIHIV-NPU-2026-12-10",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10",
+        "url": "https://t.me/UA_National_Police/84131",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The National Police reported that a woman's body was found during the clearing of rubble at the shopping centre. Ukrainska Pravda linked directly to this post in its Dec. 10 report."
+      },
+      {
+        "source_id": "CHERNIHIV-COUNCIL-2026-12-10",
+        "publisher": "Chernihiv City Council",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10",
+        "url": "https://t.me/chernihivrada/5052",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The City Council reported the aftermath of the Dec. 9 strikes and the recovery of a woman's body from the shopping-centre rubble; it also reported 35 injured."
+      },
+      {
+        "source_id": "CHERNIHIV-BRYZHYNSKYI-2026-12-10",
+        "publisher": "Dmytro Bryzhynskyi, head of Chernihiv City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-10",
+        "url": "https://t.me/bryzynskyi/4483",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Bryzhynskyi reported that a young woman had been killed in the attack and that rescuers recovered her body from under the shopping-centre rubble."
       }
     ],
-    "last_verified_date": "2026-12-10",
+    "last_verified_date": "2026-12-16",
     "revision_history": [
       {
         "revision_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE-REV-001",

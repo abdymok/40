@@ -19529,7 +19529,7 @@
   },
   {
     "incident_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE",
-    "incident_date": "2026-12-16",
+    "incident_date": "2026-12-15",
     "location": {
       "settlement": null,
       "district": "Kamianske district (Piatykhatky and Saksahanska communities)",
@@ -19541,6 +19541,19 @@
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "DNP-OVA-KAMIANSKE-2026-12-15-2008",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-15T20:08:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34027",
+        "supports": [
+          "incident_identity",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Initial report of a Russian drone attack on railway infrastructure in Kamianske district. Hanzha said casualty information was still being clarified. His Dec. 16, 07:32 regional summary subsequently reported one person killed in the railway attack."
+      },
       {
         "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-0732",
         "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
@@ -19601,6 +19614,19 @@
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE-REV-002",
+        "recorded_at": "2026-12-16T14:32:46+02:00",
+        "old_value": "2026-12-16",
+        "new_value": "2026-12-15",
+        "reason": "The Dec. 15, 20:08 official post is the initial report of this railway attack. Hanzha's Dec. 16, 07:32 regional summary confirms one death in the same Kamianske district railway-infrastructure attack. The incident date is therefore Dec. 15, when the attack was first reported. The second death in the regional summary is the 37-year-old woman in Dnipro, already recorded separately under Dec. 15. This source sequence does not support an additional two-death Kamianske drone incident.",
+        "source_ids": [
+          "DNP-OVA-KAMIANSKE-2026-12-15-2008",
+          "DNP-OVA-KAMIANSKE-2026-12-16-0732"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "event_date"
       }
     ]
   },
@@ -19766,80 +19792,6 @@
           "ZAP-OVA-MARIIVKA-2026-12-16-1216"
         ],
         "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DNP-KAMIANSKE-2026-12-16-DRONE-ATTACK-RESIDENTIAL-INFRASTRUCTURE",
-    "incident_date": "2026-12-16",
-    "location": {
-      "settlement": null,
-      "district": "Kamianske district",
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone attack on Kamianske district on Dec. 16 killed a man and a woman and injured 12 people, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The attack damaged several administrative buildings, a school, five private houses, an outbuilding, four shops and infrastructure. Nine cars were damaged and four destroyed. The victims' civilian or non-combatant status was not identified in the reports.",
-    "documented_deaths": 2,
-    "scope_classification": "unresolved",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-0638",
-        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-16T06:38:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/22976",
-        "supports": [
-          "incident_identity",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Hanzha reported that a UAV struck Kamianske district and that the consequences were being clarified. This establishes the attack type and district but does not provide a death count."
-      },
-      {
-        "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-0726",
-        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-16T07:26:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/22978",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Hanzha reported that two people, a man and a woman, were killed in an attack on Kamianske district. A fire broke out at the site and administrative buildings, a shop and private houses were damaged. The post did not identify the victims' civilian or non-combatant status."
-      },
-      {
-        "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-1205",
-        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-16T12:05:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/22980",
-        "supports": [
-          "death_count",
-          "location",
-          "corroboration",
-          "verification_status"
-        ],
-        "notes": "Follow-up confirms two deaths and updates the injury toll to 12. Damage included several administrative buildings, a school, five private houses, an outbuilding, four shops and infrastructure. Nine cars were damaged and four destroyed. Victim status was not identified."
-      }
-    ],
-    "last_verified_date": "2026-12-16",
-    "revision_history": [
-      {
-        "revision_id": "UA-DNP-KAMIANSKE-2026-12-16-DRONE-ATTACK-RESIDENTIAL-INFRASTRUCTURE-REV-001",
-        "recorded_at": "2026-12-16T14:12:44+02:00",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Hanzha's 06:38 post reported a UAV strike on Kamianske district. His 07:26 update reported that a man and a woman were killed in the attack. His 12:05 follow-up confirmed two deaths and updated the injury total to 12, listing damage to administrative buildings, a school, five private houses, an outbuilding, four shops, infrastructure and vehicles. These reports describe a separate attack from the 07:32 railway-infrastructure incident in Piatykhatky and Saksahanska communities, which remains recorded under UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE. The victims' civilian or non-combatant status is not identified. Both deaths are recorded as unresolved and ledger_effective_at remains null. They are excluded from the public minimum pending status evidence.",
-        "source_ids": [
-          "DNP-OVA-KAMIANSKE-2026-12-16-0638",
-          "DNP-OVA-KAMIANSKE-2026-12-16-0726",
-          "DNP-OVA-KAMIANSKE-2026-12-16-1205"
-        ],
-        "ledger_effective_at": null,
         "revision_type": "fatality_count"
       }
     ]

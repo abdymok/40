@@ -19104,10 +19104,10 @@
       "region": "Sumy region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian drone struck a private house in Richky community, Sumy district, on Dec. 14, causing a fire. A 51-year-old man was found dead during the response. His 13-year-old daughter suffered severe burns and was hospitalized, according to Sumy Regional Military Administration head Oleh Hryhorov.",
-    "documented_deaths": 1,
+    "incident_description": "A Russian drone struck a private house in Richky community, Sumy district, on Dec. 14, causing a fire. A 51-year-old man was found dead during the response. His daughter later died in hospital on Dec. 15, according to Sumy Regional Military Administration head Oleh Hryhorov.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SUM-OVA-RICHKY-2026-12-14-2329",
@@ -19122,9 +19122,23 @@
           "location"
         ],
         "notes": "Hryhorov reported that a Russian drone hit a private house in Richky community, Sumy district, causing a fire. During the response, officials found the body of a 51-year-old man. His 13-year-old daughter suffered severe burns and was hospitalized. The daughter's injuries are not included in the fatality count."
+      },
+      {
+        "source_id": "SUM-OVA-RICHKY-2026-12-15-2106",
+        "publisher": "Interfax-Ukraine, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-15T21:06:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1252747.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status",
+          "incident_identity"
+        ],
+        "notes": "Interfax-Ukraine reported on Dec. 15 at 21:06, citing Hryhorov's Telegram channel, that the daughter died in hospital after the Dec. 14 drone strike in Richky community. This confirms a second death in the existing incident. The father was reported killed in Hryhorov's original Dec. 14 post. The death is assigned to the Dec. 14 incident date."
       }
     ],
-    "last_verified_date": "2026-12-15",
+    "last_verified_date": "2026-12-16",
     "revision_history": [
       {
         "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-001",
@@ -19134,6 +19148,18 @@
         "reason": "Added the 51-year-old civilian man reported killed after a Russian drone struck a private house in Richky community. The incident occurred on Dec. 14 and is dated accordingly in the ledger. The public minimum rises from ≥563 through Dec. 14 to ≥564 through Dec. 15. The 13-year-old daughter's severe injuries are excluded from the death count.",
         "source_ids": [
           "SUM-OVA-RICHKY-2026-12-14-2329"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-002",
+        "recorded_at": "2026-12-16",
+        "old_value": 1,
+        "new_value": 2,
+        "reason": "On Dec. 15, Hryhorov confirmed that the daughter had died in hospital after the Dec. 14 strike. The later death is added to the existing Dec. 14 incident, not a new incident. The public minimum rises from ≥581 to ≥582 through Dec. 16. Injuries are not counted.",
+        "source_ids": [
+          "SUM-OVA-RICHKY-2026-12-15-2106"
         ],
         "ledger_effective_at": "2026-12-14",
         "revision_type": "fatality_count"

@@ -6,13 +6,21 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 
 - Canonical file: [`incidents.json`](incidents.json)
 - 266 incident records
-- 631 final documented deaths
-- 804 source records
-- 346 revision records
+- 632 final documented deaths
+- 805 source records
+- 347 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (631 − 581).
+- Provisional public minimum: ≥582 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (632 − 582).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 14 Richky fatality revision — Stage 374
+
+- Hryhorov's Dec. 14 post reported that a Russian drone struck a private house in Richky community, Sumy district. A 51-year-old man was found dead during the response. [Original official post](https://t.me/hryhorov_oleg/3790).
+- Interfax-Ukraine reported on Dec. 15 at 21:06, citing Hryhorov, that the man's daughter had died in hospital. [Interfax-Ukraine report](https://en.interfax.com.ua/news/general/1252747.html).
+- The daughter's death is added to the existing Dec. 14 incident. No new Dec. 15 incident is created. The Dec. 14 chronology placement and incident date are retained.
+- One death is added to the public minimum, from ≥581 to ≥582 through Dec. 16. The ledger remains at 266 records and rises to 632 documented deaths, 805 sources and 347 revisions. The raw difference is 50 (632 − 582).
+- Injuries are excluded. See [Stage 374](STAGE-374-CHECKPOINT.md).
 
 ## Dec. 15–16 Kamianske railway source reconciliation — Stage 373
 

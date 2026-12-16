@@ -12,7 +12,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
 - Raw ledger-minus-public arithmetic difference: 52 (633 − 581).
-- Two deaths from a separate Dec. 16 drone attack on Kamianske district are recorded as unresolved and excluded from the public minimum. The railway fatality in Piatykhatky and Saksahanska communities is a separate incident and remains civilian. See [Stage 372](STAGE-372-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- Two deaths from a separate Dec. 16 drone attack on Kamianske district are recorded as unresolved and excluded from the public minimum. The railway fatality in Piatykhatky and Saksahanska communities is a separate incident and remains civilian. See [Stage 372](STAGE-372-CHECKPOINT.md). This is not a list of 52 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
 
 ## Dec. 16 Kamianske district drone attack — Stage 372
 

@@ -12,7 +12,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
 - Raw ledger-minus-public arithmetic difference: 50 (631 − 581).
-- The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 52 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
 
 ## Dec. 15–16 Kamianske railway source reconciliation — Stage 373
 

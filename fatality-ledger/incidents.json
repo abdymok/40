@@ -19096,6 +19096,223 @@
     ]
   },
   {
+    "incident_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Pokrovske community",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a private home in Pokrovske community, Nikopol district, on Dec. 14, killing primary-school teacher Oksana Holoveshkina while she was conducting an online lesson, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T13:38:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33990",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha identified primary-school teacher Oksana Holoveshkina and said a Russian drone struck her private home while she was conducting an online lesson."
+      },
+      {
+        "source_id": "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": "2026-12-14T13:50:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067676/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death, identifies the Pokrovske community location and attributes the information to Dnipropetrovsk Regional Council head Mykola Lukashuk."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE-REV-001",
+        "recorded_at": "2026-12-16",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Backfilled one civilian death already included in the Dec. 14 public minimum. The death was reported by the regional administration and corroborated by Ukrainska Pravda. No change to the public minimum.",
+        "source_ids": [
+          "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
+          "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNP-DNIPRO-2026-12-14-RAILWAY-INFRASTRUCTURE-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A separate Russian strike on railway infrastructure in Dnipro on Dec. 14 killed a 50-year-old man, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The administration distinguished this fatality from the woman killed in a separate strike on an electric locomotive.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-DNIPRO-RAIL-50YO-2026-12-14-0828",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T08:28:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33986",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha reported that a 50-year-old man had been killed in Russian attacks on Dnipro. The later operational summary identifies this death as resulting from a separate strike on railway infrastructure."
+      },
+      {
+        "source_id": "DNP-OVA-DNIPRO-RAIL-50YO-2026-12-14-1830",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T18:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33994",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The Dec. 14, 18:30 operational summary explicitly says a 50-year-old man was killed in another strike on railway infrastructure, separate from the electric-locomotive strike."
+      },
+      {
+        "source_id": "DNP-UKRINFORM-DNIPRO-RAIL-2026-12-14",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-12-14T19:32:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4195184-russian-attacks-kill-four-and-injure-more-than-20-in-dnipropetrovsk-region-over-one-day.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports Hanzha's four-death regional summary and distinguishes the 50-year-old man killed in a second railway-infrastructure strike from the woman killed in the electric-locomotive strike."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-DNIPRO-2026-12-14-RAILWAY-INFRASTRUCTURE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Backfilled one death already included in the Dec. 14 public minimum. Hanzha's preliminary report identified the 50-year-old victim and his later operational summary distinguished the separate railway strike. Ukrinform corroborated the final incident breakdown. No change to the public minimum.",
+        "source_ids": [
+          "DNP-OVA-DNIPRO-RAIL-50YO-2026-12-14-0828",
+          "DNP-OVA-DNIPRO-RAIL-50YO-2026-12-14-1830",
+          "DNP-UKRINFORM-DNIPRO-RAIL-2026-12-14"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Dnipro",
+      "district": "Novokodatsky district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a private enterprise in Novokodatsky district, Dnipro, on Dec. 14 killed one man and injured 10 people, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. A fire broke out at the site.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T08:31:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33987",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Hanzha reported a fatal Russian attack on a private enterprise in Novokodatsky district, Dnipro. A fire broke out and the number of injured people was still being clarified."
+      },
+      {
+        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T18:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33994",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The Dec. 14, 18:30 operational summary reports one man killed and 10 injured in the attack on a private enterprise in Dnipro."
+      },
+      {
+        "source_id": "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-12-14T19:32:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4195184-russian-attacks-kill-four-and-injure-more-than-20-in-dnipropetrovsk-region-over-one-day.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports Hanzha's Dec. 14 summary and identifies one man killed and 10 injured in the private-enterprise strike."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Backfilled one death already included in the Dec. 14 public minimum. The regional administration's initial and later updates identify the private-enterprise strike and final toll. Ukrinform corroborated the report. No change to the public minimum.",
+        "source_ids": [
+          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
+          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
+          "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNP-DNIPRO-2026-12-15-CIVILIAN-STRIKE-WOMAN-KILLED",
     "incident_date": "2026-12-15",
     "location": {

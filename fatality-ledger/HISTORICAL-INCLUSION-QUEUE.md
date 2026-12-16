@@ -1,6 +1,10 @@
 # Historical-inclusion register
 
-**Position as of Dec. 11, 2026**
+**Position as of Dec. 16, 2026**
+
+There is **1 open historical-inclusion question** and **2 formally closed indeterminate cases**. The Oct. 8 Kyiv morning fatality (+1) remains closed as indeterminate under Stage 229 and reaffirmed in Stage 325. The Nov. 12 Bilenke fatality (+1) remains closed as indeterminate under Stage 328. The Dec. 9 Chernihiv shopping-centre fatality (+1) remains the one open membership question. Its contribution to the historical public minimum cannot be established from the available dated snapshots, so its `ledger_effective_at` remains null. The public provisional minimum is **≥580 through Dec. 16**. The incident ledger contains **263 records and 628 documented deaths**, with 790 source records and 342 revisions. The raw arithmetic difference is **48 (628 − 580)**. Do not treat that difference as a list of missing or surplus deaths.
+
+**Superseded snapshot — Dec. 11, 2026. The numeric fields below were not refreshed after subsequent Dec. 11 updates. Use the current position above.**
 
 There is **1 open historical-inclusion question** and **2 formally closed indeterminate cases**. The Oct. 8 Kyiv morning fatality (+1) remains closed as indeterminate under Stage 229 and reaffirmed in Stage 325. The Nov. 12 Bilenke fatality (+1) remains formally closed as indeterminate under Stage 328. The Dec. 9 Chernihiv shopping-centre fatality (+1) has been added to the canonical incident ledger, but its contribution to the historical public minimum cannot be established from the available dated snapshots. Its `ledger_effective_at` remains null. The public provisional minimum is **550 through Dec. 11**. The incident ledger now contains **249 records and 595 documented deaths**. The raw arithmetic difference is **45**. Do not treat that difference as a list of missing or surplus deaths.
 

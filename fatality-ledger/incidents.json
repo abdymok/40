@@ -18519,10 +18519,10 @@
       "region": "Sumy region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian drone struck a civilian family car in Krasnopillia community on Dec. 10 as the family was returning to Sumy after visiting relatives. Sumy Regional Military Administration head Oleh Hryhorov reported preliminarily that there were deaths and injuries while a rescue operation was under way. The source did not give a death toll or identify victims. This provisional record documents the reported incident only; it does not establish a confirmed number of deaths.",
-    "documented_deaths": 0,
+    "incident_description": "A Russian drone struck a civilian family car in Krasnopillia community on Dec. 10 as the family was returning to Sumy after visiting relatives. Sumy Regional Military Administration head Oleh Hryhorov later confirmed that two women aged 41 and 22 were killed and two men aged 18 and 20 were injured.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-10-1732",
@@ -18532,15 +18532,41 @@
         "url": "https://t.me/hryhorov_oleg/3757",
         "supports": [
           "incident_identity",
-          "death_count",
           "incident_date",
           "location",
           "verification_status"
         ],
         "notes": "The 17:32 Dec. 10 Telegram update says a Russian drone struck a civilian car carrying a family from Sumy in Krasnopillia community. Hryhorov attributes the account to the community head and says there are preliminarily deaths and injuries while rescue work continues. No number of deaths, victim identities or confirmed toll is supplied. The record's documented_deaths value remains 0 pending confirmation; this means no death has yet been entered as confirmed, not that the source reports zero deaths."
+      },
+      {
+        "source_id": "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-11-UPDATE",
+        "publisher": "Oleh Hryhorov, head of Sumy Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-11",
+        "url": "https://t.me/hryhorov_oleg/3758",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "In a Dec. 11 follow-up, Hryhorov confirmed that two women aged 41 and 22 were killed in the Dec. 10 drone strike on a civilian family car in Krasnopillia community. Two men aged 18 and 20 were injured. The post is the official follow-up to the preliminary Dec. 10 report."
+      },
+      {
+        "source_id": "SUMY-SUSPILNE-KRASNOPILLIA-FAMILY-CAR-2026-12-11",
+        "publisher": "Suspilne Sumy, citing Sumy Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-11",
+        "url": "https://suspilne.media/sumy/1463907-rosijskij-dron-atakuvav-civilnu-avtivku-z-rodinou-u-krasnopilskij-gromadi-poperedno-e-zagibli-ta-poraneni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Updated report says two women were killed in the Dec. 10 attack and two men were injured. It cites the Dec. 11 OVA clarification identifying the victims as aged 41 and 22."
       }
     ],
-    "last_verified_date": "2026-12-10",
+    "last_verified_date": "2026-12-16",
     "revision_history": [
       {
         "revision_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE-REV-001",
@@ -18552,6 +18578,19 @@
           "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-10-1732"
         ],
         "ledger_effective_at": null
+      },
+      {
+        "revision_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE-REV-002",
+        "recorded_at": "2026-12-11",
+        "old_value": 0,
+        "new_value": 2,
+        "reason": "Updated the provisional incident after Hryhorov's Dec. 11 follow-up confirmed two women aged 41 and 22 killed in the Dec. 10 drone strike on a civilian family car. The two deaths are first included in the public minimum on Dec. 11, raising the running minimum for that date from ≥555 to ≥557. This is a later confirmation of the same incident, not a separate event.",
+        "source_ids": [
+          "SUMY-OVA-KRASNOPILLIA-FAMILY-CAR-2026-12-11-UPDATE",
+          "SUMY-SUSPILNE-KRASNOPILLIA-FAMILY-CAR-2026-12-11"
+        ],
+        "ledger_effective_at": "2026-12-11",
+        "revision_type": "fatality_count"
       }
     ]
   },

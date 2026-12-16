@@ -6,12 +6,20 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 
 - Canonical file: [`incidents.json`](incidents.json)
 - 263 incident records
-- 626 final documented deaths
-- 788 source records
-- 341 revision records
+- 628 final documented deaths
+- 790 source records
+- 342 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥578 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 48 (626 − 578). This is not a list of 48 individually identified missing deaths.
+- Provisional public minimum: ≥580 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 48 (628 − 580). This is not a list of 48 individually identified missing deaths.
+
+## Dec. 10 Krasnopillia family-car deaths — Stage 369
+
+- Sumy Regional Military Administration head Oleh Hryhorov confirmed on Dec. 11 that two women aged 41 and 22 were killed in the Dec. 10 drone strike on a civilian family car in Krasnopillia community. Two men aged 18 and 20 were injured.
+- Official follow-up: [Hryhorov, Telegram post 3758](https://t.me/hryhorov_oleg/3758). Corroborating report: [Suspilne Sumy, Dec. 11](https://suspilne.media/sumy/1463907-rosijskij-dron-atakuvav-civilnu-avtivku-z-rodinou-u-krasnopilskij-gromadi-poperedno-e-zagibli-ta-poraneni/).
+- The deaths are added to the existing Dec. 10 incident record and first included in the public minimum on Dec. 11. The running minimum for Dec. 11 rises from ≥555 to ≥557. The current public minimum rises from ≥578 to ≥580.
+- The record remains one incident with two deaths. The ledger now contains 263 records / 628 deaths / 790 sources / 342 revisions.
+- See [Stage 369](STAGE-369-CHECKPOINT.md) for the evidence and accounting note.
 
 ## Dec. 16 Mariivka fatality — Stage 368
 

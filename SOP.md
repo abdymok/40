@@ -100,6 +100,27 @@ The chronology has reached an established editorial and visual format. Treat tha
 - Use concise labels and avoid redundant explanatory copy.
 
 
+
+## Closure notice
+
+On January 1, 2027, replace the active chronology presentation at `articles/critical-infrastructure-damage.html` with the project's closing page. Prepare and check the change in advance; do not leave the implementation or copy to be improvised on December 31.
+
+- Retain the page heading and the final dashboard, frozen at the December 31, 2026 close. The dashboard is the final measurement and must not be recalculated or advanced after closure.
+- Place the closing notice immediately below the dashboard, separated by generous blank space and aligned to the existing content-column margins. Keep it as live HTML text, not an image containing text, so it remains sharp, accessible, searchable and linkable.
+- The notice is the only substantive content below the dashboard. Remove the active chronology entries, reporting/update notes and other operational page furniture from this visitor-facing page. Do not delete or alter the underlying chronology, evidence, archives, datasets, methodology or illustrations. They remain available in the repository and through the project collection.
+- Keep the presentation deliberately spare: no decorative image, cards, additional navigation, farewell flourish or list of individual project links. Use one clear link to the collection at `https://abdymok.github.io/`; visitors can explore the work independently.
+- Use this exact copy and punctuation:
+
+  > The record is closed.
+  >
+  > Observations from October 1, 2026 to December 31, 2026 remain available, as do the illustrations they informed.
+  >
+  > The wider body of work remains at [abdymok.github.io](https://abdymok.github.io/). It includes the chronology, the Black Square, Kyiv, interrupted, the Ladder, Audio Archive and others.
+
+- Keep the notice left-aligned and within the existing page measure. The opening sentence is the statement, not a separate promotional headline. The collection link is the single deliberate point of departure.
+- Verify that the final dashboard values and cutoff are correct, that the collection link resolves, that the archived chronology and its evidence remain intact, and that the closed page renders correctly on desktop and mobile. Run the chronology validator and all relevant checks before publishing. Verify the deployment and the rendered page after publication.
+
+
 ## Fatality validation before editing HTML
 
 This is a mandatory gate for every operator who adds or edits a fatality entry, dashboard figure, archive pointer or methodology note. Do not update the displayed total first and look for supporting evidence afterwards.

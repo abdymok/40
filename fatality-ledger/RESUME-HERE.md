@@ -5,13 +5,23 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 266 incident records
-- 631 final documented deaths
-- 803 source records
-- 345 revision records
+- 267 incident records
+- 633 final documented deaths
+- 806 source records
+- 346 revision records
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (631 − 581). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- Raw ledger-minus-public arithmetic difference: 52 (633 − 581).
+- Two deaths from a separate Dec. 16 drone attack on Kamianske district are recorded as unresolved and excluded from the public minimum. The railway fatality in Piatykhatky and Saksahanska communities is a separate incident and remains civilian. See [Stage 372](STAGE-372-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 Kamianske district drone attack — Stage 372
+
+- Hanzha's 06:38 post reported a UAV strike on Kamianske district. His 07:26 post reported that a man and a woman were killed. His 12:05 follow-up confirmed two deaths and 12 injured, with damage to administrative buildings, a school, five private houses, an outbuilding, four shops and infrastructure. Nine cars were damaged and four destroyed.
+- Official sources: [Hanzha, 06:38](https://t.me/dnipropetrovskaODA/22976), [07:26](https://t.me/dnipropetrovskaODA/22978) and [12:05](https://t.me/dnipropetrovskaODA/22980).
+- The two deaths are recorded as one new incident with scope classification `unresolved`. The reports do not identify the victims' civilian or non-combatant status. `ledger_effective_at` remains null, so the two deaths are excluded from the public minimum.
+- This is separate from the railway-infrastructure attack in Piatykhatky and Saksahanska communities. Its one death remains classified civilian and included in the public minimum after the victim was identified as a commuter-train assistant driver.
+- Inventory after Stage 372: 267 records / 633 deaths / 806 sources / 346 revisions. Public minimum remains ≥581. Raw difference: 52 (633 − 581).
+- See [Stage 372](STAGE-372-CHECKPOINT.md) for the full evidence and accounting note.
 
 ## Dec. 16 source and inclusion closeout — Stage 371
 
@@ -81,7 +91,8 @@ Then verify the corresponding GitHub Actions checks and Pages deployment. Do not
 
 ## Next work
 
-1. Continue the PR #196 divergence review without merging or force-pushing.
-2. Continue the chronology-to-ledger crosswalk and historical-inclusion review.
-3. Keep v1.0.3 immutable. Create a later derived snapshot only when the source and public-inclusion records are ready.
-4. Preserve the distinction between final incident toll, public-minimum contribution and historical inclusion in every later update.
+1. Seek reliable victim-status evidence for the two deaths in the Dec. 16 Kamianske drone attack. Keep them unresolved and outside the public minimum unless the evidence supports a change.
+2. Continue the PR #196 divergence review without merging or force-pushing.
+3. Continue the chronology-to-ledger crosswalk and historical-inclusion review.
+4. Keep v1.0.3 immutable. Create a later derived snapshot only when the source and public-inclusion records are ready.
+5. Preserve the distinction between final incident toll, public-minimum contribution and historical inclusion in every later update.

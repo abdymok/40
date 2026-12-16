@@ -18532,7 +18532,6 @@
         "url": "https://t.me/hryhorov_oleg/3757",
         "supports": [
           "incident_identity",
-          "death_count",
           "incident_date",
           "location",
           "verification_status"

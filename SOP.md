@@ -48,7 +48,7 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 
 - For Ukrainian place names, do not use `-yi` endings. Use the project's preferred `-y` forms: `Obolonsky`, `Kyivsky`, `Dniprovsky`, `Podilsky`, `Shevchenkivsky`, `Solomiansky`, `Darnytsky`, `Sviatoshynsky`, `Holosiivsky`, `Novokodatsky`, `Oleksandrivsky`, `Preobrazhensky` and `Voznesenivsky`. Write `Obolonsky district`, never `Obolonskyi district`. The sole established exception is `Kryvyi Rih`. Apply the preferred spelling in all visible text, including headlines, entries, captions and update history. Preserve existing anchor IDs and fragment links when correcting visible text.
-- For Ukrainian personal names, use the project's preferred spelling rather than mechanical `-ii` or `-yi` transliteration. Write `Andriy Sadovy`, not `Andriy Sadovyi`. Write `Oleh Syniehubov`, not `Synehobov` or `Synehubov`. Preserve established exceptions such as `Andrii Tkachov`.
+- For Ukrainian personal names, use the project's preferred spelling rather than mechanical `-ii` or `-yi` transliteration. Write `Andriy Sadovy`, not `Andriy Sadovyi`. Write `Oleh Synehubov`, not `Syniehubov` or `Synehobov`. Preserve established exceptions such as `Andrii Tkachov`.
 - Always write `Zaporizhia`, never `Zaporizhzhia`, in all English-language project text, including headlines, chronology entries, captions, dashboard text, and update history. This is a fixed project spelling and must not be changed to match a source's transliteration.
 
 ## Images, figures, and captions

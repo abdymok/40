@@ -19101,5 +19101,110 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck several districts of Zaporizhia with guided aerial bombs on Dec. 15, killing a 25-year-old woman and injuring 14 people. One bomb hit a multi-storey apartment building in the Voznesenivskyi district. Apartment blocks, cars and social-service facilities were damaged, according to Suspilne Zaporizhzhia.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
+        "publisher": "Suspilne Zaporizhzhia",
+        "source_type": "news_report",
+        "published_at": "2026-12-15T17:14:00+02:00",
+        "url": "https://suspilne.media/zaporizhzhia/1465815-rosiani-masovano-vdarili-po-zaporizzu-15-grudnia-naslidki-ataki-u-voznesenivskomu-rajoni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Suspilne reported that a 25-year-old woman was killed and 14 people injured in Russian guided-bomb strikes on several districts of Zaporizhia. One bomb hit a multi-storey apartment building in Voznesenivskyi district. The report described damage to apartment buildings, cars and social-service facilities."
+      },
+      {
+        "source_id": "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-12-15T22:57:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Ukrinform reported one person killed and 14 injured, citing Acting Head of Zaporizhzhia Regional Military Administration Mykhailo Semikin."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T07:32:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the death of a 25-year-old woman in the Dec. 15 Russian guided-bomb attack on Zaporizhia. Suspilne reported the victim's age and the damage to residential buildings and social-service facilities. The public civilian minimum rises from at least 572 to at least 573.",
+        "source_ids": [
+          "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
+          "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": null,
+      "district": "Kamianske district (Piatykhatky and Saksahanska communities)",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks damaged railway infrastructure in the Piatykhatky and Saksahanska communities of Kamianske district on Dec. 16, causing fires. One person was killed, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The report did not identify the victim's civilian or non-combatant status.",
+    "documented_deaths": 1,
+    "scope_classification": "unresolved",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-0732",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T07:32:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34032",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Hanzha reported that railway infrastructure was damaged in the Piatykhatky and Saksahanska communities of Kamianske district, fires broke out and one person was killed. The post did not identify the victim's status."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T07:32:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Recorded the death reported by Hanzha in the Dec. 16 attacks on railway infrastructure in Kamianske district. The victim's civilian or non-combatant status was not specified, so the incident is classified as unresolved and is not added to the provisional public civilian minimum.",
+        "source_ids": [
+          "DNP-OVA-KAMIANSKE-2026-12-16-0732"
+        ],
+        "ledger_effective_at": null,
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

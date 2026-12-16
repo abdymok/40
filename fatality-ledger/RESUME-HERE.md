@@ -7,18 +7,25 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Canonical file: [`incidents.json`](incidents.json)
 - 266 incident records
 - 631 final documented deaths
-- 798 source records
+- 803 source records
 - 345 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥580 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 51 (631 − 580). This is not a list of 51 individually identified missing deaths. See [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (631 − 581). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 source and inclusion closeout — Stage 371
+
+- The Dec. 9 Chernihiv shopping-centre death is now supported by direct posts from the National Police, Chernihiv City Council and City Military Administration head Dmytro Bryzhynskyi. The public 523 subtotal through Dec. 9 and 525 subtotal through Dec. 10 (two Sloviansk deaths) show that Chernihiv was not included. The historical-membership question is closed as excluded; no public figure changes.
+- Ukrzaliznytsia identified the Dec. 16 Kamianske victim as an assistant driver of a commuter electric train on the Prydniprovska Railway. MIC identifies the fatal attack as occurring in Kamianske district. The death is classified as civilian and included in the Dec. 16 public minimum, now ≥581.
+- The fourth victim of the Dec. 11 Kyiv car explosion was later identified as Serhii Ohii, who had served in the National Guard until June 2025. The four deaths remain outside the Russian-strike public minimum because the incident was separate from a Russian attack.
+- Current inventory: 266 records / 631 deaths / 803 sources / 345 revisions. Public minimum ≥581. Raw difference: 50.
 
 ## Dec. 14 public-minimum backfills and gap bridge — Stage 370
 
 - Three deaths already included in the Dec. 14 public minimum were missing from the incident ledger: Oksana Holoveshkina in Pokrovske community, a 50-year-old man killed in a separate railway-infrastructure strike in Dnipro, and a man killed at a private enterprise in Dnipro.
 - The regional administration's direct posts and its Dec. 14 operational summary distinguish the three incidents. Ukrainska Pravda and Ukrinform provide corroborating reports.
 - Added three separate civilian incident records with the event date Dec. 14 and `ledger_effective_at: 2026-12-14`. No public-minimum change.
-- Current inventory: 266 records / 631 deaths / 798 sources / 345 revisions. Public minimum remains ≥580. Raw difference: 51.
+- Current inventory: 266 records / 631 deaths / 803 sources / 345 revisions. Public minimum is ≥581. Raw difference: 50.
 - The 08:41:55Z Dec. 16 snapshot was 615 ledger deaths against public ≥574. The subsequent seven-death Kyiv ledger entry had already been counted publicly. See [Stage 370](STAGE-370-GAP-BRIDGE.md) for the complete bridge.
 
 ## Dec. 10 Krasnopillia family-car deaths — Stage 369

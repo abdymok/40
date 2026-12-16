@@ -1,17 +1,25 @@
-# Reconciliation resume marker — 15 December 2026
+# Reconciliation resume marker — 16 December 2026
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 256 incident records
-- 611 final documented deaths
-- 778 source records
-- 333 revision records
-- Latest incident date: Dec. 14, 2026
-- Provisional public minimum: ≥564 through Dec. 15, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 47 (611 − 564). This is not a list of 47 individually identified missing deaths.
+- 263 incident records
+- 626 final documented deaths
+- 788 source records
+- 341 revision records
+- Latest incident date: Dec. 16, 2026
+- Provisional public minimum: ≥578 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 48 (626 − 578). This is not a list of 48 individually identified missing deaths.
+
+## Dec. 16 Mariivka fatality — Stage 368
+
+- Zaporizhia Regional Military Administration reported that a 56-year-old man was killed when Russian forces struck a private home in Mariivka, Zaporizhia district.
+- Official post: [Telegram post 70046](https://t.me/zoda_gov_ua/70046), published Dec. 16 at 12:16 Kyiv time.
+- The incident is classified as civilian and adds one death to the provisional public minimum, from ≥577 to ≥578.
+- One record, one death, one source and one revision are added: 263 records / 626 deaths / 788 sources / 341 revisions.
+- See [Stage 368](STAGE-368-CHECKPOINT.md) for the evidence and accounting note.
 
 ## Dec. 15 Sumy fatality — Stage 367
 

@@ -1,3 +1,23 @@
+## Stage 371 amendment — Dec. 16 source follow-ups and inclusion decisions
+
+Stage 371 closes the Dec. 9 Chernihiv historical-membership question as excluded, classifies the Dec. 16 Kamianske railway fatality as civilian and included, and records follow-up identification of the fourth victim in the Dec. 11 Kyiv car explosion.
+
+The Chernihiv shopping-centre fatality remains one civilian death in the incident ledger. The direct National Police post [84131](https://t.me/UA_National_Police/84131), Chernihiv City Council post [5052](https://t.me/chernihivrada/5052) and Dmytro Bryzhynskyi post [4483](https://t.me/bryzynskyi/4483) were recovered, alongside the [Reuters report](https://www.reuters.com/world/russian-strike-shopping-centre-northern-ukraine-injures-16-local-official-says-2026-12-09/). The evidence classification changes from `media_reported` to `official_and_media`. The public subtotal was 523 through Dec. 9 and 525 through Dec. 10, when the only two additions were deaths in Sloviansk. The Chernihiv death was not included in the public minimum. Its historical-membership question is closed as excluded and `ledger_effective_at` remains null. No public or ledger death total changes.
+
+The Kamianske railway death was initially unresolved because Hanzha's 07:32 report did not identify the victim's status. [Interfax-Ukraine, 09:13](https://en.interfax.com.ua/news/general/1252865.html), citing Ukrzaliznytsia Board Chairman Oleksandr Pertsovsky, identified the deceased as an assistant driver of a commuter electric train on the Prydniprovska Railway. [MIC](https://mis.dp.ua/news-ua/pid-chas-nichnoyi-vorozhoyi-ataky-na-zaliznychnu-infrastrukturu-v-kamyanskomu-rajoni-zagynuv-pomichnyk-mashynista) identified the fatal commuter-train attack as occurring in Kamianske district. The victim was a railway employee on a civilian commuter service and was not identified as military personnel. The incident is classified as civilian and the existing death is included in the public minimum from Dec. 16, raising it from ≥580 to **≥581**. No incident or documented-death count changes.
+
+The four people killed in the Dec. 11 Kyiv car explosion remain outside the Russian-strike public minimum because the incident was separate from a Russian attack and was investigated as a terrorist act. [RBC-Ukraine](https://newsukraine.rbc.ua/news/explosion-in-central-kyiv-leaves-people-dead-1797005858.html) later identified the fourth victim as Serhii Ohii, who had served in the National Guard until June 2025. The other three were identified as Brigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk and Major Viktor Romaniuk.
+
+The Dec. 10 Sumy family-car incident remains one event with two civilian deaths confirmed by Hryhorov on Dec. 11. Those deaths were already included in the public minimum from Dec. 11 and are recorded in the existing ledger incident. No further change is made.
+
+The Kyiv air-alert series begins Oct. 1. Oct. 10 is the date the dashboard was first published, not the start of the series. The retrospective alert baseline includes Oct. 1–9. The Dec. 16 dashboard remains 473 completed intervals and 15 days, 15 hours, 20 minutes and 53 seconds through the Dec. 16, 04:19 all-clear.
+
+Current inventory after Stage 371: **266 incident records / 631 documented deaths / 803 sources / 345 revisions**. Public provisional minimum: **≥581**. Raw difference: **50 (631 − 581)**. The difference remains an aggregate comparison between datasets with different membership, not a list of individually identified missing deaths. No balancing adjustment is made.
+
+See [Stage 371](STAGE-371-CHECKPOINT.md), [Stage 370](STAGE-370-GAP-BRIDGE.md), the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [RESUME-HERE](RESUME-HERE.md).
+
+---
+
 ## Stage 370 amendment — Dec. 16 public-to-ledger gap bridge and three Dec. 14 backfills
 
 The Dec. 16, 08:41:55 UTC snapshot was 615 ledger deaths against a public minimum of ≥574, a raw difference of 41. The seven Dec. 15 Kyiv deaths were already included in the public minimum but had not yet been entered in `incidents.json`. The next commit added the seven-death Kyiv incident to the ledger, raising the gap by seven without changing the public minimum. Kropyvnytsky (+3), Mariivka (+1) and the Dec. 10 Krasnopillia family-car incident (+2) were subsequently added to both datasets, leaving the gap unchanged at 48 (628 − 580).

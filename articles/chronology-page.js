@@ -198,45 +198,5 @@ document.querySelectorAll(".chronology-day").forEach(function(day){var summary=d
 })();
 
 
-(function(){
-  var list=document.querySelector('#chronology');
-  var controls=Array.from(document.querySelectorAll('[data-scope-filter]'));
-  if(!list||!controls.length)return;
-  var entries=Array.from(list.querySelectorAll('.chronology-entry'));
-  entries.forEach(function(entry){
-    var location=entry.querySelector('.meta-location');
-    var value=location?location.textContent.trim():'';
-    var isKyiv=value==='Kyiv'||/, Kyiv$/.test(value);
-    entry.setAttribute('data-geo-scope',isKyiv?'kyiv':(entry.hasAttribute('data-national-scope')?'national':'regions'));
-    entry.setAttribute('data-context-scope',String(!!entry.querySelector('.meta-context')));
-  });
-  function apply(scope){
-    entries.forEach(function(entry){
-      var geo=entry.getAttribute('data-geo-scope');
-      var isContext=entry.getAttribute('data-context-scope')==='true';
-      var visible=scope==='all'||
-        (scope==='context'&&isContext)||
-        (scope==='national'&&geo==='national')||
-        (scope==='kyiv'&&geo==='kyiv')||
-        (scope==='regions'&&geo==='regions');
-      entry.hidden=!visible;
-    });
-    var headings=Array.from(list.querySelectorAll('.day-heading'));
-    headings.forEach(function(heading){
-      var node=heading.nextElementSibling,hasEntry=false,hasArchive=false;
-      while(node&&!node.classList.contains('day-heading')){
-        if(node.classList.contains('chronology-entry')&&!node.hidden)hasEntry=true;
-        if(node.classList.contains('day-summary')||node.classList.contains('archive-pointer')||(node.matches&&node.matches('details.archive-pointers')))hasArchive=true;
-        node=node.nextElementSibling;
-      }
-      var keepHeading=hasEntry||hasArchive;
-      heading.hidden=!keepHeading;
-      var link=Array.from(document.querySelectorAll('.day-jump a')).find(function(item){return (item.getAttribute('href')||'').split('#').pop()===heading.id;});
-      if(link)link.hidden=!keepHeading;
-    });
-    controls.forEach(function(button){button.setAttribute('aria-pressed',String(button.getAttribute('data-scope-filter')===scope));});
-  }
-  controls.forEach(function(button){button.addEventListener('click',function(){apply(button.getAttribute('data-scope-filter'));});});
-  apply('all');
-})();
+
 

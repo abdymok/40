@@ -5,13 +5,21 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 263 incident records
-- 628 final documented deaths
-- 790 source records
-- 342 revision records
+- 266 incident records
+- 631 final documented deaths
+- 798 source records
+- 345 revision records
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥580 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 48 (628 − 580). This is not a list of 48 individually identified missing deaths.
+- Raw ledger-minus-public arithmetic difference: 51 (631 − 580). This is not a list of 51 individually identified missing deaths. See [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 14 public-minimum backfills and gap bridge — Stage 370
+
+- Three deaths already included in the Dec. 14 public minimum were missing from the incident ledger: Oksana Holoveshkina in Pokrovske community, a 50-year-old man killed in a separate railway-infrastructure strike in Dnipro, and a man killed at a private enterprise in Dnipro.
+- The regional administration's direct posts and its Dec. 14 operational summary distinguish the three incidents. Ukrainska Pravda and Ukrinform provide corroborating reports.
+- Added three separate civilian incident records with the event date Dec. 14 and `ledger_effective_at: 2026-12-14`. No public-minimum change.
+- Current inventory: 266 records / 631 deaths / 798 sources / 345 revisions. Public minimum remains ≥580. Raw difference: 51.
+- The 08:41:55Z Dec. 16 snapshot was 615 ledger deaths against public ≥574. The subsequent seven-death Kyiv ledger entry had already been counted publicly. See [Stage 370](STAGE-370-GAP-BRIDGE.md) for the complete bridge.
 
 ## Dec. 10 Krasnopillia family-car deaths — Stage 369
 

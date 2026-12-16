@@ -19538,8 +19538,8 @@
     },
     "incident_description": "Russian attacks damaged railway infrastructure in the Piatykhatky and Saksahanska communities of Kamianske district on Dec. 16, causing fires. One person was killed, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The report did not identify the victim's civilian or non-combatant status.",
     "documented_deaths": 1,
-    "scope_classification": "unresolved",
-    "evidence_classification": "official_only",
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "DNP-OVA-KAMIANSKE-2026-12-16-0732",
@@ -19554,6 +19554,36 @@
           "location"
         ],
         "notes": "Hanzha reported that railway infrastructure was damaged in the Piatykhatky and Saksahanska communities of Kamianske district, fires broke out and one person was killed. The post did not identify the victim's status."
+      },
+      {
+        "source_id": "KAMIANSKE-INTERFAX-2026-12-16-0913",
+        "publisher": "Interfax-Ukraine, citing Ukrzaliznytsia Board Chairman Oleksandr Pertsovsky",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T09:13:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1252865.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status"
+        ],
+        "notes": "Pertsovsky reported that an assistant driver of an electric commuter train on the Prydniprovska Railway remained in the cab during the strike and was killed. He described civilian commuter trains as regular targets. This identifies the victim as a railway employee on a civilian service."
+      },
+      {
+        "source_id": "KAMIANSKE-MIC-2026-12-16",
+        "publisher": "MIC, citing Ukrzaliznytsia Board Chairman Oleksandr Pertsovsky",
+        "source_type": "news_report",
+        "published_at": "2026-12-16",
+        "url": "https://mis.dp.ua/news-ua/pid-chas-nichnoyi-vorozhoyi-ataky-na-zaliznychnu-infrastrukturu-v-kamyanskomu-rajoni-zagynuv-pomichnyk-mashynista",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "MIC identifies the fatal commuter-train attack as occurring in Kamianske district and reports that the deceased was an assistant driver of the Prydniprovska Railway."
       }
     ],
     "last_verified_date": "2026-12-16",
@@ -19563,11 +19593,13 @@
         "recorded_at": "2026-12-16T07:32:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Recorded the death reported by Hanzha in the Dec. 16 attacks on railway infrastructure in Kamianske district. The victim's civilian or non-combatant status was not specified, so the incident is classified as unresolved and is not added to the provisional public civilian minimum.",
+        "reason": "The 07:32 report from Hanzha recorded one death in the railway-infrastructure attacks in Piatykhatky and Saksahanska communities but did not identify the victim's status. Later on Dec. 16, Ukrzaliznytsia Board Chairman Oleksandr Pertsovsky reported that an assistant driver of a commuter electric train on the Prydniprovska Railway had been killed. Interfax-Ukraine carried his statement, and MIC identified the fatal train attack as occurring in Kamianske district. The victim was a railway employee on a civilian commuter service and was not identified as military personnel. The incident is classified as civilian and the death is included in the provisional public minimum from Dec. 16.",
         "source_ids": [
-          "DNP-OVA-KAMIANSKE-2026-12-16-0732"
+          "DNP-OVA-KAMIANSKE-2026-12-16-0732",
+          "KAMIANSKE-INTERFAX-2026-12-16-0913",
+          "KAMIANSKE-MIC-2026-12-16"
         ],
-        "ledger_effective_at": null,
+        "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
       }
     ]

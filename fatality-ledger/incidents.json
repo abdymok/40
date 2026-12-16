@@ -19206,5 +19206,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Kyivskyi district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian missile strike on Kharkiv's Kyivskyi district on Dec. 16 killed one person and injured eight. One 39-year-old woman was rescued from under rubble. Two buildings and two cars were affected, with two buildings and one car catching fire, according to Kharkiv Regional Military Administration head Oleh Syniehubov.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHA-OVA-KYIVSKYI-2026-12-16-1018",
+        "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T10:18:00+02:00",
+        "url": "https://t.me/synegubov",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivskyi district. The injured included a 39-year-old woman rescued from under rubble."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T10:18:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the death confirmed by Syniehubov in the Dec. 16 missile strike on Kharkiv's Kyivskyi district. The death was not included in the previous provisional public minimum of at least 573 and raises it to at least 574.",
+        "source_ids": [
+          "KHA-OVA-KYIVSKYI-2026-12-16-1018"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

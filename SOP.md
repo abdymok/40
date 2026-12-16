@@ -83,10 +83,12 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 ## Media sizing and page margins
 
-- Keep every chronology image, video, poster frame and caption within the same content-column margins as the surrounding text. On the infrastructure chronology, the maximum width is the 720px main column; do not let media expand to a wider archive or figure maximum.
-- Set video and poster display to scale responsively within the column (`width: 100%; max-width: 100%; height: auto`). Keep the caption inside the same figure and aligned to the same margins.
+- Keep every chronology image, video, poster frame, graph and caption within the same content-column margins as the surrounding text. On the infrastructure chronology, the maximum width is the 720px main column; do not let media expand to a wider archive or figure maximum.
+- Constrain the figure itself as well as its contents. For a figure in the infrastructure chronology, use `display: block; width: 100%; max-width: 720px; box-sizing: border-box;`. Do not assume that setting the image width alone will constrain the figure or its caption.
+- Set images, SVG graphs and video posters to scale responsively within the figure (`display: block; width: 100%; max-width: 100%; height: auto; box-sizing: border-box;`). Intrinsic image or SVG dimensions must never force horizontal overflow or extend beyond the text margins.
+- Keep the caption inside the same figure, displayed as a block, with `width: 100%; max-width: 720px; box-sizing: border-box;` and aligned to the same margins. Check inherited caption rules and actual rendered line breaks; use `text-wrap: wrap;` where balancing or other inherited wrapping rules interfere.
 - For lead videos where a poster image is available, use the poster as the immediate display and set `preload="none"` so the video file does not slow the initial page load; let playback trigger the video fetch.
-- After changing media sizing, check the live page on desktop and mobile when possible. Confirm both the pre-play poster and the playing video stay within the text margins; do not claim visual verification unless actually checked.
+- After changing media sizing, check the live page on desktop and mobile when possible. Confirm figures, graphs, images, captions, the pre-play poster and the playing video all stay within the text margins; do not claim visual verification unless actually checked.
 
 ## Dashboard and page restraint
 

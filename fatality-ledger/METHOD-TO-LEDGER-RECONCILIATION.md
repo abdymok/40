@@ -1,3 +1,17 @@
+## Stage 372 amendment — Dec. 16 Kamianske district drone attack and two unresolved deaths
+
+Hanzha's official 06:38 post reported a UAV strike on Kamianske district. His 07:26 post reported that a man and a woman were killed. His 12:05 follow-up confirmed two deaths and 12 injured, with damage to administrative buildings, a school, five private houses, an outbuilding, four shops and infrastructure. Nine cars were damaged and four destroyed. Sources: [Hanzha, 06:38](https://t.me/dnipropetrovskaODA/22976), [07:26](https://t.me/dnipropetrovskaODA/22978) and [12:05](https://t.me/dnipropetrovskaODA/22980).
+
+These reports describe a separate drone attack from the 07:32 railway-infrastructure incident in Piatykhatky and Saksahanska communities. The railway victim was later identified as a commuter-train assistant driver and remains classified as civilian and included in the public minimum. The two victims in the separate drone attack were not identified as civilian or non-combatant. They are recorded as two documented deaths in a new incident with `scope_classification: unresolved` and `ledger_effective_at: null`. They remain outside the public minimum. The public provisional minimum therefore remains **≥581**.
+
+The new incident adds one record, two documented deaths, three official source records and one revision. Current inventory after Stage 372: **267 incident records / 633 documented deaths / 806 sources / 346 revisions**. The raw arithmetic difference is **52 (633 − 581)**. This remains an aggregate comparison between datasets with different membership, not a list of 52 individually identified missing deaths. No balancing adjustment is made.
+
+The Kyiv alert dashboard was separately reconciled in Stage 371? No. PR #250 records the Dec. 16, 12:19–12:54 interval, bringing the working series to **474 completed intervals and 15 days, 15 hours, 55 minutes and 53 seconds** through the 12:54 all-clear. The two-minute difference between Kyiv Digital's interval-specific durations and the 13:46 alerts.in.ua daily aggregate is documented in the Method page. This alert correction does not change fatality totals.
+
+See [Stage 372](STAGE-372-CHECKPOINT.md), [Stage 371](STAGE-371-CHECKPOINT.md), [Stage 370](STAGE-370-GAP-BRIDGE.md), the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [RESUME-HERE](RESUME-HERE.md).
+
+---
+
 ## Stage 371 amendment — Dec. 16 source follow-ups and inclusion decisions
 
 Stage 371 closes the Dec. 9 Chernihiv historical-membership question as excluded, classifies the Dec. 16 Kamianske railway fatality as civilian and included, and records follow-up identification of the fourth victim in the Dec. 11 Kyiv car explosion.

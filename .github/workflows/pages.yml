@@ -63,7 +63,7 @@ jobs:
               chronology,
           )
           method_minimum_matches = re.findall(
-              r'provisional public minimum from ≥([0-9,]+) to ≥([0-9,]+) through Dec\\.\\s*[0-9]+',
+              r'provisional public minimum from ≥([0-9,]+) to ≥([0-9,]+) through Dec\.\s*[0-9]+',
               method,
           )
           method_inventory_matches = re.findall(

@@ -18,6 +18,7 @@ INFERRED = {"unassessed", "directly_reported", "aggregate_residual", "mixed"}
 AGGREGATE = {"pending", "not_applicable", "resolved_distinct_person"}
 IDENTITY = {"unassessed", "unique_or_distinct", "possible_duplicate", "duplicate_of_other_unit"}
 LINEAGE = {"revision_derived_pending_source_review", "manual_reconciliation_required"}
+LEGACY_SIGNAL = {"dated_revision_candidate", "dated_revision_candidate_manual_count_history", "null_effective_exclusion_signal", "null_effective_indeterminate_signal", "null_effective_unclassified_signal", "manual_lineage_review"}
 REQUIRED = {
     "fatality_unit_id", "incident_id", "unit_ordinal", "ledger_revision_id",
     "ledger_revision_source_ids", "lineage_status", "scope_status",
@@ -25,6 +26,8 @@ REQUIRED = {
     "identity_linkage_status", "public_status", "public_inclusion_date",
     "public_decision_basis", "public_decision_source_ids",
     "public_exclusion_reason", "reviewer", "reviewed_at", "notes",
+    "legacy_membership_signal", "candidate_effective_date",
+    "candidate_signal_revision_id", "candidate_signal_source_ids",
 }
 
 def split_ids(value):
@@ -84,6 +87,15 @@ def main():
         for sid in split_ids(row["public_decision_source_ids"]):
             if sid not in source_ids:
                 errors.append(f"line {line}: unknown public decision source_id {sid}")
+        for sid in split_ids(row["candidate_signal_source_ids"]):
+            if sid not in source_ids:
+                errors.append(f"line {line}: unknown candidate signal source_id {sid}")
+        if row["candidate_signal_revision_id"] and row["candidate_signal_revision_id"] not in revisions[incident]:
+            errors.append(f"line {line}: unknown candidate signal revision_id for {incident}")
+        if row["legacy_membership_signal"] not in LEGACY_SIGNAL:
+            errors.append(f"line {line}: invalid legacy_membership_signal={row['legacy_membership_signal']!r}")
+        if row["candidate_effective_date"] and not __import__("re").fullmatch(r"\\d{4}-\\d{2}-\\d{2}", row["candidate_effective_date"]):
+            errors.append(f"line {line}: invalid candidate_effective_date")
         if row["lineage_status"] not in LINEAGE:
             errors.append(f"line {line}: invalid lineage_status={row['lineage_status']!r}")
         for field, allowed in (
@@ -114,6 +126,8 @@ def main():
                 errors.append(f"line {line}: included unit lacks reviewer provenance")
             if row["lineage_status"] == "manual_reconciliation_required":
                 errors.append(f"line {line}: included unit has unresolved count lineage")
+            if row["legacy_membership_signal"] in {"manual_lineage_review", "dated_revision_candidate_manual_count_history"}:
+                errors.append(f"line {line}: included unit has unresolved legacy count-history signal")
         elif status == "excluded":
             if not row["public_exclusion_reason"]:
                 errors.append(f"line {line}: excluded unit lacks public_exclusion_reason")

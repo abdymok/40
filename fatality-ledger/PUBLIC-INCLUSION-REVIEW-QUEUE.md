@@ -15,9 +15,9 @@
 | Unassessed | 534 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
-These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the 6 included rows as a replacement headline.
+These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
 
-## Priority 1 — non-monotonic count histories
+## Completed — non-monotonic count histories
 
 The 38 units in three records with rising and falling count histories have been reconciled and marked included:
 
@@ -51,7 +51,7 @@ The first two historical cases remain formally closed as indeterminate; they are
 
 ## Priority 3 — candidate revision evidence
 
-The 583 dated-revision candidate units point to 288 distinct count revisions. A text scan found 66 revision reasons without explicit public-subtotal/inclusion language. Review these against dated Method snapshots and checkpoint movements rather than treating `ledger_effective_at` as conclusive.
+The original 583 dated-revision candidate units pointed to 288 distinct count revisions; 38 units in three non-monotonic records have since been manually reconciled, leaving 545 dated-revision candidates still awaiting adjudication. A text scan found 66 revision reasons without explicit public-subtotal/inclusion language. Review these against dated Method snapshots and checkpoint movements rather than treating `ledger_effective_at` as conclusive.
 
 Four known duplicate-review clusters from the independent audit should also be checked before final inclusion decisions: the 48-year-old Sloviansk woman across two records; and the 70-year-old men reported in Kushuhum on Nov. 16 and 18 and in Zaporizhia on Dec. 8.
 

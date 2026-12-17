@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 268 | 268 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 284 | 284 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 310 | No public decision yet. |
+| Unassessed | 294 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -75,3 +75,8 @@ The nine-death Oct. 17 high-rise incident is included from Oct. 21. OHCHR's 12-d
 ### Completed batch notes
 
 The Sloviansk Nov. 22 rescue toll, Kyiv Nov. 20 and Dec. 15 attacks, Nizhyn ledger backfill, Lutsk, Kharkiv bus station, Kyiv Dec. 1 and the two distinct Dec. 2 Zaporizhia strikes are now adjudicated per unit. The Dec. 2 Dniprovsky building's fifth death was reattributed from a citywide residual and is not an additional public-minimum increment.
+
+
+### Completed batch notes
+
+The first four Izium public-health-institution deaths are included from Oct. 30; the fifth remains excluded. The four central-Odesa deaths, four Oasis deaths and four Shevchenkivsky residential-strike deaths are now adjudicated per unit, with their successive public-minimum movements recorded.

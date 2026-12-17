@@ -73,3 +73,33 @@ The register now contains **587 included / 47 excluded / 3 deferred / 0 unassess
 This match is a strong ledger-backed cross-check, **not a completed independent reconstruction of every historical public-subtotal component**. The Kyiv Oct. 8 morning and Bilenke Nov. 12 membership questions remain formally indeterminate; the Dec. 5 Izium death remains scope unresolved. The historical bridge also retains public-only Chabany deaths, subtotal overstatements and the Nov. 27–Dec. 3 period widening. Those components must be reconciled explicitly; they are not to be silently netted against per-death rows or treated as identified people.
 
 See [the per-death adjudication note](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md) and [the review queue](PUBLIC-INCLUSION-REVIEW-QUEUE.md). The public pages and headline have not been changed by this register work.
+
+
+## Complete movement bridge from Stage 366 to the current snapshot
+
+The directly observed Stage 366 baseline was **610 ledger / ≥560 public**, raw gap **50**. The subsequent movements are now itemized in the companion CSV:
+
+| Transition | Ledger change | Public change | Gap effect | Resulting gap |
+|---|---:|---:|---:|---:|
+| Stage 366 baseline | 610 | ≥560 | — | 50 |
+| Stage 367: Holoveshkina + two Dnipro deaths entered publicly before ledger backfill | 0 | +3 | −3 | 47 |
+| Stage 367: Richky father death added to both | +1 | +1 | 0 | 47 |
+| Stage 367 → Stage 370: seven Kyiv deaths added publicly before ledger backfill | 0 | +7 | −7 | 40 |
+| Stage 367 → Stage 370: Dnipro, Zaporizhia and Kharkiv matched additions | +3 | +3 | 0 | 40 |
+| Stage 367 → Stage 370: Kamianske railway death added to ledger only while status unresolved | +1 | 0 | +1 | 41 |
+| Stage 370: seven Kyiv deaths backfilled to ledger | +7 | 0 | +7 | 48 |
+| Stage 370: Kropyvnytsky, Mariivka and Krasnopillia matched additions | +6 | +6 | 0 | 48 |
+| Stage 370: three Dec. 14 public-only deaths backfilled to ledger | +3 | 0 | +3 | 51 |
+| Stage 371: Kamianske railway death included publicly after civilian classification | 0 | +1 | −1 | 50 |
+| Stage 374–378: Richky daughter, Zaporizhia, Lubny and Kharkiv matched additions | +6 | +6 | 0 | 50 |
+
+Thus Stage 366→Stage 370 contributes **−9** to the raw gap, and Stage 370→current contributes **+9**. The net movement from the observed Stage 366 gap to the current raw gap is zero: **50 → 50**. This is an arithmetic reconciliation of the two datasets' movement, not proof that every public-minimum unit has a matching person-level ledger row.
+
+The Stage 328 conditional bridge (+49) is an earlier, separate historical decomposition. It must not be added to the Stage 366 baseline or the post-Stage-366 movements. The Oct. 22 ≈121→≈123 change was a scope/method reclassification from a selected-incident subtotal to a nationwide minimum; no two incident-level deaths were identified. That transition is retained as unallocated and is not treated as two additional people.
+
+## Chabany public-only component: source review reopened
+
+The three Chabany deaths remain in the historical public subtotal but are absent from the structured incident ledger. A fresh source check has recovered direct posts from the Kyiv Regional Prosecutor's Office and National Police of Ukraine, both reporting three people killed and four injured (preliminary), with corroboration from Reuters, Suspilne, Ukrainska Pravda and Ukraine Evidence Hub. The official sources are [Prosecutor's Office post 4533](https://t.me/s/press_kobl/4533) and [National Police post 59062](https://t.me/s/UA_National_Police/59062). Independent coverage includes [Reuters](https://www.reuters.com/world/europe/russian-drone-strike-kills-three-near-kyiv-ukrainian-prosecutors-say-2026-10-20/), [Suspilne](https://suspilne.media/amp/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki/), [Ukrainska Pravda](https://www.pravda.com.ua/eng/news/2026/10/20/8058860/) and [Ukraine Evidence Hub case file cf-21](https://ukraine-evidence.org/case-files/cf-21).
+
+Stage 63's earlier statement that the source basis was insufficiently verified should be reconsidered against these recovered official reports and the current SOP rule to count reported deaths unless a person is specifically identified as military. The sources still describe the three-death figure as preliminary, and the current incident ledger has no Chabany record. This is a genuine editorial/source-quality decision: do not backfill the canonical ledger or alter any public total until the decision is recorded. The public-only component remains an explicit bridge caveat.
+

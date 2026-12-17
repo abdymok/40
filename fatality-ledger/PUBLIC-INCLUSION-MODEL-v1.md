@@ -196,3 +196,15 @@ A further 32 units have been adjudicated and marked included:
 - Lubny district, Dec. 16: two deaths included in the Dec. 17 increase from ≥583 to ≥585.
 
 Current register decisions: 427 included, 47 excluded, 12 deferred and 151 unassessed (637 total). No published figure has changed.
+
+
+## First-pass per-death disposition complete — 17 December 2026
+
+All 637 ledger accounting units now have an explicit first-pass disposition. Current register totals:
+
+- **577 included** in the dated public-minimum sequence, with a source trail and inclusion date per unit.
+- **47 excluded** from the historical public subtotal, with an explicit exclusion basis.
+- **13 deferred** pending one of three kinds of reconciliation: nine aggregate/settlement-level residual units; two closed historical-membership questions (Kyiv Oct. 8 morning and Bilenke Nov. 12); one scope-unresolved Izium death; and one possible duplicate in the Nov. 26 Kharkiv private-house/university-building reports.
+- **0 unassessed**.
+
+The current public headline remains ≥587. The 577 per-death inclusions are not a replacement headline, and the difference of ten is not a ten-person missing-death list. The deferred units require a separate public-snapshot-membership crosswalk: some aggregate residuals may already be represented in the historical subtotal even though their distinct-person linkage is not resolved. The next version must separate public membership from identity/distinctness and group overlapping aggregate records before computing a public total.

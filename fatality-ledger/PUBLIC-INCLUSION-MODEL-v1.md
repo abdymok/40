@@ -103,3 +103,14 @@ A further nine accounting units are marked `deferred` rather than automatically 
 
 
 The prioritized next steps are tracked in [PUBLIC-INCLUSION-REVIEW-QUEUE.md](PUBLIC-INCLUSION-REVIEW-QUEUE.md). The queue is an editorial worklist, not a decision source.
+
+
+## Manual count-history reconciliation — 17 December 2026
+
+The 38 units in the three non-monotonic records have now been manually reconciled and marked included, with source IDs and inclusion dates recorded per unit:
+
+- Kramatorsk bus strike: 30 final deaths included from Oct. 11. The Oct. 11 public snapshot's 33 is retained as a three-count historical overstatement; the excess is not reassigned to Bilenke.
+- Kharkiv market strike: two final deaths included from Oct. 16. The preliminary public increment of three is retained as a one-count overstatement; the resuscitated victim is not counted as a death.
+- Nova Vodolaha: five deaths included from Oct. 26; the sixth, who died in hospital, included from Oct. 27.
+
+Current decision counts after this batch: 44 included, 47 excluded, 12 deferred and 534 unassessed (637 total). The 534 remaining units are still not a computed public minimum.

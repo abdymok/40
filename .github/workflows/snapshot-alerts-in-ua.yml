@@ -1,6 +1,11 @@
 name: Snapshot alerts.in.ua Kyiv history
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snapshot-alerts-in-ua.yml"
   schedule:
     - cron: "15 4 * * *"
   workflow_dispatch:

@@ -208,3 +208,19 @@ All 637 ledger accounting units now have an explicit first-pass disposition. Cur
 - **0 unassessed**.
 
 The current public headline remains ≥587. The 577 per-death inclusions are not a replacement headline, and the difference of ten is not a ten-person missing-death list. The deferred units require a separate public-snapshot-membership crosswalk: some aggregate residuals may already be represented in the historical subtotal even though their distinct-person linkage is not resolved. The next version must separate public membership from identity/distinctness and group overlapping aggregate records before computing a public total.
+
+
+## Second adjudication batch — 17 December 2026
+
+Ten units previously deferred for aggregate/settlement-level distinctness or a possible Kharkiv duplicate have been resolved. The nine residual units are now included because their official aggregate counts can be reconciled against separately represented deaths: Dnipro Nov. 16 (one); Kyiv Dec. 2 (Holosiivsky district one and citywide ninth one); Kyiv Dec. 3 (citywide fifth one); Kyiv Dec. 4 (second evening-attack death); Sloviansk Dec. 9 (one additional death); and Dec. 13 Kramatorsk/Yasnohirka (one plus two). Their sites or names are not invented; the aggregate-residual basis and source IDs remain explicit.
+
+The possible Nov. 26 Kharkiv duplicate is resolved as one 86-year-old woman killed at a private house. Early reports attributed the death to the university-building strike; later OVA updates corrected the location, and subsequent Suspilne reporting corroborated the private-house location. The one death is counted once, not once per early attribution.
+
+**Current register:** 587 included, 47 excluded, three deferred, zero unassessed (637 total). The included-unit count now matches the current public headline ≥587. This is a strong ledger-backed cross-check, not yet a fully closed independent reconstruction of the historic public minimum: the two formally closed indeterminate cases remain unresolved; the Izium scope case remains deferred; and the historical bridge still contains public-only, subtotal-overstatement and period-widening components that must not be silently netted or assigned to people.
+
+The remaining three deferred units are:
+- Kyiv Oct. 8 morning fatality — historical public-subtotal membership indeterminate.
+- Bilenke Nov. 12 fatality — historical public-subtotal membership indeterminate.
+- Izium Dec. 5 fatality — civilian/non-combatant status unresolved.
+
+See [the dated adjudication note](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md) and [the review queue](PUBLIC-INCLUSION-REVIEW-QUEUE.md). No public page or headline has been changed.

@@ -3,98 +3,48 @@
 **Position:** 17 December 2026  
 **Register:** [public-inclusion-register.csv](public-inclusion-register.csv)  
 **Model:** [PUBLIC-INCLUSION-MODEL-v1.md](PUBLIC-INCLUSION-MODEL-v1.md)  
+**Adjudication log:** [PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md)  
+**Bridge:** [PUBLIC-MINIMUM-BRIDGE-v1.md](PUBLIC-MINIMUM-BRIDGE-v1.md)  
 **Base ledger:** `a332ad91082f0aa8fc37f63e8c97d0ff4ae134ba`
 
-## Current decision counts
+## Current per-death register
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 284 | 284 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 587 | Individual ledger units with dated inclusion basis and source IDs. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
-| Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 294 | No public decision yet. |
+| Deferred | 3 | Two historical-membership indeterminates and one scope-unresolved Izium death. |
+| Unassessed | 0 | Every ledger unit has a first-pass disposition. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
-These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
+The 587 included-unit count matches the current public headline ≥587. It is a strong cross-check, but **not yet a fully closed independent reconstruction** of the entire historical public minimum. The validator must report the included-unit sum separately from full reproducibility and must retain the bridge caveats.
 
-## Completed — non-monotonic count histories
+## Completed source-review batches
 
-The 38 units in three records with rising and falling count histories have been reconciled and marked included:
+- **Non-monotonic histories:** Kramatorsk Oct. 8 bus strike (30 final deaths, not the earlier public 33); Kharkiv Oct. 16 market strike (two final deaths, not the preliminary three); Nova Vodolaha Oct. 19 (five deaths by Oct. 26 and the sixth on Oct. 27).
+- **Komyshuvakha:** all 72 deaths reconciled through the cumulative 18→24→26→29→31→33→37→40→42→43→50→53→55→72 updates. Four missing people remain excluded; the two police officers from a separate Nov. 1 attack are not part of this incident.
+- **Large and multi-incident batches:** Pryluky, Zaporizhia Oct. 10, Dec. 11 municipal bus, Dnipro railway station, Dymer, Sloviansk Oct. 17 and Nov. 22, Kyiv Nov. 20 and Dec. 1–4, Nizhyn, Lutsk, Kharkiv bus station, Odesa, Izium public-health institution, Merefa, Kremenchuk, Balabyne, Krasnopillia, Bucha, Richky, Kharkiv Dec. 16–17 and Lubny. Unit-level dates and sources are in the register and model history.
+- **Second adjudication batch:** nine aggregate/settlement residuals and one Kharkiv location/duplicate hold were resolved on Dec. 17. See the adjudication log.
 
-- Kramatorsk bus strike — 30 final deaths included from Oct. 11; the public snapshot's 33 remains a three-count overstatement, not a basis to reassign deaths to Bilenke.
-- Kharkiv market strike — two final deaths included from Oct. 16; the preliminary public increment of three remains a one-count overstatement because the third victim was resuscitated.
-- Nova Vodolaha central-park strike — five deaths included from Oct. 26 and the sixth from Oct. 27.
+## Remaining deferred cases
 
-The unit-level source IDs, inclusion dates and manual lineage disposition are recorded in the register.
+1. **Kyiv, Oct. 8 morning:** the death is distinct from the three Solomiansky shop victims, but membership in the rounded historical public subtotal remains formally indeterminate (Stages 229 and 325).
+2. **Bilenke, Nov. 12:** the death is established, but whether it was included in the historical 288→292 increment remains formally indeterminate (Stage 328).
+3. **Izium, Dec. 5:** the death is documented, but civilian/non-combatant status is unresolved. It remains outside the public civilian minimum.
 
-## Completed — Komyshuvakha humanitarian hub
+Do not use arithmetic to force any of these cases into or out of the historical subtotal.
 
-All 72 deaths in the Nov. 2 humanitarian-hub strike have been source-reviewed and included per the dated public-subtotal sequence: 18 (Nov. 2), 26/29/31 (Nov. 3), 37/40 (Nov. 4), 42/43 (Nov. 5), 50/53 (Nov. 6), 55 (Nov. 8), and 72 (Nov. 16). The count sequence is cumulative, not additive. Four people still missing are excluded; the two police officers who died from a separate Nov. 1 attack are not part of this incident.
+## Remaining bridge work
 
-## Priority 1 — remaining high-contribution incidents
+The 587 included ledger units match the headline, but the historic bridge still contains components that are not a one-to-one victim roster:
 
-The largest remaining unassessed groups are:
+- three Chabany deaths reported in the public subtotal but absent from the current structured incident ledger;
+- historical public-subtotal overstatements (Kramatorsk bus strike, Oct. 14, Oct. 16 Kharkiv market);
+- the Nov. 27–Dec. 3 period widening;
+- the Bilenke and Kyiv Oct. 8 membership indeterminates.
 
-| Incident | Units | Why review matters |
-|---|---:|---|
-
-The table is a triage order, not a ranking of harm.
-
-## Priority 2 — aggregate and settlement-level holds
-
-Twelve units are deferred rather than silently counted: Oct. 8 Kyiv morning; Nov. 12 Bilenke; Dec. 5 Izium; Dec. 2 Kyiv citywide and Holosiivsky district residuals; Dec. 3 Kyiv citywide residual; the second Dec. 4 Kyiv evening-attack death; Dec. 9 Sloviansk residual; Nov. 16 Dnipro second death; and the Dec. 13 Kramatorsk/Yasnohirka settlement-level reports.
-
-The first two historical cases remain formally closed as indeterminate; they are not active investigations. The Izium case is a scope hold. The other nine require distinct-person and overlap review.
-
-## Priority 3 — candidate revision evidence
-
-The original 583 dated-revision candidate units pointed to 288 distinct count revisions; 38 units in three non-monotonic records have since been manually reconciled, leaving 545 dated-revision candidates still awaiting adjudication. A text scan found 66 revision reasons without explicit public-subtotal/inclusion language. Review these against dated Method snapshots and checkpoint movements rather than treating `ledger_effective_at` as conclusive.
-
-Four known duplicate-review clusters from the independent audit should also be checked before final inclusion decisions: the 48-year-old Sloviansk woman across two records; and the 70-year-old men reported in Kushuhum on Nov. 16 and 18 and in Zaporizhia on Dec. 8.
+The next task is to document how these components reconcile with the current public-minimum sequence without double-counting, inventing victims or netting unrelated residuals. Do not change the public headline or Method page solely because the per-death included-unit sum equals 587.
 
 ## Completion rule
 
-A unit is included only after the source establishes the death/count, the scope is in-scope, the historical public membership is supported, and distinctness from other units is cleared. Aggregate residuals require `aggregate_review=resolved_distinct_person`. Exclusions need a reason and source trail. Indeterminate cases remain deferred. The register does not become a public calculation source until every unit and every non-ledger adjustment has an explicit disposition.
-
-
-### Completed batch notes
-
-The 22 Pryluky deaths, 20 Zaporizhia residential-strike deaths included in the Oct. 11 snapshot, and 20 Dec. 11 municipal-bus deaths are now included per unit. The three later Zaporizhia residential-strike deaths remain excluded; the OHCHR 21-versus-local 23 toll discrepancy is retained. The municipal-bus attack remains separate from the Oleksandrivskyi minibus attack.
-
-
-### Completed batch notes
-
-The Dnipro railway-station 13→14→15 sequence and Dymer's two initial deaths, subsequent recoveries, and final hospital death are now represented as dated, cumulative per-unit inclusions. The Dymer survivor is included only from the date she died.
-
-
-### Completed Sloviansk high-rise review
-
-The nine-death Oct. 17 high-rise incident is included from Oct. 21. OHCHR's 12-death citywide figure is reconciled as nine high-rise deaths plus three in a separate private-sector strike. The three-death private-sector record remains a separate historical-membership review item; do not add the OHCHR citywide 12 again.
-
-
-### Completed batch notes
-
-The Sloviansk Nov. 22 rescue toll, Kyiv Nov. 20 and Dec. 15 attacks, Nizhyn ledger backfill, Lutsk, Kharkiv bus station, Kyiv Dec. 1 and the two distinct Dec. 2 Zaporizhia strikes are now adjudicated per unit. The Dec. 2 Dniprovsky building's fifth death was reattributed from a citywide residual and is not an additional public-minimum increment.
-
-
-### Completed batch notes
-
-The first four Izium public-health-institution deaths are included from Oct. 30; the fifth remains excluded. The four central-Odesa deaths, four Oasis deaths and four Shevchenkivsky residential-strike deaths are now adjudicated per unit, with their successive public-minimum movements recorded.
-
-
-### Completed batch notes
-
-The Oct. 13–14 Kyiv counts, Dovzhyk/Novobavarsky, Vinnytsia backfill, Dec. 2 Kyiv roadway deaths, Merefa/Kremenchuk/Balabyne, the first two Lozova market deaths, Krasnopillia/Bucha, Richky, the Dec. 16–17 Kharkiv deaths and Lubny are now adjudicated per unit. The later three Lozova market deaths remain excluded from the 421 subtotal.
-
-
-## Next stage — resolve the 13 deferred membership groups
-
-There are no unassessed ledger units remaining. The outstanding work is not more incident discovery; it is to separate historical public-subtotal membership from per-person distinctness and to resolve overlapping aggregate records.
-
-1. **Nine aggregate/settlement-level units:** Dec. 2 Kyiv citywide and Holosiivsky district residuals; Dec. 3 Kyiv citywide residual; the second death in the Dec. 4 Kyiv evening attack; Dec. 9 Sloviansk citywide residual; the Nov. 16 Dnipro second-death record; and the Dec. 13 Kramatorsk/Yasnohirka settlement-level reports (three deaths). Do not count overlapping citywide and district aggregates as separate people without a crosswalk.
-2. **Two historical-membership indeterminates:** the Oct. 8 Kyiv morning death and the Nov. 12 Bilenke death. Keep their existing closed-indeterminate status; do not use arithmetic to choose a side.
-3. **One scope hold:** the Dec. 5 Izium death remains outside the public civilian minimum until victim status is established.
-4. **One possible duplicate:** the Nov. 26 Kharkiv private-house death may be the same woman initially attributed to the university-building strike. Do not count it separately until the source/location conflict is resolved.
-
-The public minimum is still ≥587. The register has 577 individually adjudicated inclusions; the ten-unit difference must be resolved by the membership-group crosswalk, not by assigning all deferred units to one side.
-\n\n## Latest adjudication — 17 December 2026\n\nTen units were resolved and included: nine aggregate/settlement-level residuals and one Kharkiv Nov. 26 fatality whose initial university attribution was corrected to a private-house location. The per-death register now contains 587 included, 47 excluded and three deferred units. The included count matches the public ≥587 headline, but the separate historical bridge remains open. See [the full adjudication note](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md).\n
+A per-death unit is included only when the death/count is supported, scope is in-scope, public membership is evidenced, and distinctness is resolved. Aggregate residuals require a documented subtraction or other source-level crosswalk. Exclusions need an explicit reason and source trail. Indeterminate cases remain deferred. The register becomes a complete public-minimum calculation source only when all deferred units and non-ledger bridge components have an explicit, auditable disposition.

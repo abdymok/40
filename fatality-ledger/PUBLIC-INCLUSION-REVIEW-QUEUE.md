@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 178 | 178 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 205 | 205 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 400 | No public decision yet. |
+| Unassessed | 373 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -37,8 +37,6 @@ The largest remaining unassessed groups are:
 
 | Incident | Units | Why review matters |
 |---|---:|---|
-| Dnipro railway-station strike, Oct. 29 | 15 | Multiple count updates and a delayed hospital death. |
-| Dymer residential strike, Nov. 22 | 12 | Multi-day rescue toll and possible overlap review. |
 | Sloviansk residential airstrikes, Oct. 17 | 9 | Keep the high-rise and private-sector incidents separate; check the OHCHR citywide aggregate is not added again. |
 
 The table is a triage order, not a ranking of harm.
@@ -63,3 +61,8 @@ A unit is included only after the source establishes the death/count, the scope 
 ### Completed batch notes
 
 The 22 Pryluky deaths, 20 Zaporizhia residential-strike deaths included in the Oct. 11 snapshot, and 20 Dec. 11 municipal-bus deaths are now included per unit. The three later Zaporizhia residential-strike deaths remain excluded; the OHCHR 21-versus-local 23 toll discrepancy is retained. The municipal-bus attack remains separate from the Oleksandrivskyi minibus attack.
+
+
+### Completed batch notes
+
+The Dnipro railway-station 13→14→15 sequence and Dymer's two initial deaths, subsequent recoveries, and final hospital death are now represented as dated, cumulative per-unit inclusions. The Dymer survivor is included only from the date she died.

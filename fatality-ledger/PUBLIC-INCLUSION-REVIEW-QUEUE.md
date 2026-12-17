@@ -48,3 +48,12 @@ The next task is to document how these components reconcile with the current pub
 ## Completion rule
 
 A per-death unit is included only when the death/count is supported, scope is in-scope, public membership is evidenced, and distinctness is resolved. Aggregate residuals require a documented subtraction or other source-level crosswalk. Exclusions need an explicit reason and source trail. Indeterminate cases remain deferred. The register becomes a complete public-minimum calculation source only when all deferred units and non-ledger bridge components have an explicit, auditable disposition.
+
+
+## Newly reopened source-quality question — Chabany, Oct. 20
+
+The historical public subtotal included three deaths in Chabany, but the current structured ledger does not contain the incident. The source review has recovered direct official reports from the Kyiv Regional Prosecutor's Office and National Police of Ukraine, both reporting three killed and four injured (preliminary), plus independent Reuters, Suspilne, Ukrainska Pravda and Ukraine Evidence Hub corroboration. Stage 63's earlier source-quality exclusion should be reviewed against the SOP rule to count reported deaths unless specifically identified as military. The three remain a public-only bridge component until an editorial decision is recorded. No ledger or public total change has been made.
+
+## Scope/method change — Oct. 22
+
+The dashboard changed from a selected-incident subtotal of approximately 121 to a nationwide documented minimum of approximately 123. The commit changed the label and method but identified no two incident-level deaths. This is recorded as an unallocated scope/method reclassification, not as two additional people. Do not create placeholder units or assign the +2 to Chabany or any other incident.

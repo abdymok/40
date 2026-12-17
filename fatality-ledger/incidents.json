@@ -19750,7 +19750,7 @@
     ]
   },
   {
-    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-DISTRICT-RUBBLE-RECOVERY",
+    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE",
     "incident_date": "2026-12-16",
     "location": {
       "settlement": "Kharkiv",
@@ -19758,11 +19758,56 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "On Dec. 16, rescuers recovered the body of one person from rubble in Kharkiv's Kyivsky district, according to Regional Military Administration head Oleh Syniehubov. Ukrinform reported that the citywide death toll from attacks on Dec. 16 had risen to four. The exact impact site and attribution to a specific strike remain unresolved in contemporaneous reporting; the death is recorded once at district level without assigning it to the morning missile strike or the later drone strike.",
-    "documented_deaths": 1,
+    "incident_description": "A Russian missile strike on a production-and-warehouse building in Kharkiv's Kyivsky district on Dec. 16 killed three men. Syniehubov initially reported one death; later reporting documented two bodies recovered from the industrial-site debris. On Dec. 17, Syniehubov confirmed recovery of the third man's body, and Ukrainska Pravda identified the recovery site as the destroyed production-and-warehouse building. The Dec. 16 22:11 recovery previously recorded at district level is therefore attributed to this incident; it is counted once.",
+    "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
+      {
+        "source_id": "KHA-OVA-KYIVSKYI-2026-12-16-1018",
+        "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T10:18:00+02:00",
+        "url": "https://t.me/synegubov/28679",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivsky district. The injured included a 39-year-old woman rescued from under rubble."
+      },
+      {
+        "source_id": "KHA-GWARA-INDUSTRIAL-2026-12-16-1746",
+        "publisher": "Gwara Media, citing rescue services and local authorities",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T17:46:00+02:00",
+        "url": "https://gwaramedia.com/en/russia-bombs-kharkiv-through-the-day-killing-3-injuring-at-least-24-people-photos/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Gwara reported that rescuers recovered two bodies from debris at the industrial area struck in the morning in Kharkiv's Kyivsky district."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-TOTAL-2026-12-16-1612",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration press service and head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T16:12:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported three deaths across two locations in Kyivsky district, identifying a 35-year-old man and a second victim whose identity was being established, alongside the separate 85-year-old woman."
+      },
       {
         "source_id": "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
         "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
@@ -19839,87 +19884,34 @@
           "corroboration"
         ],
         "notes": "Reports that one body was recovered from rubble in Kyivsky district and that two people might remain under rubble; it does not identify the exact impact site."
-      }
-    ],
-    "last_verified_date": "2026-12-17",
-    "revision_history": [
+      },
       {
-        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-DISTRICT-RUBBLE-RECOVERY-REV-001",
-        "recorded_at": "2026-12-17",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one previously omitted death in Kharkiv's Kyivsky district. The Dec. 16 23:52 Ukrinform report says the citywide toll rose from three to four after a body was recovered from rubble; the official 22:11 update confirms the recovery. Contemporaneous reporting conflicts on whether the recovery belongs to the morning missile strike or a later drone strike (Interfax-Ukraine versus NV). The record therefore remains at district level and is not assigned to either impact site. The death is counted once.",
-        "source_ids": [
-          "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
-          "KHA-OVA-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2211",
-          "KHA-UKRINFORM-KHARKIV-TOTAL-2026-12-16-2352",
-          "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",
-          "KHA-INTERFAX-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2235",
-          "KHA-SUSPILNE-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16"
-        ],
-        "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE",
-    "incident_date": "2026-12-16",
-    "location": {
-      "settlement": "Kharkiv",
-      "district": "Kyivsky district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian missile strikes on an industrial facility in Kharkiv's Kyivsky district on Dec. 16 killed two people and injured eight. One of those killed was a 35-year-old man; the identity of the second victim was being established. The injured included a 39-year-old woman rescued from under rubble. Gwara Media reported that rescuers recovered two bodies from the industrial-site debris; the regional administration later confirmed three deaths across two Kyivsky-district locations, including a separate 85-year-old woman killed in a residential-building strike.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KHA-OVA-KYIVSKYI-2026-12-16-1018",
+        "source_id": "KHA-OVA-KYIVSKYI-INDUSTRIAL-THIRD-DEATH-2026-12-17-0929",
         "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-16T10:18:00+02:00",
-        "url": "https://t.me/synegubov/28679",
+        "published_at": "2026-12-17T09:29:00+02:00",
+        "url": "https://t.me/synegubov/28741",
         "supports": [
-          "incident_identity",
           "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivsky district. The injured included a 39-year-old woman rescued from under rubble."
-      },
-      {
-        "source_id": "KHA-GWARA-INDUSTRIAL-2026-12-16-1746",
-        "publisher": "Gwara Media, citing rescue services and local authorities",
-        "source_type": "news_report",
-        "published_at": "2026-12-16T17:46:00+02:00",
-        "url": "https://gwaramedia.com/en/russia-bombs-kharkiv-through-the-day-killing-3-injuring-at-least-24-people-photos/",
-        "supports": [
           "incident_identity",
-          "death_count",
-          "incident_date",
           "location",
           "corroboration"
         ],
-        "notes": "Gwara reported that rescuers recovered two bodies from debris at the industrial area struck in the morning in Kharkiv's Kyivsky district."
+        "notes": "Syniehubov reported recovery of the third man's body from the previous day's attack on Kharkiv. Ukrainska Pravda subsequently identified the recovery site as the destroyed production-and-warehouse building."
       },
       {
-        "source_id": "KHA-UKRINFORM-TOTAL-2026-12-16-1612",
-        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration press service and head Oleh Syniehubov",
+        "source_id": "KHA-UP-INDUSTRIAL-THIRD-DEATH-2026-12-17-0936",
+        "publisher": "Ukrainska Pravda, by Anastasiia Prots",
         "source_type": "news_report",
-        "published_at": "2026-12-16T16:12:00+02:00",
-        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "published_at": "2026-12-17T09:36:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/12/17/8068153/",
         "supports": [
-          "incident_identity",
           "death_count",
-          "incident_date",
+          "incident_identity",
           "location",
           "corroboration"
         ],
-        "notes": "Ukrinform reported three deaths across two locations in Kyivsky district, identifying a 35-year-old man and a second victim whose identity was being established, alongside the separate 85-year-old woman."
+        "notes": "Reports that rescuers recovered the third man's body from the rubble of the production-and-warehouse building destroyed by a Russian missile in Kharkiv. This identifies the Dec. 16 22:11 district-level recovery as the third industrial-site fatality."
       }
     ],
     "last_verified_date": "2026-12-17",
@@ -19948,6 +19940,23 @@
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-003",
+        "recorded_at": "2026-12-17",
+        "old_value": 2,
+        "new_value": 3,
+        "reason": "Reconciled the previously unassigned Dec. 16 22:11 body recovery in Kyivsky district with the morning industrial-site missile strike. On Dec. 17 at 09:29, Regional Military Administration head Oleh Syniehubov reported recovery of the third man's body. Ukrainska Pravda at 09:36 explicitly identified the recovery site as the destroyed production-and-warehouse building. The district-level recovery record is consolidated into this incident, not counted as an additional death. The separate 85-year-old woman residential-building death remains a distinct incident. Citywide total remains four.",
+        "source_ids": [
+          "KHA-OVA-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2211",
+          "KHA-UKRINFORM-KHARKIV-TOTAL-2026-12-16-2352",
+          "KHA-INTERFAX-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2235",
+          "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",
+          "KHA-OVA-KYIVSKYI-INDUSTRIAL-THIRD-DEATH-2026-12-17-0929",
+          "KHA-UP-INDUSTRIAL-THIRD-DEATH-2026-12-17-0936"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "incident_reconciliation"
       }
     ]
   },

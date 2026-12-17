@@ -1,6 +1,8 @@
 name: Snapshot public Kyiv city alert data
 
 on:
+  schedule:
+    - cron: "15 4 * * *"
   push:
     branches:
       - main

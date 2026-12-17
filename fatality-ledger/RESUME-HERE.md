@@ -5,14 +5,21 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 267 incident records
-- 633 final documented deaths
-- 807 source records
-- 348 revision records
+- 268 incident records
+- 635 final documented deaths
+- 810 source records
+- 349 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥583 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (633 − 583).
+- Provisional public minimum: ≥585 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (635 − 585).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 Lubny district, Poltava region — Stage 377
+
+- Poltava Regional Military Administration head Vitaliy Diakivnych reported that a Russian drone struck a car in Lubny district on Dec. 16, killing two people. The initial reports said two deaths were confirmed and further details were being established.
+- Sources: [Ukrinform, Dec. 16, 21:16](https://www.ukrinform.ua/rubric-regions/4196081-rosijskij-dron-vluciv-v-avtivku-na-poltavshini-dvoe-zagiblih.html); [Interfax-Ukraine, Dec. 16, 21:09](https://en.interfax.com.ua/news/general/1253512-amp.html); [Ukrainska Pravda, Dec. 16, 21:37](https://www.pravda.com.ua/eng/news/2026/12/16/8068106/).
+- The incident is distinct from the existing Kremenchuk fatality records. Neither death was in the prior public minimum or ledger. Both are added once, with event date Dec. 16 and inclusion update dated Dec. 17.
+- The provisional public minimum rises from ≥583 to ≥585 through Dec. 16. The ledger rises from 267 records / 633 deaths / 807 sources / 348 revisions to 268 / 635 / 810 / 349. The raw difference remains 50 (635 − 585), a comparison between datasets with different membership.
 
 ## Dec. 16 Zaporizhia Dniprovsky-district fatality — Stage 376
 

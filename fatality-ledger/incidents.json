@@ -19533,6 +19533,99 @@
     ]
   },
   {
+    "incident_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Zolochiv community",
+      "district": "Bohodukhiv district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck equipment while Mykola Riabukha, a 33-year-old agricultural machinery operator from Zolochiv community, was loading animal feed on Dec. 15. He died in hospital on Dec. 16. The local council statement does not specify the exact village where the attack occurred.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHA-ZOLOCHIV-RIABUKHA-COUNCIL-2026-12-16",
+        "publisher": "Zolochiv Settlement Council",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16",
+        "url": "https://www.facebook.com/groups/2088160274750979/?hoisted_section_header_type=recently_seen&multi_permalinks=4671432646423716",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Original council post linked by Suspilne Kharkiv. The Facebook group post was not directly accessible in this review; Suspilne quotes the council's statement and links to it."
+      },
+      {
+        "source_id": "KHA-SUSPILNE-RIABUKHA-2026-12-16-2332",
+        "publisher": "Suspilne Kharkiv, citing Zolochiv Settlement Council",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T23:32:00+02:00",
+        "url": "https://suspilne.media/kharkiv/1466490-u-likarni-pomer-zitel-zolocivskoi-gromadi-fpv-dron/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that 33-year-old agricultural machinery operator Mykola Riabukha died in hospital on Dec. 16 after a Russian FPV drone struck equipment while he was loading animal feed on Dec. 15."
+      },
+      {
+        "source_id": "KHA-SQ-RIABUKHA-2026-12-17-0057",
+        "publisher": "Status Quo, citing Zolochiv Settlement Council",
+        "source_type": "news_report",
+        "published_at": "2026-12-17T00:57:00+02:00",
+        "url": "https://www.sq.com.ua/ukr/novini/17.12.2026/rosiyani-fpv-dronom-vbili-colovika-koli-toi-zavantazuvav-korm-dlya-tvarin",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independently reports the death of 33-year-old agricultural machinery operator Mykola Riabukha after the Dec. 15 FPV strike while loading animal feed; cites the local council."
+      },
+      {
+        "source_id": "KHA-1SVOBODNYI-RIABUKHA-2026-12-16",
+        "publisher": "Pershyi Vilnyi (First Free), citing Zolochiv community news",
+        "source_type": "news_report",
+        "published_at": "2026-12-16",
+        "url": "https://1svobodnyi.kh.ua/mehanizator-iz-pysarivky-mykola-ryabuha-pomer-pislya-udaru-rosijskogo-drona/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that Mykola Riabukha died after a Russian FPV drone struck equipment while he was loading animal feed on Dec. 15; identifies him as an agricultural machinery operator from Pysarivka but does not establish the exact attack village."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one previously omitted civilian death from a Dec. 15 FPV-drone attack in Zolochiv community. Mykola Riabukha, 33, an agricultural machinery operator, died in hospital on Dec. 16. The local council statement, quoted by Suspilne and corroborated by Status Quo and First Free, establishes the attack date and death. The exact village is not specified, so the record remains at community level. The death was absent from the prior provisional public minimum of ≥589 and is included once, raising it to ≥590.",
+        "source_ids": [
+          "KHA-ZOLOCHIV-RIABUKHA-COUNCIL-2026-12-16",
+          "KHA-SUSPILNE-RIABUKHA-2026-12-16-2332",
+          "KHA-SQ-RIABUKHA-2026-12-17-0057",
+          "KHA-1SVOBODNYI-RIABUKHA-2026-12-16"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
     "incident_date": "2026-12-15",
     "location": {
@@ -19652,6 +19745,119 @@
           "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257"
         ],
         "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-DISTRICT-RUBBLE-RECOVERY",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Kyivsky district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "On Dec. 16, rescuers recovered the body of one person from rubble in Kharkiv's Kyivsky district, according to Regional Military Administration head Oleh Syniehubov. Ukrinform reported that the citywide death toll from attacks on Dec. 16 had risen to four. The exact impact site and attribution to a specific strike remain unresolved in contemporaneous reporting; the death is recorded once at district level without assigning it to the morning missile strike or the later drone strike.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
+        "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T17:56:00+02:00",
+        "url": "https://t.me/synegubov/28728",
+        "supports": [
+          "incident_date",
+          "location"
+        ],
+        "notes": "Syniehubov reported a new drone strike in Kyivsky district and a fire. This establishes a possible later-strike context but does not itself report a death."
+      },
+      {
+        "source_id": "KHA-OVA-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2211",
+        "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T22:11:00+02:00",
+        "url": "https://t.me/synegubov/28729",
+        "supports": [
+          "death_count",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Syniehubov said rescuers recovered the body of one person from rubble in Kyivsky district and that two more people might remain under rubble. The post does not identify the exact impact site or which strike caused the death."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-KHARKIV-TOTAL-2026-12-16-2352",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T23:52:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4196105-kilkist-zagiblih-u-harkovi-zrosla-do-cotiroh.html",
+        "supports": [
+          "death_count",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that the citywide death toll from attacks on Dec. 16 rose to four after one body was recovered from rubble in Kyivsky district."
+      },
+      {
+        "source_id": "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",
+        "publisher": "NV, citing Oleh Syniehubov and the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T23:57:00+02:00",
+        "url": "https://nv.ua/ukr/ukraine/events/udar-bpla-po-harkovu-zagibli-ta-poraneni-v-kijivskomu-rayoni-mista-50668735.html",
+        "supports": [
+          "death_count",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Links the 17:56 drone-strike report and the 22:11 body-recovery update. Interfax-Ukraine separately attributes the same recovery to the morning missile strike, so the exact impact site remains unresolved."
+      },
+      {
+        "source_id": "KHA-INTERFAX-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2235",
+        "publisher": "Interfax-Ukraine, citing Oleh Syniehubov and the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T22:35:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1253533.html",
+        "supports": [
+          "death_count",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the same 22:11 body-recovery statement but attributes it to the morning missile strike, unlike NV's account linking the recovery to the later drone strike. The conflict is preserved; this record does not assign the death to either impact site."
+      },
+      {
+        "source_id": "KHA-SUSPILNE-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16",
+        "publisher": "Suspilne Kharkiv, citing Kharkiv Regional Military Administration and the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-12-16",
+        "url": "https://suspilne.media/kharkiv/1466485-pid-zavalami-se-mozut-buti-dvoe-ludej-naslidki-rosijskih-atak-na-harkiv-16-grudna/",
+        "supports": [
+          "death_count",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that one body was recovered from rubble in Kyivsky district and that two people might remain under rubble; it does not identify the exact impact site."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-DISTRICT-RUBBLE-RECOVERY-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one previously omitted death in Kharkiv's Kyivsky district. The Dec. 16 23:52 Ukrinform report says the citywide toll rose from three to four after a body was recovered from rubble; the official 22:11 update confirms the recovery. Contemporaneous reporting conflicts on whether the recovery belongs to the morning missile strike or a later drone strike (Interfax-Ukraine versus NV). The record therefore remains at district level and is not assigned to either impact site. The death is counted once.",
+        "source_ids": [
+          "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
+          "KHA-OVA-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2211",
+          "KHA-UKRINFORM-KHARKIV-TOTAL-2026-12-16-2352",
+          "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",
+          "KHA-INTERFAX-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2235",
+          "KHA-SUSPILNE-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16"
+        ],
+        "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
       }
     ]

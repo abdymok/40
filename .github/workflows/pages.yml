@@ -88,6 +88,37 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Verify built chronology and Method totals
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          chronology = Path("_site/articles/critical-infrastructure-damage.html").read_text(encoding="utf-8")
+          method = Path("_site/method/index.html").read_text(encoding="utf-8")
+
+          required_chronology = [
+              "≥590",
+              "Russian attack in Stepne kills 10-year-old girl",
+              "Fourth death reported in Kharkiv after rubble recovery",
+              "Zolochiv farm worker dies after Dec. 15 FPV strike",
+          ]
+          missing = [item for item in required_chronology if item not in chronology]
+          if missing:
+              raise SystemExit(f"Built chronology is missing required current content: {missing}")
+
+          required_method = [
+              "272 incident records",
+              "640 final documented deaths",
+              "828 source records",
+              "354 revisions",
+          ]
+          missing = [item for item in required_method if item not in method]
+          if missing:
+              raise SystemExit(f"Built Method page is missing current ledger totals: {missing}")
+
+          print("Built chronology contains the ≥590 minimum, Stepne, Kharkiv and Zolochiv fatality entries.")
+          print("Built Method page contains 272 records / 640 deaths / 828 sources / 354 revisions.")
+          PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:

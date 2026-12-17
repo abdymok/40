@@ -8,6 +8,9 @@ on:
       - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
     inputs:
       skip_validation:
@@ -109,6 +112,7 @@ jobs:
           path: ./_site
 
   deploy:
+    if: ${{ github.event_name != 'pull_request' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

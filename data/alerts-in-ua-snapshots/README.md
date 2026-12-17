@@ -1,12 +1,12 @@
-# alerts.in.ua source snapshots
+# alerts.in.ua snapshots — historical archive only
 
-This directory is populated by the scheduled workflow `.github/workflows/snapshot-alerts-in-ua.yml`.
+This branch preserves the alerts.in.ua responses collected before the project changed its source policy on Dec. 17, 2026. The raw snapshots, metadata files, checksums and commit history remain part of the historical record.
 
-- API endpoint: `/v1/regions/31/alerts/month_ago.json`
-- Location UID 31: Kyiv City
-- The endpoint returns the documented rolling `month_ago` history; daily snapshots preserve records before they roll out of that window.
-- Each retrieval stores the raw response bytes and a separate metadata file containing UTC/Kyiv retrieval times, response headers, record count and SHA-256.
-- The API token is read from the GitHub Actions secret `ALERTS_IN_UA_TOKEN`; it is never written to the repository or printed in logs.
-- Snapshots are committed to the `alerts-in-ua-snapshots` branch. Cite a specific file and its commit, not the moving `month_ago` endpoint, when referring to a historical retrieval.
+**Operational status: retired.** The project no longer queries alerts.in.ua and does not use or request an API token. The former token-dependent collector and its workflow have been removed from both the default branch and this archive branch.
 
-The workflow is deliberately limited to one request per day, below the API's documented two-requests-per-minute limit. It skips with a warning when the secret is not configured. No historic response is fabricated or backfilled by this workflow.
+- Existing files remain attributed to alerts.in.ua and their original retrieval times.
+- Do not delete, rewrite or relabel the historical responses.
+- Do not treat this branch as an active collection workflow.
+- New Kyiv alert collection uses the city's publicly accessible JSON resources without authentication or third-party credentials.
+
+The preserved series is not complete beyond its actual retrievals. No missing responses are fabricated or backfilled.

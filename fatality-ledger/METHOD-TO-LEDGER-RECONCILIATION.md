@@ -26,9 +26,9 @@ The four people killed in the Dec. 11 Kyiv car explosion remain outside the Russ
 
 The Dec. 10 Sumy family-car incident remains one event with two civilian deaths confirmed by Hryhorov on Dec. 11. Those deaths were already included in the public minimum from Dec. 11 and are recorded in the existing ledger incident. No further change is made.
 
-The Kyiv air-alert series begins Oct. 1. Oct. 10 is the date the dashboard was first published, not the start of the series. The retrospective alert baseline includes Oct. 1–9. The Dec. 16 dashboard remains 473 completed intervals and 15 days, 15 hours, 20 minutes and 53 seconds through the Dec. 16, 04:19 all-clear.
+The Kyiv air-alert series begins Oct. 1. Oct. 10 is the date the dashboard was first published, not the start of the series. The retrospective alert baseline includes Oct. 1–9. The Dec. 17 dashboard records 476 completed intervals and 15 days, 16 hours, 38 minutes and 53 seconds through the Dec. 16, 23:05 all-clear. The series begins Oct. 1; Oct. 10 was the first publication date.
 
-Current inventory after Stage 371: **266 incident records / 631 documented deaths / 803 sources / 345 revisions**. Public provisional minimum: **≥581**. Raw difference: **50 (631 − 581)**. The difference remains an aggregate comparison between datasets with different membership, not a list of individually identified missing deaths. No balancing adjustment is made.
+Current inventory after Stage 371: **266 incident records / 631 documented deaths / 804 sources / 346 revisions**. Public provisional minimum: **≥581**. Raw difference: **50 (631 − 581)**. The difference remains an aggregate comparison between datasets with different membership, not a list of individually identified missing deaths. No balancing adjustment is made.
 
 See [Stage 371](STAGE-371-CHECKPOINT.md), [Stage 370](STAGE-370-GAP-BRIDGE.md), the [historical-inclusion register](HISTORICAL-INCLUSION-QUEUE.md) and [RESUME-HERE](RESUME-HERE.md).
 

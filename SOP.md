@@ -101,25 +101,33 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 
 
-## Closure notice
+## Close-out timetable and post-cutoff reconciliation
 
-On January 1, 2027, replace the active chronology presentation at `articles/critical-infrastructure-damage.html` with the project's closing page. Prepare and check the change in advance; do not leave the implementation or copy to be improvised on December 31.
+The event-recording period closes at **Dec. 31, 2026, 23:59:59 Kyiv time**. Closing the event window does not mean that all deaths or official reports for those events will already be known. Keep the chronology, archives, ledger, Method and supporting project pages online and intact.
 
-- Retain the page heading and the final dashboard, frozen at the December 31, 2026 close. The dashboard is the final measurement and must not be recalculated or advanced after closure.
-- Place the closing notice immediately below the dashboard, separated by generous blank space and aligned to the existing content-column margins. Keep it as live HTML text, not an image containing text, so it remains sharp, accessible, searchable and linkable.
-- The notice is the only substantive content below the dashboard. Remove the active chronology entries, reporting/update notes and other operational page furniture from this visitor-facing page. Do not delete or alter the underlying chronology, evidence, archives, datasets, methodology or illustrations. They remain available in the repository and through the project collection.
-- Keep the presentation deliberately spare: no decorative image, cards, additional navigation, farewell flourish or list of individual project links. Use one clear link to the collection at `https://abdymok.github.io/`; visitors can explore the work independently.
-- Use this exact copy and punctuation:
+- **Dec. 17–19 — immediate reconciliation.** Correct the stale running notes and footer; align the alert start date and latest interval totals; reconcile the Krasnopillia inclusion date; verify the Southern Bridge impact count; add the missing Dec. 15 Dnipro fatality entry; repair source links and resolve the Dec. 11 Kyiv car-explosion classification.
+- **Dec. 20–24 — editorial and data audit.** Move long running update notes from the chronology to the Changes page while preserving the concise current state and all evidence links. Match every counted death to a chronology entry. Complete the grouped facility audit through Dec. 31, including duplicate-site review and explicit held/unresolved candidates.
+- **Dec. 29–30 — pre-close checks.** Check internal and external links; archive key primary sources and snapshots; decide and document which Kyiv alert tracker governs the final interval series, with discrepancies retained rather than silently blended.
+- **Dec. 31 — event cutoff.** Stop adding events after 23:59:59 Kyiv time. If an alert is still active at the cutoff, include only the elapsed portion through 23:59:59, mark it as clipped and state that it continued beyond the observation window. Label all headline totals provisional.
+- **Jan. 1–13, 2027 — reconciliation tail.** Continue checking for hospital deaths, late official confirmations, source corrections and duplicate/overlap evidence relating to incidents through Dec. 31. Do not add post-cutoff events to the 2026 event record.
+- **Jan. 14 — final publication.** Publish the reconciled figures, tag the repository and freeze the page. Later evidence-based corrections belong in a dated correction log; do not silently rewrite the frozen snapshot.
 
-  > The record is closed.
-  >
-  > Observations from October 1, 2026 to December 31, 2026 remain available, as do the illustrations they informed.
-  >
-  > The wider body of work remains at [abdymok.github.io](https://abdymok.github.io/). It includes the chronology, the Black Square, Kyiv, interrupted, the Ladder, Audio Archive and others.
+The closed-page notice must remain short. At the top of the closed page, show: the event period; the provisional public civilian minimum; the final ledger total; a concise explanation that the arithmetic difference is a comparison of datasets with different membership, not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date the figures were frozen. Do not describe the ledger total as a count of individually identified people unless its own record structure supports that wording.
 
-- Keep the notice left-aligned and within the existing page measure. The opening sentence is the statement, not a separate promotional headline. The collection link is the single deliberate point of departure.
-- Verify that the final dashboard values and cutoff are correct, that the collection link resolves, that the archived chronology and its evidence remain intact, and that the closed page renders correctly on desktop and mobile. Run the chronology validator and all relevant checks before publishing. Verify the deployment and the rendered page after publication.
+The Jan. 1 closure notice must not erase chronology entries, blank the chronology, retire any project page or remove anchors. Preserve the full record and mark it closed to new events after Dec. 31. The Jan. 14 freeze applies to the published figures and snapshot; later corrections remain visible in the dated log.
 
+## Closure notice and frozen page
+
+The event-recording window ends at **Dec. 31, 2026, 23:59:59 Kyiv time**. This closes the period for new events; it does not mean the figures are complete on Dec. 31.
+
+- From Jan. 1 through Jan. 13, 2027, continue the reconciliation tail for events dated on or before Dec. 31. Add late hospital deaths, official confirmations and evidence-based corrections with their actual report dates and dated correction notes. Do not add events that occurred after the cutoff.
+- On Jan. 14, publish the reconciled figures, tag the repository and freeze the page. Later evidence-based corrections must be recorded in a dated log and must not silently overwrite the frozen snapshot.
+- At the top of the closed chronology page, place one short, accessible HTML summary box containing: the observation period; the provisional public civilian minimum; the ledger total; a brief explanation that their arithmetic difference compares datasets with different membership and is not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date frozen.
+- The summary box is not a replacement for the chronology. Keep the complete chronology, all entries, IDs, anchors, source links and archive pointers on the page. Mark the event record closed after Dec. 31, but do not blank the chronology, remove entries, strip evidence, or retire the page.
+- Preserve the monthly archives, ledger, Method, Changes, illustrations and all supporting project pages. The closure notice should make clear that the wider body of work remains at [abdymok.github.io](https://abdymok.github.io/), including the chronology, the Black Square, Kyiv, interrupted, the Ladder, Audio Archive and others.
+- If a Kyiv air alert remains active at the Dec. 31 cutoff, count only the portion through 23:59:59, label the interval as clipped and state that it continued beyond the observation window. The alert total and duration are frozen with that explicit caveat.
+- Label the civilian figure as a **provisional minimum**, not a complete national count. State the ledger's own unit and scope accurately; do not describe the ledger total as individually identified people unless its record structure supports that wording.
+- Before freezing, verify the final dashboard values and cutoff, the summary box, all links and anchors, the archive and evidence files, and the rendered page on desktop and mobile. Run the chronology validator and all relevant checks. Verify the deployment and the live page after publication.
 
 ## Fatality validation before editing HTML
 

@@ -70,11 +70,11 @@ jobs:
               r'incident ledger records ([0-9,]+) final documented deaths',
               method,
           )
-          method_inventory = re.search(
+          method_inventory_matches = re.findall(
               r'ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, ([0-9,]+) source records and ([0-9,]+) revisions',
               method,
           )
-          if not all((dashboard_match, method_minimum, method_ledger_deaths, method_inventory)):
+          if not all((dashboard_match, method_minimum, method_ledger_deaths)) or not method_inventory_matches:
               raise SystemExit("Could not read the dashboard/Method publication totals")
 
           incident_count = len(ledger)
@@ -96,7 +96,8 @@ jobs:
                   f"incidents.json total {death_count}"
               )
 
-          published = tuple(number(value) for value in method_inventory.groups())
+          # The Method page preserves historical inventories; compare its latest one.
+          published = tuple(number(value) for value in method_inventory_matches[-1])
           calculated = (incident_count, death_count, source_count, revision_count)
           if published != calculated:
               raise SystemExit(

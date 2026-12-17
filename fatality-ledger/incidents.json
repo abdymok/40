@@ -19096,111 +19096,39 @@
     ]
   },
   {
-    "incident_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE",
+    "incident_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE",
     "incident_date": "2026-12-14",
     "location": {
-      "settlement": "Richky community",
-      "district": "Sumy district",
-      "region": "Sumy region",
+      "settlement": "Dnipro",
+      "district": "Novokodatsky district",
+      "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian drone struck a private house in Richky community, Sumy district, on Dec. 14, causing a fire. A 51-year-old man was found dead during the response. His 13-year-old daughter later died in hospital on Dec. 15, according to Sumy Regional Military Administration head Oleh Hryhorov.",
-    "documented_deaths": 2,
+    "incident_description": "A Russian attack on a private enterprise in Novokodatsky district, Dnipro, on Dec. 14 killed one man and injured 10 people, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. A fire broke out at the site.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "SUM-OVA-RICHKY-2026-12-14-2329",
-        "publisher": "Oleh Hryhorov, head of Sumy Regional Military Administration",
+        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
+        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-14T23:29:00+02:00",
-        "url": "https://t.me/hryhorov_oleg/3790",
+        "published_at": "2026-12-14T08:31:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33987",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Hryhorov reported that a Russian drone hit a private house in Richky community, Sumy district, causing a fire. During the response, officials found the body of a 51-year-old man. His 13-year-old daughter suffered severe burns and was hospitalized. Her subsequent death is supported by the Dec. 15 Interfax-Ukraine report."
+        "notes": "Hanzha reported a fatal Russian attack on a private enterprise in Novokodatsky district, Dnipro. A fire broke out and the number of injured people was still being clarified."
       },
       {
-        "source_id": "SUM-OVA-RICHKY-2026-12-15-2106",
-        "publisher": "Interfax-Ukraine, citing Sumy Regional Military Administration head Oleh Hryhorov",
-        "source_type": "news_report",
-        "published_at": "2026-12-15T21:06:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1252747.html",
-        "supports": [
-          "death_count",
-          "count_revision",
-          "victim_status",
-          "incident_identity"
-        ],
-        "notes": "Interfax-Ukraine reported on Dec. 15 at 21:06, citing Hryhorov's Telegram channel, that the daughter died in hospital after the Dec. 14 drone strike in Richky community. This confirms a second death in the existing incident. The father was reported killed in Hryhorov's original Dec. 14 post. The death is assigned to the Dec. 14 incident date."
-      }
-    ],
-    "last_verified_date": "2026-12-16",
-    "revision_history": [
-      {
-        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-001",
-        "recorded_at": "2026-12-15",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the 51-year-old civilian man reported killed after a Russian drone struck a private house in Richky community. The incident occurred on Dec. 14 and is dated accordingly in the ledger. The public minimum rises from ≥563 through Dec. 14 to ≥564 through Dec. 15. The 13-year-old daughter's severe injuries are excluded from the death count.",
-        "source_ids": [
-          "SUM-OVA-RICHKY-2026-12-14-2329"
-        ],
-        "ledger_effective_at": "2026-12-15",
-        "revision_type": "fatality_count"
-      },
-      {
-        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-002",
-        "recorded_at": "2026-12-15T21:06:00+02:00",
-        "old_value": 1,
-        "new_value": 2,
-        "reason": "Interfax-Ukraine reported on Dec. 15 at 21:06, citing Sumy Regional Military Administration head Oleh Hryhorov, that the daughter had died in hospital after the Dec. 14 strike. The death is added to the existing Dec. 14 incident, not a new Dec. 15 incident. The public minimum rises from ≥581 to ≥582 through Dec. 16; the daughter’s death is included in the Dec. 16 running update. Injuries are not counted.",
-        "source_ids": [
-          "SUM-OVA-RICHKY-2026-12-15-2106"
-        ],
-        "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE",
-    "incident_date": "2026-12-14",
-    "location": {
-      "settlement": "Pokrovske community",
-      "district": "Nikopol district",
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian FPV drone struck a private home in Pokrovske community, Nikopol district, on Dec. 14, killing primary-school teacher Oksana Holoveshkina while she was conducting an online lesson, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
+        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
         "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-14T13:38:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/33990",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Hanzha identified primary-school teacher Oksana Holoveshkina and said a Russian drone struck her private home while she was conducting an online lesson."
-      },
-      {
-        "source_id": "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14",
-        "publisher": "Ukrainska Pravda",
-        "source_type": "news_report",
-        "published_at": "2026-12-14T13:50:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067676/",
+        "published_at": "2026-12-14T18:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33994",
         "supports": [
           "incident_identity",
           "death_count",
@@ -19208,20 +19136,36 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports the death, identifies the Pokrovske community location and attributes the information to Dnipropetrovsk Regional Council head Mykola Lukashuk."
+        "notes": "The Dec. 14, 18:30 operational summary reports one man killed and 10 injured in the attack on a private enterprise in Dnipro."
+      },
+      {
+        "source_id": "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-12-14T19:32:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4195184-russian-attacks-kill-four-and-injure-more-than-20-in-dnipropetrovsk-region-over-one-day.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports Hanzha's Dec. 14 summary and identifies one man killed and 10 injured in the private-enterprise strike."
       }
     ],
     "last_verified_date": "2026-12-16",
     "revision_history": [
       {
-        "revision_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE-REV-001",
+        "revision_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE-REV-001",
         "recorded_at": "2026-12-16",
         "old_value": null,
         "new_value": 1,
-        "reason": "Backfilled one civilian death already included in the Dec. 14 public minimum. The death was reported by the regional administration and corroborated by Ukrainska Pravda. No change to the public minimum.",
+        "reason": "Backfilled one death already included in the Dec. 14 public minimum. The regional administration's initial and later updates identify the private-enterprise strike and final toll. Ukrinform corroborated the report. No change to the public minimum.",
         "source_ids": [
-          "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
-          "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14"
+          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
+          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
+          "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14"
         ],
         "ledger_effective_at": "2026-12-14",
         "revision_type": "fatality_count"
@@ -19307,78 +19251,134 @@
     ]
   },
   {
-    "incident_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE",
+    "incident_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE",
     "incident_date": "2026-12-14",
     "location": {
-      "settlement": "Dnipro",
-      "district": "Novokodatsky district",
+      "settlement": "Pokrovske community",
+      "district": "Nikopol district",
       "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on a private enterprise in Novokodatsky district, Dnipro, on Dec. 14 killed one man and injured 10 people, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. A fire broke out at the site.",
+    "incident_description": "A Russian FPV drone struck a private home in Pokrovske community, Nikopol district, on Dec. 14, killing primary-school teacher Oksana Holoveshkina while she was conducting an online lesson, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
+        "source_id": "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
         "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-14T08:31:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/33987",
+        "published_at": "2026-12-14T13:38:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/33990",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha identified primary-school teacher Oksana Holoveshkina and said a Russian drone struck her private home while she was conducting an online lesson."
+      },
+      {
+        "source_id": "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "published_at": "2026-12-14T13:50:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067676/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death, identifies the Pokrovske community location and attributes the information to Dnipropetrovsk Regional Council head Mykola Lukashuk."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE-REV-001",
+        "recorded_at": "2026-12-16",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Backfilled one civilian death already included in the Dec. 14 public minimum. The death was reported by the regional administration and corroborated by Ukrainska Pravda. No change to the public minimum.",
+        "source_ids": [
+          "DNP-OVA-POKROVSKE-HOLOVESHKINA-2026-12-14-1338",
+          "DNP-UP-POKROVSKE-HOLOVESHKINA-2026-12-14"
+        ],
+        "ledger_effective_at": "2026-12-14",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE",
+    "incident_date": "2026-12-14",
+    "location": {
+      "settlement": "Richky community",
+      "district": "Sumy district",
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a private house in Richky community, Sumy district, on Dec. 14, causing a fire. A 51-year-old man was found dead during the response. His 13-year-old daughter later died in hospital on Dec. 15, according to Sumy Regional Military Administration head Oleh Hryhorov.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "SUM-OVA-RICHKY-2026-12-14-2329",
+        "publisher": "Oleh Hryhorov, head of Sumy Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-14T23:29:00+02:00",
+        "url": "https://t.me/hryhorov_oleg/3790",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Hanzha reported a fatal Russian attack on a private enterprise in Novokodatsky district, Dnipro. A fire broke out and the number of injured people was still being clarified."
+        "notes": "Hryhorov reported that a Russian drone hit a private house in Richky community, Sumy district, causing a fire. During the response, officials found the body of a 51-year-old man. His 13-year-old daughter suffered severe burns and was hospitalized. Her subsequent death is supported by the Dec. 15 Interfax-Ukraine report."
       },
       {
-        "source_id": "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
-        "publisher": "Oleksandr Hanzha, head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-14T18:30:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/33994",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
-        ],
-        "notes": "The Dec. 14, 18:30 operational summary reports one man killed and 10 injured in the attack on a private enterprise in Dnipro."
-      },
-      {
-        "source_id": "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14",
-        "publisher": "Ukrinform",
+        "source_id": "SUM-OVA-RICHKY-2026-12-15-2106",
+        "publisher": "Interfax-Ukraine, citing Sumy Regional Military Administration head Oleh Hryhorov",
         "source_type": "news_report",
-        "published_at": "2026-12-14T19:32:00+02:00",
-        "url": "https://www.ukrinform.net/amp/rubric-ato/4195184-russian-attacks-kill-four-and-injure-more-than-20-in-dnipropetrovsk-region-over-one-day.html",
+        "published_at": "2026-12-15T21:06:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1252747.html",
         "supports": [
-          "incident_identity",
           "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
+          "count_revision",
+          "victim_status",
+          "incident_identity"
         ],
-        "notes": "Reports Hanzha's Dec. 14 summary and identifies one man killed and 10 injured in the private-enterprise strike."
+        "notes": "Interfax-Ukraine reported on Dec. 15 at 21:06, citing Hryhorov's Telegram channel, that the daughter died in hospital after the Dec. 14 drone strike in Richky community. This confirms a second death in the existing incident. The father was reported killed in Hryhorov's original Dec. 14 post. The death is assigned to the Dec. 14 incident date."
       }
     ],
     "last_verified_date": "2026-12-16",
     "revision_history": [
       {
-        "revision_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE-REV-001",
-        "recorded_at": "2026-12-16",
+        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-001",
+        "recorded_at": "2026-12-15",
         "old_value": null,
         "new_value": 1,
-        "reason": "Backfilled one death already included in the Dec. 14 public minimum. The regional administration's initial and later updates identify the private-enterprise strike and final toll. Ukrinform corroborated the report. No change to the public minimum.",
+        "reason": "Added the 51-year-old civilian man reported killed after a Russian drone struck a private house in Richky community. The incident occurred on Dec. 14 and is dated accordingly in the ledger. The public minimum rises from ≥563 through Dec. 14 to ≥564 through Dec. 15. The 13-year-old daughter's severe injuries are excluded from the death count.",
         "source_ids": [
-          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-0831",
-          "DNP-OVA-DNIPRO-ENTERPRISE-2026-12-14-1830",
-          "DNP-UKRINFORM-DNIPRO-ENTERPRISE-2026-12-14"
+          "SUM-OVA-RICHKY-2026-12-14-2329"
         ],
-        "ledger_effective_at": "2026-12-14",
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-002",
+        "recorded_at": "2026-12-15T21:06:00+02:00",
+        "old_value": 1,
+        "new_value": 2,
+        "reason": "Interfax-Ukraine reported on Dec. 15 at 21:06, citing Sumy Regional Military Administration head Oleh Hryhorov, that the daughter had died in hospital after the Dec. 14 strike. The death is added to the existing Dec. 14 incident, not a new Dec. 15 incident. The public minimum rises from ≥581 to ≥582 through Dec. 16; the daughter’s death is included in the Dec. 16 running update. Injuries are not counted.",
+        "source_ids": [
+          "SUM-OVA-RICHKY-2026-12-15-2106"
+        ],
+        "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
       }
     ]
@@ -19423,130 +19423,6 @@
         "reason": "Added the 37-year-old woman reported killed in the Dec. 15 Russian attack on Dnipro. This death was not included in the previous provisional public minimum of at least 571 and raises it to at least 572.",
         "source_ids": [
           "DNP-OVA-DNIPRO-2026-12-15-2229"
-        ],
-        "ledger_effective_at": "2026-12-15",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE",
-    "incident_date": "2026-12-15",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": "Voznesenivsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian forces struck several districts of Zaporizhia with guided aerial bombs on Dec. 15, killing a 25-year-old woman and injuring 14 people. One bomb hit a multi-storey apartment building in the Voznesenivsky district. Apartment blocks, cars and social-service facilities were damaged, according to Suspilne Zaporizhzhia.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
-        "publisher": "Suspilne Zaporizhzhia",
-        "source_type": "news_report",
-        "published_at": "2026-12-15T17:14:00+02:00",
-        "url": "https://suspilne.media/zaporizhzhia/1465815-rosiani-masovano-vdarili-po-zaporizzu-15-grudnia-naslidki-ataki-u-voznesenivskomu-rajoni/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Suspilne reported that a 25-year-old woman was killed and 14 people injured in Russian guided-bomb strikes on several districts of Zaporizhia. One bomb hit a multi-storey apartment building in Voznesenivsky district. The report described damage to apartment buildings, cars and social-service facilities."
-      },
-      {
-        "source_id": "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257",
-        "publisher": "Ukrinform",
-        "source_type": "news_report",
-        "published_at": "2026-12-15T22:57:00+02:00",
-        "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date"
-        ],
-        "notes": "Ukrinform reported one person killed and 14 injured, citing Acting Head of Zaporizhzhia Regional Military Administration Mykhailo Semikin."
-      }
-    ],
-    "last_verified_date": "2026-12-16",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE-REV-001",
-        "recorded_at": "2026-12-16T07:32:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the death of a 25-year-old woman in the Dec. 15 Russian guided-bomb attack on Zaporizhia. Suspilne reported the victim's age and the damage to residential buildings and social-service facilities. The public civilian minimum rises from at least 572 to at least 573.",
-        "source_ids": [
-          "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
-          "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257"
-        ],
-        "ledger_effective_at": "2026-12-15",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
-    "incident_date": "2026-12-15",
-    "location": {
-      "settlement": "Kyiv",
-      "district": null,
-      "region": "Kyiv City",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian ballistic missile strike on Kyiv on Dec. 15 killed seven people and injured 20, including four children, according to Kyiv city authorities. One of the seven killed died in hospital. The seven deaths are recorded as one incident-level total.",
-    "documented_deaths": 7,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "KYI-CITY-KYIV-2026-12-15-2325",
-        "publisher": "Vitali Klitschko, Mayor of Kyiv",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-15T23:25:00+02:00",
-        "url": "https://t.me/vitaliy_klitschko/8446",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Klitschko's Dec. 15, 23:25 update reported seven people killed in the attack. One of the seven had died in hospital."
-      },
-      {
-        "source_id": "UKR-KYI-KYIV-2026-12-16-0620",
-        "publisher": "Ukrinform, citing Kyiv City Military Administration and the State Emergency Service",
-        "source_type": "news_report",
-        "published_at": "2026-12-16T06:20:00+02:00",
-        "url": "https://www.ukrinform.net/amp/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "count_revision",
-          "corroboration"
-        ],
-        "notes": "Ukrinform reported the later Kyiv City Military Administration update of seven killed and 20 injured. It also quoted an earlier State Emergency Service count of five dead and five injured at one site; this earlier site count is not added separately."
-      }
-    ],
-    "last_verified_date": "2026-12-16",
-    "revision_history": [
-      {
-        "revision_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE-REV-001",
-        "recorded_at": "2026-12-16T06:20:00+02:00",
-        "old_value": null,
-        "new_value": 7,
-        "reason": "Added the seven deaths reported in the Dec. 15 Russian ballistic missile attack on Kyiv. The total includes one injured person who later died in hospital. The public civilian minimum rises from ≥564 through Dec. 14 to ≥571.",
-        "source_ids": [
-          "KYI-CITY-KYIV-2026-12-15-2325",
-          "UKR-KYI-KYIV-2026-12-16-0620"
         ],
         "ledger_effective_at": "2026-12-15",
         "revision_type": "fatality_count"
@@ -19653,6 +19529,130 @@
         ],
         "ledger_effective_at": "2026-12-15",
         "revision_type": "event_date"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv City",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian ballistic missile strike on Kyiv on Dec. 15 killed seven people and injured 20, including four children, according to Kyiv city authorities. One of the seven killed died in hospital. The seven deaths are recorded as one incident-level total.",
+    "documented_deaths": 7,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYI-CITY-KYIV-2026-12-15-2325",
+        "publisher": "Vitali Klitschko, Mayor of Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-15T23:25:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8446",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Klitschko's Dec. 15, 23:25 update reported seven people killed in the attack. One of the seven had died in hospital."
+      },
+      {
+        "source_id": "UKR-KYI-KYIV-2026-12-16-0620",
+        "publisher": "Ukrinform, citing Kyiv City Military Administration and the State Emergency Service",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T06:20:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported the later Kyiv City Military Administration update of seven killed and 20 injured. It also quoted an earlier State Emergency Service count of five dead and five injured at one site; this earlier site count is not added separately."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T06:20:00+02:00",
+        "old_value": null,
+        "new_value": 7,
+        "reason": "Added the seven deaths reported in the Dec. 15 Russian ballistic missile attack on Kyiv. The total includes one injured person who later died in hospital. The public civilian minimum rises from ≥564 through Dec. 14 to ≥571.",
+        "source_ids": [
+          "KYI-CITY-KYIV-2026-12-15-2325",
+          "UKR-KYI-KYIV-2026-12-16-0620"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces struck several districts of Zaporizhia with guided aerial bombs on Dec. 15, killing a 25-year-old woman and injuring 14 people. One bomb hit a multi-storey apartment building in the Voznesenivsky district. Apartment blocks, cars and social-service facilities were damaged, according to Suspilne Zaporizhzhia.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
+        "publisher": "Suspilne Zaporizhzhia",
+        "source_type": "news_report",
+        "published_at": "2026-12-15T17:14:00+02:00",
+        "url": "https://suspilne.media/zaporizhzhia/1465815-rosiani-masovano-vdarili-po-zaporizzu-15-grudnia-naslidki-ataki-u-voznesenivskomu-rajoni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Suspilne reported that a 25-year-old woman was killed and 14 people injured in Russian guided-bomb strikes on several districts of Zaporizhia. One bomb hit a multi-storey apartment building in Voznesenivsky district. The report described damage to apartment buildings, cars and social-service facilities."
+      },
+      {
+        "source_id": "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257",
+        "publisher": "Ukrinform",
+        "source_type": "news_report",
+        "published_at": "2026-12-15T22:57:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date"
+        ],
+        "notes": "Ukrinform reported one person killed and 14 injured, citing Acting Head of Zaporizhzhia Regional Military Administration Mykhailo Semikin."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T07:32:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the death of a 25-year-old woman in the Dec. 15 Russian guided-bomb attack on Zaporizhia. Suspilne reported the victim's age and the damage to residential buildings and social-service facilities. The public civilian minimum rises from at least 572 to at least 573.",
+        "source_ids": [
+          "SUS-ZAP-ZAPORIZHIA-2026-12-15-1714",
+          "UKR-ZAP-ZAPORIZHIA-2026-12-15-2257"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
       }
     ]
   },
@@ -19816,6 +19816,68 @@
         "reason": "Added the 56-year-old man reported killed in a Russian attack on a private home in Mariivka, Zaporizhia district. This raises the provisional public civilian minimum from ≥577 to ≥578.",
         "source_ids": [
           "ZAP-OVA-MARIIVKA-2026-12-16-1216"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Zaporizhia's Dniprovsky district on Dec. 16 killed a woman, according to Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T20:13:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70072",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Semikin reported that a woman was killed in a Russian attack on Zaporizhia's Dniprovsky district."
+      },
+      {
+        "source_id": "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T20:22:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1253487-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Interfax-Ukraine reported Semikin's statement that a woman was killed in the Dniprovsky district attack."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK-REV-001",
+        "recorded_at": "2026-12-16T20:22:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the woman reported killed in a Russian attack on Zaporizhia's Dniprovsky district. Semikin's official post was published at 20:13; Interfax-Ukraine reported the statement at 20:22. This distinct incident was not included in the previous provisional public minimum of ≥582 through Dec. 16; the minimum rises to ≥583.",
+        "source_ids": [
+          "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
+          "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"

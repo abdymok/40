@@ -82,3 +82,16 @@ The 583 dated-revision candidates include one scope-unresolved Izium death, whic
 ### Candidate-revision text audit
 
 The 583 dated candidate units point to 288 distinct dated count revisions. A simple text scan found that 222 of those revision reasons mention at least one of `public`, `subtotal`, `included`, `minimum` or `snapshot`; 66 do not. This is only a triage statistic: mention of those words is not proof of public inclusion, and absence is not proof of exclusion. The 66 need targeted checkpoint/source review before any inclusion decision. Even the other 222 remain candidates until their stated count, scope, and distinctness are checked.
+
+
+## First adjudication batch — 17 December 2026
+
+The register now contains a small, evidence-led first batch of explicit decisions:
+
+- 6 included: the six Oleksandrivskyi minibus deaths. The first five are manually reconciled to the Dec. 11 official post and the dated Method subtotal; the sixth is tied to the Dec. 12 toll revision and subtotal update.
+- 47 excluded: units whose count-revision rationale explicitly establishes that they were absent from the historical public subtotal, plus the Chernihiv death formally closed as excluded in Stage 371.
+- 2 deferred: the Oct. 8 Kyiv morning death and Nov. 12 Bilenke death; incident death is established, public-subtotal membership is indeterminate.
+- 1 deferred: the Dec. 5 Izium death; death is documented but civilian/non-combatant status is unresolved.
+- 581 remain unassessed pending the broader source and membership review.
+
+The validator enforces the evidence and provenance fields for included/excluded/deferred rows. These decisions are a first batch, not a complete reconstruction of ≥587. No headline or published total is changed.

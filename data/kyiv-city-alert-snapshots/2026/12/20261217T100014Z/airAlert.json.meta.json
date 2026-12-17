@@ -1,0 +1,15 @@
+{
+  "retrieved_at_utc": "2026-12-17T10:00:14.568115Z",
+  "retrieved_at_kyiv": "2026-12-17T12:00:14.568115+02:00",
+  "publisher": "Kyiv City Department of Municipal Security",
+  "authentication": "none",
+  "credential_used": false,
+  "source_url": "https://data.kyivcity.gov.ua/dataset/bb0f27d3-00e2-414a-9d6e-a8b6633f8a2a/resource/5e4fb8a8-f0c8-4a12-885f-192d1f0dba75/download/airalerts.json",
+  "dataset": "airAlert",
+  "http_status": "200",
+  "content_type": "application/json",
+  "etag": "\"b92829aa33bfe05dbc19a42bb78a25c3\"",
+  "last_modified": "Mon, 14 Dec 2026 06:00:01 GMT",
+  "response_bytes": 950560,
+  "response_sha256": "e82607521c0d7fda1a251e81a5c6142216cc0b2dd89f56cf4001557a47d53838"
+}

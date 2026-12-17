@@ -165,3 +165,15 @@ A further 54 units have been source-reviewed and marked included:
 - Zaporizhia, Dec. 2: five deaths in the Dniprovsky building and one in the separate Oleksandrivsky private-sector strike. The fifth building death was already part of the citywide toll and was reattributed later; it is not counted twice.
 
 Current register decisions: 268 included, 47 excluded, 12 deferred and 310 unassessed (637 total). No published figure has changed.
+
+
+## Izium, Odesa, Kyiv and Zaporizhia follow-up batch — 17 December 2026
+
+A further 16 units have been source-reviewed and marked included:
+
+- Izium public-health institution, Oct. 29: the first four employee deaths were included in the Oct. 30 dashboard update (≈169→173). The fifth employee death is an established exclusion from the later historical 421 subtotal and remains excluded.
+- Central Odesa, Nov. 18: the first three deaths raised the running minimum 350→353; the fourth later raised it 357→358.
+- Kyiv Obolon Oasis, Dec. 3: the mayor's three-to-four cumulative update was included once.
+- Zaporizhia Shevchenkivsky district, Dec. 5: successive official two/three/four updates resulted in four deaths included once; possible-under-rubble reports were not separately counted.
+
+Current register decisions: 284 included, 47 excluded, 12 deferred and 294 unassessed (637 total). No published figure has changed.

@@ -23,6 +23,13 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Current inventory: 266 records / 632 documented deaths / 805 sources / 347 revisions. Public minimum ≥582. Raw difference: 50 (632 − 582).
 - See [Stage 374](STAGE-374-CHECKPOINT.md).
 
+## Public-minimum chronology crosswalk — Stage 375
+
+- All **240 incident-level public-minimum contributors**, totaling **531 deaths**, are linked to a chronology entry and canonical incident record.
+- The remaining **51** of the provisional **≥582** public minimum is an aggregate accounting residual, not 51 individually identified deaths. It remains unallocated pending evidence.
+- Ten previously missing fatality chronology entries were added to the October and November archives. Three regional aggregate chronology entries were linked to additional distinct incident records without double-counting their headline totals.
+- See [Stage 375](STAGE-375-CHECKPOINT.md), [chronology crosswalk](chronology-crosswalk-2026-12-17.json) and [public-minimum bridge](public-minimum-bridge-2026-12-17.csv).
+
 ## Facility inventory — Dec. 17 audit
 
 - The working facility list contains **178 grouped entries through Dec. 16**: 157 through Dec. 4 plus 21 accepted additions from the Dec. 5–16 reports.

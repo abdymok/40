@@ -59,7 +59,7 @@ jobs:
           ledger = json.loads(Path("fatality-ledger/incidents.json").read_text(encoding="utf-8"))
 
           dashboard_match = re.search(
-              r'data-measure=civilian-deaths[\\s\\S]{0,500}?dashboard-value>(≥[0-9,]+)<',
+              r'data-measure=civilian-deaths[\s\\S]{0,500}?dashboard-value>(≥[0-9,]+)<',
               chronology,
           )
           method_minimum = re.search(

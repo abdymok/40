@@ -62,19 +62,15 @@ jobs:
               r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-value>(≥[0-9,]+)<',
               chronology,
           )
-          method_minimum = re.search(
-              r'provisional civilian fatality minimum of (≥[0-9,]+)',
-              method,
-          )
-          method_ledger_deaths = re.search(
-              r'incident ledger records ([0-9,]+) final documented deaths',
+          method_minimum_matches = re.findall(
+              r'provisional public minimum from ≥([0-9,]+) to ≥([0-9,]+) through Dec\\.\\s*[0-9]+',
               method,
           )
           method_inventory_matches = re.findall(
               r'ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, ([0-9,]+) source records and ([0-9,]+) revisions',
               method,
           )
-          if not all((dashboard_match, method_minimum, method_ledger_deaths)) or not method_inventory_matches:
+          if not dashboard_match or not method_minimum_matches or not method_inventory_matches:
               raise SystemExit("Could not read the dashboard/Method publication totals")
 
           incident_count = len(ledger)
@@ -85,15 +81,12 @@ jobs:
           def number(value):
               return int(value.replace(",", ""))
 
-          if dashboard_match.group(1) != method_minimum.group(1):
+          # The Method page retains earlier reconciliations; compare its latest update.
+          method_minimum = "≥" + method_minimum_matches[-1][1]
+          if dashboard_match.group(1) != method_minimum:
               raise SystemExit(
                   f"Dashboard minimum {dashboard_match.group(1)} disagrees with "
-                  f"Method minimum {method_minimum.group(1)}"
-              )
-          if number(method_ledger_deaths.group(1)) != death_count:
-              raise SystemExit(
-                  f"Method ledger deaths {method_ledger_deaths.group(1)} disagree with "
-                  f"incidents.json total {death_count}"
+                  f"latest Method minimum {method_minimum}"
               )
 
           # The Method page preserves historical inventories; compare its latest one.

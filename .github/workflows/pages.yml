@@ -82,7 +82,7 @@ jobs:
               return int(value.replace(",", ""))
 
           # The Method page retains earlier reconciliations; compare its latest update.
-          method_minimum = "≥" + method_minimum_matches[-1][1]
+          method_minimum = "≥" + method_minimum_matches[0][1]
           if dashboard_match.group(1) != method_minimum:
               raise SystemExit(
                   f"Dashboard minimum {dashboard_match.group(1)} disagrees with "
@@ -90,7 +90,7 @@ jobs:
               )
 
           # The Method page preserves historical inventories; compare its latest one.
-          published = tuple(number(value) for value in method_inventory_matches[-1])
+          published = tuple(number(value) for value in method_inventory_matches[0])
           calculated = (incident_count, death_count, source_count, revision_count)
           if published != calculated:
               raise SystemExit(

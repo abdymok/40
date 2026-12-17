@@ -79,13 +79,33 @@ def main() -> int:
         raise RuntimeError(f"airAlert download was not valid JSON: {exc}") from exc
     if not isinstance(payload, (list, dict)):
         raise RuntimeError("airAlert JSON has an unexpected top-level type.")
+    if isinstance(payload, list):
+        air_alert_count = len(payload)
+        starts = sorted(str(x.get("dateTimeStart", "")) for x in payload if isinstance(x, dict))
+        ends = sorted(str(x.get("dateTimeEnd", "")) for x in payload if isinstance(x, dict))
+    else:
+        records = payload.get("items") or payload.get("alerts") or payload.get("data") or []
+        air_alert_count = len(records) if isinstance(records, list) else None
+        starts = sorted(str(x.get("dateTimeStart", "")) for x in records if isinstance(x, dict))
+        ends = sorted(str(x.get("dateTimeEnd", "")) for x in records if isinstance(x, dict))
+    if not air_alert_count:
+        raise RuntimeError("airAlert JSON contains no alert records.")
     save_snapshot(
         folder,
         "airAlert.json",
         raw,
-        {**common, "source_url": AIR_ALERT_URL, "dataset": "airAlert", **headers},
+        {
+            **common,
+            "source_url": AIR_ALERT_URL,
+            "dataset": "airAlert",
+            "record_count": air_alert_count,
+            "earliest_start": starts[0] if starts else None,
+            "latest_start": starts[-1] if starts else None,
+            "latest_end": ends[-1] if ends else None,
+            **headers,
+        },
     )
-    print(f"Saved airAlert.json ({len(raw)} bytes).")
+    print(f"Saved airAlert.json ({air_alert_count} records, {len(raw)} bytes).")
 
     # The CKAN datastore row is a catalogue pointer, not the alert history itself.
     query = urllib.parse.urlencode({"resource_id": HISTORY_RESOURCE_ID, "limit": 1000, "offset": 0})
@@ -133,13 +153,24 @@ def main() -> int:
         history_record_count = len(history_payload)
     else:
         history_record_count = None
-        for key in ("history", "alerts", "events", "data", "records"):
+        for key in ("items", "history", "alerts", "events", "data", "records"):
             value = history_payload.get(key)
             if isinstance(value, list):
                 history_record_count = len(value)
                 break
     if history_record_count == 0:
         raise RuntimeError("airAlertHistory download returned an empty event list.")
+    history_items = history_payload.get("items") if isinstance(history_payload, dict) else history_payload
+    state_counts = {}
+    history_times = []
+    if isinstance(history_items, list):
+        for item in history_items:
+            if isinstance(item, dict):
+                state = str(item.get("state"))
+                state_counts[state] = state_counts.get(state, 0) + 1
+                if item.get("created_at"):
+                    history_times.append(str(item["created_at"]))
+    history_times.sort()
     save_snapshot(
         folder,
         "airAlertHistory.json",
@@ -150,6 +181,9 @@ def main() -> int:
             "dataset": "airAlertHistory",
             "resource_id": HISTORY_RESOURCE_ID,
             "record_count": history_record_count,
+            "state_counts": state_counts,
+            "earliest_event_at": history_times[0] if history_times else None,
+            "latest_event_at": history_times[-1] if history_times else None,
             **history_headers,
         },
     )
@@ -162,7 +196,13 @@ def main() -> int:
         "airAlertHistory_resource_id": HISTORY_RESOURCE_ID,
         "airAlertHistory_source_api": HISTORY_API,
         "airAlertHistory_resource_url": history_url,
+        "airAlert_record_count": air_alert_count,
+        "airAlert_latest_start": starts[-1] if starts else None,
+        "airAlert_latest_end": ends[-1] if ends else None,
         "airAlertHistory_record_count": history_record_count,
+        "airAlertHistory_state_counts": state_counts,
+        "airAlertHistory_earliest_event": history_times[0] if history_times else None,
+        "airAlertHistory_latest_event": history_times[-1] if history_times else None,
         "raw_responses_preserved": True,
         "sha256_sidecars": True,
     }

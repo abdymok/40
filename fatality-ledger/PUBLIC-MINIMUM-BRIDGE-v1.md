@@ -64,3 +64,12 @@ This movement table is an exact snapshot-to-snapshot accounting of the cited che
 ## Per-death migration status
 
 The per-death register remains the authoritative place to adjudicate individual accounting units. Revision dates and source pointers are triage signals only. Every row remains `public_status=unassessed` until a human-reviewed decision has a source trail and reviewer provenance. See [PUBLIC-INCLUSION-MODEL-v1.md](PUBLIC-INCLUSION-MODEL-v1.md) and [HISTORICAL-INCLUSION-QUEUE.md](HISTORICAL-INCLUSION-QUEUE.md).
+
+
+## Per-death adjudication cross-check — 17 December 2026
+
+The register now contains **587 included / 47 excluded / 3 deferred / 0 unassessed** accounting units. Ten previously deferred units were resolved: nine aggregate or settlement-level residuals whose official totals can be reconciled against separately represented deaths, and one Kharkiv Nov. 26 fatality whose initial university attribution was corrected to a private-house location. The included-unit count matches the current public headline ≥587.
+
+This match is a strong ledger-backed cross-check, **not a completed independent reconstruction of every historical public-subtotal component**. The Kyiv Oct. 8 morning and Bilenke Nov. 12 membership questions remain formally indeterminate; the Dec. 5 Izium death remains scope unresolved. The historical bridge also retains public-only Chabany deaths, subtotal overstatements and the Nov. 27–Dec. 3 period widening. Those components must be reconciled explicitly; they are not to be silently netted against per-death rows or treated as identified people.
+
+See [the per-death adjudication note](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md) and [the review queue](PUBLIC-INCLUSION-REVIEW-QUEUE.md). The public pages and headline have not been changed by this register work.

@@ -19533,6 +19533,99 @@
     ]
   },
   {
+    "incident_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER",
+    "incident_date": "2026-12-15",
+    "location": {
+      "settlement": "Zolochiv community",
+      "district": "Bohodukhiv district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck equipment while Mykola Riabukha, a 33-year-old agricultural machinery operator from Zolochiv community, was loading animal feed on Dec. 15. He died in hospital on Dec. 16. The local council statement does not specify the exact village where the attack occurred.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHA-ZOLOCHIV-RIABUKHA-COUNCIL-2026-12-16",
+        "publisher": "Zolochiv Settlement Council",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16",
+        "url": "https://www.facebook.com/groups/2088160274750979/?hoisted_section_header_type=recently_seen&multi_permalinks=4671432646423716",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Original council post linked by Suspilne Kharkiv. The Facebook group post was not directly accessible in this review; Suspilne quotes the council's statement and links to it."
+      },
+      {
+        "source_id": "KHA-SUSPILNE-RIABUKHA-2026-12-16-2332",
+        "publisher": "Suspilne Kharkiv, citing Zolochiv Settlement Council",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T23:32:00+02:00",
+        "url": "https://suspilne.media/kharkiv/1466490-u-likarni-pomer-zitel-zolocivskoi-gromadi-fpv-dron/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that 33-year-old agricultural machinery operator Mykola Riabukha died in hospital on Dec. 16 after a Russian FPV drone struck equipment while he was loading animal feed on Dec. 15."
+      },
+      {
+        "source_id": "KHA-SQ-RIABUKHA-2026-12-17-0057",
+        "publisher": "Status Quo, citing Zolochiv Settlement Council",
+        "source_type": "news_report",
+        "published_at": "2026-12-17T00:57:00+02:00",
+        "url": "https://www.sq.com.ua/ukr/novini/17.12.2026/rosiyani-fpv-dronom-vbili-colovika-koli-toi-zavantazuvav-korm-dlya-tvarin",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independently reports the death of 33-year-old agricultural machinery operator Mykola Riabukha after the Dec. 15 FPV strike while loading animal feed; cites the local council."
+      },
+      {
+        "source_id": "KHA-1SVOBODNYI-RIABUKHA-2026-12-16",
+        "publisher": "Pershyi Vilnyi (First Free), citing Zolochiv community news",
+        "source_type": "news_report",
+        "published_at": "2026-12-16",
+        "url": "https://1svobodnyi.kh.ua/mehanizator-iz-pysarivky-mykola-ryabuha-pomer-pislya-udaru-rosijskogo-drona/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that Mykola Riabukha died after a Russian FPV drone struck equipment while he was loading animal feed on Dec. 15; identifies him as an agricultural machinery operator from Pysarivka but does not establish the exact attack village."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one previously omitted civilian death from a Dec. 15 FPV-drone attack in Zolochiv community. Mykola Riabukha, 33, an agricultural machinery operator, died in hospital on Dec. 16. The local council statement, quoted by Suspilne and corroborated by Status Quo and First Free, establishes the attack date and death. The exact village is not specified, so the record remains at community level. The death was absent from the prior provisional public minimum of ≥589 and is included once, raising it to ≥590.",
+        "source_ids": [
+          "KHA-ZOLOCHIV-RIABUKHA-COUNCIL-2026-12-16",
+          "KHA-SUSPILNE-RIABUKHA-2026-12-16-2332",
+          "KHA-SQ-RIABUKHA-2026-12-17-0057",
+          "KHA-1SVOBODNYI-RIABUKHA-2026-12-16"
+        ],
+        "ledger_effective_at": "2026-12-15",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
     "incident_date": "2026-12-15",
     "location": {

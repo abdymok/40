@@ -85,3 +85,15 @@ The first four Izium public-health-institution deaths are included from Oct. 30;
 ### Completed batch notes
 
 The Oct. 13–14 Kyiv counts, Dovzhyk/Novobavarsky, Vinnytsia backfill, Dec. 2 Kyiv roadway deaths, Merefa/Kremenchuk/Balabyne, the first two Lozova market deaths, Krasnopillia/Bucha, Richky, the Dec. 16–17 Kharkiv deaths and Lubny are now adjudicated per unit. The later three Lozova market deaths remain excluded from the 421 subtotal.
+
+
+## Next stage — resolve the 13 deferred membership groups
+
+There are no unassessed ledger units remaining. The outstanding work is not more incident discovery; it is to separate historical public-subtotal membership from per-person distinctness and to resolve overlapping aggregate records.
+
+1. **Nine aggregate/settlement-level units:** Dec. 2 Kyiv citywide and Holosiivsky district residuals; Dec. 3 Kyiv citywide residual; the second death in the Dec. 4 Kyiv evening attack; Dec. 9 Sloviansk citywide residual; the Nov. 16 Dnipro second-death record; and the Dec. 13 Kramatorsk/Yasnohirka settlement-level reports (three deaths). Do not count overlapping citywide and district aggregates as separate people without a crosswalk.
+2. **Two historical-membership indeterminates:** the Oct. 8 Kyiv morning death and the Nov. 12 Bilenke death. Keep their existing closed-indeterminate status; do not use arithmetic to choose a side.
+3. **One scope hold:** the Dec. 5 Izium death remains outside the public civilian minimum until victim status is established.
+4. **One possible duplicate:** the Nov. 26 Kharkiv private-house death may be the same woman initially attributed to the university-building strike. Do not count it separately until the source/location conflict is resolved.
+
+The public minimum is still ≥587. The register has 577 individually adjudicated inclusions; the ten-unit difference must be resolved by the membership-group crosswalk, not by assigning all deferred units to one side.

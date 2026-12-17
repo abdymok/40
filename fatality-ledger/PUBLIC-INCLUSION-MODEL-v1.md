@@ -224,3 +224,12 @@ The remaining three deferred units are:
 - Izium Dec. 5 fatality — civilian/non-combatant status unresolved.
 
 See [the dated adjudication note](PUBLIC-INCLUSION-ADJUDICATION-2026-12-17.md) and [the review queue](PUBLIC-INCLUSION-REVIEW-QUEUE.md). No public page or headline has been changed.
+
+
+## Complete raw-gap movement and Chabany source review — 17 December 2026
+
+The Stage 366 snapshot (610 ledger / ≥560 public, gap 50) is now carried forward line by line. Stage 367 and the approach to the Stage 370 615/574 snapshot reduced the gap by nine (three public-only deaths, seven Kyiv deaths entered publicly before ledger backfill, offset by the one Kamianske ledger-only death; matched additions have zero effect). The Stage 370→current movement then increased the gap by nine (seven Kyiv backfills, three Dec. 14 backfills, offset by the later public inclusion of Kamianske; all other additions were matched). The raw gap therefore remained 50 from Stage 366 to the current 637/587 snapshot. This arithmetic bridge is not a person-level membership proof.
+
+The three Chabany deaths are a significant public-only case. The earlier Stage 63 rationale said their source basis was insufficiently verified. A fresh review has recovered direct posts from the Kyiv Regional Prosecutor's Office and National Police, both reporting three killed and four injured (preliminary), with independent Reuters, Suspilne, Ukrainska Pravda and Ukraine Evidence Hub corroboration. The sources are linked in [PUBLIC-MINIMUM-BRIDGE-v1.md](PUBLIC-MINIMUM-BRIDGE-v1.md). The current SOP says to count reported deaths unless a person is specifically identified as military. This source-quality decision is reopened for editorial review; no canonical ledger backfill or public total change has been made.
+
+The Oct. 22 121→123 dashboard transition is separately recorded as a scope/method reclassification from selected incidents to a nationwide documented minimum. No two incident-level deaths were identified; do not treat +2 as two people or create placeholders.

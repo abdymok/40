@@ -8,8 +8,6 @@ on:
       - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
-  schedule:
-    - cron: '5 0 * * *'
   workflow_dispatch:
     inputs:
       skip_validation:
@@ -35,45 +33,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Update stamp and dateModified only (Kyiv calendar)
-        run: |
-          python3 - <<'PY'
-          from datetime import datetime
-          from pathlib import Path
-          from zoneinfo import ZoneInfo
-          import re
-
-          path = Path("articles/critical-infrastructure-damage.html")
-          html = path.read_text(encoding="utf-8")
-          now = datetime.now(ZoneInfo("Europe/Kyiv"))
-          today = now.date()
-          iso = today.isoformat()
-          date_modified = now.isoformat(timespec="seconds")
-          month = today.strftime("%b")
-          label = f"{month}.&nbsp;{today.day}"
-
-          html, date_count = re.subn(
-              r'"dateModified"\s*:\s*"[^"]+"',
-              f'"dateModified": "{date_modified}"',
-              html,
-              count=1,
-          )
-          if date_count != 1:
-              raise SystemExit("Could not update JSON-LD dateModified")
-
-          html, updated_count = re.subn(
-              r"Updated <time datetime=\"[^\"]+\">.*?</time>",
-              f"Updated <time datetime=\"{iso}\">{label}</time>",
-              html,
-              count=1,
-          )
-          if updated_count != 1:
-              raise SystemExit("Could not update page update date")
-
-          path.write_text(html, encoding="utf-8")
-          print(f"Page update date set to {iso} ({ZoneInfo('Europe/Kyiv')}).")
-          print("Reporting cutoff, period subtitle and titles were left unchanged.")
-          PY
       - name: Validate chronology HTML
         if: ${{ inputs.skip_validation != true }}
         run: python3 scripts/check_chronology.py
@@ -88,36 +47,67 @@ jobs:
         with:
           source: ./
           destination: ./_site
-      - name: Verify built chronology and Method totals
+      - name: Verify dashboard, Method and fatality ledger agree
         run: |
           python3 - <<'PY'
           from pathlib import Path
+          import json
+          import re
 
           chronology = Path("_site/articles/critical-infrastructure-damage.html").read_text(encoding="utf-8")
           method = Path("_site/method/index.html").read_text(encoding="utf-8")
+          ledger = json.loads(Path("fatality-ledger/incidents.json").read_text(encoding="utf-8"))
 
-          required_chronology = [
-              "≥590",
-              "Russian attack in Stepne kills 10-year-old girl",
-              "Fourth death reported in Kharkiv after rubble recovery",
-              "Zolochiv farm worker dies after Dec. 15 FPV strike",
-          ]
-          missing = [item for item in required_chronology if item not in chronology]
-          if missing:
-              raise SystemExit(f"Built chronology is missing required current content: {missing}")
+          dashboard_match = re.search(
+              r'data-measure=civilian-deaths[\\s\\S]{0,500}?dashboard-value>(≥[0-9,]+)<',
+              chronology,
+          )
+          method_minimum = re.search(
+              r'provisional civilian fatality minimum of (≥[0-9,]+)',
+              method,
+          )
+          method_ledger_deaths = re.search(
+              r'incident ledger records ([0-9,]+) final documented deaths',
+              method,
+          )
+          method_inventory = re.search(
+              r'ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, ([0-9,]+) source records and ([0-9,]+) revisions',
+              method,
+          )
+          if not all((dashboard_match, method_minimum, method_ledger_deaths, method_inventory)):
+              raise SystemExit("Could not read the dashboard/Method publication totals")
 
-          required_method = [
-              "272 incident records",
-              "640 final documented deaths",
-              "828 source records",
-              "354 revisions",
-          ]
-          missing = [item for item in required_method if item not in method]
-          if missing:
-              raise SystemExit(f"Built Method page is missing current ledger totals: {missing}")
+          incident_count = len(ledger)
+          death_count = sum(item.get("documented_deaths", 0) for item in ledger)
+          source_count = sum(len(item.get("sources", [])) for item in ledger)
+          revision_count = sum(len(item.get("revision_history", [])) for item in ledger)
 
-          print("Built chronology contains the ≥590 minimum, Stepne, Kharkiv and Zolochiv fatality entries.")
-          print("Built Method page contains 272 records / 640 deaths / 828 sources / 354 revisions.")
+          def number(value):
+              return int(value.replace(",", ""))
+
+          if dashboard_match.group(1) != method_minimum.group(1):
+              raise SystemExit(
+                  f"Dashboard minimum {dashboard_match.group(1)} disagrees with "
+                  f"Method minimum {method_minimum.group(1)}"
+              )
+          if number(method_ledger_deaths.group(1)) != death_count:
+              raise SystemExit(
+                  f"Method ledger deaths {method_ledger_deaths.group(1)} disagree with "
+                  f"incidents.json total {death_count}"
+              )
+
+          published = tuple(number(value) for value in method_inventory.groups())
+          calculated = (incident_count, death_count, source_count, revision_count)
+          if published != calculated:
+              raise SystemExit(
+                  f"Method inventory {published} disagrees with incidents.json {calculated}"
+              )
+
+          print(
+              f"Publication totals agree: public minimum {dashboard_match.group(1)}; "
+              f"{incident_count} incidents / {death_count} deaths / "
+              f"{source_count} sources / {revision_count} revisions."
+          )
           PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4

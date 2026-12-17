@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 116 | 116 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 178 | 178 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 462 | No public decision yet. |
+| Unassessed | 400 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -37,9 +37,6 @@ The largest remaining unassessed groups are:
 
 | Incident | Units | Why review matters |
 |---|---:|---|
-| Pryluky residential strike, Oct. 7 | 22 | Interim toll revisions; verify only the final 22 units are represented. |
-| Zaporizhia residential strikes, Oct. 10 | 20 | Final local toll 23 versus the Oct. 11 snapshot's 20; three later deaths are separately flagged as excluded. |
-| Zaporizhia municipal-bus strike, Dec. 11 | 20 | Confirm the distinct incident and source support for all 20 deaths. |
 | Dnipro railway-station strike, Oct. 29 | 15 | Multiple count updates and a delayed hospital death. |
 | Dymer residential strike, Nov. 22 | 12 | Multi-day rescue toll and possible overlap review. |
 | Sloviansk residential airstrikes, Oct. 17 | 9 | Keep the high-rise and private-sector incidents separate; check the OHCHR citywide aggregate is not added again. |
@@ -61,3 +58,8 @@ Four known duplicate-review clusters from the independent audit should also be c
 ## Completion rule
 
 A unit is included only after the source establishes the death/count, the scope is in-scope, the historical public membership is supported, and distinctness from other units is cleared. Aggregate residuals require `aggregate_review=resolved_distinct_person`. Exclusions need a reason and source trail. Indeterminate cases remain deferred. The register does not become a public calculation source until every unit and every non-ledger adjustment has an explicit disposition.
+
+
+### Completed batch notes
+
+The 22 Pryluky deaths, 20 Zaporizhia residential-strike deaths included in the Oct. 11 snapshot, and 20 Dec. 11 municipal-bus deaths are now included per unit. The three later Zaporizhia residential-strike deaths remain excluded; the OHCHR 21-versus-local 23 toll discrepancy is retained. The municipal-bus attack remains separate from the Oleksandrivskyi minibus attack.

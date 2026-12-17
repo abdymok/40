@@ -9,25 +9,25 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 6 | Dec. 11–12 Oleksandrivskyi minibus deaths; evidence and dates recorded per unit. |
+| Included | 44 | Dec. 11–12 Oleksandrivskyi minibus deaths; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 572 | No public decision yet. |
+| Unassessed | 534 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the 6 included rows as a replacement headline.
 
 ## Priority 1 — non-monotonic count histories
 
-Thirty-eight unassessed units sit in three records whose count histories rise and fall:
+The 38 units in three records with rising and falling count histories have been reconciled and marked included:
 
-- Kramatorsk bus strike, Oct. 8 — 30 deaths. The public Oct. 11 snapshot showed 33 for the bus strike; later City Council itemization and police reporting establish 30. Do not reassign the three-person discrepancy to Bilenke.
-- Kharkiv market strike, Oct. 16 — final ledger toll two after an initial three-death report. The public 95→98 increment retained the preliminary three; the resuscitated victim is not a death.
-- Nova Vodolaha central-park strike, Oct. 19 — final toll six after interim three/six/five reports; the Oct. 26 baseline carried five and the sixth was added on Oct. 27.
+- Kramatorsk bus strike — 30 final deaths included from Oct. 11; the public snapshot's 33 remains a three-count overstatement, not a basis to reassign deaths to Bilenke.
+- Kharkiv market strike — two final deaths included from Oct. 16; the preliminary public increment of three remains a one-count overstatement because the third victim was resuscitated.
+- Nova Vodolaha central-park strike — five deaths included from Oct. 26 and the sixth from Oct. 27.
 
-These require a source-by-source reconciliation before any of their 38 rows can be marked included. The register retains their candidate dates but the validator blocks inclusion until the manual count history is reconciled.
+The unit-level source IDs, inclusion dates and manual lineage disposition are recorded in the register.
 
-## Priority 2 — high-contribution incidents
+## Priority 1 — high-contribution incidents
 
 The largest remaining unassessed groups are:
 
@@ -43,13 +43,13 @@ The largest remaining unassessed groups are:
 
 The table is a triage order, not a ranking of harm.
 
-## Priority 3 — aggregate and settlement-level holds
+## Priority 2 — aggregate and settlement-level holds
 
 Twelve units are deferred rather than silently counted: Oct. 8 Kyiv morning; Nov. 12 Bilenke; Dec. 5 Izium; Dec. 2 Kyiv citywide and Holosiivsky district residuals; Dec. 3 Kyiv citywide residual; the second Dec. 4 Kyiv evening-attack death; Dec. 9 Sloviansk residual; Nov. 16 Dnipro second death; and the Dec. 13 Kramatorsk/Yasnohirka settlement-level reports.
 
 The first two historical cases remain formally closed as indeterminate; they are not active investigations. The Izium case is a scope hold. The other nine require distinct-person and overlap review.
 
-## Priority 4 — candidate revision evidence
+## Priority 3 — candidate revision evidence
 
 The 583 dated-revision candidate units point to 288 distinct count revisions. A text scan found 66 revision reasons without explicit public-subtotal/inclusion language. Review these against dated Method snapshots and checkpoint movements rather than treating `ledger_effective_at` as conclusive.
 

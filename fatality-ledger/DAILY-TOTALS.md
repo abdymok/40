@@ -2,7 +2,7 @@
 
 Position as of Dec. 16, 2026.
 
-This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 267 incident records and totals 633 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥583 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske railway death is classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train on the Prydniprovska Railway. The railway attack was first reported by Hanzha on Dec. 15 at 20:08 and the death was confirmed in his Dec. 16, 07:32 regional summary. The two deaths in that summary are the railway employee and the 37-year-old Dnipro woman already recorded separately. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum.
+This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 268 incident records and totals 635 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥583 through Dec. 16. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske railway death is classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train on the Prydniprovska Railway. The railway attack was first reported by Hanzha on Dec. 15 at 20:08 and the death was confirmed in his Dec. 16, 07:32 regional summary. The two deaths in that summary are the railway employee and the 37-year-old Dnipro woman already recorded separately. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -74,6 +74,6 @@ This table aggregates the final documented-death values in `incidents.json` by i
 | 2026-12-13 | 2 | 3 |
 | 2026-12-14 | 5 | 6 |
 | 2026-12-15 | 4 | 10 |
-| 2026-12-16 | 4 | 6 |
+| 2026-12-16 | 5 | 8 |
 
-| **Total** | **267** | **633** |
+| **Total** | **268** | **635** |

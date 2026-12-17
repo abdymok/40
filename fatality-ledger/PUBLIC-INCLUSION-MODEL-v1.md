@@ -177,3 +177,22 @@ A further 16 units have been source-reviewed and marked included:
 - Zaporizhia Shevchenkivsky district, Dec. 5: successive official two/three/four updates resulted in four deaths included once; possible-under-rubble reports were not separately counted.
 
 Current register decisions: 284 included, 47 excluded, 12 deferred and 294 unassessed (637 total). No published figure has changed.
+
+
+## Kyiv, Kharkiv, Sumy and Poltava reconciliation batch — 17 December 2026
+
+A further 32 units have been adjudicated and marked included:
+
+- Kyiv, Oct. 13–14: three Desniansky deaths and two Holosiivsky deaths, with the two district/building counts kept distinct and the Oct. 14 subtotal's one-count overstatement retained in the historical bridge.
+- Dovzhyk and Kharkiv Novobavarsky, Nov. 25–26: four deaths included in the 419→421 public-minimum update and Nov. 26 running subtotal.
+- Vinnytsia region, Nov. 29: two deaths already present in the public minimum before the Dec. 3 ledger backfill.
+- Kyiv Holosiivsky roadway, Dec. 2: two deaths added after the mayor's 17:09 report, distinct from the earlier four-death Kyiv citywide total.
+- Merefa and Kremenchuk roadway, Dec. 4: four deaths included in the Dec. 5 reconciliation; injuries remain excluded.
+- Balabyne shelter, Dec. 5: two deaths included once; the shelter had been closed and evacuated.
+- Lozova market, Oct. 22: only the first two market deaths were in the earlier public carry-forward. The third, fourth and fifth local deaths remain excluded from the 421 subtotal.
+- Krasnopillia and Bucha, Dec. 10–11: four deaths included on Dec. 11.
+- Richky, Dec. 14: the father was included Dec. 15 and the daughter after her hospital death on Dec. 16.
+- Kharkiv, Dec. 16: the first industrial-site death was included Dec. 16; the second and the separate 85-year-old residential-strike victim were included Dec. 17.
+- Lubny district, Dec. 16: two deaths included in the Dec. 17 increase from ≥583 to ≥585.
+
+Current register decisions: 427 included, 47 excluded, 12 deferred and 151 unassessed (637 total). No published figure has changed.

@@ -11,7 +11,7 @@ The collector makes unauthenticated HTTPS GET requests only. It uses no API key,
 
 ## First verified retrieval — Dec. 17, 2026
 
-The first successful raw snapshot is `2026/12/20261217T100139Z/` on the `kyiv-city-alert-snapshots` branch.
+The first retrievals on Dec. 17 were collector tests. `2026/12/20261217T100014Z/` preserves the CKAN catalogue pointer only; `2026/12/20261217T100139Z/` preserves the actual history JSON but predates the record-count metadata fix. The first complete, validated snapshot is `2026/12/20261217T100317Z/` on the `kyiv-city-alert-snapshots` branch.
 
 - `airAlert.json`: 3,027 interval records. The portal describes the dataset period as ending Dec. 14, but the last record in the downloaded JSON ends **Dec. 12, 2026, 11:35:51**. The file's HTTP Last-Modified header is Dec. 14, 06:00:01 UTC.
 - `airAlertHistory.json`: 6,125 state-change items, from **Feb. 25, 2022, 07:19:07** through **Dec. 17, 2026, 04:13:57** in the timestamp strings supplied by the source. The state field contains 3,083 `1` (alert-start/state-on) and 3,042 `0` (clear/state-off) events.

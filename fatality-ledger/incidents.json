@@ -19665,10 +19665,10 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian missile strike on Kharkiv's Kyivsky district on Dec. 16 killed one person and injured eight. One 39-year-old woman was rescued from under rubble. Two buildings and two cars were affected, with two buildings and one car catching fire, according to Kharkiv Regional Military Administration head Oleh Syniehubov.",
-    "documented_deaths": 1,
+    "incident_description": "Russian missile strikes on an industrial facility in Kharkiv's Kyivsky district on Dec. 16 killed two people and injured eight. One of those killed was a 35-year-old man; the identity of the second victim was being established. The injured included a 39-year-old woman rescued from under rubble. Gwara Media reported that rescuers recovered two bodies from the industrial-site debris; the regional administration later confirmed three deaths across two Kyivsky-district locations, including a separate 85-year-old woman killed in a residential-building strike.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "KHA-OVA-KYIVSKYI-2026-12-16-1018",
@@ -19684,9 +19684,39 @@
           "location"
         ],
         "notes": "Syniehubov reported one person killed and eight injured in a Russian missile strike on Kharkiv's Kyivsky district. The injured included a 39-year-old woman rescued from under rubble."
+      },
+      {
+        "source_id": "KHA-GWARA-INDUSTRIAL-2026-12-16-1746",
+        "publisher": "Gwara Media, citing rescue services and local authorities",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T17:46:00+02:00",
+        "url": "https://gwaramedia.com/en/russia-bombs-kharkiv-through-the-day-killing-3-injuring-at-least-24-people-photos/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Gwara reported that rescuers recovered two bodies from debris at the industrial area struck in the morning in Kharkiv's Kyivsky district."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-TOTAL-2026-12-16-1612",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration press service and head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T16:12:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported three deaths across two locations in Kyivsky district, identifying a 35-year-old man and a second victim whose identity was being established, alongside the separate 85-year-old woman."
       }
     ],
-    "last_verified_date": "2026-12-16",
+    "last_verified_date": "2026-12-17",
     "revision_history": [
       {
         "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-001",
@@ -19696,6 +19726,19 @@
         "reason": "Added the death confirmed by Syniehubov in the Dec. 16 missile strike on Kharkiv's Kyivsky district. The death was not included in the previous provisional public minimum of at least 573 and raises it to at least 574.",
         "source_ids": [
           "KHA-OVA-KYIVSKYI-2026-12-16-1018"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-002",
+        "recorded_at": "2026-12-17",
+        "old_value": 1,
+        "new_value": 2,
+        "reason": "Reconciled the morning industrial-site fatality count. Gwara Media reported that rescuers recovered two bodies from the industrial-area debris; Ukrinform reported the regional administration's account of three deaths at two Kyivsky-district locations, including the separate 85-year-old woman recorded as a distinct residential-building incident. The industrial-site incident therefore rises from one to two deaths.",
+        "source_ids": [
+          "KHA-GWARA-INDUSTRIAL-2026-12-16-1746",
+          "KHA-UKRINFORM-TOTAL-2026-12-16-1612"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
@@ -19955,6 +19998,85 @@
           "POL-UKRINFORM-2026-12-16-2116",
           "POL-INTERFAX-2026-12-16-2109",
           "POL-UP-2026-12-16-2137"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Kyivsky district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "An 85-year-old woman died from severe burns after being trapped on the ninth floor of a residential building struck by a Russian drone in Kharkiv's Kyivsky district on Dec. 16. Kharkiv Mayor Ihor Terekhov said rescuers were unable to save her; Regional Military Administration head Oleh Syniehubov confirmed her death.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KHA-INTERFAX-WOMAN-2026-12-16-1439",
+        "publisher": "Interfax-Ukraine, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T14:39:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1253224.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Interfax reported Syniehubov's confirmation that an 85-year-old woman, trapped on the ninth floor of a high-rise in Kyivsky district, was among the three people killed in the day's attacks."
+      },
+      {
+        "source_id": "KHA-GWARA-WOMAN-2026-12-16-1431",
+        "publisher": "Gwara Media, citing Kharkiv Regional Military Administration head Oleh Syniehubov and Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T14:31:00+02:00",
+        "url": "https://gwaramedia.com/u-budinku-v-kiyivskomu-rajoni-harkova-pislya-ataki-viyavili-zagiblu-zhinku/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Gwara reported that the 85-year-old woman was found dead in the residential high-rise in Kyivsky district after being trapped on the ninth floor and dying from burns."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-WOMAN-2026-12-16-1612",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration and Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T16:12:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported that an 85-year-old woman trapped on the ninth floor died from burns, as confirmed by Mayor Terekhov."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 85-year-old woman who died from severe burns after a Russian drone struck her residential building in Kharkiv's Kyivsky district on Dec. 16. Interfax-Ukraine, Gwara Media and Ukrinform separately reported the death and attributed it to city and regional officials. This is a separate location from the morning industrial-site strike and was not separately represented in the incident ledger.",
+        "source_ids": [
+          "KHA-INTERFAX-WOMAN-2026-12-16-1439",
+          "KHA-GWARA-WOMAN-2026-12-16-1431",
+          "KHA-UKRINFORM-WOMAN-2026-12-16-1612"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"

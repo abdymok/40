@@ -5,14 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 270 incident records
-- 638 final documented deaths
-- 818 source records
-- 352 revision records
+- 271 incident records
+- 639 final documented deaths
+- 824 source records
+- 353 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥588 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (638 − 588).
+- Provisional public minimum: ≥589 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (639 − 589).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 Kharkiv fourth fatality — Stage 380
+
+- At 22:11, Kharkiv Regional Military Administration head Oleh Syniehubov reported that rescuers had recovered one body from rubble in Kyivsky district; two more people might remain under rubble. [Official post 28729](https://t.me/synegubov/28729).
+- [Ukrinform, Dec. 16, 23:52](https://www.ukrinform.ua/rubric-regions/4196105-kilkist-zagiblih-u-harkovi-zrosla-do-cotiroh.html) reported that the citywide death toll from Dec. 16 attacks had risen to four. The three deaths already recorded were two at the morning industrial site and an 85-year-old woman at a separate residential building.
+- Source attribution is unresolved: [NV](https://nv.ua/ukr/ukraine/events/udar-bpla-po-harkovu-zagibli-ta-poraneni-v-kijivskomu-rayoni-mista-50668735.html) links the recovery to the 17:56 drone strike; [Interfax-Ukraine](https://interfax.com.ua/news/general/1253533.html) labels it part of the morning missile strike. [Gwara Media](https://gwaramedia.com/en/russia-bombs-kharkiv-through-the-day-killing-3-injuring-at-least-24-people-photos/) had reported two bodies at the morning industrial site by 17:46. The new record therefore stays at district level and is not assigned to either strike.
+- The public minimum rises from ≥588 to ≥589. The ledger rises from 270 records / 638 deaths / 818 sources / 352 revisions to **271 / 639 / 824 / 353**. The raw arithmetic difference remains 50 (639 − 589). No injury figure is added.
+- See [Stage 380](STAGE-380-CHECKPOINT.md).
 
 ## Dec. 16 Stepne civilian-car fatality — Stage 379
 

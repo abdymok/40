@@ -37,6 +37,23 @@ The Nov. 12 Bilenke death is not separately represented in the component list. S
 
 The current raw difference of 50 is an arithmetic check, not proof that each historical component has been individually mapped to a current accounting unit. The Bilenke caveat and the Kyiv morning indeterminate case remain visible. No balancing adjustment has been made.
 
+## Dated movement after the 615 / 574 snapshot
+
+The Stage 370 checkpoint records the movement from **615 ledger deaths / ≥574 public deaths** (raw gap 41) to **631 / ≥580** (raw gap 51):
+
+| Change | Ledger | Public | Gap movement |
+|---|---:|---:|---:|
+| Seven Dec. 15 Kyiv deaths backfilled to ledger; already public | +7 | 0 | +7 |
+| Kropyvnytsky | +3 | +3 | 0 |
+| Mariivka | +1 | +1 | 0 |
+| Krasnopillia family-car deaths | +2 | +2 | 0 |
+| Three Dec. 14 public-minimum deaths backfilled to ledger | +3 | 0 | +3 |
+| **Net** | **+16** | **+6** | **+10** |
+
+After Stage 370, the Kamianske railway employee was reclassified and included in the public minimum without a ledger-count change, reducing the gap from 51 to 50. Subsequent Richky, Zaporizhia, Lubny and Kharkiv reconciliations added six deaths to both datasets, leaving the gap unchanged. The current totals are **637 / ≥587**, raw gap **50**.
+
+This movement table is an exact snapshot-to-snapshot accounting of the cited checkpoints. It does not resolve the separate conditional historical bridge or identify every person represented by its aggregate components.
+
 ## How to use the companion CSV
 
 - Positive values mean ledger deaths in excess of the public subtotal; negative values mean public subtotal deaths not represented in the ledger or a public overstatement.

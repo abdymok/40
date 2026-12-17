@@ -121,3 +121,14 @@ Current decision counts after this batch: 44 included, 47 excluded, 12 deferred 
 All 72 accounting units for the Nov. 2 humanitarian-hub strike have been source-reviewed and marked included. The cumulative public-subtotal sequence is preserved per ordinal: 18 on Nov. 2; 26, 29 and 31 on Nov. 3; 37 and 40 on Nov. 4; 42 and 43 on Nov. 5; 50 and 53 on Nov. 6; 55 on Nov. 8; and the final 72 on Nov. 16. The 18→24→26 updates are cumulative, not additive; the Nov. 3 checkpoint records the 18-death baseline being replaced by 26. The final 72 is independently reported by Ukrinform and Ukrainska Pravda. Four people still missing are not counted. Two police officers who died in hospital from a separate Nov. 1 attack near Komyshuvakha are not part of this 72-death incident.
 
 Current register decisions after this review: 116 included, 47 excluded, 12 deferred and 462 unassessed (637 total). No public page or headline has been changed.
+
+
+## Pryluky and Zaporizhia public-inclusion batch — 17 December 2026
+
+A further 62 units have been source-reviewed and marked included:
+
+- Pryluky, Oct. 7: all 22 final deaths, included in the Oct. 11 ≈80 selected-incident snapshot. The 14/16/18/19/20 reports are cumulative interim tolls, not additional batches.
+- Zaporizhia residential strikes, Oct. 10: the first 20 deaths are included from Oct. 11. The later three-death increase to the local final toll of 23 is an established exclusion from the historical 148/421 carry-forward. OHCHR's separate verified count of 21 remains visible as a two-death discrepancy; it does not silently replace the local official toll.
+- Zaporizhia municipal-bus strike, Dec. 11: all 20 deaths are included from Dec. 11. This is distinct from the separate six-death Oleksandrivskyi minibus attack.
+
+Current register decisions: 178 included, 47 excluded, 12 deferred and 400 unassessed (637 total). No published figure has changed.

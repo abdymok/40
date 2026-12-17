@@ -101,6 +101,21 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 
 
+## Close-out timetable and post-cutoff reconciliation
+
+The event-recording period closes at **Dec. 31, 2026, 23:59:59 Kyiv time**. Closing the event window does not mean that all deaths or official reports for those events will already be known. Keep the chronology, archives, ledger, Method and supporting project pages online and intact.
+
+- **Dec. 17–19 — immediate reconciliation.** Correct the stale running notes and footer; align the alert start date and latest interval totals; reconcile the Krasnopillia inclusion date; verify the Southern Bridge impact count; add the missing Dec. 15 Dnipro fatality entry; repair source links and resolve the Dec. 11 Kyiv car-explosion classification.
+- **Dec. 20–24 — editorial and data audit.** Move long running update notes from the chronology to the Changes page while preserving the concise current state and all evidence links. Match every counted death to a chronology entry. Complete the grouped facility audit through Dec. 31, including duplicate-site review and explicit held/unresolved candidates.
+- **Dec. 29–30 — pre-close checks.** Check internal and external links; archive key primary sources and snapshots; decide and document which Kyiv alert tracker governs the final interval series, with discrepancies retained rather than silently blended.
+- **Dec. 31 — event cutoff.** Stop adding events after 23:59:59 Kyiv time. If an alert is still active at the cutoff, include only the elapsed portion through 23:59:59, mark it as clipped and state that it continued beyond the observation window. Label all headline totals provisional.
+- **Jan. 1–13, 2027 — reconciliation tail.** Continue checking for hospital deaths, late official confirmations, source corrections and duplicate/overlap evidence relating to incidents through Dec. 31. Do not add post-cutoff events to the 2026 event record.
+- **Jan. 14 — final publication.** Publish the reconciled figures, tag the repository and freeze the page. Later evidence-based corrections belong in a dated correction log; do not silently rewrite the frozen snapshot.
+
+The closed-page notice must remain short. At the top of the closed page, show: the event period; the provisional public civilian minimum; the final ledger total; a concise explanation that the arithmetic difference is a comparison of datasets with different membership, not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date the figures were frozen. Do not describe the ledger total as a count of individually identified people unless its own record structure supports that wording.
+
+The Jan. 1 closure notice must not erase chronology entries, blank the chronology, retire any project page or remove anchors. Preserve the full record and mark it closed to new events after Dec. 31. The Jan. 14 freeze applies to the published figures and snapshot; later corrections remain visible in the dated log.
+
 ## Closure notice
 
 On January 1, 2027, replace the active chronology presentation at `articles/critical-infrastructure-damage.html` with the project's closing page. Prepare and check the change in advance; do not leave the implementation or copy to be improvised on December 31.

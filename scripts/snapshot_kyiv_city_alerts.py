@@ -87,66 +87,73 @@ def main() -> int:
     )
     print(f"Saved airAlert.json ({len(raw)} bytes).")
 
-    # Preserve every public CKAN datastore response page as returned.
-    all_records = 0
-    expected_total = None
-    page = 0
-    while page < MAX_PAGES:
-        offset = page * PAGE_SIZE
-        query = urllib.parse.urlencode({
+    # The CKAN datastore row is a catalogue pointer, not the alert history itself.
+    query = urllib.parse.urlencode({"resource_id": HISTORY_RESOURCE_ID, "limit": 1000, "offset": 0})
+    catalog_url = f"{HISTORY_API}?{query}"
+    catalog_raw, catalog_headers = request_bytes(catalog_url)
+    try:
+        catalog = json.loads(catalog_raw)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError(f"airAlertHistory catalogue was not valid JSON: {exc}") from exc
+    if not isinstance(catalog, dict) or catalog.get("success") is not True:
+        raise RuntimeError("airAlertHistory public catalogue request failed.")
+    result = catalog.get("result")
+    records = result.get("records") if isinstance(result, dict) else None
+    if not isinstance(records, list) or len(records) != 1:
+        raise RuntimeError("Unexpected airAlertHistory catalogue schema; expected one resource pointer.")
+    pointer = records[0]
+    if pointer.get("resource_name") != "airAlertHistory" or not pointer.get("resource_url"):
+        raise RuntimeError("airAlertHistory catalogue did not provide its public resource download URL.")
+    save_snapshot(
+        folder,
+        "airAlertHistory-catalog.json",
+        catalog_raw,
+        {
+            **common,
+            "source_url": catalog_url,
+            "dataset": "airAlertHistory-catalogue",
             "resource_id": HISTORY_RESOURCE_ID,
-            "limit": PAGE_SIZE,
-            "offset": offset,
-        })
-        url = f"{HISTORY_API}?{query}"
-        page_raw, page_headers = request_bytes(url)
-        try:
-            page_payload = json.loads(page_raw)
-        except json.JSONDecodeError as exc:
-            raise RuntimeError(f"airAlertHistory page {page} was not valid JSON: {exc}") from exc
-        if not isinstance(page_payload, dict) or page_payload.get("success") is not True:
-            raise RuntimeError(f"airAlertHistory datastore request failed on page {page}.")
-        result = page_payload.get("result")
-        records = result.get("records") if isinstance(result, dict) else None
-        total = result.get("total") if isinstance(result, dict) else None
-        if not isinstance(records, list) or not isinstance(total, int):
-            raise RuntimeError(f"Unexpected airAlertHistory response schema on page {page}.")
-        if expected_total is None:
-            expected_total = total
-        elif total != expected_total:
-            raise RuntimeError("airAlertHistory total changed during pagination; retry required.")
-        if page == 0 and total == 0:
-            raise RuntimeError("airAlertHistory returned zero records; refusing an empty snapshot.")
-        if len(records) == 0 and offset < total:
-            raise RuntimeError(f"airAlertHistory pagination stopped early at offset {offset}.")
-        save_snapshot(
-            folder,
-            f"airAlertHistory-page-{page:03d}.json",
-            page_raw,
-            {
-                **common,
-                "source_url": url,
-                "dataset": "airAlertHistory",
-                "resource_id": HISTORY_RESOURCE_ID,
-                "page": page,
-                "offset": offset,
-                "page_size": PAGE_SIZE,
-                "dataset_total": total,
-                **page_headers,
-            },
-        )
-        all_records += len(records)
-        print(f"Saved airAlertHistory page {page}: {len(records)} records (total {total}).")
-        if offset + len(records) >= total:
-            break
-        page += 1
-    else:
-        raise RuntimeError(f"airAlertHistory exceeded the {MAX_PAGES}-page safety limit.")
+            **catalog_headers,
+        },
+    )
 
-    if expected_total is None or all_records != expected_total:
-        raise RuntimeError(
-            f"airAlertHistory pagination incomplete: saved {all_records}, expected {expected_total}."
-        )
+    history_url = pointer["resource_url"]
+    history_raw, history_headers = request_bytes(history_url)
+    try:
+        history_payload = json.loads(history_raw)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError(f"airAlertHistory download was not valid JSON: {exc}") from exc
+    if not isinstance(history_payload, (list, dict)):
+        raise RuntimeError("airAlertHistory download has an unexpected top-level type.")
+    if isinstance(history_payload, dict) and history_payload.get("resource_name") == "airAlertHistory":
+        raise RuntimeError("airAlertHistory download returned only a catalogue pointer, not event data.")
+    if isinstance(history_payload, dict) and history_payload.get("success") is False:
+        raise RuntimeError("airAlertHistory download returned an API error.")
+    if isinstance(history_payload, list):
+        history_record_count = len(history_payload)
+    else:
+        history_record_count = None
+        for key in ("history", "alerts", "events", "data", "records"):
+            value = history_payload.get(key)
+            if isinstance(value, list):
+                history_record_count = len(value)
+                break
+    if history_record_count == 0:
+        raise RuntimeError("airAlertHistory download returned an empty event list.")
+    save_snapshot(
+        folder,
+        "airAlertHistory.json",
+        history_raw,
+        {
+            **common,
+            "source_url": history_url,
+            "dataset": "airAlertHistory",
+            "resource_id": HISTORY_RESOURCE_ID,
+            "record_count": history_record_count,
+            **history_headers,
+        },
+    )
+    print(f"Saved airAlertHistory response ({len(history_raw)} bytes; event count {history_record_count}).")
 
     summary = {
         **common,
@@ -154,8 +161,8 @@ def main() -> int:
         "airAlert_source_url": AIR_ALERT_URL,
         "airAlertHistory_resource_id": HISTORY_RESOURCE_ID,
         "airAlertHistory_source_api": HISTORY_API,
-        "airAlertHistory_records_saved": all_records,
-        "airAlertHistory_pages_saved": page + 1,
+        "airAlertHistory_resource_url": history_url,
+        "airAlertHistory_record_count": history_record_count,
         "raw_responses_preserved": True,
         "sha256_sidecars": True,
     }

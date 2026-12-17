@@ -5,14 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 266 incident records
-- 632 final documented deaths
-- 805 source records
-- 347 revision records
+- 267 incident records
+- 633 final documented deaths
+- 807 source records
+- 348 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥582 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (632 − 582).
+- Provisional public minimum: ≥583 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (633 − 583).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 Zaporizhia Dniprovsky-district fatality — Stage 376
+
+- Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in a Russian attack on the city's Dniprovsky district. His official Telegram post was published at 20:13 on Dec. 16; Interfax-Ukraine reported the statement at 20:22.
+- Sources: [Semikin's official post](https://t.me/zoda_gov_ua/70072); [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1253487-amp.html).
+- The event date is Dec. 16. It is a separate incident from the existing Mariivka record and is added once to the public minimum.
+- The provisional public minimum rises from ≥582 to ≥583 through Dec. 16. The canonical ledger now contains 267 records / 633 final documented deaths / 807 sources / 348 revisions. The raw difference remains 50 (633 − 583), an aggregate comparison between datasets with different membership.
+- See [Stage 376](STAGE-376-CHECKPOINT.md).
 
 ## Dec. 14 Richky second fatality — Stage 374
 

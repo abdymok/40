@@ -1,4 +1,4 @@
-# Reconciliation resume marker — 16 December 2026
+# Reconciliation resume marker — 17 December 2026
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
@@ -13,6 +13,14 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Provisional public minimum: ≥581 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
 - Raw ledger-minus-public arithmetic difference: 50 (631 − 581).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Facility inventory — Dec. 17 audit
+
+- The working facility list contains **178 grouped entries through Dec. 16**: 157 through Dec. 4 plus 21 accepted additions from the Dec. 5–16 reports.
+- All 39 indexed chronology reports were screened against the existing list. **21 grouped additions were accepted; 18 reports remain held** because site identity, physical damage, repeat-site status or overlap could not be resolved.
+- No existing group was merged or removed. These are grouped editorial entries, not a count of individual buildings or physical assets.
+- Full source-by-source dispositions: [FACILITY-AUDIT-2026-12-17.md](FACILITY-AUDIT-2026-12-17.md). The Method page carries the 119 linked entries and labels all 39 screening reports as added or held.
+- Do not add held reports without a source that identifies the site or establishes that it is distinct from an existing group.
 
 ## Dec. 15–16 Kamianske railway source reconciliation — Stage 373
 
@@ -90,7 +98,8 @@ Then verify the corresponding GitHub Actions checks and Pages deployment. Do not
 
 ## Next work
 
-1. Seek reliable victim-status evidence for the two deaths in the Dec. 16 Kamianske drone attack. Keep them unresolved and outside the public minimum unless the evidence supports a change.
+1. Dec. 20–24 close-out stage: move long update notes from the chronology to the Changes page, check every facility-list link and source link, and preserve the 178 grouped-entry count unless new site-level evidence justifies a change.
+2. Seek reliable victim-status evidence for the two deaths in the Dec. 16 Kamianske drone attack. Keep them unresolved and outside the public minimum unless the evidence supports a change.
 2. Continue the PR #196 divergence review without merging or force-pushing.
 3. Continue the chronology-to-ledger crosswalk and historical-inclusion review.
 4. Keep v1.0.3 immutable. Create a later derived snapshot only when the source and public-inclusion records are ready.

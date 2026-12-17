@@ -96,11 +96,16 @@ python3 scripts/check_chronology.py
 ```
 Then verify the corresponding GitHub Actions checks and Pages deployment. Do not describe the Method page as live until the Pages deployment succeeds.
 
+## Editorial close-out — Dec. 17
+
+- The chronology's 36 long update-history notes have been moved to a collapsible archive on [Changes and corrections](../articles/changes.html#transferred-chronology-notes). The chronology now carries a short link to the change log.
+- The facility audit through Dec. 16 is complete: 21 additions accepted, 18 reports held, 178 grouped entries. See [FACILITY-AUDIT-2026-12-17.md](FACILITY-AUDIT-2026-12-17.md).
+
 ## Next work
 
-1. Dec. 20–24 close-out stage: move long update notes from the chronology to the Changes page, check every facility-list link and source link, and preserve the 178 grouped-entry count unless new site-level evidence justifies a change.
-2. Seek reliable victim-status evidence for the two deaths in the Dec. 16 Kamianske drone attack. Keep them unresolved and outside the public minimum unless the evidence supports a change.
-2. Continue the PR #196 divergence review without merging or force-pushing.
-3. Continue the chronology-to-ledger crosswalk and historical-inclusion review.
-4. Keep v1.0.3 immutable. Create a later derived snapshot only when the source and public-inclusion records are ready.
-5. Preserve the distinction between final incident toll, public-minimum contribution and historical inclusion in every later update.
+1. Dec. 20–24: complete the chronology-to-ledger crosswalk. Match every death contributing to the ≥581 public minimum to a chronology entry and a canonical incident record; distinguish incident-level entries from aggregate reports and preserve historical-inclusion decisions.
+2. Check every facility-list link and source link. Reopen one of the 18 held facility reports only if a primary source identifies the site or establishes that it is distinct from an existing group.
+3. Dec. 29–30: archive key sources and settle which Kyiv alert tracker governs the final interval series.
+4. Continue the PR #196 divergence review without merging or force-pushing.
+5. Keep v1.0.3 immutable. Create a later derived snapshot only when the source and public-inclusion records are ready.
+6. Preserve the distinction between final incident toll, public-minimum contribution and historical inclusion in every later update.

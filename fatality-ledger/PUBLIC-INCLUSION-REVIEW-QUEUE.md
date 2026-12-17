@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 44 | Dec. 11–12 Oleksandrivskyi minibus deaths; evidence and dates recorded per unit. |
+| Included | 116 | Dec. 11–12 Oleksandrivskyi minibus deaths; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 534 | No public decision yet. |
+| Unassessed | 462 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -27,13 +27,16 @@ The 38 units in three records with rising and falling count histories have been 
 
 The unit-level source IDs, inclusion dates and manual lineage disposition are recorded in the register.
 
-## Priority 1 — high-contribution incidents
+## Completed — Komyshuvakha humanitarian hub
+
+All 72 deaths in the Nov. 2 humanitarian-hub strike have been source-reviewed and included per the dated public-subtotal sequence: 18 (Nov. 2), 26/29/31 (Nov. 3), 37/40 (Nov. 4), 42/43 (Nov. 5), 50/53 (Nov. 6), 55 (Nov. 8), and 72 (Nov. 16). The count sequence is cumulative, not additive. Four people still missing are excluded; the two police officers who died from a separate Nov. 1 attack are not part of this incident.
+
+## Priority 1 — remaining high-contribution incidents
 
 The largest remaining unassessed groups are:
 
 | Incident | Units | Why review matters |
 |---|---:|---|
-| Komyshuvakha humanitarian hub, Nov. 2 | 72 | Large mixed non-combatant toll; first recheck the 18→24→26→…→72 source sequence and distinguish deaths from missing people. |
 | Pryluky residential strike, Oct. 7 | 22 | Interim toll revisions; verify only the final 22 units are represented. |
 | Zaporizhia residential strikes, Oct. 10 | 20 | Final local toll 23 versus the Oct. 11 snapshot's 20; three later deaths are separately flagged as excluded. |
 | Zaporizhia municipal-bus strike, Dec. 11 | 20 | Confirm the distinct incident and source support for all 20 deaths. |

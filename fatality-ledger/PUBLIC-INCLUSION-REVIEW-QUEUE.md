@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 214 | 214 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 268 | 268 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 364 | No public decision yet. |
+| Unassessed | 310 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -70,3 +70,8 @@ The Dnipro railway-station 13→14→15 sequence and Dymer's two initial deaths,
 ### Completed Sloviansk high-rise review
 
 The nine-death Oct. 17 high-rise incident is included from Oct. 21. OHCHR's 12-death citywide figure is reconciled as nine high-rise deaths plus three in a separate private-sector strike. The three-death private-sector record remains a separate historical-membership review item; do not add the OHCHR citywide 12 again.
+
+
+### Completed batch notes
+
+The Sloviansk Nov. 22 rescue toll, Kyiv Nov. 20 and Dec. 15 attacks, Nizhyn ledger backfill, Lutsk, Kharkiv bus station, Kyiv Dec. 1 and the two distinct Dec. 2 Zaporizhia strikes are now adjudicated per unit. The Dec. 2 Dniprovsky building's fifth death was reattributed from a citywide residual and is not an additional public-minimum increment.

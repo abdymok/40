@@ -19896,7 +19896,7 @@
     "incident_description": "A Russian drone struck a car in Lubny district, Poltava region, on Dec. 16, killing two people, according to Poltava Regional Military Administration head Vitaliy Diakivnych. Further details were being established in the initial reports.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "POL-UKRINFORM-2026-12-16-2116",

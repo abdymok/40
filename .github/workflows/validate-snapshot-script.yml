@@ -1,0 +1,24 @@
+name: Validate alerts.in.ua snapshot script
+
+on:
+  pull_request:
+    paths:
+      - "scripts/snapshot_alerts_in_ua.py"
+      - ".github/workflows/snapshot-alerts-in-ua.yml"
+      - ".github/workflows/validate-snapshot-script.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile snapshot script
+        run: python -m py_compile scripts/snapshot_alerts_in_ua.py

@@ -19671,13 +19671,13 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KHA-OVA-KYIVSKYI-EVENING-DRONE-2026-12-16-1756",
+        "source_id": "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
         "publisher": "Oleh Syniehubov, head of Kharkiv Regional Military Administration",
         "source_type": "official_social_post",
         "published_at": "2026-12-16T17:56:00+02:00",
         "url": "https://t.me/synegubov/28728",
         "supports": [
-          "incident_identity",
+          "incident_date",
           "location"
         ],
         "notes": "Syniehubov reported a new drone strike in Kyivsky district and a fire. This establishes a possible later-strike context but does not itself report a death."
@@ -19715,8 +19715,8 @@
         "published_at": "2026-12-16T23:57:00+02:00",
         "url": "https://nv.ua/ukr/ukraine/events/udar-bpla-po-harkovu-zagibli-ta-poraneni-v-kijivskomu-rayoni-mista-50668735.html",
         "supports": [
-          "incident_identity",
           "death_count",
+          "location",
           "corroboration"
         ],
         "notes": "Links the 17:56 drone-strike report and the 22:11 body-recovery update. Interfax-Ukraine separately attributes the same recovery to the morning missile strike, so the exact impact site remains unresolved."
@@ -19757,7 +19757,7 @@
         "new_value": 1,
         "reason": "Added one previously omitted death in Kharkiv's Kyivsky district. The Dec. 16 23:52 Ukrinform report says the citywide toll rose from three to four after a body was recovered from rubble; the official 22:11 update confirms the recovery. Contemporaneous reporting conflicts on whether the recovery belongs to the morning missile strike or a later drone strike (Interfax-Ukraine versus NV). The record therefore remains at district level and is not assigned to either impact site. The death is counted once.",
         "source_ids": [
-          "KHA-OVA-KYIVSKYI-EVENING-DRONE-2026-12-16-1756",
+          "KHA-OVA-KYIVSKYI-DRONE-REPORT-2026-12-16-1756",
           "KHA-OVA-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2211",
           "KHA-UKRINFORM-KHARKIV-TOTAL-2026-12-16-2352",
           "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",

@@ -19956,7 +19956,7 @@
           "KHA-UP-INDUSTRIAL-THIRD-DEATH-2026-12-17-0936"
         ],
         "ledger_effective_at": "2026-12-16",
-        "revision_type": "incident_reconciliation"
+        "revision_type": "fatality_count"
       }
     ]
   },

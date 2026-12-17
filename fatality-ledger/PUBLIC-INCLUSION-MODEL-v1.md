@@ -132,3 +132,13 @@ A further 62 units have been source-reviewed and marked included:
 - Zaporizhia municipal-bus strike, Dec. 11: all 20 deaths are included from Dec. 11. This is distinct from the separate six-death Oleksandrivskyi minibus attack.
 
 Current register decisions: 178 included, 47 excluded, 12 deferred and 400 unassessed (637 total). No published figure has changed.
+
+
+## Dnipro railway station and Dymer batch — 17 December 2026
+
+A further 27 units have been source-reviewed and marked included:
+
+- Dnipro railway station, Oct. 29: 13 deaths in the initial regional update, a fourteenth later on Oct. 29, and a fifteenth on Oct. 30 after a 40-year-old man wounded in the strike died in hospital. The historical 148→167 and 167→173 transitions respectively carry the same updates.
+- Dymer, Nov. 22: the first two deaths were already in the 379 subtotal; recoveries raised the toll through 7 on Nov. 22 and 11 on Nov. 23. A 79-year-old woman rescued alive on Nov. 23 died in hospital on Nov. 24, becoming the twelfth victim. The register dates that final unit Nov. 24; the survivor is not counted before her death.
+
+Current register decisions: 205 included, 47 excluded, 12 deferred and 373 unassessed (637 total). No published figure has changed.

@@ -34,7 +34,7 @@ Sources: [Holosiivsky district official update](https://t.me/); [Klitschko's roa
 
 Klitschko's later citywide total was nine. Eight deaths are represented by the Dniprovsky (three), Holosiivsky roadway (two), Holosiivsky district residual (one), National Opera (one) and Sviatoshynsky (one) records. The ninth is an additional citywide residual. The Ministry of Internal Affairs and DSNS separately reported ten; the additional tenth death has no established attribution or civilian status and is not included.
 
-Sources are the exact citywide and component source records listed in the register for `UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL`.
+Sources: [Klitschko's six-death update](https://t.me/vitaliy_klitschko/8317), [eight-death update](https://t.me/vitaliy_klitschko/8319), and [later nine-death update](https://t.me/vitaliy_klitschko/8322); [Dniprovsky facility strike](https://t.me/KyivCityOfficial/23202); [Holosiivsky district third-death report](https://t.me/sofiadunaevska/2343); [Holosiivsky roadway report](https://t.me/KyivCityOfficial/23212); [National Opera fatality](https://mincult.gov.ua/en/news/ukrayinska-kultura-pid-rosijskym-vognem-udar-poblyzu-naczionalnoyi-opery/); [Sviatoshynsky fatality](https://t.me/KyivCityOfficial/23204). The conflicting ten-death reports from [Radio Svoboda](https://www.radiosvoboda.org/amp/news-mvs-10-zahyblyh-kyiv-ataka-rosii/33912155.html) and [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1246270.html) remain disclosed but do not establish a tenth public-minimum unit.
 
 ### Kyiv, Dec. 3 — fifth death beyond Oasis
 

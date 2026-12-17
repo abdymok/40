@@ -19883,5 +19883,82 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-POL-LUBNY-2026-12-16-DRONE-STRIKE-CAR-TWO-KILLED",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": null,
+      "district": "Lubny district",
+      "region": "Poltava region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a car in Lubny district, Poltava region, on Dec. 16, killing two people, according to Poltava Regional Military Administration head Vitaliy Diakivnych. Further details were being established in the initial reports.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "POL-UKRINFORM-2026-12-16-2116",
+        "publisher": "Ukrinform, citing Poltava Regional Military Administration head Vitaliy Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T21:16:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4196081-rosijskij-dron-vluciv-v-avtivku-na-poltavshini-dvoe-zagiblih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Ukrinform reported that a Russian drone struck a car in Lubny district and two people were confirmed dead; further details were being clarified."
+      },
+      {
+        "source_id": "POL-INTERFAX-2026-12-16-2109",
+        "publisher": "Interfax-Ukraine, citing Poltava Regional Military Administration head Vitaliy Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T21:09:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1253512-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Interfax-Ukraine reported the official's statement that a Russian UAV struck a car in Lubny district and two people were known to have been killed."
+      },
+      {
+        "source_id": "POL-UP-2026-12-16-2137",
+        "publisher": "Ukrainska Pravda, citing Poltava Regional Military Administration head Vitalii Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T21:37:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068106/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrainska Pravda independently reported the two deaths and identified the event as a drone strike on a car in Lubny district."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-POL-LUBNY-2026-12-16-DRONE-STRIKE-CAR-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two deaths from a distinct Dec. 16 drone strike on a car in Lubny district, Poltava region. The regional administration head's report was independently carried by Ukrinform, Interfax-Ukraine and Ukrainska Pravda. Neither death was present in the existing incident ledger or the previous provisional public minimum of ≥583 through Dec. 16; the public minimum rises to ≥585.",
+        "source_ids": [
+          "POL-UKRINFORM-2026-12-16-2116",
+          "POL-INTERFAX-2026-12-16-2109",
+          "POL-UP-2026-12-16-2137"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

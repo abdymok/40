@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/snapshot-kyiv-city-alerts.yml"
+      - "scripts/snapshot_kyiv_city_alerts.py"
   workflow_dispatch:
 
 permissions:

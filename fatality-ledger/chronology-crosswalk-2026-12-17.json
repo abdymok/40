@@ -19,7 +19,7 @@
     "final_documented_deaths_in_unique_linked_ledger_incidents": 606,
     "ledger_incident_records_total": 266,
     "manual_incident_identity_links": 100,
-    "excluded_or_context_entries": 3,
+    "excluded_or_context_entries": 7,
     "unmatched_needing_review": 2
   },
   "public_minimum_reconciliation": {

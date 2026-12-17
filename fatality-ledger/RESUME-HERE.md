@@ -5,14 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 268 incident records
-- 635 final documented deaths
-- 810 source records
-- 349 revision records
+- 269 incident records
+- 637 final documented deaths
+- 815 source records
+- 351 revision records
 - Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥585 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (635 − 585).
+- Provisional public minimum: ≥587 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (637 − 587).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 16 Kharkiv Kyivsky-district fatalities — Stage 378
+
+- Kharkiv Regional Military Administration head Oleh Syniehubov reported three deaths across two locations in Kyivsky district. The first morning missile strike hit an industrial area; Gwara Media reported that rescuers recovered two bodies from the industrial-site debris. The regional administration's later account identified a 35-year-old man and a second victim whose identity was still being established.
+- A separate 85-year-old woman died from severe burns after being trapped on the ninth floor of a residential building struck by a Russian drone. Mayor Ihor Terekhov and Syniehubov confirmed the death.
+- Sources: [Interfax-Ukraine, Dec. 16, 14:39](https://interfax.com.ua/news/general/1253224.html); [Gwara Media, industrial-site report, Dec. 16, 17:46](https://gwaramedia.com/en/russia-bombs-kharkiv-through-the-day-killing-3-injuring-at-least-24-people-photos/); [Gwara Media, residential-building fatality, Dec. 16, 14:31](https://gwaramedia.com/u-budinku-v-kiyivskomu-rajoni-harkova-pislya-ataki-viyavili-zagiblu-zhinku/); [Ukrinform, Dec. 16, 16:12](https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html).
+- Reconciliation: increased the existing industrial-site incident from one to two deaths and added one distinct residential-building fatality. Two additional deaths were absent from the prior public minimum and ledger.
+- The provisional public minimum rises from ≥585 to ≥587 through Dec. 16. The ledger rises from 268 records / 635 deaths / 810 sources / 349 revisions to **269 / 637 / 815 / 351**. The raw arithmetic difference remains 50 (637 − 587).
 
 ## Dec. 16 Lubny district, Poltava region — Stage 377
 

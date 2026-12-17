@@ -9,7 +9,7 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 116 | Dec. 11–12 Oleksandrivskyi minibus deaths; evidence and dates recorded per unit. |
+| Included | 116 | 44 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
 | Unassessed | 462 | No public decision yet. |

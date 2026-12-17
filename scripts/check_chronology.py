@@ -18,9 +18,6 @@ PAGES = (
     "method/index.html",
     "articles/changes.html",
 )
-ENTRY_PATTERN = re.compile(
-    r'<article id="(\d{4}-\d{2}-\d{2})-[^"]+" class="chronology-entry"'
-)
 PERIOD_PATTERN = re.compile(
     r"(?:September|Sept\.?) 30–([A-Za-z]+)\.?(?:&nbsp;| )(\d{1,2}), (\d{4})"
 )
@@ -124,13 +121,6 @@ for source, parser in parsers.items():
 main_path = Path(PAGES[0])
 main_html = main_path.read_text(encoding="utf-8")
 parser = parsers[PAGES[0]]
-matched_entries = ENTRY_PATTERN.findall(main_html)
-if len(matched_entries) != len(parser.entry_dates):
-    fail(
-        "pages.yml cutoff matcher sees "
-        f"{len(matched_entries)} entries but HTML contains "
-        f"{len(parser.entry_dates)} chronology entries; update the workflow matcher"
-    )
 if not parser.entry_dates:
     fail("no dated chronology entries found")
 

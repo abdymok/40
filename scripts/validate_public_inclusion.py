@@ -68,12 +68,21 @@ def main():
             int(row["alternative_effect_if_unresolved"])
         stage328 = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
                        if r["bridge_stage"] == "Stage 328" and r["component_id"] != "HIST-11")
-        movements = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
-                        if r["component_id"].startswith("MOVE-"))
+        pre_snapshot = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                           if r["bridge_stage"] == "Stage 366 to Stage 370")
+        post_snapshot = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                            if r["component_id"].startswith("MOVE-") and r["bridge_stage"] != "Stage 366 to Stage 370")
+        baseline = next((r for r in bridge_rows if r["component_id"] == "BASE-01"), None)
         if stage328 != 49:
             errors.append(f"Stage 328 conditional bridge expected 49, got {stage328}")
-        if movements != 9:
-            errors.append(f"Stage 370-to-current gap movement expected +9, got {movements}")
+        if not baseline or int(baseline["ledger_minus_public_effect"]) != 0:
+            errors.append("Stage 366 baseline row missing or malformed")
+        if pre_snapshot != -9:
+            errors.append(f"Stage 366-to-615/574 movement expected -9, got {pre_snapshot}")
+        if post_snapshot != 9:
+            errors.append(f"Stage 370-to-current gap movement expected +9, got {post_snapshot}")
+        if pre_snapshot + post_snapshot != 0:
+            errors.append(f"Stage 366-to-current movement should net to 0, got {pre_snapshot + post_snapshot}")
         caveat = next((r for r in bridge_rows if r["component_id"] == "HIST-11"), None)
         if not caveat or int(caveat["alternative_effect_if_unresolved"]) != 1:
             errors.append("Bilenke indeterminate caveat missing or malformed")
@@ -183,6 +192,7 @@ def main():
     unresolved_bridge_dispositions = {
         "closed_indeterminate", "public_only_ledger_gap",
         "public_subtotal_overstatement", "period_widening", "scope_unresolved",
+        "scope_reclassification_unallocated",
     }
     unresolved_bridge_components = [
         r["component_id"] for r in bridge_rows

@@ -1,0 +1,70 @@
+# Public fatality inclusion register — proposed v1
+
+## Purpose and boundary
+
+This is a per-death accounting register that makes the public minimum reproducible from the canonical incident ledger. A row is an **accounting unit**, not an assertion that a named or individually identified person is known. Unknown victims remain unknown; do not manufacture identities to fill rows.
+
+The current ledger contains 269 incident records and 637 documented deaths. This template expands those counts into 637 units so every eventual inclusion or exclusion decision can be explicit. It deliberately initializes every public decision as `unassessed`. It therefore does **not** calculate or replace the current public minimum of ≥587. That number remains a legacy editorial figure until the migration is adjudicated.
+
+## Register columns
+
+| Field | Meaning |
+|---|---|
+| `fatality_unit_id` | Stable accounting key: incident ID plus zero-padded ordinal. |
+| `incident_id`, `unit_ordinal` | Parent incident and ordinal within its current documented count. |
+| `ledger_revision_id` | Revision that first introduced this ordinal where the count history is monotonic; for non-monotonic histories, the last count revision is only a review pointer. |
+| `ledger_revision_source_ids` | Source IDs attached to that count revision. These are candidate lineage, **not automatically accepted proof**. |
+| `lineage_status` | `revision_derived_pending_source_review` or `manual_reconciliation_required`. |
+| `scope_status` | `unassessed`, `in_scope`, `out_of_scope`, or `unresolved`. In-scope means civilian/non-combatant death in Ukrainian government-controlled territory within project scope. |
+| `death_support_review` | `pending`, `confirmed`, or `insufficient`; tests whether the cited sources actually establish the death/count increment. |
+| `inferred_death_status` | `unassessed`, `directly_reported`, `aggregate_residual`, or `mixed`. |
+| `aggregate_review` | `pending`, `not_applicable`, or `resolved_distinct_person`. Residuals cannot be included until a human resolves overlap risk. |
+| `identity_linkage_status` | `unassessed`, `unique_or_distinct`, `possible_duplicate`, or `duplicate_of_other_unit`. Names are not required; duplicate review may use incident/person descriptors. |
+| `public_status` | `unassessed`, `included`, `excluded`, or `deferred`. Only `included` contributes to the public minimum. |
+| `public_inclusion_date` | Date the unit entered the public minimum; required for `included`. |
+| `public_decision_basis` | Short rationale and the specific public-minimum rule applied. |
+| `public_decision_source_ids` | Source IDs actually reviewed for the public decision, not merely inherited from the ledger. |
+| `public_exclusion_reason` | Required when `public_status=excluded`; distinguish military, occupied territory, Russian Federation, unresolved status, duplicate, historical cutoff, etc. |
+| `reviewer`, `reviewed_at`, `notes` | Human audit provenance and qualification. |
+
+## Inclusion gate
+
+A unit may be marked `included` only when all of these are true:
+
+1. `scope_status=in_scope`.
+2. `death_support_review=confirmed`.
+3. `identity_linkage_status=unique_or_distinct`.
+4. `inferred_death_status` is no longer `unassessed`.
+5. If `inferred_death_status=aggregate_residual`, `aggregate_review=resolved_distinct_person`.
+6. `public_inclusion_date`, `public_decision_basis`, `public_decision_source_ids`, `reviewer`, and `reviewed_at` are populated.
+7. No other unit is known to represent the same death.
+
+The inclusion decision is not inherited automatically from the incident-level `scope_classification` or `evidence_classification`. Those remain useful record-level summaries but cannot substitute for per-unit adjudication.
+
+A unit may be `excluded` only with an explicit reason and source trail. `deferred` means the question remains open and must appear in the discrepancy register. Neither contributes to the public minimum.
+
+## Migration rules
+
+- Do not infer that all 637 ledger deaths are public-minimum deaths.
+- Do not infer that 637 minus 587 identifies 50 specific exclusions.
+- Do not assign public inclusion from `ledger_effective_at` alone. That field's historical meaning is ambiguous and its values are not a per-person adjudication.
+- Do not count an aggregate residual as an additional death until the aggregation tier and overlap with other records are resolved.
+- Do not silently split or merge an incident to make totals agree.
+- For a multi-death incident, ordinal slots are placeholders until source evidence and any available victim details are reviewed. They do not assert a particular person-to-source mapping.
+- A non-monotonic count history requires manual reconciliation before any unit in that record can be included.
+- Preserve prior public-minimum snapshots and their supporting evidence. Backfills should be recorded as already included where proven, not counted again.
+
+## Prototype test against current main
+
+Base commit: `a332ad91082f0aa8fc37f63e8c97d0ff4ae134ba`.
+
+- Incident records: 269
+- Documented deaths: 637
+- Generated accounting units: 637
+- Unique unit IDs: 637
+- Duplicate unit IDs: 0
+- Records with non-monotonic count histories requiring manual lineage review: 3 (UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE, UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE, UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE)
+- Public decisions initialized as unassessed: 637
+- Public minimum produced by this unadjudicated template: **not calculable**.
+
+The prototype passes only the structural expansion test (one unique unit per current documented death). It intentionally does not claim to reproduce ≥587. Human migration and source review are still required. The register must not be used as a publication source until that work is complete.

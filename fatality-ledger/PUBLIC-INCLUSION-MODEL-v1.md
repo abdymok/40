@@ -114,3 +114,10 @@ The 38 units in the three non-monotonic records have now been manually reconcile
 - Nova Vodolaha: five deaths included from Oct. 26; the sixth, who died in hospital, included from Oct. 27.
 
 Current decision counts after this batch: 44 included, 47 excluded, 12 deferred and 534 unassessed (637 total). The 534 remaining units are still not a computed public minimum.
+
+
+## Komyshuvakha 72-death reconciliation — 17 December 2026
+
+All 72 accounting units for the Nov. 2 humanitarian-hub strike have been source-reviewed and marked included. The cumulative public-subtotal sequence is preserved per ordinal: 18 on Nov. 2; 26, 29 and 31 on Nov. 3; 37 and 40 on Nov. 4; 42 and 43 on Nov. 5; 50 and 53 on Nov. 6; 55 on Nov. 8; and the final 72 on Nov. 16. The 18→24→26 updates are cumulative, not additive; the Nov. 3 checkpoint records the 18-death baseline being replaced by 26. The final 72 is independently reported by Ukrinform and Ukrainska Pravda. Four people still missing are not counted. Two police officers who died in hospital from a separate Nov. 1 attack near Komyshuvakha are not part of this 72-death incident.
+
+Current register decisions after this review: 116 included, 47 excluded, 12 deferred and 462 unassessed (637 total). No public page or headline has been changed.

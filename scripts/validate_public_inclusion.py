@@ -180,6 +180,15 @@ def main():
 
     included = counts["included"]
     pending = counts["unassessed"] + counts["deferred"]
+    dated_candidate_units = sum(1 for row in rows if row["legacy_membership_signal"] in {
+        "dated_revision_candidate", "dated_revision_candidate_manual_count_history"})
+    dated_snapshot_units = sum(1 for row in rows if row["legacy_membership_signal"] == "dated_public_snapshot_candidate")
+    unresolved_candidate_units = sum(
+        1 for row in rows
+        if row["legacy_membership_signal"] in {"dated_revision_candidate", "dated_revision_candidate_manual_count_history"}
+        and records[row["incident_id"]].get("scope_classification") == "unresolved"
+    )
+    candidate_crosscheck = dated_candidate_units + dated_snapshot_units - unresolved_candidate_units
     result = {
         "ledger_incident_records": len(ledger),
         "ledger_documented_deaths": expected,
@@ -188,6 +197,10 @@ def main():
         "explicitly_excluded_units": counts["excluded"],
         "unassessed_or_deferred_units": pending,
         "computed_public_minimum": included,
+        "dated_revision_candidate_units": dated_candidate_units,
+        "dated_public_snapshot_candidate_units": dated_snapshot_units,
+        "scope_unresolved_candidate_units": unresolved_candidate_units,
+        "candidate_reconciliation_crosscheck_not_adjudicated": candidate_crosscheck,
         "bridge_components": len(bridge_rows),
         "stage328_conditional_bridge": sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
                                              if r["bridge_stage"] == "Stage 328" and r["component_id"] != "HIST-11"),

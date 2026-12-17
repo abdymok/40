@@ -7,6 +7,8 @@ on:
     paths:
       - "fatality-ledger/incidents.json"
       - "fatality-ledger/public-inclusion-register.csv"
+      - "fatality-ledger/PUBLIC-MINIMUM-BRIDGE.csv"
+      - "fatality-ledger/PUBLIC-MINIMUM-BRIDGE-v1.md"
       - "scripts/validate_public_inclusion.py"
       - ".github/workflows/validate-public-inclusion-prototype.yml"
   workflow_dispatch:

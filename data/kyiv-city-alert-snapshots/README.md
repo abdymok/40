@@ -7,7 +7,7 @@ This archive preserves publicly accessible Kyiv city data published by the Depar
 - **airAlert.json** — public downloadable chronological alert dataset. Dataset page: https://data.kyivcity.gov.ua/dataset/statystyka-povitrianykh-tryvoh-u-misti-kyievi ; resource ID: `5e4fb8a8-f0c8-4a12-885f-192d1f0dba75`.
 - **airAlertHistory** — public JSON history download exposed by the same portal; resource ID: `cbf3758e-031c-42b0-a477-e731cd79b261`. The collector first reads the portal's public CKAN catalogue pointer, then downloads the actual `data/download` resource. This is distinct from the separately documented Kyiv Digital Open API endpoints that require registration or a token for certain functions.
 
-The collector makes unauthenticated HTTPS GET requests only. It uses no API key, access token, registration, webhook or private credential. If either public endpoint stops working without credentials, the run fails visibly and does not fall back to a third-party tracker.
+The city-data requests are unauthenticated HTTPS GETs. They use no API key, access token, registration, webhook or private credential. The GitHub Actions workflow uses GitHub's automatically issued, short-lived, repository-scoped `GITHUB_TOKEN` solely to commit the downloaded snapshots (`contents: write`); that token is not sent to the city endpoint and no user-supplied or third-party secret is stored. If either public endpoint stops working without credentials, the run fails visibly and does not fall back to a third-party tracker.
 
 ## First verified retrieval — Dec. 17, 2026
 

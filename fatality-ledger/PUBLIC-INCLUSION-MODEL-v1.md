@@ -142,3 +142,10 @@ A further 27 units have been source-reviewed and marked included:
 - Dymer, Nov. 22: the first two deaths were already in the 379 subtotal; recoveries raised the toll through 7 on Nov. 22 and 11 on Nov. 23. A 79-year-old woman rescued alive on Nov. 23 died in hospital on Nov. 24, becoming the twelfth victim. The register dates that final unit Nov. 24; the survivor is not counted before her death.
 
 Current register decisions: 205 included, 47 excluded, 12 deferred and 373 unassessed (637 total). No published figure has changed.
+
+
+## Sloviansk high-rise strike — 17 December 2026
+
+All nine deaths in the Oct. 17 high-rise strike have been marked included from Oct. 21. The Oct. 21 dashboard 107→116 update explicitly added the final nine-death high-rise toll together with two Korotych deaths; the Oct. 22 Method snapshot names all nine. OHCHR's 12 deaths in Sloviansk on Oct. 17 are reconciled as nine in this high-rise strike plus three in a separate private-sector strike. The citywide figure is a cross-check, not a second addition to this incident. The separate three-death private-sector record remains outside this batch pending its own historical-membership review.
+
+Current register decisions: 214 included, 47 excluded, 12 deferred and 364 unassessed (637 total). No published figure has changed.

@@ -19746,6 +19746,85 @@
     ]
   },
   {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Kyivsky district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "An 85-year-old woman died from severe burns after being trapped on the ninth floor of a residential building struck by a Russian drone in Kharkiv's Kyivsky district on Dec. 16. Kharkiv Mayor Ihor Terekhov said rescuers were unable to save her; Regional Military Administration head Oleh Syniehubov confirmed her death.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KHA-INTERFAX-WOMAN-2026-12-16-1439",
+        "publisher": "Interfax-Ukraine, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T14:39:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1253224.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Interfax reported Syniehubov's confirmation that an 85-year-old woman, trapped on the ninth floor of a high-rise in Kyivsky district, was among the three people killed in the day's attacks."
+      },
+      {
+        "source_id": "KHA-GWARA-WOMAN-2026-12-16-1431",
+        "publisher": "Gwara Media, citing Kharkiv Regional Military Administration head Oleh Syniehubov and Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T14:31:00+02:00",
+        "url": "https://gwaramedia.com/u-budinku-v-kiyivskomu-rajoni-harkova-pislya-ataki-viyavili-zagiblu-zhinku/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Gwara reported that the 85-year-old woman was found dead in the residential high-rise in Kyivsky district after being trapped on the ninth floor and dying from burns."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-WOMAN-2026-12-16-1612",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration and Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T16:12:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Ukrinform reported that an 85-year-old woman trapped on the ninth floor died from burns, as confirmed by Mayor Terekhov."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN-REV-001",
+        "recorded_at": "2026-12-17",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 85-year-old woman who died from severe burns after a Russian drone struck her residential building in Kharkiv's Kyivsky district on Dec. 16. Interfax-Ukraine, Gwara Media and Ukrinform separately reported the death and attributed it to city and regional officials. This is a separate location from the morning industrial-site strike and was not separately represented in the incident ledger.",
+        "source_ids": [
+          "KHA-INTERFAX-WOMAN-2026-12-16-1439",
+          "KHA-GWARA-WOMAN-2026-12-16-1431",
+          "KHA-UKRINFORM-WOMAN-2026-12-16-1612"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE",
     "incident_date": "2026-12-16",
     "location": {
@@ -19813,114 +19892,6 @@
         "reason": "Raikovych reported that a child was the third person killed, bringing the toll in the same incident to three. This raises the provisional public civilian minimum from ≥576 to ≥577.",
         "source_ids": [
           "KIR-OVA-KROPYVNYTSKY-2026-12-16-1147"
-        ],
-        "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE",
-    "incident_date": "2026-12-16",
-    "location": {
-      "settlement": "Mariivka",
-      "district": "Zaporizhia district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian attack on a private home in the village of Mariivka, Zaporizhia district, on Dec. 16 killed a 56-year-old man, according to Zaporizhia Regional Military Administration.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-OVA-MARIIVKA-2026-12-16-1216",
-        "publisher": "Zaporizhia Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-16T12:16:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/70046",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "The administration reported that a 56-year-old man was killed when Russian forces struck a private home in Mariivka, Zaporizhia district."
-      }
-    ],
-    "last_verified_date": "2026-12-16",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE-REV-001",
-        "recorded_at": "2026-12-16T12:16:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the 56-year-old man reported killed in a Russian attack on a private home in Mariivka, Zaporizhia district. This raises the provisional public civilian minimum from ≥577 to ≥578.",
-        "source_ids": [
-          "ZAP-OVA-MARIIVKA-2026-12-16-1216"
-        ],
-        "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
-    "incident_date": "2026-12-16",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": "Dniprovsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian attack on Zaporizhia's Dniprovsky district on Dec. 16 killed a woman, according to Zaporizhia Regional Military Administration head Mykhailo Semikin.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-16T20:13:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/70072",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Semikin reported that a woman was killed in a Russian attack on Zaporizhia's Dniprovsky district."
-      },
-      {
-        "source_id": "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022",
-        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "news_report",
-        "published_at": "2026-12-16T20:22:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1253487-amp.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Interfax-Ukraine reported Semikin's statement that a woman was killed in the Dniprovsky district attack."
-      }
-    ],
-    "last_verified_date": "2026-12-17",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK-REV-001",
-        "recorded_at": "2026-12-16T20:22:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the woman reported killed in a Russian attack on Zaporizhia's Dniprovsky district. Semikin's official post was published at 20:13; Interfax-Ukraine reported the statement at 20:22. This distinct incident was not included in the previous provisional public minimum of ≥582 through Dec. 16; the minimum rises to ≥583.",
-        "source_ids": [
-          "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
-          "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
@@ -20005,25 +19976,25 @@
     ]
   },
   {
-    "incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN",
+    "incident_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE",
     "incident_date": "2026-12-16",
     "location": {
-      "settlement": "Kharkiv",
-      "district": "Kyivsky district",
-      "region": "Kharkiv region",
+      "settlement": "Mariivka",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "An 85-year-old woman died from severe burns after being trapped on the ninth floor of a residential building struck by a Russian drone in Kharkiv's Kyivsky district on Dec. 16. Kharkiv Mayor Ihor Terekhov said rescuers were unable to save her; Regional Military Administration head Oleh Syniehubov confirmed her death.",
+    "incident_description": "A Russian attack on a private home in the village of Mariivka, Zaporizhia district, on Dec. 16 killed a 56-year-old man, according to Zaporizhia Regional Military Administration.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "KHA-INTERFAX-WOMAN-2026-12-16-1439",
-        "publisher": "Interfax-Ukraine, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
-        "source_type": "news_report",
-        "published_at": "2026-12-16T14:39:00+02:00",
-        "url": "https://interfax.com.ua/news/general/1253224.html",
+        "source_id": "ZAP-OVA-MARIIVKA-2026-12-16-1216",
+        "publisher": "Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T12:16:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70046",
         "supports": [
           "incident_identity",
           "death_count",
@@ -20031,14 +20002,45 @@
           "victim_status",
           "location"
         ],
-        "notes": "Interfax reported Syniehubov's confirmation that an 85-year-old woman, trapped on the ninth floor of a high-rise in Kyivsky district, was among the three people killed in the day's attacks."
-      },
+        "notes": "The administration reported that a 56-year-old man was killed when Russian forces struck a private home in Mariivka, Zaporizhia district."
+      }
+    ],
+    "last_verified_date": "2026-12-16",
+    "revision_history": [
       {
-        "source_id": "KHA-GWARA-WOMAN-2026-12-16-1431",
-        "publisher": "Gwara Media, citing Kharkiv Regional Military Administration head Oleh Syniehubov and Mayor Ihor Terekhov",
-        "source_type": "news_report",
-        "published_at": "2026-12-16T14:31:00+02:00",
-        "url": "https://gwaramedia.com/u-budinku-v-kiyivskomu-rajoni-harkova-pislya-ataki-viyavili-zagiblu-zhinku/",
+        "revision_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE-REV-001",
+        "recorded_at": "2026-12-16T12:16:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 56-year-old man reported killed in a Russian attack on a private home in Mariivka, Zaporizhia district. This raises the provisional public civilian minimum from ≥577 to ≥578.",
+        "source_ids": [
+          "ZAP-OVA-MARIIVKA-2026-12-16-1216"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-STEPNE-2026-12-16-CIVILIAN-CAR-STRIKE-GIRL-KILLED",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Stepne",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces attacked a civilian car in the village of Stepne, Zaporizhia district, on Dec. 16, killing a 10-year-old girl, according to Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-STEPNE-2026-12-16",
+        "publisher": "Mykhailo Semikin, acting head of Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16",
+        "url": "https://t.me/zoda_gov_ua/70068",
         "supports": [
           "incident_identity",
           "death_count",
@@ -20046,14 +20048,14 @@
           "victim_status",
           "location"
         ],
-        "notes": "Gwara reported that the 85-year-old woman was found dead in the residential high-rise in Kyivsky district after being trapped on the ninth floor and dying from burns."
+        "notes": "Semikin reported that Russian forces attacked a civilian car in Stepne, Zaporizhia district, killing a 10-year-old girl. The weapon and exact time were not specified."
       },
       {
-        "source_id": "KHA-UKRINFORM-WOMAN-2026-12-16-1612",
-        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration and Mayor Ihor Terekhov",
+        "source_id": "ZAP-UKRINFORM-STEPNE-2026-12-16-1613",
+        "publisher": "Ukrinform, citing Mykhailo Semikin",
         "source_type": "news_report",
-        "published_at": "2026-12-16T16:12:00+02:00",
-        "url": "https://www.ukrinform.ua/rubric-regions/4195946-u-harkovi-kilkist-zagiblih-unaslidok-rosijskih-udariv-zrosla-do-troh-25-postrazdalih.html",
+        "published_at": "2026-12-16T16:13:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195947-na-zaporizzi-rosiani-atakuvali-avto-zaginula-ditina.html",
         "supports": [
           "incident_identity",
           "death_count",
@@ -20062,21 +20064,99 @@
           "location",
           "corroboration"
         ],
-        "notes": "Ukrinform reported that an 85-year-old woman trapped on the ninth floor died from burns, as confirmed by Mayor Terekhov."
+        "notes": "Reports Semikin's statement that a Russian attack on a civilian car in Stepne killed a 10-year-old girl."
+      },
+      {
+        "source_id": "ZAP-LB-STEPNE-2026-12-16-1604",
+        "publisher": "LB.ua, citing Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T16:04:00+02:00",
+        "url": "https://lb.ua/society/2026/12/16/788857_unaslidok_rosiyskogo_teroru.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Independently reports Semikin's statement that a 10-year-old girl was killed in an attack on a civilian car in Stepne."
       }
     ],
     "last_verified_date": "2026-12-17",
     "revision_history": [
       {
-        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN-REV-001",
+        "revision_id": "UA-ZAP-STEPNE-2026-12-16-CIVILIAN-CAR-STRIKE-GIRL-KILLED-REV-001",
         "recorded_at": "2026-12-17",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added the 85-year-old woman who died from severe burns after a Russian drone struck her residential building in Kharkiv's Kyivsky district on Dec. 16. Interfax-Ukraine, Gwara Media and Ukrinform separately reported the death and attributed it to city and regional officials. This is a separate location from the morning industrial-site strike and was not separately represented in the incident ledger.",
+        "reason": "Added one previously omitted civilian death in the Dec. 16 attack on a civilian car in Stepne, Zaporizhia district. Semikin's official Telegram post and reports by Ukrinform and LB.ua establish the incident and death. The death was absent from the prior provisional public minimum of ≥587 through Dec. 16 and is included once, raising the minimum to ≥588. The event date remains Dec. 16; the Dec. 17 date records the reconciliation.",
         "source_ids": [
-          "KHA-INTERFAX-WOMAN-2026-12-16-1439",
-          "KHA-GWARA-WOMAN-2026-12-16-1431",
-          "KHA-UKRINFORM-WOMAN-2026-12-16-1612"
+          "ZAP-OVA-STEPNE-2026-12-16",
+          "ZAP-UKRINFORM-STEPNE-2026-12-16-1613",
+          "ZAP-LB-STEPNE-2026-12-16-1604"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Zaporizhia's Dniprovsky district on Dec. 16 killed a woman, according to Zaporizhia Regional Military Administration head Mykhailo Semikin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-16T20:13:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70072",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Semikin reported that a woman was killed in a Russian attack on Zaporizhia's Dniprovsky district."
+      },
+      {
+        "source_id": "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T20:22:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1253487-amp.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Interfax-Ukraine reported Semikin's statement that a woman was killed in the Dniprovsky district attack."
+      }
+    ],
+    "last_verified_date": "2026-12-17",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK-REV-001",
+        "recorded_at": "2026-12-16T20:22:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the woman reported killed in a Russian attack on Zaporizhia's Dniprovsky district. Semikin's official post was published at 20:13; Interfax-Ukraine reported the statement at 20:22. This distinct incident was not included in the previous provisional public minimum of ≥582 through Dec. 16; the minimum rises to ≥583.",
+        "source_ids": [
+          "ZAP-OVA-DNIPROVSKY-2026-12-16-2013",
+          "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"

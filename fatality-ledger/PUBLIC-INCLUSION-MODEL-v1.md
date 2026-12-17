@@ -149,3 +149,19 @@ Current register decisions: 205 included, 47 excluded, 12 deferred and 373 unass
 All nine deaths in the Oct. 17 high-rise strike have been marked included from Oct. 21. The Oct. 21 dashboard 107→116 update explicitly added the final nine-death high-rise toll together with two Korotych deaths; the Oct. 22 Method snapshot names all nine. OHCHR's 12 deaths in Sloviansk on Oct. 17 are reconciled as nine in this high-rise strike plus three in a separate private-sector strike. The citywide figure is a cross-check, not a second addition to this incident. The separate three-death private-sector record remains outside this batch pending its own historical-membership review.
 
 Current register decisions: 214 included, 47 excluded, 12 deferred and 364 unassessed (637 total). No published figure has changed.
+
+
+## Further multi-incident inclusion batch — 17 December 2026
+
+A further 54 units have been source-reviewed and marked included:
+
+- Sloviansk, Nov. 22 residential airstrike: 10 deaths; two included Nov. 23, three more Nov. 26, and five additional recoveries included Dec. 2.
+- Kyiv, Nov. 20 ballistic attack: seven deaths included Nov. 20 through the cumulative 3→6→7 updates.
+- Nizhyn enterprise strike: seven deaths were already in the public running minimum on Nov. 28; the Dec. 3 ledger entry is a backfill.
+- Kyiv, Dec. 15 ballistic attack: seven deaths included Dec. 15, including one person who later died in hospital.
+- Lutsk, Oct. 14 drone strike: six deaths included in the 85→89 and 90→92 selected-subtotal updates.
+- Kharkiv bus-station strike, Dec. 2: six final deaths included once on Dec. 2; the interim three is not an extra batch.
+- Kyiv, Dec. 1 combined attack: five deaths already included in the Dec. 1 public reconciliation.
+- Zaporizhia, Dec. 2: five deaths in the Dniprovsky building and one in the separate Oleksandrivsky private-sector strike. The fifth building death was already part of the citywide toll and was reattributed later; it is not counted twice.
+
+Current register decisions: 268 included, 47 excluded, 12 deferred and 310 unassessed (637 total). No published figure has changed.

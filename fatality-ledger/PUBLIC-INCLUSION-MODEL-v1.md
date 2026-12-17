@@ -73,10 +73,10 @@ The prototype passes only the structural expansion test (one unique unit per cur
 
 ## Legacy signal pass — 17 December 2026
 
-A first non-decisional pass added revision-history triage fields to the 637 rows. It produced 545 dated-revision candidates with monotonic histories, 38 dated-revision candidates in three records with non-monotonic histories, five initial Oleksandrivskyi minibus deaths supported by the Dec. 11 public subtotal but requiring manual count-lineage reconstruction, 47 null-effective exclusion signals, two null-effective indeterminate signals and no unclassified cases after applying the Stage 371 Chernihiv exclusion decision. These are **not** inclusion/exclusion totals. At the time of the initial signal pass, all 637 `public_status` values were `unassessed`; the candidate date and source pointers required review. The first adjudication batch below subsequently resolved 65 rows. In particular, the 38 dated candidates in non-monotonic records cannot pass the inclusion gate until their count histories are reconciled.
+A first non-decisional pass added revision-history triage fields to the 637 rows. It produced 545 dated-revision candidates with monotonic histories, 38 dated-revision candidates in three records with non-monotonic histories, five initial Oleksandrivskyi minibus deaths supported by the Dec. 11 public subtotal but requiring manual count-lineage reconstruction, 47 null-effective exclusion signals, two null-effective indeterminate signals and no unclassified cases after applying the Stage 371 Chernihiv exclusion decision. These are **not** inclusion/exclusion totals. At the time of the initial signal pass, all 637 `public_status` values were `unassessed`; the candidate date and source pointers required review. The first adjudication batch below subsequently resolved 56 rows; a separate aggregate-review pass then deferred nine additional units. In particular, the 38 dated candidates in non-monotonic records cannot pass the inclusion gate until their count histories are reconciled.
 
 
-The 583 dated-revision candidates include one scope-unresolved Izium death, which must not enter the public civilian minimum. Excluding that unit leaves 582 dated candidates with in-scope record classifications. The five initial Oleksandrivskyi minibus deaths were separately reported in the Dec. 11 Method subtotal; adding those five produces a **587-unit candidate reconciliation**. This is a useful cross-check, not a completed public-minimum reproduction. The candidate total is not an adjudicated inclusion count; the historical bridge also contains public-only and subtotal-overstatement components, and the Bilenke membership caveat remains unresolved. The 545 monotonic candidates still need source/decision review, the 38 units in three non-monotonic records need manual reconciliation, and 581 register rows remain unassessed after the first batch. The current public figure must not be declared independently reproduced until every row and any public-only/aggregate adjustment is adjudicated.
+The 583 dated-revision candidates include one scope-unresolved Izium death, which must not enter the public civilian minimum. Excluding that unit leaves 582 dated candidates with in-scope record classifications. The five initial Oleksandrivskyi minibus deaths were separately reported in the Dec. 11 Method subtotal; adding those five produces a **587-unit candidate reconciliation**. This is a useful cross-check, not a completed public-minimum reproduction. The candidate total is not an adjudicated inclusion count; the historical bridge also contains public-only and subtotal-overstatement components, and the Bilenke membership caveat remains unresolved. The 545 monotonic candidates still need source/decision review, the 38 units in three non-monotonic records need manual reconciliation, and 572 register rows remain unassessed after the first batch and subsequent aggregate holds. The current public figure must not be declared independently reproduced until every row and any public-only/aggregate adjustment is adjudicated.
 
 
 ### Candidate-revision text audit
@@ -86,13 +86,13 @@ The 583 dated candidate units point to 288 distinct dated count revisions. A sim
 
 ## First adjudication batch — 17 December 2026
 
-The register now contains a small, evidence-led first batch of explicit decisions:
+The register now contains an evidence-led first batch of 56 explicit decisions:
 
 - 6 included: the six Oleksandrivskyi minibus deaths. The first five are manually reconciled to the Dec. 11 official post and the dated Method subtotal; the sixth is tied to the Dec. 12 toll revision and subtotal update.
 - 47 excluded: units whose count-revision rationale explicitly establishes that they were absent from the historical public subtotal, plus the Chernihiv death formally closed as excluded in Stage 371.
 - 2 deferred: the Oct. 8 Kyiv morning death and Nov. 12 Bilenke death; incident death is established, public-subtotal membership is indeterminate.
 - 1 deferred: the Dec. 5 Izium death; death is documented but civilian/non-combatant status is unresolved.
-- 572 remain unassessed pending the broader source and membership review.
+- 581 remained unassessed after this first batch; a subsequent aggregate-review pass deferred nine more units, leaving 572 unassessed and 12 deferred in the current register.
 
 The validator enforces the evidence and provenance fields for included/excluded/deferred rows. These decisions are a first batch, not a complete reconstruction of ≥587. No headline or published total is changed.
 

@@ -80,3 +80,8 @@ The Sloviansk Nov. 22 rescue toll, Kyiv Nov. 20 and Dec. 15 attacks, Nizhyn ledg
 ### Completed batch notes
 
 The first four Izium public-health-institution deaths are included from Oct. 30; the fifth remains excluded. The four central-Odesa deaths, four Oasis deaths and four Shevchenkivsky residential-strike deaths are now adjudicated per unit, with their successive public-minimum movements recorded.
+
+
+### Completed batch notes
+
+The Oct. 13–14 Kyiv counts, Dovzhyk/Novobavarsky, Vinnytsia backfill, Dec. 2 Kyiv roadway deaths, Merefa/Kremenchuk/Balabyne, the first two Lozova market deaths, Krasnopillia/Bucha, Richky, the Dec. 16–17 Kharkiv deaths and Lubny are now adjudicated per unit. The later three Lozova market deaths remain excluded from the 421 subtotal.

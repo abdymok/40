@@ -18,7 +18,7 @@ INFERRED = {"unassessed", "directly_reported", "aggregate_residual", "mixed"}
 AGGREGATE = {"pending", "not_applicable", "resolved_distinct_person"}
 IDENTITY = {"unassessed", "unique_or_distinct", "possible_duplicate", "duplicate_of_other_unit"}
 LINEAGE = {"revision_derived_pending_source_review", "manual_reconciliation_required"}
-LEGACY_SIGNAL = {"dated_revision_candidate", "dated_revision_candidate_manual_count_history", "null_effective_exclusion_signal", "null_effective_indeterminate_signal", "null_effective_unclassified_signal", "manual_lineage_review"}
+LEGACY_SIGNAL = {"dated_revision_candidate", "dated_revision_candidate_manual_count_history", "dated_public_snapshot_candidate", "null_effective_exclusion_signal", "null_effective_indeterminate_signal", "null_effective_unclassified_signal", "manual_lineage_review"}
 REQUIRED = {
     "fatality_unit_id", "incident_id", "unit_ordinal", "ledger_revision_id",
     "ledger_revision_source_ids", "lineage_status", "scope_status",

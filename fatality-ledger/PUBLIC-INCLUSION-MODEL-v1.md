@@ -95,3 +95,8 @@ The register now contains a small, evidence-led first batch of explicit decision
 - 581 remain unassessed pending the broader source and membership review.
 
 The validator enforces the evidence and provenance fields for included/excluded/deferred rows. These decisions are a first batch, not a complete reconstruction of ≥587. No headline or published total is changed.
+
+
+### Aggregate and settlement-level review holds — 17 December 2026
+
+A further nine accounting units are marked `deferred` rather than automatically included because the current evidence is an aggregate or settlement-level residual and does not yet complete the distinct-person/overlap test: the Dec. 2 Kyiv citywide residual, the Dec. 2 Holosiivsky district residual, the Dec. 3 Kyiv citywide residual, the second death in the Dec. 4 Kyiv evening attack, the Dec. 9 Sloviansk citywide residual, the Nov. 16 Dnipro second-death record, both Dec. 13 Yasnohirka deaths, and the Dec. 13 Kramatorsk death. Each remains documented; deferral is not deletion or a claim that the death did not occur. The validator requires `aggregate_review=resolved_distinct_person` before an aggregate residual can be included.

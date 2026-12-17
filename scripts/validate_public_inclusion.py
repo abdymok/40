@@ -180,6 +180,22 @@ def main():
 
     included = counts["included"]
     pending = counts["unassessed"] + counts["deferred"]
+    unresolved_bridge_dispositions = {
+        "closed_indeterminate", "public_only_ledger_gap",
+        "public_subtotal_overstatement", "period_widening", "scope_unresolved",
+    }
+    unresolved_bridge_components = [
+        r["component_id"] for r in bridge_rows
+        if r["disposition"] in unresolved_bridge_dispositions
+    ]
+    deferred_units = [r["fatality_unit_id"] for r in rows if r["public_status"] == "deferred"]
+    unassessed_units = [r["fatality_unit_id"] for r in rows if r["public_status"] == "unassessed"]
+    reproducibility_blockers = (
+        [f"deferred:{unit}" for unit in deferred_units]
+        + [f"unassessed:{unit}" for unit in unassessed_units]
+        + [f"bridge:{component}" for component in unresolved_bridge_components]
+    )
+    public_minimum_reproducible = not reproducibility_blockers
     dated_candidate_units = sum(1 for row in rows if row["legacy_membership_signal"] in {
         "dated_revision_candidate", "dated_revision_candidate_manual_count_history"})
     dated_snapshot_units = sum(1 for row in rows if row["legacy_membership_signal"] == "dated_public_snapshot_candidate")
@@ -196,7 +212,9 @@ def main():
         "public_included_units": included,
         "explicitly_excluded_units": counts["excluded"],
         "unassessed_or_deferred_units": pending,
-        "computed_public_minimum": included,
+        "per_death_inclusion_count": included,
+        "public_minimum_reproducible": public_minimum_reproducible,
+        "public_minimum_reproducibility_blockers": reproducibility_blockers,
         "dated_revision_candidate_units": dated_candidate_units,
         "dated_public_snapshot_candidate_units": dated_snapshot_units,
         "scope_unresolved_candidate_units": unresolved_candidate_units,

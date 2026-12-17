@@ -37,10 +37,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ledger", default="fatality-ledger/incidents.json")
     ap.add_argument("--register", default="fatality-ledger/public-inclusion-register.csv")
+    ap.add_argument("--bridge", default="fatality-ledger/PUBLIC-MINIMUM-BRIDGE.csv")
     ap.add_argument("--require-complete", action="store_true",
                     help="fail unless every unit has an explicit included/excluded decision")
     args = ap.parse_args()
     ledger = json.loads(Path(args.ledger).read_text(encoding="utf-8"))
+    with Path(args.bridge).open(encoding="utf-8", newline="") as f:
+        bridge_reader = csv.DictReader(f)
+        bridge_rows = list(bridge_reader)
+        bridge_fields = set(bridge_reader.fieldnames or [])
+    bridge_required = {"component_id", "bridge_stage", "component",
+                       "ledger_minus_public_effect", "alternative_effect_if_unresolved",
+                       "disposition", "notes"}
+    if bridge_required - bridge_fields:
+        raise SystemExit("ERROR: bridge CSV missing columns: " + ", ".join(sorted(bridge_required - bridge_fields)))
     with Path(args.register).open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         missing = REQUIRED - set(reader.fieldnames or [])
@@ -49,6 +59,26 @@ def main():
         rows = list(reader)
 
     errors = []
+    bridge_ids = [r["component_id"] for r in bridge_rows]
+    if len(bridge_ids) != len(set(bridge_ids)):
+        errors.append("bridge CSV contains duplicate component_id values")
+    try:
+        for row in bridge_rows:
+            int(row["ledger_minus_public_effect"])
+            int(row["alternative_effect_if_unresolved"])
+        stage328 = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                       if r["bridge_stage"] == "Stage 328" and r["component_id"] != "HIST-11")
+        movements = sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                        if r["component_id"].startswith("MOVE-"))
+        if stage328 != 49:
+            errors.append(f"Stage 328 conditional bridge expected 49, got {stage328}")
+        if movements != 9:
+            errors.append(f"Stage 370-to-current gap movement expected +9, got {movements}")
+        caveat = next((r for r in bridge_rows if r["component_id"] == "HIST-11"), None)
+        if not caveat or int(caveat["alternative_effect_if_unresolved"]) != 1:
+            errors.append("Bilenke indeterminate caveat missing or malformed")
+    except (TypeError, ValueError, KeyError) as exc:
+        errors.append(f"bridge CSV has invalid numeric data: {exc}")
     records = {r["incident_id"]: r for r in ledger}
     source_ids = {s["source_id"] for r in ledger for s in r.get("sources", [])}
     revisions = {
@@ -94,7 +124,7 @@ def main():
             errors.append(f"line {line}: unknown candidate signal revision_id for {incident}")
         if row["legacy_membership_signal"] not in LEGACY_SIGNAL:
             errors.append(f"line {line}: invalid legacy_membership_signal={row['legacy_membership_signal']!r}")
-        if row["candidate_effective_date"] and not __import__("re").fullmatch(r"\\d{4}-\\d{2}-\\d{2}", row["candidate_effective_date"]):
+        if row["candidate_effective_date"] and not __import__("re").fullmatch(r"\d{4}-\d{2}-\d{2}", row["candidate_effective_date"]):
             errors.append(f"line {line}: invalid candidate_effective_date")
         if row["lineage_status"] not in LINEAGE:
             errors.append(f"line {line}: invalid lineage_status={row['lineage_status']!r}")
@@ -158,6 +188,11 @@ def main():
         "explicitly_excluded_units": counts["excluded"],
         "unassessed_or_deferred_units": pending,
         "computed_public_minimum": included,
+        "bridge_components": len(bridge_rows),
+        "stage328_conditional_bridge": sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                                             if r["bridge_stage"] == "Stage 328" and r["component_id"] != "HIST-11"),
+        "stage370_to_current_gap_movement": sum(int(r["ledger_minus_public_effect"]) for r in bridge_rows
+                                                 if r["component_id"].startswith("MOVE-")),
         "errors": len(errors),
     }
     if args.require_complete and pending:

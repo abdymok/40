@@ -77,3 +77,8 @@ A first non-decisional pass added revision-history triage fields to the 637 rows
 
 
 The 583 dated-revision candidates include one scope-unresolved Izium death, which must not enter the public civilian minimum. Excluding that unit leaves 582 dated candidates with in-scope record classifications. The five initial Oleksandrivskyi minibus deaths were separately reported in the Dec. 11 Method subtotal; adding those five produces a **587-unit candidate reconciliation**. This is a useful cross-check, not yet a completed public-minimum reproduction: the 545 monotonic candidates still need source/decision review, the 38 units in three non-monotonic records need manual reconciliation, and all 637 public decisions remain unassessed. The current public figure must not be declared independently reproduced until every row and any public-only/aggregate adjustment is adjudicated.
+
+
+### Candidate-revision text audit
+
+The 583 dated candidate units point to 288 distinct dated count revisions. A simple text scan found that 222 of those revision reasons mention at least one of `public`, `subtotal`, `included`, `minimum` or `snapshot`; 66 do not. This is only a triage statistic: mention of those words is not proof of public inclusion, and absence is not proof of exclusion. The 66 need targeted checkpoint/source review before any inclusion decision. Even the other 222 remain candidates until their stated count, scope, and distinctness are checked.

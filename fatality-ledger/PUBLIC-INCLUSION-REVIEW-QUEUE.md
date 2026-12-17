@@ -9,10 +9,10 @@
 
 | Public status | Units | Treatment |
 |---|---:|---|
-| Included | 205 | 205 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
+| Included | 214 | 214 source-reviewed deaths across the Oleksandrivskyi minibus, Kramatorsk bus, Kharkiv market, Nova Vodolaha and Komyshuvakha incidents; evidence and dates recorded per unit. |
 | Excluded | 47 | Explicit historical public-subtotal exclusions, including the Dec. 9 Chernihiv death. |
 | Deferred | 12 | Two closed indeterminate historical-membership cases, one scope-unresolved Izium death, and nine aggregate/settlement-level overlap holds. |
-| Unassessed | 373 | No public decision yet. |
+| Unassessed | 364 | No public decision yet. |
 | **Total** | **637** | One accounting unit for each documented ledger death. |
 
 These are register decisions, not a new published fatality total. The public minimum remains ≥587. Do not use the register's included-unit count as a replacement headline.
@@ -37,7 +37,6 @@ The largest remaining unassessed groups are:
 
 | Incident | Units | Why review matters |
 |---|---:|---|
-| Sloviansk residential airstrikes, Oct. 17 | 9 | Keep the high-rise and private-sector incidents separate; check the OHCHR citywide aggregate is not added again. |
 
 The table is a triage order, not a ranking of harm.
 
@@ -66,3 +65,8 @@ The 22 Pryluky deaths, 20 Zaporizhia residential-strike deaths included in the O
 ### Completed batch notes
 
 The Dnipro railway-station 13→14→15 sequence and Dymer's two initial deaths, subsequent recoveries, and final hospital death are now represented as dated, cumulative per-unit inclusions. The Dymer survivor is included only from the date she died.
+
+
+### Completed Sloviansk high-rise review
+
+The nine-death Oct. 17 high-rise incident is included from Oct. 21. OHCHR's 12-death citywide figure is reconciled as nine high-rise deaths plus three in a separate private-sector strike. The three-death private-sector record remains a separate historical-membership review item; do not add the OHCHR citywide 12 again.

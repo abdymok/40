@@ -1,12 +1,12 @@
-# alerts.in.ua source snapshots
+# Legacy alerts.in.ua snapshots — retained historical evidence
 
-This directory is populated by the scheduled workflow `.github/workflows/snapshot-alerts-in-ua.yml`.
+This directory is retained as part of the project's historical source record. Its contents and commit history are not to be deleted or rewritten.
 
-- API endpoint: `/v1/regions/31/alerts/month_ago.json`
-- Location UID 31: Kyiv City
-- The endpoint returns the documented rolling `month_ago` history; daily snapshots preserve records before they roll out of that window.
-- Each retrieval stores the raw response bytes and a separate metadata file containing UTC/Kyiv retrieval times, response headers, record count and SHA-256.
-- The API token is read from the GitHub Actions secret `ALERTS_IN_UA_TOKEN`; it is never written to the repository or printed in logs.
-- Snapshots are committed to the `alerts-in-ua-snapshots` branch. Cite a specific file and its commit, not the moving `month_ago` endpoint, when referring to a historical retrieval.
+**Operational status: retired.** The project no longer calls the alerts.in.ua API and does not require or accept an alerts.in.ua API token. The former scheduled collection workflow has been retired.
 
-The workflow is deliberately limited to one request per day, below the API's documented two-requests-per-minute limit. It skips with a warning when the secret is not configured. No historic response is fabricated or backfilled by this workflow.
+- Existing snapshots remain attributable to alerts.in.ua and to their original retrieval times.
+- Existing chronology intervals, citations, reconciliation notes and comparisons remain unchanged unless a separate evidence-based correction is warranted.
+- These files are historical evidence only; they are not the source for new Kyiv alert collection.
+- Future collection is to use publicly accessible Kyiv city data, without authentication or third-party credentials. Preserve original responses, retrieval timestamps, source URLs and SHA-256 checksums.
+
+Do not infer that this directory is complete or that it contains a continuous historical series. No missing responses are fabricated or backfilled.

@@ -170,7 +170,7 @@ def main() -> int:
         json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Complete: {folder.relative_to(ROOT)}; {all_records} history records.")
+    print(f"Complete: {folder.relative_to(ROOT)}; airAlertHistory event count: {history_record_count}.")
     return 0
 
 

@@ -51,7 +51,8 @@ A unit may be `excluded` only with an explicit reason and source trail. `deferre
 - Do not count an aggregate residual as an additional death until the aggregation tier and overlap with other records are resolved.
 - Do not silently split or merge an incident to make totals agree.
 - For a multi-death incident, ordinal slots are placeholders until source evidence and any available victim details are reviewed. They do not assert a particular person-to-source mapping.
-- A non-monotonic count history requires manual reconciliation before any unit in that record can be included.
+- A non-monotonic count history requires manual reconciliation before any unit in that record can be included, even where a dated revision provides a useful candidate signal.
+- A history whose first recorded count revision starts above zero (rather than from null/zero) leaves earlier ordinals without an explicit count-creation event; those units require manual lineage review.
 - Preserve prior public-minimum snapshots and their supporting evidence. Backfills should be recorded as already included where proven, not counted again.
 
 ## Prototype test against current main
@@ -68,3 +69,8 @@ Base commit: `a332ad91082f0aa8fc37f63e8c97d0ff4ae134ba`.
 - Public minimum produced by this unadjudicated template: **not calculable**.
 
 The prototype passes only the structural expansion test (one unique unit per current documented death). It intentionally does not claim to reproduce ≥587. Human migration and source review are still required. The register must not be used as a publication source until that work is complete.
+
+
+## Legacy signal pass — 17 December 2026
+
+A first non-decisional pass added revision-history triage fields to the 637 rows. It produced 545 dated-revision candidates with monotonic histories, 38 dated-revision candidates in three records with non-monotonic histories, five units requiring manual lineage review because the Oleksandrivskyi minibus history begins at 5→6, 28 null-effective exclusion signals, 20 null-effective indeterminate signals and one null-effective unclassified signal. These are **not** inclusion/exclusion totals. All 637 `public_status` values remain `unassessed`; the candidate date and source pointers require review. In particular, the 38 dated candidates in non-monotonic records cannot pass the inclusion gate until their count histories are reconciled.

@@ -17,6 +17,7 @@ DEATH_SUPPORT = {"pending", "confirmed", "insufficient"}
 INFERRED = {"unassessed", "directly_reported", "aggregate_residual", "mixed"}
 AGGREGATE = {"pending", "not_applicable", "resolved_distinct_person"}
 IDENTITY = {"unassessed", "unique_or_distinct", "possible_duplicate", "duplicate_of_other_unit"}
+LINEAGE = {"revision_derived_pending_source_review", "manual_reconciliation_required"}
 REQUIRED = {
     "fatality_unit_id", "incident_id", "unit_ordinal", "ledger_revision_id",
     "ledger_revision_source_ids", "lineage_status", "scope_status",
@@ -80,6 +81,11 @@ def main():
         for sid in split_ids(row["ledger_revision_source_ids"]):
             if sid not in source_ids:
                 errors.append(f"line {line}: unknown ledger revision source_id {sid}")
+        for sid in split_ids(row["public_decision_source_ids"]):
+            if sid not in source_ids:
+                errors.append(f"line {line}: unknown public decision source_id {sid}")
+        if row["lineage_status"] not in LINEAGE:
+            errors.append(f"line {line}: invalid lineage_status={row['lineage_status']!r}")
         for field, allowed in (
             ("public_status", PUBLIC), ("scope_status", SCOPE),
             ("death_support_review", DEATH_SUPPORT),
@@ -106,10 +112,18 @@ def main():
                 errors.append(f"line {line}: included unit lacks date, basis, or decision source")
             if not row["reviewer"] or not row["reviewed_at"]:
                 errors.append(f"line {line}: included unit lacks reviewer provenance")
-        elif status == "excluded" and not row["public_exclusion_reason"]:
-            errors.append(f"line {line}: excluded unit lacks public_exclusion_reason")
-        elif status == "deferred" and not row["notes"]:
-            errors.append(f"line {line}: deferred unit requires a note")
+            if row["lineage_status"] == "manual_reconciliation_required":
+                errors.append(f"line {line}: included unit has unresolved count lineage")
+        elif status == "excluded":
+            if not row["public_exclusion_reason"]:
+                errors.append(f"line {line}: excluded unit lacks public_exclusion_reason")
+            if not split_ids(row["public_decision_source_ids"]):
+                errors.append(f"line {line}: excluded unit lacks decision source")
+        elif status == "deferred":
+            if not row["notes"]:
+                errors.append(f"line {line}: deferred unit requires a note")
+            if not split_ids(row["public_decision_source_ids"]):
+                errors.append(f"line {line}: deferred unit lacks decision source")
 
     for incident, record in records.items():
         actual = sorted(per_incident.get(incident, []))

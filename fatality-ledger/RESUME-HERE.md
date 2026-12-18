@@ -7,7 +7,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Canonical file: [`incidents.json`](incidents.json)
 - 271 incident records
 - 641 final documented deaths
-- 833 source records
+- 834 source records
 - 355 revision records
 - Latest incident date: Dec. 16, 2026
 - Provisional public minimum: ≥591 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
@@ -17,7 +17,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Dec. 16 Kharkiv enterprise fatality — Stage 382
 
 - A 57-year-old man rescued from rubble at the production-and-warehouse building in Kharkiv's Kyivsky district on Dec. 17 died in hospital later that evening.
-- Primary statement: [Oleh Synehubov, Telegram post 28767](https://t.me/synegubov/28767), Dec. 17, 19:57. Corroboration: [Ukrinform](https://www.ukrinform.ua/rubric-regions/4196469-u-harkovi-pomer-se-odin-postrazdalij-vnaslidok-vcorasnoi-ataki-rf.html), 19:57; [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1254266-amp.html), 19:58. The earlier [Ukrinform rescue update](https://www.ukrinform.net/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html) identifies the rescue site as the enterprise.
+- Primary statement: [Oleh Synehubov, Telegram post 28767](https://t.me/synegubov/28767), Dec. 17, 19:57. Corroboration: [Ukrinform](https://www.ukrinform.ua/rubric-regions/4196469-u-harkovi-pomer-se-odin-postrazdalij-vnaslidok-vcorasnoi-ataki-rf.html), 19:57; [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1254266-amp.html), 19:58. The earlier [Ukrinform rescue update](https://www.ukrinform.net/amp/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html) identifies the rescue site as the enterprise.
 - The existing incident record rises from three to four deaths. The incident date remains Dec. 16; the additional death occurred on Dec. 17. No second record is created.
 - Interfax-Ukraine reported the citywide toll from the Dec. 16 attacks as six. The ledger adds only the newly linked death; the remaining aggregate difference is not assigned to a distinct incident without evidence.
 - The provisional public minimum rises from ≥590 to ≥591 through Dec. 16. Inventory: 271 records / 641 deaths / 833 sources / 355 revisions; raw difference 50.

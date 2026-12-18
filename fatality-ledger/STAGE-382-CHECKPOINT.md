@@ -8,7 +8,7 @@ Base: `main`
 
 A 57-year-old man rescued from rubble at the production-and-warehouse building in Kharkiv's Kyivsky district on Dec. 17 died in hospital later that evening.
 
-Primary statement: [Oleh Synehubov, Telegram post 28767](https://t.me/synegubov/28767), published Dec. 17 at 19:57 Kyiv time. Corroboration: [Ukrinform](https://www.ukrinform.ua/rubric-regions/4196469-u-harkovi-pomer-se-odin-postrazdalij-vnaslidok-vcorasnoi-ataki-rf.html), Dec. 17, 19:57; [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1254266-amp.html), Dec. 17, 19:58. The earlier [Ukrinform rescue report](https://www.ukrinform.net/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html) identifies the rescue site as the production-and-warehouse building.
+Primary statement: [Oleh Synehubov, Telegram post 28767](https://t.me/synegubov/28767), published Dec. 17 at 19:57 Kyiv time. Corroboration: [Ukrinform](https://www.ukrinform.ua/rubric-regions/4196469-u-harkovi-pomer-se-odin-postrazdalij-vnaslidok-vcorasnoi-ataki-rf.html), Dec. 17, 19:57; [Interfax-Ukraine](https://en.interfax.com.ua/news/general/1254266-amp.html), Dec. 17, 19:58. The earlier [Ukrinform rescue report](https://www.ukrinform.net/amp/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html) identifies the rescue site as the production-and-warehouse building.
 
 ## Location and dates
 
@@ -30,7 +30,7 @@ Interfax-Ukraine reported that the citywide death toll from the Dec. 16 attacks 
 | Public civilian minimum | ≥590 | ≥591 |
 | Incident records | 271 | 271 |
 | Documented deaths | 640 | 641 |
-| Source records | 830 | 833 |
+| Source records | 830 | 834 |
 | Revision records | 354 | 355 |
 | Raw ledger-minus-public difference | 50 | 50 |
 
@@ -38,7 +38,7 @@ The public minimum remains a provisional project minimum, not a complete nationa
 
 ## Files updated
 
-- `fatality-ledger/incidents.json` — existing Kharkiv enterprise record updated to four deaths, three source records and one revision added.
+- `fatality-ledger/incidents.json` — existing Kharkiv enterprise record updated to four deaths, four source records and one revision added.
 - `fatality-ledger/incident-ledger.csv` — regenerated from canonical JSON.
 - `fatality-ledger/daily-totals.csv` and `DAILY-TOTALS.md` — regenerated from canonical JSON.
 - `articles/critical-infrastructure-damage.html` — Kharkiv entry reconciled, three Dec. 17 infrastructure/transport entries added, reporting cutoff advanced to Dec. 18, public minimum updated.

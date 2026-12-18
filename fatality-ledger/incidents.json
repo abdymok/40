@@ -20456,5 +20456,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN",
+    "incident_date": "2026-12-17",
+    "location": {
+      "settlement": "Ploske",
+      "district": "Velykyi Burluk community, Kupiansk district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Kharkiv and eight settlements in Kharkiv region during the preceding day killed an 86-year-old man in Ploske, Velykyi Burluk community. A 66-year-old man was injured there and a 43-year-old man in Kharkiv. Private houses, cars and a warehouse were also damaged in several settlements.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828",
+        "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-18T08:28:00+02:00",
+        "url": "https://t.me/synegubov/28769",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Synehubov reported one person killed and two injured in attacks on Kharkiv and eight settlements over the preceding day. He identified the person killed as an 86-year-old man in Ploske and did not give the exact time of the fatal strike."
+      }
+    ],
+    "last_verified_date": "2026-12-18",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN-REV-001",
+        "recorded_at": "2026-12-18T08:28:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 86-year-old man reported killed in Ploske during attacks over the preceding day. Synehubov's official Dec. 18 update identifies the victim and location. This distinct death was not included in the previous provisional public minimum of ≥591 through Dec. 16; the minimum rises to ≥592 through Dec. 17. The report does not specify the exact time of the fatal strike.",
+        "source_ids": [
+          "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828"
+        ],
+        "ledger_effective_at": "2026-12-17",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

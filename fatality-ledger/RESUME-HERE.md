@@ -5,14 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 272 incident records
-- 642 final documented deaths
-- 835 source records
-- 356 revision records
+- 274 incident records
+- 644 final documented deaths
+- 837 source records
+- 358 revision records
 - Latest incident date: Dec. 17, 2026
-- Provisional public minimum: ≥592 through Dec. 17, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (642 − 592).
+- Provisional public minimum: ≥594 through Dec. 17, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (644 − 594).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 17 Donetsk region fatalities — Stage 385
+
+- Filashkin’s Dec. 18, 09:42 morning report records one person killed in Sloviansk and one in Troitske during the preceding day. The report does not identify either victim or specify the exact strike or time.
+- Primary source: [Vadym Filashkin, Telegram post 20223](https://t.me/VadymFilashkin/20223), Dec. 18, 09:42 Kyiv time.
+- Both deaths are assigned to Dec. 17 and recorded separately by settlement. The report also records nine injuries; injuries are not included in the fatality ledger.
+- The provisional public minimum rises from ≥592 to ≥594 through Dec. 17. Inventory: 274 records / 644 deaths / 837 sources / 358 revisions; raw difference 50.
+- See [Stage 385](STAGE-385-CHECKPOINT.md).
 
 ## Dec. 17 Ploske fatality — Stage 383
 

@@ -20502,5 +20502,97 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-17-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-17",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Sloviansk in Donetsk region on Dec. 17 killed one person, according to Donetsk Regional Military Administration head Vadym Filashkin. His Dec. 18 morning report does not identify the victim or specify the exact strike.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-FILASHKIN-2026-12-18-0942",
+        "publisher": "Vadym Filashkin, head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-18T09:42:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20223",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Filashkin's Dec. 18 morning roundup reports one person killed in this settlement during the preceding day. The report does not identify the victim or specify the exact strike or time."
+      }
+    ],
+    "last_verified_date": "2026-12-18",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-17-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-18T09:42:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in Sloviansk reported in Filashkin's Dec. 18 morning roundup. The death was not included in the prior provisional public minimum of ≥592 through Dec. 17; it is included once, raising the minimum to ≥593. The report assigns the death to the preceding day but does not specify the exact strike or time.",
+        "source_ids": [
+          "DON-SLOVIANSK-FILASHKIN-2026-12-18-0942"
+        ],
+        "ledger_effective_at": "2026-12-17",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-TROITSKE-2026-12-17-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-17",
+    "location": {
+      "settlement": "Troitske",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Troitske in Donetsk region on Dec. 17 killed one person, according to Donetsk Regional Military Administration head Vadym Filashkin. His Dec. 18 morning report does not identify the victim or specify the exact strike.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DON-TROITSKE-FILASHKIN-2026-12-18-0942",
+        "publisher": "Vadym Filashkin, head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-18T09:42:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20223",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Filashkin's Dec. 18 morning roundup reports one person killed in this settlement during the preceding day. The report does not identify the victim or specify the exact strike or time."
+      }
+    ],
+    "last_verified_date": "2026-12-18",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-TROITSKE-2026-12-17-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-18T09:42:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in Troitske reported in Filashkin's Dec. 18 morning roundup. The death was not included in the prior provisional public minimum of ≥593 through Dec. 17; it is included once, raising the minimum to ≥594. The report assigns the death to the preceding day but does not specify the exact strike or time.",
+        "source_ids": [
+          "DON-TROITSKE-FILASHKIN-2026-12-18-0942"
+        ],
+        "ledger_effective_at": "2026-12-17",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

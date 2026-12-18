@@ -19960,6 +19960,22 @@
           "corroboration"
         ],
         "notes": "Reports the death of the 57-year-old man rescued that morning and states that the citywide death toll from the Dec. 16 attacks had risen to six."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-INDUSTRIAL-RESCUE-2026-12-17-1242",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-17T12:42:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4196253-death-toll-from-kharkiv-enterprise-strike-rises-to-three-as-rescuers-recover-another-body-from-rubble.html",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports recovery of the third man's body from the Dec. 16 enterprise strike and says an injured man was pulled from rubble at the enterprise early on Dec. 17 and taken to hospital. This identifies the 57-year-old man's rescue site as the same production-and-warehouse building."
       }
     ],
     "last_verified_date": "2026-12-17",
@@ -20015,7 +20031,8 @@
         "source_ids": [
           "KHA-OVA-KYIVSKYI-INDUSTRIAL-FOURTH-DEATH-2026-12-17-1957",
           "KHA-UKRINFORM-KYIVSKYI-FOURTH-DEATH-2026-12-17-1957",
-          "KHA-INTERFAX-KYIVSKYI-FOURTH-DEATH-2026-12-17-1958"
+          "KHA-INTERFAX-KYIVSKYI-FOURTH-DEATH-2026-12-17-1958",
+          "KHA-UKRINFORM-INDUSTRIAL-RESCUE-2026-12-17-1242"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"

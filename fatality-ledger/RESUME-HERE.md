@@ -5,14 +5,22 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 271 incident records
-- 641 final documented deaths
-- 834 source records
-- 355 revision records
-- Latest incident date: Dec. 16, 2026
-- Provisional public minimum: ≥591 through Dec. 16, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (641 − 591).
+- 272 incident records
+- 642 final documented deaths
+- 835 source records
+- 356 revision records
+- Latest incident date: Dec. 17, 2026
+- Provisional public minimum: ≥592 through Dec. 17, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (642 − 592).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 17 Ploske fatality — Stage 383
+
+- Synehubov reported that an 86-year-old man was killed in Ploske, Velykyi Burluk community, during attacks on Kharkiv and eight settlements over the preceding day; two other people were injured.
+- Primary source: [Synehubov, Telegram post 28769](https://t.me/synegubov/28769), Dec. 18, 08:28 Kyiv time. The exact time of the fatal strike is not specified.
+- The report's preceding-day window is assigned to Dec. 17 for the incident ledger; the chronology item is grouped under Dec. 18, its publication date. This is distinct from the Nov. 17 Ploske fatality involving an 81-year-old woman.
+- The provisional public minimum rises from ≥591 to ≥592 through Dec. 17. Inventory: 272 records / 642 deaths / 835 sources / 356 revisions; raw difference 50.
+- See [Stage 383](STAGE-383-CHECKPOINT.md).
 
 ## Dec. 16 Kharkiv enterprise fatality — Stage 382
 

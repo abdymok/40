@@ -19758,8 +19758,8 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian missile strike on a production-and-warehouse building in Kharkiv's Kyivsky district on Dec. 16 killed three men. Syniehubov initially reported one death; later reporting documented two bodies recovered from the industrial-site debris. On Dec. 17, Syniehubov confirmed recovery of the third man's body, and Ukrainska Pravda identified the recovery site as the destroyed production-and-warehouse building. The Dec. 16 22:11 recovery previously recorded at district level is therefore attributed to this incident; it is counted once.",
-    "documented_deaths": 3,
+    "incident_description": "A Russian missile strike on a production-and-warehouse building in Kharkiv's Kyivsky district on Dec. 16 killed four men. Syniehubov initially reported one death; later reporting documented two bodies recovered from the industrial-site debris. On Dec. 17, Syniehubov confirmed recovery of the third man's body, and Ukrainska Pravda identified the recovery site as the destroyed production-and-warehouse building. A 57-year-old man rescued alive from the rubble that morning died in hospital that evening. The Dec. 16 22:11 recovery previously recorded at district level is attributed to this incident; it is counted once.",
+    "documented_deaths": 4,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
@@ -19912,6 +19912,54 @@
           "corroboration"
         ],
         "notes": "Reports that rescuers recovered the third man's body from the rubble of the production-and-warehouse building destroyed by a Russian missile in Kharkiv. This identifies the Dec. 16 22:11 district-level recovery as the third industrial-site fatality."
+      },
+      {
+        "source_id": "KHA-OVA-KYIVSKYI-INDUSTRIAL-FOURTH-DEATH-2026-12-17-1957",
+        "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-17T19:57:00+02:00",
+        "url": "https://t.me/synegubov/28767",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Synehubov reported that the 57-year-old man rescued from rubble that morning died in hospital that evening."
+      },
+      {
+        "source_id": "KHA-UKRINFORM-KYIVSKYI-FOURTH-DEATH-2026-12-17-1957",
+        "publisher": "Ukrinform, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-17T19:57:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4196469-u-harkovi-pomer-se-odin-postrazdalij-vnaslidok-vcorasnoi-ataki-rf.html",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death of the 57-year-old man rescued from rubble in Kyivsky district on Dec. 17; the earlier Dec. 17 rescue report identifies the site as the production-and-warehouse building."
+      },
+      {
+        "source_id": "KHA-INTERFAX-KYIVSKYI-FOURTH-DEATH-2026-12-17-1958",
+        "publisher": "Interfax-Ukraine, citing Kharkiv Regional Military Administration head Oleh Synehubov",
+        "source_type": "news_report",
+        "published_at": "2026-12-17T19:58:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1254266-amp.html",
+        "supports": [
+          "death_count",
+          "incident_identity",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death of the 57-year-old man rescued that morning and states that the citywide death toll from the Dec. 16 attacks had risen to six."
       }
     ],
     "last_verified_date": "2026-12-17",
@@ -19954,6 +20002,20 @@
           "KHA-NV-KYIVSKYI-RUBBLE-RECOVERY-2026-12-16-2357",
           "KHA-OVA-KYIVSKYI-INDUSTRIAL-THIRD-DEATH-2026-12-17-0929",
           "KHA-UP-INDUSTRIAL-THIRD-DEATH-2026-12-17-0936"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-004",
+        "recorded_at": "2026-12-17T19:58:00+02:00",
+        "old_value": 3,
+        "new_value": 4,
+        "reason": "Added the 57-year-old man rescued from rubble at the production-and-warehouse building on Dec. 17, who died in hospital that evening. Synehubov's official Telegram post, Ukrinform and Interfax-Ukraine confirm the death; Ukrinform's earlier Dec. 17 rescue report identifies the site as the enterprise. The citywide toll from the Dec. 16 attacks was reported as six; only this newly linked, incident-level death is added here, and the remaining aggregate difference is not assigned to a separate incident without evidence. The provisional public minimum rises from ≥590 to ≥591.",
+        "source_ids": [
+          "KHA-OVA-KYIVSKYI-INDUSTRIAL-FOURTH-DEATH-2026-12-17-1957",
+          "KHA-UKRINFORM-KYIVSKYI-FOURTH-DEATH-2026-12-17-1957",
+          "KHA-INTERFAX-KYIVSKYI-FOURTH-DEATH-2026-12-17-1958"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"

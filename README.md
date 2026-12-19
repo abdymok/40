@@ -25,3 +25,15 @@ Do not rename this repository, move its datasets or migrate evidence-media paths
 ## Legacy mural notes
 
 The earlier root README described a separate 40-slide mural. Its deployment and interaction notes have been preserved in [MURAL-DEPLOYMENT.md](MURAL-DEPLOYMENT.md) rather than discarded.
+
+
+## Public pages in this repository
+
+The following Collection destinations are served from this repository:
+
+- [Chronology](https://abdymok.github.io/40/articles/critical-infrastructure-damage.html) — `articles/critical-infrastructure-damage.html`.
+- [Dnipro](https://abdymok.github.io/40/dnipro/) — `dnipro/index.html`.
+- [Forty](https://abdymok.github.io/40/mural-1-40/) — `mural-1-40/index.html`.
+- [Monowheelers](https://abdymok.github.io/40/running.html) — `running.html`.
+
+These are separate public views within one repository, not separate repositories. Keep their established paths stable. The chronology, datasets and evidence records remain the authoritative project materials; the visual pages should not be treated as substitutes for those records.

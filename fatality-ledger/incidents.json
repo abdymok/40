@@ -20657,5 +20657,68 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-CHE-CHERKASY-2026-12-19-OVERNIGHT-ATTACK",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Cherkasy",
+      "district": null,
+      "region": "Cherkasy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces attacked Cherkasy overnight into Dec. 19, killing a 65-year-old man and damaging residential buildings; the regional administration also reported damage to a critical-infrastructure facility in Cherkasy district and a private enterprise in Uman district.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "CHE-OVA-TABURETS-2026-12-19-0514",
+        "publisher": "Ihor Taburets, head of Cherkasy Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-19T05:14:00+02:00",
+        "url": "https://t.me/cherkaskaODA/27118",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Taburets reported that a 65-year-old man was recovered dead from the rubble of a house in Cherkasy after the overnight attack. He also reported four injuries and damage at separate sites in Cherkasy, Cherkasy district and Uman district."
+      },
+      {
+        "source_id": "CHE-RBC-2026-12-19-0918",
+        "publisher": "RBC-Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T09:18:00+02:00",
+        "url": "https://newsukraine.rbc.ua/news/russia-attacks-cherkasy-region-with-drones-1797663327.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the fatality and damage details, citing Taburets. One injured person was hospitalized and three were treated at the scene; injuries are not included in the fatality count."
+      }
+    ],
+    "last_verified_date": "2026-12-19",
+    "revision_history": [
+      {
+        "revision_id": "UA-CHE-CHERKASY-2026-12-19-OVERNIGHT-ATTACK-REV-001",
+        "recorded_at": "2026-12-19T09:18:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 19 overnight attack on Cherkasy. Taburets's official Telegram post and RBC-Ukraine establish the death of a 65-year-old man. This is a separate incident from the Dec. 19 Zaporizhia fatality. The provisional public civilian minimum rises from ≥595 to ≥596 through Dec. 19; injuries are excluded.",
+        "source_ids": [
+          "CHE-OVA-TABURETS-2026-12-19-0514",
+          "CHE-RBC-2026-12-19-0918"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

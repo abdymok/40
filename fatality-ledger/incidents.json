@@ -20594,5 +20594,68 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Zaporizhia's Voznesenivsky district on Dec. 19 killed a 44-year-old man, according to Zaporizhia Regional Military Administration head Mykhailo Semikin. The attack damaged a multi-storey residential building and caused a fire.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
+        "publisher": "Mykhailo Semikin, acting head of Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-19T01:25:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70149",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Semikin reported that a 44-year-old man was killed in the attack on Voznesenivsky district. His preceding updates described damage to a multi-storey residential building and a fire. Three injuries reported in the same update sequence are not included in the fatality count."
+      },
+      {
+        "source_id": "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202",
+        "publisher": "Interfax-Ukraine, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T02:02:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1255004.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that a 44-year-old man was killed in the overnight attack on Voznesenivsky district, citing Semikin. The report confirms three injured people; injuries are not included in the fatality count."
+      }
+    ],
+    "last_verified_date": "2026-12-19",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE-REV-001",
+        "recorded_at": "2026-12-19T02:02:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 19 attack on Zaporizhia's Voznesenivsky district. Semikin's official Telegram post and Interfax-Ukraine establish the death of a 44-year-old man. This is distinct from the separate Dniprovsky-district attack reported earlier that night, which damaged three private houses and caused a fire but did not report a death. The provisional public civilian minimum rises from ≥594 through Dec. 17 to ≥595 through Dec. 19.",
+        "source_ids": [
+          "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
+          "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

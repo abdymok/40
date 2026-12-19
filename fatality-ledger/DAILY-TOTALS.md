@@ -76,4 +76,5 @@ This table aggregates the final documented-death values in `incidents.json` by i
 | 2026-12-15 | 5 | 11 |
 | 2026-12-16 | 7 | 13 |
 | **2026-12-17** | 3 | 3 |
-| **Total** | **274** | **644** |
+| 2026-12-19 | 1 | 1 |
+| **Total** | **275** | **645** |

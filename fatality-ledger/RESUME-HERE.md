@@ -1,18 +1,26 @@
-# Reconciliation resume marker — 18 December 2026
+# Reconciliation resume marker — 19 December 2026
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 274 incident records
-- 644 final documented deaths
-- 837 source records
-- 358 revision records
-- Latest incident date: Dec. 17, 2026
-- Provisional public minimum: ≥594 through Dec. 17, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (644 − 594).
+- 275 incident records
+- 645 final documented deaths
+- 839 source records
+- 359 revision records
+- Latest incident date: Dec. 19, 2026
+- Provisional public minimum: ≥595 through Dec. 19, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (645 − 595).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 19 Zaporizhia fatality — Stage 386
+
+- Semikin reported that a 44-year-old man was killed in an attack on Zaporizhia's Voznesenivsky district. The official Telegram post is [here](https://t.me/zoda_gov_ua/70149); Interfax-Ukraine corroborated the report at 02:02 [here](https://interfax.com.ua/news/general/1255004.html).
+- The same overnight reporting sequence described a separate attack in Dniprovsky district, damaging three private houses and causing a fire. The fatality is assigned only to the Voznesenivsky incident.
+- One civilian death is added to the provisional public minimum, from ≥594 through Dec. 17 to **≥595 through Dec. 19**. Injuries are excluded.
+- Inventory: 275 records / 645 final documented deaths / 839 sources / 359 revisions. Raw difference: 50 (645 − 595).
+- See [Stage 386](STAGE-386-CHECKPOINT.md).
 
 ## Dec. 17 Donetsk region fatalities — Stage 385
 

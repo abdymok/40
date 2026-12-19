@@ -5,14 +5,23 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 275 incident records
-- 645 final documented deaths
-- 839 source records
-- 359 revision records
+- 276 incident records
+- 646 final documented deaths
+- 841 source records
+- 360 revision records
 - Latest incident date: Dec. 19, 2026
-- Provisional public minimum: ≥595 through Dec. 19, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (645 − 595).
+- Provisional public minimum: ≥596 through Dec. 19, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (646 − 596).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+
+## Dec. 19 Cherkasy fatality — Stage 387
+
+- Taburets reported that a 65-year-old man was killed in Cherkasy when a house caught fire after an aerial target fell during the overnight attack. Four people were injured; one was hospitalized and three treated at the scene. Injuries are excluded.
+- The same regional report records damage to at least three houses and destruction of another in Cherkasy, broken windows in five apartment buildings, damage to a critical-infrastructure facility in Cherkasy district, and damage to a private civilian enterprise in Uman district.
+- Primary source: [Ihor Taburets, official Telegram post 27118](https://t.me/cherkaskaODA/27118), Dec. 19, 05:14 Kyiv time. Corroboration: [RBC-Ukraine](https://newsukraine.rbc.ua/news/russia-attacks-cherkasy-region-with-drones-1797663327.html), Dec. 19, 09:18.
+- One civilian death is added to the provisional public minimum, from ≥595 to **≥596 through Dec. 19**. This is separate from the Zaporizhia fatality.
+- Inventory: 276 records / 646 final documented deaths / 841 sources / 360 revisions. Raw difference: 50 (646 − 596).
+- See [Stage 387](STAGE-387-CHECKPOINT.md).
 
 ## Dec. 19 Zaporizhia fatality — Stage 386
 

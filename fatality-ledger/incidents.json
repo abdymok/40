@@ -20720,5 +20720,81 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Two people were killed in separate Russian attacks on Zaporizhia on Dec. 19, according to Governor Mykhailo Semikin as reported by Reuters. A DSNS update published shortly after midnight reported a combined toll of three deaths and 20 injuries from Russian airstrikes; the previously recorded man killed in the late-evening Dec. 18 attack is the Friday fatality in the two-day sequence. Residential buildings were damaged by blast waves and debris, and eight passenger cars burned at two locations. The available reports do not identify the two Saturday victims or specify their districts.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-DSNS-2026-12-20-0026-AGGREGATE",
+        "publisher": "State Emergency Service of Ukraine (DSNS)",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-20T00:26:00+02:00",
+        "url": "https://t.me/dsns_telegram",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "location"
+        ],
+        "notes": "DSNS reported three people killed and 20 injured in Russian airstrikes on Zaporizhia, with residential buildings damaged, eight passenger cars burned at two locations, and rescue operations completed. The post does not identify the victims or disaggregate the deaths by incident. Reuters separately reports two deaths on Saturday and one on Friday; the earlier Friday fatality is already recorded. Injuries are excluded."
+      },
+      {
+        "source_id": "ZAP-REUTERS-2026-12-19-TWO-SATURDAY-DEATHS",
+        "publisher": "Reuters, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T23:32:00+02:00",
+        "url": "https://www.reuters.com/world/russian-shelling-kills-two-ukraines-zaporizhzhia-governor-says-2026-12-19/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reuters reports two people killed in two incidents in Zaporizhia on Saturday, Dec. 19, and one person killed there on Friday, Dec. 18. The earlier Friday fatality is already represented by the separate 44-year-old-man record. The two Saturday victims are not identified in the report."
+      },
+      {
+        "source_id": "ZAP-KI-2026-12-20-0353-AGGREGATE",
+        "publisher": "The Kyiv Independent",
+        "source_type": "news_report",
+        "published_at": "2026-12-20T03:53:00+02:00",
+        "url": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "corroboration",
+          "verification_status"
+        ],
+        "notes": "Reports the DSNS/Interior Ministry aggregate of three killed and 20 injured on Dec. 19, while noting that it was not immediately clear whether casualties from earlier reported attacks were included. This uncertainty is retained; the two additional deaths are separately supported by Reuters' report of two deaths on Saturday."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS-REV-001",
+        "recorded_at": "2026-12-20T04:05:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in separate attacks on Zaporizhia on Saturday, Dec. 19. Reuters, citing regional administration head Mykhailo Semikin, reports two people killed in two incidents on Saturday and one killed on Friday, Dec. 18. The Friday death is already recorded separately as the 44-year-old man killed in the late-evening Voznesenivsky attack. DSNS's Dec. 20, 00:26 update reports a combined toll of three killed and 20 injured; The Kyiv Independent notes that overlap with earlier reported attacks was not fully clear. The two Saturday deaths are therefore added once, without assigning names or districts not supplied by the sources. The provisional public minimum rises from ≥596 to ≥598 through Dec. 19. Injuries are excluded.",
+        "source_ids": [
+          "ZAP-DSNS-2026-12-20-0026-AGGREGATE",
+          "ZAP-REUTERS-2026-12-19-TWO-SATURDAY-DEATHS",
+          "ZAP-KI-2026-12-20-0353-AGGREGATE"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

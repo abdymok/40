@@ -20,7 +20,7 @@ Reuters separately reported that two people were killed in two incidents in Zapo
 - Add a concise chronology follow-up under Dec. 19, with the DSNS publication time (Dec. 20, 00:26) shown as the source time.
 
 Primary source: [DSNS Ukraine, official Telegram channel](https://t.me/dsns_telegram), Dec. 20, 00:26 Kyiv time.  
-Corroboration: [Reuters, Dec. 19, 23:32 Kyiv time](​https://www.reuters.com/world/russian-shelling-kills-two-ukraines-zaporizhzhia-governor-says-2026-12-19/), reporting two deaths on Saturday and one on Friday; [The Kyiv Independent, Dec. 20, 03:53](​https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/), reporting the DSNS/Interior Ministry aggregate and noting uncertainty about overlap with earlier reports.
+Corroboration: [Reuters, Dec. 19, 23:32 Kyiv time](https://www.reuters.com/world/russian-shelling-kills-two-ukraines-zaporizhzhia-governor-says-2026-12-19/), reporting two deaths on Saturday and one on Friday; [The Kyiv Independent, Dec. 20, 03:53](https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/), reporting the DSNS/Interior Ministry aggregate and noting uncertainty about overlap with earlier reports.
 
 ## Count movement
 

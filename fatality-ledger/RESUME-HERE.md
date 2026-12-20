@@ -14,6 +14,14 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Raw ledger-minus-public arithmetic difference: 50 (648 − 598).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
 
+## Dec. 19 Zaporizhia additional fatalities — Stage 388
+
+- DSNS reported three people killed and 20 injured in a Dec. 20, 00:26 update. Reuters separately reported two deaths in two Zaporizhia incidents on Saturday, Dec. 19, and one death on Friday, Dec. 18.
+- The Friday fatality is already recorded as the 44-year-old man killed in the late-evening Voznesenivsky attack. Add only the two Saturday deaths, recorded at city level because the available reports do not identify the victims or districts.
+- The Kyiv Independent noted that overlap between the DSNS aggregate and earlier reported casualties was not fully clear. The DSNS aggregate is retained as corroboration, not added as three additional deaths. Injuries are excluded.
+- The provisional public minimum rises from ≥596 to **≥598 through Dec. 19**. Inventory: 277 records / 648 final documented deaths / 844 sources / 361 revisions; raw difference 50.
+- See [Stage 388](STAGE-388-CHECKPOINT.md).
+
 ## Dec. 19 Cherkasy fatality — Stage 387
 
 - Taburets reported that a 65-year-old man was killed in Cherkasy when a house caught fire after an aerial target fell during the overnight attack. Four people were injured; one was hospitalized and three treated at the scene. Injuries are excluded.

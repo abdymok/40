@@ -20396,6 +20396,52 @@
     ]
   },
   {
+    "incident_id": "UA-ZAP-VESELIANKA-2026-12-16-ATTACK-WOMAN-KILLED",
+    "incident_date": "2026-12-16",
+    "location": {
+      "settlement": "Veselianka",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Veselianka, Zaporizhia district, on Dec. 16 killed a woman, according to the regional police. She was one of four people reported killed across Zaporizhia region that day; the other three deaths are already recorded separately.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-POLICE-VESELIANKA-2026-12-17-1024",
+        "publisher": "National Police of Ukraine, Zaporizhia regional police",
+        "source_type": "official_statement",
+        "published_at": "2026-12-17T10:24:00+02:00",
+        "url": "https://zp.npu.gov.ua/news/na-zaporizhzhi-vnaslidok-rosiiskykh-obstriliv-zahynulo-chetvero-liudei-v-tomu-chysli-10-richna-divchynka-shche-34-liudyny-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-armii-rf",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The police report identifies four deaths across Zaporizhia region on Dec. 16: a woman in Zaporizhia city, a 10-year-old girl in Stepne, a woman in Veselianka and a man in Mariivka. The other three deaths are already represented in the ledger."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-VESELIANKA-2026-12-16-ATTACK-WOMAN-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "ZAP-POLICE-VESELIANKA-2026-12-17-1024"
+        ],
+        "ledger_effective_at": "2026-12-16",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
     "incident_date": "2026-12-16",
     "location": {
@@ -20453,52 +20499,6 @@
           "ZAP-INTERFAX-DNIPROVSKY-2026-12-16-2022"
         ],
         "ledger_effective_at": "2026-12-16",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN",
-    "incident_date": "2026-12-17",
-    "location": {
-      "settlement": "Ploske",
-      "district": "Velykyi Burluk community, Kupiansk district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "Russian attacks on Kharkiv and eight settlements in Kharkiv region during the preceding day killed an 86-year-old man in Ploske, Velykyi Burluk community. A 66-year-old man was injured there and a 43-year-old man in Kharkiv. Private houses, cars and a warehouse were also damaged in several settlements.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828",
-        "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-18T08:28:00+02:00",
-        "url": "https://t.me/synegubov/28769",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Synehubov reported one person killed and two injured in attacks on Kharkiv and eight settlements over the preceding day. He identified the person killed as an 86-year-old man in Ploske and did not give the exact time of the fatal strike."
-      }
-    ],
-    "last_verified_date": "2026-12-18",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN-REV-001",
-        "recorded_at": "2026-12-18T08:28:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the 86-year-old man reported killed in Ploske during attacks over the preceding day. Synehubov's official Dec. 18 update identifies the victim and location. This distinct death was not included in the previous provisional public minimum of ≥591 through Dec. 16; the minimum rises to ≥592 through Dec. 17. The report does not specify the exact time of the fatal strike.",
-        "source_ids": [
-          "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828"
-        ],
-        "ledger_effective_at": "2026-12-17",
         "revision_type": "fatality_count"
       }
     ]
@@ -20596,64 +20596,295 @@
     ]
   },
   {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE",
-    "incident_date": "2026-12-19",
+    "incident_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN",
+    "incident_date": "2026-12-17",
     "location": {
-      "settlement": "Zaporizhia",
-      "district": "Voznesenivsky district",
-      "region": "Zaporizhia region",
+      "settlement": "Ploske",
+      "district": "Velykyi Burluk community, Kupiansk district",
+      "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on Zaporizhia's Voznesenivsky district on Dec. 19 killed a 44-year-old man, according to Zaporizhia Regional Military Administration head Mykhailo Semikin. The attack damaged a multi-storey residential building and caused a fire.",
+    "incident_description": "Russian attacks on Kharkiv and eight settlements in Kharkiv region during the preceding day killed an 86-year-old man in Ploske, Velykyi Burluk community. A 66-year-old man was injured there and a 43-year-old man in Kharkiv. Private houses, cars and a warehouse were also damaged in several settlements.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828",
+        "publisher": "Oleh Synehubov, head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-18T08:28:00+02:00",
+        "url": "https://t.me/synegubov/28769",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Synehubov reported one person killed and two injured in attacks on Kharkiv and eight settlements over the preceding day. He identified the person killed as an 86-year-old man in Ploske and did not give the exact time of the fatal strike."
+      }
+    ],
+    "last_verified_date": "2026-12-18",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN-REV-001",
+        "recorded_at": "2026-12-18T08:28:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the 86-year-old man reported killed in Ploske during attacks over the preceding day. Synehubov's official Dec. 18 update identifies the victim and location. This distinct death was not included in the previous provisional public minimum of ≥591 through Dec. 16; the minimum rises to ≥592 through Dec. 17. The report does not specify the exact time of the fatal strike.",
+        "source_ids": [
+          "KHA-OVA-PLOSKE-2026-12-17-86YO-2026-12-18-0828"
+        ],
+        "ledger_effective_at": "2026-12-17",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-KRAMATORSK-2026-12-18-ATTACK-TWO-KILLED",
+    "incident_date": "2026-12-18",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Kramatorsk on Dec. 18 killed two people, according to Donetsk regional authorities and police.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-KRAMATORSK-POLICE-2026-12-19-1030",
+        "publisher": "National Police of Ukraine, Donetsk regional police",
+        "source_type": "official_statement",
+        "published_at": "2026-12-19T10:30:00+02:00",
+        "url": "https://npu.gov.ua/news/chetvero-zahyblykh-i-15-poranenykh-sered-nykh-dvoie-ditei-naslidky-rosiiskykh-atak-na-donechchyni-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The police report says Russian drone attacks killed two people in Kramatorsk on Dec. 18."
+      },
+      {
+        "source_id": "DON-KRAMATORSK-LB-2026-12-19-0903",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T09:03:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/19/55282_four_killed_15_injured_russian.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports two people killed in Kramatorsk on Dec. 18."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-12-18-ATTACK-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added 2 civilian deaths in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "DON-KRAMATORSK-POLICE-2026-12-19-1030",
+          "DON-KRAMATORSK-LB-2026-12-19-0903"
+        ],
+        "ledger_effective_at": "2026-12-18",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-PRELESNE-2026-12-18-AIRSTRIKE-ONE-KILLED",
+    "incident_date": "2026-12-18",
+    "location": {
+      "settlement": "Prelesne",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike on Prelesne in Donetsk region on Dec. 18 killed one person, according to Donetsk regional authorities and police.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
-        "publisher": "Mykhailo Semikin, acting head of Zaporizhia Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-19T01:25:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/70149",
+        "source_id": "DON-PRELESNE-POLICE-2026-12-19-1030",
+        "publisher": "National Police of Ukraine, Donetsk regional police",
+        "source_type": "official_statement",
+        "published_at": "2026-12-19T10:30:00+02:00",
+        "url": "https://npu.gov.ua/news/chetvero-zahyblykh-i-15-poranenykh-sered-nykh-dvoie-ditei-naslidky-rosiiskykh-atak-na-donechchyni-za-dobu",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_status"
+          "victim_status",
+          "location"
         ],
-        "notes": "Semikin reported that a 44-year-old man was killed in the attack on Voznesenivsky district. His preceding updates described damage to a multi-storey residential building and a fire. Three injuries reported in the same update sequence are not included in the fatality count."
+        "notes": "The police report identifies one person killed in Prelesne on Dec. 18."
       },
       {
-        "source_id": "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202",
-        "publisher": "Interfax-Ukraine, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_id": "DON-PRELESNE-LB-2026-12-19-0903",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "news_report",
-        "published_at": "2026-12-19T02:02:00+02:00",
-        "url": "https://interfax.com.ua/news/general/1255004.html",
+        "published_at": "2026-12-19T09:03:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/19/55282_four_killed_15_injured_russian.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
           "victim_status",
-          "corroboration"
+          "location"
         ],
-        "notes": "Reports that a 44-year-old man was killed in the overnight attack on Voznesenivsky district, citing Semikin. The report confirms three injured people; injuries are not included in the fatality count."
+        "notes": "Reports one person killed in Prelesne on Dec. 18."
       }
     ],
-    "last_verified_date": "2026-12-19",
+    "last_verified_date": "2026-12-20",
     "revision_history": [
       {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE-REV-001",
-        "recorded_at": "2026-12-19T02:02:00+02:00",
+        "revision_id": "UA-DON-PRELESNE-2026-12-18-AIRSTRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in the Dec. 19 attack on Zaporizhia's Voznesenivsky district. Semikin's official Telegram post and Interfax-Ukraine establish the death of a 44-year-old man. This is distinct from the separate Dniprovsky-district attack reported earlier that night, which damaged three private houses and caused a fire but did not report a death. The provisional public civilian minimum rises from ≥594 through Dec. 17 to ≥595 through Dec. 19.",
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
         "source_ids": [
-          "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
-          "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202"
+          "DON-PRELESNE-POLICE-2026-12-19-1030",
+          "DON-PRELESNE-LB-2026-12-19-0903"
         ],
-        "ledger_effective_at": "2026-12-19",
+        "ledger_effective_at": "2026-12-18",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-18-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-18",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on Sloviansk on Dec. 18 killed one person, according to Donetsk regional authorities and police.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-POLICE-2026-12-19-1030",
+        "publisher": "National Police of Ukraine, Donetsk regional police",
+        "source_type": "official_statement",
+        "published_at": "2026-12-19T10:30:00+02:00",
+        "url": "https://npu.gov.ua/news/chetvero-zahyblykh-i-15-poranenykh-sered-nykh-dvoie-ditei-naslidky-rosiiskykh-atak-na-donechchyni-za-dobu",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The police report identifies one person killed in Sloviansk on Dec. 18."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-LB-2026-12-19-0903",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T09:03:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/19/55282_four_killed_15_injured_russian.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports one person killed in Sloviansk on Dec. 18."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-18-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "DON-SLOVIANSK-POLICE-2026-12-19-1030",
+          "DON-SLOVIANSK-LB-2026-12-19-0903"
+        ],
+        "ledger_effective_at": "2026-12-18",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-SUMY-MYROPILLIA-2026-12-18-GUIDED-BOMB-TWO-KILLED",
+    "incident_date": "2026-12-18",
+    "location": {
+      "settlement": "Myropillia",
+      "district": "Sumy district",
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian guided aerial bomb strike on the Myropillia community on Dec. 18 killed a 61-year-old man and a 63-year-old woman, according to the Sumy Regional Military Administration.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "SUMY-MYROPILLIA-UKRINFORM-2026-12-19-0858",
+        "publisher": "Ukrinform, citing Sumy Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T08:58:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4196936-na-sumsini-minuloi-dobi-cerez-rosijski-obstrili-zaginuli-dvoe-ludej-e-postrazdali.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a guided aerial bomb killed a 61-year-old man and a 63-year-old woman in Myropillia community on Dec. 18."
+      },
+      {
+        "source_id": "SUMY-MYROPILLIA-LB-2026-12-19-0914",
+        "publisher": "LB.ua, citing Sumy Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T09:14:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/19/55284_russian_aerial_bomb_kills_two.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports two people killed and a 38-year-old man injured in the guided aerial bomb strike on Myropillia community."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-SUMY-MYROPILLIA-2026-12-18-GUIDED-BOMB-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added 2 civilian deaths in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "SUMY-MYROPILLIA-UKRINFORM-2026-12-19-0858",
+          "SUMY-MYROPILLIA-LB-2026-12-19-0914"
+        ],
+        "ledger_effective_at": "2026-12-18",
         "revision_type": "fatality_count"
       }
     ]
@@ -20715,6 +20946,160 @@
         "source_ids": [
           "CHE-OVA-TABURETS-2026-12-19-0514",
           "CHE-RBC-2026-12-19-0918"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-ADAMIVKA-2026-12-19-DRONE-ONE-KILLED",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Adamivka",
+      "district": "Sviatohirsk community, Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian FPV drone strikes near Adamivka in Sviatohirsk community on Dec. 19 killed one person, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "DON-ADAMIVKA-UA-NEWS-2026-12-20-1051",
+        "publisher": "UA.NEWS, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-20T10:51:00+02:00",
+        "url": "https://ua.news/en/war-vs-rf/rosiiani-vbili-dvokh-zhiteliv-donechchini-ta-poranili-shche-piatokh",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports one person killed near Adamivka in Sviatohirsk community during attacks on Dec. 19."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-ADAMIVKA-2026-12-19-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "DON-ADAMIVKA-UA-NEWS-2026-12-20-1051"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-DRUZHKIVKA-2026-12-19-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Druzhkivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian shelling of Druzhkivka on Dec. 19 killed one resident, according to Donetsk Regional Military Administration head Vadym Filashkin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "DON-DRUZHKIVKA-UA-NEWS-2026-12-20-1051",
+        "publisher": "UA.NEWS, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-20T10:51:00+02:00",
+        "url": "https://ua.news/en/war-vs-rf/rosiiani-vbili-dvokh-zhiteliv-donechchini-ta-poranili-shche-piatokh",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports one civilian killed in Druzhkivka during attacks on Dec. 19."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-DRUZHKIVKA-2026-12-19-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "DON-DRUZHKIVKA-UA-NEWS-2026-12-20-1051"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHE-KHERSON-2026-12-19-DNIPROVSKY-ARTILLERY-WOMAN-KILLED",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Kherson",
+      "district": "Dniprovsky district",
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian artillery attack in Kherson's Dniprovsky district on Dec. 19 killed a 60-year-old woman, according to the Kherson Regional Prosecutor's Office. An initial drone attribution was later corrected by the prosecutor's office to artillery.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KHERSON-DNIPROVSKY-INTERFAX-2026-12-19-1347",
+        "publisher": "Interfax-Ukraine, citing Kherson Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T13:47:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1255078.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 60-year-old woman was killed in Kherson's Dniprovsky district. The initial description attributed the attack to a drone; a later prosecutor's-office clarification, reported by Ukrinform, identified artillery fire."
+      },
+      {
+        "source_id": "KHERSON-DNIPROVSKY-UKRINFORM-2026-12-19-1449",
+        "publisher": "Ukrinform, citing Kherson Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T14:49:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4197044-russians-shell-kherson-killing-60yearold-woman.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports the prosecutor's office's updated clarification that the 60-year-old woman was killed by artillery, correcting the earlier unconfirmed drone attribution."
+      }
+    ],
+    "last_verified_date": "2026-12-20",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-KHERSON-2026-12-19-DNIPROVSKY-ARTILLERY-WOMAN-KILLED-REV-001",
+        "recorded_at": "2026-12-20T13:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added 1 civilian death in this identifiable incident during the Dec. 20 reconciliation. This raises the provisional public minimum from ≥598 through Dec. 19 to ≥608 through Dec. 20. This record is counted once; injuries and unresolved overlapping aggregates are excluded.",
+        "source_ids": [
+          "KHERSON-DNIPROVSKY-INTERFAX-2026-12-19-1347",
+          "KHERSON-DNIPROVSKY-UKRINFORM-2026-12-19-1449"
         ],
         "ledger_effective_at": "2026-12-19",
         "revision_type": "fatality_count"
@@ -20791,6 +21176,69 @@
           "ZAP-DSNS-2026-12-20-0026-AGGREGATE",
           "ZAP-REUTERS-2026-12-19-TWO-SATURDAY-DEATHS",
           "ZAP-KI-2026-12-20-0353-AGGREGATE"
+        ],
+        "ledger_effective_at": "2026-12-19",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE",
+    "incident_date": "2026-12-19",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Zaporizhia's Voznesenivsky district on Dec. 19 killed a 44-year-old man, according to Zaporizhia Regional Military Administration head Mykhailo Semikin. The attack damaged a multi-storey residential building and caused a fire.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
+        "publisher": "Mykhailo Semikin, acting head of Zaporizhia Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-19T01:25:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70149",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Semikin reported that a 44-year-old man was killed in the attack on Voznesenivsky district. His preceding updates described damage to a multi-storey residential building and a fire. Three injuries reported in the same update sequence are not included in the fatality count."
+      },
+      {
+        "source_id": "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202",
+        "publisher": "Interfax-Ukraine, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-19T02:02:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1255004.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that a 44-year-old man was killed in the overnight attack on Voznesenivsky district, citing Semikin. The report confirms three injured people; injuries are not included in the fatality count."
+      }
+    ],
+    "last_verified_date": "2026-12-19",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE-REV-001",
+        "recorded_at": "2026-12-19T02:02:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 19 attack on Zaporizhia's Voznesenivsky district. Semikin's official Telegram post and Interfax-Ukraine establish the death of a 44-year-old man. This is distinct from the separate Dniprovsky-district attack reported earlier that night, which damaged three private houses and caused a fire but did not report a death. The provisional public civilian minimum rises from ≥594 through Dec. 17 to ≥595 through Dec. 19.",
+        "source_ids": [
+          "ZAP-OVA-VOZNESENIVSKY-2026-12-19-0125",
+          "ZAP-INTERFAX-VOZNESENIVSKY-2026-12-19-0202"
         ],
         "ledger_effective_at": "2026-12-19",
         "revision_type": "fatality_count"

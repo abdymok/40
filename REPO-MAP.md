@@ -16,7 +16,7 @@ One repository, one job. Keep the current public URLs and source history stable 
 | [`mural`](https://github.com/abdymok/mural) | The Wall — living visual archive. | Canonical Wall home. Main has `index.html`, 67 image assets and 67 embedded Substack post links selected from the 1,702-post archive. README added. Live site: https://abdymok.github.io/mural/. It does not consume the four JSON datasets. |
 | [`ukraine_war_atlas`](https://github.com/abdymok/ukraine_war_atlas) | Geographic atlas and regional pin visualization. | Keep separate from chronology and fatality source records. |
 | `ukraine-war-register` | Private working notes, audits and reconciliation workspace. | Do not treat as the public source of record. |
-| `abdymok-master-context` | Possible cross-project map/context repository. | Inspect before deciding whether it duplicates this map. |
+| `abdymok-master-context` | Private cross-project context repository. | Keep private; OneDrive is the canonical working copy. Do not publish a public link. |
 
 ## Views and unresolved inventory
 

@@ -1,0 +1,16 @@
+{
+  "retrieved_at_utc": "2026-12-20T10:07:05.539355Z",
+  "retrieved_at_kyiv": "2026-12-20T12:07:05.539355+02:00",
+  "publisher": "Kyiv City Department of Municipal Security",
+  "authentication": "none",
+  "credential_used": false,
+  "source_url": "https://data.kyivcity.gov.ua/api/action/datastore_search?resource_id=cbf3758e-031c-42b0-a477-e731cd79b261&limit=1000&offset=0",
+  "dataset": "airAlertHistory-catalogue",
+  "resource_id": "cbf3758e-031c-42b0-a477-e731cd79b261",
+  "http_status": "200",
+  "content_type": "application/json;charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "response_bytes": 883,
+  "response_sha256": "3453308fbca44d9c42f5177191458964a2841bb4f1862971f06b8b5d1bc35acd"
+}

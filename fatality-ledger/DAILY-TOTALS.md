@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 19, 2026.
+Position as of Dec. 20, 2026.
 
-This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 276 incident records and totals 646 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥596 through Dec. 19. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske railway death is classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train on the Prydniprovska Railway. The railway attack was first reported by Hanzha on Dec. 15 at 20:08 and the death was confirmed in his Dec. 16, 07:32 regional summary. The two deaths in that summary are the railway employee and the 37-year-old Dnipro woman already recorded separately. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum. The Dec. 16 Kharkiv enterprise incident now records four deaths after a 57-year-old man rescued from rubble on Dec. 17 died in hospital that evening. The Dec. 17 Ploske incident records one civilian death reported by Synehubov on Dec. 18; Filashkin’s Dec. 18 Donetsk region report adds one death each in Sloviansk and Troitske. Exact strike times and victim identities were not specified. The official citywide toll for the Dec. 16 Kharkiv attacks was reported as six; the remaining aggregate difference is not assigned to a separate incident without evidence.
+This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 277 incident records and totals 648 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥598 through Dec. 19. The two figures have different scope and membership and must not be treated as interchangeable. The Kamianske railway death is classified as civilian after Ukrzaliznytsia identified the victim as an assistant driver of a commuter electric train on the Prydniprovska Railway. The railway attack was first reported by Hanzha on Dec. 15 at 20:08 and the death was confirmed in his Dec. 16, 07:32 regional summary. The two deaths in that summary are the railway employee and the 37-year-old Dnipro woman already recorded separately. The one Izium death remains unresolved as to civilian or military status and is excluded from the public civilian minimum. The Dec. 16 Kharkiv enterprise incident now records four deaths after a 57-year-old man rescued from rubble on Dec. 17 died in hospital that evening. The Dec. 17 Ploske incident records one civilian death reported by Synehubov on Dec. 18; Filashkin’s Dec. 18 Donetsk region report adds one death each in Sloviansk and Troitske. Exact strike times and victim identities were not specified. The official citywide toll for the Dec. 16 Kharkiv attacks was reported as six; the remaining aggregate difference is not assigned to a separate incident without evidence. The Dec. 20 DSNS update reported three deaths and 20 injuries in Zaporizhia; Reuters separately reported two deaths on Dec. 19 and one on Dec. 18. The earlier Dec. 18 death is already recorded, so only the two Saturday deaths are added.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -76,5 +76,5 @@ This table aggregates the final documented-death values in `incidents.json` by i
 | 2026-12-15 | 5 | 11 |
 | 2026-12-16 | 7 | 13 |
 | **2026-12-17** | 3 | 3 |
-| 2026-12-19 | 2 | 2 |
-| **Total** | **276** | **646** |
+| 2026-12-19 | 3 | 4 |
+| **Total** | **277** | **648** |

@@ -35,6 +35,10 @@ The chronology has reached an established editorial and visual format. Treat tha
 - A proposed improvement should have a clear benefit, be checked against the live desktop and mobile presentation where possible, and leave unrelated parts of the page untouched. If the benefit is marginal or uncertain, leave the existing implementation alone.
 - The priority is the record: timely and well-sourced entries, reasonable fatality and Kyiv alert accounting, transparent corrections, and a dependable page. Do not let cosmetic work delay substantive reporting.
 
+### Canonical landing page
+
+- The live `abdymok.github.io` repository's `main/index.html` is the canonical landing page. Keep `new_landing_page/main/index.html` byte-for-byte identical to it; sync the latter from the live file when it changes. This is a repository-maintenance rule only: do not change the visitor-facing live page as part of the sync.
+
 ## Names, monikers, and recurring motifs
 
 - `ukraine@war` and `abdymok` (with the `y` rendered red where the design calls for it) are interchangeable monikers for the same body of work, not separate brands or projects.

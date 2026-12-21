@@ -83,3 +83,8 @@ Three further initial entries were checked against contemporaneous reporting: Um
 ## Initial-record source-review batch 4 — Dec. 21
 
 Seven further initial records were checked against contemporaneous reporting. The batch includes the Oct. 9 Kramatorsk residential FPV death; the six-death Nova Vodolaha park incident, including the later hospital death; the Oct. 21 Druzhkivka FPV death; the two deaths in the Komyshuvakha–Shchaslyve civilian-car strike; the Kushuhum guided-bomb death; the separate Oct. 22 02:20 Kramatorsk private-house death; and the Oct. 26 Pavlohrad DTEK miner death. The Kramatorsk Oct. 22 event is not conflated with the distinct Oct. 21 Kramatorsk death in the regional daily tally. Source URLs and reconciliation notes are preserved in both row-level CSVs. No P disposition changed.
+
+
+## Initial-record source-review batch 5 — Dec. 21
+
+Seven further initial entries were checked against contemporaneous official and media reporting: Kramatorsk Oct. 26; Sukhanivka Oct. 26; Yasnohirka Oct. 26; Kyiv Oct. 26; Iverske Oct. 27; Novodonetske Oct. 27; and Kharkiv Osnoviansky Oct. 28. The Iverske Oct. 28 police summary is a repeat of the same Oct. 27 incident. The Kharkiv victim's age is inconsistent across the Oct. 28 and Oct. 29 source trail (60 versus 38); the incident remains one death. Source URLs and notes are preserved in the two CSVs. No P disposition changed.

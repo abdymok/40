@@ -353,3 +353,8 @@ Ten synthetic fixtures `ETLP-001`–`ETLP-010` are planned: date-only value rema
 ## 23. Incident attribution fixtures
 
 Ten synthetic fixtures `IATR-001`–`IATR-010` are planned: source-attributed target and role preserved verbatim; target label retained with unresolved target reference; direct-observation basis recorded without automatic truth; official statement distinguished from project assessment; eyewitness allegation preserved as an allegation; denial retained as a separate claim; competing actors retained separately; unsupported inference from weapon/direction/location rejected; unknown actor remains unknown; and attribution is prohibited from automatically changing civilian status or D/A/P. Fixtures are proposal specifications only and remain `NOT_RUN` pending the target identity-reference contract, exact role vocabulary, stable error codes and executable validator.
+
+
+## 24. Civilian/non-combatant status and scope fixtures
+
+Ten synthetic fixtures `CNST-001`–`CNST-010` are planned: evidence-supported civilian status claim; source label preserved without automatic acceptance; event-time status not inferred from later status; military affiliation alone rejected as determinative; leave status does not create a military-fatality exception; unknown remains unknown; conflicting status evidence remains disputed; status assessment does not automatically admit a death; explicit scope decision remains separate from status; and status changes are prohibited from automatically changing D/A/P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen status vocabulary, event-context and cohort contracts, stable error codes and an executable validator.

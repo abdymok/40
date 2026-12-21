@@ -88,3 +88,8 @@ The approved count-partition model uses `part_` IDs and one typed `component_ref
 ## Decision 148 implementation in the proposal
 
 The tranche-two structural schema now includes `count_partition`, requires `partition_id` on fatality units/cohorts and `count_partition_id` on scope decisions, and uses one typed `component_refs` array in each allocation. Ten Decision 148 fixtures are authored. The structural schema cannot prove pairwise disjointness, same-incident ownership, active-partition uniqueness or arithmetic; those remain semantic gates. All fixtures remain NOT_RUN.
+
+
+## Decision 149 artifact locator rule
+
+Tranche-three external artifacts use Decision 130 `evidence_locator` objects. Internal v2 record references remain IDs/typed refs. This distinction is reflected in the tranche-three specification and proposed schemas.

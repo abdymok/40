@@ -439,3 +439,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
 - Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and Zolota Balka duplicate-source deduplication.
 - Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.
+
+
+### P1 public-minimum bridge 305→421 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-305-421-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-305-421-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Reconciles 40 transitions, +116, through Nov. 26; 67 incident-level allocations. Fills all previously partial 305→421 inventory rows.
+- Preserves interim toll replacements (Komyshuvakha, Odesa, Kyiv, Dymer), hospital-death timing (Chernihiv, Zimin, Seredyno-Budska), separate same-city incidents, and region-level attribution where no settlement is sourced.
+- Next: complete 421→609 residuals and reconcile all 167→609 matches to the 217 initial-record P review; 421→518 aggregate carry-forward remains partially unresolved.

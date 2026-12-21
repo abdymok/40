@@ -4,7 +4,7 @@
 
 ## Scope and result
 
-The companion CSV maps every one of the 318 revision objects that lacked an explicit legacy revision_type in the pinned audit snapshot. It joins the original revision identity and values to the completed P-review status register, source IDs and rationale, and the delayed-death timing crosswalk.
+The companion CSV maps every one of the 318 revision objects that lacked an explicit legacy revision_type in the pinned audit snapshot. It joins the original revision identity, old/new values and legacy effective date from the pinned candidate map to the completed P-review status register, source IDs and rationale, and the delayed-death timing crosswalk.
 
 | Proposed v2 revision_kind | Rows | Basis |
 |---|---:|---|
@@ -14,6 +14,8 @@ The companion CSV maps every one of the 318 revision objects that lacked an expl
 | fatality_count_decrease | 3 | The three downward corrections reviewed in the dedicated subaudit |
 | source_evidence_update | 1 | Same-value source/location correction |
 | **Total** | **318** | Complete row coverage |
+
+The 318 rows contain 265 non-null legacy effective dates and 53 null effective dates. By proposed kind: initial_record 217 dated / 32 null; fatality_count_increase 42 dated / 13 null; delayed_death four dated / six null; fatality_count_decrease one dated / two null; source_evidence_update one dated / zero null. The eight separately typed event_date revisions bring the wider null-date review to 61 but are outside this 318-row map.
 
 No row is presently proposed as scope_adjudication, public_minimum_attribution or other. Public-minimum decisions belong in the separate append-only P attribution sidecar, not in a count-revision type. The current register contains no scope-adjudication revision in this 318-row implicit set.
 

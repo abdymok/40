@@ -153,3 +153,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - No observation or fatality records were rewritten in P0.
 - No export directories, repositories, public URLs or historical files were moved or deleted.
 - Claude has not been notified automatically; this file is the handoff to provide to Claude if needed.
+
+
+### P1 public-minimum bridge 453→484 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-453-484-BRIDGE-2026-12-21.md`.
+- Incident crosswalk: `fatality-ledger/p1-audit/P-453-484-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P checkpoint inventory extended by 11 transitions; 453→484 = +31 across 12 incident records / quantity allocations.
+- Corrected the existing P=484 anchor date from Dec. 2 to **Dec. 3, 00:19 Kyiv**, when Novooleksandrivka was added. Dec. 2 in the reconciliation document is a snapshot label, not the precise P checkpoint date.
+- Krasnotorka +3 was already public at 453→456 but absent as a distinct incident in the Dec. 2 ledger snapshot; it was backfilled Dec. 3. Kyiv Dec. 1 is one five-death incident with P increments +4 then +1. Sloviansk adds only five further deaths (D=10, five already in P). Zaporizhia Dniprovsky building contributes only its initial +2 at P=483; later revisions are outside this bridge.
+- No canonical incident records, A, D, P totals, schema, exports, dashboard, Ladder or Black Square changed.
+- Next: reconstruct 484→493 separately, using Stage 139 and the dated Method-page sequence; retain all later P increments as append-only historical events.

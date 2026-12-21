@@ -733,3 +733,23 @@ Approved principles:
 **Still open for full specification:** the requirements-traceability matrix format, assignment of requirement IDs, status criteria and evidence, reviewer independence/authority for this gate, handling of disputed mappings, and the formal sign-off artifact.
 
 **Scope boundary:** Decision 32 approves the completeness-gate principles only. No completeness review has yet been performed or passed by this decision; no implementation plan or production change is authorized. No canonical data, validators, migration, merge or publication is authorized.
+
+## Decision 33 — source and source-version records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Represent a publisher/source identity separately from each particular version or observed evidence state of that source.
+- A source record carries a stable `source_id`; all existing source IDs are preserved exactly and never regenerated or renumbered.
+- The source record preserves the original URL and publisher, plus available title, source type, language and publication-date/time metadata. Missing metadata remains explicitly unknown; it is never fabricated.
+- The source record links to its current source-version record where one is established. A current pointer is a convenience/projection and does not erase prior versions.
+- Each source-version record carries a stable opaque `source_version_id` and a link to its `source_id`. It represents the particular source state/version relied upon, not merely the publisher identity.
+- Source-version records preserve observation/retrieval time at supported precision and the source condition(s): available, inaccessible, removed, corrected, retracted or archived. Multiple conditions may coexist; an archived copy does not prove current publisher availability or reliability.
+- Preserve original wording or a reference to a preserved copy. Archive/snapshot references, content hashes and retrieval details are recorded only when actually obtained; never invent a snapshot, hash, timestamp or archive reference.
+- Where documented, versions link to earlier/later versions. Corrections, retractions, removal or inaccessibility do not overwrite prior source-version records or automatically invalidate linked claims or adjudications.
+- Claims and historical decisions must resolve to the exact source version relied upon. Later source changes may prompt explicit reassessment but do not silently rewrite historical evidence, scope decisions, A or P.
+
+**Still open for full specification:** exact JSON fields and requiredness/nullability; source and source-version ID prefix registry; version identity and deduplication rules; current-version pointer semantics; multi-condition source-state representation; original-content storage/reference policy; hash algorithm and canonicalization; version-lineage cardinality; claim/decision exact-version link cardinality; and validation rules.
+
+**Scope boundary:** Decision 33 approves record-family and preservation principles only. It does not authorize source re-review, creation or modification of production source/source-version records, new snapshots or hashes, claim reassessment, adjudication changes, canonical-data changes, implementation, migration, validator changes, merge or publication.

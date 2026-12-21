@@ -7,7 +7,7 @@ This tranche specifies proposed fields and invariants for fatality units, count 
 
 ## 1. Fatality-unit record — `record_type: fatality_unit`
 
-ID: `fatality_unit_id`, prefix `funit_`.
+ID: `fatality_unit_id`, prefix `funit_`. Add required `partition_id` (`part_` ID) identifying the partition in which this unit is first introduced.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
@@ -23,7 +23,7 @@ No name or other public personal identifier is required. A unit is permitted onl
 
 ## 2. Count-cohort record — `record_type: count_cohort`
 
-ID: `cohort_id`, prefix `coh_`.
+ID: `cohort_id`, prefix `coh_`. Add required `partition_id` (`part_` ID) identifying the partition in which this cohort is first introduced.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
@@ -34,7 +34,8 @@ ID: `cohort_id`, prefix `coh_`.
 | `quantity` | integer | yes | Positive integer only. |
 | `basis` | string | yes | Source-supported explanation of group/count basis. |
 | `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
-| `created_at` | string | yes | Ledger creation timestamp. |
+| `partition_id` | string | yes | Exact `part_` partition in which this cohort is first introduced. |
+| `created_at` | string | yes | Ledger creation timestamp.
 | `created_by` | string or null | yes | Actor if known. |
 | `supersedes_cohort_id` | string or null | yes | Prior cohort explicitly replaced by reassessment; null for original cohort. |
 
@@ -52,6 +53,7 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `record_type` | string | yes | `scope_decision`. |
 | `decision_id` | string | yes | Stable opaque `sdec_` UUID. |
 | `incident_id` | string | yes | Existing incident ID. |
+| `count_partition_id` | string | yes | Exact current `part_` partition for this decision. |
 | `status` | enum | yes | `pending` or `adjudicated`; no record means `not_assessed`. |
 | `allocation_coverage` | enum or null | yes | `complete` or `incomplete` when decision exists; null only when there is no decision projection. |
 | `documented_deaths_at_decision` | integer or null | yes | D snapshot; non-negative integer if established, null only if provenance is unavailable and a blocker is recorded. |
@@ -72,8 +74,7 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `quantity` | integer | yes | Positive integer; zero prohibited. |
 | `basis` | string | yes | Reason for this allocation. |
 | `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
-| `fatality_unit_refs` | array[string] | yes | Supported unit IDs, empty only when allocation is cohort-based or identity is not established. |
-| `cohort_refs` | array[string] | yes | Supported cohort IDs, empty only when allocation is unit-based or no cohort is established. |
+| `component_refs` | array[typed component reference] | yes | Non-empty array. Each object has exactly `component_type` (`fatality_unit` or `count_cohort`) and `component_id` with the matching `funit_` or `coh_` namespace. |
 
 ### Scope-decision invariants
 
@@ -249,7 +250,7 @@ A cohort is an indivisible count component for scope allocation. If evidence sup
 
 Add required `count_partition_id` to each scope-decision record. Its D snapshot must equal `documented_deaths_snapshot` in that partition. A decision cannot be adjudicated against a provisional or blocked partition; it may remain pending while partition evidence is unresolved.
 
-Replace the two potentially co-present allocation reference arrays with one typed component reference set:
+Decision 148 approves replacing the two potentially co-present allocation reference arrays with one typed component reference set:
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
@@ -395,3 +396,8 @@ ID: `publication_attempt_event_id`, prefix `pubatt_`. This is an append-only eve
 | `recorded_by` | string or null | yes | Recording actor if known. |
 
 Semantic validation requires event sequence continuity, previous-event linkage, stable attempt context, no illegal state regression, exact authorization binding, and committed-only durable release identity/time. A committed event must have successful authorization verification and the complete artifact digest. Failed/prepared/aborted events cannot advance the public release pointer. Ambiguous attempts are quarantined. The current public release pointer changes only at the durable commit point. Replays cannot create a second commit for the same attempt/artifact. Later revocation does not rewrite commit-time authorization history; any response is a new authorized event. This schema does not prescribe the identity provider, role hierarchy, quorum, separation of duties, hosting or transaction technology.
+
+
+## Decision 148 — approved partition/allocation contract
+
+Decision 148 approves §§10.1–10.4 as normative. The count-partition record is append-only; non-overlap requires evidence, not merely distinct IDs. Scope decisions bind to one partition. Allocation references use `component_refs` only; the earlier separate `fatality_unit_refs` and `cohort_refs` arrays are superseded. Complete/incomplete allocation and D=0 rules follow Decision 148 and §12. The partition's derived remainder is never persisted or allocated.

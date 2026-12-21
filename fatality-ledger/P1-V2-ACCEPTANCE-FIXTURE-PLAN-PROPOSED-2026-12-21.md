@@ -363,3 +363,8 @@ Ten synthetic fixtures `CNST-001`–`CNST-010` are planned: evidence-supported c
 ## 25. Scope adjudication and allocation integrity fixtures
 
 Ten synthetic fixtures `SCAL-001`–`SCAL-010` are planned: evidence-linked accepted scope decision; pending remains distinct from excluded; scope disposition does not propagate to another subject; complete partition reconciles exactly to the matching D snapshot; incomplete partition retains a non-negative explicit remainder; negative or concealed remainder is rejected; overlapping allocation units/double-counting are rejected; aggregate allocation does not invent identities; reversal preserves the original allocation and audit history; and changing A cannot silently alter D or historical P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen nested allocation schema, partition vocabulary, checkpoint projection rules, stable error codes and executable validator.
+
+
+## 26. D=0 evidence-snapshot fixtures
+
+Ten synthetic fixtures `DZSN-001`–`DZSN-010` are planned: completed bounded review with no qualifying units permits D=0; empty register alone is rejected; missing source inventory is not zero; unavailable source prevents definitive zero where coverage is material; unresolved candidate prevents definitive zero; explicit geographic/temporal boundary limits the claim; incomplete review remains incomplete; later discovery creates a linked superseding snapshot without erasing history; D=0 does not imply A=0; and D=0 does not imply P=0. Fixtures are proposal specifications only and remain `NOT_RUN` pending the frozen snapshot object, source-coverage taxonomy, status vocabulary, stable error codes and executable validator.

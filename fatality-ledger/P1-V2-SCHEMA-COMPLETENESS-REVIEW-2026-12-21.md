@@ -1,0 +1,183 @@
+# P1 v2 schema completeness review and requirements traceability
+
+21 December 2026  
+Branch: `p1-v2-schema-reconciled-2026-12-21`  
+Scope: design review only; no implementation, migration or canonical-data changes.
+
+## 1. Executive finding
+
+**Result: NOT COMPLETE — not yet ready to declare the v2 schema implementation-ready or to pass Decision 32.**
+
+The reconciled proposal preserves the core architecture and most approved principles, and Decisions 1–32 are present in the decision log. However, several decisions still have only principle-level coverage; multiple approved record families have no physical record contract; the proposal has unresolved internal wording conflicts; and the existing completeness audit contains conclusions that predate Decisions 15–32.
+
+The proposal is ready for a structured field-level specification pass. It is not yet a complete schema specification. This review therefore records the gaps and the work required to close them. It does not authorize coding or migration.
+
+## 2. Status definitions
+
+- **specified** — the proposal identifies the authoritative record/field/relationship and gives the necessary semantics and constraints for the requirement at the current design level.
+- **provisionally_specified** — the record family or rule is identified, but required fields, nullability, enum/state transitions, relationship cardinality or validation details remain open.
+- **blocked** — finalization depends on a required source/evidence cross-reference or a separate approval not yet completed.
+- **not_yet_specified** — the approved requirement has no adequate physical record contract or acceptance rule in the proposal.
+
+These statuses assess design coverage, not whether any production data exists or whether migration has been run.
+
+## 3. Decision-to-requirement traceability matrix
+
+| Decision | Requirement ID | Approved requirement mapped to | Proposal location / current representation | Status | Gap or next action |
+|---:|---|---|---|---|---|
+| 1 | R-SD-01 | Append-only authoritative scope-decision history; incident pointer/projection; supersession | §5.2; `scope_decisions.jsonl`; Decision 21 record contract | provisionally_specified | Define complete JSON Schema, ordering/current-decision selection, projection semantics and supersession validation. |
+| 2 | R-ALLOC-01 | Positive accepted/excluded/pending allocations; complete/incomplete coverage; derived unallocated remainder | §5.2; Decisions 14 and 21 | provisionally_specified | Define exact allocation schema, zero-D edge cases, identity-link cardinality and derivation (never independently author) of remainder. |
+| 3 | R-PCHK-01 | Immutable actual P checkpoint total distinct from composition; aggregate/unallocated carry-forward | §5.3; checkpoint sidecar proposal | provisionally_specified | Define checkpoint, composition component and reconciliation-status records; preserve unknown opening composition. |
+| 4 | R-PCON-01 | Separate incremental contribution and cumulative incident membership | §5.3 and §9 decision summary | not_yet_specified | Define explicit fields/record types, checkpoint linkage, time ordering and rules preventing cumulative values being summed as additions. |
+| 5 | R-REASS-01 | Internal reassessment separate from public correction | §5.4; Decisions 5 and 16 | provisionally_specified | Define two distinct immutable record schemas and links; remove duplicated correction authority from reassessment payload. |
+| 6 | R-TIME-01 | Separate timing sidecar preserving source precision and temporal categories | §5.5; Decision 6 | not_yet_specified | Define timing assertion/cohort records, event categories, point/interval semantics, source wording, precision and timezone representation. |
+| 7 | R-REV-01 | Additive revision annotation; candidate vocabulary remains provisional until row crosswalk | §6; Decision 19 | blocked | Complete source/evidence crosswalk for all 69 non-initial rows and nine separate typed event-date corrections; do not infer type from numeric direction. |
+| 8 | R-VERS-01 | Explicit v2 envelope; v1 preserved and parallel validation; pinned reversible migration | §7; Decision 11; contract §9 | provisionally_specified | Define exact version identifiers and per-record schema selection; keep migration ID, rollback mechanics and v1 retirement in separate migration plan. |
+| 9 | R-ID-01 | Evidence-backed individual fatality units; count cohorts; no overlap or synthetic identities | §5.2; Decisions 9, 13 and 22 | provisionally_specified | Define unit/cohort JSON shapes, identity evidence threshold, reference cardinality and split/merge lineage validation. |
+| 10 | R-A-01 | A derived only from explicit accepted quantities; certification separate from numeric A | §5.2; Decision 20 | provisionally_specified | Define certification record, incident-universe completeness, transitions, blocker links and approval evidence. |
+| 11 | R-ENV-01 | Every v2 record has schema version, record type and stable opaque type-prefixed UUID | Decision 11; Decision 21/22 examples | provisionally_specified | Publish complete prefix registry and exact UUID syntax/uniqueness scope; cover all new record families, including source versions, claims, issues and mapping/review records. |
+| 12 | R-SRC-01 | Stable source IDs; original URL, wording and available provenance; source facts distinct from D/A/P | §5.1; Decision 12 | provisionally_specified | Define source-record schema, required/optional metadata, source-to-claim links and missing-metadata representation. |
+| 13 | R-FUNIT-01 | Individual-unit and cohort semantics; no overlap; evidence-supported partial identification | §5.2; Decisions 13 and 22 | provisionally_specified | Complete unit/cohort fields, allocation linkage, evidence thresholds and lineage rules. |
+| 14 | R-SD-STATE | not_assessed/pending/adjudicated state semantics; complete/incomplete coverage | §5.2; Decision 14 | provisionally_specified | Reconcile the projection-only `not_assessed` state with the authoritative decision record, whose status is only pending/adjudicated; define all valid combinations. |
+| 15 | R-PCHK-02 | Actual published total, publication evidence, incremental and cumulative membership | §5.3; Decision 15 | provisionally_specified | Complete checkpoint and contribution contracts; no unsupported checkpoint membership or inferred increments. |
+| 16 | R-PTRANS-01 | Immutable checkpoints; typed additions/withdrawals; separate public correction | §5.4; Decision 16 | not_yet_specified | Define transition record types, direction/quantity semantics, from/to checkpoint links, evidence and correction publication linkage. |
+| 17 | R-PROV-01 | Exact publication evidence, wording, provenance and reproducibility | §5.3; Decision 17 | provisionally_specified | Define publication-evidence object and artifact/version/hash fields; only record hashes/snapshots actually obtained. |
+| 18 | R-TIME-02 | Distinct event, publication, retrieval, ledger and P-checkpoint times; no invented precision/timezone | §5.5; Decision 18 | not_yet_specified | Place all timing assertions in the approved sidecar; define precision/offset/unknown rules and links to incident, unit, cohort, source and decision. |
+| 19 | R-REV-02 | Revision/correction taxonomy and immutable supersession; preserve legacy values | §6; Decision 19 | blocked | Same source crosswalk blocker as R-REV-01; define annotation record and state transitions without finalizing unsupported row-level kinds. |
+| 20 | R-ACERT-01 | not_calculated/provisional/blocked/certified A state machine and certification evidence | Decision 20; §5.2 general A calculation | provisionally_specified | Define certification record fields, source pin, universe, reviewer/authority, blockers and recertification triggers. |
+| 21 | R-SD-REC-01 | Exact scope-decision/allocation record contract and D snapshot provenance | §5.2; Decision 21 | provisionally_specified | Translate approved field list to JSON Schema; define D snapshot reference, evidence/claim refs, nullable fields and projection agreement. |
+| 22 | R-FUNIT-REC-01 | Fatality-unit and count-cohort record envelopes, IDs, incident/evidence links, quantities | §5.2; Decision 22 | provisionally_specified | Define exact fields, identity-link cardinality, count basis and non-overlap/lineage validators. |
+| 23 | R-CLAIM-01 | Claim-level propositions and claim-to-source passage/location links | Decision 23; not represented as a full record family in §5 | not_yet_specified | Add claim record, claim-source assertion/link record, proposition type, source version and source-location fields; preserve conflicting claims separately. |
+| 24 | R-SRCVER-01 | Immutable source versions and auditable correction/retraction/snapshot history | Decision 24; source metadata currently attached to incident | not_yet_specified | Define source-version record, version lineage, snapshot/hash availability, publisher-state history and exact source-version resolution from claims/decisions. |
+| 25 | R-STATUS-01 | Explicit multi-condition source status and claim assessment status | Decision 25; no complete status record in §5 | not_yet_specified | Define source-condition representation allowing coexistence; define claim status and supersession links; status changes must be evidenced and append-only. |
+| 26 | R-EVIDADJ-01 | Evidence assessment does not itself allocate scope or alter A/P | Decision 26; conceptual boundary only | provisionally_specified | Define claim-assessment record and explicit links into decisions; enforce no automatic A/P mutation from claim status changes. |
+| 27 | R-ISSUE-01 | Trackable unresolved-case/migration-blocker records with impact and resolution history | Decision 27; no issue record in §5 inventory | not_yet_specified | Add issue register schema, affected-record references, unknown/impact/action, blocker class, evidence, resolution and supersession fields. |
+| 28 | R-MAP-01 | Preserve unresolved legacy values; separate proposed mappings with confirmed/provisional/blocked/unmapped status | Decision 28; not represented in record inventory | not_yet_specified | Define legacy-mapping/exception record and link to exact source pin/field/value, evidence, rationale and migration report. |
+| 29 | R-RECON-01 | Record-level source-to-target reconciliation, D totals, related records and independent D/A/P sign-off | Decision 29; report requirement only | not_yet_specified | Define reconciliation report/artifact structure, mismatch register, source/target identity links, reviewer and approval evidence. |
+| 30 | R-DRYRUN-01 | Pinned non-writing dry run; ten reports; fixtures; fail-closed and deterministic outputs | Proposal §8; contract §8; Decision 30 | provisionally_specified | Define exact report schemas/pass criteria, fixture IDs/expected outputs, config/runtime pinning and deterministic artifact comparison. |
+| 31 | R-REVIEW-01 | Independent reviewer, auditable findings, artifact-pinned sign-off; release remains separate | Decision 31; no review record in §5 inventory | not_yet_specified | Define review/sign-off record, reviewer qualification/independence, authority, finding disposition and material-change invalidation. |
+| 32 | R-TRACE-01 | Complete decision-to-requirement traceability and independent completeness gate | Decision 32; this review document | provisionally_specified | Independent reviewer must verify this matrix against the complete proposal and decision log; record formal pass/fail and unresolved exceptions. |
+
+**Coverage count:** 0 specified; 20 provisionally specified; 2 blocked; 10 not yet specified. The count is a review classification, not a score or approval.
+
+## 4. Record-family inventory reconciliation
+
+The earlier audit's §4 inventory is incomplete against Decisions 23–31. The final schema catalog must include or explicitly classify the following families:
+
+| Record family | Authority / purpose | Required links or boundaries | Current status |
+|---|---|---|---|
+| Incident/evidence anchor | Existing incident identity, D, legacy fields/revisions | Existing incident ID and source IDs preserved | Existing v1 anchor; v2 envelope/projection contract open |
+| Source record and source version | Publisher/source provenance and immutable version history | Stable source ID; version lineage; URL and available retrieval/archive evidence | Not yet specified |
+| Claim and claim-source evidence link | Atomic proposition supported/disputed by a source passage | Claim → exact source version/location; multiple claims per source | Not yet specified |
+| Claim assessment | Supported/disputed/superseded/unresolved state | Claim and evidence; no direct A/P effect | Not yet specified |
+| Scope decision and allocation | Current accepted/excluded/pending allocation | Incident, D snapshot, claims/evidence, units/cohorts, supersession | Provisionally specified |
+| Fatality unit | Individually evidenced death | Incident and claim/evidence; no identifying details required | Provisionally specified |
+| Count cohort | Supported quantity without individual identities | Incident, source/count basis, quantity; non-overlap with units | Provisionally specified |
+| P checkpoint and composition component | Actual historical published P and supported/aggregate composition | Publication evidence; incident contributions; carry-forward and reconciliation status | Provisionally specified |
+| P contribution and transition | Incremental/cumulative membership, additions/withdrawals | Checkpoint pair, incident, evidence; no netting/inferred increments | Not yet specified |
+| Reassessment and public correction | Separate internal reassessment and public correction events | Prior state/checkpoint, new evidence, correction publication | Provisionally specified |
+| Timing assertion/cohort | Source-precision temporal facts | Incident/unit/cohort/source/decision as applicable | Not yet specified |
+| Revision annotation | Additive normalized interpretation of legacy revision | Exact legacy revision; source crosswalk; provisional/unclassified state | Blocked |
+| A certification | Certification state and evidence for numeric A | Pinned dataset, in-scope universe, blockers, independent review | Not yet specified as a record |
+| Unresolved issue/blocker | Track unknowns, materiality and resolution | Affected record(s), evidence, action, gate impact and history | Not yet specified |
+| Legacy mapping/exception | Proposed v2 mapping without altering legacy value | Exact source pin/field/value, evidence, mapping status and report | Not yet specified |
+| Migration reconciliation report | Record-level source/target reconciliation | Exact source and output pins, mismatches, D/A/P and linked reports | Not yet specified |
+| Dry-run run/fixture result | Deterministic, non-writing test execution | Source/config/code pin, report set, fixture outputs and failure state | Not yet specified as a record |
+| Independent review/sign-off | Review findings and authority | Reviewer, authority, exact artifacts, dispositions; separate release gate | Not yet specified |
+
+A record family may live in a separate JSONL sidecar or in a governance/report artifact. The final catalog must state which; the absence of a production sidecar is not itself a defect at design stage, but an approved requirement without a defined representation is.
+
+## 5. Contradictions, ambiguities and stale statements found
+
+### 5.1 Scope-decision projection versus authoritative record
+
+Proposal §5.2 lists `not_assessed`, `pending` and `adjudicated` as projection statuses, while Decision 21 says the authoritative `scope_decisions.jsonl` record has only `pending` or `adjudicated`; `not_assessed` means no decision record. These can coexist only if the document explicitly says `not_assessed` is a projection-only display state with no decision ID and no allocations. The same paragraph says allocations are “one or more”, which conflicts with `not_assessed` having none. Change to conditional/zero-or-more projection semantics.
+
+### 5.2 Timestamp precision
+
+Proposal §5.3 calls for an “exact `published_at` timestamp and timezone”, but Decisions 17 and 18 require preserving source precision and not inventing time or timezone. Define the field as precision-preserving: timestamp with offset only when supported; date-only or unknown remains represented as such. Do not require a fabricated exact instant.
+
+### 5.3 Reassessment and correction event boundary
+
+Proposal §5.4 places “whether a public correction was issued” and correction publication details inside the reassessment record, while Decisions 5 and 16 require separate, linkable event types. Keep reassessment's own finding and a nullable/reference link to a separate correction record; correction details belong only to the correction/publication record.
+
+### 5.4 Timing sidecar placement
+
+Proposal §5.5 lists death/report/ledger/A-effective timing fields without defining their physical placement, while Decision 6 explicitly puts timing cohorts in a separate sidecar. The field catalog must place these assertions in the sidecar and define their subject links. Existing `incident_date` and `ledger_effective_at` remain untouched unless separately adjudicated.
+
+### 5.5 Decision 27 duplicate heading
+
+The decision log contains two headings numbered “Decision 27” with near-identical unresolved-case/migration-blocker content. The proposal and audit also have both a numbered section and appended decision heading. Confirm whether the two log sections are duplicate records of one approval; do not treat them as two distinct decisions or silently renumber later decisions. Retain a clear provenance note if consolidated.
+
+### 5.6 Stale decision-count statements
+
+The proposal §9 describes only the six migration-contract and ten schema decisions; the older completeness audit says the fourteen decisions are reflected and recommends proceeding to Decision 15. Those statements predate the subsequent approved Decisions 15–32. Replace or explicitly supersede them in the current review baseline; do not present them as the current completeness conclusion.
+
+### 5.7 Injury wording in migration contract
+
+The migration contract's delayed-death report still says “event/injury/death/report/ledger/A/P timing”, while the schema proposal explicitly prohibits injury tracking and the standing register scope excludes injuries. This is a cross-PR contract wording defect, not permission to add injury fields. It must be corrected through the migration-contract PR's own approval path before the timing report specification is finalized.
+
+## 6. Prohibited-inference and validation coverage
+
+The earlier audit's 15-row prohibited-inference matrix remains a useful policy checklist, but it is not yet an executable validator/fixture specification. Each of the 15 rules must map to: (a) the responsible record/field/relationship, (b) a positive valid fixture where applicable, (c) a negative fixture that must fail, and (d) the expected error or blocked state.
+
+At minimum, preserve these 15 guards:
+
+1. D is never copied to A; A comes only from accepted allocations.
+2. A is never copied to P; P comes only from publication checkpoints.
+3. Legacy A=53 is never treated as certified v2 A.
+4. Partial incidents are not forced wholly in or out.
+5. Pending, unknown, indeterminate and unreconciled states are not converted to zero.
+6. Null `ledger_effective_at` is not filled by date arithmetic or neighboring dates.
+7. P membership is not inferred from event/report date or chronology appearance.
+8. P is not inferred from D−P or aggregate arithmetic residuals.
+9. Count cohorts do not generate synthetic person IDs.
+10. A death cannot overlap an individual fatality unit and a count cohort.
+11. A delayed death does not create a duplicate incident.
+12. An event-date correction is not treated as a new death or P addition.
+13. Reassessment does not mutate a historical P checkpoint.
+14. A public correction does not overwrite the original checkpoint.
+15. Non-additive/overlapping summary rows are not summed as additions; injury fields/cohorts are not introduced.
+
+The approved Decision 30 fixture set also requires the specific P1 edge cases: partial and full inclusion; both P indeterminacies; Sviatoshynsky attribution exception; Izium pending scope; all nine typed event-date corrections including Kamianske; Zimin delayed death; established-exclusion and unresolved null-date examples; aggregate/partially reconciled checkpoint; and a public correction preserving the original checkpoint.
+
+## 7. Ten migration reports — dependency and readiness check
+
+The proposal §8 repeats the ten required report titles. Their existence as a list is not equivalent to complete report specifications. Each needs an owner, pinned inputs, record-level output shape, pass/fail criteria, exception handling and retained artifact identity.
+
+| # | Required report | Schema dependency | Readiness |
+|---:|---|---|---|
+| 1 | Source pin report | Source/export identity, commit/blob hashes, D/A/P baseline | provisionally specified; exact artifact contract open |
+| 2 | Incident preservation report | Incident ID mapping and duplicate/omission detection | provisionally specified; exact reconciliation output open |
+| 3 | Revision map | Revision annotation and legacy revision crosswalk | blocked by 69-row + nine-date-correction evidence crosswalk |
+| 4 | Null effective-date report | Legacy mapping/exception record | not yet specified |
+| 5 | Partial-inclusion report | P contribution/checkpoint evidence and row-level crosswalk | source facts identified; output contract open |
+| 6 | Historical P inventory | Checkpoint, contribution, aggregate component and publication evidence records | not yet specified |
+| 7 | Indeterminacy/exception report | Unresolved issue register and claim/decision links | not yet specified |
+| 8 | Delayed-death timing report | Timing sidecar and Zimin linkage | blocked on timing contract and correction of injury wording in PR #383 |
+| 9 | Before/after arithmetic report | D/A/P definitions, certification state and reconciliation report | not yet specified |
+| 10 | Compatibility report | Version/consumer mapping, paths, validators and release pin | provisionally specified; detailed compatibility matrix open |
+
+No report is certified complete by this review.
+
+## 8. Priority closure plan
+
+1. **Resolve document integrity and wording first:** Decision 27 duplicate; stale decision-count text; projection-only `not_assessed`; timestamp precision; reassessment/correction separation; timing-sidecar placement. Separately seek correction of the injury wording in PR #383.
+2. **Specify foundational evidence records:** source/source-version, claim, claim-source evidence links, claim assessments and explicit status representation (Decisions 12, 23–26).
+3. **Specify core identity and adjudication records:** fatality unit, count cohort, scope decision/allocation and all reference/non-overlap/supersession constraints (Decisions 1, 2, 9, 13, 14, 21, 22).
+4. **Specify publication history:** checkpoint, component, incremental/cumulative contribution, transition, withdrawal, reassessment and public correction (Decisions 3–5, 15–17).
+5. **Specify timing, revisions and unresolved mappings:** timing sidecar; revision annotation with vocabulary still blocked until evidence crosswalk; unresolved issue and legacy mapping records (Decisions 6, 7, 18, 19, 27, 28).
+6. **Specify A certification and migration governance artifacts:** certification record, reconciliation report, dry-run/fixture outputs and independent review/sign-off (Decisions 10, 20, 29–31).
+7. **Produce JSON Schemas and validator matrix:** requiredness/nullability, enums, formats, relationships, cardinality, arithmetic, append-only rules and all prohibited-inference tests.
+8. **Independent completeness review:** reviewer not responsible for sole preparation; record exact proposal/decision-log/matrix SHAs, findings and explicit pass/fail. Only a pass permits preparation of a separate implementation plan.
+
+## 9. Scope and approval status
+
+- This is a read-only design audit of the PR #384 branch and its parent migration-contract proposal.
+- No canonical incident data, source records, revisions, D/A/P values, validators, exports, scripts or public pages were changed.
+- No migration or dry run was run.
+- No schema implementation, validator change, merge, release or publication is authorized.
+- PR #384 must remain draft/open until the specification gaps and cross-document issues are resolved and independently reviewed.
+- PR #383 remains the separate authority for the migration contract; the injury wording must be addressed there, not silently edited from this schema branch.
+
+**Decision 32 outcome: FAIL / NOT YET COMPLETE.** The traceability matrix is now present, but the independent review, field-level contracts and closure actions above remain outstanding.

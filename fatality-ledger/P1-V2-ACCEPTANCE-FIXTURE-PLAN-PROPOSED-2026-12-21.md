@@ -130,7 +130,28 @@ A fixture passes only when actual result matches the expected result. Warnings c
 | REVIEW-005 | Material artifact change after sign-off without re-review | REJECT |
 | REVIEW-006 | Reviewer sign-off automatically authorizes release | REJECT |
 
-## 7. Fixture execution policy
+
+## 7. P1-specific mandatory fixtures from parent migration contract
+
+The generic fixture matrix above is not sufficient by itself. Parent migration contract §8 requires the following exact domain fixtures, each asserting both preserved state and the prohibited inference:
+
+| ID | Required case | Required preservation assertion | Prohibited inference to reject |
+|---|---|---|---|
+| P1-001 | Partial-inclusion candidates plus Nova Vodolaha fully included case | Preserve all nine candidate boundaries and the fully included case as distinct evidence dispositions | Do not force all nine into one common checkpoint or infer P from current A |
+| P1-002 | Legacy A=53 label | Preserve as a legacy label with exact source pin | Do not treat A=53 as certified v2 accepted contribution |
+| P1-003 | Two historical P-membership indeterminacies | Preserve Kyiv Oct. 8 and Bilenke Nov. 12 as separate unresolved membership cases | Do not convert indeterminate to included zero or excluded |
+| P1-004 | Kyiv Sviatoshynsky attribution exception | Preserve attribution exception separately from P membership indeterminacies | Do not resolve attribution from source status or nearby incident records |
+| P1-005 | Izium pending-scope death | Preserve D=1 with pending scope and no accepted contribution while unresolved | Do not silently exclude or accept it |
+| P1-006 | Nine event-date corrections including Kamianske | Preserve all nine typed event-date corrections and Kamianske's existing effective date | Do not classify as death-count revisions or fill null dates |
+| P1-007 | Delayed death (Zimin) | Preserve event date, death date, first report and legacy ledger date as distinct temporal assertions | Do not create a new incident or collapse distinct dates |
+| P1-008 | Null effective date that is an established exclusion | Preserve the established evidence-backed exclusion disposition | Do not fill effective date from event/report/revision date |
+| P1-009 | Null effective date that remains indeterminate | Preserve unresolved status and blocker | Do not force an exclusion or guessed date |
+| P1-010 | Aggregate-only/partially reconciled P checkpoint | Preserve displayed total and aggregate/unallocated composition separately | Do not invent incident-level composition or zero opening carry-forward |
+| P1-011 | Public correction | Preserve original checkpoint and append separate correction record | Do not overwrite original published checkpoint |
+
+The event/death/report/ledger/A/P distinctions in P1-007 are required. The parent contract's separate injury-timing wording remains an open defect in PR #383; no injury field, injury cohort or injury-tracking fixture is added.
+
+## 8. Fixture execution policy
 
 - All negative fixtures must assert both rejection and the expected stable error code/category.
 - No fixture may pass solely because a validator emitted a warning.
@@ -141,7 +162,7 @@ A fixture passes only when actual result matches the expected result. Warnings c
 - Any fixture blocked by an unresolved schema decision remains blocked and prevents the associated requirement from being marked fully specified.
 - Fixture results are retained with input/output hashes and exact tool versions.
 
-## 8. Current blockers exposed by fixture design
+## 9. Current blockers exposed by fixture design
 
 1. Cohort/unit non-overlap cannot yet be proven without an explicit partition/membership representation.
 2. D=0 allocation behavior requires maintainer decision.
@@ -155,6 +176,6 @@ A fixture passes only when actual result matches the expected result. Warnings c
 
 No fixture is yet executable against a frozen schema. This document is a test-design inventory only. The field-level contracts and open decisions must be resolved first; then fixtures can be encoded and executed.
 
-## 9. Explicit non-actions
+## 10. Explicit non-actions
 
 No test runner, JSON Schema, validator, fixture data, migration script or dry run is created or executed by this plan. No canonical data, D/A/P values, exports or public pages change. PR #384 remains a draft proposal. Decision 32 remains FAIL / NOT YET COMPLETE.

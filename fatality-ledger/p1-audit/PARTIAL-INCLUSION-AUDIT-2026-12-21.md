@@ -10,7 +10,7 @@ The pinned Ladder export marks nine records as partially included and assigns 19
 | Measure across the nine export candidates | Export allocation | Checkpoint-supported allocation |
 |---|---:|---:|
 | D — documented deaths | 53 | 53 |
-| A — accepted incident contribution | 53 | 53 |
+| Legacy export A field (not independently adjudicated) | 53 | Not assessed by this P audit |
 | P — included portions, summed across each record's evidence boundary | 34 | 39 |
 | Explicitly excluded | 9 | 14 |
 | Indeterminate | 5 | 0 |
@@ -41,13 +41,13 @@ This is an audit finding, not an automatic edit to the approved P1 decision reco
 | Chornomorsk market (Nov. 11) | 4 | 1 / 3 unreconciled | 1 / 3 excluded | Partial |
 | **Total** | **53** | **34 / 19** | **39 / 14** | **8 partial + 1 fully included** |
 
-The P amounts above are summed across different dated evidence boundaries, mostly through 421 and once through 427. They are not a single public subtotal at one common date and must not be described as a new P checkpoint.
+The value 53 in the legacy export A field is reproduced as provenance only; this P audit does not independently adjudicate A for these incidents. The P amounts above are summed across different dated evidence boundaries, mostly through 421 and once through 427. They are not a single public subtotal at one common date and must not be described as a new P checkpoint.
 
 ## Status semantics
 
 The source export labels all nine records `historical_dashboard_inclusion.status: "included"`, even when only part of the incident toll is represented. That record-level label should normalize to `partial` only for the eight genuinely partial records. Nova Vodolaha should be `included` for all six deaths on the checkpoint evidence reviewed here.
 
-In the approved P sidecar, the record-level contribution decision should be `partial` for these eight records and `included` for Nova Vodolaha at the reviewed boundary. The sidecar's decision vocabulary is `included`, `partial`, `excluded` or `unresolved`; legacy `indeterminate` and `unreconciled` amounts must be carried as unresolved only where the checkpoint evidence genuinely fails to allocate them. These P decisions are separate from A's scope allocations (`accepted`, `excluded`, `pending`).
+In the approved P sidecar, the record-level contribution decision should be `partial` for these eight records and `included` for Nova Vodolaha at the reviewed boundary. The sidecar's decision vocabulary is `included`, `partial`, `excluded` or `unresolved`; legacy `indeterminate` and `unreconciled` amounts must be carried as unresolved only where the checkpoint evidence genuinely fails to allocate them. These P decisions are separate from A's scope allocations (`accepted`, `excluded`, `pending`). The `A_accepted` value in the companion CSV is the legacy export field, not a new P1 A adjudication.
 
 For the eight partial records, retain separate allocations:
 - `included`: evidenced contribution to a dated public checkpoint;

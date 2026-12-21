@@ -146,3 +146,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `presence-aware-raw-value-capture-fixtures-v0.1.0-proposed.json` contains eight Decision 152 scenarios. All remain `NOT_RUN`.
 - The tranche-three schema uses `raw_value_capture` for legacy raw/proposed values, distinguishing present, explicit null and absent. The immutable source snapshot remains authoritative for exact lexical token bytes.
+
+
+## Legacy mapping cardinality and transformations
+
+- `legacy-mapping-cardinality-transformation-fixtures-v0.1.0-proposed.json` contains ten Decision 153 scenarios. All remain `NOT_RUN`.
+- Each one-to-many destination must have its own justification, transformation, evidence and approval. Many-to-one collisions require independent reconciliation. Target paths resolve against pinned schemas; path grammar remains open.

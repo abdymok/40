@@ -240,3 +240,11 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - P +4: Vinnytsia +3 (Dec. 8) and Zaporizhia +1 (Dec. 8 event, reported Dec. 9). Both match current incident records.
 - Prior 517→518 Sloviansk +1 remains P-only unmatched; this bridge does not resolve it.
 - No canonical data changed.
+
+
+### P1 public-minimum bridge 522→525 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-522-525-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-522-525-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +3: Kanivske civilian-car strike +1; Sloviansk FAB-250 residential strike +1; additional death in Filashkin's two-person Sloviansk daily toll +1 residual. No duplicate count or unsupported site assignment.
+- Next: 525→527, two Bucha-district deaths.

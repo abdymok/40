@@ -130,3 +130,8 @@ Decision 155 adds `approval_status`, `approved_at`, `approved_by` and `approval_
 - Decision 155: scope decisions require explicit approval metadata; adjudicated status alone is not certification eligibility.
 
 New fixtures are authored for each rule set, but all remain NOT_RUN. Path grammar, transformation DSL, approval authority semantics, semantic reference validation, independent reproduction and invalidation checks remain open. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — JSON Pointer path grammar frozen (21 December 2026)
+
+Decision 156 adopts RFC 6901 JSON Pointer for source and target field paths, with explicit escape rules and rejection of dotted paths, wildcards, implicit array traversal and append tokens. The tranche-three schema applies a structural pattern; eight fixtures are authored. Array-index semantics and resolution against pinned schemas/records remain semantic validation. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

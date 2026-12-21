@@ -772,3 +772,8 @@ Updated artifacts:
 - fatality-ledger/p1-audit/README.md
 
 All proposed kinds remain PROPOSED_NOT_APPROVED. No canonical revision, effective date, schema, P checkpoint, export or public output was changed.
+
+
+### Ordinary-increase source review — Dec. 21 update
+
+Nine further ordinary-increase revisions were checked against contemporaneous original reporting and their source URLs were recorded in the row-level status register and proposed semantic map: Pryluky 14→16 and 16→18; Kramatorsk bus 12→30 and 30→33 (preserve the official 30/33 conflict); Solomiansky shop 2→3; Zaporizhia Oct. 10 20→23; Kyiv Holosiivsky 1→2; Kharkiv bus station 3→6; and Nova Vodolaha 3→6. The 55 ordinary increases now comprise 41 source-content-reviewed and 14 still row-inventoried. Their P dispositions are unchanged.

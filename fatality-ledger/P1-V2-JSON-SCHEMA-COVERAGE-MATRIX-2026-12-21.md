@@ -23,7 +23,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 | `incident_identity_decision` | `iidc_` | Decision 133 | proposed structural schema; nested allocation remains open |
 | `fatality_unit` | `funit_` | Tranche 2 | no JSON Schema file |
 | `count_cohort` | `coh_` | Tranche 2 | no JSON Schema file |
-| `count_partition` | `partition ID/prefix not frozen` | Tranche 2 addendum | design rules approved; exact envelope/ID/schema open |
+| `count_partition` | `part_` | Decision 148 | approved partition contract; proposed structural schema added; disjointness remains semantic validation |
 | `scope_decision` | `sdec_` | Tranche 2 | no JSON Schema file; allocation and partition binding require final contract |
 | `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | no JSON Schema file; publication/release linkage open |
 | `p_contribution` | `pcon_` | Tranche 2 | no JSON Schema file; checkpoint arithmetic and correction linkage open |
@@ -52,7 +52,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 
 ## Status and limits
 
-- Seventeen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- Eighteen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
@@ -78,3 +78,8 @@ The tranche-2 P-transition identifier is `ptrans_` and its arithmetic field is `
 ## Tranche-two and publication-attempt additions
 
 The tranche-two schema covers seven families: fatality_unit, count_cohort, scope_decision, p_checkpoint, p_contribution, p_transition and timing_assertion. The publication-attempt schema covers the separate `publication_attempt` event family. Fourteen tranche-two and eight publication-attempt synthetic scenarios are authored; all remain NOT_RUN. The tranche-two count-cohort schema does not prove cohort/unit non-overlap; that remains a semantic validation blocker until the partition model is executable.
+
+
+## Decision 148 reconciliation
+
+The approved count-partition model uses `part_` IDs and one typed `component_refs` array in each scope allocation. Separate `fatality_unit_refs`/`cohort_refs` are superseded. The schema must require `partition_id` on units/cohorts and `count_partition_id` on scope decisions. Cohort/unit non-overlap, partition membership and allocation arithmetic remain semantic validation requirements.

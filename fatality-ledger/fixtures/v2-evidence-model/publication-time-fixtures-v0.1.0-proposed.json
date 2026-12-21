@@ -1,0 +1,601 @@
+{
+  "fixture_pack": "P1-V2-SOURCE-PUBLICATION-TIME",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "All records are synthetic. The claim-only model is proposed but not approved. The fixture scenarios are not validated against frozen JSON Schema and have not been executed. Record field shapes are provisional.",
+  "fixtures": [
+    {
+      "id": "PUBTIME-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "Date-only publication wording remains date precision; no midnight timestamp is invented.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published on 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000001",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000001",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000001"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "asserted",
+        "date_value": "2026-01-01",
+        "datetime_value": null
+      }
+    },
+    {
+      "id": "PUBTIME-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "Exact publisher timestamp with explicit offset is preserved.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published at 2026-01-01T09:30:00+02:00.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000002",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000002",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000002",
+          "temporal_role": "source_publication_time",
+          "value_kind": "datetime",
+          "date_value": null,
+          "datetime_value": "2026-01-01T09:30:00+02:00",
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000002"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "asserted",
+        "date_value": null,
+        "datetime_value": "2026-01-01T09:30:00+02:00"
+      }
+    },
+    {
+      "id": "PUBTIME-003",
+      "expected": "PASS",
+      "category": null,
+      "description": "No publication-time evidence leaves value unknown; retrieval time is not substituted.",
+      "records": [],
+      "source_observation": {
+        "observed_at": "2026-01-01T10:00:00Z",
+        "outcome": "content_observed"
+      },
+      "projection": {
+        "status": "unknown",
+        "date_value": null,
+        "datetime_value": null
+      }
+    },
+    {
+      "id": "PUBTIME-004",
+      "expected": "PASS",
+      "category": null,
+      "description": "Two conflicting publication dates remain separate claims; scalar projection is null and disputed.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000004",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published on 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000005",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published on 2026-01-02.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000004",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000004",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000004",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000005",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000005",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000005",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000004",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000004",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000004"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000005",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000005",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-02",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000005"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "disputed",
+        "date_value": null,
+        "datetime_value": null
+      }
+    },
+    {
+      "id": "PUBTIME-005",
+      "expected": "PASS",
+      "category": null,
+      "description": "Independent sources agree; both evidence links remain retained for the same supported value.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000006",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Item publication date is 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000006",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000006",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000006",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000007",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000006",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000007",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000006",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000006",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000006",
+            "csl_00000000-0000-4000-8000-000000000007"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "asserted",
+        "date_value": "2026-01-01"
+      }
+    },
+    {
+      "id": "PUBTIME-006",
+      "expected": "PASS",
+      "category": null,
+      "description": "Correction is appended with explicit supersession; previous timing assertion remains.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000008",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher correction states first publication date was 2026-01-02.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000008",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000008",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000008",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000008",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000008",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-02",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000008"
+          ],
+          "supersedes_timing_assertion_id": "time_00000000-0000-4000-8000-000000000007",
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "asserted",
+        "date_value": "2026-01-02",
+        "prior_assertion_retained": true
+      }
+    },
+    {
+      "id": "PUBTIME-007",
+      "expected": "REJECT",
+      "category": "PUBLICATION_TIME_CROSS_SOURCE_VERSION",
+      "description": "A publication-time claim's evidence link points to a source version belonging to a different source.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000009",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published on 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000009",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000009",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000099",
+          "locator_type": "paragraph",
+          "locator_value": "paragraph 1",
+          "source_wording": "Synthetic publisher wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "PUBTIME-008",
+      "expected": "BLOCK",
+      "category": "PUBLICATION_TIME_EVIDENCE_MISSING",
+      "description": "A publication-time claim without an exact source-version locator/evidence link cannot produce a normalized date.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000010",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher states item was published on 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000010",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000010",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "PUBTIME-009",
+      "expected": "BLOCK",
+      "category": "PUBLICATION_TIME_PRECISION_CONFLICT",
+      "description": "Date-only and timestamp assertions are not collapsed into a scalar where precision changes meaning.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000011",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Item publication date is 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000012",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Item publication timestamp is 2026-01-01T00:00:00Z.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000011",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000011",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000011"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000012",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000012",
+          "temporal_role": "source_publication_time",
+          "value_kind": "datetime",
+          "date_value": null,
+          "datetime_value": "2026-01-01T00:00:00Z",
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000012"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "unresolved",
+        "date_value": null,
+        "datetime_value": null
+      }
+    },
+    {
+      "id": "PUBTIME-010",
+      "expected": "PASS",
+      "category": null,
+      "description": "First-publication and correction/republication are separate temporal claims and roles.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000013",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher first published this item on 2026-01-01.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000014",
+          "incident_id": null,
+          "proposition_type": "publication_time",
+          "proposition": "Publisher corrected and republished this item on 2026-01-03.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000013",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000013",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-01",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000013"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000014",
+          "subject_type": "claim",
+          "subject_id": "clm_00000000-0000-4000-8000-000000000014",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-01-03",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "Synthetic publisher wording.",
+          "evidence_refs": [
+            "csl_00000000-0000-4000-8000-000000000014"
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:02:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "projection": {
+        "status": "asserted",
+        "first_publication_date": "2026-01-01",
+        "republication_date": "2026-01-03"
+      }
+    }
+  ]
+}

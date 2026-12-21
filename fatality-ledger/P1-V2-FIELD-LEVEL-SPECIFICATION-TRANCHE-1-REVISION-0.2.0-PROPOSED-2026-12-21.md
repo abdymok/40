@@ -56,7 +56,7 @@ Source records preserve stable source identity and original metadata. Changes to
 | `observed_at` | string or null | yes | Retrieval/observation timestamp; null if not recorded. Never substitute migration time. |
 | `source_condition` | array of strings | yes | Unique values from `available`, `inaccessible`, `removed`, `corrected`, `retracted`, `archived`. Empty only when condition genuinely unrecorded; explain material unknown through issue record. Multiple conditions may coexist. |
 | `preserved_wording` | string or null | yes | Exact wording only where preserved; null if not captured. |
-| `preserved_copy_ref` | string or null | yes | Exact archive/object reference if actually retained; otherwise null. |
+| `preserved_copy_ref` | evidence_locator or null | yes | Exact external locator for a retained immutable copy; null only when no retained copy reference is established. The object follows §13.5 of tranche 2. |
 | `content_hash` | string or null | yes | Hash plus algorithm in `content_hash_algorithm`; only if computed from the retained bytes. |
 | `content_hash_algorithm` | string or null | yes | Algorithm name only when hash exists; both fields null together otherwise. |
 | `supersedes_source_version_id` | string or null | yes | Prior version of the same source, if this is a correction/new observation. |
@@ -296,3 +296,9 @@ No schema validation or fixture execution is claimed by this proposed revision.
 7. For tranche-2 evidence arrays that may contain either claim IDs or claim-source-link IDs, use typed objects. Where the target is narrowed to a single family, use strings and state that family in the field contract.
 
 This decision governs the next proposed schema revision, field catalogue, reference graph, fixtures and JSON Schema. It does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.
+
+## 14. Decision 130 — external evidence locator representation
+
+The maintainer approved Decision 130 on 21 December 2026. The `source.preserved_copy_ref` field is an `evidence_locator` object or null, not a bare URL/archive string. The object contract is defined in tranche 2 §13.4 and is shared across the v2 model. The `claim_source_link`'s `locator_type` and `locator_value` remain a distinct precise locator *within* a source version (for example, page, paragraph, timestamp or quotation); they are not the external locator object and must not be conflated with it. A preserved-copy external locator identifies the retained artifact; the claim-source locator identifies the relevant passage or position inside the source version.
+
+Digest, capture-time and source-version semantics are governed by tranche 2 §13.4. A digest establishes byte identity only, not authenticity or claim support. This is approval for specification and fixture work only; no production data change, migration, validator deployment, merge or release is authorized.

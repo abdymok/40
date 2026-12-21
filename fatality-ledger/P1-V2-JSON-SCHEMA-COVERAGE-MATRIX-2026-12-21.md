@@ -49,10 +49,11 @@ This matrix prevents structural-schema work from being mistaken for completion o
 3. `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` — ten migration-report output variants; these are reports, not ledger record families.
 4. `schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` — eight tranche-two ledger families, including count_partition.
 5. `schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` — append-only publication-attempt events.
+6. `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json` — nine tranche-three governance/migration families.
 
 ## Status and limits
 
-- Eighteen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- All 27 listed ledger record families now have proposed structural schema branches. The two shared infrastructure families, issue_event and vocabulary_entry, remain without frozen structural schemas. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
@@ -93,3 +94,8 @@ The tranche-two structural schema now includes `count_partition`, requires `part
 ## Decision 149 artifact locator rule
 
 Tranche-three external artifacts use Decision 130 `evidence_locator` objects. Internal v2 record references remain IDs/typed refs. This distinction is reflected in the tranche-three specification and proposed schemas.
+
+
+## Tranche-three schema coverage
+
+The tranche-three schema adds nine branches: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest. Eighteen synthetic scenarios are authored. This brings the 27 listed ledger record families to proposed structural-schema coverage. The shared infrastructure families `issue_event` and `vocabulary_entry` remain open. All fixtures remain NOT_RUN; schema JSON parsing is not JSON Schema meta-validation or execution.

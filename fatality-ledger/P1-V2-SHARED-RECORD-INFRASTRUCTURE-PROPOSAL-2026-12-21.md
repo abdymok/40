@@ -155,7 +155,7 @@ Publication-time provenance remains an open design question; no choice has been 
 
 ## 10. Publication-time provenance follow-up
 
-The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) recommends claim-only authority: remove independently writable `published_at` / `published_date` from `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. This remains proposed pending maintainer approval. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. No publication-time design choice is approved by this note.
+The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) Decision 128 approved claim-only authority: remove independently writable `published_at` / `published_date` from canonical `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. No publication-time design choice is approved by this note.
 
 
 ## Maintainer approval record — Decision 128 (21 December 2026)
@@ -182,3 +182,6 @@ Decision 129 establishes one consistent representation rule across all record fa
 - Never infer a multi-target reference type heuristically from an ID prefix.
 
 Publication-time `subject_ref` and `evidence_refs` are fixed-target fields (`source` and `claim_source_link`, respectively), so strings are sufficient with strict checks. Tranche-2 evidence arrays permitting either claims or source links require typed objects unless narrowed to one family. Approved for specification and fixture work only; not implementation or migration authorization.
+
+
+The publication-time proposal is now approved under Decision 128. Decision 129 is also approved: fixed-target references use simple IDs with strict validation; multi-target references use typed objects containing `record_type` and `record_id`. See the tranche-1 revision 0.2.0 and tranche-2 specification for the field-level application. Ten typed-reference fixtures are synthetic and unexecuted. No implementation or migration authority is conferred.

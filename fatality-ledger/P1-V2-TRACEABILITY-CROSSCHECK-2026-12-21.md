@@ -330,3 +330,8 @@ The field-level reassessment contract now uses `affirmed`, `revised`, `withdrawn
 ## Decision 155 — scope-decision approval
 
 Scope-decision records now carry explicit approval state, approver, timestamp and approval evidence. A certification requires exact pinned decisions to be adjudicated and approved and their partitions confirmed. Four fixtures cover missing/invalid approval and invalidation after input changes; all remain NOT_RUN.
+
+
+## Latest tranche-three reconciliation — Decisions 152–155
+
+Decision 152 distinguishes present, explicit null and absent legacy values with source-bound raw capture. Decision 153 applies previously approved migration Decision 50 to per-destination mapping cardinality, independent many-to-one reconciliation and deterministic/testable transformations. Decision 154 applies previously approved Decisions 51–52 to reassessment dispositions and pinned reproducible A certification. Decision 155 adds explicit approval state to scope decisions; adjudicated alone is insufficient for certified A. New fixture packs cover these rules and remain NOT_RUN.

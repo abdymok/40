@@ -88,7 +88,11 @@ The design proposes:
 
 **Arithmetic baseline:** pinned D=658; P=608 through Dec. 20; legacy exported A label=658 is not accepted as v2 A. Because Izium is pending, A is at most 657 before the nine partial cases are revalidated. This is an upper bound, not a certified A. D−P=50 is not a case list.
 
-No canonical records, current schema, exports, dashboard or published totals have been changed. Next step: review and approve/amend the schema design. Only then may schema files be implemented. The mandatory migration reports and read-only audit work are specified in the design document.
+No canonical records, current schema, exports, dashboard or published totals have been changed. The schema design was approved and merged in PR #302 (merge commit `a3ba0f3749ad06246d0ea3c3dc0e56d28209f8cf`).
+
+**Read-only audit in progress:** branch `p1-readonly-audit-2026-12-21`; artifacts under [`fatality-ledger/p1-audit/`](fatality-ledger/p1-audit/README.md). Source `incidents.json` blob is pinned at `da015629f6fa6bcf0eef056696ce48c92d430619` (285 incidents / D=658 / 369 revisions). The preliminary inventory includes all 318 revisions without explicit `revision_type` and all 61 null `ledger_effective_at` revisions. Candidate buckets are triage only, not final classifications. The exact nine partial-inclusion incident IDs / 19-death allocations have not yet been reconstructed; do not infer them from D−P or invent an allocation. No canonical data, schema, export, dashboard or public total has changed.
+
+**Next:** finish the row-by-row evidence review, exact nine-case partial crosswalk and historical P checkpoint inventory; then submit those read-only reports for review. Schema implementation and canonical migration remain separate later gates. The mandatory migration reports and read-only audit work are specified in the design document.
 
 ### P2 — observation schema v2
 

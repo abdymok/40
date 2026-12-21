@@ -115,3 +115,8 @@ The shared infrastructure schema adds structural branches for `issue_event`, `vo
 ## Decision 151 — error catalogue freeze
 
 The 70 proposed validation error codes are approved as design catalogue `1.0.0`. Their meanings and severities are stable and cannot be repurposed. New conditions require new codes and a versioned update. The catalogue approval is not validator implementation or execution evidence.
+
+
+## Validation-run artifact schema
+
+`schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation result artifact shape, pinned to error-catalogue version `1.0.0`. Eight synthetic validation-report scenarios are authored. This artifact schema is separate from the ten migration report variants. Its semantic requirements—severity-count accuracy, catalogue membership, deterministic ordering, complete check coverage and read-only proof—remain unimplemented.

@@ -1,0 +1,160 @@
+# V2 ACCEPTANCE FIXTURE PLAN — PROPOSED
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** DESIGN PROPOSAL — NO FIXTURES EXECUTED
+
+## Purpose
+
+Define the minimum executable acceptance-fixture suite required before any v2 migration dry run. Fixtures must be synthetic, deterministic, self-contained and incapable of writing to canonical data. They test the proposed contracts in field-level specification tranches 1–3. They do not use real fatality-register records or change D/A/P.
+
+Every fixture must pin:
+- fixture ID and version;
+- schema/validator version;
+- exact input JSON bytes and SHA-256;
+- expected result and exact error code(s);
+- runner/runtime version;
+- actual result, output hash and execution timestamp.
+
+A fixture passes only when actual result matches the expected result. Warnings cannot substitute for required rejection. Tests that depend on unresolved design decisions are marked BLOCKED, not silently passed.
+
+## 1. Core envelope and reference integrity
+
+| ID | Scenario | Expected |
+|---|---|---|
+| ENV-001 | Valid v2 record with required envelope and correctly prefixed UUID | PASS |
+| ENV-002 | Missing `schema_version` or `record_type` | REJECT |
+| ENV-003 | Unsupported schema version | REJECT |
+| ENV-004 | Duplicate ID within same record family | REJECT |
+| ENV-005 | ID prefix/type mismatch or malformed UUID | REJECT |
+| REF-001 | Reference resolves to existing record of expected type | PASS |
+| REF-002 | Reference missing or points to wrong record type | REJECT |
+| REF-003 | Cross-dataset reference to a record outside pinned source/target set | REJECT |
+| REF-004 | Duplicate ID created by migration mapping | REJECT |
+
+## 2. Sources, claims and assessments
+
+| ID | Scenario | Expected |
+|---|---|---|
+| SRC-001 | Source with original URL and unknown publisher/title explicitly null | PASS |
+| SRC-002 | Source version with computed hash and declared algorithm | PASS |
+| SRC-003 | Hash present without algorithm, or algorithm present without hash | REJECT |
+| SRC-004 | `inaccessible` source condition treated as proof of removal/retraction | REJECT |
+| SRC-005 | Archived source treated as automatically reliable/currently available | REJECT |
+| SRC-006 | Source-version supersession points to version of another source | REJECT |
+| CLM-001 | One atomic proposition linked to exact source version and locator | PASS |
+| CLM-002 | Compound proposition that merges separately assessable facts | REJECT / REVIEW |
+| CLM-003 | Claim-source link has no locator and declares `not_available` | PASS |
+| CLM-004 | Locator is missing but represented as a fabricated page/paragraph | REJECT |
+| ASM-001 | Supported assessment with rationale and relevant evidence links | PASS |
+| ASM-002 | Assessment without rationale | REJECT |
+| ASM-003 | Assessment references a source link belonging to another claim | REJECT |
+| ASM-004 | Source condition changes and claim status is automatically changed | REJECT |
+| ASM-005 | Assessment update overwrites prior assessment instead of appending | REJECT |
+| ASM-006 | Assessment alone changes A, scope allocation or P | REJECT |
+
+## 3. Fatality units, cohorts and scope allocation
+
+| ID | Scenario | Expected |
+|---|---|---|
+| IDN-001 | One independently evidenced individual represented by one fatality unit | PASS |
+| IDN-002 | Aggregate count converted into synthetic individual units | REJECT |
+| IDN-003 | Cohort with positive source-supported quantity | PASS |
+| IDN-004 | Cohort quantity zero, negative or non-integer | REJECT |
+| IDN-005 | Same death represented in both unit and cohort | REJECT |
+| IDN-006 | Cohort split/merge without evidence and append-only lineage | REJECT |
+| SCOPE-001 | Complete allocations sum exactly to D | PASS |
+| SCOPE-002 | Complete allocations do not sum to D | REJECT |
+| SCOPE-003 | Incomplete allocations below D with derived unallocated remainder | PASS |
+| SCOPE-004 | Persisted allocation with disposition `unallocated` | REJECT |
+| SCOPE-005 | Allocation quantity zero or negative | REJECT |
+| SCOPE-006 | Allocated quantity exceeds D | REJECT |
+| SCOPE-007 | Pending allocation is counted in A | REJECT |
+| SCOPE-008 | Only accepted allocation quantities contribute to provisional A | PASS |
+| SCOPE-009 | `not_assessed` represented by fabricated decision record | REJECT |
+| SCOPE-010 | Supersession chain branches or cycles | REJECT |
+| SCOPE-011 | Missing D snapshot provenance is silently filled from current total | REJECT |
+| SCOPE-012 | D=0 complete decision with no allocations | BLOCKED pending maintainer decision on edge case |
+
+## 4. Historical public minimum
+
+| ID | Scenario | Expected |
+|---|---|---|
+| P-001 | Checkpoint preserves actual published total and publication evidence | PASS |
+| P-002 | Unknown opening carry-forward represented as null, not zero | PASS |
+| P-003 | Current A substituted for historical P | REJECT |
+| P-004 | Incomplete checkpoint composition silently changes displayed total | REJECT |
+| P-005 | Aggregate/unallocated component is explicitly represented where supported | PASS |
+| P-006 | Cumulative incident membership is summed again as a new addition | REJECT |
+| P-007 | Incremental and cumulative quantities independently unknown | PASS |
+| P-008 | Indeterminate membership encoded as included zero | REJECT |
+| P-009 | Exclusion inferred from absence in an incomplete transition bridge | REJECT |
+| P-010 | Withdrawal represented as negative addition | REJECT |
+| P-011 | Public correction overwrites original checkpoint | REJECT |
+| P-012 | Reassessment alone changes published P | REJECT |
+
+## 5. Timing and revisions
+
+| ID | Scenario | Expected |
+|---|---|---|
+| TIME-001 | Date-only source assertion remains date-only | PASS |
+| TIME-002 | Timestamp has offset only where supported | PASS |
+| TIME-003 | Conflicting temporal assertions remain separately attributable | PASS |
+| TIME-004 | Timing assertion used to infer P membership or incident attribution | REJECT |
+| TIME-005 | Injury field/cohort appears in schema or fixture | REJECT |
+| REV-001 | Legacy raw old/new/effective values preserved exactly with source pin | PASS |
+| REV-002 | Proposed mapping stored separately from raw legacy value | PASS |
+| REV-003 | Revision kind inferred solely from numeric increase/decrease | REJECT |
+| REV-004 | Unknown legacy value replaced with null/zero/guessed date | REJECT |
+| REV-005 | Mapping status provisional/blocked/unmapped treated as confirmed migration output | REJECT |
+| REV-006 | Annotation supersession chain cycles or branches | REJECT |
+
+## 6. Issues, reconciliation, certification and review
+
+| ID | Scenario | Expected |
+|---|---|---|
+| ISSUE-001 | Open issue identifies affected record, unknown, materiality, gate and evidence | PASS |
+| ISSUE-002 | Issue silently disappears from later report | REJECT |
+| ISSUE-003 | Issue closure lacks resolution evidence/rationale | REJECT |
+| RECON-001 | Source/target record identity map is one-to-one and fully accounted for | PASS |
+| RECON-002 | Duplicate/missing/extra target records are hidden by matching aggregate totals | REJECT |
+| RECON-003 | D/A/P reconciled as separate measures with separate evidence | PASS |
+| RECON-004 | A marked certified while material blockers remain | REJECT |
+| RECON-005 | Missing required report or validator output, yet reconciliation marked pass | REJECT |
+| DRY-001 | Same pinned input/code/config/runtime produces identical output hashes | PASS |
+| DRY-002 | Dry run attempts write to canonical source/production path | REJECT and abort |
+| DRY-003 | Missing fixture or rollback test, yet dry run marked pass | REJECT |
+| REVIEW-001 | Reviewer differs from preparer/executor and declares qualifications/independence | PASS |
+| REVIEW-002 | Preparer signs own work as independent reviewer | REJECT |
+| REVIEW-003 | Email review cites exact artifact pins and includes reasoned findings/sign-off | PASS |
+| REVIEW-004 | Informal “looks good” email without pins/findings | REJECT |
+| REVIEW-005 | Material artifact change after sign-off without re-review | REJECT |
+| REVIEW-006 | Reviewer sign-off automatically authorizes release | REJECT |
+
+## 7. Fixture execution policy
+
+- All negative fixtures must assert both rejection and the expected stable error code/category.
+- No fixture may pass solely because a validator emitted a warning.
+- Property-based tests should generate boundary values for integers, arrays, nullability, duplicate IDs, reference types and supersession graphs.
+- Determinism tests compare byte-identical canonical serialized outputs after a declared canonicalization procedure; that procedure must itself be pinned.
+- Fixture suite must include a test proving the runner cannot write to canonical or public paths.
+- Synthetic data must be clearly labelled and must not resemble real incident IDs or names.
+- Any fixture blocked by an unresolved schema decision remains blocked and prevents the associated requirement from being marked fully specified.
+- Fixture results are retained with input/output hashes and exact tool versions.
+
+## 8. Current blockers exposed by fixture design
+
+1. Cohort/unit non-overlap cannot yet be proven without an explicit partition/membership representation.
+2. D=0 allocation behavior requires maintainer decision.
+3. P checkpoint aggregate/unallocated arithmetic and transition quantity semantics need formal rules.
+4. Claim proposition and source-condition vocabularies need final enum/extension rules.
+5. Revision-kind vocabulary and approval authority must remain distinct from report-preparation approval.
+6. The ten migration report schemas and their individual acceptance thresholds remain unspecified.
+7. Canonical serialization, hash algorithm allowlist and deterministic runner environment are not finalized.
+8. Rollback proof and filesystem/write-isolation controls need implementation-level test contracts.
+9. Email review privacy, retention and public redaction need a documented policy.
+
+No fixture is yet executable against a frozen schema. This document is a test-design inventory only. The field-level contracts and open decisions must be resolved first; then fixtures can be encoded and executed.
+
+## 9. Explicit non-actions
+
+No test runner, JSON Schema, validator, fixture data, migration script or dry run is created or executed by this plan. No canonical data, D/A/P values, exports or public pages change. PR #384 remains a draft proposal. Decision 32 remains FAIL / NOT YET COMPLETE.

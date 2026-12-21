@@ -499,6 +499,9 @@
           "type": "null"
         }
       ]
+    },
+    "result_digest_profile": {
+      "const": "RFC8785-JCS-SHA256-v1"
     }
   },
   "required": [
@@ -524,7 +527,8 @@
     "severity_counts",
     "findings",
     "summary",
-    "result_digest"
+    "result_digest",
+    "result_digest_profile"
   ],
   "additionalProperties": false,
   "allOf": [

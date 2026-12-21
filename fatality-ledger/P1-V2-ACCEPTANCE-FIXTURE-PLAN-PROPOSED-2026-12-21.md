@@ -338,3 +338,8 @@ Ten synthetic fixtures (`SASM-001`–`SASM-010`) cover scoped authority/reliabil
 ## 20. Incident identity and lineage fixtures
 
 Ten synthetic fixtures `IIDC-001`–`IIDC-010` are planned to cover evidence-supported match, ambiguous candidate left unresolved, rejected false match, valid merge with preserved predecessors, merge without lineage rejection, valid split with complete allocation, split with explicitly unallocated evidence, silent claim loss rejection, conflicting evidence/disputed status and prohibited automatic D/A/P mutation. Fixtures are proposal specifications only and remain `NOT_RUN` until an executable validator and pinned reference dataset exist.
+
+
+## 21. Incident fact and claim projection fixtures
+
+Ten synthetic fixtures `IFCT-001`–`IFCT-010` are planned: independent atomic propositions; compound proposition rejected; two contradictory source reports retained separately; source wording preserved as attributed evidence; unsupported source statement not auto-accepted; corrected proposition supersedes only its own lineage; unrelated proposition remains unchanged; incident summary reproducible from pinned claims/assessments; missing identity remains unknown; and attempted automatic D/A/P mutation rejected. Fixtures are proposal specifications only and remain `NOT_RUN` until executable schema, projection rules, stable error codes and a pinned reference dataset exist.

@@ -302,3 +302,50 @@ This decision governs the next proposed schema revision, field catalogue, refere
 The maintainer approved Decision 130 on 21 December 2026. The `source.preserved_copy_ref` field is an `evidence_locator` object or null, not a bare URL/archive string. The object contract is defined in tranche 2 §13.4 and is shared across the v2 model. The `claim_source_link`'s `locator_type` and `locator_value` remain a distinct precise locator *within* a source version (for example, page, paragraph, timestamp or quotation); they are not the external locator object and must not be conflated with it. A preserved-copy external locator identifies the retained artifact; the claim-source locator identifies the relevant passage or position inside the source version.
 
 Digest, capture-time and source-version semantics are governed by tranche 2 §13.4. A digest establishes byte identity only, not authenticity or claim support. This is approval for specification and fixture work only; no production data change, migration, validator deployment, merge or release is authorized.
+## 15. Decision 131 — source relationship record family (approved design)
+
+The maintainer approved a `source_relationship` record family on 21 December 2026. This is a proposed field-level contract for the next revision, not a production schema.
+
+### 15.1 Source-relationship record — `record_type: source_relationship`
+
+Identifier: `source_relationship_id`, prefix `srrel_`, followed by a canonical lowercase UUID. Records are append-only.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `source_relationship_id` | string | yes | `srrel_` + canonical UUID. |
+| `source_a_id` | string | yes | Stable `source` record A. |
+| `source_b_id` | string | yes | Stable `source` record B; must differ from A. |
+| `source_a_version_id` | string or null | yes | Exact A version where the relationship is version-specific; must belong to A. Null for source-level relationship or unknown version. |
+| `source_b_version_id` | string or null | yes | Exact B version where relationship is version-specific; must belong to B. Null for source-level relationship or unknown version. |
+| `relationship_type` | enum | yes | `mirrors`, `republication_of`, `syndicated_from`, `translated_from`, `quotes`, `derived_from`, `shares_origin_with`, `related_unspecified`. |
+| `direction` | enum | yes | `a_to_b`, `b_to_a`, `undirected`, `unknown`. Meaning is origin/source A to derivative/target B for directed relationship types. |
+| `relationship_status` | enum | yes | `supported`, `disputed`, `unresolved`. This is the assessment of the relationship, not a source reliability or claim status. |
+| `evidence_refs` | array[typed_reference] | yes | References to `source_version`, `source_observation` or `claim_source_link`; every item has exactly `record_type` and `record_id`. Empty only when status is `unresolved`, with an explicit rationale explaining the evidence gap. |
+| `evidence_locators` | array[evidence_locator] | yes | External artifacts documenting the relationship; empty when none are retained/available. |
+| `rationale` | string | yes | Explain the observed relationship, evidence, limitations and why direction/status were assigned; never infer derivation from textual similarity alone. |
+| `supersedes_relationship_id` | string or null | yes | Prior record for the same source pair and relationship proposition; null for first record. |
+| `recorded_at` | timestamp | yes | Ledger recording time with explicit UTC offset. |
+| `recorded_by` | string or null | yes | Actor identifier where known; null only for legacy provenance explicitly flagged. |
+
+### 15.2 Direction and type constraints
+
+1. `mirrors`, `republication_of`, `syndicated_from`, `translated_from`, `quotes` and `derived_from` require `a_to_b` or `b_to_a` when direction is known. `unknown` is permitted where evidence cannot establish direction. `undirected` is invalid for these types.
+2. `shares_origin_with` is undirected; it requires `undirected`. If only a possible shared origin is suspected and not established, use `relationship_status: unresolved` and `direction: undirected` with rationale. Do not state a shared origin as supported without evidence.
+3. `related_unspecified` permits `undirected` or `unknown`; it MUST NOT be used to imply derivation or dependence.
+4. `source_a_id` and `source_b_id` must be distinct. Version IDs, when present, must resolve to the corresponding source. A relationship cannot point a source to itself.
+5. A relationship between sources does not mean every version of either source shares that relationship. Version-specific claims must name the exact versions; otherwise the relationship is explicitly source-level.
+6. Duplicate active assertions for the same pair/type/version scope are prohibited unless they represent distinct evidence/assessment history through a valid supersession chain. Supersession chains must be acyclic and have one unambiguous terminal record.
+7. No numeric independence score, authority score or reliability score is introduced by this record. Those are separate assessment dimensions and require separate design.
+
+### 15.3 Evidentiary and analytical safeguards
+
+1. Similar wording, common topic, identical facts or publication proximity alone do not establish copying, syndication or derivation.
+2. A translation, quotation or republication remains a distinct source record and may be cited for its own wording, timing, corrections, omissions or publisher actions; it is not independent corroboration of the same underlying assertion merely because it is another outlet.
+3. Do not count a mirror/repost/translation/syndicated copy as an independent origin for the same proposition when the relationship is established. Preserve all source links and explain dependence in the relevant claim assessment.
+4. `unresolved` does not mean independent and does not mean dependent. Do not silently classify it either way.
+5. Relationship status never mechanically changes a claim assessment, source condition, source authority, reliability, scope decision, D, A or P.
+6. The record is an evidence-based relationship assertion, not a universal publisher ranking or a claim that all content from the two sources is dependent.
+
+### 15.4 Controlled vocabulary and future assessment model
+
+Relationship types and direction/status codes must be pinned to a versioned controlled vocabulary before executable schema freeze. Source authority, reliability and independence must remain separate. This decision defines the relationship record and its safeguards only; it does not approve a numeric score, universal trust ranking or automatic weighting algorithm.

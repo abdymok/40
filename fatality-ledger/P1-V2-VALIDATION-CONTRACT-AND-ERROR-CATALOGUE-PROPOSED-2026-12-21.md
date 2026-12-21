@@ -173,3 +173,8 @@ The separate issue/vocabulary semantic checker passed in [workflow 2135](https:/
 ## 12. Bounded Decision 156 JSON Pointer execution
 
 The eight JPOI cases passed their bounded checker in [workflow 2141](https://github.com/abdymok/40/actions/runs/50868808015), commit `73ea4631e9fea81f7d2a4a55083c06139d609770`. All expected outcomes matched against supplied synthetic documents. The checker covers RFC 6901 escaping and resolution, field-path non-emptiness, wildcard/append rejection, canonical array indices and unresolved target rejection. It does not verify production source/target pins or execute mapping transformations. The approved error catalogue contains no pointer-specific code, so no code was invented. The full reference/migration validator remains outstanding.
+
+
+## 13. Bounded typed-reference resolution execution
+
+[CI workflow 2145](https://github.com/abdymok/40/actions/runs/50869317973) passed all 11 TREF cases (2 PASS, 7 REJECT, 2 BLOCK). The checker reads ID namespace patterns from proposed schema definitions and tests fixed-target strings, typed multi-family references, allowed target types, namespace/type agreement, duplicates, missing targets and targets outside the exact synthetic pin. It uses the frozen Decision 151 V2-REF-001–005 codes. This is synthetic fixture resolution only; production repository/commit/release pin verification and full cross-record validation remain NOT_RUN.

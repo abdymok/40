@@ -108,3 +108,7 @@ The maintainer approved a shared `evidence_locator` object for external URLs, Gi
 ## Decision 131 — source relationship inventory update
 
 `source_relationship` is added as the 23rd named family. It is a proposed append-only, evidence-linked assertion with explicit direction and status. It does not implement a source-independence score or authority/reliability ranking.
+
+## Decision 132 — source assessment family inventory update
+
+Add `source_assessment` (`sasm_` / `source_assessment_id`) as a proposed append-only record family for scoped, qualitative authority, reliability and independence assessments. The family keeps these dimensions separate, evidence-linked and reasoned. It introduces no numeric score or automatic claim weighting. Exact field contract is in tranche-1 successor §16; fixtures and executable schema remain outstanding.

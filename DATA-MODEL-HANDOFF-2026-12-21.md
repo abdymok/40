@@ -662,3 +662,31 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The 121→123 +2 is a scope/method change with no incident allocation; do not assign it to two deaths.
 - The 148→421 bridge is additive and contains no recorded subtraction for either overstatement, but it is not a complete incident roster. No correction to current P=427 is authorized by these findings alone.
 - No canonical incident, effective date, D/A/P total or public output changed. Report: P-HISTORICAL-SUBTOTAL-ANOMALIES-OCT14-OCT16-2026-12-21.md.
+
+
+---
+
+## P1 read-only audit continuation — 21 December 2026
+
+**Working branch:** `p1-initial-record-oct26-28-p-match-2026-12-21`  
+**PR:** [#382 — P1 read-only audit](https://github.com/abdymok/40/pull/382)  
+**Latest completed work:** initial-record P closeout, revision-level P mapping, and P=609 partial-inclusion carry-forward.
+
+### Closed in this pass
+
+- **217/217 dated initial records** now have explicit P dispositions: 196 MATCHED, 19 MATCHED_TO, one HISTORICAL P=, and one INCLUDED IN CUMULATIVE. See `INITIAL-RECORD-P-REVIEW-CLOSEOUT-2026-12-21.md`.
+- **69/69 non-initial revision rows** in the 318-row status register now have a P disposition or an explicit bounded historical outcome. The 13 remaining master-map rows were matched; 11 interim/superseded/exclusion rows were closed; the three downward-correction cases retain their historical P-vs-current-D distinctions.
+- The five previously blank Nov. 27 checkpoint rows (427→435) now carry incident IDs from the completed initial-record crosswalk.
+- **Partial inclusion through P=609:** eight partial incidents retain 14 deaths outside P; Nova Vodolaha is fully included (six of six). The 421→609 inventory has 91 transition rows; 88 additive transitions sum exactly +188 (=609−421). Excluded from that sum are the withdrawn 495→499 +4, the 525→537 +12 component subtotal, and the 525→557 +32 aggregate summary. The only additive row without an incident ID is 517→518 +1, described as a new Dec. 7 Sloviansk death, unrelated to the nine candidates. No candidate ID appears in any additive transition. See `PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md` and its CSV.
+- Kramatorsk bus P=33/current D=30 and Kharkiv market P=3/current D=2 are retained as historical discrepancies. No negative P checkpoint is evidenced; do not subtract by arithmetic.
+
+### Still open — do not call P1 globally complete
+
+1. The 32 initial-record candidates with null legacy effective dates remain a separate source/date review. The source content of all 249 structurally inventoried initial records has not been comprehensively re-audited. The Oct. 8 Kyiv morning and Nov. 12 Bilenke membership cases remain formally indeterminate; preserve their null dates.
+2. The early Oct. 14–16 subtotal anomalies, 121→123 scope/method change and Chabany temporary inclusion/removal remain separately documented. No public correction is authorized.
+3. The nine/19 approved decision record has not been rewritten. The P=609 carry-forward follow-up closes the eight remainder quantities (14 deaths) through the current checkpoint sequence, but any formal decision-record revision requires separate user review.
+4. Final `revision_kind` assignment, schema migration, canonical changes and downstream publication remain separate approval gates.
+
+### Safety boundary
+
+All work above is confined to read-only audit artifacts and handoff notes. No canonical `incidents.json`, schema, revision object, `ledger_effective_at`, D/A/P total, export, chronology, dashboard, Ladder or Black Square output was changed. PR #382 remains unmerged. Check the latest workflow runs for the current PR head before describing validation as green. Do not merge or publish without explicit user approval.

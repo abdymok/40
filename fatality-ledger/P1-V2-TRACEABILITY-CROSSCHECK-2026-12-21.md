@@ -254,3 +254,9 @@ Decision 132 is approved and recorded in tranche-1 successor §16. The proposed 
 ### Consolidated status
 
 Decisions 133–145 have documented design principles and synthetic acceptance scenarios. Their expected outcomes are not execution results. Across these decisions, no frozen JSON Schema, executable validator, stable error-code catalogue or fixture runner has been established. Decision 32 therefore remains FAIL / NOT YET COMPLETE; no decision in this cross-check authorizes implementation, migration, canonical-data changes, merge or release.
+
+## Ten migration reports — coverage update (21 December 2026)
+
+All ten required migration reports now have proposed row-level contracts and acceptance criteria, a proposed JSON Schema with ten report variants, and twenty synthetic positive/negative scenarios. See `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`, `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`, and `fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json`.
+
+Status: provisionally specified at logical and structural-schema level; not JSON-Schema-meta-validated, not semantically validated, not executed. Source pin verification, cross-report joins/arithmetic, global uniqueness, compatibility consumer inventory, stable error codes, deterministic runner and read-only enforcement remain open. No report is generated. Decision 32 remains FAIL / NOT YET COMPLETE.

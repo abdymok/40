@@ -248,3 +248,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-522-525-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - P +3: Kanivske civilian-car strike +1; Sloviansk FAB-250 residential strike +1; additional death in Filashkin's two-person Sloviansk daily toll +1 residual. No duplicate count or unsupported site assignment.
 - Next: 525→527, two Bucha-district deaths.
+
+
+### P1 public-minimum bridge 525→558 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-525-558-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-525-558-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- Six transitions, net +33: Bucha +2; Velykooleksandrivska farm +3; Krasnopillia family car +2; Oleksandrivskyi minibus +5 then +1 revision; separate municipal bus +20.
+- Bus attacks explicitly kept separate; 557→558 is a minibus toll revision, not a new incident.
+- No canonical data changed.
+- Next: 558→559 Dnipro electric-locomotive death already public, ledger backfill only; then 559→562 and 562→565.

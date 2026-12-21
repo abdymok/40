@@ -832,3 +832,14 @@ Each transition between two published P checkpoints is represented explicitly an
 Exact record types and fields, stable identifiers, transition ordering, quantity and direction semantics, aggregate/unallocated/unattributed component handling, links to incident-level contributions and publication evidence, unknown-value representation and validation remain open.
 
 **Scope boundary:** Decision 38 approves P checkpoint-transition semantics only. It does not authorize historical P reconstruction or certification, alteration of published checkpoint totals/composition, production transition records, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+
+## Decision 39 — unresolved issue and blocker records
+
+**Status:** APPROVED (21 December 2026).
+
+A dedicated, auditable issue register represents unresolved cases and migration blockers. Each issue has a stable identifier and references the affected record or records; states precisely what is unknown or unresolved; explains its materiality and whether it blocks A, migration, validation or release; and links supporting evidence and a next action where known. Resolution is recorded as history, including the resolving actor, time and supporting evidence. An issue and its history are not deleted or erased merely because a later report no longer displays it.
+
+Exact record types and fields, identifier rules, issue-category vocabulary, status and transition rules, actor/authority and timestamp requirements, affected-record cardinality, evidence/action links, resolution/supersession semantics, current-status projection and validation remain open.
+
+**Scope boundary:** Decision 39 approves issue-register semantics only. It does not resolve any existing case or blocker, change any A/D/P adjudication, certify A, authorize migration or implementation, change canonical data or validators, or authorize merge or publication.

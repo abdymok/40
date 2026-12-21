@@ -1492,6 +1492,20 @@
           "approval_ref": "maintainer-approval-2026-12-21",
           "recorded_at": "2026-01-01T00:00:00Z",
           "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-0.0.9",
+          "entries": [
+            {
+              "vocabulary_name": "source_condition",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000002"
+              ]
+            }
+          ],
+          "content_hash": null
         }
       ],
       "pinned_release": "vocab-release-0.0.9"
@@ -1575,8 +1589,122 @@
           "approval_ref": "maintainer-approval-2026-12-21",
           "recorded_at": "2026-01-01T00:00:00Z",
           "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-0.1.0",
+          "entries": [
+            {
+              "vocabulary_name": "source_condition",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000004",
+                "vocab_00000000-0000-4000-8000-000000000005"
+              ]
+            }
+          ],
+          "content_hash": null
         }
       ]
+    },
+    {
+      "id": "IVOC-013",
+      "expected": "REJECT",
+      "category": "VOCABULARY_DUPLICATE_CODE_IN_RELEASE",
+      "description": "Two distinct vocabulary entry IDs reuse the same code within one vocabulary name and release; deprecated codes remain reserved.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000016",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "First synthetic duplicate code definition.",
+          "scope": "Synthetic fixture scope.",
+          "inclusion_notes": "Use only where the stated definition applies.",
+          "exclusion_notes": "Do not infer from adjacent status or unrelated metadata.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "maintainer-approval-2026-12-21",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000017",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "Second synthetic duplicate code definition.",
+          "scope": "Synthetic fixture scope.",
+          "inclusion_notes": "Use only where the stated definition applies.",
+          "exclusion_notes": "Do not infer from adjacent status or unrelated metadata.",
+          "status": "deprecated",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "maintainer-approval-2026-12-21",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-0.1.0",
+          "entries": [
+            {
+              "vocabulary_name": "issue_event_kind",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000016",
+                "vocab_00000000-0000-4000-8000-000000000017"
+              ]
+            }
+          ],
+          "content_hash": null
+        }
+      ],
+      "pinned_release": "vocab-release-0.1.0"
+    },
+    {
+      "id": "IVOC-014",
+      "expected": "BLOCK",
+      "category": "VOCABULARY_RELEASE_HASH_UNVERIFIED",
+      "description": "A release declared frozen cannot pass integrity validation with a null manifest hash; canonical digest verification remains required.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000018",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "Publisher item is no longer available at its original location.",
+          "scope": "Synthetic fixture scope.",
+          "inclusion_notes": "Use only where the stated definition applies.",
+          "exclusion_notes": "Do not infer from adjacent status or unrelated metadata.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.1",
+          "supersedes_entry_id": null,
+          "approval_ref": "maintainer-approval-2026-12-21",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-0.1.1",
+          "entries": [
+            {
+              "vocabulary_name": "issue_event_kind",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000018"
+              ]
+            }
+          ],
+          "content_hash": null
+        }
+      ],
+      "pinned_release": "vocab-release-0.1.1",
+      "release_state": "frozen"
     }
   ]
 }

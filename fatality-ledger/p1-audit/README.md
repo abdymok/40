@@ -136,3 +136,8 @@ Seven additional initial records were source-content reviewed: Kramatorsk Oct. 9
 ### Initial-record source-review batch 5 — seven more checked, Dec. 21
 
 Seven additional initial records were source-content reviewed: Kramatorsk Oct. 26 FPV strike (one death); Sukhanivka Oct. 26 FPV strike (one); Yasnohirka Oct. 26 strikes (one); Kyiv Oct. 26 attack (one); Iverske Oct. 27 attack (one); Novodonetske Oct. 27 attack (one); and Kharkiv Osnoviansky Oct. 28 drone strike (one). The Iverske Oct. 28 police summary repeats the same Oct. 27 death. The Kharkiv victim's age differs between Oct. 28 and Oct. 29 reporting (60 vs 38); this is preserved as an age discrepancy, not a second death. Initial-record source review now stands at 186/249, with 63 remaining. No P disposition or canonical record changed.
+
+
+### Initial-record source-review batch 6 — seven more checked, Dec. 21
+
+Seven additional November initial records were source-content reviewed: Bilenke Nov. 12 (one woman killed; historical P membership remains indeterminate); Horodnia woodworking enterprise Nov. 24 (one 61-year-old man killed); Kramatorsk Nov. 24 (off-duty rescuer Ruslan Pryhodskyi killed); Horodnia sawmill Nov. 25 (one injured man later died in hospital); Bylbasivka post office Nov. 25 (one woman killed); Maslii road attack Nov. 25 (one 42-year-old driver killed, distinct from the separate Dovzhyk car attack); and Kryvyi Rih Nov. 26–27 (one person killed in jet-drone attacks). All seven source trails are now checked. Initial-record source review stands at 193/249, with 56 remaining. The Bilenke P indeterminacy and the sawmill's confirmed P exclusion are unchanged.

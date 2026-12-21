@@ -70,3 +70,8 @@ Added `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md`, distinguishing the 25 n
 ## Update — tranche-two and publication control schemas (21 December 2026)
 
 Proposed structural schemas now cover seven tranche-two families (fatality_unit, count_cohort, scope_decision, p_checkpoint, p_contribution, p_transition, timing_assertion) plus a separate append-only publication_attempt event family under Decision 147. Fourteen tranche-two and eight publication-attempt scenarios have been authored. They remain NOT_RUN. The count-cohort structure does not prove non-overlap; scope allocation arithmetic, checkpoint history, transition idempotency, publication state sequencing, authorization binding and durable pointer atomicity remain open semantic/runtime gates. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — Decision 148 partition model encoded structurally (21 December 2026)
+
+The tranche-two schema now has eight record branches, including `count_partition`. Fatality units and cohorts identify their introduction partition; scope decisions bind to a partition; allocations use one typed `component_refs` collection. Ten additional fixtures are authored. This does not prove non-overlap, partition lineage, cross-record ownership, exact allocation arithmetic or D=0 evidence. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

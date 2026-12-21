@@ -362,3 +362,36 @@ No additional keys are allowed in this v0.1 proposal. `locator_type` controls sy
 `content_digest` proves byte identity only, not authenticity, publisher identity, truth or evidentiary support. A locator's existence never proves a claim. Claim support still requires a claim-source link to an exact source version and precise locator, or another explicitly defined evidence relationship. `source_version_id`, when non-null, MUST resolve to the same pinned dataset/release and to the source represented by the artifact. It is a fixed-target string, not a typed-reference object.
 
 The two `p_checkpoint.publication_evidence_refs` and `p_transition.publication_evidence_refs` fields are arrays of `evidence_locator` objects. `p_checkpoint.opening_carry_forward_evidence_refs` remains an array of typed ledger references to claims or claim-source links; it is not an external locator field. Any additional external-locator field discovered in the field catalogue MUST use the same object contract. This approval governs schema, reference-graph and fixture work only; it does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.
+
+## 14. Publication attempt and authorization verification — `record_type: publication_attempt`
+
+ID: `publication_attempt_event_id`, prefix `pubatt_`. This is an append-only event stream. Each event is immutable; an attempt's state is reconstructed from its ordered events. A `p_transition` records P arithmetic and lineage only and never implies that publication was attempted or completed.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `publication_attempt`. |
+| `publication_attempt_event_id` | string | yes | Unique immutable `pubatt_` UUID per event. |
+| `attempt_id` | string | yes | Stable opaque identifier shared by all events in one attempt. |
+| `event_sequence` | integer | yes | Positive, strictly increasing within the attempt. |
+| `supersedes_event_id` | string or null | yes | Immediately preceding event in this attempt; null for first event. |
+| `publication_series_id` | string | yes | Exact publication series. |
+| `checkpoint_id` | string | yes | Exact checkpoint proposed for release. |
+| `transition_id` | string or null | yes | Exact P transition associated with this checkpoint where applicable. |
+| `release_action` | enum | yes | `publish`, `correct`, `retract`. |
+| `artifact_identity` | string | yes | Exact immutable identity/version of the staged or released artifact. |
+| `artifact_sha256` | string | yes | SHA-256 digest of exact artifact bytes, lowercase hexadecimal. |
+| `attempt_state` | enum | yes | `prepared`, `committed`, `failed`, `aborted`, `ambiguous`. `not_started` is represented by no prepared event. |
+| `authorization_verification` | object or null | yes | Exact action/series/checkpoint/artifact-bound verification; null only before authorization evaluation, never sufficient for commit. |
+| `authorization_verification.actor_or_authority_ref` | string | conditional | Actor or authority reference; no secret material. |
+| `authorization_verification.policy_version` | string | conditional | Policy in force at verification/commit. |
+| `authorization_verification.authorization_ref` | string | conditional | Grant/authorization reference; not a token or credential. |
+| `authorization_verification.verified_at` | timestamp | conditional | Verification time with explicit offset. |
+| `authorization_verification.outcome` | enum | conditional | `authorized`, `denied`, `expired`, `revoked`, `out_of_scope`, `unverifiable`. |
+| `durable_release_id` | string or null | yes | Durable public release identity; required for committed event, null otherwise. |
+| `committed_at` | timestamp or null | yes | Durable commit time; required for committed event, null otherwise. |
+| `failure_or_recovery_note` | string or null | yes | Explains failed/aborted/ambiguous outcome or recovery. |
+| `recorded_at` | timestamp | yes | Event recording time. |
+| `recorded_by` | string or null | yes | Recording actor if known. |
+
+Semantic validation requires event sequence continuity, previous-event linkage, stable attempt context, no illegal state regression, exact authorization binding, and committed-only durable release identity/time. A committed event must have successful authorization verification and the complete artifact digest. Failed/prepared/aborted events cannot advance the public release pointer. Ambiguous attempts are quarantined. The current public release pointer changes only at the durable commit point. Replays cannot create a second commit for the same attempt/artifact. Later revocation does not rewrite commit-time authorization history; any response is a new authorized event. This schema does not prescribe the identity provider, role hierarchy, quorum, separation of duties, hosting or transaction technology.

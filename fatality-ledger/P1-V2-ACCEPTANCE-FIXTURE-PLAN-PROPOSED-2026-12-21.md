@@ -315,3 +315,7 @@ The proposed model is claim-only, using a `publication_time` claim and linked `t
 ## 16. Typed-reference contract fixtures
 
 Ten synthetic fixtures (`TREF-001`–`TREF-010`) cover valid fixed-target strings, valid multi-family typed references, untyped strings, forbidden target families, ID/type namespace mismatch, duplicates, dangling/cross-release references, typed objects in fixed-target fields, mixed array representations and malformed object keys. They are authored only; `execution_status: NOT_RUN`.
+
+## 17. External evidence locator fixtures
+
+Ten synthetic cases (`ELOC-001`–`ELOC-010`) exercise the Decision 130 `evidence_locator` contract: valid URL, Git commit and archive-object forms; unregistered locator type; invalid URL; malformed digest; missing timestamp offset; extra object key; unresolved source-version reference; and bare-string rejection. They are authored but unexecuted (`NOT_RUN`).

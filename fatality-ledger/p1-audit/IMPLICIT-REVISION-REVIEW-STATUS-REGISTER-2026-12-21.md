@@ -175,3 +175,8 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Kramatorsk Oct. 25 is P=1 at143→146; the Kherson minibus passenger is P=1 at138→141. Event/report/P dates remain distinct.
 - Lozova current D=5/P=2 through421; three later hospital deaths are excluded from 148 and 421. No subtraction or retrospective canonical edit.
 - Updated six initial-record rows, six revision-status rows and the 132→137 checkpoint attribution. No canonical data or public outputs changed.
+
+
+### Initial-record source review progress — Dec. 21
+
+Of 249 structurally confirmed initial entries, 162 now have source-content review and 87 remain to be rechecked. The first eight-record batch covered Kramatorsk Oct. 5, Pryluky Oct. 7, Kramatorsk Oct. 8 evening car and bus incidents, Ivano-Frankivsk Oct. 8, Synelnykove Oct. 9, Zaporizhia Oct. 9 and Sloviansk Oct. 10. This does not convert either historical P indeterminacy into an inclusion or exclusion.

@@ -90,3 +90,8 @@ The final shared infrastructure proposals now have structural schema branches: `
 ## Update — semantic validation contract and error catalogue proposed (21 December 2026)
 
 Added an eight-phase read-only validation contract, deterministic result envelope, severity/exit-state rules and 70 proposed stable error codes. Fourteen synthetic error-catalogue scenarios are authored. This closes the documentation gap at the proposed validation-contract level only. Error codes are not frozen, no validator is implemented or deployed, and fixtures remain NOT_RUN. Cross-record semantic execution, deterministic runner, fault injection and actual test evidence remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — error catalogue v1.0.0 approved (21 December 2026)
+
+Decision 151 approves the 70 stable validation error codes and severity assignments as catalogue v1.0.0. The semantic validation contract is now approved at the design level. Implementation, JSON Schema meta-validation, fixture execution, deterministic runner, fault injection and actual test evidence remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.

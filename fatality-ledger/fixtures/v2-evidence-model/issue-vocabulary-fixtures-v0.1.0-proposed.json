@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "warning": "All records and identifiers are synthetic. Maintainer approval covers design direction only. Exact event payload schemas, canonicalization, stable error codes and frozen JSON Schema are not yet defined. These fixtures have not been executed.",
+  "warning": "All records and identifiers are synthetic. Structural schemas are now proposed for issue_event, vocabulary_entry and vocabulary_release_manifest. Exact event-kind vocabulary, payload-by-kind validation, canonicalization/hash verification, release immutability and stable semantic error codes remain open. Fixtures have not been executed.",
   "fixtures": [
     {
       "id": "IVOC-001",
@@ -35,7 +35,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -54,7 +55,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -69,14 +71,21 @@
           "prior_event_id": "issev_00000000-0000-4000-8000-000000000002",
           "change": {
             "evidence_refs_added": [
-              "clm_synthetic_001"
+              {
+                "record_type": "claim",
+                "record_id": "clm_synthetic_001"
+              }
             ]
           },
           "evidence_refs": [
-            "clm_synthetic_001"
+            {
+              "record_type": "claim",
+              "record_id": "clm_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -92,15 +101,22 @@
           "change": {
             "status": "resolved",
             "resolution_refs": [
-              "decision_synthetic_001"
+              {
+                "record_type": "scope_decision",
+                "record_id": "sdec_synthetic_001"
+              }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
           },
           "evidence_refs": [
-            "decision_synthetic_001"
+            {
+              "record_type": "scope_decision",
+              "record_id": "sdec_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ],
       "projection": {
@@ -139,7 +155,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -158,7 +175,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -173,14 +191,21 @@
           "prior_event_id": "issev_00000000-0000-4000-8000-000000000002",
           "change": {
             "evidence_refs_added": [
-              "clm_synthetic_001"
+              {
+                "record_type": "claim",
+                "record_id": "clm_synthetic_001"
+              }
             ]
           },
           "evidence_refs": [
-            "clm_synthetic_001"
+            {
+              "record_type": "claim",
+              "record_id": "clm_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -196,15 +221,22 @@
           "change": {
             "status": "resolved",
             "resolution_refs": [
-              "decision_synthetic_001"
+              {
+                "record_type": "scope_decision",
+                "record_id": "sdec_synthetic_001"
+              }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
           },
           "evidence_refs": [
-            "decision_synthetic_001"
+            {
+              "record_type": "scope_decision",
+              "record_id": "sdec_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -223,10 +255,14 @@
             "resolution_event_id": "issev_00000000-0000-4000-8000-000000000004"
           },
           "evidence_refs": [
-            "clm_synthetic_002"
+            {
+              "record_type": "claim",
+              "record_id": "clm_synthetic_002"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ]
     },
@@ -257,7 +293,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -275,7 +312,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ]
     },
@@ -306,7 +344,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -324,7 +363,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ]
     },
@@ -355,7 +395,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -374,7 +415,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -389,14 +431,21 @@
           "prior_event_id": "issev_00000000-0000-4000-8000-000000000002",
           "change": {
             "evidence_refs_added": [
-              "clm_synthetic_001"
+              {
+                "record_type": "claim",
+                "record_id": "clm_synthetic_001"
+              }
             ]
           },
           "evidence_refs": [
-            "clm_synthetic_001"
+            {
+              "record_type": "claim",
+              "record_id": "clm_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -412,15 +461,22 @@
           "change": {
             "status": "resolved",
             "resolution_refs": [
-              "decision_synthetic_001"
+              {
+                "record_type": "scope_decision",
+                "record_id": "sdec_synthetic_001"
+              }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
           },
           "evidence_refs": [
-            "decision_synthetic_001"
+            {
+              "record_type": "scope_decision",
+              "record_id": "sdec_synthetic_001"
+            }
           ],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ],
       "projection": {
@@ -456,7 +512,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -476,7 +533,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ]
     },
@@ -507,7 +565,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         },
         {
           "schema_version": "2.0",
@@ -526,7 +585,8 @@
           },
           "evidence_refs": [],
           "rationale": "Synthetic fixture rationale.",
-          "event_hash": null
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0"
         }
       ],
       "history_assertion": "Mutating or deleting sequence-1 event after sequence-2 append must be detected and rejected."

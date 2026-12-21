@@ -118,12 +118,14 @@ Do not rename or reinterpret existing fields during the first migration. Additiv
 
 `scope_adjudication` contains the current decision reference and a readable current allocation projection. The projection should identify:
 
-- `status`: `not_assessed`, `pending`, or `adjudicated`;
+- `status`: `not_assessed`, `pending`, or `adjudicated`; `not_assessed` is a projection-only state and means no authoritative decision record exists;
 - `current_decision_id`: stable identifier, null when no decision exists;
-- `adjudicated_at`: decision date/time, null if not adjudicated;
-- `allocation_coverage`: `complete` or `incomplete`;
-- `allocations`: one or more explicit quantities with stable allocation IDs, disposition, basis/rationale and evidence references;
+- `decided_at`: timestamp of the referenced decision, null when no decision exists; this is not limited to completed adjudications;
+- `allocation_coverage`: `complete` or `incomplete` only when a decision exists; otherwise null;
+- `allocations`: the readable allocation projection; it is empty when `status` is `not_assessed`, and reflects the authoritative decision's allocations when a decision exists;
 - `unallocated_quantity`: derived remainder only when coverage is incomplete; never a disposition and never counted in A.
+
+The authoritative `scope_decisions.jsonl` record has status `pending` or `adjudicated`; `not_assessed` is never serialized as a decision. The projection may therefore have no allocations only in the `not_assessed` state. Exact minimum allocation cardinality and edge-case constraints for authoritative decisions remain part of the field-level JSON Schema work.
 
 Each allocation disposition is one of:
 - `accepted` — contributes to current A;
@@ -145,7 +147,7 @@ The proposed append-only checkpoint record (candidate path: `fatality-ledger/pub
 Each checkpoint should carry:
 
 - stable `checkpoint_id`;
-- exact `published_at` timestamp and timezone;
+- `published_at` at the precision actually supported by the publication evidence: preserve date-only or unknown precision as such, and include a timezone offset only when the source supports it; never manufacture an exact instant or timezone;
 - `as_of_date` where known;
 - `displayed_total` (the actual P value published);
 - contemporaneous method/version reference;
@@ -163,29 +165,29 @@ For the nine candidates, preserve their incident-specific P evidence boundaries 
 
 ### 5.4 Later reassessments and public corrections
 
-A later finding must be represented as a new append-only reassessment event linked to the affected checkpoint/contribution. It records:
+A later finding must be represented as a new append-only reassessment event linked to the affected incident, decision or checkpoint/contribution, as applicable. It records:
 
 - stable reassessment ID and recorded timestamp;
-- original checkpoint/contribution reference;
-- prior state and new finding;
-- new evidence and rationale;
-- whether a public correction was issued;
-- correction publication timestamp/reference and corrected figure, if any.
+- affected record reference and prior state;
+- new finding, evidence and rationale;
+- the resulting reassessment disposition and any new scope decision reference, where applicable;
+- an optional reference to a separate public-correction record, if one is issued.
 
-Never overwrite the original checkpoint. If a correction is published, retain the original as the historical number actually reported and add a new correction/publication event. The exact representation of reassessment and correction events remains subject to schema approval.
+A reassessment record does not contain the public correction's corrected figure or publication details. A public correction is a distinct append-only record type that links to the original P checkpoint, records the correction rationale and evidence, and identifies the corrected publication/figure. Never overwrite the original checkpoint. A reassessment may motivate a public correction but does not itself alter P. Exact fields and link cardinalities remain subject to schema specification.
 
 ### 5.5 Timing fields
 
-Keep distinct, where evidenced and relevant:
+All v2 timing assertions belong in the separate timing sidecar, not as newly embedded timing fields on incident records. Each assertion identifies its subject (incident, fatality unit, count cohort, source, claim, scope decision or P checkpoint, as applicable) and its temporal role. Keep distinct, where evidenced and relevant:
 
-- `incident_date`: event/attack date, retained on the parent incident;
-- `death_date`: date of death;
-- `first_reported_at`: first known public report date/time;
-- `ledger_recorded_at`: when the project first entered the death/cohort into the canonical ledger;
-- `accepted_effective_at`: when the quantity began contributing to current A, if applicable;
-- P membership: recorded in the dated publication checkpoint, not inferred from a date field.
+- event/incident time or date;
+- death time or date;
+- source-publication time;
+- retrieval time;
+- ledger-recording time;
+- accepted-contribution effective time, where applicable;
+- P publication-checkpoint time.
 
-Do not add an injury-tracking field. Unknown death/report/recording dates remain null with a reason where available. Do not substitute report date for death date. Preserve legacy `ledger_effective_at` unchanged until its meaning is established row by row; do not silently map it to any v2 timing field.
+Preserve source precision and original wording; date-only values remain date-only, and unknown values/timezones remain unknown. Use an explicit timezone offset only where supported. Existing v1 `incident_date` and `ledger_effective_at` remain unchanged during migration preparation; do not silently map or reinterpret them. P membership is represented by checkpoint/contribution records and must never be inferred from a timing assertion. Do not add an injury-tracking field.
 
 **Zimin fixture:** preserve event date 6 October, death date 16 November, first report 17 November and legacy ledger date 18 November, subject to the source/audit record. Do not create a new incident for the delayed death. The precise mapping of the old 18 November value remains subject to row-level verification.
 
@@ -272,7 +274,7 @@ Every fixture must assert both the expected preserved state and the prohibited i
 
 ## 9. Approved schema decisions and remaining specification work
 
-The six migration-contract decisions and the ten schema-design decisions below are approved. They do **not** approve this exact schema or its implementation. The approved decisions establish policy and architecture; the field-level specification and implementation details remain to be completed and reviewed.
+The first ten schema-design decisions are summarized below as the original design baseline. Subsequent approved decisions (11–32) are recorded in the sections that follow and in the schema decision log. This proposal therefore reflects 32 approved schema decisions in total; approval of those principles does **not** approve this exact schema or its implementation. The approved decisions establish policy and architecture; the field-level specification and implementation details remain to be completed and reviewed.
 
 1. **Decision history storage — APPROVED (21 December 2026):** append-only `fatality-ledger/scope_decisions.jsonl` is authoritative; each incident stores a pointer to its current decision and a readable current allocation projection. The projection is not a competing authority. See the schema decision log.
 2. **Incomplete allocation representation — APPROVED (21 December 2026):** complete coverage requires accepted + excluded + pending allocations to equal D. Incomplete coverage records only supported allocations and exposes the remainder as `unallocated_quantity`. Unallocated is not a disposition and is neither accepted, excluded nor pending; it never contributes to A. See the schema decision log.

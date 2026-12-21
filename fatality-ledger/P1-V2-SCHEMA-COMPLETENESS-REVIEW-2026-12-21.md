@@ -58,7 +58,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 31 | R-REVIEW-01 | Independent reviewer, auditable findings, artifact-pinned sign-off; release remains separate | Decision 31; no review record in §5 inventory | not_yet_specified | Define review/sign-off record, reviewer qualification/independence, authority, finding disposition and material-change invalidation. |
 | 32 | R-TRACE-01 | Complete decision-to-requirement traceability and independent completeness gate | Decision 32; this review document | provisionally_specified | Independent reviewer must verify this matrix against the complete proposal and decision log; record formal pass/fail and unresolved exceptions. |
 
-**Coverage count:** 0 specified; 20 provisionally specified; 2 blocked; 10 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 19 provisionally specified; 2 blocked; 11 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 

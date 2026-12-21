@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-INCIDENT-FACT-CLAIM-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Exact damage-type vocabulary, projection schema/versioning, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "IFCT-001",
+      "expected": "PASS",
+      "category": "ATOMIC_EVENT_FACTS",
+      "description": "Event date, location and attribution are recorded as separately assessable claims.",
+      "value": null
+    },
+    {
+      "id": "IFCT-002",
+      "expected": "REJECT",
+      "category": "COMPOUND_CLAIM",
+      "description": "A single claim combines event date, location and attribution despite independent assessability.",
+      "value": null
+    },
+    {
+      "id": "IFCT-003",
+      "expected": "PASS",
+      "category": "CONTRADICTORY_REPORTS_RETAINED",
+      "description": "Two source versions make conflicting statements; both claims and links remain visible.",
+      "value": null
+    },
+    {
+      "id": "IFCT-004",
+      "expected": "PASS",
+      "category": "SOURCE_STATEMENT_ATTRIBUTED",
+      "description": "Exact source wording and locator are retained as evidence without automatic acceptance.",
+      "value": null
+    },
+    {
+      "id": "IFCT-005",
+      "expected": "REJECT",
+      "category": "SOURCE_STATEMENT_AUTO_ACCEPTED",
+      "description": "A source report is treated as an accepted fact without a separate claim assessment.",
+      "value": null
+    },
+    {
+      "id": "IFCT-006",
+      "expected": "PASS",
+      "category": "PROPOSITION_LINEAGE_CORRECTION",
+      "description": "A corrected claim supersedes only the prior claim in the same proposition lineage.",
+      "value": null
+    },
+    {
+      "id": "IFCT-007",
+      "expected": "PASS",
+      "category": "UNRELATED_CLAIM_UNCHANGED",
+      "description": "Correcting event location leaves the independently recorded event-date claim intact.",
+      "value": null
+    },
+    {
+      "id": "IFCT-008",
+      "expected": "PASS",
+      "category": "REPRODUCIBLE_INCIDENT_SUMMARY",
+      "description": "Summary is reproducible from a pinned claim and assessment set and is not treated as evidence.",
+      "value": null
+    },
+    {
+      "id": "IFCT-009",
+      "expected": "PASS",
+      "category": "UNKNOWN_IDENTITY_PRESERVED",
+      "description": "Unestablished identity remains null or unresolved; no inferred person is created.",
+      "value": null
+    },
+    {
+      "id": "IFCT-010",
+      "expected": "REJECT",
+      "category": "AUTOMATIC_DAP_MUTATION",
+      "description": "Claim creation or assessment attempts to change D, A or P without separate adjudication.",
+      "value": null
+    }
+  ]
+}

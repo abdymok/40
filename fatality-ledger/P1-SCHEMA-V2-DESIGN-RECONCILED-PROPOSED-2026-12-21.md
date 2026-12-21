@@ -412,3 +412,17 @@ The following evidence and reproducibility principles are approved:
 - Where reproduction or composition is incomplete, label that limitation explicitly. A reconstructed composition does not silently become authoritative and must not replace the actual published checkpoint fact.
 
 **Scope boundary:** This approves provenance and reproducibility principles only. Exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests remain field-level specification work. No historical P checkpoint or evidence record is being changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 18. Timing and chronology semantics — APPROVED (21 December 2026)
+
+The following temporal principles are approved:
+
+- Keep event time, source-publication time, retrieval time, ledger-recording time and P publication-checkpoint time as distinct temporal facts.
+- Preserve source precision. Date-only evidence remains date-only; never manufacture a time or greater precision than the source supports.
+- Store explicit timezone offsets where the source supports them. Do not silently convert an unknown or absent timezone into a presumed local or UTC time.
+- Corrections to dates or times are auditable revisions that preserve the original value and its provenance.
+- Conflicting timestamps remain separately attributable to their respective sources until an explicit, reasoned reconciliation is recorded. Do not average, silently select or manufacture consensus.
+- Chronological ordering alone never establishes fatality identity, incident attribution, scope acceptance, or P checkpoint membership.
+
+**Scope boundary:** This approves temporal semantics only. Exact fields, precision/offset representation, interval conventions, correction links and validation remain field-level specification work. No existing date/time, fatality attribution, adjudication or P membership is being changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

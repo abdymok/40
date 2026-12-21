@@ -1,7 +1,7 @@
 # P1 partial-inclusion crosswalk — 21 December 2026
 
 **Status:** Read-only source reconciliation. The current Ladder export's nine-record/19-death allocation is a candidate inventory, not a validated conclusion.  
-**No canonical incident record, schema, public total, export, dashboard, Ladder or Black Square file has been changed.**
+**No canonical incident record, schema, public total, export, dashboard, Ladder or Black Square file is changed by this audit.**
 
 ## Finding
 
@@ -24,7 +24,7 @@ Three other export allocations also use `unreconciled` where the stage trail exp
 - Dnipro Nov. 3 morning strike: second death (Stage 106).
 - Chornomorsk market: three later hospital deaths (Stage 106).
 
-The exact row-by-row comparison is in the CSV. This is an audit finding, not an automatic edit to the approved P1 decision record. The decision record's nine/19 working statement must remain visible until the user reviews this conflict; it must not be silently replaced or forced to agree with the export.
+This is an audit finding, not an automatic edit to the approved P1 decision record. The decision record's nine/19 working statement must remain visible until the user reviews this conflict; it must not be silently replaced or forced to agree with the export.
 
 ## Record-level comparison
 
@@ -65,8 +65,10 @@ Do not use `unreconciled` as a synonym for `excluded`. The three reclassified ca
 
 ## Source pins
 
-- Canonical `incidents.json` blob: `f3a17c958a1265c94e7848706a2428b5197d1ac7` in `abdymok/40`.
+- Canonical `incidents.json` blob at the export's pinned source commit: `da015629f6fa6bcf0eef056696ce48c92d430619` in `abdymok/40`.
+- Export source commit: `2a8a1b427df3280851151e0baef2b522c933884c`; snapshot date: 2026-12-21; snapshot totals: 285 incidents / 658 documented deaths.
 - Ladder input export blob: `0fd0352af1a379b076c69ba39d06d317233c2027` in `abdymok/the-ladder`, file `data/exports/ladder/fatality-register-current-2026-12-21-r3.json`.
+- Current `40/main` has since advanced to `ab8957e728f6972a70b3827cf72414e149dcdbbe` with a new Dec. 20 Berislav record. This crosswalk remains pinned to the export's 285-record / 658-death source snapshot and must not be mistaken for the latest main ledger.
 - Stage 38, 39, 98, 100, 106, 109, 130, 138 and the reconciliation file provide the row-level basis.
 - Prior P1 decision record: `fatality-ledger/P1-DECISION-RECORD-2026-12-21.md`. No change to that record is made in this PR.
 

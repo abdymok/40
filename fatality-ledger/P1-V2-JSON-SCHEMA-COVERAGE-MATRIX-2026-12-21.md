@@ -125,3 +125,8 @@ The 70 proposed validation error codes are approved as design catalogue `1.0.0`.
 ## Decision 152 — raw-value presence wrapper
 
 The tranche-three schema now defines `raw_value_capture` and applies it to all legacy old/new/effective and mapping source/proposed raw values. The wrapper distinguishes `present`, `explicit_null` and `absent`; eight Decision 152 scenarios are authored. Exact source-byte recovery and token-digest verification remain semantic requirements.
+
+
+## Decision 153 — legacy mapping contract
+
+The tranche-three schema and field specification now apply the previously approved Decision 50: one-to-many destinations require individual justification/transformation/evidence/approval; many-to-one collisions require independent reconciliation; ambiguous collisions are rejected; transformations are deterministic, pure and testable; unmapped raw values remain exceptions; mapping cannot change identity, D, A, P or scope. Ten fixtures are authored. Exact path grammar and transformation DSL remain open.

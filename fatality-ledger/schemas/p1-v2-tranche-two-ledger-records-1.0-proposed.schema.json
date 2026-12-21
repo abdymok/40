@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
   "title": "P1 v2 tranche-two ledger record schemas",
-  "description": "Proposed structural schema for seven tranche-two families. Does not resolve cohort overlap, allocation partition arithmetic, same-incident ownership, checkpoint transition sequencing, publication authorization/commit or interval semantic checks. See Decisions 143–146.",
+  "description": "Proposed structural schema for eight tranche-two families. Decision 148's partition linkage and single typed allocation component_refs are included. Cross-record existence, incident ownership, disjointness, active partition uniqueness, D arithmetic, allocation cardinality and cohort indivisibility remain semantic validation.",
   "oneOf": [
     {
       "$ref": "#/$defs/fatality_unit"
@@ -24,6 +24,9 @@
     },
     {
       "$ref": "#/$defs/timing_assertion"
+    },
+    {
+      "$ref": "#/$defs/count_partition"
     }
   ],
   "$defs": {
@@ -82,6 +85,10 @@
               "type": "null"
             }
           ]
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
         }
       },
       "required": [
@@ -91,7 +98,8 @@
         "incident_id",
         "evidence_refs",
         "created_at",
-        "created_by"
+        "created_by",
+        "partition_id"
       ],
       "additionalProperties": false
     },
@@ -169,6 +177,10 @@
               "type": "null"
             }
           ]
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
         }
       },
       "required": [
@@ -181,7 +193,8 @@
         "evidence_refs",
         "created_at",
         "created_by",
-        "supersedes_cohort_id"
+        "supersedes_cohort_id",
+        "partition_id"
       ],
       "additionalProperties": false
     },
@@ -316,20 +329,28 @@
                   "additionalProperties": false
                 }
               },
-              "fatality_unit_refs": {
+              "component_refs": {
                 "type": "array",
-                "uniqueItems": true,
+                "minItems": 1,
                 "items": {
-                  "type": "string",
-                  "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
-                }
-              },
-              "cohort_refs": {
-                "type": "array",
-                "uniqueItems": true,
-                "items": {
-                  "type": "string",
-                  "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                  "type": "object",
+                  "properties": {
+                    "component_type": {
+                      "enum": [
+                        "fatality_unit",
+                        "count_cohort"
+                      ]
+                    },
+                    "component_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "component_type",
+                    "component_id"
+                  ],
+                  "additionalProperties": false
                 }
               }
             },
@@ -339,8 +360,7 @@
               "quantity",
               "basis",
               "evidence_refs",
-              "fatality_unit_refs",
-              "cohort_refs"
+              "component_refs"
             ],
             "additionalProperties": false
           }
@@ -366,6 +386,10 @@
               "type": "null"
             }
           ]
+        },
+        "count_partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
         }
       },
       "required": [
@@ -382,7 +406,8 @@
         "evidence_refs",
         "allocations",
         "supersedes_decision_id",
-        "recorded_by"
+        "recorded_by",
+        "count_partition_id"
       ],
       "additionalProperties": false
     },
@@ -1107,6 +1132,136 @@
         "supersedes_timing_assertion_id",
         "recorded_at",
         "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "count_partition": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "count_partition"
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "documented_deaths_snapshot": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fatality_unit_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "cohort_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "incomplete"
+          ]
+        },
+        "partition_status": {
+          "enum": [
+            "provisional",
+            "confirmed",
+            "blocked",
+            "superseded"
+          ]
+        },
+        "partition_basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "supersedes_partition_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "partition_id",
+        "incident_id",
+        "documented_deaths_snapshot",
+        "fatality_unit_refs",
+        "cohort_refs",
+        "coverage",
+        "partition_status",
+        "partition_basis",
+        "evidence_refs",
+        "supersedes_partition_id",
+        "created_at",
+        "created_by"
       ],
       "additionalProperties": false
     }

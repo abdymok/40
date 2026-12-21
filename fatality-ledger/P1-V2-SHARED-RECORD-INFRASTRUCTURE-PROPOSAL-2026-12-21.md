@@ -156,3 +156,16 @@ Publication-time provenance remains an open design question; no choice has been 
 ## 10. Publication-time provenance follow-up
 
 The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) recommends claim-only authority: remove independently writable `published_at` / `published_date` from `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. This remains proposed pending maintainer approval. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. No publication-time design choice is approved by this note.
+
+
+## Maintainer approval record — Decision 128 (21 December 2026)
+
+**Approved.** The maintainer approved the claim-only authoritative publication-time model:
+
+1. Remove `published_at` and `published_date` from the canonical v2 `source` record.
+2. Represent publication time through a `publication_time` claim and its linked `timing_assertion`.
+3. Permit only read-only, reproducible display projections.
+4. Preserve conflicting assertions without automatic winner selection.
+5. Require exact source-version evidence and locators.
+
+This approval authorizes incorporation into the next proposed specification revision, vocabulary registry and fixture/schema work. It does not authorize altering production/canonical records, migrating or deleting legacy fields, changing validators/exports/public outputs, changing D/A/P, merging the PR or releasing. Exact reference typing, timing-evidence reference typing and deterministic projection schema remain implementation/specification details to resolve before schema freeze.

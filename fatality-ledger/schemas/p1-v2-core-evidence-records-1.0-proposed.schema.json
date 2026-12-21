@@ -355,7 +355,49 @@
         "recorded_at",
         "recorded_by"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "content_hash": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "content_hash"
+            ]
+          },
+          "then": {
+            "properties": {
+              "content_hash_algorithm": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "content_hash_algorithm": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "content_hash_algorithm"
+            ]
+          },
+          "then": {
+            "properties": {
+              "content_hash": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
     },
     "source_observation": {
       "type": "object",
@@ -729,7 +771,55 @@
         "created_at",
         "created_by"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "locator_type": {
+                "const": "not_available"
+              }
+            },
+            "required": [
+              "locator_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "locator_value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url_fragment",
+                  "page",
+                  "paragraph",
+                  "timestamp",
+                  "quotation",
+                  "other"
+                ]
+              }
+            },
+            "required": [
+              "locator_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
     },
     "claim_assessment": {
       "type": "object",

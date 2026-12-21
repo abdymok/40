@@ -216,3 +216,8 @@ The [record-family inventory](P1-V2-RECORD-FAMILY-INVENTORY-2026-12-21.md) conso
 ## Publication-time provenance coverage update — 21 December 2026
 
 A dedicated [claim-only publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) and ten synthetic scenarios (`PUBTIME-001`–`PUBTIME-010`) have been authored. They propose a `publication_time` claim linked to an existing `timing_assertion`, exact claim-source-link evidence, and read-only source display projections. This closes the design exploration enough to request a maintainer decision, but it does not count as approved contract, frozen schema, executed fixture or implementation. Existing tranche-1 `published_at` / `published_date` fields remain unchanged in the historical proposal text until approval and consolidation. Do not remove or transform production fields.
+
+
+## Decision 129 — typed-reference coverage update
+
+Decision 129 is approved and recorded. The tranche-2 field rows now use `array[typed_reference]` where the evidence array spans multiple record families; fixed-target references remain strings. External publication artifact locators are explicitly distinguished from record references and remain a separate schema task. Ten synthetic `TREF-001`–`TREF-010` fixtures were added; they have not been executed. This does not mean the global reference graph or JSON Schema is complete.

@@ -802,3 +802,8 @@ Seven further initial records were source-content checked: Bilenke Oct. 8; Kyiv 
 ### Initial-record source-review batch 3 — Dec. 21
 
 Three further initial records were source-content rechecked: Uman Oct. 21 private-house attack (86-year-old woman died Oct. 26 after burn injuries); Lozova Oct. 24 warehouse missile strike; and DTEK driver Vitalii Shcherbyna killed Oct. 25. Uman's event date and death date remain separate. Initial-record source review now stands at 172/249, with 77 remaining. No P disposition changed.
+
+
+## P1 resume breadcrumb — initial source review batch 4, Dec. 21
+
+Branch `p1-initial-record-oct26-28-p-match-2026-12-21`; PR #382 remains open and unmerged. The 318-row semantic proposal remains unapproved. All 69 non-initial revisions have source-content review; initial-record source review is 179/249, leaving 70. Batch 4 checked Kramatorsk Oct. 9, Nova Vodolaha Oct. 19, Druzhkivka Oct. 21, Komyshuvakha–Shchaslyve Oct. 21, Kushuhum Oct. 21, Kramatorsk Oct. 22 and Pavlohrad Oct. 26. Preserve the Kramatorsk Oct. 22 02:20 private-house death as distinct from the Oct. 21 Kramatorsk death in the regional tally. Preserve Nova Vodolaha's five-death interim report and subsequent six-death confirmation after the hospital death. No P dispositions or canonical data changed. Continue chronologically with the next 18 remaining records in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`, filtered by `SOURCE_CONTENT_NOT_REAUDITED` in the status register. Do not merge or publish without explicit approval.

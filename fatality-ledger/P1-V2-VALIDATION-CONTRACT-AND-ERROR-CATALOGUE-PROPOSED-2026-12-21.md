@@ -178,3 +178,8 @@ The eight JPOI cases passed their bounded checker in [workflow 2141](https://git
 ## 13. Bounded typed-reference resolution execution
 
 [CI workflow 2145](https://github.com/abdymok/40/actions/runs/50869317973) passed all 11 TREF cases (2 PASS, 7 REJECT, 2 BLOCK). The checker reads ID namespace patterns from proposed schema definitions and tests fixed-target strings, typed multi-family references, allowed target types, namespace/type agreement, duplicates, missing targets and targets outside the exact synthetic pin. It uses the frozen Decision 151 V2-REF-001–005 codes. This is synthetic fixture resolution only; production repository/commit/release pin verification and full cross-record validation remain NOT_RUN.
+
+
+## 14. Bounded validation-run report artifact
+
+[Workflow 2157](https://github.com/abdymok/40/actions/runs/50870550967) generated, schema-validated and uploaded the bounded `validation_run_report` ([artifact](https://github.com/abdymok/40/actions/runs/50870550967/artifacts/17466988887)). It pins 59 source files, eight schema files and three synthetic vocabulary releases. `blob_sha` records the Git object SHA-1 (40 hexadecimal characters); `content_sha256` records the exact file-content SHA-256 (64 hexadecimal characters). The report is deliberately BLOCKED because full semantic, history, domain, authorization/release, migration and integrity gates remain unexecuted. `result_digest` is null pending an approved canonicalization rule. The artifact is bounded CI evidence, not certification.

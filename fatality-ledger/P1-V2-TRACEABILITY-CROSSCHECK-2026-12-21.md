@@ -225,3 +225,7 @@ Decision 129 is approved and recorded. The tranche-2 field rows now use `array[t
 ## Decision 130 — external evidence locator coverage
 
 Decision 130 is approved. The field-level specification defines one external locator object and applies it to P checkpoint/transition publication evidence and source retained-copy references. Ten synthetic `ELOC-001`–`ELOC-010` fixtures are added, unexecuted. External locators are distinct from ledger record references and in-source passage locators. Exact URL/commit/archive grammar and frozen schema remain open.
+
+## Decision 131 — source relationship coverage update
+
+Decision 131 is approved and recorded in tranche-1 successor §15. The `source_relationship` family captures evidence-linked relationships between sources, with explicit direction, unresolved states and append-only supersession. Ten synthetic `SREL-001`–`SREL-010` fixtures have been added; they remain `NOT_RUN`. The family does not create a universal source ranking or automatically change claim assessment. Source authority, reliability and independence remain separate dimensions. The record-family inventory now names 23 families. Frozen vocabulary, JSON Schema, executable validator and fixture runner remain outstanding.

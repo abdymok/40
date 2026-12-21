@@ -211,3 +211,8 @@ This is a decision-ready proposal, not an approved schema contract. In particula
 ## 12. Shared infrastructure follow-up
 
 The [record-family inventory](P1-V2-RECORD-FAMILY-INVENTORY-2026-12-21.md) consolidates the 22 families named across the current tranches and addenda and separates them from proposed shared infrastructure. The [shared record infrastructure proposal](P1-V2-SHARED-RECORD-INFRASTRUCTURE-PROPOSAL-2026-12-21.md) proposes an append-only `issue_event` family, immutable vocabulary registry/release manifest, and source publication-time provenance. These proposals are not approved as normative schema and must not be represented as implemented. They address dependencies exposed by the source-observation fixture work. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Publication-time provenance coverage update — 21 December 2026
+
+A dedicated [claim-only publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) and ten synthetic scenarios (`PUBTIME-001`–`PUBTIME-010`) have been authored. They propose a `publication_time` claim linked to an existing `timing_assertion`, exact claim-source-link evidence, and read-only source display projections. This closes the design exploration enough to request a maintainer decision, but it does not count as approved contract, frozen schema, executed fixture or implementation. Existing tranche-1 `published_at` / `published_date` fields remain unchanged in the historical proposal text until approval and consolidation. Do not remove or transform production fields.

@@ -151,3 +151,8 @@ The authored synthetic fixture packs now cover report schemas, core evidence, so
 ## Decision 156 — source/target path grammar
 
 Legacy mapping source/target paths now use RFC 6901 JSON Pointer, with structural pattern enforcement. Eight fixtures cover escapes and invalid/unresolved paths. Array-index and pinned-schema resolution checks remain semantic.
+
+
+## Decision 157 — shared infrastructure schema contract frozen at design level
+
+The existing shared infrastructure schema now structurally constrains `issue_event` to five controlled event kinds and five strict payload variants, and defines the `vocabulary_entry` and `vocabulary_release_manifest` shapes. The 12 fixture cases have been aligned, including explicit entries for all five issue event kinds and a structurally valid missing-code negative case. Structural schema does not prove append-only behavior, replay, active-code membership, uniqueness, release immutability or hash validity. Those remain semantic/runtime gates; all fixtures remain NOT_RUN.

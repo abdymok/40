@@ -662,3 +662,15 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 6. Revocation or policy change after a successful commit MUST NOT rewrite or erase the historical authorization verification record or make the system misstate the policy applied at commit. Any subsequent restriction, correction or retraction MUST be a separate explicit, authorized and auditable event.
 7. Permission MUST NOT be inferred solely from a role label, repository access, operational capability, previous authorization, or approval of a different checkpoint, version, artifact or action.
 8. This contract does not choose the identity provider, role hierarchy, delegation model, quorum, separation-of-duties policy, cryptographic signature format, revocation distribution protocol or stable error codes. Those require explicit policy and implementation decisions.
+
+
+## 30. Canonical JSON digest profile (Decision 158)
+
+1. Structured v2 JSON records, manifests and reports covered by this profile MUST use `RFC8785-JCS-SHA256-v1`: RFC 8785 JSON Canonicalization Scheme, UTF-8 encoding and SHA-256.
+2. The digest input MUST be domain-separated by the exact UTF-8 prefix `P1V2:<record_type>:RFC8785-JCS-SHA256-v1:\n`, followed by the RFC 8785 canonical JSON bytes.
+3. The artifact's own digest property MUST be omitted from its preimage: `event_hash`, `content_hash` or `result_digest`, as applicable. No other property may be silently omitted. Explicit null is retained; an absent property remains absent.
+4. Strict JSON parsing MUST reject duplicate object member names before canonicalization. Implementations MUST reject invalid/non-I-JSON inputs rather than normalize them into a digestible form.
+5. Integer-semantic values MUST remain within the interoperable safe-integer range; values outside that range MUST be rejected rather than rounded. RFC 8785 does not imply Unicode normalization; strings are preserved as supplied.
+6. The profile identifier and digest algorithm MUST be pinned in the applicable schema/release/report contract. A different profile requires an explicit versioned change and new fixtures; silent substitution is prohibited.
+7. Exact source-file and source-token hashes remain SHA-256 over the retained original bytes, with their own declared algorithm/byte scope. They MUST NOT be replaced by canonicalized JSON digests.
+8. A matching digest establishes byte identity under this profile only. It does not prove authorship, authenticity, authorization, source independence, factual truth or semantic validity. Digital signatures and key custody are separate controls.

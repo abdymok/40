@@ -229,3 +229,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Bounded typed-reference checker result
 
 [Workflow 2145](https://github.com/abdymok/40/actions/runs/50869317973) passed. All 11 TREF expected outcomes matched (2 PASS, 7 REJECT, 2 BLOCK). ID namespace prefixes were loaded from the proposed schema definitions. The checker covered fixed-target strings, typed multi-family objects, field target restrictions, namespace mismatch, duplicates, missing targets and references outside the exact synthetic pin using Decision 151 codes V2-REF-001–005. Production pin integrity remains NOT_RUN; the fixture pack's execution status was not changed.
+
+
+## Pinned bounded validation-run artifact
+
+[Workflow 2157](https://github.com/abdymok/40/actions/runs/50870550967) generated and uploaded a schema-valid `validation_run_report` artifact ([JSON](https://github.com/abdymok/40/actions/runs/50870550967/artifacts/17466988887)). It contains 59 source pins, eight schema pins and three synthetic vocabulary-release pins. Its overall state is BLOCKED because full cross-record, history, domain, authorization/release and migration checks remain unexecuted. It reports 345 in-scope scenarios, 323 without record payloads and ten excluded transitional scenarios. The report digest is null pending canonicalization approval.

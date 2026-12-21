@@ -810,3 +810,14 @@ Approved principles:
 **Still open for full specification:** exact record types and JSON fields; stable ID prefixes; checkpoint transition and ordering rules; evidence-link structure; representation of unknown quantities; withdrawal/correction linkage; aggregate-component interaction; and validation preventing double counting or unsupported derivation.
 
 **Scope boundary:** Decision 36 approves P contribution semantics only. It does not authorize historical P reconstruction or certification, changes to checkpoint totals/composition, production contribution records, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+
+## Decision 37 — timing assertion records
+
+**Status:** APPROVED (21 December 2026).
+
+Timing is represented as distinct assertions rather than collapsed into one generic timestamp. The temporal categories remain separate: event time, source-publication time, retrieval/observation time, ledger-recording time and public P-checkpoint time. Each assertion links to the relevant incident, fatality unit, cohort, source/source version or decision as applicable. Source precision is preserved: date-only evidence remains date-only, and a time or timezone offset is recorded only when supported. Conflicting time assertions remain separately attributable and visible until explicitly reconciled; no preferred value is silently selected. Corrections append a new assertion and preserve the earlier assertion and its provenance.
+
+Exact record types and fields, stable identifiers, point-versus-interval semantics, interval boundaries, temporal-role vocabulary, source wording/locator requirements, unknown-value representation, conflict grouping/reconciliation, correction lineage and validation remain open.
+
+**Scope boundary:** Decision 37 approves timing assertion semantics only. It does not authorize new production timing records, retrospective timestamp inference, changes to chronology, D/A/P, canonical data, implementation, migration, validator changes, merge or publication.

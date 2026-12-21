@@ -404,3 +404,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Updated `NULL-EFFECTIVE-DATE-REVIEW-2026-12-21.csv` and the 318-row review status register. Keep the Chernihiv `ledger_effective_at` null; no public addition.
 - Two membership cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Preserve both null dates.
 - No canonical incidents, revisions, schema, D/A/P totals or public outputs changed.
+
+
+### P1 public-minimum bridge 246→305 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-246-305-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-246-305-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
+- Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and Zolota Balka duplicate-source deduplication.
+- Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.

@@ -43,3 +43,9 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 - `publication-time-fixtures-v0.1.0-proposed.json`: ten synthetic cases for date-only precision, explicit timestamp offsets, unknown publication time, conflicting assertions, corroborating evidence, corrections, cross-source reference rejection, missing locators, precision conflict and separate first-publication/republication times.
 - The claim-only model remains a proposal pending maintainer approval. The fixtures are not validated against frozen JSON Schema and have not been executed (`execution_status: NOT_RUN`).
 - They do not authorize changing source records or removing legacy fields in production.
+
+
+## Typed-reference fixtures — proposed v0.1.0
+
+- `typed-reference-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering fixed-target string references, valid mixed-family typed references, untyped multi-target strings, forbidden types, namespace/type mismatch, duplicate and dangling references, wrong representation for fixed-target fields, mixed array representation and extra object keys.
+- All ten cases are synthetic and `NOT_RUN`; stable validator error codes and frozen JSON Schema remain outstanding.

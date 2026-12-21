@@ -358,3 +358,8 @@ Ten synthetic fixtures `IATR-001`–`IATR-010` are planned: source-attributed ta
 ## 24. Civilian/non-combatant status and scope fixtures
 
 Ten synthetic fixtures `CNST-001`–`CNST-010` are planned: evidence-supported civilian status claim; source label preserved without automatic acceptance; event-time status not inferred from later status; military affiliation alone rejected as determinative; leave status does not create a military-fatality exception; unknown remains unknown; conflicting status evidence remains disputed; status assessment does not automatically admit a death; explicit scope decision remains separate from status; and status changes are prohibited from automatically changing D/A/P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen status vocabulary, event-context and cohort contracts, stable error codes and an executable validator.
+
+
+## 25. Scope adjudication and allocation integrity fixtures
+
+Ten synthetic fixtures `SCAL-001`–`SCAL-010` are planned: evidence-linked accepted scope decision; pending remains distinct from excluded; scope disposition does not propagate to another subject; complete partition reconciles exactly to the matching D snapshot; incomplete partition retains a non-negative explicit remainder; negative or concealed remainder is rejected; overlapping allocation units/double-counting are rejected; aggregate allocation does not invent identities; reversal preserves the original allocation and audit history; and changing A cannot silently alter D or historical P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen nested allocation schema, partition vocabulary, checkpoint projection rules, stable error codes and executable validator.

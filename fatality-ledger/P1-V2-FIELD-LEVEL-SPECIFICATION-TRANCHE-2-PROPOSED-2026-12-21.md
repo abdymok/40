@@ -276,3 +276,12 @@ The fixture plan must assert both the expected pass/fail result and the exact bl
 ### 10.5 Decisions deliberately left open
 
 This addendum does not settle the D=0 edge case, cohort split evidentiary threshold beyond the requirement for explicit support, exact JSON Schema syntax, UUID generation, append-only storage enforcement, actor authority, or concurrency controls. These remain explicit design/implementation decisions. The addendum does not approve migration, implementation, A certification or release.
+
+
+## 11. Foundational arithmetic decision package (proposal)
+
+A decision-ready proposal now details the D=0 evidence rule, empty-partition/empty-allocation semantics, P checkpoint composition reconciliation, P transition direction/magnitude and proposed fixture cases:
+
+- [P1 v2 foundational arithmetic resolution proposal](P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md)
+
+This package is **not yet an approved amendment**. The open items in §8 remain open until the maintainer accepts or revises the proposed rules. It introduces no production authority, JSON Schema, executable validator or migration permission.

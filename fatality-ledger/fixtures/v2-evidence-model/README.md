@@ -1,0 +1,25 @@
+# Source-observation synthetic fixtures — proposed v0.1.0
+
+**Status:** authored, not executed. These are synthetic fixtures only; they are not production data and have not been validated against a frozen JSON Schema or validator.
+
+## Contents
+
+- `source-observation-fixtures-v0.1.0-proposed.json`: ten independent fixture scenarios, with exact synthetic records and expected outcomes.
+
+## Scope
+
+Covers repeated retrieval, changed content, failed capture, metadata-only observation, inaccessible source with retained archive, unresolved condition, cross-source reference rejection, duplicate IDs, append-only history, and timestamp semantic separation.
+
+## Interpretation
+
+- `PASS` means the synthetic record set is expected to satisfy the approved design direction.
+- `BLOCK` means a human issue/uncertainty gate is required; it is not a successful validation of source truth.
+- `REJECT` means a validator must reject the invalid state.
+- Expected `category` values are provisional semantic categories, **not stable validator error codes**.
+- The fixture pack intentionally pins no validator version and declares `execution_status: NOT_RUN`.
+
+## Known schema transition
+
+The current tranche-1 draft still contains the provisional `source_version.observed_at` and version-level `source_condition` fields. The approved next revision moves capture-event time and condition history to `source_observation`; therefore these fixtures must be reconciled against the consolidated schema before executable validation. The legacy version fields are included only to reflect the currently documented transitional shape, not to endorse them as final normative fields.
+
+No canonical data, D/A/P values, production records, validators, migration scripts or public outputs are touched.

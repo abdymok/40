@@ -492,3 +492,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Initial two-death revision is matched to P=2 at 121→123. The third victim was reported at 18:22 UTC, after the dashboard commit, and is confirmed excluded from historical P. Null `ledger_effective_at` retained for REV-002.
 - Updated initial-record P review, 318-row status register, 61-row null-date review, P checkpoint inventory and Oct. 14–16 carry-forward report/CSV. No canonical record or public total changed.
 - Next: continue initial-record checkpoint matching from Oct. 19 onward, keeping the two one-death overstatements (Oct. 14 and Oct. 16) separate from the correctly attributed 121→123 Zaporizhia addition.
+
+
+### P1 initial-record P matching — Oct. 19–21 cohort (five rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT19-21-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT19-21-P-MATCH-2026-12-21.csv`.
+- Five initial records matched: Kyiv Oct. 19 +1 (98→99); Holosiivsky Oct. 20 +1 (102→103); Kramatorsk heating workers +3 and Sviatoshynsky +2 (100→105); Korotych +2 (105→116).
+- Chabany's three deaths were temporarily included at 99→102 and removed at 103→100; no current canonical record or invented incident ID.
+- 105→116 also includes the cumulative Sloviansk high-rise P=9 final-toll cohort; earlier interim tolls 1/6 are not additive.
+- Updated the initial-record review, 318-row status register, P checkpoint inventory and handoff only; no canonical data or public total changed.
+- Next: initial-record P matching from Oct. 22 onward; 121→123 Zaporizhia +2 is now directly attributed by Stage 130, third victim excluded.

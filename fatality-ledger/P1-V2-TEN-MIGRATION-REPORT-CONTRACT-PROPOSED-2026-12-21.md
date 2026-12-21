@@ -165,3 +165,8 @@ Required row fields: `consumer_id`, `consumer_type`, `legacy_interface`, `v1_ver
 - Implement a read-only runner, deterministic output comparison, fixture runner, runtime pinning and rollback/immutability proof.
 
 Until these dependencies are frozen and executable tests pass, all ten report contracts remain proposed and Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 6. Structural schema and acceptance scenarios
+
+A proposed JSON Schema is provided at `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`. It defines ten report variants and the proposed common envelope/row shapes. Twenty synthetic scenarios are provided in `fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json`, one positive and one negative case for each report. The schema JSON was parsed and its ten unique report variants and eleven definitions were inspected after retrieval. This is not a JSON Schema meta-validation or execution of the fixtures. The schema intentionally does not claim to enforce cross-report arithmetic, source-pin existence, global uniqueness, temporal semantics, or read-only execution; those require an executable semantic validator and pinned inputs.

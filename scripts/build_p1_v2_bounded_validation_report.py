@@ -19,6 +19,9 @@ from importlib.metadata import version
 from pathlib import Path
 from typing import Any
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
 from jsonschema import Draft202012Validator, FormatChecker
 
 from scripts.run_p1_v2_structural_fixtures import run as run_structural

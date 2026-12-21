@@ -195,7 +195,7 @@ Do not begin schema coding yet. First resolve the open contracts above and produ
 
 Revision normalization remains explicitly provisional pending its source cross-reference audit. The P1 addendum, migration reports, dry-run, migration plan, implementation, independent reconciliation and release remain separate approval gates.
 
-**Audit conclusion:** The ten decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should begin with Decision 11: record envelope and identifier policy.
+**Audit conclusion:** The eleven decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should proceed to Decision 13: fatality-unit and count-cohort semantics. Decisions 11 and 12 are approved at the principle level; their exact field-level contracts remain open.
 
 
 ## 9. Cross-document wording issue requiring resolution
@@ -204,3 +204,21 @@ The governing migration-contract proposal currently describes the delayed-death 
 
 The reconciled schema's timing subsection also lists proposed fields such as `death_date`, `first_reported_at`, `ledger_recorded_at` and `accepted_effective_at` without fully specifying their physical placement. Decision 6 approves a separate timing sidecar. The field-level specification must make that placement explicit and preserve existing `incident_date` and `ledger_effective_at` semantics unless a separate approved mapping says otherwise.
 
+
+
+## 10. Decision 12 — evidence and source-reference contract
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved these principles for v2:
+
+- Stable source IDs; preserve existing source IDs exactly.
+- Preserve original URLs and available publisher, publication-date, retrieval and archive/snapshot provenance; do not fabricate missing metadata.
+- Keep original source wording and reported quantities distinct from project D, adjudication, A and P.
+- Scope decisions and allocations must link to claim-level supporting evidence, identifying the specific quantity, identity, date or attribution supported.
+- Conflicting sources remain separately visible; no silent selection, averaging or manufactured consensus. Any resolution requires an explicit reasoned decision.
+- Source references establish provenance, not automatic truth or acceptance.
+
+**Still open:** exact source-record fields, representation of claim-level evidence links, source-version identity and validation rules. Existing source records have not been re-reviewed or changed. This approval authorizes no production IDs, adjudications, schema coding, migration, validator changes, merge or publication.
+
+**Next design decision:** fatality-unit and count-cohort semantics (Decision 13), following the approved order in section 7.

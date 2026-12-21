@@ -77,3 +77,10 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `atomic-publication-transaction-recovery-fixtures-v0.1.0-proposed.json`: ten synthetic cases for the publication commit point, pre/post-commit failures, durable-state recovery, idempotent retries and ambiguous outcomes. Decision 144. All cases remain `NOT_RUN`.
 - `authorization-validity-revocation-audit-fixtures-v0.1.0-proposed.json`: ten synthetic cases for exact-scope authorization, expiry, revocation, audit linkage and non-retroactive policy changes. Decision 145. All cases remain `NOT_RUN`.
 - These packs specify expected acceptance outcomes only. They are not executable test results; concrete identity, transaction, storage, signature, error-code and validator contracts remain open.
+
+
+## Ten migration report contracts and schema
+
+- `../schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` defines the proposed structural JSON Schema for the ten report output types.
+- `ten-migration-report-schema-fixtures-v0.1.0-proposed.json` contains 20 synthetic acceptance scenarios (one positive and one negative case per report). All are `NOT_RUN`; scenario descriptions are not test results.
+- The companion report contract is `../P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md` and defines row-level and cross-report acceptance criteria.

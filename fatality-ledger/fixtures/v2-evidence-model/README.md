@@ -84,3 +84,10 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `../schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` defines the proposed structural JSON Schema for the ten report output types.
 - `ten-migration-report-schema-fixtures-v0.1.0-proposed.json` contains 20 synthetic acceptance scenarios (one positive and one negative case per report). All are `NOT_RUN`; scenario descriptions are not test results.
 - The companion report contract is `../P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md` and defines row-level and cross-report acceptance criteria.
+
+
+## Core evidence record schemas
+
+- `../schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json` provides proposed structural branches for `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`.
+- `core-evidence-record-schema-fixtures-v0.1.0-proposed.json` contains 12 synthetic positive/negative scenarios. All remain `NOT_RUN`.
+- Semantic reference resolution, append-only enforcement, supersession graph integrity, vocabulary release pinning and source-version lineage remain validator responsibilities.

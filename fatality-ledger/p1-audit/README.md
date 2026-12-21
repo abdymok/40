@@ -95,3 +95,8 @@ Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-on
 ## Unmatched public additions requiring D backfill
 
 - [Sloviansk Dec. 7 death, P=517→518](P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md): two sources support one death; no canonical incident ID assigned pending original-source verification.
+
+
+## Early public-minimum baseline
+
+- [P=80→148 historical checkpoint bridge](P-80-148-BRIDGE-2026-12-21.md) itemizes the Oct. 14 and Oct. 16 subtotal discrepancies, Chabany P history, corrected Zaporizhia 121→123 attribution, and the 123→148 additions.

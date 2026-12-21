@@ -335,3 +335,8 @@ Scope-decision records now carry explicit approval state, approver, timestamp an
 ## Latest tranche-three reconciliation — Decisions 152–155
 
 Decision 152 distinguishes present, explicit null and absent legacy values with source-bound raw capture. Decision 153 applies previously approved migration Decision 50 to per-destination mapping cardinality, independent many-to-one reconciliation and deterministic/testable transformations. Decision 154 applies previously approved Decisions 51–52 to reassessment dispositions and pinned reproducible A certification. Decision 155 adds explicit approval state to scope decisions; adjudicated alone is insufficient for certified A. New fixture packs cover these rules and remain NOT_RUN.
+
+
+## Decision 156 — JSON Pointer field-path grammar
+
+Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The tranche-three schema checks syntax; eight fixtures cover escapes, invalid forms and unresolved paths. Array-index semantics and exact resolution against pinned source/target schemas remain semantic checks. Fixtures remain NOT_RUN.

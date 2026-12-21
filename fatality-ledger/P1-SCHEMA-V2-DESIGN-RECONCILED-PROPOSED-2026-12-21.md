@@ -340,3 +340,15 @@ This proposal is ready for technical review, not implementation. The next approv
 - A source reference establishes provenance, not automatic truth or acceptance. Source count, publisher reputation or repetition alone does not substitute for claim-level assessment.
 
 **Scope boundary:** This approves evidence and source-reference principles only. It does not authorize source re-review, changes to existing source records, new production IDs, adjudication of conflicting evidence, schema implementation, migration, validators, merge or publication. Exact source-record fields, claim/evidence-link structure and validation rules remain field-level specification work.
+
+
+## 13. Fatality-unit and count-cohort semantics — APPROVED (21 December 2026)
+
+- Represent an individually identifiable death as a fatality unit only when the evidence independently supports that identity.
+- Represent a source-reported group whose members are not individually established as a count cohort. Do not manufacture person-level IDs to fit a count into an individual-record model.
+- Where a source supports some individual identities and a group remainder, represent the supported individuals separately and the remainder as a cohort, without overlap.
+- Enforce non-overlap: the same death cannot be represented both by an individual fatality unit and within a count cohort.
+- Splitting, merging or redistributing a cohort requires new supporting evidence and an explicit, append-only reassessment that preserves the prior cohort state and lineage.
+- Keep source-reported group quantities distinct from counts of independently verified individual identities.
+
+**Scope boundary:** This approves the identity/cohort principles only. Exact unit and cohort fields, identity evidence thresholds, overlap/lineage algorithms and validation rules remain field-level specification work. No production units, cohorts or IDs may be created or changed; no source re-review, schema implementation, migration, validators, merge or publication is authorized.

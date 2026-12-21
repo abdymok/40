@@ -270,9 +270,9 @@ Minimum dry-run fixtures must include partial and full inclusion; legacy A=53; b
 
 Every fixture must assert both the expected preserved state and the prohibited inference it is intended to catch. No canonical migration until all reports and fixtures are complete, reviewed and exceptions explicitly accounted for.
 
-## 9. Open schema decisions for the next review
+## 9. Approved schema decisions and remaining specification work
 
-The six migration-contract decisions are approved. They do **not** approve this exact schema. The following technical choices need review before schema approval:
+The six migration-contract decisions and the ten schema-design decisions below are approved. They do **not** approve this exact schema or its implementation. The approved decisions establish policy and architecture; the field-level specification and implementation details remain to be completed and reviewed.
 
 1. **Decision history storage — APPROVED (21 December 2026):** append-only `fatality-ledger/scope_decisions.jsonl` is authoritative; each incident stores a pointer to its current decision and a readable current allocation projection. The projection is not a competing authority. See the schema decision log.
 2. **Incomplete allocation representation — APPROVED (21 December 2026):** complete coverage requires accepted + excluded + pending allocations to equal D. Incomplete coverage records only supported allocations and exposes the remainder as `unallocated_quantity`. Unallocated is not a disposition and is neither accepted, excluded nor pending; it never contributes to A. See the schema decision log.
@@ -285,7 +285,7 @@ The six migration-contract decisions are approved. They do **not** approve this 
 9. **Identity policy — APPROVED (21 December 2026):** assign a fatality-unit ID only where an individual death is independently identifiable and supported by evidence. Represent reported groups or count-based populations with cohort IDs, never synthetic person IDs. A cohort may retain a known count without individual identities. Where some deaths are individually identified and others are not, represent supported individuals separately and retain the remainder as a cohort. Never split, merge or redistribute cohorts without documented evidence and an auditable reassessment. Keep source-reported counts distinct from independently verified individual identities. See the schema decision log.
 10. **A calculation and certification — APPROVED (21 December 2026):** A is the sum of explicitly accepted quantities in valid current adjudications only. Excluded, pending and unallocated quantities do not contribute. An incomplete adjudication may contribute its explicitly accepted portion, but its incompleteness must remain visible and the total must not be represented as fully certified. Report the accepted total separately from its certification status. Label A certified only after all required adjudications, source reviews, arithmetic checks and validation gates have passed. See the schema decision log.
 
-These are design questions, not invitations to modify canonical data. They should be resolved in a schema-only review before implementation.
+These approved decisions are not invitations to modify canonical data. The remaining field-level specification work is listed in the schema-completeness audit. No implementation is authorized by this proposal.
 
 ## 10. Explicit non-actions
 

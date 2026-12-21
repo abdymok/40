@@ -79,5 +79,25 @@ class StructuralFixtureRunnerTests(unittest.TestCase):
         self.assertEqual(result["embedded_record_instances_checked"], 0)
 
 
+    def test_explicitly_excluded_transitional_pack_is_reported_not_executed(self):
+        pack = {
+            "execution_status": "NOT_RUN",
+            "structural_validation_eligibility": "EXCLUDED_PENDING_SCHEMA_RECONCILIATION",
+            "structural_validation_exclusion_reason": "Transitional record shape.",
+            "fixtures": [{
+                "fixture_id": "EXCL-1",
+                "expected_outcome": "PASS",
+                "records": [{"record_type": "unknown_legacy_shape"}],
+            }],
+        }
+        (self.fixtures / "pack.json").write_text(json.dumps(pack), encoding="utf-8")
+        result, exit_code = run(self.fixtures, self.schemas)
+        self.assertEqual(exit_code, 0)
+        self.assertEqual(result["excluded_fixture_packs"], 1)
+        self.assertEqual(result["excluded_fixture_scenarios"], 1)
+        self.assertEqual(result["embedded_record_instances_checked"], 0)
+        self.assertEqual(result["packs"][0]["structural_validation_status"], "EXCLUDED")
+
+
 if __name__ == "__main__":
     unittest.main()

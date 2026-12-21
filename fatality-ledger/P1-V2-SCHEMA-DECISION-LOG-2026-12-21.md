@@ -656,3 +656,12 @@ Exact fields/types, identifiers, point/interval semantics, interval boundaries, 
 Approved explicit records for transitions between a preceding and succeeding published P checkpoint. Additions, withdrawals and public corrections are distinct transition types; each carries its own quantity, evidence and publication provenance. Original published totals and transition history remain preserved; no silent rewriting or netting is allowed. Transitions may remain partly or wholly unexplained where evidence is insufficient, and incident contributions must not be invented to balance arithmetic.
 
 Exact record types/fields, IDs, ordering, direction/quantity semantics, aggregate-component handling, contribution/publication links, unknown representation and validation remain open. No historical P reconstruction/certification, published-total changes, production records, canonical-data changes, implementation, migration, validator changes, merge or publication are authorized.
+
+
+## Decision 39 — unresolved issue and blocker records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved a dedicated auditable issue register for unresolved cases and migration blockers. Each issue has a stable ID, affected-record references, a precise statement of the unknown, materiality and gate impact (including whether it blocks A, migration, validation or release), evidence and next action where known, and a preserved resolution history identifying who resolved it, when and on what evidence. Issues are not erased because later reports omit them.
+
+Exact fields/types, ID rules, category/status vocabulary and transitions, actor/authority/time, reference cardinality, evidence/action links, resolution/supersession semantics, current projection and validation remain open. This does not resolve existing issues or change adjudications, A/D/P, canonical data, migration, implementation, validators, merge or publication.

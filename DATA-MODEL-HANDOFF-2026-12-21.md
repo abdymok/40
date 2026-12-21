@@ -203,3 +203,11 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-500-501-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - One death: a woman killed in a Dec. 5 residential strike in Khmelnytsky district. P=500→501; exact settlement remains unspecified.
 - Next: 501→507, two distinct Zaporizhia incidents.
+
+
+### P1 public-minimum bridge 501→507 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-501-507-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-501-507-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- +6 across two distinct Zaporizhia incidents: Shevchenkivsky residential strikes +4 (successive updates 2→3→4), Balabyne shelter vicinity +2.
+- Next: 507→513; six civilian/non-combatant deaths included, one scope-unresolved Izium death excluded.

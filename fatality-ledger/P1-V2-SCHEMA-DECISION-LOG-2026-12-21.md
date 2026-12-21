@@ -913,3 +913,10 @@ Events are append-only. For each issue, sequence starts at 1 and increments by e
 Adopt the versioned structured-JSON digest profile `RFC8785-JCS-SHA256-v1`: RFC 8785 canonical JSON, UTF-8 encoding and SHA-256. The digest is domain-separated by `P1V2:<record_type>:RFC8785-JCS-SHA256-v1:\n`. A record's own digest property (`event_hash`, `content_hash` or `result_digest`) is excluded from its preimage; all other present properties, including explicit nulls, remain included, while absent properties remain absent. Strict parsing rejects duplicate object member names. Integer-semantic values outside the interoperable safe-integer range are rejected rather than rounded. No implicit Unicode normalization is performed.
 
 This profile applies only to structured JSON records, manifests and reports. Exact source-file/token hashes remain hashes of original bytes and are a distinct evidence operation. A digest establishes identity under the declared profile, not authenticity, authority, authorization or factual correctness. Signatures and key management remain separate.
+
+
+## Decision 159 — bind digest-profile identity in schemas and reports
+
+**Status:** APPROVED under the maintainer's standing instruction to carry Decision 158 into the executable structural contracts (21 December 2026).
+
+The `issue_event.event_hash_profile`, `vocabulary_release_manifest.content_hash_profile` and `validation_run_report.result_digest_profile` fields identify `RFC8785-JCS-SHA256-v1`. The profile identifier is required even when a draft/fixture digest is null. A non-null digest without the exact profile identifier is invalid. Source-file/token hashes remain separate exact-byte digests and retain their own byte-scope/algorithm metadata.

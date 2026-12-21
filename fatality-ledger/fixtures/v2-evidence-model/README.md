@@ -158,3 +158,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `reassessment-A-certification-fixtures-v0.1.0-proposed.json` contains ten Decision 51/52 scenarios. All remain `NOT_RUN`.
 - The schema now preserves prior assessments and requires exact versioned decision/partition pins and independent reproducibility for a certified A result. A remains separate from P.
+
+
+## Scope decision approval
+
+- `scope-decision-approval-fixtures-v0.1.0-proposed.json` contains four Decision 155 scenarios. All remain `NOT_RUN`.
+- Adjudicated is not the same as approved. Certified A uses only explicitly approved current decisions with confirmed partitions.

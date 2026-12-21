@@ -411,3 +411,8 @@ The 70 stable error codes, conditions, validation stages and severity assignment
 ## 34. Validation-run result artifact fixtures
 
 A proposed structural schema for the validation-run result artifact is provided at `schemas/p1-v2-validation-run-report-1.0-proposed.schema.json`. It pins the source/schema/vocabulary inputs, validator/runtime/configuration, approved error-catalogue version, read-only declaration, overall state, required/not-run checks, severity counts and ordered findings. Eight synthetic cases are in `fixtures/v2-evidence-model/validation-run-report-schema-fixtures-v0.1.0-proposed.json`. All remain `NOT_RUN`. The schema does not prove that findings are complete, ordered deterministically, correctly coded or that execution was truly read-only; those require semantic/runtime tests.
+
+
+## Decision 152 — presence-aware raw-value capture fixtures
+
+Eight synthetic scenarios `RAWV-001`–`RAWV-008` cover present values (including empty values), explicit JSON null, absent fields, invalid state/payload combinations, source pin/path mismatch and preservation of original bytes. The tranche-three structural schema now uses `raw_value_capture` wrappers for revision annotation and legacy mapping values. All fixtures remain `NOT_RUN`; source-token extraction and digest verification require semantic execution.

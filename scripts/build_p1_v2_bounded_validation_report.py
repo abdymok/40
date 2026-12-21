@@ -188,6 +188,48 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     pointer = checker_results["json_pointer"]
     references = checker_results["typed_references"]
     cross_record = checker_results["cross_record_references"]
+    report_findings = []
+    for item in cross_record.get("findings", []):
+        finding_key = "|".join((
+            item.get("fixture_pack", ""),
+            item.get("fixture_id", ""),
+            item.get("code", ""),
+            item.get("json_path", ""),
+            item.get("description", ""),
+        ))
+        finding_id = "finding_" + hashlib.sha256(finding_key.encode("utf-8")).hexdigest()[:32]
+        affected_refs = []
+        if item.get("source_record_type") and item.get("source_record_id"):
+            affected_refs.append({
+                "record_type": item["source_record_type"],
+                "record_id": item["source_record_id"],
+            })
+        report_findings.append({
+            "finding_id": finding_id,
+            "code": item["code"],
+            "severity": item["severity"],
+            "stage": "reference_resolution",
+            "affected_refs": affected_refs,
+            "evidence_refs": [],
+            "description": (
+                "Synthetic fixture " + item.get("fixture_pack", "") + "/" +
+                item.get("fixture_id", "") + " at " + item.get("json_path", "") +
+                ": " + item.get("description", "")
+            ),
+            "expected": None,
+            "actual": "UNRESOLVED_OR_INVALID_REFERENCE",
+            "remediation": "Inspect the exact pinned synthetic fixture and record set; do not infer or repair a target automatically.",
+            "finding_key": finding_key,
+        })
+    report_findings.sort(key=lambda item: (
+        item["stage"], item["code"],
+        item["affected_refs"][0]["record_type"] if item["affected_refs"] else "",
+        item["affected_refs"][0]["record_id"] if item["affected_refs"] else "",
+        item["finding_key"],
+    ))
+    severity_counts = {name: 0 for name in ("info", "warning", "error", "blocker", "fatal")}
+    for item in report_findings:
+        severity_counts[item["severity"]] += 1
     summary = (
         "Bounded CI checks passed: legacy ledger and CSV; "
         f"{structural['schema_files']} schema files/{structural['schema_branches_registered']} branches; "
@@ -227,14 +269,8 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "overall_state": "BLOCKED",
         "checks_required": config["checks_required"],
         "checks_not_run": config["checks_not_run"],
-        "severity_counts": {
-            "info": 0,
-            "warning": 0,
-            "error": 0,
-            "blocker": 0,
-            "fatal": 0,
-        },
-        "findings": [],
+        "severity_counts": severity_counts,
+        "findings": report_findings,
         "summary": summary,
         "result_digest": None,
     }

@@ -160,7 +160,7 @@ An informal approval email without artifact pins and reasoned findings is not su
 - Acceptance fixtures: 71 positive/negative scenarios in a proposed test plan; none executed.
 - Ten report contracts: inventory drafted; exact parent-contract reconciliation and per-report schemas not complete.
 - Reversible migration plan: this document is a proposed procedure only.
-- Independent review: not yet appointed or performed; email is an acceptable channel under the controls above.
+- Independent review: Credis Dervish reported PASS for the bounded report review items A–D on 21 December 2026; the request identified the report and six supporting artifacts by blob SHA. This is not a review of the subsequently expanded field-level specification, later decisions/fixtures, executable schemas, validators or migration implementation. See `p1-audit/CREDIS-INDEPENDENT-REVIEW-SCOPE-RECONCILIATION-2026-12-21.md`. No repeat request for the same A–D review is required.
 - Migration/dry run: not authorized and not run.
 - Production data, validators, exports, public pages and D/A/P values: unchanged.
 

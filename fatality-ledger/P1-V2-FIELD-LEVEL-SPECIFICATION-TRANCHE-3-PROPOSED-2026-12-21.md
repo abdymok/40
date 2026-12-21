@@ -61,7 +61,7 @@ Issues are not edited in place after publication: each state change is an append
 
 ## 3. Legacy mapping / exception — `record_type: legacy_mapping`
 
-ID: `legacy_mapping_id`, prefix `lmap_`.
+ID: `legacy_mapping_id`, prefix `lmap_`. This contract implements the previously approved migration Decision 50 and Decisions 152–153.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
@@ -69,23 +69,36 @@ ID: `legacy_mapping_id`, prefix `lmap_`.
 | `record_type` | string | yes | `legacy_mapping`. |
 | `legacy_mapping_id` | string | yes | Stable opaque `lmap_` UUID. |
 | `source_pin` | string | yes | Exact source commit/snapshot. |
-| `source_file_path` | string | yes | Exact file path. |
+| `source_file_path` | string | yes | Exact source file. |
 | `source_record_type` | string | yes | Legacy record family. |
 | `source_record_id` | string | yes | Exact legacy record identifier. |
-| `source_field_path` | string | yes | Exact field path within source record. |
-| `legacy_value_raw` | `raw_value_capture` | yes | Presence-aware raw capture under Decision 152. |
-| `proposed_target_record_type` | string or null | yes | Proposed v2 target family; null if unmapped. |
-| `proposed_target_field_path` | string or null | yes | Proposed target field; null if unmapped. |
-| `proposed_value_raw` | `raw_value_capture` | yes | Presence-aware proposed value; `absent` means no proposed value, `explicit_null` means JSON null. |
+| `source_field_path` | string | yes | Exact source field path in the pinned source schema; must resolve. |
+| `source_schema_ref` | string | yes | Exact source schema/version pin used to validate the source path. |
+| `legacy_value_raw` | `raw_value_capture` | yes | Presence-aware raw source value under Decision 152. |
+| `target_schema_ref` | string | yes | Exact target schema/version pin used to validate every destination path. |
+| `mapping_cardinality` | enum | yes | `one_to_one`, `one_to_many`, `many_to_one`, `unmapped`. |
+| `mapping_group_id` | string or null | yes | Shared group ID for related multi-source/multi-target mapping; required where needed to reconcile collisions. |
+| `proposed_targets` | array[object] | yes | Zero for `unmapped`; otherwise one or more destination objects, each with its own path, justification, transformation, evidence and approval. |
+| `many_to_one_reconciliation_ref` | string or null | yes | Independent `review_signoff` record ID; required for a many-to-one collision group. |
 | `mapping_status` | enum | yes | `confirmed`, `provisional`, `blocked`, `unmapped`. |
-| `evidence_refs` | array[string] | yes | Evidence for proposed mapping. |
-| `rationale` | string | yes | Reasoning and limitations. |
 | `exception_issue_id` | string or null | yes | Linked issue where blocked/unmapped or material uncertainty exists. |
 | `supersedes_mapping_id` | string or null | yes | Prior mapping record; null for first. |
 | `recorded_at` | string | yes | Ledger recording timestamp. |
 | `recorded_by` | string or null | yes | Actor identifier if known. |
 
-Legacy raw value and source pin/path/field must remain exactly recoverable. Proposed mapping is separate and never overwrites source. A mapping cannot be `confirmed` without evidence, reasoned review and an explicit reviewer disposition. A provisional/blocked/unmapped mapping is an exception, not a successful target value.
+### Destination object
+
+Each `proposed_targets` item contains `target_record_type`, `target_field_path`, `justification`, `transformation`, `evidence_refs` and `approval_ref`. `transformation` contains a stable `transformation_id`, version, operation/specification, `deterministic=true`, `pure=true` and one or more pinned test/fixture artifact locators. Every destination is independently justified and approved; one-to-many does not inherit approval from the first destination.
+
+### Mapping invariants
+
+- Source and target paths must resolve against the exact pinned schemas. Exact path-string grammar and transformation DSL remain open; do not assume dotted paths, JSON Pointer or another syntax until separately frozen.
+- `one_to_one` has exactly one destination; `one_to_many` has at least two, each separately justified/transformed/evidenced/approved; `unmapped` has no destinations and preserves the raw source value as an exception.
+- `many_to_one` groups distinct source mappings that target the same destination. The collision is rejected unless an independent review/reconciliation record explicitly accounts for every source value and approves the result. Ambiguous many-to-one is blocked.
+- Transformations are deterministic, pure, separately versioned and testable. They cannot silently discard or manufacture source information.
+- No mapping may alter incident identity, D, A, P or scope. Such changes require separate evidence, adjudication and approval paths.
+- A mapping cannot be `confirmed` without evidence, reasoned review and explicit approval for every destination. Provisional/blocked/unmapped mappings are exceptions, not successful target values.
+- Legacy raw values and source pins/paths remain exactly recoverable. Supersession is append-only; prior mappings remain auditable.
 
 ## 4. Reassessment event — `record_type: reassessment`
 

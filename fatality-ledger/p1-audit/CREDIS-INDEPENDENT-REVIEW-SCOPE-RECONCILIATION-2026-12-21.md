@@ -43,3 +43,25 @@ Those later additions are tracked as new work. This distinction does not invalid
 The review was of a proposal only. It does not authorize merging PR #384, implementing the schema, changing canonical data, running a migration, changing D/A/P, altering public outputs or releasing a new version. Those remain separate approval gates.
 
 Source of review evidence: the Gmail thread “Independent review request — v2 revision migration report (21 Dec 2026)” and the reviewer’s reply in that thread.
+
+## 6. Delta register — work added after the A–D review
+
+The A–D review remains complete for the exact bounded scope in §2 and the artifact pins in §3. The following material is genuinely new or materially expanded beyond that review package; it is not treated as already reviewed merely because it sits in the same repository or PR:
+
+| New/changed material | What changed | Relationship to Credis A–D review |
+|---|---|---|
+| Decisions 131–150 and decision addenda | Source relationship/assessment, incident identity, atomic claims, timing/location, attribution/status, scope and D=0, P checkpoint/transition, publication authorization/recovery, partition/allocation, locator and publication-attempt contracts | Not part of the bounded A–D review; no second request has been sent |
+| Field-level specification tranches 1–3 and later revisions | Expanded field contracts, nullability, typed references, evidence locators, partition model, P transition and publication attempt | New specification material; the earlier review established readiness to proceed to field-level specification, not approval of these later fields |
+| Seven proposed JSON Schema files | 27 ledger-family branches, two shared infrastructure families and ten report-output variants across the schema bundle | Not reviewed by Credis under the A–D request; parsed as JSON only, not meta-validated |
+| Synthetic acceptance fixtures | 114 authored scenarios across nine packs, including report, evidence, partition, publication, governance and validation cases | Not executed and not part of the A–D review |
+| Validation contract/error catalogue | Eight proposed phases and 70 proposed stable error codes | New design material; codes are not frozen or implemented |
+| Coverage/closure/traceability documents | Current matrix records 27/27 ledger families plus issue/vocabulary infrastructure schema branches, with semantic/runtime gaps still open | New status documentation; does not change the original reviewer conclusion |
+
+### Review disposition
+
+1. Do not repeat the A–D request or ask Credis to review the same pinned revision-migration report and supporting artifacts again.
+2. Preserve the existing PASS as a bounded reviewer-reported result, with the qualifications in §3; do not generalize it to later field-level schemas, fixtures, validators or migration execution.
+3. The new material is a separate review scope. It should be considered for independent review only after the schema bundle, semantic rules, executable validator and actual fixture results are frozen together. No such follow-up request has been sent or is being treated as a prerequisite for continuing the current specification work.
+4. Any material change after a future review must be compared by exact artifact pins; only changed/new artifacts and their dependencies need review, not the already reviewed A–D package.
+
+**Current conclusion:** Credis's original review is not being repeated. It remains valid for A–D. The new field-level/schema/fixture/validation package is not yet independently reviewed or execution-verified.

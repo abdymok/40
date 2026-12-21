@@ -85,7 +85,7 @@ No production data, validators, migration, D/A/P values, public outputs, merge o
 
 ## F. Publication-time provenance status
 
-The [publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) proposes using the existing `claim` and `timing_assertion` families together, adding `publication_time` to the proposition vocabulary, and removing independently writable `published_at` / `published_date` fields from `source`. The ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`. Both remain proposals pending maintainer approval. The `timing_assertion` family is already counted among the 22 named families.
+The approved publication-time model uses the existing `claim` and `timing_assertion` families together, adds `publication_time` to the proposition vocabulary, and removes independently writable `published_at` / `published_date` fields from canonical `source`. Ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`; they remain unexecuted. The `timing_assertion` family is already counted among the 22 named families.
 
 
 ## Decision 128 — publication-time representation approved
@@ -96,3 +96,7 @@ The maintainer approved the claim-only publication-time model on 21 December 202
 ## Decision 129 — reference typing approved
 
 The maintainer approved Decision 129 on 21 December 2026. Fixed-target references use simple IDs with strict type/namespace checks; multi-target references and multi-family arrays use typed objects containing exactly `record_type` and `record_id`. No mixed representation or prefix-based type inference is permitted for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This rule is to be applied across the field catalogue and global reference graph. It remains a design/specification approval, not production or migration authorization.
+
+## Decision 130 — external locator contract approved
+
+The maintainer approved a shared `evidence_locator` object for external URLs, Git commits, archive objects and artifacts. It has exactly five fields: `locator_type`, `locator_value`, `content_digest`, `captured_at` and `source_version_id`. External locators are distinct from typed ledger-record references and from precise passage locators inside a source version. The tranche-1 `source.preserved_copy_ref` uses this object or null; tranche-2 P publication evidence fields use arrays of these objects. The publication-time design remains approved, not pending. No production or migration authorization follows.

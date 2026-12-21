@@ -15,7 +15,7 @@ ID: `fatality_unit_id`, prefix `funit_`.
 | `record_type` | string | yes | `fatality_unit`. |
 | `fatality_unit_id` | string | yes | Stable opaque prefixed UUID. |
 | `incident_id` | string | yes | Existing incident ID. |
-| `evidence_refs` | array[string] | yes | One or more claim IDs or claim-source-link IDs directly supporting the individual death; exact reference namespace must be selected consistently by implementation. |
+| `evidence_refs` | array[typed_reference] | yes | One or more references to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `created_at` | string | yes | Ledger creation time, distinct from event/death time. |
 | `created_by` | string or null | yes | Actor if known; otherwise null with issue record if material. |
 
@@ -33,7 +33,7 @@ ID: `cohort_id`, prefix `coh_`.
 | `incident_id` | string | yes | Existing incident ID. |
 | `quantity` | integer | yes | Positive integer only. |
 | `basis` | string | yes | Source-supported explanation of group/count basis. |
-| `evidence_refs` | array[string] | yes | Claim or source-link references supporting the group quantity. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `created_at` | string | yes | Ledger creation timestamp. |
 | `created_by` | string or null | yes | Actor if known. |
 | `supersedes_cohort_id` | string or null | yes | Prior cohort explicitly replaced by reassessment; null for original cohort. |
@@ -58,7 +58,7 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `documented_deaths_evidence_ref` | string or null | yes | Exact evidence-ledger state/revision reference; null only with blocker. |
 | `decided_at` | string | yes | Timestamp of decision, RFC 3339 with offset only if supported. |
 | `rationale` | string | yes | Explicit reasoned disposition. |
-| `evidence_refs` | array[string] | yes | Claim/claim-source evidence refs relevant to the decision. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `allocations` | array[object] | yes | Explicit allocation records; may be empty only where no quantity is yet allocated and status/coverage explain why. |
 | `supersedes_decision_id` | string or null | yes | Prior decision for this incident; null for first decision. |
 | `recorded_by` | string or null | yes | Actor identifier if known. |
@@ -71,7 +71,7 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `disposition` | enum | yes | `accepted`, `excluded`, `pending`. |
 | `quantity` | integer | yes | Positive integer; zero prohibited. |
 | `basis` | string | yes | Reason for this allocation. |
-| `evidence_refs` | array[string] | yes | Supporting claims/source links. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `fatality_unit_refs` | array[string] | yes | Supported unit IDs, empty only when allocation is cohort-based or identity is not established. |
 | `cohort_refs` | array[string] | yes | Supported cohort IDs, empty only when allocation is unit-based or no cohort is established. |
 
@@ -124,7 +124,7 @@ ID: `pcon_` + UUID. One record links one incident to one specific checkpoint.
 | `incremental_quantity` | integer or null | yes | Supported contribution in the identified checkpoint transition; null if unknown. If known, non-negative. |
 | `cumulative_quantity` | integer or null | yes | Supported total incident membership at this checkpoint; null if unknown. If known, non-negative. |
 | `membership_status` | enum | yes | `included`, `partially_included`, `excluded`, `indeterminate`, `unreconciled`. |
-| `evidence_refs` | array[string] | yes | Exact publication/claim evidence supporting each known quantity and membership status. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `prior_contribution_id` | string or null | yes | Prior contribution for same incident at preceding checkpoint, if linked. |
 | `rationale` | string | yes | Explains the membership and quantity evidence or uncertainty. |
 | `created_at` | string | yes | Ledger creation timestamp. |
@@ -171,7 +171,7 @@ ID: `time_` + UUID. Proposed path: `fatality-ledger/timing_assertions.jsonl`.
 | `interval_start` | string or null | yes | Start endpoint only where interval evidence exists. |
 | `interval_end` | string or null | yes | End endpoint only where interval evidence exists. |
 | `original_wording` | string or null | yes | Source's original temporal wording if preserved. |
-| `evidence_refs` | array[string] | yes | Source-version/claim references supporting assertion. |
+| `evidence_refs` | array[typed_reference] | yes | References to `source_version`, `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `supersedes_timing_assertion_id` | string or null | yes | Prior assertion explicitly corrected; null for first. |
 | `recorded_at` | string | yes | Ledger recording timestamp. |
 | `recorded_by` | string or null | yes | Actor if known. |
@@ -219,7 +219,7 @@ Proposed fields:
 | `coverage` | enum | yes | `complete` or `incomplete`. |
 | `partition_status` | enum | yes | `provisional`, `confirmed`, `blocked`, `superseded`. |
 | `partition_basis` | string | yes | Explicit explanation of why components are mutually exclusive and collectively account for the represented quantity. |
-| `evidence_refs` | array[string] | yes | Claim/claim-source evidence supporting membership, quantity and disjointness. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 | `supersedes_partition_id` | string or null | yes | Prior partition for this incident; null for first. |
 | `created_at` | string | yes | Ledger creation timestamp. |
 | `created_by` | string or null | yes | Actor if known. |
@@ -253,7 +253,7 @@ Replace the two potentially co-present allocation reference arrays with one type
 | `quantity` | integer | yes | Positive integer, exactly equal to the referenced component total. |
 | `component_refs` | array[object] | yes | Non-empty; each object has `component_type` (`fatality_unit` or `count_cohort`) and `component_id`. |
 | `basis` | string | yes | Reason for this disposition. |
-| `evidence_refs` | array[string] | yes | Evidence supporting the disposition of every referenced component. |
+| `evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link`; each object contains exactly `record_type` and `record_id`. |
 
 Allocation invariants:
 
@@ -305,3 +305,35 @@ Normative field definitions, nullability, reference namespaces, validation codes
 ## 13. Decision 129 — typed reference representation
 
 The maintainer approved Decision 129 on 21 December 2026. Fixed-target reference fields use simple ID strings with strict namespace and record-family validation. Fields that may target multiple record families use typed objects with exactly `record_type` and `record_id`; mixed-family reference arrays use typed objects consistently. Validators reject untyped values in multi-family fields, unknown/forbidden types, type/namespace mismatch, dangling or cross-release references, and duplicate logical references. No heuristic type inference from prefixes is allowed. For publication-time records, `subject_ref` is fixed to `source` and `evidence_refs` fixed to `claim_source_link`, so both remain strings with strict target checks. Tranche-2 evidence arrays that allow either claims or claim-source links must use typed objects unless narrowed to one target family. This approval governs specification/schema/fixture work only; it does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.
+
+
+## 13. Decision 129 — field-level application of typed references
+
+For every multi-family reference object in this tranche, the serialized shape is exactly:
+
+```json
+{ "record_type": "claim", "record_id": "clm_<canonical-uuid>" }
+```
+
+Allowed `record_type` values are enumerated by the individual field contract; `record_id` must carry the matching namespace and resolve to that record family in the same pinned dataset. Arrays may contain multiple allowed families but every item uses this object shape. Duplicate logical references are rejected even if represented with different JSON object key order. Fields narrowed to one family remain simple ID strings.
+
+### 13.1 Evidence arrays changed by this decision
+
+- Fatality-unit, count-cohort, scope-decision, allocation and count-partition evidence arrays that accept claims and claim-source links now use `array[typed_reference]` with the allowed types stated in each field row.
+- The timing-assertion evidence array for publication time remains `array[string]` because its sole target is `claim_source_link`.
+- `documented_deaths_evidence_ref` remains a fixed-target string; its exact record family/revision namespace must be named in the final field contract.
+- `method_ref` remains a fixed-target string to the method/version family.
+- `incident_contribution_refs` remains a fixed-target string array to incident-contribution records.
+
+### 13.2 External publication locators are not record references
+
+Fields named `publication_evidence_refs` and similar external artifact/URL/commit/archive locator collections are not record-family references. Decision 129's `record_type`/`record_id` object must not be misapplied to URLs or external locator strings. These require a separately specified typed locator object (for example, locator kind plus exact locator value and optional immutable artifact digest); exact allowed kinds, integrity and schema remain open. They must not be treated as a generic ID reference array.
+
+### 13.3 Validation invariants
+
+1. Every typed record reference has exactly two keys: `record_type`, `record_id`.
+2. The record type is allowed by the containing field, and ID prefix and resolved record type agree.
+3. All targets resolve within the same pinned dataset/release.
+4. Duplicate logical references are rejected.
+5. No coercion from a string to a typed reference, no mixed object/string array and no inference by prefix is allowed for multi-family fields.
+6. A fixed-target string field rejects a typed object, even if its record type is otherwise valid.

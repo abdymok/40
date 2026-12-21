@@ -65,6 +65,38 @@ Do not use `unreconciled` as a synonym for `excluded`. The three reclassified ca
 - The export's 518→608 post-snapshot increment list contains none of these nine incident IDs. Current `40/main` has since added a separate Berislav death, taking D from 658 to 659 and P from 608 to 609 through Dec. 20; that new step is also unrelated to these nine records. This confirms no later *listed increment* for them after the 518 baseline; it does not by itself prove every old record's 421→518 history.
 - The next read-only task is to inspect the 421→518 transition chain and confirm no later backfill or reassessment changes these allocations. Keep the audit pinned to the export's 2a8a1b4 / 658-death source snapshot; do not silently mix in the newer 40/main 659-death snapshot. Keep each historical P checkpoint immutable.
 
+## 421→518 carry-forward review
+
+The recoverable public-minimum anchors after P=421 and before the Dec. 8 P=518 snapshot are:
+
+| P checkpoint | Date / as-of | Evidence |
+|---:|---|---|
+| 421 | Nov. 26 | Stage 104 / Stage 106; 192→421 sequence mapped in Stages 44–52 |
+| 427 | Nov. 26 | Nov. 26 update; the separate Zaporizhia death is itemized |
+| 435 | Nov. 27 | Stage 159 / Stage 171 |
+| 446 | Nov. 28 | Method-page historical update; Sloviansk final-rescue report |
+| 484 | Dec. 2 | Dec. 2 reconciliation |
+| 493 | Dec. 3 | Dec. 3 reconciliation |
+| 495 | Dec. 3 | Kyiv five-person citywide update; fifth death retained as a residual |
+| 500 | Dec. 4 | Stage 171 |
+| 502 | Dec. 4 | Stage 328 |
+| 507 | Dec. 5 | Dec. 5 reconciliation before six further confirmed deaths |
+| 513 | Dec. 5 | Stage 339 |
+| 517 | Dec. 7 | Stage 346–347 |
+| 518 | Dec. 8 | Stage 353; opening baseline for the Ladder v1.0.3 snapshot |
+
+The 427→484 period is described in the Dec. 2 reconciliation as a 57-death public increase. Of those 57, five were already in the Nov. 27 P=435 checkpoint but were later backfilled as ledger records; 20 entered the public count after Nov. 27 without a distinct match in the Nov. 27 ledger snapshot; the other 32 are matched to ten incident records and the Nov. 22 Sloviansk toll revision. The Dec. 3 audit then added 16 ledger records for 25 deaths already present in the public minimum; this was a ledger backfill, not a second public addition.
+
+The 421→518 carry-forward does **not** provide a complete incident roster at every checkpoint. Stage 159 and Stage 171 explicitly describe the historical bridge as conditional and not a completed case-by-case reconciliation. Stage 328 independently tests the 49-death bridge but says the arithmetic match does not prove membership for the two indeterminate cases. Therefore:
+- no part of the 421→518 aggregate change is allocated to any of the nine candidate records without a specific dated source;
+- the eight partial records retain their last incident-specific evidence boundary at P=421 or P=427;
+- Nova Vodolaha is fully included by P=421 on the Stage 38–39 / 98 / 100 evidence;
+- P=518 is an aggregate checkpoint, not a fresh per-incident adjudication.
+
+The 518→608 increment list in the pinned Ladder export contains none of the nine IDs. Current `40/main` subsequently records the separate Berislav fatality, moving P from 608 to 609 through Dec. 20; that increment is also unrelated. The current public minimum is therefore P=609, while the export used for this crosswalk remains pinned to its earlier P=608 / D=658 snapshot.
+
+**Checkpoint conclusion:** the per-incident allocations through 421/427 are evidence-backed as described above. The 421→518 and later aggregate carry-forward is only partially reconciled. Preserve the displayed totals and mark composition `partially_reconciled` / `legacy_unallocated` where the surviving evidence does not support an incident-level allocation. Do not invent contributions to force the ledger to the dashboard total.
+
 ## Source pins
 
 - Canonical `incidents.json` blob at the export's pinned source commit: `da015629f6fa6bcf0eef056696ce48c92d430619` in `abdymok/40`.

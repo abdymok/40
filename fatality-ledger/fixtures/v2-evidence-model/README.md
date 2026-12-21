@@ -36,3 +36,10 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 - Maintainer approval on 21 December 2026 covers the issue-event and immutable vocabulary registry/release-manifest design direction. It does not freeze event-specific payload schemas, canonical serialization, hash rules, stable error codes or JSON Schema.
 - The vocabulary release manifest is represented as a proposed fixture shape only; its exact normative record schema remains to be completed.
 - All cases remain `NOT_RUN`. PASS/REJECT/BLOCK are expected outcomes, not observed test results. BLOCK means the scenario requires a capability or contract not yet implemented; it is not a pass.
+
+
+## Publication-time provenance fixtures — proposed v0.1.0
+
+- `publication-time-fixtures-v0.1.0-proposed.json`: ten synthetic cases for date-only precision, explicit timestamp offsets, unknown publication time, conflicting assertions, corroborating evidence, corrections, cross-source reference rejection, missing locators, precision conflict and separate first-publication/republication times.
+- The claim-only model remains a proposal pending maintainer approval. The fixtures are not validated against frozen JSON Schema and have not been executed (`execution_status: NOT_RUN`).
+- They do not authorize changing source records or removing legacy fields in production.

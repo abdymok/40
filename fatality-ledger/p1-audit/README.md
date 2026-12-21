@@ -146,3 +146,8 @@ Seven additional November initial records were source-content reviewed: Bilenke 
 ### Initial-record source-review batch 7 — seven more checked, Dec. 21
 
 Seven additional initial records were source-content reviewed: Sloviansk Nov. 26 FAB-250 strike (one death); Kharkiv Kyivskyi district Nov. 26 private-house strike (one 86-year-old woman, separate from the university-building incident); Komyshany Nov. 26 civilian-vehicle drone strike (one death); Odesa/Odesa district Nov. 26 attack (one 70-year-old man who died in hospital; exact settlement unidentified); Zaporizhia Dnipro district Nov. 26 attack (one death); Chernihiv Nov. 27 enterprise attack (one man later died in hospital; age discrepancy 40/46 preserved); and Nizhyn Nov. 27 enterprise strike (seven deaths, final toll after rescue operations). Initial-record source review stands at 200/249, with 49 remaining. No P disposition or canonical record changed.
+
+
+### Initial-record source-review batch 8 — seven more checked, Dec. 21
+
+Seven additional initial records were source-content reviewed: Izium overnight residential attack Nov. 27 (one woman killed); Krasnopillia Nov. 27 guided-bomb strike (one 62-year-old woman killed); Malyn civilian-enterprise strike Nov. 27 (40-year-old Andriy Bernatsky killed); Kyiv Solomiansky administrative-building debris strike Nov. 28 (one woman killed); Kyiv Sviatoshynsky drone strike Nov. 28 (one 47-year-old woman killed); Dnipro Polia Avenue apartment strike Nov. 29 (one man killed); and Kramatorsk shop FPV strike Nov. 29 (one woman killed). Izium's six separately reported acute-stress cases are not added to fatalities. Initial-record source review stands at 207/249, with 42 remaining. No P disposition or canonical record changed.

@@ -747,3 +747,28 @@ Artifacts:
 One additional candidate needs explicit timing review: Kherson Korabelny Oct. 17 REV-002, the second death, reported after the attack and not included in the nine-row delayed-death crosswalk. It remains provisionally fatality_count_increase with TIMING_REVIEW_REQUIRED; do not finalize the kind until actual death date is verified. Eight separately explicit event_date revisions in the 61-row null-date inventory are outside the 318 implicit-type map.
 
 All proposed rows are marked PROPOSED_NOT_APPROVED. No canonical revision, schema, effective date, P checkpoint, export or public output was changed. Next: source-review the 24 upward revisions still marked row-inventoried, resolve the Korabelny timing exception, then request approval of the semantic map. Only after approval should a read-only migration report be prepared.
+
+
+### Semantic-map correction — Korabelny delayed death verified, Dec. 21
+
+The prior proposed 56 ordinary / 9 delayed split is superseded. MOST's Oct. 18 report (20:12) states that the 58-year-old injured in the Oct. 17 Kherson Korabelnyi attack died in hospital on Oct. 18:
+https://most.ks.ua/en/news/url/u-likarni-pomer-cholovik-travmovanij-aviaudarom-po-korabelnomu-rajonu/
+
+The timing crosswalk now has ten revisions representing eleven deaths. The proposed 318-row semantic map is now:
+- 249 initial_record;
+- 55 fatality_count_increase;
+- 10 delayed_death;
+- 3 fatality_count_decrease;
+- 1 source_evidence_update.
+
+The Korabelny death is outside P through P=609: it is absent from the itemized 98→421 historical bridge and the 421→609 additive checkpoint inventory. Four delayed deaths are included in historical P; seven are outside P through 609 (three Lozova, three Chornomorsk, one Korabelny). The 55 ordinary increases comprise 32 source-content-reviewed rows and 23 rows still requiring source-content review. The Korabelny row is now evidence-reviewed, with event date Oct. 17 and death date Oct. 18 separately preserved.
+
+Updated artifacts:
+- fatality-ledger/p1-audit/DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
+- fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv and .md
+- fatality-ledger/p1-audit/REVISION-LEVEL-P-REVIEW-CLOSEOUT-2026-12-21.md
+- fatality-ledger/p1-audit/README.md
+
+All proposed kinds remain PROPOSED_NOT_APPROVED. No canonical revision, effective date, schema, P checkpoint, export or public output was changed.

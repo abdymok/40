@@ -657,3 +657,22 @@ Approved principles:
 **Still open for full specification:** exact mapping-record fields and identifiers, status-transition rules, evidence threshold for confirmation, report placement, treatment of provisional mappings in dry runs, and validation/gate mechanics.
 
 **Scope boundary:** Decision 28 approves principles only. No legacy values or v2 mappings have been changed or created; no production records, canonical data, implementation, migration, validator changes, merge or publication are authorized.
+
+
+## Decision 29 — migration reconciliation and sign-off
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Every migrated record must be traceably linked to its exact legacy source record and pinned source snapshot.
+- Reconcile source and target record counts and documented-death totals, with scope and known limitations stated; aggregate agreement alone does not prove record-level correctness.
+- Reconcile source references and versions, revisions, fatality units, count cohorts, scope decisions/allocations, publication checkpoints/contributions, timing records and unresolved exceptions, as applicable to the migration.
+- Report every mismatch, omission, duplication, unsupported mapping and unresolved exception explicitly. Do not force agreement through arithmetic residuals or inferred case assignments.
+- Run the unchanged v1 validation and the separate v2 validation against the exact pinned migration output; retain results and validation versions.
+- Require independent D/A/P reconciliation and documented sign-off before migration approval or release. A successful script run or structural validation alone is insufficient.
+- Preserve a tested rollback path to the exact original source snapshot and its artifact identities.
+
+**Still open for full specification:** exact reconciliation report schemas and tolerances (where any are legitimate), independent reviewer/authority, validation execution environment and version capture, sign-off record fields, rollback test protocol and release-gate wiring.
+
+**Scope boundary:** Decision 29 approves principles only. No migration has run; no source/target records, D/A/P values, validators or canonical data have changed. No implementation, migration, merge or publication is authorized.

@@ -1,0 +1,2953 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+  "title": "P1 v2 tranche-three governance and migration record schemas",
+  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator objects to external artifacts. State-machine, exact cross-record resolution, raw source preservation, reviewer independence, complete-report requirements and gate semantics require semantic validation.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/revision_annotation"
+    },
+    {
+      "$ref": "#/$defs/issue"
+    },
+    {
+      "$ref": "#/$defs/legacy_mapping"
+    },
+    {
+      "$ref": "#/$defs/reassessment"
+    },
+    {
+      "$ref": "#/$defs/p_public_correction"
+    },
+    {
+      "$ref": "#/$defs/a_certification"
+    },
+    {
+      "$ref": "#/$defs/migration_reconciliation"
+    },
+    {
+      "$ref": "#/$defs/review_signoff"
+    },
+    {
+      "$ref": "#/$defs/dry_run_manifest"
+    }
+  ],
+  "$defs": {
+    "revision_annotation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "revision_annotation"
+        },
+        "revision_annotation_id": {
+          "type": "string",
+          "pattern": "^rann_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "legacy_source_pin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_file_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "incident_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_revision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_revision_index": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legacy_old_value_raw": {},
+        "legacy_new_value_raw": {},
+        "legacy_effective_at_raw": {},
+        "proposed_revision_kind": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mapping_status": {
+          "enum": [
+            "confirmed",
+            "provisional",
+            "blocked",
+            "unmapped"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersedes_annotation_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^rann_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "revision_annotation_id",
+        "legacy_source_pin",
+        "legacy_file_path",
+        "incident_id",
+        "legacy_revision_id",
+        "legacy_revision_index",
+        "legacy_old_value_raw",
+        "legacy_new_value_raw",
+        "legacy_effective_at_raw",
+        "proposed_revision_kind",
+        "mapping_status",
+        "evidence_refs",
+        "rationale",
+        "supersedes_annotation_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "issue"
+        },
+        "issue_id": {
+          "type": "string",
+          "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "issue_category": {
+          "enum": [
+            "evidence",
+            "identity",
+            "attribution",
+            "scope",
+            "D",
+            "A",
+            "P",
+            "revision_mapping",
+            "migration",
+            "validation",
+            "governance",
+            "other"
+          ]
+        },
+        "affected_record_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unknown_or_conflict": {
+          "type": "string",
+          "minLength": 1
+        },
+        "materiality": {
+          "enum": [
+            "blocking",
+            "potentially_material",
+            "non_blocking"
+          ]
+        },
+        "affected_gates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "why_it_matters": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "next_action": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "open",
+            "under_review",
+            "resolved",
+            "superseded"
+          ]
+        },
+        "resolution_refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "resolution_rationale": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_issue_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updated_by_event_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "issue_id",
+        "issue_category",
+        "affected_record_refs",
+        "unknown_or_conflict",
+        "materiality",
+        "affected_gates",
+        "why_it_matters",
+        "evidence_refs",
+        "next_action",
+        "status",
+        "resolution_refs",
+        "resolution_rationale",
+        "supersedes_issue_id",
+        "created_at",
+        "created_by",
+        "updated_by_event_id"
+      ],
+      "additionalProperties": false
+    },
+    "legacy_mapping": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "legacy_mapping"
+        },
+        "legacy_mapping_id": {
+          "type": "string",
+          "pattern": "^lmap_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_pin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_file_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_record_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_field_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_value_raw": {},
+        "proposed_target_record_type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "proposed_target_field_path": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "proposed_value_raw": {},
+        "mapping_status": {
+          "enum": [
+            "confirmed",
+            "provisional",
+            "blocked",
+            "unmapped"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exception_issue_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_mapping_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^lmap_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "legacy_mapping_id",
+        "source_pin",
+        "source_file_path",
+        "source_record_type",
+        "source_record_id",
+        "source_field_path",
+        "legacy_value_raw",
+        "proposed_target_record_type",
+        "proposed_target_field_path",
+        "proposed_value_raw",
+        "mapping_status",
+        "evidence_refs",
+        "rationale",
+        "exception_issue_id",
+        "supersedes_mapping_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "reassessment": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "reassessment"
+        },
+        "reassessment_id": {
+          "type": "string",
+          "pattern": "^reas_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "affected_record_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "prior_state_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "new_finding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "disposition": {
+          "enum": [
+            "no_change",
+            "scope_redecision_required",
+            "P_correction_considered",
+            "other_action_required"
+          ]
+        },
+        "new_scope_decision_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "public_correction_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^pcorr_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "reassessment_id",
+        "affected_record_refs",
+        "prior_state_summary",
+        "new_finding",
+        "evidence_refs",
+        "rationale",
+        "disposition",
+        "new_scope_decision_id",
+        "public_correction_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "p_public_correction": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "p_public_correction"
+        },
+        "public_correction_id": {
+          "type": "string",
+          "pattern": "^pcorr_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "original_checkpoint_id": {
+          "type": "string",
+          "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "corrected_displayed_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "corrected_published_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "correction_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "correction_rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "corrected_publication_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "supersedes_public_correction_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^pcorr_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "public_correction_id",
+        "original_checkpoint_id",
+        "corrected_displayed_total",
+        "corrected_published_at",
+        "correction_evidence_refs",
+        "correction_rationale",
+        "corrected_publication_ref",
+        "supersedes_public_correction_id",
+        "recorded_at"
+      ],
+      "additionalProperties": false
+    },
+    "a_certification": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "a_certification"
+        },
+        "certification_id": {
+          "type": "string",
+          "pattern": "^acert_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "state": {
+          "enum": [
+            "not_calculated",
+            "provisional",
+            "blocked",
+            "certified"
+          ]
+        },
+        "dataset_commit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_universe_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calculated_A": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "calculation_method_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "blocking_issue_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "independent_review_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^review_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reconciliation_report_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^mrec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "validation_report_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "certified_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approved_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "certification_id",
+        "state",
+        "dataset_commit",
+        "scope_universe_ref",
+        "calculated_A",
+        "calculation_method_ref",
+        "blocking_issue_refs",
+        "independent_review_ref",
+        "reconciliation_report_ref",
+        "validation_report_refs",
+        "certified_at",
+        "approved_by",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "migration_reconciliation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "migration_reconciliation"
+        },
+        "reconciliation_id": {
+          "type": "string",
+          "pattern": "^mrec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "migration_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_commit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_commit": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "migration_code_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "configuration_hash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_identity_map_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "report_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fixture_result_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "v1_validation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "v2_validation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "D_reconciliation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "A_reconciliation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "P_reconciliation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "mismatch_register_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "reconciliation_state": {
+          "enum": [
+            "pass",
+            "fail",
+            "conditional",
+            "not_run"
+          ]
+        },
+        "findings_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_signoff_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^review_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "reconciliation_id",
+        "migration_id",
+        "source_commit",
+        "target_commit",
+        "migration_code_ref",
+        "configuration_hash",
+        "record_identity_map_ref",
+        "report_refs",
+        "fixture_result_refs",
+        "v1_validation_ref",
+        "v2_validation_ref",
+        "D_reconciliation_ref",
+        "A_reconciliation_ref",
+        "P_reconciliation_ref",
+        "mismatch_register_ref",
+        "reconciliation_state",
+        "findings_summary",
+        "review_signoff_ref",
+        "created_at",
+        "created_by"
+      ],
+      "additionalProperties": false
+    },
+    "review_signoff": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "review_signoff"
+        },
+        "review_id": {
+          "type": "string",
+          "pattern": "^review_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "reviewer_identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewer_qualifications": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independence_declaration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_channel": {
+          "enum": [
+            "email",
+            "github",
+            "other"
+          ]
+        },
+        "reviewed_artifact_pins": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "commit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "blob_sha": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hash_algorithm": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hash_value": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "path",
+              "commit",
+              "blob_sha",
+              "hash_algorithm",
+              "hash_value"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "review_scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "finding_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "severity": {
+                "enum": [
+                  "critical",
+                  "major",
+                  "minor",
+                  "observation"
+                ]
+              },
+              "artifact_ref": {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              },
+              "line_or_location": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "record_type": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "record_id": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "record_type",
+                        "record_id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "locator_type": {
+                          "enum": [
+                            "url",
+                            "git_commit",
+                            "archive_object",
+                            "artifact"
+                          ]
+                        },
+                        "locator_value": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "content_digest": {
+                          "oneOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "captured_at": {
+                          "oneOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "source_version_id": {
+                          "oneOf": [
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        }
+                      },
+                      "required": [
+                        "locator_type",
+                        "locator_value",
+                        "content_digest",
+                        "captured_at",
+                        "source_version_id"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recommendation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "disposition": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "finding_id",
+              "severity",
+              "artifact_ref",
+              "line_or_location",
+              "evidence_refs",
+              "rationale",
+              "recommendation",
+              "disposition"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "overall_outcome": {
+          "enum": [
+            "pass",
+            "pass_with_conditions",
+            "fail"
+          ]
+        },
+        "conditions_or_open_findings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewer_signoff_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "maintainer_release_authorization_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "invalidated_by_change_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "review_id",
+        "reviewer_identity",
+        "reviewer_qualifications",
+        "independence_declaration",
+        "review_channel",
+        "reviewed_artifact_pins",
+        "review_scope",
+        "findings",
+        "overall_outcome",
+        "conditions_or_open_findings",
+        "reviewed_at",
+        "reviewer_signoff_ref",
+        "maintainer_release_authorization_ref",
+        "invalidated_by_change_refs"
+      ],
+      "additionalProperties": false
+    },
+    "dry_run_manifest": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "dry_run_manifest"
+        },
+        "dry_run_id": {
+          "type": "string",
+          "pattern": "^dryrun_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_commit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "migration_code_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "configuration_hash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_environment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fixture_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "expected_output_hashes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "artifact_ref": {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              },
+              "hash_algorithm": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hash_value": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "artifact_ref",
+              "hash_algorithm",
+              "hash_value"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "actual_output_hashes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "artifact_ref": {
+                "type": "object",
+                "properties": {
+                  "locator_type": {
+                    "enum": [
+                      "url",
+                      "git_commit",
+                      "archive_object",
+                      "artifact"
+                    ]
+                  },
+                  "locator_value": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "content_digest": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "captured_at": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_version_id": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "locator_type",
+                  "locator_value",
+                  "content_digest",
+                  "captured_at",
+                  "source_version_id"
+                ],
+                "additionalProperties": false
+              },
+              "hash_algorithm": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hash_value": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "artifact_ref",
+              "hash_algorithm",
+              "hash_value"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "report_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "v1_validation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "v2_validation_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "rollback_test_ref": {
+          "type": "object",
+          "properties": {
+            "locator_type": {
+              "enum": [
+                "url",
+                "git_commit",
+                "archive_object",
+                "artifact"
+              ]
+            },
+            "locator_value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "content_digest": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "captured_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "source_version_id": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "locator_type",
+            "locator_value",
+            "content_digest",
+            "captured_at",
+            "source_version_id"
+          ],
+          "additionalProperties": false
+        },
+        "acceptance_state": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_run"
+          ]
+        },
+        "failure_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "executed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "executed_by": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "dry_run_id",
+        "source_commit",
+        "migration_code_ref",
+        "configuration_hash",
+        "runtime_environment",
+        "fixture_refs",
+        "expected_output_hashes",
+        "actual_output_hashes",
+        "report_refs",
+        "v1_validation_ref",
+        "v2_validation_ref",
+        "rollback_test_ref",
+        "acceptance_state",
+        "failure_reasons",
+        "executed_at",
+        "executed_by"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

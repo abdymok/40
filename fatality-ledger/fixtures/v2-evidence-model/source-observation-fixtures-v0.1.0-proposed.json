@@ -1,0 +1,556 @@
+{
+  "fixture_pack": "P1-V2-SOURCE-OBSERVATION",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "All domains, text, IDs and timestamps are synthetic. These fixtures are not validated against a frozen JSON Schema. Expected categories are provisional until the stable error catalogue is approved.",
+  "fixtures": [
+    {
+      "id": "SOBS-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "Two separate observations of unchanged content point to the same source version.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "source_condition": [
+            "available"
+          ],
+          "preserved_wording": "Synthetic text for fixture testing only.",
+          "preserved_copy_ref": "fixture://synthetic/source-copy-001",
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:01:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-03T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-03T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "A materially changed capture has a successor source version and its own observation.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "source_condition": [
+            "available"
+          ],
+          "preserved_wording": "Synthetic text for fixture testing only.",
+          "preserved_copy_ref": "fixture://synthetic/source-copy-001",
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha-256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:01:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000003",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-04T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-003",
+      "expected": "PASS",
+      "category": null,
+      "description": "A failed capture is preserved without creating or linking a source version.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": null,
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000004",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "capture_failed",
+          "source_condition": [],
+          "source_version_id": null,
+          "attempt_reference": null,
+          "result_note": "Synthetic timeout outcome; no content obtained.",
+          "issue_refs": [
+            "iss_00000000-0000-4000-8000-000000000004"
+          ],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-004",
+      "expected": "PASS",
+      "category": null,
+      "description": "A metadata-only inspection has no source-version link.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": null,
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000005",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "metadata_only",
+          "source_condition": [],
+          "source_version_id": null,
+          "attempt_reference": null,
+          "result_note": "Synthetic metadata-only observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-005",
+      "expected": "PASS",
+      "category": null,
+      "description": "Publisher access is unavailable while a previously retained copy exists; the observation does not imply retraction.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "source_condition": [
+            "available"
+          ],
+          "preserved_wording": "Synthetic text for fixture testing only.",
+          "preserved_copy_ref": "fixture://synthetic/source-copy-001",
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:01:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000006",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "inaccessible",
+          "source_condition": [
+            "inaccessible",
+            "archived"
+          ],
+          "source_version_id": null,
+          "attempt_reference": null,
+          "result_note": "Synthetic access failure; retained copy is separately referenced by prior version.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-006",
+      "expected": "BLOCK",
+      "category": "OBSERVATION_CONDITION_UNRESOLVED",
+      "description": "Condition is unknown and explicitly linked to an issue; no availability is inferred.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": null,
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000007",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "condition_unresolved",
+          "source_condition": [],
+          "source_version_id": null,
+          "attempt_reference": null,
+          "result_note": "Condition could not be established.",
+          "issue_refs": [
+            "iss_00000000-0000-4000-8000-000000000007"
+          ],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-007",
+      "expected": "REJECT",
+      "category": "REF_SOURCE_VERSION_OWNER_MISMATCH",
+      "description": "Observation references a source version owned by a different source.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "source_condition": [
+            "available"
+          ],
+          "preserved_wording": "Synthetic text for fixture testing only.",
+          "preserved_copy_ref": "fixture://synthetic/source-copy-001",
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:01:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/other",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": null,
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000008",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-008",
+      "expected": "REJECT",
+      "category": "DUPLICATE_RECORD_ID",
+      "description": "Two observations reuse the same source_observation_id.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000009",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000009",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-05T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    },
+    {
+      "id": "SOBS-009",
+      "expected": "REJECT",
+      "category": "APPEND_ONLY_HISTORY_VIOLATION",
+      "description": "A later write replaces the earlier observation rather than appending a new record.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": null,
+          "published_date": "2026-01-01",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000010",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-06T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "history_assertion": "The fixture runner must compare the before/after record set and reject deletion or mutation of the earlier observation."
+    },
+    {
+      "id": "SOBS-010",
+      "expected": "REJECT",
+      "category": "TIME_SEMANTIC_SUBSTITUTION",
+      "description": "Observation timestamp is improperly copied into the source publication date/time assertion.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic bulletin",
+          "source_type": "official_bulletin",
+          "language": "en",
+          "published_at": "2026-01-02T00:02:00Z",
+          "published_date": null,
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-02T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000011",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-02T00:02:00Z",
+          "observation_method": "manual_web_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation; no real source accessed.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-02T00:03:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ]
+    }
+  ]
+}

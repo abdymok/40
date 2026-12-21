@@ -14,6 +14,7 @@ This inventory consolidates the record families currently named across the three
 | `source` | `src_` / `source_id` | 1 | Stable publisher/source identity and metadata projection | Publication-time provenance; source metadata history; current-version projection |
 | `source_version` | `srcv_` / `source_version_id` | 1 | Immutable retained/evidenced content state | Remove/deprecate `observed_at` and version-level condition as authoritative; canonical byte hashing |
 | `source_observation` | `srcobs_` / `source_observation_id` | 1 addendum | Retrieval/inspection/attempt event | Controlled method/outcome registry; issue refs; exact outcome/condition semantics |
+| `source_relationship` | `srrel_` / `source_relationship_id` | 1 addendum | Evidence-linked relationship between two source identities and optional exact versions | Pinned relationship vocabulary; terminal/supersession validation; separate authority/reliability/independence assessments |
 | `claim` | `clm_` / `claim_id` | 1 | Atomic evidence-assessable proposition | Contradiction links; full proposition vocabulary; incident attribution relationship |
 | `claim_source_link` | `csl_` / `claim_source_link_id` | 1 | Exact source-version locator and evidentiary role | Locator registry; source independence/relationship; authority/weight separation |
 | `claim_assessment` | `cas_` / `claim_assessment_id` | 1 | Reasoned, append-only assessment history | Assessment supersession projection; sufficiency and conflict handling |
@@ -34,7 +35,7 @@ This inventory consolidates the record families currently named across the three
 | `review_signoff` | `review_` / `review_id` | 3 | Pinned independent review and outcome | Qualification/independence, privacy, findings and invalidation |
 | `dry_run_manifest` | `dryrun_` / `dry_run_id` | 3 | Pinned dry-run execution and acceptance evidence | Runtime/config pins, reports, actual result hashes and rollback proof |
 
-**Count:** 22 record families are named in the current tranches/addenda. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
+**Count:** 23 record families are named in the current tranches/addenda, including the approved-design `source_relationship` family. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
 
 ## B. Shared infrastructure proposed but not yet approved as normative
 
@@ -103,3 +104,7 @@ The maintainer approved a shared `evidence_locator` object for external URLs, Gi
 ## Decision 131 — source relationship and independence record
 
 **Maintainer approval: 21 December 2026.** Add a proposed `source_relationship` record family to document evidenced relationships between two stable source records. It distinguishes direct mirrors, republications, syndication, translations, quotations, derivative reporting and shared/unknown origins. Relationship assertions preserve direction where evidenced and explicitly preserve unknown direction. The record is append-only and does not create independent corroboration by itself. It must not mechanically alter claim assessment, source authority or reliability. The family is a proposal for the next field-level revision; exact schema and fixtures are in the tranche-1 successor proposal. No production or migration authorization is implied.
+
+## Decision 131 — source relationship inventory update
+
+`source_relationship` is added as the 23rd named family. It is a proposed append-only, evidence-linked assertion with explicit direction and status. It does not implement a source-independence score or authority/reliability ranking.

@@ -319,3 +319,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-592-594-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - One death in Sloviansk and one in Troitske on Dec. 17, reported in Filashkin's Dec. 18 09:42 regional summary. Victims and exact fatal strikes are unspecified; separate settlement-level incident records only.
 - Next: continue from P=594 through Dec. 17.
+
+
+### P1 public-minimum bridge 594→598 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-594-598-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-594-598-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +4: Voznesenivsky district, Zaporizhia +1; Cherkasy +1; two Saturday Dec. 19 deaths in separate Zaporizhia attacks +2.
+- The shortly-after-midnight DSNS aggregate of three includes the Friday Dec. 18 fatality already counted separately; only two Saturday deaths enter 596→598. The Saturday victims and districts remain unidentified; do not invent finer attribution.
+- Next: 598→608, ten deaths across eight incident records.

@@ -692,3 +692,8 @@ Exact report schemas, matching rules, acceptance thresholds, mismatch taxonomy/t
 Approved a distinct review/sign-off record capturing reviewer identity, qualification and independence from preparation/execution; exact reviewed artifacts and source/target pins; findings, severity, evidence and required disposition; explicit acceptance, rejection or conditional acceptance; authority and approval timestamp; material-change invalidation of prior sign-off; and release authorization separately from review sign-off.
 
 Exact fields/schema, reviewer criteria, finding taxonomy/severity, disposition and approval transitions, authority, timestamp precision, invalidation rules, sign-off history and validation remain open. No review is conducted and no artifact, migration, implementation, A, P, canonical data, validator, merge, publication or release is approved by this decision.
+
+
+## 11. Decision 129 — typed-reference rule approved
+
+Decision 129 was approved by the maintainer on 21 December 2026. Fixed-target references use simple ID strings with strict namespace and record-family validation. Multi-target references and arrays spanning multiple families use typed objects containing exactly `record_type` and `record_id`. No mixed string/object representations or prefix-based type inference are allowed for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This is approval for specification, reference-graph and fixture work only; no production, migration, validator deployment, merge or release is authorized.

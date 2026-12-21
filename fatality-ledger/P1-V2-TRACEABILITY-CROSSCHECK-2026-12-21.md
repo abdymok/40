@@ -187,3 +187,10 @@ Accordingly:
 8. Commission independent review against exact commit/blob pins; only then reconsider Decision 32 and the separate implementation gate.
 
 **This is a traceability audit, not implementation approval or release authorization.**
+
+
+## 9. Follow-up: foundational arithmetic proposal
+
+The open D=0, partition/allocation, checkpoint-composition and P-transition issues have been converted into a decision-ready proposal: [P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md).
+
+This improves the design evidence but does **not** change the audit classifications above: these points remain proposed, not approved; no JSON Schema or executable fixture exists; no test has run. The fixture plan now lists DZERO-001–006, PART-017–018, ALLOC-017–018, PTRANS-001–014 and PCHK-001–005 as proposed scenarios. Decision 32 remains FAIL / NOT YET COMPLETE.

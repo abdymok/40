@@ -70,3 +70,8 @@ The A–D review remains complete for the exact bounded scope in §2 and the art
 ## 7. Additional new material since the A–D review
 
 The new material list in §6 is extended by: the shared issue/vocabulary infrastructure schema and aligned fixtures; the approved validation error catalogue v1.0.0 (70 codes); the separate validation-run result artifact schema; and eight additional validation-result scenarios. These remain outside Credis's bounded A–D review. No repeat request has been sent.
+
+
+## 8. Decision 152 — raw-value preservation delta
+
+Decision 152 and the updated tranche-three schema add a presence-aware wrapper for legacy raw values, distinguishing present, explicit JSON null and absent. Eight new fixtures cover this behavior. This is new specification material outside Credis's A–D review. The original review request is not repeated.

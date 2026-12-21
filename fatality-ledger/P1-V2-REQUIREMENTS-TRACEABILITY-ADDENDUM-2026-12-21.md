@@ -195,3 +195,14 @@ This register is a documentation artifact only. At the time of preparation:
 - [ ] Update Decision 32 only through its defined evidence and approval process.
 
 **No implementation, migration, production write, canonical-data change, validator change, merge, publication or release is authorized by this register.**
+
+
+## 12. Cross-check against field tranches and acceptance fixtures
+
+The requirement-by-requirement comparison is recorded in [P1-V2-TRACEABILITY-CROSSCHECK-2026-12-21.md](P1-V2-TRACEABILITY-CROSSCHECK-2026-12-21.md). It checks all additional requirements 43–127 against field-level specification tranches 1–3 and the proposed acceptance-fixture plan.
+
+The cross-check confirms that the tranches contain substantive draft contracts for core evidence, adjudication, P history, revision, issue, reconciliation and review record families, but that numerous exact design points remain open. It also identifies requirements that need separate architecture/operations/security/release/API/archive/export policies rather than additional fatality-record fields.
+
+The acceptance-fixture plan is a scenario inventory only. No JSON Schema bundle, executable fixture files, validator/test runner or fixture execution results are present in the reviewed PR file set. D=0 remains blocked; proposed partition fixtures remain blocked pending approval and encoding.
+
+No requirement is marked implemented or passed by this cross-check. Decision 32 remains FAIL / NOT YET COMPLETE. No canonical data, D/A/P, validators, exports, public pages, migration, merge or release is changed or authorized.

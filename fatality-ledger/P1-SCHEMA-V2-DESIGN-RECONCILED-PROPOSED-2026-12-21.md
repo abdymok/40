@@ -426,3 +426,17 @@ The following temporal principles are approved:
 - Chronological ordering alone never establishes fatality identity, incident attribution, scope acceptance, or P checkpoint membership.
 
 **Scope boundary:** This approves temporal semantics only. Exact fields, precision/offset representation, interval conventions, correction links and validation remain field-level specification work. No existing date/time, fatality attribution, adjudication or P membership is being changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 19. Revision, correction and supersession taxonomy — APPROVED (21 December 2026)
+
+The maintainer approved these revision principles:
+
+- Distinguish source corrections, event-date corrections, documented count increases, documented count decreases, scope reassessments and public-minimum publication corrections. These categories describe different facts and must not be collapsed into a generic revision label.
+- Treat supersession as an explicit relationship between immutable records, not as a revision type that erases or replaces the earlier record.
+- Preserve, for every change, the original value/state, revised value/state, reason, supporting evidence and ledger-recording time at the precision available. Preserve original legacy revision objects and provenance alongside any future v2 annotation.
+- Use `unclassified` whenever available evidence does not support a specific normalized revision kind.
+- Never infer a revision type merely from the numerical direction or size of a change. A count increase/decrease label requires evidence of what changed; a scope reassessment or publication correction is not a count revision by arithmetic alone.
+- Keep the 69 non-initial implicit revision rows and the nine separately typed `revision_type=event_date` corrections unmapped until each is cross-referenced to its source record and evidence. The nine date corrections remain separate from the 69-row inventory.
+
+**Scope boundary:** This approves taxonomy principles only. Exact annotation fields, final enum vocabulary, per-row mapping and validation remain open. The candidate vocabulary remains provisional pending the complete source crosswalk. No individual legacy row is reclassified; no source re-review, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

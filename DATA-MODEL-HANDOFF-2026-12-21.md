@@ -248,3 +248,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-522-525-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - P +3: Kanivske civilian-car strike +1; Sloviansk FAB-250 residential strike +1; additional death in Filashkin's two-person Sloviansk daily toll +1 residual. No duplicate count or unsupported site assignment.
 - Next: 525→527, two Bucha-district deaths.
+
+
+### P1 public-minimum bridge 513→521 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-513-521-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-513-521-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +8: Kryvyi Rih +1, Izium +2, Naftogaz/Kharkiv region +1, Sloviansk unmatched public addition +1, Vinnytsia +3.
+- Seven deaths map to four canonical incidents; one Sloviansk death reported Dec. 8 for a Dec. 7 event remains unmatched. Do not merge it into the Dec. 9 Sloviansk FAB-250 incident or invent an ID.
+- Stage 346 Oct. 1–4 supplement remains excluded from P.
+- Next: 521→522, then Dec. 9 additions.

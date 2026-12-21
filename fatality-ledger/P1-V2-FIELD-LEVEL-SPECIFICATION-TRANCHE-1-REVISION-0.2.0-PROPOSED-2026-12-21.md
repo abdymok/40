@@ -388,3 +388,39 @@ Identifier: `source_assessment_id`, prefix `sasm_`, followed by a canonical lowe
 ### 16.3 Separation rule
 
 `authority`, `reliability` and `independence` are distinct dimensions. A source may be authoritative but unreliable on a particular claim, reliable but not authoritative, or independent but weakly evidenced. None implies either of the others. These assessments are aids to transparent reasoning, not automatic claim adjudication.
+
+## 17. Decision 133 — incident identity decisions and lineage
+
+### 17.1 Record family
+
+Add `incident_identity_decision` (`iidc_` / `incident_identity_decision_id`) as a proposed append-only record family. Incident records retain stable identifiers; descriptive corrections and assessment changes do not create a new incident identity.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `incident_identity_decision_id` | string | yes | Stable ID in the `iidc_` namespace. |
+| `operation` | enum | yes | `match`, `merge`, `split`, `reject_match`, `reopen_identity_review`. |
+| `predecessor_incident_refs` | array[typed_reference] | yes | Incident records considered or superseded by the decision; cardinality constrained by operation. |
+| `successor_incident_refs` | array[typed_reference] | yes | Resulting/current incident records; cardinality constrained by operation. |
+| `decision_status` | enum | yes | `proposed`, `accepted`, `rejected`, `disputed`, `unresolved`, `superseded`. |
+| `qualitative_confidence` | enum | yes | `high`, `moderate`, `low`, `indeterminate`; not a probability or numeric score. |
+| `evidence_refs` | array[typed_reference] | yes | Evidence supporting and contradicting the identity decision. |
+| `rationale` | string | yes | Explain matching features, contradictions, limitations and rejected alternatives. |
+| `claim_evidence_allocation` | array[object] | yes | Explicit mapping of claim/evidence references to successor incident IDs; unresolved items must be marked unallocated with a reason. |
+| `decided_at` | timestamp | yes | Decision time with explicit UTC offset. |
+| `decided_by` | string or null | yes | Actor/reviewer identifier; null only for explicitly flagged legacy provenance. |
+| `supersedes_decision_id` | string or null | yes | Prior decision in the same identity lineage; append-only supersession. |
+
+### 17.2 Identity and lineage constraints
+
+1. Similar dates, locations, descriptions, source wording or event categories are candidate-generation signals only; none independently proves incident identity.
+2. A `match` decision links evidence about the same incident without collapsing or deleting incident records. A rejected candidate remains auditable.
+3. A `merge` requires at least two predecessor incidents and one successor incident. Every predecessor remains addressable, with its history preserved and a resolvable successor link.
+4. A `split` requires one predecessor and at least two successor incidents. Each claim/evidence item must be allocated to a successor or explicitly left unallocated with a reason; no silent duplication or loss.
+5. `reopen_identity_review` preserves the prior decision and opens a new review lineage when material contradictory evidence appears.
+6. Conflicting or insufficient evidence produces `disputed` or `unresolved`; no forced match, merge or split is permitted to make counts reconcile.
+7. Qualitative confidence is reasoned and non-numeric. `indeterminate` is valid and must not be coerced to low or high.
+8. All incident references must resolve within the pinned dataset/release. Duplicate, dangling, cross-release or wrong-family references are rejected.
+9. Claim/evidence allocation is explicit and auditable. A claim must not be silently assigned to multiple successor incidents unless the underlying proposition genuinely applies to each and the rationale says so.
+10. No identity operation automatically changes D, A, P, scope classification, attribution or publication. Any count consequence requires a separate explicit, evidence-linked adjudication.
+11. Identity decisions and their supersession are append-only. No predecessor record, prior decision or allocation history may be deleted or overwritten.
+12. The exact nested allocation-object schema, stable error codes, operation-specific cardinality rules and canonicalization remain to be frozen in the executable schema contract.

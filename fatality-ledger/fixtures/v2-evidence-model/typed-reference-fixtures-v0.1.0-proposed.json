@@ -255,7 +255,7 @@
       "id": "TREF-007",
       "expected": "BLOCK",
       "category": "REFERENCE_DANGLING_OR_CROSS_RELEASE",
-      "description": "A correctly typed ID that does not resolve in the pinned dataset/release is rejected or recorded as an explicit unresolved migration exception only where the migration contract permits it.",
+      "description": "A correctly typed ID absent from the pinned dataset blocks validation/certification until resolved or handled by an explicitly permitted migration exception.",
       "field_contract": {
         "allowed_record_types": [
           "claim",

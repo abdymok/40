@@ -152,3 +152,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `legacy-mapping-cardinality-transformation-fixtures-v0.1.0-proposed.json` contains ten Decision 153 scenarios. All remain `NOT_RUN`.
 - Each one-to-many destination must have its own justification, transformation, evidence and approval. Many-to-one collisions require independent reconciliation. Target paths resolve against pinned schemas; path grammar remains open.
+
+
+## Reassessment and A certification
+
+- `reassessment-A-certification-fixtures-v0.1.0-proposed.json` contains ten Decision 51/52 scenarios. All remain `NOT_RUN`.
+- The schema now preserves prior assessments and requires exact versioned decision/partition pins and independent reproducibility for a certified A result. A remains separate from P.

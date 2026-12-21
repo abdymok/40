@@ -498,3 +498,8 @@ The same workflow's dependency-closed structural run checked 154 embedded record
 ## 43. Decision 158 canonical JSON digest profile fixtures
 
 Ten synthetic cases `CJDP-001`–`CJDP-010` cover canonical property ordering, UTF-8 and Unicode preservation, escaping, deterministic interoperable numbers, duplicate-key rejection, null-versus-absent distinction, self-digest exclusion, domain separation, safe-integer rejection and separation of source-byte hashes from structured-record hashes. The pack is authoring-only and remains `NOT_RUN`. RFC 8785 conformance, strict parser behavior, cryptographic digest verification and integration with event/manifest/report records require executable tests. A digest is not an authenticity or authorization mechanism.
+
+
+## 44. Decision 159 digest-profile binding checks
+
+Structural schemas now require the exact `RFC8785-JCS-SHA256-v1` profile identifier on issue-event digests, vocabulary release manifests and validation-run reports, including draft records whose digest is null. The Decision 157 fixture records are aligned with the required profile fields. Structural schema validation and report-builder tests must be rerun; this edit is not itself evidence that those checks pass. Canonicalization and cryptographic digest execution remain unimplemented until the bounded canonicalization checker is added.

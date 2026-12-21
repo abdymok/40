@@ -343,3 +343,8 @@ Ten synthetic fixtures `IIDC-001`–`IIDC-010` are planned to cover evidence-sup
 ## 21. Incident fact and claim projection fixtures
 
 Ten synthetic fixtures `IFCT-001`–`IFCT-010` are planned: independent atomic propositions; compound proposition rejected; two contradictory source reports retained separately; source wording preserved as attributed evidence; unsupported source statement not auto-accepted; corrected proposition supersedes only its own lineage; unrelated proposition remains unchanged; incident summary reproducible from pinned claims/assessments; missing identity remains unknown; and attempted automatic D/A/P mutation rejected. Fixtures are proposal specifications only and remain `NOT_RUN` until executable schema, projection rules, stable error codes and a pinned reference dataset exist.
+
+
+## 22. Event time and location precision fixtures
+
+Ten synthetic fixtures `ETLP-001`–`ETLP-010` are planned: date-only value remains date-only; approximate time is not made exact; bounded interval retains both bounds; timezone is not inferred; evidenced local offset is preserved alongside a derived UTC value; district-only location is not upgraded to a street; facility location retains source precision; ambiguous place name remains unresolved; different granularities are assessed as potentially compatible rather than automatically contradictory; and a projection that hides precision loss is rejected. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen temporal/geographic value schemas, vocabulary pins, stable error codes and an executable validator.

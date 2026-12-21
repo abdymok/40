@@ -78,3 +78,8 @@ Seven further initial entries were checked against contemporaneous reporting: Bi
 ## Initial-record source-review batch 3 — Dec. 21
 
 Three further initial entries were checked against contemporaneous reporting: Uman Oct. 21 private-house attack (the 86-year-old woman died Oct. 26 after burn injuries); Lozova Oct. 24 warehouse missile strike; and DTEK driver Vitalii Shcherbyna killed Oct. 25. Event and death dates are preserved separately. No P disposition changed.
+
+
+## Initial-record source-review batch 4 — Dec. 21
+
+Seven further initial records were checked against contemporaneous reporting. The batch includes the Oct. 9 Kramatorsk residential FPV death; the six-death Nova Vodolaha park incident, including the later hospital death; the Oct. 21 Druzhkivka FPV death; the two deaths in the Komyshuvakha–Shchaslyve civilian-car strike; the Kushuhum guided-bomb death; the separate Oct. 22 02:20 Kramatorsk private-house death; and the Oct. 26 Pavlohrad DTEK miner death. The Kramatorsk Oct. 22 event is not conflated with the distinct Oct. 21 Kramatorsk death in the regional daily tally. Source URLs and reconciliation notes are preserved in both row-level CSVs. No P disposition changed.

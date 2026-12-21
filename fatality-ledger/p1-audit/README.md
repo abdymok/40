@@ -121,3 +121,8 @@ Source content was rechecked for eight initial entries: Kramatorsk Oct. 5, Prylu
 ### Initial-record source-review batch 2 — seven more checked, Dec. 21
 
 The second initial-record batch verifies Bilenke Oct. 8 (three deaths, distinct from the bus strike); the Kyiv Oct. 8 morning death (death confirmed; exact site and P membership remain indeterminate); Kharkiv Kholodnohirskyi Oct. 12 (fourth body recovered); Kyiv Darnytsky Oct. 12 (two deaths); Sloviansk Oct. 17 private-sector strike (three deaths); Sloviansk Oct. 17 residential high-rise strike (initial one-death toll); and Kherson Korabelny Oct. 17 (one ambulance driver killed). Source URLs and notes are in the row-level register. Initial-record source review now stands at 169/249, with 80 remaining. No P disposition was changed.
+
+
+### Initial-record source-review batch 3 — three more checked, Dec. 21
+
+The Uman Oct. 21 private-house incident (86-year-old woman died Oct. 26 after burn injuries), Lozova Oct. 24 warehouse missile strike (one man killed), and DTEK driver Vitalii Shcherbyna's death on Oct. 25 have been source-checked. The event/death dates are kept distinct for Uman. Initial-record source review now stands at 172/249, with 77 remaining.

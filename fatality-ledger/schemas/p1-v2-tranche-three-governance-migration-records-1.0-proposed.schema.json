@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
   "title": "P1 v2 tranche-three governance and migration record schemas",
-  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator; Decision 152 applies presence-aware raw_value_capture; Decision 153 applies one-to-many and many-to-one mapping controls; Decision 154 applies explicit reassessment dispositions and pinned reproducible A certification. Cross-record validity/currentness/approval, allocation deduplication, independent reproduction and invalidation remain semantic validation.",
+  "description": "Proposed structural schemas for nine tranche-three families. Decisions 149, 152, 153, 154, 155 and 156 apply evidence locators, presence-aware raw values, mapping cardinality, reassessment/A certification, explicit scope approval and RFC 6901 JSON Pointer paths. Path resolution, array-index semantics, transformations, cross-record gates and runtime integrity remain semantic validation.",
   "oneOf": [
     {
       "$ref": "#/$defs/revision_annotation"
@@ -596,7 +596,7 @@
         },
         "source_field_path": {
           "type": "string",
-          "minLength": 1
+          "pattern": "^(?:/(?:[^~/]|~[01])*)+$"
         },
         "legacy_value_raw": {
           "$ref": "#/$defs/raw_value_capture"
@@ -771,7 +771,7 @@
               },
               "target_field_path": {
                 "type": "string",
-                "minLength": 1
+                "pattern": "^(?:/(?:[^~/]|~[01])*)+$"
               },
               "justification": {
                 "type": "string",

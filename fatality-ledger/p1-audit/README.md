@@ -90,3 +90,8 @@ Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-on
 - Chernihiv Dec. 9 shopping-centre fatality: historical P membership confirmed **excluded** by Stage 371. P=523 through Dec. 9; P=525 on Dec. 10 consists of two Sloviansk deaths. The Chernihiv death is not in either subtotal. Its ledger-effective date remains null because it made no P contribution.
 - Two cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Do not turn either into an exclusion or inclusion without new evidence.
 - Updated the 61-row null-date review and 318-row status register; no canonical data changed.
+
+
+## Unmatched public additions requiring D backfill
+
+- [Sloviansk Dec. 7 death, P=517→518](P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md): two sources support one death; no canonical incident ID assigned pending original-source verification.

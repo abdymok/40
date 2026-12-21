@@ -234,3 +234,9 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Pinned bounded validation-run artifact
 
 [Workflow 2157](https://github.com/abdymok/40/actions/runs/50870550967) generated and uploaded a schema-valid `validation_run_report` artifact ([JSON](https://github.com/abdymok/40/actions/runs/50870550967/artifacts/17466988887)). It contains 59 source pins, eight schema pins and three synthetic vocabulary-release pins. Its overall state is BLOCKED because full cross-record, history, domain, authorization/release and migration checks remain unexecuted. It reports 345 in-scope scenarios, 323 without record payloads and ten excluded transitional scenarios. The report digest is null pending canonicalization approval.
+
+
+
+## Bounded cross-record reference pass
+
+The CI runner `scripts/check_p1_v2_cross_record_references.py` now indexes record-bearing synthetic scenarios and resolves schema-namespaced scalar IDs plus explicit `{record_type, record_id}` references within each scenario's exact record set. It applies the frozen Decision 151 codes `V2-REF-002`, `V2-REF-003` and `V2-REF-004` only to their approved meanings. A target absent from the scenario's pinned record set is BLOCKED, not treated as a pass. Findings are retained in the bounded validation-run report with deterministic keys. This is not full production dataset pin verification, full cross-record validation, or execution of the fixture packs; pack-level `execution_status` remains `NOT_RUN`.

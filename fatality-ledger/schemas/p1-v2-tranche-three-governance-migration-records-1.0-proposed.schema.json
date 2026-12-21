@@ -1789,8 +1789,7 @@
               "approval_status": {
                 "enum": [
                   "approved",
-                  "not_approved",
-                  "revoked"
+                  "not_approved"
                 ]
               }
             },

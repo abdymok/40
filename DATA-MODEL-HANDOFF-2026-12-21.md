@@ -594,3 +594,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Chornomorsk partial inclusion: D=4/P=1 through 421. Initial scene death at 282→283; three later hospital deaths excluded through 421 (Stage 47).
 - Fifteen dated initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: reconcile Nov. 16's 305→316 cohort and the separate 316→333 Komyshuvakha 55→72 revision; retain later hospital deaths and subsequent incident cohorts as separate questions.
+
+
+### P1 initial-record P matching — Nov. 16 cohort (eight records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV16-P-MATCH-2026-12-21.{md,csv}.
+- Eight initial records (D=11) match P=11 at 305→316 on Nov. 16.
+- Komyshuvakha 55→72 contributes P=17 at 316→333; four missing persons are not counted.
+- Chernihiv two scene deaths are included at 305→316; the third hospital death is separately matched at 336→337 on Nov. 17.
+- Eight initial-record rows and ten revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue with the remaining Nov. 16–18 delayed and later-reported deaths, especially Dnipro, Kramatorsk, Sloviansk, Kherson, Svitlovodsk, Mykolaiv and Zaporizhia records.

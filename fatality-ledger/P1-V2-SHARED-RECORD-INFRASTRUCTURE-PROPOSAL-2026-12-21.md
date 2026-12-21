@@ -151,3 +151,8 @@ Approved design constraints:
 This approval authorizes incorporation into the next consolidated specification and authoring of synthetic fixtures. It does not approve JSON Schema as executable, implementation, validator changes, production issue/event/vocabulary records, migration, canonical-data changes, D/A/P changes, merge or release.
 
 Publication-time provenance remains an open design question; no choice has been approved between source-level materialized projections and claim-only representation.
+
+
+## 10. Publication-time provenance follow-up
+
+The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) recommends claim-only authority: remove independently writable `published_at` / `published_date` from `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. This remains proposed pending maintainer approval. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. No publication-time design choice is approved by this note.

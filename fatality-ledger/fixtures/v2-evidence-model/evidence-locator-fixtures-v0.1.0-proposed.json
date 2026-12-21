@@ -1,0 +1,137 @@
+{
+  "fixture_pack": "P1-V2-EVIDENCE-LOCATOR-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic cases only. Exact locator grammars, frozen JSON Schema and stable validator error codes remain open. Expected outcomes are specifications, not test results.",
+  "fixtures": [
+    {
+      "id": "ELOC-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "Absolute URL locator with retained bytes, digest and capture timestamp.",
+      "value": {
+        "locator_type": "url",
+        "locator_value": "https://example.org/report/2026-12-21",
+        "content_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "captured_at": "2026-12-21T10:00:00Z",
+        "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+      }
+    },
+    {
+      "id": "ELOC-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "Git commit locator with no retained bytes; digest and source version are explicitly null.",
+      "value": {
+        "locator_type": "git_commit",
+        "locator_value": "0123456789abcdef0123456789abcdef01234567",
+        "content_digest": null,
+        "captured_at": "2026-12-21T10:05:00+02:00",
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-003",
+      "expected": "PASS",
+      "category": null,
+      "description": "Archive object locator with immutable retained-byte digest and no known capture time.",
+      "value": {
+        "locator_type": "archive_object",
+        "locator_value": "archive://collection/item/version-3",
+        "content_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "captured_at": null,
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-004",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_UNKNOWN_TYPE",
+      "description": "Unregistered locator_type is rejected.",
+      "value": {
+        "locator_type": "ftp_dump",
+        "locator_value": "ftp://example.org/a",
+        "content_digest": null,
+        "captured_at": null,
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-005",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_INVALID_URL",
+      "description": "The url locator type requires an absolute URL.",
+      "value": {
+        "locator_type": "url",
+        "locator_value": "/relative/path",
+        "content_digest": null,
+        "captured_at": null,
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-006",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_INVALID_DIGEST",
+      "description": "A non-null digest must be exactly 64 lowercase hexadecimal SHA-256 characters.",
+      "value": {
+        "locator_type": "artifact",
+        "locator_value": "artifact://bundle/item",
+        "content_digest": "not-a-sha256",
+        "captured_at": null,
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-007",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_TIMESTAMP_OFFSET_REQUIRED",
+      "description": "A non-null capture timestamp must include an explicit UTC offset.",
+      "value": {
+        "locator_type": "artifact",
+        "locator_value": "artifact://bundle/item",
+        "content_digest": null,
+        "captured_at": "2026-12-21T10:00:00",
+        "source_version_id": null
+      }
+    },
+    {
+      "id": "ELOC-008",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_EXTRA_OR_MISSING_KEYS",
+      "description": "The locator object must contain exactly the five specified keys.",
+      "value": {
+        "locator_type": "artifact",
+        "locator_value": "artifact://bundle/item",
+        "content_digest": null,
+        "captured_at": null,
+        "source_version_id": null,
+        "verified": true
+      }
+    },
+    {
+      "id": "ELOC-009",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_BAD_SOURCE_VERSION",
+      "description": "A non-null source_version_id must resolve within the pinned dataset and match the source represented by the artifact.",
+      "value": {
+        "locator_type": "artifact",
+        "locator_value": "artifact://bundle/item",
+        "content_digest": null,
+        "captured_at": null,
+        "source_version_id": "srcv_00000000-0000-4000-8000-000000000099"
+      }
+    },
+    {
+      "id": "ELOC-010",
+      "expected": "REJECT",
+      "category": "EVIDENCE_LOCATOR_STRING_FORBIDDEN",
+      "description": "External publication locator arrays reject bare strings and require evidence_locator objects.",
+      "value": "https://example.org/report/2026-12-21"
+    }
+  ]
+}

@@ -284,3 +284,8 @@ This is not a re-approval request. It carries forward Decision 51's reassessment
 ## Decision 155 — explicit scope-decision approval state (approved under standing maintainer instruction, 21 December 2026)
 
 Approved that scope decisions carry explicit `approval_status` (`approved`/`not_approved`), `approved_at`, `approved_by` and an approval reference. Adjudicated status alone does not authorize inclusion in certified A. Only adjudicated, explicitly approved decisions bound to confirmed partitions are eligible. Pending decisions cannot be approved for A certification; later basis changes invalidate prior certification. Approval authority is not inferred from role or authorship.
+
+
+## Decision 156 — JSON Pointer path grammar (approved under standing maintainer instruction, 21 December 2026)
+
+Approved RFC 6901 JSON Pointer string paths for legacy source and target field paths. Require a non-empty `/`-prefixed field pointer; only `~0` and `~1` escapes; no URI-fragment encoding, dotted paths, wildcards, implicit array traversal or `-` append token. Array indices are exact non-negative decimal indices without leading zeroes except `0`. Paths must resolve against exact pinned source/target schema and record. Transformation DSL remains separate/open.

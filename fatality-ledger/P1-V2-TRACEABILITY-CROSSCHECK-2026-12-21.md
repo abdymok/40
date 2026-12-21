@@ -340,3 +340,8 @@ Decision 152 distinguishes present, explicit null and absent legacy values with 
 ## Decision 156 — JSON Pointer field-path grammar
 
 Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The tranche-three schema checks syntax; eight fixtures cover escapes, invalid forms and unresolved paths. Array-index semantics and exact resolution against pinned source/target schemas remain semantic checks. Fixtures remain NOT_RUN.
+
+
+## Decision 157 — shared infrastructure schemas
+
+The shared infrastructure schema is no longer merely a generic placeholder: it now defines the five controlled issue event kinds and strict payload variants, immutable vocabulary-entry fields and manifest membership shape. The fixture pack includes all five event-kind entries and a valid negative case where the pinned release omits the requested code. Semantic replay, append-only enforcement, uniqueness, release immutability and digest verification remain unexecuted. No production registry or release has been created.

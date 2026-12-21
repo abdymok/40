@@ -62,7 +62,6 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 The following remain open and require separate explicit approval:
 
 4. P contribution granularity: confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.  
-4. P contribution granularity: confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.  
 5. Reassessment model: decide whether reassessment and public correction are one event type with a correction flag or separate linked event types.  
 6. Timing granularity: decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.  
 7. Revision normalization: approve vocabulary only after the 69-row mapping and all nine typed event-date corrections are cross-referenced; do not infer kinds from numeric changes.  

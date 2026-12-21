@@ -337,3 +337,11 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Ten deaths across eight records: Veselianka +1 (only new death in the regional four-person toll); Myropillia +2; Kramatorsk +2; Sloviansk +1; Prelesne +1; Adamivka +1; Druzhkivka +1; Kherson Dniprovsky +1 (artillery attribution corrected).
 - Kept aggregate because the Method checkpoint does not establish a reliable within-bridge order. Donetsk Dec. 18 is settlement-split; Dec. 17 Sloviansk is separate from Dec. 18 Sloviansk. Kherson weapon attribution corrected to artillery.
 - Next: 608→609 Berislav, already mapped to a single incident in the inventory.
+
+
+### P1 public-minimum bridge 608→609 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-608-609-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-608-609-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- One 56-year-old man killed in Berislav at approximately 18:00 Dec. 20; Prokudin reported it Dec. 21 at 11:26. Event/death date Dec. 20; public report and P inclusion Dec. 21. P=608→609 through Dec. 20.
+- No canonical data changed.

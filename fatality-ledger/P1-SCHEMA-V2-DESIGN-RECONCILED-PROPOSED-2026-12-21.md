@@ -865,3 +865,14 @@ Migration reconciliation must produce a durable, independently reviewable record
 Exact report schemas, matching rules, acceptance thresholds, treatment and classification of mismatch types, reviewer fields/qualification, approval evidence structure, and validation remain open.
 
 **Scope boundary:** Decision 41 approves reconciliation-record semantics only. It does not perform or certify a migration, resolve any mismatch, calculate or certify A, reconstruct P, change canonical data or validators, authorize implementation, merge or publication, or grant release authorization.
+
+
+## Decision 42 — independent review and sign-off records
+
+**Status:** APPROVED (21 December 2026).
+
+A distinct review/sign-off record must capture the reviewer's identity, qualification and independence from preparation/execution; the exact artifacts and source/target pins reviewed; findings, severity, evidence and required disposition; explicit acceptance, rejection or conditional acceptance; reviewer authority and approval timestamp; material changes that invalidate an earlier sign-off; and a release-authorization decision kept separate from review sign-off.
+
+Exact record schema and fields, reviewer qualification/independence criteria, finding taxonomy and severity, disposition and approval transitions, authority model, timestamp precision, material-change invalidation rules, sign-off history and validation remain open.
+
+**Scope boundary:** Decision 42 approves independent review/sign-off semantics only. It does not conduct a review, approve any migration artifact, resolve findings, authorize implementation, certify A, reconstruct P, change canonical data or validators, merge or publish, or grant release authorization.

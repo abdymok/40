@@ -268,3 +268,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The three latter Dec. 14 records were backfilled after already being included in the P=565 public tally. No second P addition for ledger backfills.
 - No canonical data changed.
 - Next: 565→566 Richky father; later 581→582 daughter; keep death date and public inclusion date distinct.
+
+
+### P1 Richky delayed-death timing bridge — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-RICHKY-DELAYED-DEATH-TIMING-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-RICHKY-DELAYED-DEATH-CROSSWALK-2026-12-21.csv`.
+- The same Dec. 14 incident `UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE` contributes father +1 at P=565→566 on Dec. 15, and daughter +1 at P=581→582 on Dec. 16 after her death in hospital on Dec. 15.
+- Inventory rows now map both transitions to the same incident ID, with distinct evidence and P effective dates. The intervening 566→581 +15 remains separate.
+- This is a concrete delayed-death example for schema v2: event date, death date, report/recorded time and public-inclusion date are not interchangeable.
+- Next: 566→581 (+15) Dec. 16 itemization.

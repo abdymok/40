@@ -55,3 +55,8 @@ This closes the previous name-only report-definition gap at the proposed logical
 ## Update — six core evidence-family schemas (21 December 2026)
 
 A proposed structural JSON Schema has been added for `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`, with 12 synthetic acceptance scenarios. The schema JSON was parsed after retrieval; it has not been checked by a JSON Schema meta-validator or executed against a fixture runner. Cross-record resolution, source-version lineage, supersession graph rules, vocabulary pins and actor/audit controls remain semantic validation requirements. This is coverage of six families only, not the complete 25-family model. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — three additional evidence-model families (21 December 2026)
+
+A proposed structural JSON Schema now covers `source_relationship`, `source_assessment` and `incident_identity_decision`, with six synthetic acceptance scenarios. Together with the earlier six core evidence families, nine tranche-1/addendum families now have proposed structural schema branches. These remain proposed, not meta-validated or executed. Cross-record, pair/cardinality, lineage and append-only enforcement remain open. This is not coverage of the full 25-family model. Decision 32 remains FAIL / NOT YET COMPLETE.

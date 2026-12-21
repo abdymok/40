@@ -131,3 +131,8 @@ The Uman Oct. 21 private-house incident (86-year-old woman died Oct. 26 after bu
 ### Initial-record source-review batch 4 — seven more checked, Dec. 21
 
 Seven additional initial records were source-content reviewed: Kramatorsk Oct. 9 residential FPV strike (one death); Nova Vodolaha Oct. 19 park strike (six deaths, including the Oct. 26 hospital death); Druzhkivka Oct. 21 FPV strike (one); Komyshuvakha–Shchaslyve Oct. 21 civilian-car strike (two); Kushuhum Oct. 21 guided-bomb strike (one); Kramatorsk Oct. 22 private-sector strike (one); and Pavlohrad Oct. 26 DTEK miner Valentyn Kotelevskyi (one). The Kramatorsk Oct. 22 death is distinguished from the separate Kramatorsk death attributed to Oct. 21 in the regional daily tally. Initial-record source review now stands at 179/249, with 70 remaining. No P disposition or canonical record changed.
+
+
+### Initial-record source-review batch 5 — seven more checked, Dec. 21
+
+Seven additional initial records were source-content reviewed: Kramatorsk Oct. 26 FPV strike (one death); Sukhanivka Oct. 26 FPV strike (one); Yasnohirka Oct. 26 strikes (one); Kyiv Oct. 26 attack (one); Iverske Oct. 27 attack (one); Novodonetske Oct. 27 attack (one); and Kharkiv Osnoviansky Oct. 28 drone strike (one). The Iverske Oct. 28 police summary repeats the same Oct. 27 death. The Kharkiv victim's age differs between Oct. 28 and Oct. 29 reporting (60 vs 38); this is preserved as an age discrepancy, not a second death. Initial-record source review now stands at 186/249, with 63 remaining. No P disposition or canonical record changed.

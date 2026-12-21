@@ -65,3 +65,8 @@ A proposed structural JSON Schema now covers `source_relationship`, `source_asse
 ## Update — record-family schema coverage inventory (21 December 2026)
 
 Added `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md`, distinguishing the 25 named families, count partition and shared issue/vocabulary infrastructure. It records nine of 26 ledger record families with proposed structural schema branches; the remaining families still require schema contracts. Three proposed schema files exist when the ten migration-report schema is included. None has been JSON-Schema-meta-validated or executed. All fixtures remain NOT_RUN. This confirms Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — tranche-two and publication control schemas (21 December 2026)
+
+Proposed structural schemas now cover seven tranche-two families (fatality_unit, count_cohort, scope_decision, p_checkpoint, p_contribution, p_transition, timing_assertion) plus a separate append-only publication_attempt event family under Decision 147. Fourteen tranche-two and eight publication-attempt scenarios have been authored. They remain NOT_RUN. The count-cohort structure does not prove non-overlap; scope allocation arithmetic, checkpoint history, transition idempotency, publication state sequencing, authorization binding and durable pointer atomicity remain open semantic/runtime gates. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -421,3 +421,21 @@ Approved principles:
 **Still open for full specification:** exact claim fields and IDs, source-location representation, claim status vocabulary, link cardinality, conflict-resolution workflow and validation.
 
 **Scope boundary:** Decision 23 approves principles only. No production claim records, source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 21. Decision 24 — source preservation and version history
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Preserve original source records, URLs and available provenance metadata.
+- Referenced source records are not silently overwritten or erased; corrections create linked, auditable versions.
+- Preserve available archived copies/snapshots and record hashes/retrieval details only when actually obtained.
+- Inaccessibility, removal or modification is distinct from withdrawal, retraction or disproof.
+- Historical claims and decisions resolve to the exact source version relied upon.
+- Later publisher corrections/retractions may prompt reassessment but do not silently rewrite prior evidence or automatically alter adjudications or P checkpoints.
+
+**Still open for full specification:** source-version fields and IDs, hash/content-addressing rules, snapshot storage, source-state vocabulary, correction/retraction links and validation.
+
+**Scope boundary:** Decision 24 approves principles only. No source re-review, source-record changes, production versions/snapshots, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

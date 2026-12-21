@@ -83,3 +83,10 @@ Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-on
 ## Historical P carry-forward findings
 
 - [Oct. 14/16 subtotal discrepancies through P=427](P-OCT14-OCT16-CARRYFORWARD-TO-427-2026-12-21.md) documents two separate +1 historical overstatements, their carry-forward, and the reasons no public-minimum correction is authorized.
+
+
+## Null-date membership closeout — Dec. 21
+
+- Chernihiv Dec. 9 shopping-centre fatality: historical P membership confirmed **excluded** by Stage 371. P=523 through Dec. 9; P=525 on Dec. 10 consists of two Sloviansk deaths. The Chernihiv death is not in either subtotal. Its ledger-effective date remains null because it made no P contribution.
+- Two cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Do not turn either into an exclusion or inclusion without new evidence.
+- Updated the 61-row null-date review and 318-row status register; no canonical data changed.

@@ -39,7 +39,7 @@ The Kharkiv source/location correction leaves the death count at 1→1 and has n
 
 ## Null effective dates
 
-The separate 61-row null-date review remains the source of truth for null legacy ledger_effective_at classification. It covers 53 numeric revisions and eight event-date corrections. No null value has been backfilled. The 53 numeric cases are provisionally partitioned into 35 exclusions, 12 interim/superseded revisions, two downward corrections, three historical membership indeterminacies and one zero placeholder. Event-date corrections remain a separate manual set.
+The separate 61-row null-date review remains the source of truth for null legacy ledger_effective_at classification. It covers 53 numeric revisions and eight event-date corrections. No null value has been backfilled. The 53 numeric cases are provisionally partitioned into 35 exclusions, 12 interim/superseded revisions, two downward corrections, two historical membership indeterminacies and one zero placeholder. The Chernihiv Dec. 9 shopping-centre death is now a confirmed historical P exclusion under Stage 371; its null effective date is retained. Event-date corrections remain a separate manual set.
 
 ## What this register does not do
 
@@ -54,6 +54,6 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 
 1. Complete the initial-record source-content re-audit and exact P checkpoint matching, especially the 172 dated initial records without a named post-421 P match.
 2. Finish the 39 ordinary-increase checkpoint/quantity matches and three exception reviews.
-3. Resolve the three remaining null-date membership indeterminacies without filling ledger_effective_at.
+3. Two null-date membership cases remain formally indeterminate (Oct. 8 Kyiv morning death and Nov. 12 Bilenke). Preserve both null dates; reopen only on new victim-level or unrounded-checkpoint evidence. Chernihiv Dec. 9 is now closed as excluded under Stage 371.
 4. Continue the historical P bridge review for 80→148 and 167→421, including the early Oct. 14 discrepancy.
 5. Only after the review is accepted, propose final revision_kind mappings and schema migration as separate approved steps.

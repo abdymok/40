@@ -351,7 +351,7 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 
 - Report: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
 - CSV: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv.
-- Nine candidates / D=53 / A=53. Last incident-specific boundary: P=421 for eight records, P=427 for Oct. 22 Zaporizhia missile strike. Incident-specific P=39 / remainder 14 at those boundaries; eight partial, Nova Vodolaha fully included.
+- Nine candidates / D=53 / legacy export A label=53 (not independently adjudicated or v2-certified). Last incident-specific boundary: P=421 for eight records, P=427 for Oct. 22 Zaporizhia missile strike. Incident-specific P=39 / remainder 14 at those boundaries; eight partial, Nova Vodolaha fully included.
 - No later named P increment for these nine IDs appears in the P inventory through 609 or in 518→609 post-snapshot increments. 421→518 aggregate carry-forward composition remains unresolved; absence of named increment does not prove no inclusion inside an unallocated aggregate.
 - Do not alter approved nine/19 decision record or infer P=609 allocations. This is a user-review report only; no canonical changes.
 - Next: continue row-by-row review of 318 implicit revisions and unresolved historical P composition.
@@ -696,7 +696,7 @@ All work above is confined to read-only audit artifacts and handoff notes. No ca
 
 ## P1 evidence-limit closeout and documentation consistency sweep — Dec. 21, 2026
 
-The 318-row P register is closed at the disposition level: 249 initial records and 69 later revisions all have explicit P dispositions or bounded historical outcomes. This is not comprehensive source-content certification of every initial record, not certification of A, and not final semantic revision-kind assignment.
+The 318-row P register is closed at the disposition level: 249 initial records and 69 later implicit revisions all have explicit P dispositions or bounded historical outcomes. All 249 initial records have row-level contemporaneous source-content review (248 without an unresolved incident-attribution flag; one Kyiv Sviatoshynsky Dec. 2 attribution unresolved). This is not an exhaustive re-audit of every underlying source document and does not certify A; final semantic revision-kind assignment remains proposed, not approved.
 
 ### Two remaining historical-membership cases
 
@@ -734,7 +734,7 @@ Maintainer review of the original P1 decision record and proposed addendum. Do n
 ## Proposed semantic revision-kind map — Dec. 21, 2026
 
 Created a proposed row-by-row mapping for all 318 revisions lacking an explicit legacy revision_type:
-- 249 initial_record (structural first entries; source-content review of all 249 is not complete);
+- 249 initial_record (all 249 now have row-level contemporaneous source-content review; one incident-attribution exception remains);
 - 56 fatality_count_increase (32 source-content reviewed; 24 still only row-inventoried with reasons/source IDs);
 - nine delayed_death (matched to the existing timing crosswalk);
 - three fatality_count_decrease;
@@ -857,3 +857,8 @@ PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12
 ## Final inventory synchronization — Dec. 21
 
 `INITIAL-RECORD-INVENTORY-2026-12-21.csv` now has its `review_status` field synchronized from `IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv` for all 249 initial rows. No stale `SOURCE_CONTENT_NOT_REAUDITED` status remains in the inventory. The source-review outcome is 249/249 rows reaudited; 248 have no unresolved incident-attribution flag and one (Kyiv Sviatoshynsky Dec. 2) remains explicitly attribution-unresolved. This is audit metadata only; no canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+## Final P1 addendum review breadcrumb — Dec. 21
+
+The proposed addendum was checked against the original decision record and supporting P1 artifacts. Two precision corrections were made: (1) the 53 in the partial-inclusion files is explicitly identified as the legacy export A label, not a certified v2 A result; (2) the nine already-typed `revision_type=event_date` revisions are explicitly reconciled separately from the 318 implicit-revision map—eight are among the 61 null-effective-date entries, while the ninth (Kamianske, Dec. 16→15) retains `ledger_effective_at=2026-12-15`. All nine are source-supported date corrections with no count or P change. The partial-inclusion companion CSV headers now say `legacy_export_A_label` to avoid implying A adjudication. P1 addendum remains proposed and unapproved. No canonical data or public outputs changed.

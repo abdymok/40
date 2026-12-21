@@ -315,3 +315,8 @@ A separate proposed schema now defines the validator's own result artifact, incl
 ## Decision 152 — raw-value preservation
 
 Revision annotations and legacy mappings now use a presence-aware raw-value wrapper distinguishing present, explicit JSON null and absent. Eight scenarios cover the states and source pin/path integrity. The schema cannot prove exact token extraction/digest without pinned-source semantic validation; fixtures remain NOT_RUN.
+
+
+## Decision 153 — mapping cardinality safeguards
+
+The tranche-three mapping schema now represents multiple destinations per source, with per-destination validation/justification/transformation/evidence/approval and an independent reconciliation reference for many-to-one groups. Ten fixtures cover these safeguards. This implements the user's earlier approved Decision 50; no re-approval request is made. Path grammar and transformation DSL remain open.

@@ -1,0 +1,198 @@
+# P1 v2 schema completeness audit — 21 December 2026
+
+**Status:** Read-only design audit; findings and recommendations for maintainer review.  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Scope:** Review the reconciled proposal against the ten approved schema decisions, the six approved migration-contract decisions, the P1 audit constraints and the 15 prohibited-inference rules.  
+**Non-actions:** No canonical data, production schema, validators, sidecars, migration, exports or public outputs changed. This audit does not approve implementation or merge.
+
+## 1. Executive finding
+
+The proposal consistently records the ten approved design principles, and its P1 arithmetic and exception descriptions align with the reviewed audit inputs. The design is **not yet a complete implementable schema**. It is a sound architecture with several exact record shapes, field contracts, enum definitions, reference rules and validation semantics still unspecified.
+
+The principal gap is not another architectural layer. It is the absence of a complete, cross-referenced contract for every record type and its invariants. The next deliverable should be a versioned schema specification that closes the items in section 5 below, while explicitly preserving the revision-vocabulary and migration-plan gates that remain open by design.
+
+## 2. Ten-decision consistency check
+
+| Approved decision | Proposal coverage | Audit result |
+|---|---|---|
+| 1. Authoritative scope-decision history | Append-only `scope_decisions.jsonl`; incident pointer and projection; supersession chain | Consistent. Exact decision record shape, ID format and ordering rules remain open. |
+| 2. Incomplete allocation | Complete partition of D; incomplete allocations expose unallocated remainder; remainder is not a disposition | Consistent. Need exact derivation/storage rule and handling of zero allocations. |
+| 3. Historical P checkpoint | Published total and provenance separate from composition; aggregate/unallocated retained | Consistent. Exact checkpoint and composition record shapes remain open. |
+| 4. P contribution granularity | Incremental addition and cumulative membership are distinct and evidence-linked | Consistent. Need explicit arithmetic and temporal ordering rules. |
+| 5. Reassessment vs public correction | Separate append-only event types; correction does not overwrite original checkpoint | Consistent. Exact event records, links and correction arithmetic remain open. |
+| 6. Timing cohorts | Separate sidecar; source precision preserved; event/publication/recording times distinct | Consistent. Exact interval/cohort semantics and field shape remain open. |
+| 7. Revision normalization | Candidate vocabulary; audit of 69 rows and nine separate typed corrections before finalization | Correctly provisional. This is a deliberate blocker, not a defect to resolve by guesswork. |
+| 8. Versioning/compatibility | v1 unchanged; explicit v2; parallel validation; pinned reversible migration | Consistent. Exact version identifiers, migration ID, parallel period and rollback protocol belong to later migration plan. |
+| 9. Identity/cohorts | Evidence-backed individual IDs; cohort IDs for counts; no synthetic identities | Consistent. Exact unit/cohort record shapes and split/merge validation remain open. |
+| 10. A calculation/certification | A sums explicit accepted allocations only; numeric total separate from certification | Consistent. Need a precise certification state machine and definition of the required adjudication universe. |
+
+No contradiction was found between the ten approved decision summaries and the detailed principles in the reconciled proposal. However, the proposal's introductory status and its final approval path correctly continue to say the **complete schema is not yet approved**.
+
+## 3. P1 and migration-contract constraint audit
+
+The reconciled proposal carries forward the critical P1 facts without converting them into new adjudications:
+
+- Nine candidates: D=53; eight partial and one fully included; P-included portions total 39 and remainder outside P totals 14, across distinct evidence boundaries (421 for eight cases; 427 for the 22 October Zaporizhia strike).
+- The 318-row register is distinguished as 249 initial rows plus 69 non-initial implicit revision rows; nine typed event-date corrections remain a separate population.
+- The 61 null-effective-date rows retain the audited classification: 36 exclusions, 12 interim/superseded toll revisions, two downward corrections, two P-membership indeterminacies, one zero-count placeholder and eight event-date corrections; Kamianske is the ninth typed date correction and retains its existing effective date.
+- The two P-membership indeterminacies (Kyiv 8 October and Bilenke 12 November) remain separate from the Sviatoshynsky 2 December incident-attribution exception.
+- Izium 5 December remains pending scope, not a resolved exclusion.
+- The 249 initial-record source review is not overstated as exhaustive source re-authentication or A certification.
+- P=608/D=658 pinned export and later P=609/D=659 current-main checkpoint are kept distinct; A remains uncertified.
+- The 421→609 bridge is not used to infer unsupported incident membership; withdrawn and overlapping summary rows are not treated as additive.
+- Zimin's delayed death remains attached to the existing incident; legacy `ledger_effective_at` is not silently mapped.
+- The proposal excludes injury tracking and prohibits all 15 prohibited inferences.
+
+**Result:** No P1 finding identified in the reconciled proposal requires changing a canonical record or adjudicating a case. The P1 constraints should remain fixtures and migration-report inputs, not hard-coded assumptions that manufacture individual records.
+
+## 4. Required logical record inventory
+
+The proposal implies the following record families. A final specification must define each family once, identify its authority, and specify all cross-record references.
+
+| Record family | Logical authority | Minimum relationships |
+|---|---|---|
+| v2 incident/evidence record | Existing incident remains evidence anchor; v1 preserved | Stable incident ID; sources; documented toll D; legacy revisions and fields |
+| Scope decision | Append-only decision history | One incident; zero or one superseded decision; one current incident projection |
+| Allocation | Part of a scope decision | Exactly one disposition; positive quantity; evidence; optional individual-unit or cohort references |
+| Fatality unit | Evidence-backed identifiable death only | Incident; evidence; optional timing assertions; no synthetic identity |
+| Count cohort | Evidence-backed count where individual identities unavailable | Incident; source/count basis; quantity; optional timing cohort; no overlap with separately represented units |
+| P checkpoint | Actual published historical P fact | Publication evidence; methodology reference; composition entries/components |
+| P contribution | Incident's evidenced checkpoint membership | One checkpoint and one incident; incremental and cumulative values distinguished |
+| Aggregate/unallocated P component | Unsupported or aggregate carry-forward/composition | One checkpoint; amount or documented unknown; provenance; reconciliation status |
+| Reassessment event | Internal reassessment | Target incident/decision/contribution; prior and new state; evidence; rationale |
+| Public correction event | Explicit correction to a prior publication | Original checkpoint; corrected publication/checkpoint; reason; publication evidence |
+| Timing assertion/cohort | Separate temporal evidence sidecar | Incident and/or unit/cohort; event category; source; original precision and normalized value |
+| Revision annotation | Additive interpretation of legacy revision | Original revision identity; evidence; rationale; review status; provisional normalized kind |
+
+The specification must distinguish authoritative records from convenience projections. In particular, the incident's current scope projection must never become a second authority to the append-only scope-decision history.
+
+## 5. Unresolved schema-completeness items
+
+These are genuine design gaps. They are not authorization to modify canonical records.
+
+### 5.1 Exact JSON shapes and requiredness — OPEN
+
+Define required, optional and nullable fields for each record family in section 4. Specify whether unknown values are represented by omission, explicit null, or a typed unknown state. A missing value must not silently mean zero, false, excluded or not applicable.
+
+### 5.2 Identifier policy — OPEN
+
+Define stable ID syntax and uniqueness scope for:
+- scope decisions;
+- allocations;
+- fatality units;
+- count cohorts;
+- P checkpoints;
+- P contribution entries;
+- aggregate/unallocated components;
+- reassessments;
+- public corrections;
+- timing assertions/cohorts;
+- normalized revision annotations;
+- migration runs.
+
+IDs must be stable across export and migration, never derived from names or row order, and must not imply unsupported identity.
+
+### 5.3 Scope-decision state and allocation rules — OPEN
+
+The proposal names `not_assessed`, `pending`, `adjudicated`; coverage `complete`/`incomplete`; and dispositions `accepted`/`excluded`/`pending`. Specify:
+- which combinations are valid;
+- whether `not_assessed` must have no allocations;
+- whether a `pending` decision may contain accepted/excluded/pending allocations;
+- whether zero accepted quantity is represented by no accepted allocation or an explicit zero (recommended: no zero-quantity allocation);
+- whether an incomplete decision may still be `adjudicated`;
+- how `unallocated_quantity` is calculated and whether it is stored or derived;
+- how supersession selects the current decision and prevents branching or cycles.
+
+Recommended invariant: all allocation quantities are positive integers; no zero-quantity allocation records; complete coverage sums exactly to D; incomplete coverage has a positive derived remainder unless D itself is zero; stored projection values must exactly equal the referenced authoritative decision.
+
+### 5.4 Fatality unit and cohort semantics — OPEN
+
+Define the exact distinction between an individual fatality unit and a count cohort, their fields and evidence threshold. Define non-overlap constraints so a death cannot appear both as a unit and inside a cohort. Specify how a partially identified source-reported group is represented and how later evidence can split a cohort only through a documented reassessment that preserves the prior state. Do not require names or personal details where they are unavailable or unnecessary.
+
+### 5.5 P checkpoint and contribution arithmetic — OPEN
+
+Define:
+- checkpoint identity and chronological ordering;
+- exact `published_at`, `as_of_date`, displayed total and publication-evidence requirements;
+- how a documented opening carry-forward is represented;
+- contribution entry fields for incremental addition and cumulative membership;
+- how cumulative membership is checked against the checkpoint's supported incident-level composition;
+- how negative/withdrawn adjustments, overlapping summary rows and non-additive rows are represented without being summed as additions;
+- how a fully reconciled checkpoint is proven to equal its displayed total;
+- how partial/legacy-unallocated checkpoints retain a known total while composition remains incomplete.
+
+Recommended invariant: incremental contribution is a non-negative addition only when supported as a new addition; any correction/withdrawal is separately typed and never silently netted into an addition. Cumulative membership is a checkpoint-specific state, not an additive flow. Aggregate/unallocated composition must be explicit and may not be allocated by subtraction alone.
+
+### 5.6 Reassessment and correction linkage — OPEN
+
+Define separate schemas for internal reassessment and public correction. Specify immutable event IDs, target references, prior/new state, evidence, rationale, publication evidence, and how a corrected publication relates to (but does not overwrite) the original checkpoint. Define whether correction creates a new checkpoint or a distinct correction event referencing a new published artifact; the final design must preserve both the original displayed total and the corrected public statement.
+
+### 5.7 Timing assertion/cohort semantics — OPEN
+
+Decision 6 approves a sidecar and source precision but not its record contract. Define event categories (at minimum event occurrence, death, first public report, ledger recording, and accepted-effective time where evidenced), interval vs point semantics, source wording, normalized date/time, timezone offset, precision, and how multiple sources disagree. Do not add injury timing. Do not map legacy `ledger_effective_at` automatically.
+
+### 5.8 Revision annotation contract — OPEN / BLOCKED BY AUDIT
+
+Define the additive annotation shape and how it links to each legacy revision. The candidate enum remains provisional until the 69 non-initial rows and nine typed event-date corrections are cross-referenced and separately reviewed. No row may be assigned a normalized kind by numeric inference. Preserve `unclassified` and unresolved review state where evidence is insufficient.
+
+### 5.9 A certification state — OPEN
+
+Define a finite certification state and the evidence required to move between states. Specify the universe of incidents/decisions required for certification, treatment of incomplete and not-assessed records, whether any unresolved attribution/scope cases block certification, and who/what records approval. Keep numeric A available as the sum of explicit accepted allocations even when certification is not achieved. A green structural validator alone cannot certify A.
+
+### 5.10 Version and timestamp contract — OPEN (some details belong to migration plan)
+
+Define v2 schema version field and compatibility policy. Use ISO 8601 timestamps with explicit offsets when time precision is supported; preserve original source strings/precision. Distinguish source event time, publication time and ledger-recording time. Exact migration IDs, parallel-validation duration and rollback mechanics should be specified in the later migration plan, not improvised in the schema.
+
+## 6. Prohibited-inference regression matrix
+
+The eventual specification and validators must explicitly test these examples:
+
+| Prohibited inference | Required guard |
+|---|---|
+| D copied to A | A computed only from accepted allocations |
+| A copied to P | P sourced only from publication checkpoints |
+| Legacy A=53 treated as certified | Legacy aggregate stored as provenance, not adjudication |
+| Partial incident forced wholly in/out | Quantity allocation supports partial disposition |
+| Pending/unknown/indeterminate converted to zero | Typed state distinct from numeric zero |
+| Null `ledger_effective_at` filled from date arithmetic | Legacy field preserved; no automatic mapping |
+| P inferred from event/report date or chronology appearance | Checkpoint membership requires publication evidence |
+| P inferred from D−P or aggregate arithmetic | Unsupported remainder remains aggregate/unallocated |
+| Synthetic person IDs generated from counts | Cohort IDs represent count-based groups |
+| Cohort and individual records double-count same death | Non-overlap and split lineage validation |
+| Delayed death becomes duplicate incident | Timing assertion links to original incident |
+| Date correction treated as death/P addition | Revision type and D/P semantics kept separate |
+| Reassessment silently rewrites P | Append-only reassessment; immutable checkpoint |
+| Public correction overwrites old checkpoint | Original and correction event both retained |
+| Non-additive summary rows summed as additions | Contribution type and arithmetic validation |
+| Injury data added to scope | No injury fields or injury cohorts |
+
+## 7. Recommended order for closing the gaps
+
+Resolve in this order so that foundational choices are not made twice:
+
+1. **Record envelope and identifier policy** — version, IDs, provenance, timestamps, source references.
+2. **Fatality-unit and cohort model** — establishes what allocation quantities can point to.
+3. **Scope-decision and allocation state machine** — uses those identities and cohorts.
+4. **P checkpoint and contribution model** — independent historical publication semantics.
+5. **Reassessment and public-correction event model** — links to decisions and checkpoints.
+6. **Timing sidecar** — references incidents/units/cohorts without reinterpreting legacy dates.
+7. **Revision annotation** — shape can be specified, but final enum assignment remains blocked on row audit.
+8. **A certification state machine** — defines reporting and sign-off without conflating arithmetic with certification.
+9. **Cross-record JSON Schemas and validator matrix** — prove references, invariants and prohibited-inference fixtures.
+10. **Independent completeness review** — no missing record family, field, enum, reference or fixture.
+
+## 8. Recommendation
+
+Do not begin schema coding yet. First resolve the open contracts above and produce one final, internally consistent v2 schema specification with:
+- record catalog and authority;
+- field-by-field tables (type, requiredness, nullability, meaning, source and validation);
+- controlled enums and state transitions;
+- identifier and reference policy;
+- arithmetic and temporal invariants;
+- JSON Schema documents for every record family;
+- validator and regression-fixture matrix;
+- compatibility mapping that preserves all v1 fields and provenance.
+
+Revision normalization remains explicitly provisional pending its source cross-reference audit. The P1 addendum, migration reports, dry-run, migration plan, implementation, independent reconciliation and release remain separate approval gates.
+
+**Audit conclusion:** The ten decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should begin with Decision 11: record envelope and identifier policy.

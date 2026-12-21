@@ -1,0 +1,62 @@
+# P1 v2 JSON Schema coverage matrix
+
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** Working coverage register; no production schema freeze.
+
+## Purpose
+
+This matrix prevents structural-schema work from being mistaken for completion of the whole v2 model. It distinguishes the named record families from shared infrastructure and records which families have proposed JSON Schema branches versus only prose contracts or unresolved design.
+
+## Coverage
+
+| Record family | ID namespace | Source | Current schema status |
+|---|---|---|---|
+| `source` | `src_` | Tranche 1 | proposed structural schema |
+| `source_version` | `srcv_` | Tranche 1 | proposed structural schema |
+| `source_observation` | `srcobs_` | Tranche 1 addendum | proposed structural schema |
+| `source_relationship` | `srrel_` | Decision 131 | proposed structural schema |
+| `source_assessment` | `sasm_` | Decision 132 | proposed structural schema |
+| `claim` | `clm_` | Tranche 1 | proposed structural schema |
+| `claim_source_link` | `csl_` | Tranche 1 | proposed structural schema |
+| `claim_assessment` | `cas_` | Tranche 1 | proposed structural schema |
+| `incident_identity_decision` | `iidc_` | Decision 133 | proposed structural schema; nested allocation remains open |
+| `fatality_unit` | `funit_` | Tranche 2 | no JSON Schema file |
+| `count_cohort` | `coh_` | Tranche 2 | no JSON Schema file |
+| `count_partition` | `partition ID/prefix not frozen` | Tranche 2 addendum | design rules approved; exact envelope/ID/schema open |
+| `scope_decision` | `sdec_` | Tranche 2 | no JSON Schema file; allocation and partition binding require final contract |
+| `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | no JSON Schema file; publication/release linkage open |
+| `p_contribution` | `pcon_` | Tranche 2 | no JSON Schema file; checkpoint arithmetic and correction linkage open |
+| `p_transition` | `ptr_` | Tranche 2 / Decisions 141–145 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
+| `timing_assertion` | `time_` | Tranche 2 / Decision 135 | no JSON Schema file; temporal value object and interval semantics open |
+| `revision_annotation` | `rann_` | Tranche 3 | no JSON Schema file; revision vocabulary remains provisional |
+| `issue` | `iss_` | Tranche 3 | no JSON Schema file; issue event history/projection needs consolidation |
+| `legacy_mapping` | `lmap_` | Tranche 3 | no JSON Schema file; exact raw-value and mapping path schema open |
+| `reassessment` | `reas_` | Tranche 3 | no JSON Schema file; must remain distinct from public correction |
+| `p_public_correction` | `pcorr_` | Tranche 3 | no JSON Schema file; linkage to immutable P transitions open |
+| `a_certification` | `acert_` | Tranche 3 | no JSON Schema file; universe and certification state-machine details open |
+| `migration_reconciliation` | `mrec_` | Tranche 3 | no JSON Schema file; report links and mismatch rows open |
+| `review_signoff` | `review_` | Tranche 3 | no JSON Schema file; reviewer qualification/findings schema open |
+| `dry_run_manifest` | `dryrun_` | Tranche 3 | no JSON Schema file; runtime/config/output/rollback proof schema open |
+| `issue_event` | `event ID not frozen` | Shared infrastructure proposal | approved design direction; exact event payload schema open |
+| `vocabulary_entry` | `vocab_` | Shared infrastructure proposal | approved design direction; registry and release manifest schemas open |
+
+## Current structural-schema artifacts
+
+1. `schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json` — six families: source, source_version, source_observation, claim, claim_source_link, claim_assessment.
+2. `schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json` — three families: source_relationship, source_assessment, incident_identity_decision.
+3. `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` — ten migration-report output variants; these are reports, not ledger record families.
+
+## Status and limits
+
+- Nine of the 26 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
+- Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
+- All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
+- A family with no schema file remains a specification gap even if its prose design is approved.
+
+## Closure rule
+
+Decision 32 cannot pass until every approved record family has one internally consistent, versioned structural schema; every cross-record invariant has executable semantic validation; stable error codes and deterministic validation behavior are specified; fixtures execute with pinned inputs/runtime and actual results; and all unresolved design blockers are dispositioned. The number of decisions or documents is not a substitute for these conditions.
+
+**Current result: FAIL / NOT YET COMPLETE.** No implementation, canonical-data edit, migration, merge or release is authorized.

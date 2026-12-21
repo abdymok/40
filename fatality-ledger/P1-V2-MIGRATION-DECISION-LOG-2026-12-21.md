@@ -56,10 +56,21 @@ The legacy export's A=53 label is not a certified v2 accepted-contribution resul
 
 **Boundary:** This approval accepts the audit findings as migration constraints. It does not authorize changing canonical data, resolving open cases by assumption, certifying A, implementing migration or publishing revised totals.
 
+## Decision 4 — prohibited-inference rules as hard migration constraints
+
+**Status: APPROVED by maintainer, 21 December 2026.**
+
+Approved scope: adopt all 15 prohibitions in section 7 of the proposed migration contract as hard constraints on both migration code and manual migration decisions.
+
+In particular, migration must not interchange D, A and P; certify legacy A by relabelling; infer scope or historical P membership from silence, dates, chronology appearance, current A or aggregate arithmetic; convert unknown, pending, indeterminate or missing values into zero; allocate aggregate increments without incident-specific evidence; manufacture fatality-unit identities; duplicate incidents for delayed deaths; rewrite historical checkpoints; discard source/revision history; or change canonical totals and public outputs as a side effect of conversion.
+
+Any result requiring a prohibited inference must be stopped, flagged for human review and left unmigrated or explicitly unresolved. No exception is permitted merely to make migration complete.
+
+**Boundary:** This approves the prohibition rules as migration constraints. It does not approve schema implementation, migration execution, canonical edits, validator changes or publication.
+
 ## Remaining decisions
 
-- Decision 4 — prohibited-inference rules as hard migration constraints: pending.
 - Decision 5 — required migration reports and dry-run fixtures: pending.
 - Decision 6 — separate schema, audit, migration, validator and release gates: pending.
 
-No pending decision is implied by approval of Decisions 1–3.
+No pending decision is implied by approval of Decisions 1–4.

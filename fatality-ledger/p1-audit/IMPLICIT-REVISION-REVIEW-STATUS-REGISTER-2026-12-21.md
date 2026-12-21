@@ -210,3 +210,8 @@ Seven further November initial entries have been source-content reviewed: Bilenk
 ### Initial-record source-review batch 7 — Dec. 21
 
 Seven further entries have been source-content reviewed: Sloviansk Nov. 26; Kharkiv Kyivskyi district private-house strike Nov. 26; Komyshany Nov. 26; Odesa region Nov. 26; Zaporizhia Dnipro district Nov. 26; Chernihiv enterprise Nov. 27; and Nizhyn enterprise Nov. 27. The Kharkiv private-house fatality is distinct from the same-day university-building strike in the same district. The Odesa victim's exact settlement remains unidentified. The Chernihiv victim's age differs between contemporaneous accounts (40/46); preserve as one death. Nizhyn's final toll is seven after rescue operations ended. Initial-record source review: 200/249; 49 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 8 — Dec. 21
+
+Seven further initial entries have been source-content checked: Izium Nov. 27; Krasnopillia Nov. 27; Malyn Nov. 27; Kyiv Solomiansky Nov. 28; Kyiv Sviatoshynsky Nov. 28; Dnipro Polia Avenue Nov. 29; and Kramatorsk shop Nov. 29. Izium's death is confirmed; the six separately reported acute-stress reactions are not fatalities and are not included. Malyn's victim is identified as Andriy Bernatsky. Kyiv's Solomiansky and Sviatoshynsky deaths are separate incidents. Initial-record source review: 207/249; 42 remain. P dispositions unchanged.

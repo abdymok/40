@@ -512,3 +512,17 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Interfax-Ukraine (Dec. 8, 11:13) and Novosti Donbas (Dec. 8, 08:34), both citing Donetsk OVA head Vadym Filashkin, support one resident killed in Sloviansk on Dec. 7; Novosti identifies a 51-year-old man. Two injuries are excluded.
 - P=517→518 +1 is evidence-supported, but no distinct canonical incident exists. Exact site and original Filashkin post URL remain unverified. No incident ID assigned and no canonical data changed.
 - Next: verify original Filashkin post and approve city-level D backfill before creating a record.
+
+
+
+
+### P1 initial-record P matching — Oct. 22–25 cohort (eight rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-25-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-25-P-MATCH-2026-12-21.csv`.
+- Oct. 22 initial records: Lymanivka +1 at 116→117; Kyiv Dniprovsky ballistic attack +1 at 117→118.
+- Chabany +3 re-included historically at 118→121 after corroboration; no current canonical record/ID. The current structured ledger later excludes these deaths.
+- Zaporizhia initial two deaths +2 at 121→123 are directly attributed under Stage 130; the third victim remains excluded (separate report).
+- Oct. 25 cohort: six initial records and nine deaths at 123→132 (Synelnykove 4; Kharkiv Novobavarsky 1; Chernihiv 1; Dnipro 1; Kramatorsk 1; Sloviansk 1).
+- Updated initial-record P review, status register, checkpoint inventory and handoff only; no canonical data or public totals changed.
+- Next: continue initial-record P matching from Oct. 26 onward.

@@ -82,3 +82,16 @@ The following remain separate approval gates:
 ## 6. Non-change statement
 
 This addendum is an audit proposal only. No canonical incidents.json, revision object, legacy ledger_effective_at, schema, export, D/A/P total, historical checkpoint, public chronology, dashboard, Ladder or Black Square was changed. PR #382 remains unmerged. Do not merge it or publish any v2 result without explicit user approval.
+
+
+## 7. Initial-record source-review closeout and new evidence limits
+
+A row-level contemporaneous source-content review is now recorded for all 249 initial-record rows. The inventory's `review_status` field is synchronized with the 318-row status register: 249/249 reviewed, zero pending. Of these, 248 have source-content review recorded without an unresolved incident-attribution flag; one (Kyiv Sviatoshynsky, Dec. 2) remains explicitly attribution-unresolved. This is not an exhaustive re-audit of every underlying source document and does not certify A.
+
+The two historical P-membership indeterminacies remain exactly as stated in section 3: Oct. 8 Kyiv morning death and Nov. 12 Bilenke death. Their null legacy effective dates remain null; neither is a confirmed inclusion or exclusion.
+
+A separate Dec. 2 Kyiv Sviatoshynsky issue is not a third historical P-membership indeterminacy. The death is confirmed, but the available source trail does not establish that it belongs to the Sviatoshynsky residential-debris incident: the Kyiv City Military Administration retracted its initial district-fatality report, and the later hospital-death report does not identify the incident site. Preserve the existing P disposition and all D/A/P totals pending separate adjudication; do not transfer or subtract the death during P1.
+
+A post-P1 editorial correction candidate is also recorded for the Zaporizhia Dec. 2 Dniprovsky residential-building description. Primary reporting supports five deaths at that building and one death in the separate Oleksandrivsky private-house strike. The current Dniprovsky description contains a stale contradictory sentence allocating the sixth citywide death to the building. The canonical description is not edited in P1; a later editorial correction should preserve the five-plus-one split and the existing public total.
+
+The detailed row-level closeout is in `p1-audit/INITIAL-RECORD-SOURCE-REVIEW-CLOSEOUT-2026-12-21.md`. This addendum remains a proposal only. No decision-record approval, schema change, migration, canonical edit or publication is implied.

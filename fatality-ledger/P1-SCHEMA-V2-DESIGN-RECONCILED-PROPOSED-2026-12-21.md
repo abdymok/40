@@ -854,3 +854,14 @@ Original legacy values are preserved exactly as found and are never overwritten 
 Exact record types and fields, identifier rules, source-pin granularity, evidence/rationale requirements, status-transition rules, reviewer/approval requirements, history/supersession semantics, exception reporting and validation remain open.
 
 **Scope boundary:** Decision 40 approves legacy-mapping and exception semantics only. It does not adjudicate or map any existing legacy row, alter legacy values, finalize the revision crosswalk, authorize migration or implementation, change canonical data or validators, or authorize merge or publication.
+
+
+## Decision 41 — migration reconciliation records
+
+**Status:** APPROVED (21 December 2026).
+
+Migration reconciliation must produce a durable, independently reviewable record containing exact source and target snapshot pins; record-by-record source-to-target identity links; reconciliation of record counts and documented-death totals; separate D, A and P results with their own definitions and evidence; an explicit mismatch register; links to validation reports and dry-run outputs; and reviewer findings and approval evidence distinct from release authorization. Unresolved mismatches remain visible and may block the migration gate. No arithmetic balancing or silent correction is permitted.
+
+Exact report schemas, matching rules, acceptance thresholds, treatment and classification of mismatch types, reviewer fields/qualification, approval evidence structure, and validation remain open.
+
+**Scope boundary:** Decision 41 approves reconciliation-record semantics only. It does not perform or certify a migration, resolve any mismatch, calculate or certify A, reconstruct P, change canonical data or validators, authorize implementation, merge or publication, or grant release authorization.

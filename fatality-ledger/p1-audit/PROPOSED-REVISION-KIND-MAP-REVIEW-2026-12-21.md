@@ -31,11 +31,15 @@ The proposed revision_kind describes what the ledger revision did. It does not s
 
 The 249 initial_record rows are classified with STRUCTURAL_HIGH confidence because each is the first revision object in its incident history (revision_index 0, empty old_value). This is a structural classification, not a certification that the source content of all 249 entries has been comprehensively re-audited. The row-level source_review_status is retained so that distinction remains visible.
 
-The 56 ordinary upward revisions are proposed as fatality_count_increase from their numeric transition and incident history, after removing the nine exact delayed-death revisions. Their P dispositions are already reviewed separately. Source-content review is complete for 32; the remaining 24 are marked ROW_INVENTORIED; REASON AND SOURCE REFERENCES RECORDED and still require source-content review before migration. The CSV distinguishes these as SOURCE_REVIEWED versus STRUCTURE_AND_REASON_ONLY.
+The 56 ordinary upward revisions are proposed as fatality_count_increase from their numeric transition and incident history, after removing the nine exact delayed-death revisions. Their P dispositions are already reviewed separately. Source-content review is complete for 32; the remaining 24 are marked ROW_INVENTORIED; REASON AND SOURCE REFERENCES RECORDED and still require source-content review before migration. The CSV distinguishes these as SOURCE_REVIEWED versus STRUCTURE_AND_REASON_ONLY, with one additional TIMING_REVIEW_REQUIRED flag.
 
-The nine delayed-death matches were made against the incident ID and exact revision suffix in DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv. Some crosswalk rows abbreviate the revision ID with an ellipsis; the mapping joins on the incident ID plus the exact terminal revision suffix. All nine are matched. Unknown injury/death dates remain unknown; the timing crosswalk's report-time fields are not substituted for death dates.
+The nine delayed-death matches were made against the incident ID and exact revision suffix in DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv. Some crosswalk rows abbreviate the revision ID with an ellipsis; the mapping joins on the incident ID plus the exact terminal revision suffix. All nine are matched. One additional revision — the second death in the Oct. 17 Kherson Korabelny strike (REV-002) — is flagged TIMING_REVIEW_REQUIRED because source references report a second death after the attack, but it is absent from the nine-row timing crosswalk. Do not finalize its kind until the actual death timing is verified. Unknown injury/death dates remain unknown; report-time fields are not substituted for death dates.
 
 The three downward corrections and one same-value correction have dedicated source reviews. Their proposed kinds do not authorize canonical edits or retrospective P adjustments.
+
+## Specific timing exception
+
+The Korabelny Oct. 17 second-death revision is not silently folded into the nine-case delayed-death set. Its source IDs refer to a second death reported on Oct. 18. The existing P review establishes no P contribution through 421, but that does not settle whether its semantic kind should be delayed_death. Verify the actual death date (not just the report date) and update the timing crosswalk only if the source evidence supports it.
 
 ## Separate queue: eight explicitly typed event-date corrections
 

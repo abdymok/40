@@ -348,3 +348,8 @@ Ten synthetic fixtures `IFCT-001`–`IFCT-010` are planned: independent atomic p
 ## 22. Event time and location precision fixtures
 
 Ten synthetic fixtures `ETLP-001`–`ETLP-010` are planned: date-only value remains date-only; approximate time is not made exact; bounded interval retains both bounds; timezone is not inferred; evidenced local offset is preserved alongside a derived UTC value; district-only location is not upgraded to a street; facility location retains source precision; ambiguous place name remains unresolved; different granularities are assessed as potentially compatible rather than automatically contradictory; and a projection that hides precision loss is rejected. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen temporal/geographic value schemas, vocabulary pins, stable error codes and an executable validator.
+
+
+## 23. Incident attribution fixtures
+
+Ten synthetic fixtures `IATR-001`–`IATR-010` are planned: source-attributed target and role preserved verbatim; target label retained with unresolved target reference; direct-observation basis recorded without automatic truth; official statement distinguished from project assessment; eyewitness allegation preserved as an allegation; denial retained as a separate claim; competing actors retained separately; unsupported inference from weapon/direction/location rejected; unknown actor remains unknown; and attribution is prohibited from automatically changing civilian status or D/A/P. Fixtures are proposal specifications only and remain `NOT_RUN` pending the target identity-reference contract, exact role vocabulary, stable error codes and executable validator.

@@ -289,3 +289,8 @@ Approved that scope decisions carry explicit `approval_status` (`approved`/`not_
 ## Decision 156 — JSON Pointer path grammar (approved under standing maintainer instruction, 21 December 2026)
 
 Approved RFC 6901 JSON Pointer string paths for legacy source and target field paths. Require a non-empty `/`-prefixed field pointer; only `~0` and `~1` escapes; no URI-fragment encoding, dotted paths, wildcards, implicit array traversal or `-` append token. Array indices are exact non-negative decimal indices without leading zeroes except `0`. Paths must resolve against exact pinned source/target schema and record. Transformation DSL remains separate/open.
+
+
+## Decision 157 — issue-event and vocabulary registry contracts (approved under standing maintainer instruction, 21 December 2026)
+
+Approved the field-level contract for `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest`. Issue events use the five event kinds `opened`, `triaged`, `evidence_added`, `resolved`, `reopened`, each with a strict payload shape; per-issue event history is contiguous, predecessor-linked, append-only and replayable. Event kinds resolve to active entries in the exact pinned vocabulary release. Vocabulary entries are immutable; revisions use new IDs and supersession; codes remain unique/reserved within a vocabulary/release. A release manifest pins exact entry IDs by vocabulary name and is immutable after freeze. A null manifest hash denotes draft only; a frozen release requires a verified SHA-256 digest under the separately specified canonicalization rule. Twelve synthetic fixtures are aligned and remain NOT_RUN. This is specification approval, not production implementation or release.

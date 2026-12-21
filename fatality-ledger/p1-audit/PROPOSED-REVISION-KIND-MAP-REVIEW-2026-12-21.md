@@ -93,3 +93,8 @@ Seven further initial entries were checked against contemporaneous official and 
 ## Initial-record source-review batch 6 — Dec. 21
 
 Seven further initial entries were checked against contemporaneous sources. The Bilenke Nov. 12 fatality is verified as one woman killed and one injured, but its historical P membership remains indeterminate; source verification does not resolve the aggregate checkpoint ambiguity. Horodnia's Nov. 24 woodworking-enterprise death is confirmed by regional police. The Nov. 24 Kramatorsk fatality is off-duty rescuer Ruslan Pryhodskyi. The Nov. 25 Horodnia sawmill record is confirmed by Suspilne's initial report and hospital-death follow-up. Bylbasivka's Nov. 25 post-office strike killed one woman. Maslii's Nov. 25 road attack killed one driver, separate from the Dovzhyk car incident. Kryvyi Rih's Nov. 26–27 jet-drone attacks killed one person. The Bilenke P indeterminacy and sawmill P exclusion are preserved. Source URLs and notes are in the row-level CSVs; no P disposition changed.
+
+
+## Initial-record source-review batch 7 — Dec. 21
+
+Seven further initial entries were checked against contemporaneous reporting: the Nov. 26 Sloviansk FAB-250 strike; the separate Nov. 26 Kharkiv Kyivskyi district private-house fatality; the Nov. 26 Komyshany vehicle strike; the Nov. 26 Odesa-region fatality; the Nov. 26 Zaporizhia Dnipro district attack; the Nov. 27 Chernihiv enterprise fatality; and the Nov. 27 Nizhyn enterprise strike. The Kharkiv private-house death is not the university-building death; the Odesa victim's precise settlement is not identified; the Chernihiv age discrepancy (40/46) is preserved without creating a second victim; and the Nizhyn final toll is seven after rescue operations. No P disposition changed.

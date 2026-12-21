@@ -240,3 +240,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Bounded cross-record reference pass
 
 The CI runner `scripts/check_p1_v2_cross_record_references.py` now indexes record-bearing synthetic scenarios and resolves schema-namespaced scalar IDs plus explicit `{record_type, record_id}` references within each scenario's exact record set. It applies the frozen Decision 151 codes `V2-REF-002`, `V2-REF-003` and `V2-REF-004` only to their approved meanings. A target absent from the scenario's pinned record set is BLOCKED, not treated as a pass. Findings are retained in the bounded validation-run report with deterministic keys. This is not full production dataset pin verification, full cross-record validation, or execution of the fixture packs; pack-level `execution_status` remains `NOT_RUN`.
+
+
+## Latest bounded cross-record run
+
+Workflow [2166](https://github.com/abdymok/40/actions/runs/50872121844) passed with the new resolver and report integration. It checked 100 references across 112 records in 22 record-bearing scenarios: six PASS and 16 BLOCKED, with 43 `V2-REF-003` findings. Those findings come from partial scenario-local datasets in the issue/vocabulary and publication-time packs; they are not production-data findings. The generated report carries the findings and remains overall BLOCKED. [Validation-run artifact](https://github.com/abdymok/40/actions/runs/50872121844/artifacts/17467898219).

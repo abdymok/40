@@ -188,9 +188,9 @@ The migration report must retain, not resolve by assumption:
 Revision classification is additive metadata, not a rewrite of historical facts.
 
 1. Preserve each legacy revision object, ID, order, timestamps, old/new values, reason, source references and legacy type.
-2. Map the 318 implicit revisions row by row before assigning normalized kinds.
+2. Map the **69 non-initial implicit revision rows** row by row before assigning normalized kinds. The broader 318-row P1 status register comprises 249 initial-record rows plus these 69 non-initial revision rows; it is not 318 implicit revisions.
 3. Do not infer a revision kind from numeric old/new values alone.
-4. Keep the nine manually reviewed event-date corrections distinct from the 318-row implicit-revision mapping.
+4. Keep the nine manually reviewed event-date corrections distinct from the 318-row status register and its 69 non-initial revision rows.
 5. Keep the 61 null-effective-date review separate from revision-kind classification.
 6. Never populate a null effective date merely because a migration needs a value.
 
@@ -224,7 +224,7 @@ No canonical migration may begin until the following read-only reports are compl
 
 1. **Source pin report:** exact source commit, blob IDs, source export and D/A/P checkpoint baseline.
 2. **Incident preservation report:** every legacy incident ID accounted for; no silent omissions or duplicates.
-3. **Revision map:** all 318 implicit revisions classified with evidence/rationale; nine event-date corrections separately cross-referenced.
+3. **Revision map:** all 69 non-initial implicit revision rows classified with evidence/rationale, with the 249 initial-record rows accounted for separately in the 318-row status register; nine event-date corrections separately cross-referenced.
 4. **Null effective-date report:** all 61 rows individually mapped to an evidence-backed disposition; no blanket date filling.
 5. **Partial-inclusion report:** all nine candidate IDs, D=53, eight partial/one full, P=39/14 remainder, checkpoint boundaries and source lineage.
 6. **Historical P inventory:** every recoverable checkpoint, actual published total, contribution evidence, carry-forward, reconciliation status and unresolved composition.

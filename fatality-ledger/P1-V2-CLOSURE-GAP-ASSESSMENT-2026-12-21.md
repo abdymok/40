@@ -60,3 +60,8 @@ A proposed structural JSON Schema has been added for `source`, `source_version`,
 ## Update — three additional evidence-model families (21 December 2026)
 
 A proposed structural JSON Schema now covers `source_relationship`, `source_assessment` and `incident_identity_decision`, with six synthetic acceptance scenarios. Together with the earlier six core evidence families, nine tranche-1/addendum families now have proposed structural schema branches. These remain proposed, not meta-validated or executed. Cross-record, pair/cardinality, lineage and append-only enforcement remain open. This is not coverage of the full 25-family model. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — record-family schema coverage inventory (21 December 2026)
+
+Added `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md`, distinguishing the 25 named families, count partition and shared issue/vocabulary infrastructure. It records nine of 26 ledger record families with proposed structural schema branches; the remaining families still require schema contracts. Three proposed schema files exist when the ten migration-report schema is included. None has been JSON-Schema-meta-validated or executed. All fixtures remain NOT_RUN. This confirms Decision 32 remains FAIL / NOT YET COMPLETE.

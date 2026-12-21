@@ -267,3 +267,17 @@ This recheck updates the revision evidence status against the current branch art
 - The independent reviewer must verify the exact proposal, decision log, matrix, refreshed crosswalk artifacts and their pins; record findings and dispositions; and issue an explicit pass/fail. The preparer cannot self-certify this gate.
 
 **Decision 32 outcome: FAIL / NOT YET COMPLETE.** The review matrix is complete as an inventory, but the schema is not implementation-ready and independent sign-off has not occurred. No migration plan, implementation, validator change, canonical-data edit, merge or release is authorized.
+
+
+## 21. Partition and allocation-cardinality closure proposal
+
+A focused field-level addendum has now been drafted in tranche 2 (§10) to address the two foundational gaps previously identified in tranche 2 §§2–3:
+
+- It introduces a proposed incident-specific `count_partition` record, with explicit component references, D snapshot, complete/incomplete coverage, status, evidence for disjointness and append-only successor lineage.
+- It defines the terminal non-superseded partition as the current component-membership boundary; historical partitions are retained but never summed together.
+- It makes units and cohorts indivisible allocation components. Each allocation has a typed component-reference set, one disposition, and a quantity exactly equal to the referenced component quantities. A component may appear only once across the current decision's allocations.
+- It permits a mixed unit/cohort allocation only when all referenced components share one disposition. A cohort cannot be split across dispositions without an evidence-backed split into mutually exclusive successor cohorts and a new partition.
+- It distinguishes the partition's derived unrepresented remainder from any component and prohibits assigning that remainder a scope disposition.
+- It specifies positive and negative/blocking validator cases, including duplicate references, overlapping cohorts, unit/cohort overlap, invalid totals, out-of-partition references and partial-cohort allocation.
+
+**Status:** proposed field-level closure only; not an approved schema decision. The addendum does not establish that different IDs are disjoint, does not certify any existing partition, and does not change D/A/P. Maintainer review is required before this can advance beyond provisional specification. Decision 32 remains FAIL / NOT YET COMPLETE. No implementation, migration, canonical-data edit or release is authorized.

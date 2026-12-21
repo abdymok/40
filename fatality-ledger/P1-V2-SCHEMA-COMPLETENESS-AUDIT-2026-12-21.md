@@ -348,3 +348,23 @@ Completeness-audit record of the approved principles:
 - The 69 non-initial implicit revision rows and nine separately typed event-date corrections remain unmapped until source-level cross-reference; the nine are not folded into the 69.
 
 **Still open:** exact annotation fields, final enum vocabulary, row-level mapping and validation. No individual row has been reclassified; no canonical data, schema implementation, migration, validator, merge or publication is authorized.
+
+
+## 17. Decision 20 — A calculation and certification state machine
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved these certification states:
+
+- `not_calculated`: no current numeric A.
+- `provisional`: A is calculated from explicit accepted allocations, but certification gates remain incomplete.
+- `blocked`: A exists, but identified unresolved issues prevent certification; blockers are visible.
+- `certified`: all certification gates pass for a precisely identified, source-pinned dataset.
+
+Certification requires complete current adjudication across the defined in-scope incident universe; no unresolved scope, identity or attribution issue that could change A; required source reviews and documented material-conflict dispositions; passing arithmetic and cross-record integrity checks; independent D/A reconciliation; and a certification record identifying dataset/source commit, review evidence, validation results, date and approving authority.
+
+A numeric A does not imply certification, and a structural validator passing is insufficient. Material subsequent changes require a new certification assessment.
+
+**Still open:** exact certification record fields, the formal definition/versioning of the in-scope universe, blocker taxonomy and validation mechanics. This decision does not recalculate or certify A and authorizes no canonical data change, schema implementation, migration, validator change, merge or publication.
+
+**Next specification task:** close the field-level contracts for the record families and invariants, then run the cross-record validator and prohibited-inference fixture review.

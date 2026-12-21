@@ -431,3 +431,8 @@ Ten synthetic scenarios `REAS-001`–`REAS-005` and `ACER-001`–`ACER-005` cove
 ## Decision 155 — explicit scope-decision approval fixtures
 
 Four synthetic scenarios `SAPP-001`–`SAPP-004` cover the distinction between adjudicated and approved, the prohibition on approving pending decisions, explicit approver/time/evidence and invalidation of A certification when a pinned decision/partition changes. All remain `NOT_RUN`.
+
+
+## Decision 156 — JSON Pointer mapping path fixtures
+
+Eight synthetic scenarios `JPOI-001`–`JPOI-008` cover valid nested/escaped pointers, dotted paths, invalid tilde escapes, root pointer, wildcard/append tokens, array-index formatting and unresolved target paths. All remain `NOT_RUN`; schema syntax validation is not path resolution.

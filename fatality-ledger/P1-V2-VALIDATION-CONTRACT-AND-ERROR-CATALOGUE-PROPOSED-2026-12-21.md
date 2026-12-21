@@ -168,3 +168,8 @@ The separate bounded structural runner completed in [workflow run 2128](https://
 ## 11. Bounded Decision 157 semantic execution
 
 The separate issue/vocabulary semantic checker passed in [workflow 2135](https://github.com/abdymok/40/actions/runs/50868386002): all 14 IVOC expected outcomes matched (5 PASS, 7 REJECT, 2 BLOCK). It implements only the bounded checks listed in the companion fixture plan and emits the approved Decision 151 codes for the covered conditions. Append-only storage proof, frozen-release canonical digest verification and cross-record target existence remain NOT_RUN. The structural runner in the same workflow passed all eight schema meta-validations, registered 41 branches, checked 112 embedded record instances and accepted all 11 positive record-bearing scenarios. Of 344 in-scope scenarios, 322 have no embedded record payload; ten transitional source-observation scenarios are excluded pending reconciliation. The fixture packs remain NOT_RUN. The full eight-phase semantic validator and validation-run artifact remain outstanding.
+
+
+## 12. Bounded Decision 156 JSON Pointer execution
+
+The eight JPOI cases passed their bounded checker in [workflow 2141](https://github.com/abdymok/40/actions/runs/50868808015), commit `73ea4631e9fea81f7d2a4a55083c06139d609770`. All expected outcomes matched against supplied synthetic documents. The checker covers RFC 6901 escaping and resolution, field-path non-emptiness, wildcard/append rejection, canonical array indices and unresolved target rejection. It does not verify production source/target pins or execute mapping transformations. The approved error catalogue contains no pointer-specific code, so no code was invented. The full reference/migration validator remains outstanding.

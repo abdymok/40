@@ -195,7 +195,7 @@ Do not begin schema coding yet. First resolve the open contracts above and produ
 
 Revision normalization remains explicitly provisional pending its source cross-reference audit. The P1 addendum, migration reports, dry-run, migration plan, implementation, independent reconciliation and release remain separate approval gates.
 
-**Audit conclusion:** The twelve decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should proceed to Decision 13: fatality-unit and count-cohort semantics. Decisions 11 and 12 are approved at the principle level; their exact field-level contracts remain open.
+**Audit conclusion:** The thirteen decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should proceed to Decision 14: scope-decision and allocation state machine. Decisions 11–13 are approved at the principle level; their exact field-level contracts remain open.
 
 
 ## 9. Cross-document wording issue requiring resolution
@@ -222,3 +222,21 @@ The maintainer approved these principles for v2:
 **Still open:** exact source-record fields, representation of claim-level evidence links, source-version identity and validation rules. Existing source records have not been re-reviewed or changed. This approval authorizes no production IDs, adjudications, schema coding, migration, validator changes, merge or publication.
 
 **Next design decision:** fatality-unit and count-cohort semantics (Decision 13), following the approved order in section 7.
+
+
+## 11. Decision 13 — fatality-unit and count-cohort semantics
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved these principles:
+
+- Individual fatality units require independently supported identity.
+- Unidentified members of source-reported groups are represented as count cohorts, never synthetic person IDs.
+- Identified individuals and an unidentified remainder are represented separately and without overlap.
+- A death cannot be counted both as an individual unit and inside a cohort.
+- Cohort split/merge/redistribution requires new evidence and an append-only reassessment preserving lineage.
+- Source-reported group counts remain distinct from independently verified individual identities.
+
+**Still open:** exact unit/cohort fields, identity evidence threshold, overlap and lineage validation algorithms, and cross-record references. This approval authorizes no production records or IDs, source re-review, schema coding, migration, validator changes, merge or publication.
+
+**Next design decision:** scope-decision and allocation state machine (Decision 14), following the approved order in section 7.

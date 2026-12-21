@@ -89,29 +89,29 @@ A record family may live in a separate JSONL sidecar or in a governance/report a
 
 ## 5. Contradictions, ambiguities and stale statements found
 
-### 5.1 Scope-decision projection versus authoritative record
+### 5.1 Scope-decision projection versus authoritative record — RESOLVED IN CLOSURE BATCH 1
 
-Proposal §5.2 lists `not_assessed`, `pending` and `adjudicated` as projection statuses, while Decision 21 says the authoritative `scope_decisions.jsonl` record has only `pending` or `adjudicated`; `not_assessed` means no decision record. These can coexist only if the document explicitly says `not_assessed` is a projection-only display state with no decision ID and no allocations. The same paragraph says allocations are “one or more”, which conflicts with `not_assessed` having none. Change to conditional/zero-or-more projection semantics.
+Proposal §5.2 now states that `not_assessed` is projection-only, has no authoritative decision record or decision ID, and has an empty allocation projection. `pending` and `adjudicated` refer to authoritative decision records; `decided_at` and `allocation_coverage` are null when no decision exists. Exact allocation cardinality and edge cases remain open for JSON Schema work.
 
-### 5.2 Timestamp precision
+### 5.2 Timestamp precision — RESOLVED IN CLOSURE BATCH 1
 
-Proposal §5.3 calls for an “exact `published_at` timestamp and timezone”, but Decisions 17 and 18 require preserving source precision and not inventing time or timezone. Define the field as precision-preserving: timestamp with offset only when supported; date-only or unknown remains represented as such. Do not require a fabricated exact instant.
+Proposal §5.3 now defines `published_at` as precision-preserving: date-only or unknown precision remains so, and a timezone offset is included only when publication evidence supports it. No exact instant or timezone may be manufactured.
 
-### 5.3 Reassessment and correction event boundary
+### 5.3 Reassessment and correction event boundary — RESOLVED IN CLOSURE BATCH 1
 
-Proposal §5.4 places “whether a public correction was issued” and correction publication details inside the reassessment record, while Decisions 5 and 16 require separate, linkable event types. Keep reassessment's own finding and a nullable/reference link to a separate correction record; correction details belong only to the correction/publication record.
+Proposal §5.4 now keeps reassessment findings and evidence in the reassessment record, with only an optional reference to a separate public-correction record. Corrected figures and publication details belong to the distinct correction record. The exact record fields and link cardinalities remain open.
 
-### 5.4 Timing sidecar placement
+### 5.4 Timing sidecar placement — RESOLVED AT ARCHITECTURAL LEVEL IN CLOSURE BATCH 1
 
-Proposal §5.5 lists death/report/ledger/A-effective timing fields without defining their physical placement, while Decision 6 explicitly puts timing cohorts in a separate sidecar. The field catalog must place these assertions in the sidecar and define their subject links. Existing `incident_date` and `ledger_effective_at` remain untouched unless separately adjudicated.
+Proposal §5.5 now places all new v2 timing assertions in a separate timing sidecar and requires each assertion to identify its subject and temporal role. Existing v1 `incident_date` and `ledger_effective_at` remain unchanged. Exact sidecar fields and links remain open.
 
-### 5.5 Decision 27 duplicate heading
+### 5.5 Decision 27 duplicate heading — RESOLVED IN CLOSURE BATCH 1
 
-The decision log contains two headings numbered “Decision 27” with near-identical unresolved-case/migration-blocker content. The proposal and audit also have both a numbered section and appended decision heading. Confirm whether the two log sections are duplicate records of one approval; do not treat them as two distinct decisions or silently renumber later decisions. Retain a clear provenance note if consolidated.
+The decision log's two Decision 27 entries were consolidated into one heading and one approval record, retaining the fuller combined requirements. The proposal's `## 27. Unresolved-case and migration-blocker register` is a numbered subject section; its later `## Decision 27` is the formal approved-decision record. Those are distinct document functions, not duplicate decision numbers.
 
-### 5.6 Stale decision-count statements
+### 5.6 Stale decision-count statements — RESOLVED IN CLOSURE BATCH 1
 
-The proposal §9 describes only the six migration-contract and ten schema decisions; the older completeness audit says the fourteen decisions are reflected and recommends proceeding to Decision 15. Those statements predate the subsequent approved Decisions 15–32. Replace or explicitly supersede them in the current review baseline; do not present them as the current completeness conclusion.
+Proposal §9 now identifies its first ten items as the original design baseline and explicitly states that Decisions 11–32 are recorded in later sections and the decision log, for 32 approved schema decisions total. The older completeness audit has a superseding-review note directing readers to this full review and marking its earlier ten-/fourteen-decision findings as historical.
 
 ### 5.7 Injury wording in migration contract
 
@@ -181,3 +181,16 @@ No report is certified complete by this review.
 - PR #383 remains the separate authority for the migration contract; the injury wording must be addressed there, not silently edited from this schema branch.
 
 **Decision 32 outcome: FAIL / NOT YET COMPLETE.** The traceability matrix is now present, but the independent review, field-level contracts and closure actions above remain outstanding.
+
+## 10. Closure batch 1 — document integrity and semantic wording
+
+The following straightforward document-level findings were corrected on the schema branch and rechecked:
+
+- Scope-decision projection now distinguishes projection-only `not_assessed` from authoritative pending/adjudicated decisions.
+- P checkpoint publication time now preserves source-supported precision and timezone information.
+- Reassessment and public correction now have separate record boundaries, with only a link from reassessment to a correction record.
+- New v2 timing assertions are explicitly assigned to the separate timing sidecar; existing v1 timing fields remain unchanged.
+- Duplicate Decision 27 log headings were consolidated into one approval record, preserving the combined requirements.
+- Proposal §9 now identifies Decisions 1–10 as the original baseline and acknowledges Decisions 11–32; the earlier completeness audit is explicitly superseded by this review.
+
+The injury-wording defect in the parent migration contract remains open and must be corrected through PR #383's own approval path. This batch does not close any field-level schema requirement, revision crosswalk, report specification or independent-review gate. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -1,0 +1,72 @@
+{
+  "fixture_pack": "legacy-mapping-cardinality-and-transformation-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Ten Decision 50/153 scenarios. Path grammar and transformation DSL remain open; paths are resolved against exact pinned schemas. These are expected outcomes, not executed results.",
+  "fixtures": [
+    {
+      "fixture_id": "MAPC-001",
+      "scenario": "one_to_one_validated_target_path",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "One source field maps to one target path that resolves against the pinned target schema, with evidence, justification, transformation tests and approval."
+    },
+    {
+      "fixture_id": "MAPC-002",
+      "scenario": "one_to_many_each_destination_complete",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Every one-to-many destination has its own target path, justification, transformation, evidence, tests and approval."
+    },
+    {
+      "fixture_id": "MAPC-003",
+      "scenario": "one_to_many_missing_destination_approval",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "One-to-many mapping is rejected if any destination lacks its own explicit approval/evidence/justification."
+    },
+    {
+      "fixture_id": "MAPC-004",
+      "scenario": "ambiguous_many_to_one_collision",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Multiple source mappings colliding on one target are rejected unless the group has an independent reconciliation/sign-off."
+    },
+    {
+      "fixture_id": "MAPC-005",
+      "scenario": "many_to_one_independently_reconciled",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A many-to-one group is accepted only with exact source/target traceability and independent reconciliation covering every source value."
+    },
+    {
+      "fixture_id": "MAPC-006",
+      "scenario": "transformation_not_deterministic_or_tested",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Transformation must be separate, deterministic, pure, versioned and supported by pinned tests."
+    },
+    {
+      "fixture_id": "MAPC-007",
+      "scenario": "unmapped_legacy_exception_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Unmapped source value remains preserved as raw legacy capture with an issue/exception link and no fabricated target."
+    },
+    {
+      "fixture_id": "MAPC-008",
+      "scenario": "mapping_changes_identity_or_D_A_P_scope",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A field mapping cannot alter incident identity, D, A, P or scope."
+    },
+    {
+      "fixture_id": "MAPC-009",
+      "scenario": "target_path_missing_from_pinned_schema",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Target path must resolve against the exact pinned target schema; unrecognized path grammar is not guessed."
+    },
+    {
+      "fixture_id": "MAPC-010",
+      "scenario": "raw_value_absent_or_null_normalized",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Mapping cannot collapse absent, explicit null and present values or replace the immutable source capture."
+    }
+  ]
+}

@@ -439,3 +439,19 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 7. No claim, assessment or summary automatically changes scope disposition, incident attribution, D, A or P. Those effects require the separate explicit, evidence-linked decision appropriate to that ledger.
 8. Unknown facts remain unknown. A null subject, unresolved assessment or missing locator must not be replaced with inferred identity, invented precision or fabricated source detail.
 9. Exact damage-type vocabulary, projection schema, projection versioning and stable error codes remain open for later vocabulary and projection contracts.
+
+
+## 19. Decision 135 — event time and location precision
+
+1. Event occurrence time MUST be represented as a claim of proposition type `event_date` or another approved time proposition type; it MUST NOT be conflated with publication time, capture/retrieval time or assessment time.
+2. Preserve the precision actually supported: date-only, approximate date/time, bounded interval or exact timestamp. Do not manufacture time components or narrower bounds.
+3. Preserve the source's original temporal expression in the claim proposition and its exact source wording/locator in the claim-source link where available. A normalized temporal value is a derived representation and must retain a traceable link to the original claim.
+4. A timezone or UTC offset may be attached only when evidenced. Do not assume Kyiv time, the publisher's locale or the machine's local timezone for an undated/offset-free statement. Any UTC conversion is derived and must not replace the original expression.
+5. An interval remains an interval; approximate or uncertain bounds must not be converted into exact endpoints. Conflicting event-time claims remain separate, attributed and assessed.
+6. Location claims use proposition type `location` and preserve the evidenced geographic granularity: settlement, administrative area/district, street, facility, address or coordinate. More precise forms are permitted only where the source evidence supports them.
+7. Do not infer a street, facility, coordinate or exact point from a district or settlement name. Do not silently broaden a precise location if that would remove material evidentiary information.
+8. If a location is ambiguous, disputed or only partially specified, preserve the ambiguity in the claim and assessment. Unknown location is not a license to infer from a headline, nearby landmark or unrelated incident.
+9. Multiple sources may describe different levels of precision without being contradictory; retain each source's own claim and assess whether the statements are compatible, nested or genuinely conflicting.
+10. Derived incident timelines and maps must identify their input claims, transformation rules and precision loss. They are reproducible projections, not independent evidence.
+11. Event-time and location claims do not automatically establish incident identity, attribution, civilian status, death quantity, D, A or P. Each requires its own evidence and applicable adjudication.
+12. Exact structured temporal/location value objects, coordinate reference-system policy, geographic vocabulary release, interval syntax and stable error codes remain open for the consolidated schema contract.

@@ -290,3 +290,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - If a transition or bridge cannot be reconciled, preserve actual published figures and flag the unresolved bridge; do not force arithmetic agreement or invent missing components.
 
 **Scope boundary:** Principles only. Exact event types, fields, links, ordering, arithmetic and validators remain field-level specification work. No historical P checkpoint, transition, figure or membership is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 17 — publication evidence, provenance and checkpoint reproducibility
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Preserve the source publication as evidence for each historical P checkpoint and make reproducibility limitations explicit.
+
+- Every P checkpoint links to the exact publication or archived evidence supporting its published figure.
+- Preserve original URL, publisher, publication timestamp and retrieval/archive details where available.
+- Preserve the publication's actual wording and figure, not only a normalized ledger number.
+- Missing or inaccessible evidence/metadata remain explicit limitations; never fabricate archive, timestamp, publisher or source details.
+- Reproduce a checkpoint from preserved evidence and recorded composition to the extent supported.
+- Incomplete reproduction or composition is explicitly labelled. Reconstructed composition does not silently become authoritative or replace the actual published checkpoint fact.
+
+**Scope boundary:** Principles only. Exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests remain field-level specification work. No historical P checkpoint or evidence record is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

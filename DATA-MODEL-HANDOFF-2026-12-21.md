@@ -174,5 +174,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Report: `fatality-ledger/p1-audit/P-484-493-BRIDGE-2026-12-21.md`.
 - Crosswalk: `fatality-ledger/p1-audit/P-484-493-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - Four P transitions; +9 total: Novooleksandrivka +1; Zaporizhia citywide revision +3 (two Dniprovsky building plus one separate Oleksandrivsky private-sector death); Oasis +4; Zaporizhia citywide +1, later allocated to Dniprovsky building.
-- Fifth Kyiv Dec. 3 citywide death remains outside P=493 pending attribution/overlap, per Method page and Stage 139. Canonical ledger revision reason currently says it was added to P; contradictory wording flagged for separate review. No ledger mutation made.
+- Fifth Kyiv Dec. 3 citywide death remains outside P=493 pending attribution/overlap, per Method page and Stage 139. The apparent wording conflict is resolved by the later 493→495 bridge: fifth Kyiv death excluded at P=493, then included as a citywide residual at P=495. No canonical ledger mutation is indicated.
+- No canonical D/A/P totals, incident data, schema, exports, dashboard, Ladder or Black Square changed.
+
+
+### P1 public-minimum bridge 493→495 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-493-495-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-493-495-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P transitions: 493→494 (+1) Holosiivsky district residual; 494→495 (+1) fifth Kyiv Dec. 3 citywide death.
+- Clarifies the prior P=493 exclusion of the fifth Kyiv death and its later P=495 inclusion. The ledger revision reason refers to the later inclusion; no canonical correction needed.
 - No canonical D/A/P totals, incident data, schema, exports, dashboard, Ladder or Black Square changed.

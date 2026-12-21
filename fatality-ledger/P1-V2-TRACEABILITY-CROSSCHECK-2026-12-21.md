@@ -290,3 +290,8 @@ The tranche-two schema now covers `count_partition` as an eighth family and impl
 ## Tranche-three governance and migration schema coverage
 
 A proposed structural schema now covers all nine tranche-three record families, with 18 synthetic scenarios. Together with the earlier tranche-one, tranche-two, publication-attempt and report schemas, all 27 listed ledger record families have proposed structural branches. The two shared infrastructure families `issue_event` and `vocabulary_entry` still need frozen schemas. No schema has been meta-validated or fixture-executed; all scenarios remain NOT_RUN.
+
+
+## Shared infrastructure schema coverage
+
+Proposed structural schema branches now cover both shared infrastructure families, `issue_event` and `vocabulary_entry`, plus the vocabulary release manifest artifact shape. The issue/vocabulary fixture pack contains 12 scenarios and is aligned to typed evidence references and release-pinned events. This completes proposed structural branch coverage for all 27 ledger record families and the two shared infrastructure families. No meta-validation or fixture execution has occurred.

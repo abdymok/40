@@ -440,9 +440,14 @@ Eight synthetic scenarios `JPOI-001`–`JPOI-008` cover valid nested/escaped poi
 
 ## Decision 157 — issue-event and vocabulary registry fixtures
 
-The 12 `IVOC-001`–`IVOC-012` synthetic scenarios now align to five strict issue-event payload variants and exact vocabulary release membership. Cases cover valid event chains, reopen history, sequence/prior-link defects, projection replay mismatch, evidence-backed resolution, append-only mutation harness requirement, exact code-to-release pinning, missing vocabulary codes, immutable/deprecated entries and definition mutation. All remain `NOT_RUN`; no runtime pass is claimed.
+The 14 `IVOC-001`–`IVOC-014` synthetic scenarios now align to five strict issue-event payload variants and exact vocabulary release membership. Cases cover valid event chains, reopen history, sequence/prior-link defects, projection replay mismatch, evidence-backed resolution, append-only mutation harness requirement, exact code-to-release pinning, missing vocabulary codes, immutable/deprecated entries, definition mutation, duplicate-code rejection and frozen-release digest blocking. All remain `NOT_RUN`; no runtime pass is claimed.
 
 
 ## 35. First bounded structural CI execution
 
 Workflow run [2128](https://github.com/abdymok/40/actions/runs/50867779458) at commit `38479ad1ee7a81739d605a590826b0add0d3d52a` passed the bounded structural stage. All eight schema documents passed Draft 2020-12 meta-validation and 41 record/report branches registered. The runner discovered 342 in-scope scenarios across 34 packs, checked 105 embedded record instances, and structurally accepted all 11 positive scenarios that supplied record payloads. A further 322 scenarios had no embedded record payload; ten transitional source-observation scenarios were explicitly excluded pending schema reconciliation. One negative scenario had structural errors but was not graded because its expected rejection layer is not specified. All acceptance packs retain `execution_status: NOT_RUN`; this run does not convert scenario expectations into executed acceptance outcomes. The legacy ledger validator and CSV check also passed. Semantic validation, complete fixture inputs, cross-record reference/history checks, D/A/P rules, authorization/release and migration certification remain unimplemented/unexecuted.
+
+
+## Decision 157 — bounded semantic fixture harness
+
+A read-only, deliberately bounded semantic checker now exercises the 14 IVOC cases against the approved stable catalogue codes for issue sequence/prior-link integrity, projection replay, evidence-backed resolution, exact pinned vocabulary membership, duplicate codes, immutable entry definitions and supersession. It reports `BLOCK` for storage-level append-only proof and frozen-release digest verification where the necessary harness/canonicalization is absent. It is not the complete eight-phase v2 validator; target existence and production registry integrity remain outside its scope. Fixture-pack execution labels remain `NOT_RUN`.

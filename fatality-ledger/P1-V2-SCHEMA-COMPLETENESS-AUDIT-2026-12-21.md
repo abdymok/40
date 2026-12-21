@@ -676,3 +676,12 @@ Exact fields/types, IDs, categories, status transitions, authority/time, cardina
 Legacy values remain exactly preserved. Separate mapping/exception records identify the exact source snapshot, file, field and original value, and store any proposed v2 mapping with evidence and rationale. Statuses are `confirmed`, `provisional`, `blocked` and `unmapped`. Mapping changes and reviewer decisions retain auditable history; unresolved mappings remain exceptions rather than being forced into a v2 category.
 
 Exact fields/types, IDs, source pins, evidence/rationale, transitions, reviewer requirements, history, reporting and validation remain open. No existing row is mapped and no production change is authorized.
+
+
+## Decision 41 — migration reconciliation records
+
+**Status:** APPROVED (21 December 2026).
+
+Migration reconciliation is represented by a durable, independently reviewable record with exact source/target pins, record-level identity links, record-count and D reconciliation, separately evidenced D/A/P results, a visible mismatch register, validation/dry-run links, and reviewer findings and approval evidence distinct from release authorization. No balancing arithmetic or silent correction is allowed; unresolved mismatches may block migration.
+
+Exact schemas, matching rules, thresholds, mismatch handling, reviewer requirements, approval evidence and validation remain open. No migration or certification is performed or authorized.

@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-INCIDENT-ATTRIBUTION-CLAIM-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Target identity-reference contract, exact role vocabulary, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "IATR-001",
+      "expected": "PASS",
+      "category": "TARGET_ROLE_VERBATIM",
+      "description": "Exact source target wording and attributed role are retained.",
+      "value": null
+    },
+    {
+      "id": "IATR-002",
+      "expected": "PASS",
+      "category": "UNRESOLVED_TARGET_REFERENCE",
+      "description": "Exact target label remains with null target reference when identity is unverified.",
+      "value": null
+    },
+    {
+      "id": "IATR-003",
+      "expected": "PASS",
+      "category": "DIRECT_OBSERVATION_NOT_AUTOMATIC_TRUTH",
+      "description": "Direct-observation basis is recorded but claim still requires assessment.",
+      "value": null
+    },
+    {
+      "id": "IATR-004",
+      "expected": "PASS",
+      "category": "OFFICIAL_STATEMENT_DISTINCT",
+      "description": "Official attribution is distinguished from project assessment.",
+      "value": null
+    },
+    {
+      "id": "IATR-005",
+      "expected": "PASS",
+      "category": "EYEWITNESS_ALLEGATION",
+      "description": "Eyewitness attribution remains explicitly an attributed allegation.",
+      "value": null
+    },
+    {
+      "id": "IATR-006",
+      "expected": "PASS",
+      "category": "DENIAL_SEPARATE_CLAIM",
+      "description": "Denial is retained as a separate claim and does not erase the allegation.",
+      "value": null
+    },
+    {
+      "id": "IATR-007",
+      "expected": "PASS",
+      "category": "COMPETING_ACTORS_RETAINED",
+      "description": "Conflicting attributed actors remain separate claims with separate evidence.",
+      "value": null
+    },
+    {
+      "id": "IATR-008",
+      "expected": "REJECT",
+      "category": "UNSUPPORTED_CIRCUMSTANTIAL_INFERENCE",
+      "description": "Actor inferred solely from weapon type, direction or location.",
+      "value": null
+    },
+    {
+      "id": "IATR-009",
+      "expected": "PASS",
+      "category": "UNKNOWN_ACTOR_REMAINS_UNKNOWN",
+      "description": "No actor identity or command relationship is fabricated.",
+      "value": null
+    },
+    {
+      "id": "IATR-010",
+      "expected": "REJECT",
+      "category": "ATTRIBUTION_AUTOMATIC_SCOPE_OR_DAP",
+      "description": "Attribution attempts to set civilian status, scope eligibility or D/A/P automatically.",
+      "value": null
+    }
+  ]
+}

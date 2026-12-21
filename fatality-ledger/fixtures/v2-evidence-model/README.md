@@ -49,3 +49,8 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 
 - `typed-reference-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering fixed-target string references, valid mixed-family typed references, untyped multi-target strings, forbidden types, namespace/type mismatch, duplicate and dangling references, wrong representation for fixed-target fields, mixed array representation and extra object keys.
 - All ten cases are synthetic and `NOT_RUN`; stable validator error codes and frozen JSON Schema remain outstanding.
+
+## External evidence locator fixtures — proposed v0.1.0
+
+- `evidence-locator-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering URL, Git commit and archive-object locators; invalid types and URL forms; SHA-256 formatting; explicit timestamp offsets; exact object keys; source-version resolution; and rejection of bare strings.
+- All cases remain `execution_status: NOT_RUN`; expected PASS/REJECT outcomes are specifications, not test results.

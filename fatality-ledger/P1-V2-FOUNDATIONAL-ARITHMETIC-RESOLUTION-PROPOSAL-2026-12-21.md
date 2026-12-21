@@ -211,3 +211,20 @@ Until approved and translated into JSON Schema and executable fixtures, tranche 
 ## 8. Non-actions
 
 No canonical records, production data, D/A/P values, source claims, scope decisions, historical P checkpoints, validators, exports, public pages, migration or release have been changed. No implementation or production authorization is implied.
+
+
+## 9. Additional structural blocker for P transition composition
+
+The direction/magnitude rules above do not, by themselves, define how a transition's total is decomposed across several incident contributions and an aggregate component. A list of contribution references plus one aggregate quantity is insufficient if individual referenced contributions do not carry the exact movement quantity for that transition.
+
+Before a transition may be marked composition_status complete, the schema must therefore define an explicit transition-component structure that, for each component, records:
+
+- whether it is an incident component or aggregate/unallocated component;
+- the exact incident and checkpoint-contribution reference when applicable;
+- the component's own direction and non-negative magnitude;
+- evidence references for that component;
+- how corrections that reclassify membership without changing the displayed total represent offsetting increases and decreases.
+
+A public correction may contain both increases and decreases whose net is zero. A single top-level no_net_change/quantity 0 must not erase those underlying movements. Until component-level quantities and correction reclassification are specified, the validator must not claim a fully reconciled transition composition merely because the top-level checkpoint delta balances.
+
+This is an explicit blocker for the P-transition schema, not a reason to infer or fabricate component quantities.

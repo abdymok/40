@@ -51,6 +51,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 5. `schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` — append-only publication-attempt events.
 6. `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json` — nine tranche-three governance/migration families.
 7. `schemas/p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` — issue events, vocabulary entries and vocabulary release manifest shape.
+8. `schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` — validator result artifact.
 
 ## Status and limits
 
@@ -140,3 +141,8 @@ The tranche-three schema now encodes Decision 51's five explicit reassessment di
 ## Decision 155 — scope decision approval metadata
 
 The tranche-two schema now requires explicit `approval_status`, `approved_at`, `approved_by` and `approval_ref`. An adjudicated decision is not automatically eligible for A. The tranche-three A-certification schema requires all pinned decisions to be adjudicated and approved and all partitions confirmed. Four additional fixtures are authored.
+
+
+## Current fixture inventory and newly approved mapping/certification rules
+
+The authored synthetic fixture packs now cover report schemas, core evidence, source relationships/assessments/identity, tranche two, publication attempts, count partitions, tranche three, issue/vocabulary, validation error catalogue, validation-run report, raw-value presence, legacy mapping cardinality, reassessment/A certification and scope-decision approval. Expected outcomes remain NOT_RUN. Decisions 153–155 apply previously approved migration Decisions 50–52 and add explicit scope-decision approval metadata; exact path grammar/transformation DSL and semantic execution remain open.

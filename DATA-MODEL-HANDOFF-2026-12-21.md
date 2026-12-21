@@ -258,3 +258,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Bus attacks explicitly kept separate; 557→558 is a minibus toll revision, not a new incident.
 - No canonical data changed.
 - Next: 558→559 Dnipro electric-locomotive death already public, ledger backfill only; then 559→562 and 562→565.
+
+
+### P1 public-minimum bridge 558→565 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-558-565-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-558-565-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +7: Dnipro electric-locomotive fatality +1; Yasnohirka +2 and Kramatorsk +1; Dnipro private enterprise +1, separate railway infrastructure +1, Pokrovske teacher +1.
+- The three latter Dec. 14 records were backfilled after already being included in the P=565 public tally. No second P addition for ledger backfills.
+- No canonical data changed.
+- Next: 565→566 Richky father; later 581→582 daughter; keep death date and public inclusion date distinct.

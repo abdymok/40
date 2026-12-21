@@ -117,3 +117,8 @@ Add `source_assessment` (`sasm_` / `source_assessment_id`) as a proposed append-
 ## Decision 132 — source assessment inventory update
 
 `source_assessment` is added as the 24th named family. It records separate, scoped and qualitative authority, reliability and independence assessments. No numeric or ordinal score or automatic claim weighting is introduced.
+
+
+## Decision 133 — incident identity decision family inventory update
+
+Add `incident_identity_decision` (`iidc_` / `incident_identity_decision_id`) as the 25th named record family. It records explicit evidence-linked match, merge and split decisions with stable predecessor/successor incident references, rationale, qualitative confidence, status and claim/evidence allocation. It is append-only; predecessor incident records and histories remain resolvable. No automatic D/A/P effects are permitted.

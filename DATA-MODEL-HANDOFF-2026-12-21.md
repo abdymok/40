@@ -185,3 +185,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - P transitions: 493→494 (+1) Holosiivsky district residual; 494→495 (+1) fifth Kyiv Dec. 3 citywide death.
 - Clarifies the prior P=493 exclusion of the fifth Kyiv death and its later P=495 inclusion. The ledger revision reason refers to the later inclusion; no canonical correction needed.
 - No canonical D/A/P totals, incident data, schema, exports, dashboard, Ladder or Black Square changed.
+
+
+### P1 corrected public-minimum bridge 495→500 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-495-500-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-495-500-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- Net +5 after Stage 336: Malyn +1; Dec. 4 evening Kyiv +2; Merefa +2. A provisional morning Kyiv +4 was temporarily included then withdrawn (502→498); it is preserved as a withdrawn event and not part of corrected P.
+- The original Stage 171 P=500 and Stage 328 P=502 anchors are marked withdrawn. Corrected P=498 after Stage 336 and P=500 through Dec. 4 after Merefa are added as separate anchors.
+- No canonical D/A/P totals, incident records, schema, exports, dashboard, Ladder or Black Square changed.
+- Next: 500→501 (Khmelnytsky district, Dec. 5), then 501→507 and 507→513.

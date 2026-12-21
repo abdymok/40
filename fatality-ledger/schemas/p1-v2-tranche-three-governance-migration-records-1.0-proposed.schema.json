@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
   "title": "P1 v2 tranche-three governance and migration record schemas",
-  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator objects to external artifacts. State-machine, exact cross-record resolution, raw source preservation, reviewer independence, complete-report requirements and gate semantics require semantic validation.",
+  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator objects to external artifacts; Decision 152 applies presence-aware raw_value_capture wrappers. State-machine, exact cross-record resolution, raw source-byte verification, reviewer independence, complete-report requirements and dry-run read-only/rollback semantics require semantic validation.",
   "oneOf": [
     {
       "$ref": "#/$defs/revision_annotation"
@@ -72,9 +72,15 @@
             }
           ]
         },
-        "legacy_old_value_raw": {},
-        "legacy_new_value_raw": {},
-        "legacy_effective_at_raw": {},
+        "legacy_old_value_raw": {
+          "$ref": "#/$defs/raw_value_capture"
+        },
+        "legacy_new_value_raw": {
+          "$ref": "#/$defs/raw_value_capture"
+        },
+        "legacy_effective_at_raw": {
+          "$ref": "#/$defs/raw_value_capture"
+        },
         "proposed_revision_kind": {
           "oneOf": [
             {
@@ -592,7 +598,9 @@
           "type": "string",
           "minLength": 1
         },
-        "legacy_value_raw": {},
+        "legacy_value_raw": {
+          "$ref": "#/$defs/raw_value_capture"
+        },
         "proposed_target_record_type": {
           "oneOf": [
             {
@@ -615,7 +623,9 @@
             }
           ]
         },
-        "proposed_value_raw": {},
+        "proposed_value_raw": {
+          "$ref": "#/$defs/raw_value_capture"
+        },
         "mapping_status": {
           "enum": [
             "confirmed",
@@ -2948,6 +2958,127 @@
         "executed_by"
       ],
       "additionalProperties": false
+    },
+    "raw_value_capture": {
+      "type": "object",
+      "properties": {
+        "presence_state": {
+          "enum": [
+            "present",
+            "explicit_null",
+            "absent"
+          ]
+        },
+        "parsed_value": {},
+        "source_commit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_file_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_field_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_token_sha256": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "presence_state",
+        "source_commit",
+        "source_file_path",
+        "source_record_id",
+        "source_field_path",
+        "raw_token_sha256"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "presence_state": {
+                "const": "present"
+              }
+            },
+            "required": [
+              "presence_state"
+            ]
+          },
+          "then": {
+            "required": [
+              "parsed_value"
+            ],
+            "properties": {
+              "parsed_value": {
+                "not": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "presence_state": {
+                "const": "explicit_null"
+              }
+            },
+            "required": [
+              "presence_state"
+            ]
+          },
+          "then": {
+            "required": [
+              "parsed_value"
+            ],
+            "properties": {
+              "parsed_value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "presence_state": {
+                "const": "absent"
+              }
+            },
+            "required": [
+              "presence_state"
+            ]
+          },
+          "then": {
+            "not": {
+              "required": [
+                "parsed_value"
+              ]
+            },
+            "properties": {
+              "raw_token_sha256": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

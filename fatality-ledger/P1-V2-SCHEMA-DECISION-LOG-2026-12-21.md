@@ -164,6 +164,24 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the identity and cohort principles only. It does not authorize creation or reassignment of production IDs, cohort edits, validator changes, migration, merge or publication.
 
+## Decision 10 — A calculation and certification
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** A is the sum of explicitly accepted quantities in valid current adjudications only. The accepted total and its certification status must be reported separately.
+
+**Rules:**
+- Explicitly accepted quantities contribute to A.
+- Excluded quantities do not contribute to A.
+- Pending quantities do not contribute to A.
+- Unallocated quantities do not contribute to A.
+- An incomplete adjudication may contribute its explicitly accepted portion, but its incompleteness must remain visible. This does not make the overall A total fully certified.
+- Do not imply that an incomplete or partially reconciled A is certified. State its limitations and status clearly.
+- Label A **certified** only after all required adjudications, source reviews, arithmetic checks and validation gates have passed.
+- Certification must be a distinct status, not inferred merely from the existence of a numeric A value or from successful arithmetic alone.
+
+**Scope boundary:** This approves the calculation and certification principles only. It does not authorize production recalculation, migration, validator changes, exports, publication, merge or release.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:

@@ -269,3 +269,8 @@ Approved the 70 proposed error codes, conditions, stages and severities as catal
 ## Decision 152 — explicit legacy raw-value presence and preservation (approved under standing maintainer instruction, 21 December 2026)
 
 Approved explicit raw-value states `present`, `explicit_null` and `absent`. Present values retain parsed JSON type/value including empty values; explicit null is JSON null; absent carries no value payload. These states are not interchangeable. Every capture is bound to exact source commit/snapshot, file, record and field path. Immutable source bytes remain authoritative for exact token spelling; optional raw-token SHA-256 hashes exact source token bytes, not reserialized data. Revision annotations and legacy mappings use this wrapper for all captured raw values. No default null, normalization or mapping overwrites source evidence.
+
+
+## Decision 153 — implementation of previously approved migration Decision 50
+
+This is not a re-approval request. It carries the user's approved Decision 50 into the field-level `legacy_mapping` contract: exact source/target traceability; validated paths against pinned schemas; one-to-many only with per-destination justification, transformation, evidence and approval; many-to-one only with independently reviewed reconciliation; ambiguous collisions rejected; transformations separate/testable; unmapped values preserved as exceptions; no mapping may alter identity, D, A, P or scope. Exact path grammar and transformation DSL remain open.

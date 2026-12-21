@@ -47,6 +47,8 @@ The P amounts above are summed across different dated evidence boundaries, mostl
 
 The source export labels all nine records `historical_dashboard_inclusion.status: "included"`, even when only part of the incident toll is represented. That record-level label should normalize to `partial` only for the eight genuinely partial records. Nova Vodolaha should be `included` for all six deaths on the checkpoint evidence reviewed here.
 
+In the approved P sidecar, the record-level contribution decision should be `partial` for these eight records and `included` for Nova Vodolaha at the reviewed boundary. The sidecar's decision vocabulary is `included`, `partial`, `excluded` or `unresolved`; legacy `indeterminate` and `unreconciled` amounts must be carried as unresolved only where the checkpoint evidence genuinely fails to allocate them. These P decisions are separate from A's scope allocations (`accepted`, `excluded`, `pending`).
+
 For the eight partial records, retain separate allocations:
 - `included`: evidenced contribution to a dated public checkpoint;
 - `excluded`: evidence establishes no contribution to that checkpoint;
@@ -60,8 +62,8 @@ Do not use `unreconciled` as a synonym for `excluded`. The three reclassified ca
 - Solomiansky shop, Zaporizhia Oct. 10, Lozova market, Nova Vodolaha, Izium public-health institution, Dnipro Nov. 3, Saltivsky and Chornomorsk are reconciled through P=421 by the cited stage trail.
 - Zaporizhia Oct. 22 is reconciled through P=427.
 - The pinned Ladder export's top-level `historical_assessment_scope` warns that the 241 shared records were carried forward from v1.0.3 and not all re-assessed through Dec. 21.
-- The 518→608 post-snapshot increment list contains none of these nine incident IDs. This confirms no later *listed increment* for them after the 518 baseline; it does not by itself prove every old record's 421→518 history.
-- The next read-only task is to inspect the 421→518 transition chain and confirm no later backfill or reassessment changes these allocations. Keep each historical P checkpoint immutable.
+- The export's 518→608 post-snapshot increment list contains none of these nine incident IDs. Current `40/main` has since added a separate Berislav death, taking D from 658 to 659 and P from 608 to 609 through Dec. 20; that new step is also unrelated to these nine records. This confirms no later *listed increment* for them after the 518 baseline; it does not by itself prove every old record's 421→518 history.
+- The next read-only task is to inspect the 421→518 transition chain and confirm no later backfill or reassessment changes these allocations. Keep the audit pinned to the export's 2a8a1b4 / 658-death source snapshot; do not silently mix in the newer 40/main 659-death snapshot. Keep each historical P checkpoint immutable.
 
 ## Source pins
 

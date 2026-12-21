@@ -91,7 +91,7 @@ Created a complete 318-row proposed map:
 
 Proposed counts: 249 initial_record; 55 fatality_count_increase; ten delayed_death; three fatality_count_decrease; one source_evidence_update. All rows remain PROPOSED_NOT_APPROVED.
 
-The 55 ordinary upward revisions are split by source review: 47 source-content reviewed; eight have only row inventory/reason/source references and require source-content review before migration. The Korabelny REV-002 has been moved to delayed_death after source verification and is now included in the ten-row timing crosswalk.
+All 55 ordinary upward revisions have now been source-content reviewed against contemporaneous reports. Their source URLs and review notes are preserved row-by-row in the status register and proposed semantic map. The Korabelny REV-002 has been moved to delayed_death after source verification and is now included in the ten-row timing crosswalk.
 
 The eight event-date corrections in the 61-row null-effective-date review already have explicit legacy revision_type=event_date and are outside the 318 implicit-type map. Keep their classification separate.
 
@@ -106,3 +106,8 @@ The row-level status register and proposed semantic map now record contemporaneo
 ### Source-review batch 2 — six more ordinary increases verified, Dec. 21
 
 Additional contemporaneous reporting was checked for Darnytsky 1→2, Lutsk 3→4 and 4→6, Sloviansk 1→6 and 6→9, and Komyshuvakha 42→43. URLs and review notes are preserved in the row-level status register and proposed semantic map. The ordinary-increase source review now stands at 47/55, with eight still row-inventoried. P dispositions remain unchanged.
+
+
+### Source-review closeout — all 55 ordinary increases checked, Dec. 21
+
+The final eight row checks cover Pryluky 18→19, 19→20 and 20→22; Kyiv Desniansky 1→2 and 2→3; Zaporizhia Dec. 2 2→4 and 4→5; and Obolon Oasis mall 3→4. All 55 ordinary increase revisions now have source-content review. The 249 initial records remain structural first-entry classifications, not a comprehensive re-audit of their original source content.

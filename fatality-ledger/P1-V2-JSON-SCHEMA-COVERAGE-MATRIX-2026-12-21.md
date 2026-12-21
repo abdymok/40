@@ -120,3 +120,8 @@ The 70 proposed validation error codes are approved as design catalogue `1.0.0`.
 ## Validation-run artifact schema
 
 `schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation result artifact shape, pinned to error-catalogue version `1.0.0`. Eight synthetic validation-report scenarios are authored. This artifact schema is separate from the ten migration report variants. Its semantic requirements—severity-count accuracy, catalogue membership, deterministic ordering, complete check coverage and read-only proof—remain unimplemented.
+
+
+## Decision 152 — raw-value presence wrapper
+
+The tranche-three schema now defines `raw_value_capture` and applies it to all legacy old/new/effective and mapping source/proposed raw values. The wrapper distinguishes `present`, `explicit_null` and `absent`; eight Decision 152 scenarios are authored. Exact source-byte recovery and token-digest verification remain semantic requirements.

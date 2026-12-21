@@ -16,6 +16,8 @@ on:
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
       - 'scripts/check_p1_v2_typed_reference_fixtures.py'
       - 'tests/test_p1_v2_typed_reference_fixtures.py'
+      - 'scripts/build_p1_v2_bounded_validation_report.py'
+      - 'tests/test_p1_v2_bounded_validation_report.py'
       - 'requirements-v2-validation.txt'
       - '.github/workflows/validate-fatality-ledger.yml'
   pull_request:
@@ -60,3 +62,14 @@ jobs:
         run: python scripts/check_p1_v2_typed_reference_fixtures.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
+      - name: Test bounded validation-run report builder
+        run: python -m unittest discover -s tests -p 'test_p1_v2_bounded_validation_report.py'
+      - name: Build and schema-validate bounded validation-run report
+        run: python scripts/build_p1_v2_bounded_validation_report.py
+      - name: Upload bounded validation-run report
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-bounded-validation-run-report
+          path: artifacts/p1-v2-validation-run-report.json
+          if-no-files-found: error
+          retention-days: 30

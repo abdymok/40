@@ -214,3 +214,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Latest CI result — Decision 157 semantic subset
 
 [Workflow 2135](https://github.com/abdymok/40/actions/runs/50868386002) passed. The structural runner validated eight schema files and 41 branches, checked 112 embedded record instances, and accepted all 11 positive record-bearing scenarios. Across 34 packs it found 344 in-scope scenarios: 322 had no embedded record payload; ten transitional source-observation scenarios were excluded pending reconciliation. The bounded Decision 157 semantic checker matched all 14 outcomes (5 PASS, 7 REJECT, 2 BLOCK). The two BLOCK results preserve the append-only storage harness and canonical digest verification as NOT_RUN. Fixture packs remain NOT_RUN; the full semantic validator remains unimplemented.
+
+
+## Decision 156 bounded JSON Pointer checker
+
+`json-pointer-mapping-path-fixtures-v0.1.0-proposed.json` now carries concrete synthetic documents and pointer inputs for all eight JPOI scenarios. `scripts/check_p1_v2_json_pointer_fixtures.py` checks RFC 6901 escaping and resolution, non-empty field paths, wildcard/append rejection, exact array indices and unresolved targets. It does not verify production source/target pins or run transformations. The pack remains `NOT_RUN` until CI executes the bounded checker; no pointer-specific stable error codes are invented.

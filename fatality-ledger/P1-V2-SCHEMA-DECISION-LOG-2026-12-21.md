@@ -274,3 +274,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - P membership is never inferred from D, A, event dates, arithmetic residuals or current incident status.
 
 **Scope boundary:** Principles only. Exact fields, transition semantics and validators remain field-level specification work. This decision does not change or certify historical checkpoint values or memberships and authorizes no canonical data change, schema implementation, migration, validator change, merge or publication.
+
+
+## Decision 16 — P checkpoint transitions, withdrawals and corrections
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Preserve publication history immutably and represent later changes through explicit, evidenced records.
+
+- A published checkpoint is immutable; each later publication creates a new checkpoint.
+- Additions and withdrawals are explicit, separately typed and evidenced transitions between identified checkpoints.
+- A correction to a previously published P figure is a distinct linked correction record. The original checkpoint and original published figure remain preserved; the correction and corrected publication are recorded separately.
+- Every transition identifies its source checkpoint, resulting checkpoint and supporting evidence.
+- Internal incident reassessment does not automatically change P. A public correction requires an explicit publication decision and its own evidence trail.
+- If a transition or bridge cannot be reconciled, preserve actual published figures and flag the unresolved bridge; do not force arithmetic agreement or invent missing components.
+
+**Scope boundary:** Principles only. Exact event types, fields, links, ordering, arithmetic and validators remain field-level specification work. No historical P checkpoint, transition, figure or membership is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

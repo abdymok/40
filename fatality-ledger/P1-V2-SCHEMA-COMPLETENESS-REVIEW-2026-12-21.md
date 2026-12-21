@@ -52,7 +52,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 25 | R-STATUS-01 | Explicit multi-condition source status and claim assessment status | Decisions 25 and 35; claim-assessment statuses approved at principle level | provisionally_specified | Define source-condition representation allowing coexistence; define assessment record schema, status transitions, supersession links and evidenced append-only history. |
 | 26 | R-EVIDADJ-01 | Evidence assessment does not itself allocate scope or alter A/P | Decision 26; conceptual boundary only | provisionally_specified | Define claim-assessment record and explicit links into decisions; enforce no automatic A/P mutation from claim status changes. |
 | 27 | R-ISSUE-01 | Trackable unresolved-case/migration-blocker records with impact and resolution history | Decisions 27 and 39; issue-register semantics approved | provisionally_specified | Add issue register schema, affected-record references, unknown/impact/action, blocker class, evidence, resolution and supersession fields. |
-| 28 | R-MAP-01 | Preserve unresolved legacy values; separate proposed mappings with confirmed/provisional/blocked/unmapped status | Decision 28; not represented in record inventory | not_yet_specified | Define legacy-mapping/exception record and link to exact source pin/field/value, evidence, rationale and migration report. |
+| 28 | R-MAP-01 | Preserve unresolved legacy values; separate proposed mappings with confirmed/provisional/blocked/unmapped status | Decisions 28 and 40; legacy-mapping/exception semantics approved | provisionally_specified | Define legacy-mapping/exception record and link to exact source pin/field/value, evidence, rationale and migration report. |
 | 29 | R-RECON-01 | Record-level source-to-target reconciliation, D totals, related records and independent D/A/P sign-off | Decision 29; report requirement only | not_yet_specified | Define reconciliation report/artifact structure, mismatch register, source/target identity links, reviewer and approval evidence. |
 | 30 | R-DRYRUN-01 | Pinned non-writing dry run; ten reports; fixtures; fail-closed and deterministic outputs | Proposal §8; contract §8; Decision 30 | provisionally_specified | Define exact report schemas/pass criteria, fixture IDs/expected outputs, config/runtime pinning and deterministic artifact comparison. |
 | 31 | R-REVIEW-01 | Independent reviewer, auditable findings, artifact-pinned sign-off; release remains separate | Decision 31; no review record in §5 inventory | not_yet_specified | Define review/sign-off record, reviewer qualification/independence, authority, finding disposition and material-change invalidation. |
@@ -61,7 +61,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 34 | R-CLAIM-LINK-01 | Distinct proposition claims linked to exact source versions and source locations; preserve conflicts and supersession | Decision 34; claim and claim-source-link principles approved | provisionally_specified | Define claim/link JSON schemas, ID prefix, proposition vocabulary, locator representation, link cardinality, adjudication references, conflict grouping and supersession rules. |
 | 35 | R-CLAIM-ASSESS-01 | Explicit reasoned claim assessments; independent source and claim status; append-only reassessment; no automatic scope/A/P effect | Decision 35; claim-assessment semantics approved | provisionally_specified | Define assessment JSON schema, ID, transition rules, current projection, evidence/rationale and actor fields, timestamps, supersession links, concurrency and validators. |
 
-**Coverage count:** 0 specified; 30 provisionally specified; 2 blocked; 3 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 31 provisionally specified; 2 blocked; 2 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 
@@ -83,7 +83,7 @@ The earlier audit's §4 inventory is incomplete against Decisions 23–31. The f
 | Revision annotation | Additive normalized interpretation of legacy revision | Exact legacy revision; source crosswalk; provisional/unclassified state | Blocked |
 | A certification | Certification state and evidence for numeric A | Pinned dataset, in-scope universe, blockers, independent review | Not yet specified as a record |
 | Unresolved issue/blocker | Track unknowns, materiality and resolution | Stable issue ID; affected records; unknown, materiality, gate impact, evidence/action and retained resolution history | Provisionally specified |
-| Legacy mapping/exception | Proposed v2 mapping without altering legacy value | Exact source pin/field/value, evidence, mapping status and report | Not yet specified |
+| Legacy mapping/exception | Proposed v2 mapping without altering legacy value | Exact source snapshot/file/field/value; separate proposed mapping; evidence/rationale; four explicit statuses; retained review history | Provisionally specified |
 | Migration reconciliation report | Record-level source/target reconciliation | Exact source and output pins, mismatches, D/A/P and linked reports | Not yet specified |
 | Dry-run run/fixture result | Deterministic, non-writing test execution | Source/config/code pin, report set, fixture outputs and failure state | Not yet specified as a record |
 | Independent review/sign-off | Review findings and authority | Reviewer, authority, exact artifacts, dispositions; separate release gate | Not yet specified |
@@ -230,3 +230,8 @@ Decision 38 approves explicit transitions between preceding and succeeding publi
 ## 17. Decision 39 — unresolved issue and blocker coverage update
 
 Decision 39 approves a dedicated, auditable issue register with stable identifiers, affected-record references, explicit unknowns, materiality and gate impact, evidence/action links where known, and retained resolution history. Requirement R-ISSUE-01 advances from not yet specified to provisionally specified. Exact fields, IDs, categories, status transitions, actor/authority/time, cardinality, evidence/action links, resolution/supersession semantics, current projection and validation remain open. Updated matrix coverage: 0 specified; 30 provisionally specified; 2 blocked; 3 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 18. Decision 40 — legacy mapping and exception coverage update
+
+Decision 40 approves separate legacy-mapping/exception records that preserve original values exactly, identify the exact source snapshot/file/field/value, store proposed mappings separately with evidence and rationale, use the statuses `confirmed`, `provisional`, `blocked` and `unmapped`, and retain mapping/reviewer history. Requirement R-MAP-01 advances from not yet specified to provisionally specified. Exact fields, IDs, source-pin granularity, evidence/rationale, status transitions, reviewer requirements, history/supersession, reporting and validation remain open. Updated matrix coverage: 0 specified; 31 provisionally specified; 2 blocked; 2 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.

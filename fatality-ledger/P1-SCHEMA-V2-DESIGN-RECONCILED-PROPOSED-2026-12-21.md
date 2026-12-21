@@ -695,3 +695,21 @@ Approved principles:
 **Still open for full specification:** the exact ten report schemas and their pass conditions, fixture inventory and expected outputs, deterministic comparison method, execution/configuration pinning, failure severity rules and artifact-retention location.
 
 **Scope boundary:** Decision 30 approves acceptance principles only. No dry run has been executed; no canonical data, production records, validators, migration scripts or public outputs have changed. No implementation, migration, merge or publication is authorized.
+
+
+## Decision 31 — independent review and approval authority
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- The person preparing or executing the migration cannot be its sole independent reviewer.
+- Independent review examines the exact source pin and migration version, mapping decisions and exceptions, all ten required reports, dry-run fixtures and results, v1/v2 validation outputs, and independent D/A/P reconciliation.
+- Review findings, discrepancies, required corrections and their dispositions are recorded in an auditable review record; informal or undocumented resolution is insufficient.
+- Approval identifies the reviewer and approving authority, exact source snapshot and artifact identities, migration version/configuration, reviewed outputs and reports, validation/reconciliation evidence, and approval date.
+- A material change to source data, mapping, migration code/configuration, reports or outputs after review invalidates the affected approval and requires reassessment against the changed pinned artifacts.
+- Technical completion, independent verification and explicit maintainer authorization to release are separate gates. Reviewer sign-off does not itself authorize merge, migration or publication.
+
+**Still open for full specification:** reviewer qualification and independence criteria, approval authority/role, materiality/change-impact rules, review-record fields, finding severity and closure criteria, and the exact relationship between independent sign-off and maintainer release approval.
+
+**Scope boundary:** Decision 31 approves governance principles only. No reviewer has been appointed, no review or migration has been performed, and no approval or release has been granted. No canonical data, validators, implementation, migration, merge or publication is authorized.

@@ -674,3 +674,12 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 6. The profile identifier and digest algorithm MUST be pinned in the applicable schema/release/report contract. A different profile requires an explicit versioned change and new fixtures; silent substitution is prohibited.
 7. Exact source-file and source-token hashes remain SHA-256 over the retained original bytes, with their own declared algorithm/byte scope. They MUST NOT be replaced by canonicalized JSON digests.
 8. A matching digest establishes byte identity under this profile only. It does not prove authorship, authenticity, authorization, source independence, factual truth or semantic validity. Digital signatures and key custody are separate controls.
+
+
+## 31. Digest-profile binding (Decision 159)
+
+1. Every `issue_event` MUST carry `event_hash_profile: RFC8785-JCS-SHA256-v1`, including synthetic/pre-persistence records where `event_hash` is null.
+2. Every `vocabulary_release_manifest` MUST carry `content_hash_profile: RFC8785-JCS-SHA256-v1`, including an unfrozen draft with `content_hash: null`.
+3. Every `validation_run_report` MUST carry `result_digest_profile: RFC8785-JCS-SHA256-v1`, including a report whose `result_digest` is null pending computation.
+4. A digest-bearing record with a missing or different profile identifier is invalid. A null digest does not permit omission of the profile identifier.
+5. Exact-source-byte digests remain separate and MUST retain their exact-byte scope and algorithm metadata; they MUST NOT be relabelled as structured canonical JSON digests.

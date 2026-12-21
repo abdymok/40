@@ -61,7 +61,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 34 | R-CLAIM-LINK-01 | Distinct proposition claims linked to exact source versions and source locations; preserve conflicts and supersession | Decision 34; claim and claim-source-link principles approved | provisionally_specified | Define claim/link JSON schemas, ID prefix, proposition vocabulary, locator representation, link cardinality, adjudication references, conflict grouping and supersession rules. |
 | 35 | R-CLAIM-ASSESS-01 | Explicit reasoned claim assessments; independent source and claim status; append-only reassessment; no automatic scope/A/P effect | Decision 35; claim-assessment semantics approved | provisionally_specified | Define assessment JSON schema, ID, transition rules, current projection, evidence/rationale and actor fields, timestamps, supersession links, concurrency and validators. |
 
-**Coverage count:** 0 specified; 31 provisionally specified; 2 blocked; 2 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 32 provisionally specified; 2 blocked; 1 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 

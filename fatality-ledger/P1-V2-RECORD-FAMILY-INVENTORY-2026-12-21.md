@@ -91,3 +91,8 @@ The [publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RES
 ## Decision 128 — publication-time representation approved
 
 The maintainer approved the claim-only publication-time model on 21 December 2026. `published_at` and `published_date` are not canonical v2 source fields. Publication time is represented by a `publication_time` claim and linked `timing_assertion`; any source-level display is a read-only projection. Conflicting assertions remain visible and are not auto-resolved. Exact reference typing and projection schema remain open for consolidation. This is approved design direction, not production/migration/merge/release authorization.
+
+
+## Decision 129 — reference typing approved
+
+The maintainer approved Decision 129 on 21 December 2026. Fixed-target references use simple IDs with strict type/namespace checks; multi-target references and multi-family arrays use typed objects containing exactly `record_type` and `record_id`. No mixed representation or prefix-based type inference is permitted for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This rule is to be applied across the field catalogue and global reference graph. It remains a design/specification approval, not production or migration authorization.

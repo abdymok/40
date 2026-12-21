@@ -26,13 +26,13 @@ The original decision record correctly warned that the export's nine-record / 19
 | Measure across nine original export candidates | Reviewed result |
 |---|---:|
 | D — documented deaths | 53 |
-| Legacy export A label / current audit candidate accepted contribution | 53 |
+| Legacy export A field (candidate only; not v2-certified) | 53 |
 | P included portions, summed across their respective evidence boundaries | 39 |
 | Remainder outside P through Dec. 20 (P=609) | 14 |
 | Records genuinely partial | 8 |
 | Records fully included at reviewed boundary | 1 |
 
-The 39 and 14 quantities are not a single common-date checkpoint total; they are the sum of incident-level allocations at their last defensible boundaries (P=421 for eight records; P=427 for the Oct. 22 Zaporizhia missile strike), checked against the 421→609 bridge. Do not describe them as a separate public checkpoint.
+The 53 in the A row is the value carried by the legacy export; it is not a v2 A adjudication. This P review does not certify A for these nine cases. The 39 and 14 quantities are not a single common-date checkpoint total; they are the sum of incident-level allocations at their last defensible boundaries (P=421 for eight records; P=427 for the Oct. 22 Zaporizhia missile strike), checked against the 421→609 bridge. Do not describe them as a separate public checkpoint.
 
 Eight incidents remain partial, with 14 documented deaths outside P through Dec. 20. Nova Vodolaha is fully included: five deaths are carried in the 141 baseline and the sixth enters at 142→143. The three export remainder labels previously called unreconciled (Izium public-health institution, Dnipro Nov. 3 morning strike, Chornomorsk market) are explicitly excluded from P at the audited boundary, not unresolved.
 
@@ -68,9 +68,11 @@ The 61 null-effective-date rows are now classified:
 
 No null effective date was populated. The 53 numeric revisions' +96 net arithmetic is a mixed classification sum, not a casualty total or public addition.
 
+The nine already-typed legacy `revision_type=event_date` revisions were audited separately. Eight are among these 61 null-effective-date entries; the ninth is the Kamianske railway-infrastructure correction (Dec. 16→15), whose `ledger_effective_at=2026-12-15` remains unchanged. All nine are source-supported date corrections, not count changes, and none changes P. They are separate from the 318 implicit-revision rows in the proposed semantic map.
+
 ## 5. Completion status and remaining gates
 
-The 318-row status register contains 249 initial records and 69 non-initial revisions. Every row now has a P disposition or bounded historical outcome; there are no unreviewed/unmapped placeholders. This is a P-disposition closeout, not comprehensive source-content certification of every initial entry, not certification of A, and not final semantic assignment of every legacy revision type.
+The 318-row status register contains 249 initial-record candidates and 69 non-initial implicit revisions. Every row now has a P disposition or bounded historical outcome; there are no unreviewed/unmapped placeholders. All 249 initial rows have row-level contemporaneous source-content review recorded (248 without an unresolved incident-attribution flag; one Kyiv Sviatoshynsky Dec. 2 attribution remains unresolved). This is not an exhaustive re-audit or independent re-authentication of every underlying source document, and it does not certify A. The nine already-typed event-date revisions are separate from this 318-row implicit-revision map and have their own source audit.
 
 The following remain separate approval gates:
 1. maintainer acceptance of the original decision record and this proposed addendum;
@@ -89,6 +91,8 @@ This addendum is an audit proposal only. No canonical incidents.json, revision o
 A row-level contemporaneous source-content review is now recorded for all 249 initial-record rows. The inventory's `review_status` field is synchronized with the 318-row status register: 249/249 reviewed, zero pending. Of these, 248 have source-content review recorded without an unresolved incident-attribution flag; one (Kyiv Sviatoshynsky, Dec. 2) remains explicitly attribution-unresolved. This is not an exhaustive re-audit of every underlying source document and does not certify A.
 
 The two historical P-membership indeterminacies remain exactly as stated in section 3: Oct. 8 Kyiv morning death and Nov. 12 Bilenke death. Their null legacy effective dates remain null; neither is a confirmed inclusion or exclusion.
+
+The nine pre-existing `revision_type=event_date` entries have also been source-audited separately: all nine are supported date corrections with no count or P effect. Eight are in the 61-row null-effective-date classification; the ninth is the Kamianske correction, whose Dec. 15 effective date is retained. These nine are not part of the 318 implicit-revision mapping.
 
 A separate Dec. 2 Kyiv Sviatoshynsky issue is not a third historical P-membership indeterminacy. The death is confirmed, but the available source trail does not establish that it belongs to the Sviatoshynsky residential-debris incident: the Kyiv City Military Administration retracted its initial district-fatality report, and the later hospital-death report does not identify the incident site. Preserve the existing P disposition and all D/A/P totals pending separate adjudication; do not transfer or subtract the death during P1.
 

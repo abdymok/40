@@ -767,3 +767,10 @@ P is a dated public reporting checkpoint, not a value derived from D or A. Each 
 **Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
 
 Use one signed-integer convention: positive adds to P; negative withdraws from P. Each transition records predecessor P, signed total delta and successor P, satisfying `successor_P = predecessor_P + total_delta` and `successor_P >= 0`. Where component composition is complete and known, component signed deltas sum exactly to the total delta. Where composition is partial/unknown, preserve known movements and an explicit unknown/unallocated component effect; do not claim full reconciliation. Reattribution records offsetting component movements and zero total delta where applicable. Quantities are integers; reject fractional, malformed, contradictory or overflowed arithmetic. No inference from D/A or silent historical rewrite. Specification/fixture work only; no public output or production checkpoint is changed.
+
+
+## Decision 142 — transition identity, ordering and idempotency
+
+**Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
+
+Every P transition has a globally unique immutable transition ID and an idempotency key scoped to its publication series and predecessor checkpoint. Replaying identical canonical content with the same key returns the original result without double application; reuse of a key with different content is a conflict. Each transition identifies one predecessor and one successor in one checkpoint series. Stale/missing predecessors, out-of-order application, duplicate application and concurrent competing successors are rejected or held for explicit reconciliation, never last-write-wins. Corrections are new transitions with explicit lineage, not mutation/reuse. Separate publication series may branch only with explicit series identity/scope and may not be silently combined into one history.

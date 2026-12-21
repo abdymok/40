@@ -125,7 +125,7 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 ## Issue-event and vocabulary infrastructure
 
 - `../schemas/p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` provides structural branches for `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest`.
-- `issue-vocabulary-fixtures-v0.1.0-proposed.json` contains 12 synthetic scenarios. Issue-event evidence references now use typed references and events carry a vocabulary release ID. All remain `NOT_RUN`.
+- `issue-vocabulary-fixtures-v0.1.0-proposed.json` contains 14 synthetic scenarios. Issue-event evidence references now use typed references and events carry a vocabulary release ID. All remain `NOT_RUN`.
 - Event-chain sequencing, issue projection replay, payload-by-kind checks, append-only protection, vocabulary uniqueness, pinned-release membership and hash verification remain semantic/runtime gates.
 
 
@@ -183,7 +183,7 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 ## Shared issue/vocabulary infrastructure — Decision 157
 
-The existing `p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` now specifies strict payload variants for five issue event kinds and the structural vocabulary entry/release-manifest contracts. The 12 `IVOC` fixtures were aligned to include all five event-kind vocabulary entries and pinned manifest membership. Null manifest hashes are draft-only; frozen release hash verification remains an execution gate. All fixtures remain NOT_RUN.
+The existing `p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` now specifies strict payload variants for five issue event kinds and the structural vocabulary entry/release-manifest contracts. The 14 `IVOC` fixtures were aligned to include all five event-kind vocabulary entries and pinned manifest membership. Null manifest hashes are draft-only; frozen release hash verification remains an execution gate. All fixtures remain NOT_RUN.
 
 
 ## Bounded structural runner
@@ -204,3 +204,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## First bounded structural CI result (21 December 2026)
 
 [Workflow run 2128](https://github.com/abdymok/40/actions/runs/50867779458) passed at commit `38479ad1ee7a81739d605a590826b0add0d3d52a`. Eight proposed schema files passed Draft 2020-12 meta-validation; 41 record/report branches registered. The runner discovered 342 in-scope scenarios across 34 packs and checked 105 embedded records. All 11 positive scenarios with record payloads passed structural validation. 322 scenarios had no embedded record payload; ten transitional source-observation scenarios were explicitly excluded pending reconciliation. One negative scenario's structural errors were observed but not graded because the expected rejection layer is unspecified. Fixture-pack `execution_status` fields were not changed; all remain `NOT_RUN`. Semantic checks remain outside this runner.
+
+
+## Decision 157 bounded semantic fixture checker
+
+`scripts/check_p1_v2_issue_vocabulary_fixtures.py` evaluates the 14 synthetic IVOC scenarios for issue sequence/prior links, projection replay, evidence-backed resolution, exact vocabulary release membership, duplicate codes, immutable definitions and explicit supersession. Storage-level append-only protection and canonical manifest digest verification remain BLOCKED/NOT_RUN where the required harness or canonicalization is absent. The checker does not mutate the fixture pack's `execution_status` field and is not the full v2 semantic validator.

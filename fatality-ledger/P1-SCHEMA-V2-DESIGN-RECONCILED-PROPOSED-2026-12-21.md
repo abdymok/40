@@ -843,3 +843,14 @@ A dedicated, auditable issue register represents unresolved cases and migration 
 Exact record types and fields, identifier rules, issue-category vocabulary, status and transition rules, actor/authority and timestamp requirements, affected-record cardinality, evidence/action links, resolution/supersession semantics, current-status projection and validation remain open.
 
 **Scope boundary:** Decision 39 approves issue-register semantics only. It does not resolve any existing case or blocker, change any A/D/P adjudication, certify A, authorize migration or implementation, change canonical data or validators, or authorize merge or publication.
+
+
+## Decision 40 — legacy mapping and exception records
+
+**Status:** APPROVED (21 December 2026).
+
+Original legacy values are preserved exactly as found and are never overwritten by a proposed v2 mapping. Each mapping/exception record has a stable identifier and points to the exact source snapshot, file, field and original value. A proposed mapping is separate from the legacy value and carries its supporting evidence and rationale. Mapping status is explicit: `confirmed`, `provisional`, `blocked` or `unmapped`. Mapping changes and reviewer decisions remain auditable history. Unresolved mappings are reported as exceptions; they are never silently forced into a v2 category.
+
+Exact record types and fields, identifier rules, source-pin granularity, evidence/rationale requirements, status-transition rules, reviewer/approval requirements, history/supersession semantics, exception reporting and validation remain open.
+
+**Scope boundary:** Decision 40 approves legacy-mapping and exception semantics only. It does not adjudicate or map any existing legacy row, alter legacy values, finalize the revision crosswalk, authorize migration or implementation, change canonical data or validators, or authorize merge or publication.

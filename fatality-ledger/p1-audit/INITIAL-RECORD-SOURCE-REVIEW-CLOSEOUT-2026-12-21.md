@@ -74,6 +74,6 @@ The incident's documented death count remains five. The separate Oleksandrivsky 
 
 ## 7. Non-change and next approval gates
 
-No canonical incident, revision object, `ledger_effective_at`, schema, D/A/P total, historical P checkpoint, chronology, dashboard, Ladder, Black Square, export, or public output was changed by this closeout.
+No canonical incident, revision object, `ledger_effective_at`, schema, D/A/P total, historical P checkpoint, chronology, dashboard, Ladder, Black Square, canonical ledger export or public output was changed by this closeout.
 
 PR #382 remains open and unmerged. The proposed semantic map and proposed P1 decision-record addendum remain unapproved. The next gates are maintainer review of the original decision record and proposed addendum, approval of the exact v2 schema/sidecar design, and a separate migration/validator plan. No merge or downstream publication is authorized by this audit note.

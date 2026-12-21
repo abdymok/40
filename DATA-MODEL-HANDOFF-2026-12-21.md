@@ -613,3 +613,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The Dnipro second death, Kherson water-utility operator, doctor Zimin's delayed death and Chervona Khvylia are at 345→350; four Donetsk deaths at 353→357; Ploske and separate Nov. 18 Kushuhum deaths at 358→360.
 - Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: continue from Nov. 18 onward, keeping later revisions and event dates separate.
+
+
+### P1 initial-record P matching — Nov. 19–20 cohort (five records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV19-20-P-MATCH-2026-12-21.{md,csv}.
+- Five initial records (entry values D=8) match initial P=8 across 360→368. Chernihiv-region roundup fatality is matched at 362→363 but remains geographically unlocated in the source.
+- Kyiv ballistic toll: initial +3 at 363→366; revision +3 at 368→371; seventh death +1 at 371→372. Final P=7, not 3+6+7.
+- Five initial-record rows and seven status-register rows updated. Nov. 20 Kryvyi Rih, Nikopol and Zaporizhia regional records are not in 363→372 and are reserved for the next checkpoint review.
+- No canonical incident, revision, effective date, D/A/P total or public output changed.

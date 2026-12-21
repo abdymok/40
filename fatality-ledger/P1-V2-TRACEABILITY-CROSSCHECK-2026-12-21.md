@@ -305,3 +305,8 @@ Added a proposed eight-phase read-only validation contract, deterministic result
 ## Decision 151 — error catalogue version 1.0.0
 
 The 70 validation error codes and their conditions/severities are now approved as design version `1.0.0`. Codes are non-reusable and cannot be repurposed. The validator and fixtures must identify this exact catalogue version. This does not mean a validator exists or tests have run.
+
+
+## Validation result artifact schema
+
+A separate proposed schema now defines the validator's own result artifact, including source/schema/vocabulary pins, runtime/configuration, error-catalogue version, read-only declaration, overall state, severity counts and findings. Eight synthetic cases are authored. They remain NOT_RUN; no validator execution is implied.

@@ -404,3 +404,16 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Updated `NULL-EFFECTIVE-DATE-REVIEW-2026-12-21.csv` and the 318-row review status register. Keep the Chernihiv `ledger_effective_at` null; no public addition.
 - Two membership cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Preserve both null dates.
 - No canonical incidents, revisions, schema, D/A/P totals or public outputs changed.
+
+
+
+
+### P1 public-minimum bridges 518→523 — completed read-only documentation
+
+- 518→521 report: `fatality-ledger/p1-audit/P-518-521-BRIDGE-2026-12-21.md`; crosswalk row in `P-518-523-INCIDENT-CROSSWALK-2026-12-21.csv`. Vinnytsia civilian-infrastructure attack +3, Stage 353.
+- 521→522 report: `fatality-ledger/p1-audit/P-521-522-BRIDGE-2026-12-21.md`. One Dec. 8 Zaporizhia city death reported Dec. 9.
+- 522→523 report: `fatality-ledger/p1-audit/P-522-523-BRIDGE-2026-12-21.md`. Separate Dec. 9 Kanivske civilian-car death.
+- All three transitions already existed in the P checkpoint inventory and were independently checked against the canonical incident records and source links; this PR adds explanatory bridge reports and a three-row crosswalk only.
+- The preceding 517→518 Sloviansk death remains a P-only unmatched item with no distinct D record located. Do not invent an incident ID or merge it into another record.
+- No canonical incidents, scope decisions, D/A/P totals, schema, exports, dashboard, Ladder or Black Square changed.
+- Next: follow the status register's row-by-row review, beginning with initial-record source-content and exact P checkpoint matching; do not treat legacy `ledger_effective_at` as proof of P inclusion.

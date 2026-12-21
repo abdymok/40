@@ -280,3 +280,8 @@ Proposed structural JSON Schema branches now cover `source_relationship`, `sourc
 ## Tranche-two and publication-attempt schema coverage (21 December 2026)
 
 Seven tranche-two ledger families now have proposed structural schema branches and 14 synthetic scenarios. Decision 147 adds the separate append-only `publication_attempt` family, its proposed structural schema and eight synthetic scenarios. See `P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-2-PROPOSED-2026-12-21.md` §14 and `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md`. All fixtures remain NOT_RUN. Cohort overlap, allocation arithmetic, cross-record references, P transition sequencing/idempotency, authorization binding and atomic release-pointer behavior remain semantic/runtime validation requirements.
+
+
+## Decision 148 — count partition and allocation cardinality
+
+The tranche-two schema now covers `count_partition` as an eighth family and implements the structural part of Decision 148: partition IDs on units/cohorts, count_partition_id on scope decisions, and typed component_refs in allocations. Ten new synthetic scenarios cover partition disjointness, component uniqueness, incomplete/complete arithmetic, allocation cardinality and D=0. All remain NOT_RUN; semantic validation is still required.

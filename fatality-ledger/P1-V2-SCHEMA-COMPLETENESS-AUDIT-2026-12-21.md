@@ -649,3 +649,12 @@ Exact record types/fields, identifiers, checkpoint ordering, evidence links, unk
 Timing assertions distinguish event, source-publication, retrieval/observation, ledger-recording and public P-checkpoint times. Each assertion links to the applicable incident, unit, cohort, source/source version or decision. Precision is preserved; date-only remains date-only and timezone offsets are recorded only when supported. Conflicting assertions remain separately attributable pending explicit reconciliation. Corrections append a new assertion without erasing prior values or provenance.
 
 Exact fields, identifiers, point/interval semantics, boundaries, temporal roles, source locators, unknown representation, conflict reconciliation, correction lineage and validation remain open. No retrospective inference or production change is authorized.
+
+
+## Decision 38 — P checkpoint transition records
+
+**Status:** APPROVED (21 December 2026).
+
+P checkpoint transitions explicitly identify the preceding and succeeding published checkpoints. Additions, withdrawals and public corrections are separately typed, each with its own quantity, evidence and publication provenance. Original totals and transition history are preserved without silent rewriting or netting. Unsupported transition quantities and unexplained portions remain unknown; incident contributions are not inferred to balance arithmetic.
+
+Exact fields/types, IDs, ordering, direction semantics, aggregate-component treatment, contribution/publication links, unknown representation and validation remain open. No historical P reconstruction or production change is authorized.

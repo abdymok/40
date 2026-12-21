@@ -555,3 +555,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Separate Oct. 31 Sloviansk death is not in 230→236; later P membership remains unresolved and its effective date stays null.
 - Six initial-record rows and eight status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: proceed to Nov. 2–3 records and reconstruct the Komyshuvakha cumulative revision chain without double-counting intermediate totals.
+
+
+### P1 initial-record P matching — Nov. 2–4 cohort (ten records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV2-4-P-MATCH-2026-12-21.{md,csv}.
+- Ten initial records matched. Komyshuvakha initial one-death report plus 1→18 revision = P=18 at 174→192; four Donetsk-region deaths = P=4 at 200→207; separate Izium death = P=1 at 173→174; four Nov. 3 records = P=4 across 207→211, 211→212 and 221→222.
+- Komyshuvakha cumulative chain contributes P=40 through Nov. 4. Interim 24 and 33 reports are not separate P additions.
+- Dnipro morning strike final D=2, but only one death is assigned to 207→211; second death remains unresolved for later P inclusion.
+- Current D across these ten incidents is 82; P through Nov. 4 is 49. The 33 difference is not classified as permanent exclusion; A remains unassessed.
+- Ten initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue Nov. 4–6 and later P checkpoints, including delayed deaths and the Komyshuvakha 42→43, 43→50→53 sequence.

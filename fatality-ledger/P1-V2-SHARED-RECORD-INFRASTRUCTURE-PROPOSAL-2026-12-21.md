@@ -1,7 +1,7 @@
 # V2 SHARED RECORD INFRASTRUCTURE — PROPOSAL
 **Date:** 21 December 2026  
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
-**Status:** DESIGN PROPOSAL — NOT APPROVED AS NORMATIVE SCHEMA; NOT IMPLEMENTED
+**Status:** PARTIALLY APPROVED DESIGN DIRECTION — ISSUE EVENTS AND VOCABULARY REGISTRY APPROVED BY MAINTAINER ON 21 DECEMBER 2026; PUBLICATION-TIME PROVENANCE REMAINS OPEN; NOT IMPLEMENTED
 
 ## Purpose
 
@@ -125,14 +125,29 @@ These are scenario requirements, not executed tests. Stable error codes, exact J
 
 ## 6. Open decisions / dependencies
 
-1. Approve or revise the issue-event record family and event-kind semantics.
-2. Approve or revise the vocabulary-entry and immutable release-manifest model.
-3. Decide whether source publication time remains a source-level projection or is represented solely by claims.
-4. Define event payload schemas per event_kind; arbitrary JSON patch payloads are prohibited.
-5. Define canonical serialization, event hashing, actor authentication and storage-layer immutability.
-6. Define whether all legacy issue states can be reconstructed from evidence or must begin with an explicit legacy-import event and unknown prior history.
-7. Add the required new fixture pack and exact error-code catalogue only after these contracts are approved.
+1. Define event payload schemas per event_kind; arbitrary JSON patch payloads are prohibited.
+2. Define canonical serialization, event hashing, actor authentication and storage-layer immutability.
+3. Define whether all legacy issue states can be reconstructed from evidence or must begin with an explicit legacy-import event and unknown prior history.
+4. Decide whether source publication time remains a source-level projection or is represented solely by claims.
+5. Add the required new fixture pack and exact error-code catalogue; encode and execute only in a separately authorized test implementation phase.
 
 ## 7. Non-actions
 
 No production issue/event/vocabulary/claim records are created. No source metadata, D/A/P, validators, migration scripts, public outputs, branches outside the proposal branch, merge or release are changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 8. Maintainer approval record — 21 December 2026
+
+The maintainer approved the proposed `issue_event` record family and the immutable vocabulary-entry / pinned vocabulary-release-manifest model.
+
+Approved design constraints:
+
+- Issue history is append-only and authoritative; current issue status is a projection reproducible from its ordered event chain.
+- Event chains are per-issue, contiguous, non-branching and preserve actor/time/evidence/rationale where known. Unknown historical values remain unknown.
+- Issue events do not themselves adjudicate evidence, change D/A/P, or authorize migration/release.
+- Vocabulary codes are pinned to immutable releases. Existing code meanings cannot be silently edited; semantic changes require a new code and explicit supersession.
+- Historical/deprecated codes remain interpretable under their original pinned release. Unknown legacy values are preserved and surfaced as exceptions rather than coerced.
+
+This approval authorizes incorporation into the next consolidated specification and authoring of synthetic fixtures. It does not approve JSON Schema as executable, implementation, validator changes, production issue/event/vocabulary records, migration, canonical-data changes, D/A/P changes, merge or release.
+
+Publication-time provenance remains an open design question; no choice has been approved between source-level materialized projections and claim-only representation.

@@ -259,3 +259,8 @@ Approved tranche-2 §§10.1–10.4 as the normative partition/allocation model. 
 ## Decision 149 — external artifact references in tranche-three records (approved under standing maintainer instruction, 21 December 2026)
 
 Approved application of Decision 130 to tranche-three artifact references. Public-correction publication evidence; migration report/fixture/validator/reconciliation/mismatch artifacts; reviewer sign-off; dry-run fixture/output/report/validator/rollback artifacts use `evidence_locator` objects, never bare strings or ledger typed references. Internal v2 record references remain IDs/typed refs. Locator digest establishes byte identity only, not authenticity or correctness. No new locator kinds and no migration/release authority.
+
+
+## Decision 151 — freeze semantic validation error-code catalogue v1.0 (approved under standing maintainer instruction, 21 December 2026)
+
+Approved the 70 proposed error codes, conditions, stages and severities as catalogue version `1.0.0`. Code meanings/severities cannot be repurposed; new conditions require new codes and a versioned catalogue update; retired codes are never reused. Fixtures/results identify the exact catalogue version. PASS requires all required checks for the declared gate to execute and pass; BLOCKED, NOT_RUN, FAIL and PASS remain distinct. This is design approval only; no validator or test execution is implied.

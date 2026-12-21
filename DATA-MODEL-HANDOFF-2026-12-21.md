@@ -827,3 +827,8 @@ PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12
 ## P1 resume breadcrumb — initial source review batch 8, Dec. 21
 
 PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 207/249, leaving 42. Batch 8 checked Izium Nov. 27, Krasnopillia Nov. 27, Malyn Nov. 27, Kyiv Solomiansky Nov. 28, Kyiv Sviatoshynsky Nov. 28, Dnipro Polia Avenue Nov. 29 and Kramatorsk shop Nov. 29. Izium's six separately reported acute-stress reactions are not fatalities. Malyn's victim is identified as Andriy Bernatsky. The two Kyiv district deaths are distinct. No P disposition or canonical data changed. Continue from remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 9, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 214/249, leaving 35. Batch 9 checked Odesa Nov. 29, Vinnytsia region Nov. 29, Zaporizhia Nov. 29, Krasnotorka Nov. 30, Chuhuiv Nov. 30, Dnipro Dec. 1 and Nikopol Dec. 1. Preserve the regional-only Vinnytsia location; the Zaporizhia death is separate from the 14-year-old rescued from rubble; Chuhuiv's early trapped-person report is superseded by the confirmed one-death update; Dnipro's office-building death and Nikopol's garage-cooperative security-guard death are separate. No P disposition or canonical data changed. Continue from remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.

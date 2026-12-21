@@ -238,3 +238,22 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - Keep source-reported group counts distinct from independently verified individual identities.
 
 **Scope boundary:** This approves principles only. Exact record fields, identity thresholds, overlap/lineage algorithms and validators remain field-level specification work. No production record or ID creation/change, source re-review, schema implementation, migration, validators, merge or publication is authorized.
+
+
+## Decision 14 — scope-decision and allocation state machine
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Adopt explicit, constrained states and allocation arithmetic for current scope adjudication.
+
+- `not_assessed` has no allocations and asserts no adjudication.
+- `pending` may contain any supported accepted, excluded and/or pending allocations; coverage may be complete or incomplete, and unresolved status remains visible.
+- `adjudicated` records an explicit reasoned adjudication; coverage may still be incomplete, which must remain visible.
+- Allocation quantities are positive integers; zero-quantity allocations are prohibited. Absence of a disposition is represented by no allocation for it.
+- Complete coverage requires accepted + excluded + pending quantities to equal D exactly.
+- Incomplete coverage requires allocated quantities not to exceed D and exposes positive derived `unallocated_quantity` = D minus allocated quantities. Unallocated is not a disposition and contributes neither to A nor to exclusion.
+- An incomplete adjudication may contribute its explicit accepted portion to A, but does not establish A certification.
+- Revised decisions explicitly supersede prior decisions; the append-only chain must not branch or cycle, and no prior decision is silently replaced.
+- The incident's current pointer and readable allocation projection must exactly match the authoritative decision record.
+
+**Scope boundary:** This approves policy principles only. Exact JSON shapes, enum constraints, supersession algorithm, arithmetic implementation and validation rules remain field-level specification work. No production adjudication/allocation, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

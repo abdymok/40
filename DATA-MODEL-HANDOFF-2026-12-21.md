@@ -512,3 +512,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Interfax-Ukraine (Dec. 8, 11:13) and Novosti Donbas (Dec. 8, 08:34), both citing Donetsk OVA head Vadym Filashkin, support one resident killed in Sloviansk on Dec. 7; Novosti identifies a 51-year-old man. Two injuries are excluded.
 - P=517→518 +1 is evidence-supported, but no distinct canonical incident exists. Exact site and original Filashkin post URL remain unverified. No incident ID assigned and no canonical data changed.
 - Next: verify original Filashkin post and approve city-level D backfill before creating a record.
+
+
+### P1 historical bridge 80→148 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-80-148-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-80-148-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Adds P=80 baseline and reconciles 27 transitions, net +68, through P=148. The 98→105 row is a nested aggregate summary, not additive to its component rows.
+- Oct. 14: P=80→92 rises +12 against 11 distinct incident deaths, net +1 overstatement. Oct. 16: P=95→98 adds +3 for a final D=2 Kharkiv market incident, second +1 overstatement. Stage 124 shows both carried through ≈148 and no subtraction in 148→421 or 421→427.
+- Chabany +3 is temporarily included 99→102, removed 103→100, then re-included 118→121; current structured ledger still excludes it. Zaporizhia 121→123 is now correctly attributed to two deaths in the Oct. 22 private-house missile strike (PR #374); the third death is excluded from P. Lozova 132→137 includes only the first two market deaths.
+- Do not revise P=427 or later totals from arithmetic alone. No canonical incident data changed.

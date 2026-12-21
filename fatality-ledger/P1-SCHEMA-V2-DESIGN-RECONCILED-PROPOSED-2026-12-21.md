@@ -791,3 +791,22 @@ Approved principles:
 **Still open for full specification:** exact assessment-record JSON fields and ID prefix; allowed status-transition rules; whether and how a current-assessment pointer/projection is represented; rationale and evidence-reference requirements; actor/authority metadata; assessment timestamp precision; explicit links for reassessment and claim supersession; handling of multiple concurrent assessments; and validation rules. No transition is to be inferred solely from source status or numeric change.
 
 **Scope boundary:** Decision 35 approves claim-assessment semantics only. It does not authorize reassessment of existing claims, source re-review or source changes, production assessment records, adjudication changes, D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+
+## Decision 36 — P contribution records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Each incident-level P contribution record identifies one incident and one specific published P checkpoint.
+- The record distinguishes the checkpoint-specific `incremental_quantity` from the incident's `cumulative_quantity` at that checkpoint. They are different measures and must never be conflated.
+- Incremental quantity records only the supported contribution for the identified checkpoint transition. Cumulative quantity records the supported total incident membership at that checkpoint.
+- Incremental and cumulative quantities may each remain unknown independently when evidence does not support them. Neither may be inferred from the other, from D/A, event dates, arithmetic residuals or later checkpoint totals.
+- Each quantity has its own supporting evidence references and provenance. A cumulative membership value is never summed again as a new addition.
+- Withdrawals and public corrections remain separately typed and evidenced; they are not represented as negative additions or silently netted into contribution quantities.
+- Aggregate, unallocated and unattributed components remain separate from incident-level contributions. No incident membership is invented to balance a checkpoint.
+
+**Still open for full specification:** exact record types and JSON fields; stable ID prefixes; checkpoint transition and ordering rules; evidence-link structure; representation of unknown quantities; withdrawal/correction linkage; aggregate-component interaction; and validation preventing double counting or unsupported derivation.
+
+**Scope boundary:** Decision 36 approves P contribution semantics only. It does not authorize historical P reconstruction or certification, changes to checkpoint totals/composition, production contribution records, canonical-data changes, implementation, migration, validator changes, merge or publication.

@@ -66,3 +66,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Eight initial records matched: Kramatorsk 137→138; Pavlohrad and Yasnohirka within 138→141; Kyiv 141→142; Sukhanivka and Iverske within 143→146; Novodonetske 146→147; Kharkiv 147→148. The two three-death transitions include separate incidents as documented in the report.
 - No canonical data, effective dates, totals or public outputs changed.
 - Next: continue initial-record P matching from Oct. 29 onward.
+
+
+### P1 initial-record P matching — Oct. 29 cohort (five records completed)
+
+- Report and crosswalk: INITIAL-RECORD-OCT29-P-MATCH-2026-12-21.md and .csv.
+- Five initial records (D=22) matched to P=22: Dnipro railway station 13 (148→161), Chernihiv 2 (161→163), Kremenchuk 2 (163→165), Izium public-health institution 4 (167→173), Kyiv 1 (167→173).
+- Three subsequent revisions separately add P=3: Dnipro 13→14 (+1 at 165→167), Dnipro 14→15 (+1 at 167→173), Kremenchuk 2→3 (+1 at 165→167). Thus the five incidents contribute P=25 through Oct. 30, without double-counting initial totals.
+- Izium's fifth public-health employee death is not in P through 421; the separate 59-year-old Izium fatality is not in 148→173 and later inclusion remains unestablished. Both remain null-dated.
+- Updated five initial-record review rows and ten status-register rows. No canonical incident, revision, effective date, D/A/P total or public output changed.

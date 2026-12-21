@@ -86,3 +86,8 @@ No production data, validators, migration, D/A/P values, public outputs, merge o
 ## F. Publication-time provenance status
 
 The [publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) proposes using the existing `claim` and `timing_assertion` families together, adding `publication_time` to the proposition vocabulary, and removing independently writable `published_at` / `published_date` fields from `source`. The ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`. Both remain proposals pending maintainer approval. The `timing_assertion` family is already counted among the 22 named families.
+
+
+## Decision 128 — publication-time representation approved
+
+The maintainer approved the claim-only publication-time model on 21 December 2026. `published_at` and `published_date` are not canonical v2 source fields. Publication time is represented by a `publication_time` claim and linked `timing_assertion`; any source-level display is a read-only projection. Conflicting assertions remain visible and are not auto-resolved. Exact reference typing and projection schema remain open for consolidation. This is approved design direction, not production/migration/merge/release authorization.

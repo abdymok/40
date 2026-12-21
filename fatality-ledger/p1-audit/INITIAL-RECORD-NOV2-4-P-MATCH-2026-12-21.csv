@@ -1,0 +1,11 @@
+incident_id,event_date,current_D,P_through_2026-11-04,checkpoint_mapping,notes
+UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB,2026-11-02,72,40,"174→192 +18; 192→200 +8; 200→207 +3; 207→211 +2; 212→218 +6; 218→221 +3","Initial 1 plus 1→18 (+17); 18→24 and 31→33 interim reports not separately included."
+UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS,2026-11-02,1,1,"173→174 +1","Separate from the Oct. 29 Izium incidents."
+UA-DON-BILENKE-2026-11-02-FPV,2026-11-02,1,1,"200→207 +1 of +4","One of four distinct Donetsk-region deaths."
+UA-DON-DRUZHKIVKA-2026-11-02-DRONE,2026-11-02,1,1,"200→207 +1 of +4","One of four distinct Donetsk-region deaths."
+UA-DON-KRAMATORSK-2026-11-02-FPV,2026-11-02,1,1,"200→207 +1 of +4","One of four distinct Donetsk-region deaths; separate from Nov. 3 Kramatorsk event."
+UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS,2026-11-02,1,1,"200→207 +1 of +4","One of four distinct Donetsk-region deaths; separate from Oct. 30 and Oct. 31 Sloviansk records."
+UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE,2026-11-03,2,1,"207→211 +1","Second documented death not assigned to this increment; later P inclusion unresolved."
+UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE,2026-11-03,1,1,"207→211 +1 of +4","Alongside Dnipro +1 and Komyshuvakha +2."
+UA-DON-YASNOHIRKA-2026-11-03-FAB-STRIKE,2026-11-03,1,1,"211→212 +1","Distinct from Oct. 26 Yasnohirka and Nov. 4 Yasnohirka records."
+UA-DON-KRAMATORSK-2026-11-03-FPV-STRIKE,2026-11-03,1,1,"221→222 +1","Event Nov. 3; public inclusion Nov. 4."

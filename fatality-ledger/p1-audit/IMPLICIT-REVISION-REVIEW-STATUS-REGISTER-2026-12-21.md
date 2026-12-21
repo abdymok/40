@@ -13,7 +13,7 @@
 | Same-value source/location correction | 1 |
 | **Total** | **318** |
 
-The current map is a candidate inventory, not a final schema classification. The prior handoff's 58 ordinary / 7 delayed split is superseded: the source/timing audit identified two further delayed-death revisions, bringing the correct partition to 56 ordinary increases and 9 delayed-death revisions.
+The current map is a candidate inventory, not a final schema classification. The prior 56 ordinary / 9 delayed partition is superseded by the source-verified Korabelny hospital death: 55 ordinary increases and 10 delayed-death revisions.
 
 ## What has been reviewed
 
@@ -21,13 +21,13 @@ The current map is a candidate inventory, not a final schema classification. The
 
 All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; **all 217 now have explicit P dispositions** (196 MATCHED, 19 MATCHED_TO, one HISTORICAL P=, one INCLUDED IN CUMULATIVE). The former 41 named-transition and 18 no-named-transition cases have been adjudicated against the incident crosswalks and dated checkpoint chain. The other 32 have null effective dates and now also have explicit P dispositions: 24 confirmed exclusions through P=609, five interim/superseded initial tolls with no separate P addition, two indeterminate historical-membership cases, and one zero-count placeholder. The P dispositions for all 249 initial entries are therefore recorded; source content has not been comprehensively re-audited and no null effective date has been filled.
 
-### 56 ordinary numeric increases
+### 55 ordinary numeric increases
 
 All 56 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; their P membership/quantity dispositions are now matched to the checkpoint sequence, including the previously open 13 master-map rows. Fourteen have null effective dates; the null-date review classifies seven as interim/superseded and seven as historical exclusions, with no independent P addition established. Legacy effective dates remain evidence inputs, not automatic P certifications.
 
-### Nine delayed-death revisions / ten deaths
+### Ten delayed-death revisions / eleven deaths
 
-The delayed-death timing crosswalk covers nine revisions representing ten later deaths. Four deaths have a supported historical P inclusion; six are outside the demonstrated P subtotal (the three later Lozova deaths and three later Chornomorsk market deaths). The source review also identifies unresolved death/injury dates and report-time offsets. Preserve these as separate timing dimensions; do not convert a report date into a death date.
+The delayed-death timing crosswalk now covers ten revisions representing eleven later deaths. Four deaths have a supported historical P inclusion; seven are outside P through P=609 (three later Lozova deaths, three later Chornomorsk market deaths, and the second Kherson Korabelny death). The Korabelny man was injured on Oct. 17 and died in hospital on Oct. 18, confirmed by MOST and the city administration. Preserve unresolved dates and report-time offsets separately; do not convert a report date into a death date.
 
 ### Three downward corrections
 

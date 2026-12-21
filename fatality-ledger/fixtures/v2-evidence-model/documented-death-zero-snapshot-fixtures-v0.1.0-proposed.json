@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-DOCUMENTED-DEATH-ZERO-EVIDENCE-SNAPSHOT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Snapshot object, source-coverage taxonomy, status vocabulary, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "DZSN-001",
+      "expected": "PASS",
+      "category": "COMPLETE_BOUNDED_ZERO",
+      "description": "Completed review for declared boundary finds no qualifying documented-death units.",
+      "value": null
+    },
+    {
+      "id": "DZSN-002",
+      "expected": "REJECT",
+      "category": "EMPTY_REGISTER_AS_ZERO",
+      "description": "Empty register is treated as proof of D=0 without evidence-review snapshot.",
+      "value": null
+    },
+    {
+      "id": "DZSN-003",
+      "expected": "REJECT",
+      "category": "MISSING_SOURCE_INVENTORY",
+      "description": "Snapshot lacks the source inventory and versions reviewed.",
+      "value": null
+    },
+    {
+      "id": "DZSN-004",
+      "expected": "REJECT",
+      "category": "MATERIAL_SOURCE_UNAVAILABLE",
+      "description": "Material source coverage is unavailable but snapshot claims definitive zero.",
+      "value": null
+    },
+    {
+      "id": "DZSN-005",
+      "expected": "REJECT",
+      "category": "UNRESOLVED_CANDIDATE",
+      "description": "Potentially qualifying unresolved candidate remains while snapshot claims zero.",
+      "value": null
+    },
+    {
+      "id": "DZSN-006",
+      "expected": "PASS",
+      "category": "BOUNDED_SCOPE_CLAIM",
+      "description": "Zero finding is explicitly limited to its geographic, temporal and definitional boundary.",
+      "value": null
+    },
+    {
+      "id": "DZSN-007",
+      "expected": "PASS",
+      "category": "INCOMPLETE_REVIEW_REMAINS_INCOMPLETE",
+      "description": "Partial review is represented as incomplete rather than verified zero.",
+      "value": null
+    },
+    {
+      "id": "DZSN-008",
+      "expected": "PASS",
+      "category": "SUPERSEDING_DISCOVERY_PRESERVES_HISTORY",
+      "description": "Later qualifying discovery creates a linked new snapshot without overwriting historical zero.",
+      "value": null
+    },
+    {
+      "id": "DZSN-009",
+      "expected": "REJECT",
+      "category": "D_ZERO_IMPLIES_A_ZERO",
+      "description": "D=0 is used as the sole basis for asserting A=0.",
+      "value": null
+    },
+    {
+      "id": "DZSN-010",
+      "expected": "REJECT",
+      "category": "D_ZERO_IMPLIES_P_ZERO",
+      "description": "D=0 is used as the sole basis for asserting P=0.",
+      "value": null
+    }
+  ]
+}

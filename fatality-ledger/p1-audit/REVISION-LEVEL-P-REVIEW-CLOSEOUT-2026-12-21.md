@@ -4,9 +4,9 @@
 
 This closes the P-membership pass for the 69 non-initial revision rows in the source-pinned 318-row implicit-revision status register. It is a read-only historical audit, not a final schema classification or migration.
 
-The 69 rows partition into the existing candidate workstreams:
-- 56 ordinary numeric increases;
-- nine delayed-death revisions, representing ten deaths;
+The 69 rows partition into the reviewed candidate workstreams:
+- 55 ordinary numeric increases;
+- ten delayed-death revisions, representing eleven deaths;
 - three downward count corrections;
 - one same-value source/location correction.
 
@@ -20,13 +20,13 @@ All 69 now have an explicit P disposition, a source-bounded outcome, or an expli
 
 ## Delayed deaths
 
-Nine revisions represent ten later deaths. Four deaths have a supported historical P inclusion:
+Ten revisions represent eleven later deaths. Four deaths have a supported historical P inclusion:
 - Dnipro railway station: +1;
 - Chernihiv enterprise: +1;
 - Nova Vodolaha: +1;
 - Dymer: +1.
 
-The three later Lozova market deaths and three later Chornomorsk market deaths have no P additions through P=609. They remain excluded from the public minimum through Dec. 20. Report/death-date uncertainty remains a separate timing issue; no report timestamp is substituted for an unknown death date.
+The three later Lozova market deaths, three later Chornomorsk market deaths, and one later Kherson Korabelny death have no P additions through P=609. They remain outside the public minimum through Dec. 20. The Korabelny man was injured in the Oct. 17 attack and died in hospital on Oct. 18; this newly source-verified timing case is now included in the delayed-death timing crosswalk. Report/death-date uncertainty remains a separate timing issue; no report timestamp is substituted for an unknown death date.
 
 ## Downward corrections and same-value correction
 

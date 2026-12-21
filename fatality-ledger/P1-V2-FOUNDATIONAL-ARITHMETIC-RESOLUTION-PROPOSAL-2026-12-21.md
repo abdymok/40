@@ -2,9 +2,9 @@
 
 **Date:** 21 December 2026  
 **Branch:** p1-v2-schema-reconciled-2026-12-21  
-**Status:** DECISION-READY PROPOSAL — NOT YET APPROVED AS A SCHEMA CHANGE
+**Status:** D=0 AND PARTITION DESIGN DIRECTION APPROVED — SPECIFICATION REVISION REQUIRED; P CHECKPOINT/TRANSITION RULES REMAIN PROPOSALS
 
-This document converts open points in field-level specification tranche 2 into explicit proposed rules and acceptance cases. It is a design proposal only. It does not change the approved decision record, production data, D/A/P values, validators or public outputs.
+This document converts open points in field-level specification tranche 2 into explicit rules and acceptance cases. The maintainer has approved §§2–3 as the basis for the next specification revision. §§4–5 remain proposals and are not approved schema contracts. This approval does not change production data, D/A/P values, validators or public outputs.
 
 ## 1. Governing distinctions
 

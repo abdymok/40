@@ -257,3 +257,20 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - The incident's current pointer and readable allocation projection must exactly match the authoritative decision record.
 
 **Scope boundary:** This approves policy principles only. Exact JSON shapes, enum constraints, supersession algorithm, arithmetic implementation and validation rules remain field-level specification work. No production adjudication/allocation, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 15 — P checkpoint and contribution model
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Preserve the public-minimum history as a record of what was actually published, while separating supported incident composition from aggregate or unreconciled composition.
+
+- Each P checkpoint preserves the actual published total, publication date/time at available precision and supporting publication evidence.
+- Incident-level membership is recorded only where evidence supports that specific checkpoint.
+- Checkpoint-specific incremental contributions and cumulative incident-level membership are distinct. Cumulative membership is never summed as new additions.
+- Aggregate, unallocated or unreconciled components remain separate where incident membership is unknown; no attribution is invented to complete a composition.
+- Withdrawals and public corrections are explicitly typed and evidenced, not silently netted into additions or used to rewrite the original checkpoint.
+- The published checkpoint total remains intact even when its composition is only partially reconciled.
+- P membership is never inferred from D, A, event dates, arithmetic residuals or current incident status.
+
+**Scope boundary:** Principles only. Exact fields, transition semantics and validators remain field-level specification work. This decision does not change or certify historical checkpoint values or memberships and authorizes no canonical data change, schema implementation, migration, validator change, merge or publication.

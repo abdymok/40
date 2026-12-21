@@ -1,97 +1,84 @@
 # P1 read-only migration audit — 21 December 2026
 
-**Status:** Preliminary audit artifacts; review required. No canonical data, schema, export or public total has been changed.  
-**Source:** `fatality-ledger/incidents.json`, blob SHA `da015629f6fa6bcf0eef056696ce48c92d430619`, read from `main` at the start of this audit.  
-**Audit branch:** `p1-readonly-audit-2026-12-21`.  
-**Approved design:** [P1 schema-v2 design](../P1-SCHEMA-V2-DESIGN-2026-12-21.md), approved and merged in PR #302.
+**Status:** P-disposition review closeouts are recorded in PR #382. Maintainer review and approval are still required. No canonical data, schema, export or public total has been changed.
 
-## 1. Snapshot integrity
+**Pinned source:** fatality-ledger/incidents.json, blob SHA da015629f6fa6bcf0eef056696ce48c92d430619, from the original audit snapshot at commit 2a8a1b427df3280851151e0baef2b522c933884c.
+**Audit branch:** p1-initial-record-oct26-28-p-match-2026-12-21.
+**PR:** https://github.com/abdymok/40/pull/382.
+**Approved design baseline:** P1 schema-v2 design (PR #302); this audit does not implement it.
 
-| Item | Result |
-|---|---:|
-| Incident records | 285 |
-| D — documented deaths | 658 |
-| Revision entries | 369 |
-| Revisions without explicit `revision_type` | 318 |
-| Null `ledger_effective_at` revisions | 61 |
-| Event-date revision entries | 9 |
+## 1. Snapshot integrity and scope
 
-The source hash is pinned above so later changes to `main` cannot silently alter the audit basis. The canonical JSON remains the source of record. These artifacts are inventories and candidate classifications, not approved semantic decisions.
+The original pinned snapshot contains 285 incidents, 658 documented deaths and 369 revision entries. It has 318 revisions without an explicit legacy revision_type and 61 revisions with null ledger_effective_at. The source hash remains pinned so later main-branch changes do not silently alter the audit basis.
 
-## 2. Implicit revision map
+Current main subsequently advanced to D=659 / P=609 through Dec. 20 after a separate Berislav death. That newer checkpoint is referenced only where explicitly stated; it does not replace the pinned D=658 / P=608 source snapshot. A remains uncertified.
 
-`IMPLICIT-REVISION-MAP-2026-12-21.csv` lists every one of the 318 revisions without a legacy `revision_type`. It retains the original values, date, effective date, rationale and source IDs. The `candidate_revision_kind` column is a mechanical triage hint based on the old/new values and limited reason-text patterns. It is **not a final classification**.
+## 2. P disposition register
 
-All 318 rows remain `UNREVIEWED_CANDIDATE_ONLY`. In particular:
-- A numeric increase is not automatically a newly published public addition.
-- A delayed-death candidate must be checked against the source chronology and original incident.
-- Initial record, toll increase, interim toll, superseded toll, and delayed death must be distinguished by human review.
-- The nine explicit event-date revisions are not in this 318-row map; they remain a separate manual review set.
+The 318-row implicit-revision status register covers 249 initial records and 69 non-initial revisions. All 318 now have explicit P dispositions or bounded historical outcomes; there are no UNREVIEWED, NULL_DATE_REVIEW or MASTER P MAP placeholders.
 
-## 3. Null effective-date inventory
+- 217 dated initial records: 196 MATCHED, 19 MATCHED_TO, one HISTORICAL P= and one INCLUDED IN CUMULATIVE.
+- 32 null-effective-date initial records: 24 confirmed exclusions through P=609, five interim/superseded initial tolls with no separate P addition, two indeterminate historical-membership cases and one zero-count placeholder.
+- 69 non-initial revisions: all have P dispositions or explicit historical-boundary outcomes. The row-level register retains separate treatment for ordinary increases, delayed deaths, downward corrections and same-value source corrections.
 
-`NULL-EFFECTIVE-DATE-REVIEW-2026-12-21.csv` lists all 61 null-effective revisions, including non-count event-date revisions if any. The preliminary text classifier produced:
+This is a P-disposition closeout, not comprehensive source-content certification of all 249 initial entries and not final semantic assignment of legacy revision_kind/revision_type values. No null effective date has been populated.
 
-- candidate_exclusion: 35
-- candidate_interim_or_correction: 15
-- candidate_membership_unresolved: 3
-- manual_review: 8
+Primary artifacts:
+- IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv and .md
+- INITIAL-RECORD-P-REVIEW-CLOSEOUT-2026-12-21.md
+- INITIAL-RECORD-NULL-DATE-P-CLOSEOUT-2026-12-21.md
+- REVISION-LEVEL-P-REVIEW-CLOSEOUT-2026-12-21.md
+- NULL-EFFECTIVE-DATE-AUDIT-2026-12-21.md
 
-These are **candidate buckets only**. The prior audit handoff described a 37/24 split (37 established historical exclusions, 24 unexplained). The simple text classifier does not reproduce that split: it separates interim/superseded toll stages and membership language as distinct review candidates. This is not a contradiction in the source data by itself; it demonstrates that the prior two-bucket summary and the schema's null-date field cover different semantic questions. Each row must be reconciled against the dated public checkpoints before its disposition is approved. Do not fill any null date.
+## 3. Historical P membership evidence limits
 
-## 4. Partial inclusion — nine incidents / 19 deaths
+Two cases remain indeterminate, not excluded:
+- Oct. 8 Kyiv morning death: the event is distinct from the three Solomiansky shop victims, but the rounded Oct. 11 ≈80 subtotal does not reveal whether the citywide row was included.
+- Nov. 12 Bilenke death: the death is confirmed, but official Kramatorsk/Bilenke totals cannot be reconciled to a victim-level contribution in the 288→292 public increment.
 
-The approved design requires exact incident IDs and per-incident quantities for the nine partially included incidents / 19 deaths. The canonical ledger's current incident records and the summary-level handoff do not, by themselves, encode that allocation. This audit therefore does **not** invent the nine IDs or split the 19 deaths using the raw D−P difference.
+Both retain null ledger_effective_at. Reopen only if the specific evidence conditions in P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md are met. The Dec. 9 Chernihiv shopping-centre death is a confirmed historical exclusion under Stage 371.
 
-Required next action: reconstruct each candidate from contemporaneous Method/dashboard snapshots and the detailed Stage 44–171 public-to-ledger bridge, then produce a separate crosswalk with:
-- incident ID and D;
-- accepted quantity for current A;
-- public quantity at each recoverable P checkpoint;
-- excluded/pending remainder;
-- evidence and checkpoint reference;
-- confidence/disposition and unresolved ambiguity.
+## 4. Partial inclusion — nine export candidates
 
-Known cautions in the existing audit trail include the Kramatorsk bus-strike conflict (reported 33 vs later local/police toll 30), the 3-death Chabany public-only backfill, and partial change lists that do not prove full membership of carried-forward aggregates. These examples are not asserted to be the complete nine-case list.
+The pinned Ladder export originally carried nine candidate records / 19 remainder deaths. The checkpoint audit found a materially different supported allocation:
+- D=53 across the nine candidate incidents.
+- Eight genuinely partial records retain 14 deaths outside P through Dec. 20.
+- Nova Vodolaha is fully included (six of six).
+- The 421→609 bridge has 88 additive transitions totalling +188; withdrawn/overlapping summary rows are excluded from the sum. No candidate incident ID appears in an additive transition.
 
-## 5. Izium and Zimin
+The included 39 and remainder 14 are sums across each incident's own last defensible evidence boundary (P=421 or P=427), not a single common-date public checkpoint. The 14 remainder deaths are outside P through P=609.
 
-- **Izium, 5 Dec 2026:** the canonical incident remains one documented death with `scope_classification: unresolved`. Under the approved decision, D=1, A=0 and P=0 while scope is unresolved. This is a current-scope adjudication, not a historical-membership inference.
-- **Zimin:** the incident remains dated 6 October. The known death date is 16 November; first report is 17 November; the legacy ledger-effective date is 18 November. Injury date remains unknown unless established by source. Do not map the legacy field to a new v2 date until the revision/audit meaning is verified.
+Reports:
+- PARTIAL-INCLUSION-AUDIT-2026-12-21.md
+- PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md and .csv
+- PARTIAL-INCLUSION-CROSSWALK-2026-12-21.csv
 
-## 6. Audit limitations and next reports
+The original P1 decision record has not been silently changed. A proposed addendum is available for maintainer review:
+- ../P1-DECISION-RECORD-ADDENDUM-PROPOSED-2026-12-21.md
 
-This preliminary pass has not yet:
-1. completed a human row-by-row classification of all 318 implicit revisions;
-2. reconciled all 61 null-effective revisions to their evidence and historical P checkpoints;
-3. extracted and reconciled the exact nine partial-inclusion incidents / 19 deaths;
-4. inventoried every dated public P checkpoint and its recoverable publication artifact;
-5. certified a current A total.
+## 5. Historical subtotal discrepancies
 
-Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-only. Only after those reports are reviewed should schema implementation or canonical migration begin.
+- Oct. 14–16: two separate one-death historical overstatements are documented; the 121→123 +2 is a scope/method change, not two attributable deaths.
+- Kramatorsk bus: historical P=33 versus current D=30; no explicit -3 P subtraction is evidenced.
+- Kharkiv market: historical P=3 versus current D=2; no explicit -1 P subtraction is evidenced.
+- Chabany temporary inclusion/removal remains a separate P-only event.
 
-**Hard boundary:** No changes to `incidents.json`, `incident.schema.json`, legacy revision objects, `ledger_effective_at`, CSV/JSON exports, dashboard totals, Ladder or Black Square.
+No arithmetic subtraction from current P is authorized by these findings.
 
+## 6. Izium and delayed deaths
 
-## Consolidated revision review status
+- Izium, Dec. 5: one documented death remains scope unresolved; D includes it, while A/P contributions remain zero pending scope adjudication. This is not a historical-membership question.
+- Nine delayed-death revisions represent ten deaths. Four later deaths have supported P inclusion; three later Lozova deaths and three later Chornomorsk market deaths remain outside P through P=609. Preserve event, injury, death, report, ledger-entry and P-effective dates separately; unknown death dates remain null.
 
-- [318-row implicit revision review status register](IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.md) and [CSV](IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv). This is a read-only consolidation of the existing subaudits, not final legacy revision_type adjudication.
-- Corrected candidate split: 249 initial records, 56 ordinary numeric increases, 9 delayed-death revisions (10 deaths), 3 downward corrections, 1 same-value correction.
-- [Partial-inclusion carry-forward review through P=609](PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md) documents the nine candidate cases without assigning any deaths to unallocated aggregates.
-- [Historical 148→167 checkpoint bridge](P-148-167-BRIDGE-2026-12-21.md) identifies the two Chernihiv deaths previously absent from the revision-only crosswalk.
+## 7. Decision and migration gates
 
+The audit does not authorize schema implementation or migration. The remaining gates are:
+1. maintainer review of P1-DECISION-RECORD-2026-12-21.md and the proposed addendum;
+2. approval of the exact schema/sidecar design;
+3. separate migration mapping, preserving source lineage and both indeterminate P memberships;
+4. separate implementation PRs for schema, migration and validators;
+5. downstream exports/publications only after approval and validation.
 
-## Historical P carry-forward findings
+## 8. Hard boundary
 
-- [Oct. 14/16 subtotal discrepancies through P=427](P-OCT14-OCT16-CARRYFORWARD-TO-427-2026-12-21.md) documents two separate +1 historical overstatements, their carry-forward, and the reasons no public-minimum correction is authorized.
-
-
-## Null-date membership closeout — Dec. 21
-
-- Chernihiv Dec. 9 shopping-centre fatality: historical P membership confirmed **excluded** by Stage 371. P=523 through Dec. 9; P=525 on Dec. 10 consists of two Sloviansk deaths. The Chernihiv death is not in either subtotal. Its ledger-effective date remains null because it made no P contribution.
-- Two cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Do not turn either into an exclusion or inclusion without new evidence.
-- Updated the 61-row null-date review and 318-row status register; no canonical data changed.
-
-
-## Unmatched public additions requiring D backfill
-
-- [Sloviansk Dec. 7 death, P=517→518](P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md): two sources support one death; no canonical incident ID assigned pending original-source verification.
+No changes to canonical incidents.json, revision histories, ledger_effective_at, schema, CSV/JSON exports, dashboard totals, chronology, The Ladder or Black Square were made by this read-only audit. PR #382 remains unmerged. Do not merge or publish without explicit user approval.

@@ -482,3 +482,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Oct. 16 Kharkiv market: historical P=3 / current D=2, transition 95→98. Later official correction did not subtract one from the historical subtotal; preserve both values and do not adjust P retrospectively.
 - No canonical data or public totals changed.
 - Next initial-record cohort: Oct. 19 onward; keep the Oct. 14 and Oct. 16 one-death historical overstatements distinct.
+
+
+### P1 Oct. 22 121→123 attribution corrected by Stage 130 — completed read-only reconciliation
+
+- Report: `fatality-ledger/p1-audit/P-121-123-ATTRIBUTION-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-121-123-ATTRIBUTION-2026-12-21.csv`.
+- Stage 130 supersedes Stage 63/124's preliminary interpretation of 121→123 as an unallocated scope change. The contemporaneous project update at 16:53:38 UTC explicitly attributes +2 to the two people killed in the Zaporizhia private-house strike (OVA post 68556); dashboard commit 93499a33 is timestamped 16:52:18 UTC.
+- Initial two-death revision is matched to P=2 at 121→123. The third victim was reported at 18:22 UTC, after the dashboard commit, and is confirmed excluded from historical P. Null `ledger_effective_at` retained for REV-002.
+- Updated initial-record P review, 318-row status register, 61-row null-date review, P checkpoint inventory and Oct. 14–16 carry-forward report/CSV. No canonical record or public total changed.
+- Next: continue initial-record checkpoint matching from Oct. 19 onward, keeping the two one-death overstatements (Oct. 14 and Oct. 16) separate from the correctly attributed 121→123 Zaporizhia addition.

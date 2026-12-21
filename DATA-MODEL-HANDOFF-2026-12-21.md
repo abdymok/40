@@ -690,3 +690,40 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 ### Safety boundary
 
 All work above is confined to read-only audit artifacts and handoff notes. No canonical `incidents.json`, schema, revision object, `ledger_effective_at`, D/A/P total, export, chronology, dashboard, Ladder or Black Square output was changed. PR #382 remains unmerged. Check the latest workflow runs for the current PR head before describing validation as green. Do not merge or publish without explicit user approval.
+
+
+---
+
+## P1 evidence-limit closeout and documentation consistency sweep — Dec. 21, 2026
+
+The 318-row P register is closed at the disposition level: 249 initial records and 69 later revisions all have explicit P dispositions or bounded historical outcomes. This is not comprehensive source-content certification of every initial record, not certification of A, and not final semantic revision-kind assignment.
+
+### Two remaining historical-membership cases
+
+The only explicit P membership indeterminacies are:
+- Oct. 8 Kyiv morning fatality: distinct from the Solomiansky shop deaths, but inclusion in the rounded ≈80 Oct. 11 selected subtotal cannot be established.
+- Nov. 12 Bilenke fatality: incident death established, but no victim-level crosswalk to the 288→292 public increment or unrounded subtotal has been recovered.
+
+Both remain INDETERMINATE with null ledger_effective_at. The evidence review is closed at the current source boundary; reopen only on the specific evidence listed in `fatality-ledger/p1-audit/P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md`.
+
+### Updated decision proposal
+
+Created `fatality-ledger/P1-DECISION-RECORD-ADDENDUM-PROPOSED-2026-12-21.md` for review; the original decision record remains unchanged. It proposes:
+- distinguish pinned snapshot D=658/P=608 from current-main D=659/P=609 through Dec. 20;
+- replace the candidate nine/19 partial-inclusion allocation with the evidence-supported eight partial / 14 remainder plus one fully included Nova Vodolaha result;
+- retain the two indeterminate P memberships;
+- keep A uncertified until the approved scope adjudication/migration process.
+
+### Documentation consistency
+
+Refreshed:
+- `fatality-ledger/p1-audit/README.md`;
+- `INITIAL-RECORD-P-REVIEW-CLOSEOUT-2026-12-21.md`;
+- `NULL-EFFECTIVE-DATE-AUDIT-2026-12-21.md`;
+- `IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.md` and its CSV.
+
+The two status-register next actions now point to the evidence-limit reopening conditions, not the already-completed post-421 bridge.
+
+### Next action
+
+Maintainer review of the original P1 decision record and proposed addendum. Do not merge PR #382, edit canonical data, assign final revision kinds, migrate schema, or regenerate public outputs without explicit approval. Current PR-head validation must be checked again after the documentation updates.

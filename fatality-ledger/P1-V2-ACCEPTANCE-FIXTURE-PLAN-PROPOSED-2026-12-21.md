@@ -264,3 +264,15 @@ These scenarios are approved for authoring only. They are not executable fixture
 ## Maintainer approval status — evidence-model fixtures
 
 On 21 December 2026, the maintainer approved the evidence-model proposal, including its SRCV-001–008, CLM-001–005, CSL-001–004, CAS-001–007 and VOC-001–002 scenarios, together with SOBS-001–010. These are approved expected scenario definitions for fixture authoring. They remain synthetic-fixture specifications only: no fixture files have been encoded, no validator has been implemented or run, and no pass result is claimed. Exact error/block codes, JSON Schema and runner remain outstanding; Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 12. Authored synthetic source-observation fixture pack
+
+A first exact synthetic fixture pack has now been authored at `fixtures/v2-evidence-model/source-observation-fixtures-v0.1.0-proposed.json`, with a README documenting scope and limitations. It contains SOBS-001–010 as concrete JSON record sets and expected outcomes. It is authoring output only: `execution_status` is `NOT_RUN`; no schema or validator is frozen; expected categories are provisional and are not stable error codes.
+
+Current triage:
+
+- Candidate record-set cases: SOBS-001, SOBS-002, SOBS-004, SOBS-005, SOBS-007 and SOBS-008.
+- Blocked: SOBS-003 and SOBS-006 pending the issue-record schema and resolvable issue references; SOBS-009 pending a before/after append-only mutation harness; SOBS-010 pending explicit publication-time provenance so a validator can distinguish independently evidenced publication time from copied observation time.
+
+The fixture pack deliberately labels all data synthetic. No case has been executed, no result is reported as passed, and no canonical or production data has been used. The current transitional source-version fields are identified in the pack README as needing reconciliation in the consolidated schema.

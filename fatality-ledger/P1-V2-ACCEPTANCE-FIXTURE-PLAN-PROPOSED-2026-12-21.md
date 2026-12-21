@@ -471,3 +471,8 @@ CI workflow [2141](https://github.com/abdymok/40/actions/runs/50868808015) passe
 ## 38. Bounded typed-reference resolution execution
 
 CI workflow [2145](https://github.com/abdymok/40/actions/runs/50869317973) passed at commit `f164feaa59eadec2a628dfe0fbbca848a68f4c24`. All 11 TREF scenarios matched expected outcomes: two PASS, seven REJECT and two BLOCK. The checker derives ID prefixes from the proposed schema bundle and exercises fixed-target string representation, exact typed-reference objects, field-allowed target types, namespace/type agreement, duplicate logical references, missing targets and targets outside the exact pinned dataset. It applies frozen Decision 151 codes V2-REF-001–005. Production repository/commit/release pin verification is NOT_RUN. The fixture pack remains NOT_RUN; this is bounded synthetic reference-resolution evidence, not production validation.
+
+
+## 39. Pinned bounded validation-run artifact
+
+[Workflow 2157](https://github.com/abdymok/40/actions/runs/50870550967) passed and uploaded a schema-validated `validation_run_report` artifact: [JSON report](https://github.com/abdymok/40/actions/runs/50870550967/artifacts/17466988887). It pins 59 source files, eight schemas and three synthetic vocabulary releases. The report correctly states `overall_state: BLOCKED`; full cross-record, history, domain, authorization/release, migration, append-only and canonical digest gates remain not run. Its fixture inventory records 345 in-scope scenarios, 323 without embedded records, and ten excluded transitional cases. The result digest is null pending an approved canonicalization rule. This report is a bounded CI evidence artifact, not migration certification.

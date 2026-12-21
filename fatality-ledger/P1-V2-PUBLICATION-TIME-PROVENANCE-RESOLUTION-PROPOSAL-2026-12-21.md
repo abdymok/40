@@ -106,3 +106,16 @@ If first-publication time and correction/republication time are independently re
 ## 9. Non-actions
 
 This is a design proposal. No existing source records are altered; no canonical data, production fields, exports, validators, migration, D/A/P values, public outputs, merge or release are changed or authorized. Fixtures authored against this proposal remain synthetic and unexecuted until the design is approved and the schema is frozen.
+
+
+## Maintainer approval record — Decision 128 (21 December 2026)
+
+**Approved.** The maintainer approved the claim-only authoritative publication-time model:
+
+1. Remove `published_at` and `published_date` from the canonical v2 `source` record.
+2. Represent publication time through a `publication_time` claim and its linked `timing_assertion`.
+3. Permit only read-only, reproducible display projections.
+4. Preserve conflicting assertions without automatic winner selection.
+5. Require exact source-version evidence and locators.
+
+This approval authorizes incorporation into the next proposed specification revision, vocabulary registry and fixture/schema work. It does not authorize altering production/canonical records, migrating or deleting legacy fields, changing validators/exports/public outputs, changing D/A/P, merging the PR or releasing. Exact reference typing, timing-evidence reference typing and deterministic projection schema remain implementation/specification details to resolve before schema freeze.

@@ -141,3 +141,8 @@ Seven additional initial records were source-content reviewed: Kramatorsk Oct. 2
 ### Initial-record source-review batch 6 — seven more checked, Dec. 21
 
 Seven additional November initial records were source-content reviewed: Bilenke Nov. 12 (one woman killed; historical P membership remains indeterminate); Horodnia woodworking enterprise Nov. 24 (one 61-year-old man killed); Kramatorsk Nov. 24 (off-duty rescuer Ruslan Pryhodskyi killed); Horodnia sawmill Nov. 25 (one injured man later died in hospital); Bylbasivka post office Nov. 25 (one woman killed); Maslii road attack Nov. 25 (one 42-year-old driver killed, distinct from the separate Dovzhyk car attack); and Kryvyi Rih Nov. 26–27 (one person killed in jet-drone attacks). All seven source trails are now checked. Initial-record source review stands at 193/249, with 56 remaining. The Bilenke P indeterminacy and the sawmill's confirmed P exclusion are unchanged.
+
+
+### Initial-record source-review batch 7 — seven more checked, Dec. 21
+
+Seven additional initial records were source-content reviewed: Sloviansk Nov. 26 FAB-250 strike (one death); Kharkiv Kyivskyi district Nov. 26 private-house strike (one 86-year-old woman, separate from the university-building incident); Komyshany Nov. 26 civilian-vehicle drone strike (one death); Odesa/Odesa district Nov. 26 attack (one 70-year-old man who died in hospital; exact settlement unidentified); Zaporizhia Dnipro district Nov. 26 attack (one death); Chernihiv Nov. 27 enterprise attack (one man later died in hospital; age discrepancy 40/46 preserved); and Nizhyn Nov. 27 enterprise strike (seven deaths, final toll after rescue operations). Initial-record source review stands at 200/249, with 49 remaining. No P disposition or canonical record changed.

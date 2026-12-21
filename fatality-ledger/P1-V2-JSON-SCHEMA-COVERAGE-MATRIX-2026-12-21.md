@@ -110,3 +110,8 @@ The shared infrastructure schema adds structural branches for `issue_event`, `vo
 ## Validation contract and error catalogue
 
 `P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md` defines eight ordered validation phases, deterministic output requirements and 70 proposed stable error codes. Fourteen error-catalogue fixtures are authored. Codes remain proposed; no validator exists or has run. A full pass requires all checks for the declared gate to execute, with no errors, blockers or fatal findings.
+
+
+## Decision 151 — error catalogue freeze
+
+The 70 proposed validation error codes are approved as design catalogue `1.0.0`. Their meanings and severities are stable and cannot be repurposed. New conditions require new codes and a versioned update. The catalogue approval is not validator implementation or execution evidence.

@@ -396,3 +396,8 @@ Ten synthetic fixtures `PATR-001`–`PATR-010` are planned: preparation does not
 ## 32. Authorization validity, revocation and audit fixtures
 
 Ten synthetic fixtures `AVRA-001`–`AVRA-010` are planned: valid exact-scope authorization succeeds; missing authorization is rejected; expired authorization is rejected; authorization revoked before commit is rejected; out-of-scope authorization is rejected; authorization for another checkpoint/artifact/action is rejected; unverifiable authorization is rejected; the audit record binds actor, policy version, grant, time, action and target without secrets; post-commit revocation preserves historical verification while allowing a separate authorized response; and policy changes do not retroactively rewrite the authorization basis of a committed release. These are expected outcomes only, not test results. They remain `NOT_RUN` pending the concrete identity/grant schema, policy-version semantics, clock/trust model, revocation protocol, signature format, stable error codes and executable validator.
+
+
+## 33. Proposed semantic validation contract and stable error-code fixtures
+
+Companion contract: `P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md`. It defines an eight-phase read-only validation pipeline, result envelope, severity/exit-state mapping and 70 proposed stable error codes across structural, reference, source/claim, identity, partition/scope, D/A/P, publication, timing, migration, issue/vocabulary, review and dry-run checks. Fourteen synthetic cases exercise representative code assignment and `PASS`/`FAIL`/`BLOCKED` distinctions in `validation-error-catalogue-fixtures-v0.1.0-proposed.json`. All remain `NOT_RUN`; codes are proposed and not yet frozen or implemented.

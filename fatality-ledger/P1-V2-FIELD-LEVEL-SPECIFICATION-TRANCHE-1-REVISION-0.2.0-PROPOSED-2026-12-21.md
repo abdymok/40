@@ -56,7 +56,7 @@ Source records preserve stable source identity and original metadata. Changes to
 | `observed_at` | string or null | yes | Retrieval/observation timestamp; null if not recorded. Never substitute migration time. |
 | `source_condition` | array of strings | yes | Unique values from `available`, `inaccessible`, `removed`, `corrected`, `retracted`, `archived`. Empty only when condition genuinely unrecorded; explain material unknown through issue record. Multiple conditions may coexist. |
 | `preserved_wording` | string or null | yes | Exact wording only where preserved; null if not captured. |
-| `preserved_copy_ref` | evidence_locator or null | yes | Exact external locator for a retained immutable copy; null only when no retained copy reference is established. The object follows §13.5 of tranche 2. |
+| `preserved_copy_ref` | evidence_locator or null | yes | Exact external locator for a retained immutable copy; null only when no retained copy reference is established. The object follows §13.4 of tranche 2. |
 | `content_hash` | string or null | yes | Hash plus algorithm in `content_hash_algorithm`; only if computed from the retained bytes. |
 | `content_hash_algorithm` | string or null | yes | Algorithm name only when hash exists; both fields null together otherwise. |
 | `supersedes_source_version_id` | string or null | yes | Prior version of the same source, if this is a correction/new observation. |

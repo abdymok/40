@@ -1,0 +1,317 @@
+# P1 fatality ledger v2 — reconciled schema and sidecar design proposal
+
+**Status:** Reconciled technical proposal for maintainer review; not an approved schema and not implementation.  
+**Prepared:** 21 December 2026  
+**Branch:** `p1-v2-migration-contract-2026-12-21`  
+**Related proposal retained unchanged:** `P1-SCHEMA-V2-DESIGN-2026-12-21.md`  
+**Governing contract:** `P1-V2-MIGRATION-CONTRACT-PROPOSED-2026-12-21.md`  
+**Decision log:** `P1-V2-MIGRATION-DECISION-LOG-2026-12-21.md`
+
+This document reconciles the earlier schema proposal with the completed P1 read-only audits and the six maintainer-approved migration-contract decisions. It supersedes the earlier schema proposal **for technical review only**. The earlier file is retained unchanged as provenance. This document does not amend the original P1 decision record or approve its proposed addendum.
+
+No canonical data, schema, validator, export, dashboard, chronology, Ladder or Black Square file is changed by this proposal.
+
+## 1. Governing design invariants
+
+The v2 design must preserve three independent measures:
+
+- **D — documented deaths:** evidence-ledger tolls and their source/revision history.
+- **A — accepted contribution:** the quantity currently accepted under explicit civilian/non-combatant scope adjudication.
+- **P — public minimum:** the quantity actually published at a dated historical checkpoint.
+
+D is not automatically A. A is not P. P is not recalculated from current A. Differences such as D−A, A−P or D−P are diagnostic arithmetic, never case lists or allocation instructions.
+
+The approved architecture has three logical layers:
+
+1. **Evidence ledger:** incident identity, sources, D, event facts and immutable revision provenance.
+2. **Current adjudication:** explicit accepted, excluded and pending quantities; A is derived only from current adjudications.
+3. **Publication history:** append-only records of actual P checkpoints, supported incident attribution, aggregate carry-forward, reconciliation limits and later public corrections.
+
+A current adjudication cannot establish that a death appeared in an earlier P checkpoint. An aggregate checkpoint cannot be decomposed into incident contributions without evidence. Unknown, pending, indeterminate and unreconciled states must not be converted into zero or certainty.
+
+## 2. Reconciliation of the earlier design proposal
+
+The earlier `P1-SCHEMA-V2-DESIGN-2026-12-21.md` contains useful architectural ideas but several factual statements are superseded by the completed P1 audit. The corrected position is:
+
+| Earlier proposal statement | Reconciled position | Required treatment |
+|---|---|---|
+| “Nine existing partial-inclusion incidents / 19 deaths” | Nine candidates, D=53; eight genuinely partial and one fully included; P portions total 39 and remainder outside P totals 14 | Preserve the old 9/19 statement only as legacy provenance; use the reviewed crosswalk and its distinct evidence boundaries |
+| 318 “implicit legacy revisions” | The 318-row status register is 249 initial-record rows plus 69 non-initial implicit revision rows | Map the 69 non-initial rows separately; account for 249 initial rows; do not call all 318 implicit revisions |
+| Nine event-date revisions treated as part of the implicit map | Nine pre-existing `revision_type=event_date` revisions were separately source-audited | Cross-reference them separately; do not fold them into the 69 |
+| 37 exclusions / 24 unexplained null effective dates | The 61 null-effective-date rows classify as 36 exclusions, 12 interim/superseded toll revisions, 2 downward corrections, 2 P-membership indeterminacies, 1 zero-count placeholder and 8 event-date corrections | Use the row-level 61-case inventory; classifications do not authorize field updates |
+| Pinned D=658/P=608 described as the working current baseline | D=658/P=608 is the pinned export snapshot; current main later reached D=659/P=609 through the separate Berislav addition | Every report and fixture must identify its exact source pin and checkpoint; never blend snapshots |
+| “A cannot exceed 657” | No certified v2 A has been computed; the legacy A label is not accepted as a v2 result | Delete the bound; calculate A only after explicit adjudication under approved rules |
+| Seven migration reports | The approved contract requires ten reports and the minimum dry-run fixtures | Ten-report contract controls |
+| `injury_date` in timing cohorts | The register's scope does not track injuries | Do not add an injury-tracking field; retain only death and register/publication timing relevant to a documented fatality |
+
+The earlier design's seven-report sequence, outdated arithmetic and outdated revision/null classifications must not be used as migration instructions. The migration contract and this reconciled proposal control future review.
+
+## 3. Source snapshots and historical totals
+
+These are separate snapshots, not competing versions of one source:
+
+| Snapshot | Source pin | D | P | Meaning |
+|---|---|---:|---:|---|
+| Pinned export used for the nine-candidate crosswalk | `40` commit `2a8a1b427df3280851151e0baef2b522c933884c`; `incidents.json` blob `da015629f6fa6bcf0eef056696ce48c92d430619` | 658 | 608 | Pinned export snapshot |
+| Later current-main checkpoint through Dec. 20 | current-main change includes separate Berislav addition; reported commit `ab8957e728f6972a70b3827cf72414e149dcdbbe` | 659 | 609 | Later checkpoint; not a rewrite of the pinned export |
+
+A is **not certified** for either snapshot. The legacy export's A label must be retained as provenance only and must not populate a v2 adjudicated total.
+
+All migration reports must state the exact source commit, blob IDs, export artifact and D/A/P baseline. Before any future migration, maintainers must reverify that the recorded source pins are still the intended pins.
+
+## 4. Corrected P1 evidence constraints
+
+### 4.1 Nine partial-inclusion candidates
+
+The reviewed crosswalk and the 421→609 carry-forward audit establish:
+
+- Nine original export candidates; D=53 across the nine.
+- Eight genuinely partial incidents and one fully included incident: Nova Vodolaha.
+- P-included portions sum to 39; 14 documented deaths remain outside P through the P=609 checkpoint.
+- The 39/14 totals aggregate incident-level findings at different last-defensible boundaries: P=421 for eight records and P=427 for the Oct. 22 Zaporizhia missile strike. They are **not** a single common-date P checkpoint subtotal.
+- Nova Vodolaha is fully included: five deaths are in the 141 baseline and the sixth enters at 142→143.
+- The three previously labelled unreconciled remainder cases (Izium public-health institution, Dnipro Nov. 3 morning strike and Chornomorsk market) are explicitly excluded at the audited boundary.
+- None of the nine candidate IDs appears in an additive 421→609 transition.
+
+The bridge contains 91 transition rows: 88 additive transitions sum exactly +188; the withdrawn 495→499 +4 row and overlapping 525→537 +12 / 525→557 +32 summary rows are non-additive. The unmatched additive +1 at 517→518 is separately described as a Dec. 7 Sloviansk death, not one of the nine candidates.
+
+These findings constrain P history only. They do not certify A, and they do not authorize canonical scope adjudications.
+
+### 4.2 Historical P indeterminacies and separate attribution exception
+
+Preserve exactly two historical P-membership indeterminacies:
+
+1. Kyiv morning fatality, Oct. 8: death and separation from the three Solomiansky shop victims are established; membership in the rounded Oct. 11 selected-incident subtotal is not.
+2. Bilenke fatality, Nov. 12: death is established; victim-level contribution to the 288→292 public increment cannot be established.
+
+Neither is confirmed included or excluded. Their null legacy `ledger_effective_at` values remain null unless a later, separately evidenced decision authorizes a change.
+
+The Kyiv Sviatoshynsky Dec. 2 record is a **separate incident-attribution exception**: the death is confirmed, but the source trail does not establish attribution to that specific incident. It is not a third P-membership indeterminacy. Preserve its current disposition; do not transfer, subtract or reassign the death during migration.
+
+### 4.3 Other bounded findings
+
+- Izium Dec. 5 Lancet death: D=1; current scope remains pending; no accepted contribution while unresolved; current P1 decision-record disposition is P=0. Represent as pending, not as a resolved exclusion.
+- The 249 initial-record source reviews are complete at the row level: 248 without an unresolved incident-attribution flag; one Sviatoshynsky attribution exception. This is not an exhaustive re-authentication of every source document and does not certify A.
+- The post-P1 Zaporizhia Dec. 2 description issue is an editorial correction candidate only. Preserve the five deaths at the Dniprovsky residential building and one separate Oleksandrivsky death in any later editorial review; do not edit canonical prose as part of schema design.
+- Historical aggregate and partially reconciled P checkpoints remain aggregate/partially reconciled where incident-level membership is not supported. The 421→609 arithmetic bridge does not make every earlier checkpoint fully incident-mapped.
+
+## 5. Proposed logical data model
+
+Exact filenames, JSON property names, requiredness, identifiers, enum spellings and schema versions remain subject to a separate schema approval. The following is a concrete design proposal, not an implementation instruction.
+
+### 5.1 Evidence ledger — existing incident record
+
+Retain the existing incident record as the evidence anchor:
+
+- immutable `incident_id`;
+- existing `documented_deaths` as D;
+- existing `incident_date` as the event/attack date;
+- existing source IDs, source URLs/references and source metadata;
+- original revision objects and legacy values, including `ledger_effective_at`;
+- existing descriptions and attribution/uncertainty notes.
+
+Do not rename or reinterpret existing fields during the first migration. Additive v2 metadata must not erase the original record.
+
+### 5.2 Current scope adjudication
+
+**Proposed incident projection:**
+
+`scope_adjudication` contains the current decision reference and a readable current allocation projection. The projection should identify:
+
+- `status`: `not_assessed`, `pending`, or `adjudicated`;
+- `current_decision_id`: stable identifier, null when no decision exists;
+- `adjudicated_at`: decision date/time, null if not adjudicated;
+- `allocation_coverage`: `complete` or `incomplete`;
+- `allocations`: one or more explicit quantities with stable allocation IDs, disposition, basis/rationale and evidence references;
+- `unallocated_quantity`: derived remainder only when coverage is incomplete; never a disposition and never counted in A.
+
+Each allocation disposition is one of:
+- `accepted` — contributes to current A;
+- `excluded` — documented in D but outside A;
+- `pending` — unresolved and contributes neither to A nor P.
+
+Allocation quantities are positive integers. An allocation may refer to stable fatality-unit IDs only when person-level identity is supported. Otherwise it is a count-based cohort with an explicit basis. Never manufacture individual identities.
+
+For complete coverage, accepted + excluded + pending quantities must equal D exactly. For incomplete coverage, allocated quantities must not exceed D; the remaining quantity is exposed as unallocated/incomplete, not silently assigned to any disposition. A is the sum of accepted quantities in the current valid adjudications only. Pending, excluded and unallocated quantities do not contribute to A.
+
+**Decision history:** each adjudication version needs a stable decision ID, decision timestamp, rationale, evidence references and optional supersedes link. Preserve every prior decision. The exact physical mechanism (embedded immutable history or append-only decision sidecar plus a current incident projection) remains an explicit schema-design choice; whichever is selected must avoid conflicting duplicate authorities and must be validator-enforced.
+
+Do not infer civilian/non-combatant status from age, occupation, silence, location or incident category. The scope rule and evidence must support the decision.
+
+### 5.3 Historical public-minimum record
+
+The proposed append-only checkpoint record (candidate path: `fatality-ledger/public-minimum/checkpoints.jsonl`) represents what was actually published, not current A.
+
+Each checkpoint should carry:
+
+- stable `checkpoint_id`;
+- exact `published_at` timestamp and timezone;
+- `as_of_date` where known;
+- `displayed_total` (the actual P value published);
+- contemporaneous method/version reference;
+- publication evidence (URL, commit, archived artifact or equivalent);
+- explicit opening carry-forward only where documented, with provenance;
+- incident-level contribution entries only where supported by evidence;
+- aggregate/unallocated component information where the displayed total cannot be fully attributed;
+- reconciliation status and explanation.
+
+Recommended reconciliation states: `reconciled`, `partially_reconciled`, `legacy_unallocated`. Do not use a fabricated zero carry-forward where the opening composition is unknown. A reconciled checkpoint must satisfy its documented arithmetic. A partially reconciled checkpoint preserves the actual displayed total and identifies the known and unallocated components without invented incident membership.
+
+**Contribution semantics require a distinction between a checkpoint total and an incident assessment.** A contribution quantity is the evidenced quantity actually included in P. A confirmed exclusion is not an included contribution. A partial incident may have an included quantity and a separately evidenced excluded remainder. An indeterminate membership must remain indeterminate, not be encoded as an included quantity of zero. An unreconciled amount is not synonymous with an exclusion.
+
+For the nine candidates, preserve their incident-specific P evidence boundaries (421 or 427) and the bridge finding that none appears in additive 421→609 transitions. Do not create a fictitious common P=421 or P=609 subtotal of 39 for those records.
+
+### 5.4 Later reassessments and public corrections
+
+A later finding must be represented as a new append-only reassessment event linked to the affected checkpoint/contribution. It records:
+
+- stable reassessment ID and recorded timestamp;
+- original checkpoint/contribution reference;
+- prior state and new finding;
+- new evidence and rationale;
+- whether a public correction was issued;
+- correction publication timestamp/reference and corrected figure, if any.
+
+Never overwrite the original checkpoint. If a correction is published, retain the original as the historical number actually reported and add a new correction/publication event. The exact representation of reassessment and correction events remains subject to schema approval.
+
+### 5.5 Timing fields
+
+Keep distinct, where evidenced and relevant:
+
+- `incident_date`: event/attack date, retained on the parent incident;
+- `death_date`: date of death;
+- `first_reported_at`: first known public report date/time;
+- `ledger_recorded_at`: when the project first entered the death/cohort into the canonical ledger;
+- `accepted_effective_at`: when the quantity began contributing to current A, if applicable;
+- P membership: recorded in the dated publication checkpoint, not inferred from a date field.
+
+Do not add an injury-tracking field. Unknown death/report/recording dates remain null with a reason where available. Do not substitute report date for death date. Preserve legacy `ledger_effective_at` unchanged until its meaning is established row by row; do not silently map it to any v2 timing field.
+
+**Zimin fixture:** preserve event date 6 October, death date 16 November, first report 17 November and legacy ledger date 18 November, subject to the source/audit record. Do not create a new incident for the delayed death. The precise mapping of the old 18 November value remains subject to row-level verification.
+
+## 6. Revision history
+
+Preserve each original revision object, ID, ordering, timestamp, old/new values, reason, source references and legacy `revision_type`. Normalized revision semantics are additive metadata and must not replace legacy values.
+
+Correct inventory counts:
+
+- The P1 status register has 318 rows: 249 initial-record rows plus 69 non-initial implicit revision rows.
+- The nine pre-existing `revision_type=event_date` revisions were separately source-audited; they are not part of the 69 non-initial rows.
+- The proposed 318-row semantic map remains `PROPOSED_NOT_APPROVED`; source review does not itself approve normalized revision kinds.
+- The 61 null-effective-date review is a separate inventory, not a revision-kind map.
+
+The 61 null-effective-date classifications are:
+
+| Classification | Rows |
+|---|---:|
+| Established historical exclusions | 36 |
+| Interim/superseded toll revisions | 12 |
+| Downward corrections | 2 |
+| Historical P-membership indeterminacies | 2 |
+| Zero-count placeholder | 1 |
+| Event-date corrections (eight of the nine typed corrections) | 8 |
+| **Total** | **61** |
+
+The ninth typed event-date correction is Kamianske; its existing `ledger_effective_at=2026-12-15` remains unchanged. All nine typed event-date revisions are source-supported date corrections, not death-count changes or P additions.
+
+These classifications are audit findings, not automatic field updates. In particular, a null effective date does not prove exclusion and must not be populated from event date, report date, revision date or a neighbouring checkpoint.
+
+## 7. Validator model — proposed requirements
+
+Validator implementation is not authorized by this design. The eventual suite should cover:
+
+### Structural checks
+- Versioned validation for incident records, adjudication records and publication sidecars.
+- Unique stable IDs for decisions, allocations, timing cohorts, checkpoints, reassessments and revisions.
+- Every incident/source reference resolves.
+- Valid date/time formats and an explicit timezone policy.
+- Legacy fields and revision objects remain present and unchanged during the compatibility phase.
+
+### Adjudication checks
+- D equals the existing `documented_deaths`.
+- Allocation quantities are positive integers and do not exceed D.
+- Complete adjudications partition D exactly.
+- Incomplete adjudications explicitly expose unallocated quantity and cannot silently count it as accepted.
+- A equals the sum of accepted quantities in current adjudications only.
+- Pending, excluded and unallocated quantities do not contribute to A.
+- Reassessment history is linked and prior decisions remain preserved.
+
+### Historical-P checks
+- Checkpoint references resolve and displayed totals remain the recorded historical P.
+- Only evidenced included quantities contribute to checkpoint composition.
+- Confirmed exclusions, indeterminacies and unreconciled aggregates remain distinct.
+- Fully reconciled composition matches the displayed total, including documented carry-forward.
+- Partially reconciled/unallocated checkpoints retain actual displayed totals and explicit composition limits.
+- Reassessment/correction events never mutate the original checkpoint.
+- Historical P is never recalculated from current A, D−P arithmetic, event dates or current incident records.
+
+### Compatibility/release checks
+- Existing v1 records and consumers remain supported through a separately approved transition.
+- Existing public paths and CSV/JSON consumers remain unchanged until release approval.
+- Ladder inputs and validators remain compatible until a separately approved release pin.
+- No dashboard, chronology, Ladder or Black Square regeneration occurs as part of schema design.
+
+## 8. Mandatory migration preparation inherited from the approved contract
+
+Before any canonical migration, all ten reports must be complete and reviewed:
+
+1. Exact source commits, blobs, export and D/A/P baselines.
+2. Incident-ID preservation; no omissions or duplicates.
+3. Revision mapping: 69 non-initial implicit rows and 249 initial rows accounted for separately; nine typed event-date corrections cross-referenced.
+4. Individual evidence-backed disposition of all 61 null-effective-date rows.
+5. Nine-candidate partial-inclusion report: D=53, eight partial/one full, P=39/14 remainder, separate evidence boundaries and source lineage.
+6. Historical P checkpoint inventory with actual displayed totals, publication evidence, carry-forward and reconciliation limits.
+7. Indeterminacy/exception report: two P-membership indeterminacies, separate Sviatoshynsky attribution exception, Izium pending scope and all other unresolved cases.
+8. Delayed-death timing report, including Zimin, with distinct event/death/report/ledger/A/P timing.
+9. Independent before/after D, A and every P checkpoint arithmetic; explain every difference without balancing adjustments.
+10. Compatibility report for existing public paths, v1 consumers, exports, Ladder inputs and validators.
+
+Minimum dry-run fixtures must include partial and full inclusion; legacy A=53; both historical P indeterminacies; the Sviatoshynsky attribution exception; Izium pending scope; all nine event-date corrections including Kamianske; Zimin; a null date that is an established exclusion; a null date that remains indeterminate; an aggregate-only/partially reconciled checkpoint; and a public correction that leaves the original checkpoint untouched.
+
+Every fixture must assert both the expected preserved state and the prohibited inference it is intended to catch. No canonical migration until all reports and fixtures are complete, reviewed and exceptions explicitly accounted for.
+
+## 9. Open schema decisions for the next review
+
+The six migration-contract decisions are approved. They do **not** approve this exact schema. The following technical choices need review before schema approval:
+
+1. **Decision history storage:** embedded immutable decision history versus append-only decision sidecar plus a current incident projection.
+2. **Incomplete allocation representation:** confirm the distinction between complete partition, explicit pending allocation and unallocated remainder; never invent a residual disposition.
+3. **P checkpoint representation:** settle how checkpoint-level aggregate carry-forward and incident-level inclusion assessments are represented without turning unknown membership into zero.
+4. **P contribution granularity:** confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.
+5. **Reassessment model:** decide whether reassessment and public correction are one event type with a correction flag or separate linked event types.
+6. **Timing granularity:** decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.
+7. **Revision normalization:** approve vocabulary only after the 69-row mapping and all nine typed event-date corrections are cross-referenced; do not infer kinds from numeric changes.
+8. **Schema versioning/compatibility:** define v1/v2 validation period, additive-field policy, migration IDs and rollback strategy.
+9. **Identity policy:** define when fatality-unit IDs are permitted and how count-based cohorts are represented without synthetic identities.
+10. **A calculation scope:** specify treatment of pending and incomplete allocations, and ensure no A total is labelled certified until every required adjudication and validation gate is passed.
+
+These are design questions, not invitations to modify canonical data. They should be resolved in a schema-only review before implementation.
+
+## 10. Explicit non-actions
+
+Until separate approvals are obtained:
+
+- Do not edit canonical `incidents.json` or any revision object.
+- Do not edit `incident.schema.json` or create production sidecars.
+- Do not populate or reinterpret `ledger_effective_at`.
+- Do not calculate or publish a certified v2 A.
+- Do not rewrite historical P checkpoints or change D/A/P totals.
+- Do not edit the original P1 decision record or merge its proposed addendum.
+- Do not change the 249 source-review records, the 69 revision rows or the 61 null-date rows.
+- Do not regenerate the dashboard, chronology, Ladder or Black Square.
+- Do not move/delete existing public export paths or begin P3 physical reorganization.
+- Do not merge PR #382 or PR #383 as a substitute for the separate approvals.
+
+## 11. Approval path
+
+This proposal is ready for technical review, not implementation. The next approvals remain separate:
+
+1. Maintainer review/approval or amendment of the original P1 decision record and proposed addendum.
+2. Maintainer approval of this exact reconciled schema/sidecar design.
+3. Completion/review of all ten read-only reports and dry-run fixtures.
+4. Separate approval of a reversible migration plan with an exact source pin.
+5. Separate implementation PRs for schema, migration and validators.
+6. Independent D, A and P reconciliation.
+7. Explicit release approval before any public output is regenerated.
+
+**The six approved migration-contract decisions govern this proposal. They do not authorize schema implementation, canonical migration, validator changes, PR merge or publication.**

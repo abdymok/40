@@ -1,0 +1,293 @@
+{
+  "fixture_pack": "P1-V2-SOURCE-RELATIONSHIP-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic cases only. Vocabulary pin, exact source-version test dataset, frozen JSON Schema and stable error codes remain open. Expected outcomes are specifications, not test results.",
+  "fixtures": [
+    {
+      "id": "SREL-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "Supported translation with explicit origin-to-translation direction, exact source versions and evidence.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "translated_from",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "Unresolved possible derivation preserves unknown direction and does not classify the pair as independent or dependent.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": null,
+        "source_b_version_id": null,
+        "relationship_type": "derived_from",
+        "direction": "unknown",
+        "relationship_status": "unresolved",
+        "evidence_refs": [],
+        "evidence_locators": [],
+        "rationale": "The sources cover the same report, but no reliable evidence establishes whether one derives from the other.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-003",
+      "expected": "PASS",
+      "category": null,
+      "description": "Shared-origin relationship is undirected.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000003",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": null,
+        "source_b_version_id": null,
+        "relationship_type": "shares_origin_with",
+        "direction": "undirected",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "Both publishers explicitly identify the same originating wire report.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-004",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_SELF_LINK",
+      "description": "A source cannot be related to itself.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "relationship_type": "translated_from",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-005",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_DIRECTION_INVALID",
+      "description": "A directional relationship cannot be encoded as undirected.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "translated_from",
+        "direction": "undirected",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-006",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_SHARED_ORIGIN_DIRECTION",
+      "description": "A shared-origin relationship requires undirected direction.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "shares_origin_with",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-007",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_VERSION_SOURCE_MISMATCH",
+      "description": "A source-version reference must belong to the source on the corresponding side.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "relationship_type": "translated_from",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-008",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_EVIDENCE_REQUIRED",
+      "description": "A supported relationship cannot have no evidence references or locators.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "translated_from",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-009",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_UNKNOWN_TYPE",
+      "description": "Relationship types outside the pinned vocabulary are rejected.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "looks_similar",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "claim_source_link",
+            "record_id": "csl_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    },
+    {
+      "id": "SREL-010",
+      "expected": "REJECT",
+      "category": "SOURCE_RELATIONSHIP_BAD_REFERENCE",
+      "description": "Evidence references must be typed and resolve to an allowed evidence family.",
+      "value": {
+        "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+        "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+        "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+        "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+        "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+        "relationship_type": "translated_from",
+        "direction": "a_to_b",
+        "relationship_status": "supported",
+        "evidence_refs": [
+          "srcv_00000000-0000-4000-8000-000000000001"
+        ],
+        "evidence_locators": [],
+        "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
+        "supersedes_relationship_id": null,
+        "recorded_at": "2026-12-21T10:00:00Z",
+        "recorded_by": "reviewer_1"
+      }
+    }
+  ]
+}

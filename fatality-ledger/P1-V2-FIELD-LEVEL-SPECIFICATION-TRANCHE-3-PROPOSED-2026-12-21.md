@@ -19,9 +19,9 @@ ID: `revision_annotation_id`, prefix `rann_`. Append-only annotation linked to t
 | `incident_id` | string | yes | Existing incident ID. |
 | `legacy_revision_id` | string | yes | Exact legacy revision ID. |
 | `legacy_revision_index` | integer or null | yes | Original index, unchanged; null only if absent in source. |
-| `legacy_old_value_raw` | JSON value | yes | Exact original value and type. |
-| `legacy_new_value_raw` | JSON value | yes | Exact original value and type. |
-| `legacy_effective_at_raw` | JSON value | yes | Exact original value, including null/absence representation. |
+| `legacy_old_value_raw` | `raw_value_capture` | yes | Presence-aware raw capture under Decision 152. |
+| `legacy_new_value_raw` | `raw_value_capture` | yes | Presence-aware raw capture under Decision 152. |
+| `legacy_effective_at_raw` | `raw_value_capture` | yes | Presence-aware raw capture; explicit null and absent remain distinct. |
 | `proposed_revision_kind` | string or null | yes | Proposed normalized kind; null when unmapped. Vocabulary remains subject to approved crosswalk and later specification. |
 | `mapping_status` | enum | yes | `confirmed`, `provisional`, `blocked`, `unmapped`. |
 | `evidence_refs` | array[string] | yes | Exact claim/source-version/review artifact references supporting classification. |
@@ -73,10 +73,10 @@ ID: `legacy_mapping_id`, prefix `lmap_`.
 | `source_record_type` | string | yes | Legacy record family. |
 | `source_record_id` | string | yes | Exact legacy record identifier. |
 | `source_field_path` | string | yes | Exact field path within source record. |
-| `legacy_value_raw` | JSON value | yes | Original value and type, unchanged. |
+| `legacy_value_raw` | `raw_value_capture` | yes | Presence-aware raw capture under Decision 152. |
 | `proposed_target_record_type` | string or null | yes | Proposed v2 target family; null if unmapped. |
 | `proposed_target_field_path` | string or null | yes | Proposed target field; null if unmapped. |
-| `proposed_value_raw` | JSON value | yes | Proposed value, preserving type; null only if no mapping proposed. |
+| `proposed_value_raw` | `raw_value_capture` | yes | Presence-aware proposed value; `absent` means no proposed value, `explicit_null` means JSON null. |
 | `mapping_status` | enum | yes | `confirmed`, `provisional`, `blocked`, `unmapped`. |
 | `evidence_refs` | array[string] | yes | Evidence for proposed mapping. |
 | `rationale` | string | yes | Reasoning and limitations. |
@@ -275,3 +275,20 @@ No migration, dry run, schema implementation, production record creation, canoni
 ## Decision 149 — external artifact locator consistency
 
 Decision 149 applies Decision 130 to all external artifacts referenced by tranche-three records. The public-correction publication reference, migration report/fixture/validator/reconciliation/mismatch outputs, reviewer sign-off and dry-run fixture/output/report/validator/rollback artifacts use `evidence_locator` objects. Internal v2 record IDs remain record references. Bare strings are not permitted for external artifacts.
+
+
+## Decision 152 — raw-value capture wrapper
+
+All tranche-three raw legacy/proposed values use this wrapper:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `presence_state` | enum | yes | `present`, `explicit_null`, `absent`. |
+| `parsed_value` | any JSON value | conditional | Required for `present` and `explicit_null`; must be JSON null for `explicit_null`; omitted for `absent`. Empty string/array/object are valid present values. |
+| `source_commit` | string | yes | Exact immutable source commit/snapshot. |
+| `source_file_path` | string | yes | Exact source file. |
+| `source_record_id` | string | yes | Exact source record. |
+| `source_field_path` | string | yes | Exact field path/JSON Pointer, including the path whose field is absent. |
+| `raw_token_sha256` | lowercase SHA-256 or null | yes | Hash of exact original JSON token bytes where the token exists and can be extracted; null when absent or unavailable. |
+
+The immutable pinned source bytes remain authoritative for exact lexical token spelling. Parsed values do not replace the original bytes. No missing field is represented as null, and no null default is allowed.

@@ -373,3 +373,8 @@ Ten synthetic fixtures `DZSN-001`–`DZSN-010` are planned: completed bounded re
 ## 27. Public-minimum checkpoint and transition fixtures
 
 Ten synthetic fixtures `PMCP-001`–`PMCP-010` are planned: exact published P is preserved as dated checkpoint; P is not recomputed from current D/A; unknown composition remains unknown; later evidence does not rewrite historical composition; addition creates a linked successor checkpoint; withdrawal is explicit and evidenced; correction preserves predecessor and successor values; zero-net reattribution records both component effects; partial composition is not forced to sum; and injury quantities are rejected from P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen checkpoint/transition schemas, component vocabulary, signed-delta rules, publication-reference rules, stable error codes and executable validator.
+
+
+## 28. Signed transition arithmetic fixtures
+
+Ten synthetic fixtures `PSTA-001`–`PSTA-010` are planned: positive addition computes successor correctly; negative withdrawal computes successor correctly; withdrawal below zero is rejected; complete known component deltas reconcile exactly; partial composition retains an explicit unknown residual; zero-net reattribution records offsetting component movements; zero delta without component movement is a no-change transition; fractional or malformed quantities are rejected; duplicate transition application is rejected; and successor mismatch/overflow is rejected. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen numeric bounds, canonicalization, component references, unknown-residual representation, transition idempotency key, stable error codes and executable validator.

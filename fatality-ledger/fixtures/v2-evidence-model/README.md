@@ -224,3 +224,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Decision 156 bounded checker result
 
 [Workflow 2141](https://github.com/abdymok/40/actions/runs/50868808015) passed. All eight JPOI expected outcomes matched using concrete synthetic documents: nested/escaped paths passed; dotted/empty paths, invalid escapes, wildcard/append tokens, leading-zero array indices and unresolved targets were rejected. Production source/target pin verification and transformation execution remain NOT_RUN. The fixture pack's `execution_status` was not changed.
+
+
+## Bounded typed-reference checker result
+
+[Workflow 2145](https://github.com/abdymok/40/actions/runs/50869317973) passed. All 11 TREF expected outcomes matched (2 PASS, 7 REJECT, 2 BLOCK). ID namespace prefixes were loaded from the proposed schema definitions. The checker covered fixed-target strings, typed multi-family objects, field target restrictions, namespace mismatch, duplicates, missing targets and references outside the exact synthetic pin using Decision 151 codes V2-REF-001–005. Production pin integrity remains NOT_RUN; the fixture pack's execution status was not changed.

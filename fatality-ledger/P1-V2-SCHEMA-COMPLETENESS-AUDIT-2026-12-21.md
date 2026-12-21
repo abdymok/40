@@ -368,3 +368,20 @@ A numeric A does not imply certification, and a structural validator passing is 
 **Still open:** exact certification record fields, the formal definition/versioning of the in-scope universe, blocker taxonomy and validation mechanics. This decision does not recalculate or certify A and authorizes no canonical data change, schema implementation, migration, validator change, merge or publication.
 
 **Next specification task:** close the field-level contracts for the record families and invariants, then run the cross-record validator and prohibited-inference fixture review.
+
+
+## 18. Decision 21 — scope-decision and allocation record contract
+
+**Status:** APPROVED (21 December 2026).
+
+The approved field-level contract specifies:
+
+- An append-only scope-decision record with explicit v2 `schema_version`, `record_type=scope_decision`, stable `sdec_` decision ID, existing incident ID, `pending` or `adjudicated` status, complete/incomplete allocation coverage, D snapshot with evidence-ledger provenance, supported-precision decision timestamp, rationale, claim-level evidence references, allocations and optional superseded-decision reference. `not_assessed` means no decision record.
+- Allocation records with stable `alloc_` IDs, accepted/excluded/pending disposition, positive integer quantity, basis, evidence references and only evidence-supported fatality-unit or count-cohort linkage.
+- Complete allocations equal D; incomplete allocations do not exceed D and expose a derived (not independently entered) unallocated remainder.
+- A sums accepted quantities in valid current decisions; incident current pointer/projection matches authoritative decision; supersession chain is unique, acyclic and unbranched.
+- D snapshot provenance must point to the corresponding evidence-ledger state/revision. If unavailable, it stays unknown and is not guessed.
+
+**Still open for full specification:** JSON Schema syntax and serialization details; exact representation of missing/unknown D provenance; edge-case validation for identity links, allocations with no individual/cohort linkage, and consistency between D snapshots and evidence-ledger revisions. These are specification tasks, not permission to infer missing data or create production records.
+
+**Scope boundary:** Decision 21 approves the proposed contract only. No production records, IDs, sidecars, validators, canonical data, implementation, migration, merge or publication are authorized.

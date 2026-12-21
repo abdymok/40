@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "warning": "All domains, text, IDs and timestamps are synthetic. These fixtures are not validated against a frozen JSON Schema. Expected categories are provisional until the stable error catalogue is approved.",
+  "warning": "All domains, text, IDs and timestamps are synthetic. These fixtures are not validated against a frozen JSON Schema. Expected categories are provisional semantic categories, not stable validator error codes. SOBS-003, 006, 009 and 010 are blocked by missing issue schema, mutation harness or publication-time provenance model.",
   "fixtures": [
     {
       "id": "SOBS-001",
@@ -101,9 +101,26 @@
           "language": "en",
           "published_at": null,
           "published_date": "2026-01-01",
-          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
           "created_at": "2026-01-02T00:00:00Z",
           "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "source_condition": [
+            "available"
+          ],
+          "preserved_wording": "Synthetic text for fixture testing only.",
+          "preserved_copy_ref": "fixture://synthetic/source-copy-001",
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:01:00Z",
+          "recorded_by": "actor_synthetic"
         },
         {
           "schema_version": "2.0",
@@ -118,24 +135,9 @@
           "preserved_copy_ref": "fixture://synthetic/source-copy-001",
           "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
           "content_hash_algorithm": "sha-256",
-          "supersedes_source_version_id": null,
-          "recorded_at": "2026-01-02T00:01:00Z",
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-04T00:01:00Z",
           "recorded_by": "actor_synthetic"
-        },
-        {
-          "schema_version": "2.0",
-          "record_type": "source",
-          "source_id": "src_00000000-0000-4000-8000-000000000001",
-          "original_url": "https://example.invalid/synthetic-source",
-          "publisher": "Synthetic Publisher",
-          "title": "Synthetic bulletin",
-          "source_type": "official_bulletin",
-          "language": "en",
-          "published_at": null,
-          "published_date": "2026-01-01",
-          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
-          "created_at": "2026-01-02T00:00:00Z",
-          "created_by": "actor_synthetic"
         },
         {
           "schema_version": "2.0",
@@ -159,9 +161,9 @@
     },
     {
       "id": "SOBS-003",
-      "expected": "PASS",
-      "category": null,
-      "description": "A failed capture is preserved without creating or linking a source version.",
+      "expected": "BLOCK",
+      "category": "ISSUE_REFERENCE_SCHEMA_NOT_AVAILABLE",
+      "description": "Failed capture is correctly represented without a source version, but fixture execution is blocked until issue-reference records and stable references are specified.",
       "records": [
         {
           "schema_version": "2.0",
@@ -190,9 +192,7 @@
           "source_version_id": null,
           "attempt_reference": null,
           "result_note": "Synthetic timeout outcome; no content obtained.",
-          "issue_refs": [
-            "iss_00000000-0000-4000-8000-000000000004"
-          ],
+          "issue_refs": [],
           "recorded_at": "2026-01-02T00:03:00Z",
           "recorded_by": "actor_synthetic"
         }
@@ -299,8 +299,8 @@
     {
       "id": "SOBS-006",
       "expected": "BLOCK",
-      "category": "OBSERVATION_CONDITION_UNRESOLVED",
-      "description": "Condition is unknown and explicitly linked to an issue; no availability is inferred.",
+      "category": "ISSUE_REFERENCE_REQUIRED",
+      "description": "Unresolved condition requires a linked issue; blocked because the issue-record schema is not yet available.",
       "records": [
         {
           "schema_version": "2.0",
@@ -329,9 +329,7 @@
           "source_version_id": null,
           "attempt_reference": null,
           "result_note": "Condition could not be established.",
-          "issue_refs": [
-            "iss_00000000-0000-4000-8000-000000000007"
-          ],
+          "issue_refs": [],
           "recorded_at": "2026-01-02T00:03:00Z",
           "recorded_by": "actor_synthetic"
         }
@@ -471,9 +469,9 @@
     },
     {
       "id": "SOBS-009",
-      "expected": "REJECT",
-      "category": "APPEND_ONLY_HISTORY_VIOLATION",
-      "description": "A later write replaces the earlier observation rather than appending a new record.",
+      "expected": "BLOCK",
+      "category": "APPEND_ONLY_HISTORY_HARNESS_REQUIRED",
+      "description": "Requires a before/after mutation harness to prove that prior observations cannot be deleted or changed; no such runner exists yet.",
       "records": [
         {
           "schema_version": "2.0",
@@ -513,9 +511,9 @@
     },
     {
       "id": "SOBS-010",
-      "expected": "REJECT",
-      "category": "TIME_SEMANTIC_SUBSTITUTION",
-      "description": "Observation timestamp is improperly copied into the source publication date/time assertion.",
+      "expected": "BLOCK",
+      "category": "PUBLICATION_TIME_PROVENANCE_NOT_MODELED",
+      "description": "The current source record has no publication-time provenance field, so a static validator cannot distinguish an independently sourced publication timestamp from one copied from observation time.",
       "records": [
         {
           "schema_version": "2.0",

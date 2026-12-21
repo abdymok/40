@@ -68,3 +68,8 @@ No canonical incidents.json, revision object, schema, sidecar, effective date, D
 ## Initial-record source-review batch 1 — Dec. 21
 
 Eight early initial records were source-content rechecked against contemporaneous reporting: Kramatorsk Oct. 5 ambulance/high-rise death; Pryluky Oct. 7 initial 14-death toll; Kramatorsk Oct. 8 evening FPV car strike; Kramatorsk Oct. 8 initial bus-strike toll; Ivano-Frankivsk Oct. 8 drone-debris death; Synelnykove district Oct. 9 death; Zaporizhia Oct. 9 guided-bomb death; and Sloviansk Oct. 10 death. Source URLs and notes are retained in the row-level status register and proposed map. This does not resolve historical P membership where that remains indeterminate, and it does not change any P disposition.
+
+
+## Initial-record source-review batch 2 — Dec. 21
+
+Seven further initial entries were checked against contemporaneous reporting: Bilenke Oct. 8; Kyiv Oct. 8 morning attack; Kharkiv Kholodnohirskyi Oct. 12; Kyiv Darnytsky Oct. 12; Sloviansk Oct. 17 private-sector strike; Sloviansk Oct. 17 residential high-rise strike; and Kherson Korabelny Oct. 17. The Kyiv morning death is source-confirmed, but its exact site and historical P membership remain indeterminate. No P disposition was changed.

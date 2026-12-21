@@ -70,3 +70,11 @@ This preliminary pass has not yet:
 Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-only. Only after those reports are reviewed should schema implementation or canonical migration begin.
 
 **Hard boundary:** No changes to `incidents.json`, `incident.schema.json`, legacy revision objects, `ledger_effective_at`, CSV/JSON exports, dashboard totals, Ladder or Black Square.
+
+
+## Consolidated revision review status
+
+- [318-row implicit revision review status register](IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.md) and [CSV](IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv). This is a read-only consolidation of the existing subaudits, not final legacy revision_type adjudication.
+- Corrected candidate split: 249 initial records, 56 ordinary numeric increases, 9 delayed-death revisions (10 deaths), 3 downward corrections, 1 same-value correction.
+- [Partial-inclusion carry-forward review through P=609](PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md) documents the nine candidate cases without assigning any deaths to unallocated aggregates.
+- [Historical 148→167 checkpoint bridge](P-148-167-BRIDGE-2026-12-21.md) identifies the two Chernihiv deaths previously absent from the revision-only crosswalk.

@@ -90,3 +90,8 @@ Decision 154 carries the already approved migration Decisions 51 and 52 into tra
 ## 11. Decision 155 — explicit scope-decision approval
 
 Decision 155 adds approval metadata to the scope-decision field contract and requires approved/current decisions with confirmed partitions for A certification. Four additional fixtures cover this. This is new field-level specification material; the original Credis A–D review is not repeated.
+
+
+## 12. Decisions 152–155 — later field-level implementation delta
+
+The post-review field-level work now also applies the prior approved raw-value, legacy mapping, reassessment and A-certification decisions: Decision 152 adds presence-aware raw captures; Decision 153 applies the already approved migration Decision 50 to one-to-many/many-to-one mapping; Decision 154 applies the already approved Decisions 51–52 to reassessment and reproducible A certification; Decision 155 adds explicit approval state to scope decisions. These are new field-level schema expressions and fixture packs, not a reason to repeat the bounded A–D review. No further Credis request has been sent.

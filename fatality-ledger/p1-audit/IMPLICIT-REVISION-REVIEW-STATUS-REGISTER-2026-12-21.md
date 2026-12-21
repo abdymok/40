@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 74 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173), plus six matched in the Nov. 5 checkpoint cohort (P=225→229 and 230→236), including the delayed police-officer deaths, and ten matched in the Nov. 2–4 cohort (P=173→222). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 143 dated initial records require review against earlier P checkpoints and the source evidence.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 83 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173), plus six matched in the Nov. 5 checkpoint cohort (P=225→229 and 230→236), including the delayed police-officer deaths, and ten matched in the Nov. 2–4 cohort (P=173→222). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 134 dated initial records require review against earlier P checkpoints and the source evidence.
 
 ### 56 ordinary numeric increases
 
@@ -102,3 +102,11 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Komyshuvakha contributes P=40 through Nov. 4. Interim 24 and 33 reports are not separate public additions.
 - Dnipro morning strike D=2 but only P=1 is assigned at 207→211; the second death remains unresolved for later P inclusion.
 - Current D=82 and P=49 through Nov. 4 across these ten incidents. The difference is not a permanent-exclusion finding; A remains unassessed.
+
+
+### P1 initial-record P matching — Nov. 5–7 cohort (nine records completed)
+
+- Report/crosswalk: INITIAL-RECORD-NOV5-7-P-MATCH-2026-12-21.md and .csv.
+- Nine initial records (D=12) match P=12: Bilenke +1 and Vilniansk +2 at 222→225; Serhiivka +2, Yasnohirka +2, Putyvl +1, Antonivka +1, Kramatorsk +1 and Sarny +1 within 246→254; Brovary delayed death +1 at 254→256.
+- Komyshuvakha's 43→50→53 source sequence contributes a net +10 at 236→246. The 50 report is interim; no separate +7 is added.
+- Updated nine initial-record rows and eleven revision-status rows. No canonical data or public outputs changed.

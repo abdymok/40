@@ -264,3 +264,8 @@ Approved application of Decision 130 to tranche-three artifact references. Publi
 ## Decision 151 — freeze semantic validation error-code catalogue v1.0 (approved under standing maintainer instruction, 21 December 2026)
 
 Approved the 70 proposed error codes, conditions, stages and severities as catalogue version `1.0.0`. Code meanings/severities cannot be repurposed; new conditions require new codes and a versioned catalogue update; retired codes are never reused. Fixtures/results identify the exact catalogue version. PASS requires all required checks for the declared gate to execute and pass; BLOCKED, NOT_RUN, FAIL and PASS remain distinct. This is design approval only; no validator or test execution is implied.
+
+
+## Decision 152 — explicit legacy raw-value presence and preservation (approved under standing maintainer instruction, 21 December 2026)
+
+Approved explicit raw-value states `present`, `explicit_null` and `absent`. Present values retain parsed JSON type/value including empty values; explicit null is JSON null; absent carries no value payload. These states are not interchangeable. Every capture is bound to exact source commit/snapshot, file, record and field path. Immutable source bytes remain authoritative for exact token spelling; optional raw-token SHA-256 hashes exact source token bytes, not reserialized data. Revision annotations and legacy mappings use this wrapper for all captured raw values. No default null, normalization or mapping overwrites source evidence.

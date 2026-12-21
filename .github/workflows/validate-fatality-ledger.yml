@@ -8,10 +8,11 @@ on:
       - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
+      - 'scripts/run_p1_v2_structural_fixtures.py'
+      - 'tests/test_p1_v2_structural_fixtures.py'
+      - 'requirements-v2-validation.txt'
       - '.github/workflows/validate-fatality-ledger.yml'
   pull_request:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:

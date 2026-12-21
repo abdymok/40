@@ -259,4 +259,23 @@ The maintainer approved the following policy:
 
 **Still open:** exact JSON representation, enum combinations, supersession selection and cycle/branch checks, arithmetic implementation and validator rules. No production adjudication, allocation, canonical data change, schema coding, migration, validator changes, merge or publication is authorized.
 
-**Next design decision:** P checkpoint and contribution model (Decision 15), following the approved order in section 7.
+**Next design decision:** checkpoint transitions, withdrawals and correction semantics (Decision 16), following the approved order in section 7.
+
+
+## 13. Decision 15 — P checkpoint and contribution model
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved the following principles:
+
+- Preserve each actual published P total, its publication date/time at available precision and supporting publication evidence.
+- Record incident-level membership only where evidence supports that checkpoint.
+- Keep checkpoint-specific incremental contributions distinct from cumulative incident membership; cumulative membership is not summed as new additions.
+- Preserve aggregate, unallocated or unreconciled components where incident attribution is unsupported.
+- Explicitly type and evidence withdrawals and public corrections; never silently net them into additions or rewrite original checkpoint facts.
+- Preserve the published total even where its composition is only partially reconciled.
+- Never infer P membership from D, A, event dates, arithmetic residuals or current incident status.
+
+**Still open:** exact checkpoint/contribution/correction fields, transition semantics, aggregate-component representation and validation. No historical P value or membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+**Next design decision:** checkpoint transitions, withdrawals and correction semantics (Decision 16).

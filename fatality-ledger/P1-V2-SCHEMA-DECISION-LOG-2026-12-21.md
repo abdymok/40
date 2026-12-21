@@ -760,3 +760,10 @@ D=0 is a substantive, scoped and time-bounded finding. It must never be inferred
 **Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
 
 P is a dated public reporting checkpoint, not a value derived from D or A. Each checkpoint preserves the exact published minimum, as-of and publication times, publication reference, definition/scope, evidence basis and composition/attribution only to the degree known at that time. Unknown composition stays unknown; later evidence is not retroactively inserted into earlier checkpoints. Additions, withdrawals, corrections and reattributions are explicit append-only transitions linked to the preceding checkpoint, with reason, evidence, quantities and component-level effects. A zero-net reattribution still records both component changes. No transition overwrites history or manufactures P from D/A arithmetic. Injury counts are outside scope. Specification/fixture work only; no public output or production checkpoint is changed.
+
+
+## Decision 141 — signed transition quantities and checkpoint arithmetic
+
+**Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
+
+Use one signed-integer convention: positive adds to P; negative withdraws from P. Each transition records predecessor P, signed total delta and successor P, satisfying `successor_P = predecessor_P + total_delta` and `successor_P >= 0`. Where component composition is complete and known, component signed deltas sum exactly to the total delta. Where composition is partial/unknown, preserve known movements and an explicit unknown/unallocated component effect; do not claim full reconciliation. Reattribution records offsetting component movements and zero total delta where applicable. Quantities are integers; reject fractional, malformed, contradictory or overflowed arithmetic. No inference from D/A or silent historical rewrite. Specification/fixture work only; no public output or production checkpoint is changed.

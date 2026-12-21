@@ -19,11 +19,11 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. Of the 217 dated initial records, 158 now have a resolved P disposition in the initial-record review. Of those, 153 are individually named in the checkpoint inventory and five are reconciled to selected subtotals without a separately named transition. A further 41 have a named checkpoint transition but still need quantity/evidence review; 18 have no named transition yet. These categories sum to 217. A named transition is not, by itself, proof that every death in an incident was included.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; **all 217 now have explicit P dispositions** (196 MATCHED, 19 MATCHED_TO, one HISTORICAL P=, one INCLUDED IN CUMULATIVE). The former 41 named-transition and 18 no-named-transition cases have been adjudicated against the incident crosswalks and dated checkpoint chain. The remaining 32 have null effective dates and remain a separate source/date review; do not conflate them with the completed 217-row P pass. A named transition is not, by itself, proof that every death in an incident was included.
 
 ### 56 ordinary numeric increases
 
-All 56 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; 39 still require exact checkpoint/quantity reconciliation and three are exceptions requiring separate treatment. Fourteen have null effective dates; the null-date review classifies seven as interim/superseded and seven as historical exclusions, with no independent P addition established.
+All 56 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; their P membership/quantity dispositions are now matched to the checkpoint sequence, including the previously open 13 master-map rows. Fourteen have null effective dates; the null-date review classifies seven as interim/superseded and seven as historical exclusions, with no independent P addition established. Legacy effective dates remain evidence inputs, not automatic P certifications.
 
 ### Nine delayed-death revisions / ten deaths
 
@@ -31,7 +31,7 @@ The delayed-death timing crosswalk covers nine revisions representing ten later 
 
 ### Three downward corrections
 
-The source review is complete, but the P effect is not a simple subtraction. The Kramatorsk bus toll of 33 versus the current incident total of 30 remains historically unresolved; the Kharkiv market correction does not authorize a retrospective P subtraction; the Nova Vodolaha 6→5 correction is distinct from its later hospital death. No canonical count or historical P checkpoint is changed here.
+The source review is complete, and the P effects are now explicitly bounded. Kramatorsk bus P=33 remains the historical Oct. 11 public figure although current D=30; no explicit -3 public-minimum transition is evidenced. Kharkiv market P=3 remains the historical Oct. 16 figure although current D=2; no explicit -1 subtraction is evidenced. Nova Vodolaha's 6→5 correction is separate from the later hospital death, which enters P on Oct. 27. These discrepancies are preserved, not arithmetically corrected; no canonical count or historical P checkpoint is changed.
 
 ### One same-value correction
 
@@ -52,11 +52,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 
 ## Next work
 
-1. Complete the initial-record source-content re-audit and exact P checkpoint matching, especially the 172 dated initial records without a named post-421 P match.
-2. Finish the 39 ordinary-increase checkpoint/quantity matches and three exception reviews.
-3. Two null-date membership cases remain formally indeterminate (Oct. 8 Kyiv morning death and Nov. 12 Bilenke). Preserve both null dates; reopen only on new victim-level or unrounded-checkpoint evidence. Chernihiv Dec. 9 is now closed as excluded under Stage 371.
-4. Continue the historical P bridge review for 80→148 and 167→421, including the early Oct. 14 discrepancy.
-5. Only after the review is accepted, propose final revision_kind mappings and schema migration as separate approved steps.
+1. The 217 dated initial-record P dispositions are closed; do not reopen without contradictory source/checkpoint evidence. The 32 null-effective-date initial candidates remain a separate source/date review; source content for all 249 initial entries is not comprehensively re-audited.
+2. The 42 ordinary-increase master-map rows and the 69 non-initial revision rows now have P dispositions or explicit historical-boundary outcomes. The nine-revision / ten-death delayed-death audit remains the timing source of truth.
+3. The nine partial-inclusion cases have been rechecked through P=609. The 421→609 bridge has 88 additive transitions totaling exactly +188; the eight partial records' 14 remainder deaths are not included through P=609. Nova Vodolaha is fully included. See PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
+4. Preserve the two historical subtotal discrepancies: Kramatorsk bus P=33 versus current D=30, and Kharkiv market P=3 versus current D=2. No retrospective P subtraction is evidenced or authorized. Early Oct. 14–16 subtotal anomalies and the 121→123 scope change remain separately documented.
+5. The Oct. 8 Kyiv morning death and Nov. 12 Bilenke remain formally indeterminate in the null-date membership review; preserve both null dates. Chernihiv Dec. 9 remains a confirmed historical exclusion.
+6. Only after user acceptance of the audit should final revision_kind mappings and schema migration be proposed as separate approved steps.
 
 
 ### P1 initial-record P matching — Oct. 26–28 cohort (eight records completed)

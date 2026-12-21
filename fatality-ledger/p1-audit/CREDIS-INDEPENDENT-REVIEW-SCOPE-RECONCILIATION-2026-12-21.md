@@ -80,3 +80,8 @@ Decision 152 and the updated tranche-three schema add a presence-aware wrapper f
 ## 9. Decision 153 — legacy mapping implementation delta
 
 Decision 153 applies the already approved migration Decision 50 to the new tranche-three field-level contract. It adds a per-destination one-to-many structure, independently reviewed many-to-one reconciliation, explicit collision rejection, deterministic/testable transformations and protected identity/D/A/P/scope boundaries. Ten new fixtures are authored. This field-level implementation detail is new material outside the pinned A–D review artifacts; the original A–D request is not repeated.
+
+
+## 10. Decision 154 — reassessment/A-certification implementation delta
+
+Decision 154 carries the already approved migration Decisions 51 and 52 into tranche-three field contracts. It adds the exact reassessment dispositions and pinned, reproducible A-certification input/output model. Ten new fixtures cover the rules. The prior A–D review is not repeated; these detailed field-level implementations are new material outside its pinned artifact set.

@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
+  "title": "P1 v2 issue-event and vocabulary infrastructure schemas",
+  "description": "Proposed structural schemas for issue_event, vocabulary_entry and the vocabulary_release_manifest artifact shape. Event sequencing, projection replay, payload-by-kind rules, append-only enforcement, vocabulary release pinning, uniqueness, immutable definitions and canonical hash verification require semantic validation. Manifest content_hash may remain null only while the release is not frozen.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/issue_event"
+    },
+    {
+      "$ref": "#/$defs/vocabulary_entry"
+    },
+    {
+      "$ref": "#/$defs/vocabulary_release_manifest"
+    }
+  ],
+  "$defs": {
+    "issue_event": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "issue_event"
+        },
+        "issue_event_id": {
+          "type": "string",
+          "pattern": "^issev_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "issue_id": {
+          "type": "string",
+          "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "event_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vocabulary_release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "occurred_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prior_event_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^issev_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "change": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_hash": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-fA-F0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "issue_event_id",
+        "issue_id",
+        "sequence",
+        "event_kind",
+        "vocabulary_release_id",
+        "occurred_at",
+        "recorded_at",
+        "actor_id",
+        "prior_event_id",
+        "change",
+        "evidence_refs",
+        "rationale",
+        "event_hash"
+      ],
+      "additionalProperties": false
+    },
+    "vocabulary_entry": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "vocabulary_entry"
+        },
+        "vocab_entry_id": {
+          "type": "string",
+          "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "vocabulary_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inclusion_notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exclusion_notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "active",
+            "deprecated"
+          ]
+        },
+        "introduced_in": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersedes_entry_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "vocab_entry_id",
+        "vocabulary_name",
+        "code",
+        "definition",
+        "scope",
+        "inclusion_notes",
+        "exclusion_notes",
+        "status",
+        "introduced_in",
+        "supersedes_entry_id",
+        "approval_ref",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "vocabulary_release_manifest": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "vocabulary_release_manifest"
+        },
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "vocabulary_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entry_ids": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                }
+              }
+            },
+            "required": [
+              "vocabulary_name",
+              "entry_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "content_hash": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "record_type",
+        "release_id",
+        "entries",
+        "content_hash"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

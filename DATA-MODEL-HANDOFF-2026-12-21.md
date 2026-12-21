@@ -652,3 +652,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Lozova D=5/P=2 through421; three later hospital deaths remain excluded from 148 and421.
 - Six initial rows, six status rows and one checkpoint-inventory row updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: address the remaining historical subtotal anomalies, especially Oct. 14/16 and the Oct. 20 Chabany temporary inclusion/removal.
+
+
+### P1 historical subtotal anomalies — Oct. 14 and Oct. 16 (read-only finding)
+
+- Stage 122 reconstructs 82→92: 82→85 adds +3 to the displayed subtotal although only one new death is distinct (two Desniansky deaths are repeated); 85→89 adds +4 although five distinct deaths are described (third Desniansky +1 and Lutsk +4); 89→90 adds the second Holosiivsky death +1; 90→92 adds two Lutsk deaths +2. Distinct additions total nine; displayed P rises ten. Conditional on the ≈82 baseline, P≈92 is one above the ≈91 distinct-death arithmetic.
+- Stage 124 separately confirms the Oct. 16 Kharkiv market update added P=3 while current incident D=2; no -1 dashboard correction is recorded.
+- Chabany temporary inclusion/removal and the later 118→121 P-only re-inclusion are separate from these two anomalies.
+- The 121→123 +2 is a scope/method change with no incident allocation; do not assign it to two deaths.
+- The 148→421 bridge is additive and contains no recorded subtraction for either overstatement, but it is not a complete incident roster. No correction to current P=427 is authorized by these findings alone.
+- No canonical incident, effective date, D/A/P total or public output changed. Report: P-HISTORICAL-SUBTOTAL-ANOMALIES-OCT14-OCT16-2026-12-21.md.

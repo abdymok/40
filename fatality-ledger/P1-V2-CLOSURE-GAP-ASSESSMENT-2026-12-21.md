@@ -115,3 +115,8 @@ Decision 153 applies the user's previously approved Decision 50 to the field-lev
 ## Update — approved reassessment and A-certification safeguards encoded (21 December 2026)
 
 Decision 154 applies previously approved migration Decisions 51 and 52. Reassessment now uses the five approved dispositions and preserves prior assessment, evidence, actor and lineage without changing source status or D/A/P. A certification pins exact current approved scope decisions and confirmed partitions, includes a full allocation register, counts accepted allocations only, retains exclusions/pending/unresolved items, records calculation/input/result digests, requires independent reproduction and is invalidated by basis changes. Ten fixtures are authored. Semantic validation remains outstanding; all fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — explicit scope-decision approval state added (21 December 2026)
+
+Decision 155 adds `approval_status`, `approved_at`, `approved_by` and `approval_ref` to scope decisions. Adjudicated status alone does not qualify a decision for certified A. The A-certification schema now requires all pinned decisions to be adjudicated and approved and partitions confirmed. Four fixtures are authored; authority verification/currentness/invalidation remain semantic requirements. Decision 32 remains FAIL / NOT YET COMPLETE.

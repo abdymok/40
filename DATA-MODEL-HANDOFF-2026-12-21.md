@@ -566,3 +566,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Current D across these ten incidents is 82; P through Nov. 4 is 49. The 33 difference is not classified as permanent exclusion; A remains unassessed.
 - Ten initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: continue Nov. 4–6 and later P checkpoints, including delayed deaths and the Komyshuvakha 42→43, 43→50→53 sequence.
+
+
+### P1 initial-record P matching — Nov. 5–7 cohort (nine records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV5-7-P-MATCH-2026-12-21.{md,csv}.
+- Nine initial records (D=12) match P=12: Bilenke +1 and Vilniansk +2 at 222→225; Serhiivka +2, Yasnohirka +2, Putyvl +1, Antonivka +1, Kramatorsk +1 and Sarny +1 within 246→254; Brovary delayed death +1 at 254→256.
+- Komyshuvakha's 43→50→53 source sequence contributes net +10 at 236→246; the 50 report is interim, not an extra +7.
+- Nine initial-record rows and eleven status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 7 onward, with particular attention to the 254→256 delayed-death bridge and subsequent Komyshuvakha revisions.

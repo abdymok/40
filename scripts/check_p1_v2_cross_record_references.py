@@ -59,16 +59,30 @@ def schema_namespaces(schema_dir: Path) -> dict[str, str]:
                 result[family] = match.group(1) + "_"
     return result
 
+PRIMARY_ID_FIELDS = {
+    "count_cohort": "cohort_id",
+    "scope_decision": "decision_id",
+    "p_checkpoint": "checkpoint_id",
+    "p_contribution": "contribution_id",
+    "p_transition": "transition_id",
+    "count_partition": "partition_id",
+    "p_public_correction": "public_correction_id",
+    "a_certification": "certification_id",
+    "migration_reconciliation": "reconciliation_id",
+    "review_signoff": "review_id",
+    "dry_run_manifest": "dry_run_id",
+}
+
+
 def id_field_for(record: dict[str, Any], namespaces: dict[str, str]) -> tuple[str, str] | None:
     family = record.get("record_type")
-    prefix = namespaces.get(family)
-    if not prefix:
+    if not isinstance(family, str) or family not in namespaces:
         return None
-    for key, value in record.items():
-        if key.endswith("_id") and isinstance(value, str) and value.startswith(prefix) and UUID_ID.fullmatch(value):
-            return key, value
+    key = PRIMARY_ID_FIELDS.get(family, f"{family}_id")
+    value = record.get(key)
+    if isinstance(value, str) and value.startswith(namespaces[family]) and UUID_ID.fullmatch(value):
+        return key, value
     return None
-
 
 def walk_values(value: Any, path: str = ""):
     if isinstance(value, dict):

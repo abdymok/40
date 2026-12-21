@@ -199,3 +199,10 @@ On 21 December 2026, the maintainer approved the D=0 and count-partition/allocat
 ## 10. Maintainer approval update
 
 The D=0 evidence rule, explicit empty zero-D partition, empty complete allocation semantics, component cardinality, disjointness, and treatment of unrepresented remainders are approved as design direction for the next tranche-2 revision. This is not implementation approval. Exact field-level contracts, JSON Schema, fixture files, validators and executed test evidence remain outstanding. P checkpoint composition and P-transition semantics are not approved; P-transition composition is specifically blocked until component-level quantities and correction reclassification are represented.
+
+
+## 11. Follow-up: source and claim semantics
+
+The next foundational block has been consolidated in [P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md). It addresses the tranche-1 open points and Decisions 23–26 and 33–35: source/version identity, source condition history, capture provenance, preservation/hash rules, proposition vocabulary, claim atomicity, locators, assessment rationale and vocabulary governance.
+
+This is a decision-ready proposal, not an approved schema contract. In particular, the distinction between source content versions and capture observations may require a separate source_observation record family; that structural choice is deliberately not implemented or silently assumed. The new fixture scenarios remain unencoded and unexecuted. Decision 32 remains FAIL / NOT YET COMPLETE.

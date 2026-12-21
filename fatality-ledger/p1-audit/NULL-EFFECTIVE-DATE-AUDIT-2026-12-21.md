@@ -49,6 +49,6 @@ The CSV retains each original revision ID, values, reason and source IDs. The cl
 
 ## Next
 
-Use this classification to define the migration mapping for the legacy null field. Before schema implementation, complete the 318-entry implicit-revision map and reconcile the public checkpoint composition. Keep `ledger_effective_at` null in legacy data until a separate, approved migration assigns v2 semantics.
+All 61 null-date rows now have reviewed dispositions, and the full 318-row P status register contains no unreviewed or unmapped placeholders. The two historical-membership cases remain indeterminate for the specific reasons recorded in `P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md`. The 421→609 bridge is reconciled arithmetically (+188); this does not resolve earlier aggregate-only membership. Before schema implementation, obtain maintainer approval of the decision record and the separate schema-v2 design/migration plan. Keep `ledger_effective_at` null in legacy data until a separate, approved migration assigns v2 semantics.
 
 **Hard boundary:** read-only audit only. No edits to `incidents.json`, `ledger_effective_at`, schema, exports, dashboard, The Ladder or Black Square.

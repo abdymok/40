@@ -209,3 +209,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Decision 157 bounded semantic fixture checker
 
 `scripts/check_p1_v2_issue_vocabulary_fixtures.py` evaluates the 14 synthetic IVOC scenarios for issue sequence/prior links, projection replay, evidence-backed resolution, exact vocabulary release membership, duplicate codes, immutable definitions and explicit supersession. Storage-level append-only protection and canonical manifest digest verification remain BLOCKED/NOT_RUN where the required harness or canonicalization is absent. The checker does not mutate the fixture pack's `execution_status` field and is not the full v2 semantic validator.
+
+
+## Latest CI result — Decision 157 semantic subset
+
+[Workflow 2135](https://github.com/abdymok/40/actions/runs/50868386002) passed. The structural runner validated eight schema files and 41 branches, checked 112 embedded record instances, and accepted all 11 positive record-bearing scenarios. Across 34 packs it found 344 in-scope scenarios: 322 had no embedded record payload; ten transitional source-observation scenarios were excluded pending reconciliation. The bounded Decision 157 semantic checker matched all 14 outcomes (5 PASS, 7 REJECT, 2 BLOCK). The two BLOCK results preserve the append-only storage harness and canonical digest verification as NOT_RUN. Fixture packs remain NOT_RUN; the full semantic validator remains unimplemented.

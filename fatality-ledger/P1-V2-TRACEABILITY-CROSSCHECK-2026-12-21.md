@@ -206,3 +206,8 @@ The D=0 evidence rule, explicit empty zero-D partition, empty complete allocatio
 The next foundational block has been consolidated in [P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md). It addresses the tranche-1 open points and Decisions 23–26 and 33–35: source/version identity, source condition history, capture provenance, preservation/hash rules, proposition vocabulary, claim atomicity, locators, assessment rationale and vocabulary governance.
 
 This is a decision-ready proposal, not an approved schema contract. In particular, the distinction between source content versions and capture observations may require a separate source_observation record family; that structural choice is deliberately not implemented or silently assumed. The new fixture scenarios remain unencoded and unexecuted. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 12. Shared infrastructure follow-up
+
+The [record-family inventory](P1-V2-RECORD-FAMILY-INVENTORY-2026-12-21.md) consolidates the 22 families named across the current tranches and addenda and separates them from proposed shared infrastructure. The [shared record infrastructure proposal](P1-V2-SHARED-RECORD-INFRASTRUCTURE-PROPOSAL-2026-12-21.md) proposes an append-only `issue_event` family, immutable vocabulary registry/release manifest, and source publication-time provenance. These proposals are not approved as normative schema and must not be represented as implemented. They address dependencies exposed by the source-observation fixture work. Decision 32 remains FAIL / NOT YET COMPLETE.

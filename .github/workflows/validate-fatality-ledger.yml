@@ -1,6 +1,6 @@
 name: Validate fatality ledger
 
-# Bounded fixture checks report evidence and blockers; full v2 certification remains gated.
+# Synthetic fixture dependencies are pinned per scenario; unresolved targets remain blockers.
 
 on:
   push:

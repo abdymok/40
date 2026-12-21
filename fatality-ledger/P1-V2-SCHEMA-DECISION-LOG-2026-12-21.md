@@ -600,3 +600,22 @@ Approved principles:
 **Still open for full specification:** exact claim and claim-source-link JSON fields; claim ID prefix and UUID syntax; proposition-type vocabulary; source-version link cardinality; source-location representation; source wording/content preservation; claim-to-decision/unit/cohort link structure; conflicting-claim grouping; supersession rules; and validation requirements. Exact claim status/assessment record fields and transitions remain separate field-level work.
 
 **Scope boundary:** Decision 34 approves the claim record family and source-link principles only. It does not authorize source re-review, creation or modification of production claims or links, claim reassessment, source changes, adjudication changes, D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+## Decision 35 — claim assessments
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Assessments are explicit records about the evidential support for a claim; they are not source records, claims themselves, scope decisions or fatality allocations.
+- The approved claim-assessment statuses are `supported`, `disputed`, `superseded` and `unresolved`. A status describes the current assessment of that claim, not a universal or permanent truth value.
+- Each assessment is reasoned and evidence-linked, identifies the claim assessed, and records the assessment time at source-supported precision. Missing precision remains unknown; it is not fabricated.
+- Assessment changes are explicit and auditable. A later assessment supersedes or otherwise links to the earlier assessment while preserving its original status, rationale, evidence references and history; no silent in-place rewrite.
+- A superseded claim links to the later claim that supersedes it. The earlier claim and its prior assessments remain preserved. Claim supersession and assessment-record supersession are distinct relationships and must not be conflated.
+- Source condition/status and claim assessment are independent dimensions. A source being available, inaccessible, removed, corrected, retracted or archived does not automatically set a linked claim's assessment status. A source change may prompt reassessment, but does not mechanically validate or invalidate the claim.
+- Repetition, source accessibility, publisher status or source count alone does not establish evidential support. Conflicting and unresolved evidence remains visible and attributable.
+- Claim assessment does not itself allocate deaths to scope, change incident attribution, revise D, alter accepted allocations or A, or change historical/public P. Those effects require separate explicit evidence-ledger or scope/publication decisions under their own rules.
+
+**Still open for full specification:** exact assessment-record JSON fields and ID prefix; allowed status-transition rules; whether and how a current-assessment pointer/projection is represented; rationale and evidence-reference requirements; actor/authority metadata; assessment timestamp precision; explicit links for reassessment and claim supersession; handling of multiple concurrent assessments; and validation rules. No transition is to be inferred solely from source status or numeric change.
+
+**Scope boundary:** Decision 35 approves claim-assessment semantics only. It does not authorize reassessment of existing claims, source re-review or source changes, production assessment records, adjudication changes, D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication.

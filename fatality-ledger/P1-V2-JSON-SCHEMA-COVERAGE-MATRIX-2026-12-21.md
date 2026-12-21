@@ -47,7 +47,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 1. `schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json` — six families: source, source_version, source_observation, claim, claim_source_link, claim_assessment.
 2. `schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json` — three families: source_relationship, source_assessment, incident_identity_decision.
 3. `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` — ten migration-report output variants; these are reports, not ledger record families.
-4. `schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` — seven tranche-two ledger families.
+4. `schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` — eight tranche-two ledger families, including count_partition.
 5. `schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` — append-only publication-attempt events.
 
 ## Status and limits
@@ -83,3 +83,8 @@ The tranche-two schema covers seven families: fatality_unit, count_cohort, scope
 ## Decision 148 reconciliation
 
 The approved count-partition model uses `part_` IDs and one typed `component_refs` array in each scope allocation. Separate `fatality_unit_refs`/`cohort_refs` are superseded. The schema must require `partition_id` on units/cohorts and `count_partition_id` on scope decisions. Cohort/unit non-overlap, partition membership and allocation arithmetic remain semantic validation requirements.
+
+
+## Decision 148 implementation in the proposal
+
+The tranche-two structural schema now includes `count_partition`, requires `partition_id` on fatality units/cohorts and `count_partition_id` on scope decisions, and uses one typed `component_refs` array in each allocation. Ten Decision 148 fixtures are authored. The structural schema cannot prove pairwise disjointness, same-incident ownership, active-partition uniqueness or arithmetic; those remain semantic gates. All fixtures remain NOT_RUN.

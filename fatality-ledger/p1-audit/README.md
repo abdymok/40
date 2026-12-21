@@ -68,7 +68,7 @@ No arithmetic subtraction from current P is authorized by these findings.
 ## 6. Izium and delayed deaths
 
 - Izium, Dec. 5: one documented death remains scope unresolved; D includes it, while A/P contributions remain zero pending scope adjudication. This is not a historical-membership question.
-- Nine delayed-death revisions represent ten deaths. Four later deaths have supported P inclusion; three later Lozova deaths and three later Chornomorsk market deaths remain outside P through P=609. Preserve event, injury, death, report, ledger-entry and P-effective dates separately; unknown death dates remain null.
+- Ten delayed-death revisions represent eleven deaths. Four later deaths have supported P inclusion; seven remain outside P through P=609: three later Lozova deaths, three later Chornomorsk market deaths and the second Kherson Korabelny death. Preserve event, injury, death, report, ledger-entry and P-effective dates separately; unknown death dates remain null.
 
 ## 7. Decision and migration gates
 
@@ -89,9 +89,9 @@ Created a complete 318-row proposed map:
 - PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
 - PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
 
-Proposed counts: 249 initial_record; 56 fatality_count_increase; nine delayed_death; three fatality_count_decrease; one source_evidence_update. All rows remain PROPOSED_NOT_APPROVED.
+Proposed counts: 249 initial_record; 55 fatality_count_increase; ten delayed_death; three fatality_count_decrease; one source_evidence_update. All rows remain PROPOSED_NOT_APPROVED.
 
-The 56 upward revisions are split by source review: 32 source-content reviewed; 24 have only row inventory/reason/source references and require source-content review before migration. One of those 24 (Kherson Korabelny, Oct. 17 REV-002) is separately flagged TIMING_REVIEW_REQUIRED because a second death was reported after the attack and the row is absent from the nine-case delayed-death timing crosswalk. Do not finalize that kind until the actual death date is established.
+The 55 ordinary upward revisions are split by source review: 32 source-content reviewed; 23 have only row inventory/reason/source references and require source-content review before migration. The Korabelny REV-002 has been moved to delayed_death after source verification and is now included in the ten-row timing crosswalk.
 
 The eight event-date corrections in the 61-row null-effective-date review already have explicit legacy revision_type=event_date and are outside the 318 implicit-type map. Keep their classification separate.
 

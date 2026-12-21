@@ -15,6 +15,7 @@ This inventory consolidates the record families currently named across the three
 | `source_version` | `srcv_` / `source_version_id` | 1 | Immutable retained/evidenced content state | Remove/deprecate `observed_at` and version-level condition as authoritative; canonical byte hashing |
 | `source_observation` | `srcobs_` / `source_observation_id` | 1 addendum | Retrieval/inspection/attempt event | Controlled method/outcome registry; issue refs; exact outcome/condition semantics |
 | `source_relationship` | `srrel_` / `source_relationship_id` | 1 addendum | Evidence-linked relationship between two source identities and optional exact versions | Pinned relationship vocabulary; terminal/supersession validation; separate authority/reliability/independence assessments |
+| `source_assessment` | `sasm_` / `source_assessment_id` | 1 addendum | Scoped, qualitative assessment of authority, reliability or independence | Vocabulary pins; scope grammar; subject cardinality; supersession and conflict validation |
 | `claim` | `clm_` / `claim_id` | 1 | Atomic evidence-assessable proposition | Contradiction links; full proposition vocabulary; incident attribution relationship |
 | `claim_source_link` | `csl_` / `claim_source_link_id` | 1 | Exact source-version locator and evidentiary role | Locator registry; source independence/relationship; authority/weight separation |
 | `claim_assessment` | `cas_` / `claim_assessment_id` | 1 | Reasoned, append-only assessment history | Assessment supersession projection; sufficiency and conflict handling |
@@ -35,7 +36,7 @@ This inventory consolidates the record families currently named across the three
 | `review_signoff` | `review_` / `review_id` | 3 | Pinned independent review and outcome | Qualification/independence, privacy, findings and invalidation |
 | `dry_run_manifest` | `dryrun_` / `dry_run_id` | 3 | Pinned dry-run execution and acceptance evidence | Runtime/config pins, reports, actual result hashes and rollback proof |
 
-**Count:** 23 record families are named in the current tranches/addenda, including the approved-design `source_relationship` family. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
+**Count:** 24 record families are named in the current tranches/addenda, including the approved-design `source_relationship` and `source_assessment` families. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
 
 ## B. Shared infrastructure proposed but not yet approved as normative
 
@@ -112,3 +113,7 @@ The maintainer approved a shared `evidence_locator` object for external URLs, Gi
 ## Decision 132 — source assessment family inventory update
 
 Add `source_assessment` (`sasm_` / `source_assessment_id`) as a proposed append-only record family for scoped, qualitative authority, reliability and independence assessments. The family keeps these dimensions separate, evidence-linked and reasoned. It introduces no numeric score or automatic claim weighting. Exact field contract is in tranche-1 successor §16; fixtures and executable schema remain outstanding.
+
+## Decision 132 — source assessment inventory update
+
+`source_assessment` is added as the 24th named family. It records separate, scoped and qualitative authority, reliability and independence assessments. No numeric or ordinal score or automatic claim weighting is introduced.

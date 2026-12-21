@@ -328,3 +328,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - P +4: Voznesenivsky district, Zaporizhia +1; Cherkasy +1; two Saturday Dec. 19 deaths in separate Zaporizhia attacks +2.
 - The shortly-after-midnight DSNS aggregate of three includes the Friday Dec. 18 fatality already counted separately; only two Saturday deaths enter 596→598. The Saturday victims and districts remain unidentified; do not invent finer attribution.
 - Next: 598→608, ten deaths across eight incident records.
+
+
+### P1 public-minimum bridge 598→608 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-598-608-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-598-608-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- Ten deaths across eight records: Veselianka +1 (only new death in the regional four-person toll); Myropillia +2; Kramatorsk +2; Sloviansk +1; Prelesne +1; Adamivka +1; Druzhkivka +1; Kherson Dniprovsky +1 (artillery attribution corrected).
+- Kept aggregate because the Method checkpoint does not establish a reliable within-bridge order. Donetsk Dec. 18 is settlement-split; Dec. 17 Sloviansk is separate from Dec. 18 Sloviansk. Kherson weapon attribution corrected to artillery.
+- Next: 608→609 Berislav, already mapped to a single incident in the inventory.

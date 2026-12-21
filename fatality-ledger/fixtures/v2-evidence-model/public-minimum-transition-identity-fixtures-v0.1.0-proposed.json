@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-PUBLIC-MINIMUM-TRANSITION-IDENTITY-ORDERING-IDEMPOTENCY",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Canonical serialization/digest, key format, concurrency semantics, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "PTIO-001",
+      "expected": "PASS",
+      "category": "IDENTICAL_RETRY_IDEMPOTENT",
+      "description": "Same key and canonical content returns original accepted transition without second application.",
+      "value": null
+    },
+    {
+      "id": "PTIO-002",
+      "expected": "REJECT",
+      "category": "IDEMPOTENCY_KEY_CONTENT_CONFLICT",
+      "description": "Same key is reused with different canonical content.",
+      "value": null
+    },
+    {
+      "id": "PTIO-003",
+      "expected": "REJECT",
+      "category": "TRANSITION_ID_COLLISION",
+      "description": "A distinct transition attempts to reuse an immutable transition ID.",
+      "value": null
+    },
+    {
+      "id": "PTIO-004",
+      "expected": "PASS",
+      "category": "VALID_PREDECESSOR_SUCCESSOR",
+      "description": "Transition applies once to the valid current predecessor and creates its successor.",
+      "value": null
+    },
+    {
+      "id": "PTIO-005",
+      "expected": "REJECT",
+      "category": "STALE_PREDECESSOR",
+      "description": "Transition references a predecessor that is no longer the valid series tip.",
+      "value": null
+    },
+    {
+      "id": "PTIO-006",
+      "expected": "REJECT",
+      "category": "OUT_OF_ORDER_TRANSITION",
+      "description": "A transition is applied before its required predecessor state exists.",
+      "value": null
+    },
+    {
+      "id": "PTIO-007",
+      "expected": "REJECT",
+      "category": "COMPETING_SUCCESSORS",
+      "description": "Concurrent transitions attempt to create competing successors without reconciliation.",
+      "value": null
+    },
+    {
+      "id": "PTIO-008",
+      "expected": "PASS",
+      "category": "CORRECTION_NEW_LINKED_TRANSITION",
+      "description": "Correction creates a new transition ID/key and links to the prior transition.",
+      "value": null
+    },
+    {
+      "id": "PTIO-009",
+      "expected": "PASS",
+      "category": "INDEPENDENT_SERIES_SEPARATE",
+      "description": "Distinct publication series preserve their own identities and histories.",
+      "value": null
+    },
+    {
+      "id": "PTIO-010",
+      "expected": "REJECT",
+      "category": "SILENT_SERIES_HISTORY_MERGE",
+      "description": "Divergent series histories are combined without explicit reconciliation.",
+      "value": null
+    }
+  ]
+}

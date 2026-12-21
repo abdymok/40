@@ -522,3 +522,22 @@ Approved principles:
 **Still open for full specification:** exact reconciliation report schemas and tolerances (where any are legitimate), independent reviewer/authority, validation execution environment and version capture, sign-off record fields, rollback test protocol and release-gate wiring.
 
 **Scope boundary:** Decision 29 approves principles only. No migration has run; no source/target records, D/A/P values, validators or canonical data have changed. No implementation, migration, merge or publication is authorized.
+
+
+## Decision 30 — migration dry-run acceptance criteria
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- A dry run operates only on an exact pinned copy of source data and must not write to canonical files or production records.
+- It produces a complete proposed v2 output plus all ten migration reports required by the approved migration contract.
+- It executes the required dry-run fixtures, including partial allocations, unresolved identity, conflicting evidence, historical P-membership indeterminacy, delayed deaths, legacy revisions and rollback.
+- Prohibited-inference rules are tested as enforced constraints: prohibited mappings or assignments must be rejected, not merely warned about or silently passed through.
+- The dry run is deterministic: the same source pin, migration version and declared configuration produce the same output and report artifacts.
+- The run fails closed if any required report, fixture, validation, reconciliation or provenance item is missing, incomplete or fails its acceptance condition.
+- Dry-run outputs, logs, report versions, fixture results and source/artifact hashes are retained for independent review; a plausible-looking output alone is not evidence of acceptance.
+
+**Still open for full specification:** the exact ten report schemas and their pass conditions, fixture inventory and expected outputs, deterministic comparison method, execution/configuration pinning, failure severity rules and artifact-retention location.
+
+**Scope boundary:** Decision 30 approves acceptance principles only. No dry run has been executed; no canonical data, production records, validators, migration scripts or public outputs have changed. No implementation, migration, merge or publication is authorized.

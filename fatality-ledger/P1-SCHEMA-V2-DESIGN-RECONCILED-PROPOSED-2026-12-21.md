@@ -531,3 +531,18 @@ The maintainer approved the following record-level principles for the two fatali
 - Allocation references must resolve to the appropriate evidence-supported fatality-unit or cohort record; no synthetic identities or unsupported identity linkage.
 
 **Scope boundary:** Decision 22 approves these record principles only. Exact field-level JSON shapes, identity-evidence threshold, cohort basis vocabulary, allocation-to-unit/cohort cardinality, lineage representation and validator mechanics remain specification work. No production units, cohorts or IDs are created; no canonical data, implementation, migration, validators, merge or publication is authorized.
+
+
+## 23. Claim-level evidence model — APPROVED (21 December 2026)
+
+The maintainer approved the following principles for connecting preserved source records to specific evidence claims.
+
+- A source may support multiple distinct claims; it is not treated as one undifferentiated evidence assertion.
+- Each claim identifies the specific proposition it supports, such as a death, quantity, identity, event date, incident attribution or another material fact.
+- Claim-to-source links must identify the relevant supporting passage, statement or source location to the extent available. Missing precision remains explicit; it must not be fabricated.
+- Conflicting or inconsistent claims remain separately visible and attributable to their respective sources. They are not silently selected, averaged or converted into consensus.
+- A source record or source count alone does not establish the truth, sufficiency or acceptance of any claim.
+- Scope decisions, fatality-unit and count-cohort records, and other adjudication records must link to the claim-level evidence relevant to their conclusions.
+- Evidence references must resolve to preserved source records; unresolved references are validation failures or explicitly recorded unresolved items, not grounds for inventing replacement evidence.
+
+**Scope boundary:** Decision 23 approves the claim-level evidence principles only. Exact claim record fields, claim identifiers, source-location representation, claim status vocabulary, many-to-many link structure, conflict-resolution workflow and validator mechanics remain specification work. No claim records, production source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

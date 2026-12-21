@@ -386,3 +386,20 @@ The maintainer approved:
 - Cohort splitting, merging or redistribution requires new evidence and an explicit append-only reassessment preserving prior records and lineage.
 
 **Scope boundary:** Principles approved; exact JSON fields, identity threshold, cohort basis vocabulary, allocation-reference cardinality, lineage representation and validation remain specification work. No production records or IDs, canonical data changes, implementation, migration, validator changes, merge or publication are authorized.
+
+
+## Decision 23 — claim-level evidence model
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved:
+
+- A source may support multiple distinct claims; it is not one undifferentiated evidence assertion.
+- Each claim identifies the specific proposition supported, such as a death, quantity, identity, event date, incident attribution or another material fact.
+- Claim-to-source links identify the relevant passage, statement or source location where available. Missing precision remains unknown rather than fabricated.
+- Conflicting claims remain separately visible and attributable. No silent selection, averaging or manufactured consensus.
+- A source record or source count alone does not establish claim truth, sufficiency or acceptance.
+- Scope decisions, fatality units, count cohorts and other adjudication records link to the claim-level evidence relevant to their conclusions.
+- Evidence references resolve to preserved source records; unresolved references remain explicit and are not replaced by invented evidence.
+
+**Scope boundary:** Principles approved; exact claim fields, IDs, source-location representation, claim status vocabulary, link structure, conflict-resolution workflow and validation remain specification work. No production claim records, source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

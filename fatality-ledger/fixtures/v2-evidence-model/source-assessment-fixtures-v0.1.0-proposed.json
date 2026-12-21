@@ -1,0 +1,340 @@
+{
+  "fixture_pack": "P1-V2-SOURCE-ASSESSMENT-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic cases only. Exact schema, vocabulary pin, reference dataset, stable error codes and executable supersession checks remain open. Expected outcomes are specifications, not test results.",
+  "fixtures": [
+    {
+      "id": "SASM-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "Scoped qualitative reliability assessment with evidence and explicit limitations.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "reliability",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "Authority assessment is scoped to a subject area and a single source.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+        "assessment_dimension": "authority",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "The publisher is an official municipal body competent to state its own operational decisions; this does not establish accuracy on unrelated subjects.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-003",
+      "expected": "PASS",
+      "category": null,
+      "description": "Independence assessment compares two sources and cites an explicit relationship record.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000003",
+        "assessment_dimension": "independence",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000002"
+          }
+        ],
+        "assessment_scope": "Whether these two reports independently originated the same December 2026 incident statement.",
+        "assessment_conclusion": "The two reports are not independent for this statement because a documented syndication relationship links the second to the first.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_relationship",
+            "record_id": "srrel_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-004",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_SCOPE_REQUIRED",
+      "description": "A universal, unqualified trust judgment is not an adequate scope.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "reliability",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Always reliable.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-005",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_NUMERIC_SCORE_FORBIDDEN",
+      "description": "Numeric scores are not permitted as the assessment conclusion.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "reliability",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "Reliability score: 9/10.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-006",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_INDEPENDENCE_SUBJECT_CARDINALITY",
+      "description": "Independence requires exactly two distinct source subjects.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "independence",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-007",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_INDEPENDENCE_EVIDENCE_REQUIRED",
+      "description": "Independence assessment without relationship evidence cannot assert a definitive dependent/independent conclusion.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "independence",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000002"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "These sources are definitely independent.",
+        "assessment_status": "current",
+        "evidence_refs": [],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-008",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_DIMENSION_INVALID",
+      "description": "Authority, reliability and independence cannot be collapsed into a generic trust dimension.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "trustworthiness",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-009",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_BAD_REFERENCE_TYPE",
+      "description": "A source assessment subject must use a typed reference to an allowed record family.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "reliability",
+        "subject_refs": [
+          "src_00000000-0000-4000-8000-000000000001"
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": null
+      }
+    },
+    {
+      "id": "SASM-010",
+      "expected": "REJECT",
+      "category": "SOURCE_ASSESSMENT_SCOPE_LINEAGE_MISMATCH",
+      "description": "A superseding assessment must retain the same dimension, subject and scope lineage.",
+      "value": {
+        "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+        "assessment_dimension": "reliability",
+        "subject_refs": [
+          {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+        "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+        "assessment_status": "current",
+        "evidence_refs": [
+          {
+            "record_type": "source_version",
+            "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          {
+            "record_type": "source_observation",
+            "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+          }
+        ],
+        "evidence_locators": [],
+        "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+        "assessed_at": "2026-12-21T10:00:00Z",
+        "assessed_by": "reviewer_1",
+        "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000099"
+      }
+    }
+  ]
+}

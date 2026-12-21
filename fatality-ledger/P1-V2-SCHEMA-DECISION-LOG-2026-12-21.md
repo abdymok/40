@@ -371,3 +371,18 @@ The maintainer approved this proposed field-level contract:
 - The D snapshot must be traceable to its corresponding evidence-ledger state/revision. If provenance is unavailable, it remains unknown; it is never reconstructed by guesswork.
 
 **Scope boundary:** Contract approval only. JSON Schema syntax, serialization details and remaining edge-case validation belong in the complete specification. No production record/ID/sidecar, canonical data change, validator implementation, migration, merge or publication is authorized.
+
+
+## Decision 22 — fatality-unit and count-cohort record contract
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved:
+
+- An individual `fatality_unit` represents one death only when evidence independently supports that individual fatality. It has the v2 record envelope, stable opaque type-prefixed UUID ID (`funit_`), existing incident reference and claim-relevant evidence references. A public name or other identifying personal detail is not required.
+- A `count_cohort` represents a supported group quantity where individual identities are not independently established. It has the v2 record envelope, stable opaque `coh_` UUID ID, existing incident reference, positive integer quantity, supporting evidence and documented source/count basis.
+- No death may overlap between an individual unit and a cohort.
+- Partial identification is represented as separate evidence-supported individual units plus a cohort for the supported unidentified remainder, without overlap.
+- Cohort splitting, merging or redistribution requires new evidence and an explicit append-only reassessment preserving prior records and lineage.
+
+**Scope boundary:** Principles approved; exact JSON fields, identity threshold, cohort basis vocabulary, allocation-reference cardinality, lineage representation and validation remain specification work. No production records or IDs, canonical data changes, implementation, migration, validator changes, merge or publication are authorized.

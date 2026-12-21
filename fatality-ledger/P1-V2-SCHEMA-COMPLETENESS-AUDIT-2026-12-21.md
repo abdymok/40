@@ -607,3 +607,11 @@ Approved principles:
 This document's original sections 1–8 were written against the earlier ten-/fourteen-decision review stage. Their recommendation to proceed to Decision 15 and their decision-count statements are historical and are not the current completeness finding. Decisions 15–32 have since been approved and recorded.
 
 The current full traceability review is `fatality-ledger/P1-V2-SCHEMA-COMPLETENESS-REVIEW-2026-12-21.md`. It maps Decisions 1–32 to requirement IDs, classifies each requirement's coverage, reconciles the record-family inventory, identifies internal wording conflicts and missing record contracts, and records the Decision 32 outcome as FAIL / NOT YET COMPLETE. Use that review as the current status; do not rely on the earlier recommendation in section 8 as a present-day readiness decision.
+
+## Decision 33 — source and source-version records
+
+**Status:** APPROVED (21 December 2026).
+
+The approved source contract separates stable source identity from immutable source-version/evidence-state records. Existing source IDs and original URLs are preserved; available publisher and source metadata are retained without fabrication. Each version has a stable opaque ID, source link, supported-precision observation/retrieval time, explicit multi-condition source status, and original wording or a reference to preserved content. Snapshot/archive references, hashes and retrieval details are recorded only when actually obtained. Version history is append-only, and claims/historical decisions must point to the exact version relied upon. Later source changes may prompt reassessment but do not automatically rewrite claims, decisions, A or P.
+
+Exact JSON fields, ID prefixes, version identity/deduplication, pointer semantics, multi-condition representation, content preservation, hash rules, lineage and link cardinality remain open. No source re-review, production source/version records, snapshots, hashes, adjudication changes, canonical data, implementation, migration, validator changes, merge or publication are authorized.

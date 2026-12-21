@@ -285,3 +285,8 @@ Seven tranche-two ledger families now have proposed structural schema branches a
 ## Decision 148 — count partition and allocation cardinality
 
 The tranche-two schema now covers `count_partition` as an eighth family and implements the structural part of Decision 148: partition IDs on units/cohorts, count_partition_id on scope decisions, and typed component_refs in allocations. Ten new synthetic scenarios cover partition disjointness, component uniqueness, incomplete/complete arithmetic, allocation cardinality and D=0. All remain NOT_RUN; semantic validation is still required.
+
+
+## Tranche-three governance and migration schema coverage
+
+A proposed structural schema now covers all nine tranche-three record families, with 18 synthetic scenarios. Together with the earlier tranche-one, tranche-two, publication-attempt and report schemas, all 27 listed ledger record families have proposed structural branches. The two shared infrastructure families `issue_event` and `vocabulary_entry` still need frozen schemas. No schema has been meta-validated or fixture-executed; all scenarios remain NOT_RUN.

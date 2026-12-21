@@ -503,3 +503,31 @@ The maintainer approved the following field-level contract for the proposed appe
 - The D snapshot must be traceable to the corresponding evidence-ledger state or revision. If provenance is unavailable, it remains explicitly unknown and must not be reconstructed by guesswork.
 
 **Scope boundary:** This approves the proposed record contract only. It does not authorize production records, IDs, sidecars, validators, canonical data changes, implementation, migration, merge or publication. Any remaining JSON Schema syntax, serialization details and edge-case validation must be resolved in the complete specification before implementation.
+
+
+## 22. Fatality-unit and count-cohort record contract — APPROVED (21 December 2026)
+
+The maintainer approved the following record-level principles for the two fatality representation types referenced by scope allocations.
+
+**Fatality-unit record**
+
+- Represents one individual death only where the evidence independently supports that individual fatality.
+- Carries the required v2 record envelope (`schema_version`, `record_type`) and a stable opaque, type-prefixed UUID identifier (`funit_`).
+- Links to the existing incident ID and claim-relevant evidence references.
+- A person's name or other publicly identifying personal detail is not a prerequisite. The evidence must support the individual death; it need not disclose a public identity.
+
+**Count-cohort record**
+
+- Represents a source-supported group quantity where individual identities are not independently established.
+- Carries the required v2 record envelope and a stable opaque `coh_` UUID identifier.
+- Records a positive integer quantity, existing incident reference, supporting evidence references and documented source/count basis.
+- Does not manufacture person-level identities from an aggregate count.
+
+**Identity, quantity and lineage invariants**
+
+- A death cannot be represented both as an individual fatality unit and within a cohort quantity.
+- Where some individual deaths are independently evidenced and the remainder are not individually identified, represent the supported individual units separately and the remaining supported quantity as a cohort, without overlap.
+- Cohorts may not be split, merged or have quantities redistributed without new supporting evidence and an explicit append-only reassessment that preserves prior records and lineage.
+- Allocation references must resolve to the appropriate evidence-supported fatality-unit or cohort record; no synthetic identities or unsupported identity linkage.
+
+**Scope boundary:** Decision 22 approves these record principles only. Exact field-level JSON shapes, identity-evidence threshold, cohort basis vocabulary, allocation-to-unit/cohort cardinality, lineage representation and validator mechanics remain specification work. No production units, cohorts or IDs are created; no canonical data, implementation, migration, validators, merge or publication is authorized.

@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-CANONICAL-JSON-DIGEST-PROFILE",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": "RFC8785-JCS-SHA256-v1",
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic scenarios only. These fixtures specify the canonical JSON digest profile and are not executed tests. RFC 8785 applies to structured JSON artifacts, not exact source-file byte hashes. Digest-field exclusion and domain separation are profile rules. Strict duplicate-key parsing, RFC 8785 conformance, safe-integer enforcement, cryptographic verification and integration with event, vocabulary, publication and validation-run records remain to be implemented and tested.",
+  "fixtures": [
+    {
+      "id": "CJDP-001",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "Object member ordering produces identical canonical bytes and digest.",
+      "records": []
+    },
+    {
+      "id": "CJDP-002",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "UTF-8 strings are preserved without implicit Unicode normalization.",
+      "records": []
+    },
+    {
+      "id": "CJDP-003",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "Escaped characters are canonicalized according to RFC 8785.",
+      "records": []
+    },
+    {
+      "id": "CJDP-004",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "I-JSON-compatible numeric values serialize deterministically.",
+      "records": []
+    },
+    {
+      "id": "CJDP-005",
+      "expected": "REJECT",
+      "category": "canonicalization",
+      "description": "Duplicate object member names are rejected during strict parsing.",
+      "records": []
+    },
+    {
+      "id": "CJDP-006",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "Explicit null and absent properties remain distinct inputs and produce distinct canonical objects.",
+      "records": []
+    },
+    {
+      "id": "CJDP-007",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "A record's own digest field is excluded from its digest preimage.",
+      "records": []
+    },
+    {
+      "id": "CJDP-008",
+      "expected": "PASS",
+      "category": "canonicalization",
+      "description": "Domain separation prevents identical payload bytes in different record domains from sharing the same domain digest.",
+      "records": []
+    },
+    {
+      "id": "CJDP-009",
+      "expected": "REJECT",
+      "category": "canonicalization",
+      "description": "Numbers outside the permitted interoperable IEEE-754 safe-integer range are rejected where integer semantics are required.",
+      "records": []
+    },
+    {
+      "id": "CJDP-010",
+      "expected": "BLOCK",
+      "category": "canonicalization",
+      "description": "A source-file byte digest is not substituted for a canonical structured-record digest; source-byte verification remains a separate gate.",
+      "records": []
+    }
+  ]
+}

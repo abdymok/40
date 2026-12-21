@@ -1,0 +1,72 @@
+{
+  "fixture_pack": "atomic-publication-transaction-recovery",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Expected outcomes are acceptance criteria, not test results. Concrete transaction/storage consistency model, attempt/state schema, public-pointer mechanism, cleanup/retention policy, stable error codes and executable validator remain open.",
+  "fixtures": [
+    {
+      "fixture_id": "PATR-001",
+      "scenario": "preparation_does_not_expose_candidate",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A prepared/staged candidate is not visible as the current public release and the prior release remains current."
+    },
+    {
+      "fixture_id": "PATR-002",
+      "scenario": "all_required_gates_pass_before_commit",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Commit is permitted only after exact checkpoint, artifact, authorization, evidence, validation and ledger-integrity checks pass."
+    },
+    {
+      "fixture_id": "PATR-003",
+      "scenario": "durable_artifact_and_record_precede_public_switch",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "The complete artifact and release record are durable before the public release state changes."
+    },
+    {
+      "fixture_id": "PATR-004",
+      "scenario": "precommit_failure_preserves_prior_release",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A failure before commit leaves the prior public release current and intact; no partial candidate is exposed."
+    },
+    {
+      "fixture_id": "PATR-005",
+      "scenario": "uncertain_timeout_after_commit_reads_durable_state",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A timeout after a successful commit is resolved by reading authoritative durable state and does not create a duplicate release."
+    },
+    {
+      "fixture_id": "PATR-006",
+      "scenario": "uncertain_timeout_before_commit_preserves_prior",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A timeout with no committed successor leaves the prior release current; no success is inferred from the timeout."
+    },
+    {
+      "fixture_id": "PATR-007",
+      "scenario": "identical_retry_same_attempt_is_idempotent",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Retry with the same attempt identity and identical checkpoint, artifact and authorization binding returns the original outcome without a second publication."
+    },
+    {
+      "fixture_id": "PATR-008",
+      "scenario": "changed_binding_same_attempt_is_rejected",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Reusing an attempt identity with changed content, checkpoint, artifact identity or authorization is rejected."
+    },
+    {
+      "fixture_id": "PATR-009",
+      "scenario": "ambiguous_recovery_state_is_quarantined",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An inconsistent or ambiguous recovery state is not guessed or promoted; it is held for explicit reconciliation."
+    },
+    {
+      "fixture_id": "PATR-010",
+      "scenario": "postcommit_correction_is_new_append_only_event",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A post-commit correction or retraction is a new authorized event linked to the committed release; the original record remains unchanged."
+    }
+  ]
+}

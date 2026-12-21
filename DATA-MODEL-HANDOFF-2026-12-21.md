@@ -345,3 +345,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-608-609-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - One 56-year-old man killed in Berislav at approximately 18:00 Dec. 20; Prokudin reported it Dec. 21 at 11:26. Event/death date Dec. 20; public report and P inclusion Dec. 21. P=608→609 through Dec. 20.
 - No canonical data changed.
+
+
+### P1 partial-inclusion carry-forward review, 421→609 — completed read-only negative-match check
+
+- Report: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
+- CSV: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv.
+- Nine candidates / D=53 / A=53. Last incident-specific boundary: P=421 for eight records, P=427 for Oct. 22 Zaporizhia missile strike. Incident-specific P=39 / remainder 14 at those boundaries; eight partial, Nova Vodolaha fully included.
+- No later named P increment for these nine IDs appears in the P inventory through 609 or in 518→609 post-snapshot increments. 421→518 aggregate carry-forward composition remains unresolved; absence of named increment does not prove no inclusion inside an unallocated aggregate.
+- Do not alter approved nine/19 decision record or infer P=609 allocations. This is a user-review report only; no canonical changes.
+- Next: continue row-by-row review of 318 implicit revisions and unresolved historical P composition.

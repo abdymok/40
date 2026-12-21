@@ -65,22 +65,22 @@ Passing one gate does not automatically pass the next. A reviewer pass does not 
 15. Submit complete package for independent review and record findings/dispositions.
 16. Stop. Await explicit maintainer release authorization before any production adoption.
 
-## 5. Ten required migration reports
+## 5. Ten required migration reports — reconciled to parent contract
 
-The migration contract requires ten reports. Their detailed schemas and acceptance thresholds must be separately specified before G3 can pass. The following is the proposed report inventory; names are placeholders until reconciled to the approved parent contract:
+The authoritative report list is §8 of the parent migration contract on branch `p1-v2-migration-contract-2026-12-21`, file `fatality-ledger/P1-V2-MIGRATION-CONTRACT-PROPOSED-2026-12-21.md` (blob SHA `8376a3688c44ab0ef259daf839297c1445c3ec65`). The exact ten required reports are:
 
-1. **Run manifest and provenance:** source/target pins, code/config/runtime, operator, timestamps and hashes.
-2. **Record inventory:** source and target counts by record family, including missing/extra/duplicate IDs.
-3. **Identity crosswalk:** every source record linked to target record(s), or explicit unmapped/exception state.
-4. **Legacy value preservation:** raw source values and exact target preservation/exception links.
-5. **Revision crosswalk:** 318-row map and separate nine typed event-date corrections, with approval status and source evidence.
-6. **Source/evidence migration:** sources, versions, claims, links and assessments; exact version lineage and unresolved references.
-7. **Fatality/scope reconciliation:** fatality units/cohorts, scope decisions, allocations and D snapshot reconciliation.
-8. **Historical P reconciliation:** checkpoints, contributions, transitions, publication evidence and aggregate/unallocated/indeterminate components.
-9. **Timing/issues/exceptions:** timing assertions, unresolved issues, mapping exceptions and blocker/gate impact.
-10. **Validation, fixture and rollback report:** v1/v2 validators, acceptance fixtures, determinism, write isolation and rollback evidence.
+1. **Source pin report:** exact source commit, blob IDs, source export and D/A/P checkpoint baseline.
+2. **Incident preservation report:** every legacy incident ID accounted for; no silent omissions or duplicates.
+3. **Revision map:** all 69 non-initial implicit revision rows classified with evidence/rationale, with 249 initial-record rows accounted for separately in the 318-row status register; nine event-date corrections separately cross-referenced.
+4. **Null effective-date report:** all 61 rows individually mapped to an evidence-backed disposition; no blanket date filling.
+5. **Partial-inclusion report:** all nine candidate IDs, D=53, eight partial/one full, P=39/14 remainder, checkpoint boundaries and source lineage.
+6. **Historical P inventory:** every recoverable checkpoint, actual published total, contribution evidence, carry-forward, reconciliation status and unresolved composition.
+7. **Indeterminacy/exception report:** both P-membership indeterminacies, the Kyiv Sviatoshynsky attribution exception, Izium pending scope and any other unresolved items.
+8. **Delayed-death timing report:** event, death, report, ledger, A and P timing kept distinct, including the Zimin example. The parent contract's injury-timing wording remains a known defect pending its own correction through PR #383; this plan does not introduce injury fields, injury cohorts or injury tracking.
+9. **Before/after arithmetic report:** D, A and P computed independently, with every difference explained without balancing adjustments.
+10. **Compatibility report:** existing public paths, v1 consumers, CSV/JSON exports, Ladder inputs and validators remain compatible until a separately approved release.
 
-This inventory is not a substitute for checking the parent migration contract's exact ten report names/requirements. G3 remains blocked until that comparison and exact report contracts are complete.
+The list above supersedes the provisional report-name inventory in earlier drafts of this plan. The report schemas, exact output fields, input pins and individual acceptance criteria remain to be specified. The parent contract's §3.4 injury-wording correction remains open and must be resolved through PR #383 before any approval that would imply injury tracking.
 
 ## 6. Reconciliation requirements
 

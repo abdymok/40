@@ -35,3 +35,6 @@ Do not sum `P_quantity_allocated` down the CSV without grouping by `P_allocation
 ## Safety
 
 This is a source/checkpoint crosswalk, not a migration. No canonical incident/revision, legacy effective date, P checkpoint, schema, export, dashboard, Ladder or Black Square changed.
+
+
+**121→123 correction:** PR #374 attributes the +2 to the two deaths in the Oct. 22 Zaporizhia private-house missile strike; the third victim was reported after the dashboard commit and is excluded from P.

@@ -38,6 +38,6 @@ The 148 baseline is not a complete incident roster. It contains the two known on
 
 - Keep the historical Oct. 14 and Oct. 16 discrepancies separately recorded.
 - Do not reduce P=427 or any later published minimum by two.
-- Do not use the 121→123 +2 scope change to balance or assign the discrepancies.
+- Keep the two Zaporizhia deaths separate from the Oct. 14 and Oct. 16 one-death subtotal overstatements; the third Zaporizhia death is excluded from P.
 - Do not alter incidents.json, revision history, ledger_effective_at, scope decisions or canonical exports.
 - The next required work is a complete incident-level reconstruction of the ≈148 baseline and 148→421 carry-forward, including which current-ledger incidents were or were not present. Until then, P remains a historical published subtotal, not a recomputable sum of current incident records.

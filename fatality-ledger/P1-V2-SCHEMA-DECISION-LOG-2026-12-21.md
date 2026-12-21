@@ -222,3 +222,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - A source reference is provenance, not automatic truth or acceptance. Repetition or source count alone is not claim-level assessment.
 
 **Scope boundary:** This approves the principles only. It does not authorize source re-review, changes to source records, new production IDs, adjudication, schema implementation, migration, validators, merge or publication. Exact source-record fields, claim/evidence-link structure and validation rules remain field-level specification work.
+
+
+## Decision 13 — fatality-unit and count-cohort semantics
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Use evidence-backed individual fatality units and count cohorts for deaths whose individual identities are not established.
+
+- Create an individual fatality unit only when evidence independently supports the identity.
+- Represent source-reported groups without individually established members as count cohorts; never invent person-level IDs.
+- If some individuals are identified and a remainder is not, represent the identified units separately and the remainder as a cohort, with no overlap.
+- Enforce that a death cannot be counted both as an individual unit and inside a cohort.
+- Cohort splits, merges or redistributions require new evidence and an explicit append-only reassessment preserving prior state and lineage.
+- Keep source-reported group counts distinct from independently verified individual identities.
+
+**Scope boundary:** This approves principles only. Exact record fields, identity thresholds, overlap/lineage algorithms and validators remain field-level specification work. No production record or ID creation/change, source re-review, schema implementation, migration, validators, merge or publication is authorized.

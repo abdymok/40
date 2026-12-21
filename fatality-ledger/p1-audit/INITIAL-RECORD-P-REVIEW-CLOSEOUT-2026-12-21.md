@@ -2,12 +2,13 @@
 
 ## Result
 
-The initial-record P review is complete for all **217 dated initial records** in the pinned review inventory.
+The initial-record P review is complete for all **249 initial records** in the pinned review inventory: 217 with dated legacy effective dates and 32 with null legacy effective dates.
 
 - 158 records had resolved dispositions before this pass.
 - The remaining 59 have now been assigned explicit P dispositions in the review CSV.
 - Final status count: 196 `MATCHED:`, 19 `MATCHED_TO`, one `HISTORICAL P=`, and one `INCLUDED IN CUMULATIVE`; **217/217 have a disposition**.
-- The revision status register's 217 initial-record rows now carry the same P dispositions.
+- The revision status register's 249 initial-record rows now carry explicit P dispositions.
+- The 32 null-effective-date records are: 24 confirmed exclusions through P=609; five interim/superseded initial tolls with no separate P addition; two historical-membership cases that remain indeterminate; and one zero-count placeholder. No null effective date was filled. See `INITIAL-RECORD-NULL-DATE-P-CLOSEOUT-2026-12-21.md`.
 
 The 59 newly closed rows included both records with named transitions requiring quantity checks and records without a separately named increment. The latter were resolved where the contemporaneous crosswalk and checkpoint chain show that the death was already included in a public aggregate, was backfilled into the incident ledger without a new P addition, or was outside the civilian public minimum because scope remained unresolved. A zero incremental contribution is not automatically a historical exclusion: it may mean the death was already counted in a citywide or cumulative subtotal before its distinct ledger record was added.
 
@@ -28,8 +29,8 @@ The 59 newly closed rows included both records with named transitions requiring 
 
 ## What this does not close
 
-This closes the **initial-record P disposition pass**, not all of P1. It does not certify A, resolve the nine-record/14-death partial-inclusion remainder through aggregate carry-forward, or complete semantic classification of all later revision entries. The 421→518 and later aggregate history remains subject to the explicit limits recorded in the partial-inclusion carry-forward report. Source-content review flags remain separate from P membership. No canonical incident, revision object, `ledger_effective_at`, schema, D/A/P total, export, public chronology, dashboard, Ladder or Black Square was changed.
+This closes the **initial-record P disposition pass**, not all of P1. It does not certify A or comprehensively re-audit the source content of all 249 entries. The eight partial-inclusion cases' 14 remainder deaths have been checked through P=609 and remain outside the public minimum; Nova Vodolaha is fully included. The 421→609 bridge arithmetic is reconciled, but earlier aggregate-only checkpoints remain partially unallocated. Two initial-record memberships (Kyiv morning, Oct. 8; Bilenke, Nov. 12) remain explicitly indeterminate. See `P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md`. Source-content review flags remain separate from P membership. No canonical incident, revision object, `ledger_effective_at`, schema, D/A/P total, export, public chronology, dashboard, Ladder or Black Square was changed.
 
 ## Resume point
 
-Next: complete revision-level P status review for the remaining non-initial revision entries, preserving the separate D/A/P dimensions and the unresolved aggregate boundary for the 14 remainder deaths. Do not reopen the 217 initial-record dispositions without new contradictory source or checkpoint evidence.
+Next: review the evidence-limit report and proposed decision-record addendum; then, only after approval, prepare a separate semantic revision-kind mapping and migration proposal. Do not reopen initial-record P dispositions without new contradictory source or checkpoint evidence.

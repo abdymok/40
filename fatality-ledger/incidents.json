@@ -21244,5 +21244,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED",
+    "incident_date": "2026-12-20",
+    "location": {
+      "settlement": "Berislav",
+      "district": null,
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attack in Berislav at approximately 18:00 on Dec. 20 killed a 56-year-old man, according to Kherson Regional Military Administration head Oleksandr Prokudin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KHERSON-OVA-PROKUDIN-BERISLAV-2026-12-21-1126",
+        "publisher": "Oleksandr Prokudin, head of Kherson Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-21T11:26:00+02:00",
+        "url": "https://t.me/olexandrprokudin/17486",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Prokudin's official Telegram post, published Dec. 21 at 11:26, reports that a Russian drone attack killed a 56-year-old man in Berislav at approximately 18:00 on Dec. 20."
+      }
+    ],
+    "last_verified_date": "2026-12-21",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED-REV-001",
+        "recorded_at": "2026-12-21T11:26:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one documented civilian death in the Dec. 20 Berislav drone attack, confirmed by Prokudin on Dec. 21. The case is distinct from the Nov. 13 Zolota Balka incident involving a different 56-year-old man. The provisional public minimum rises from ≥608 to ≥609 for events through Dec. 20. The report's three injuries are excluded.",
+        "source_ids": [
+          "KHERSON-OVA-PROKUDIN-BERISLAV-2026-12-21-1126"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

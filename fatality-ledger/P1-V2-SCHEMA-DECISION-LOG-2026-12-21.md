@@ -130,11 +130,27 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the candidate vocabulary and the audit-first approach only. It does not approve any individual row classification, change to canonical revision data, validator, migration, merge or publication.
 
+## Decision 8 — schema versioning, compatibility and rollback
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Keep v1 operational and unchanged during migration preparation; introduce v2 as an explicitly versioned schema with separate validators; use a parallel-validation transition; and require uniquely identified, source-pinned, reversible migrations with tested rollback.
+
+**Rules:**
+- Do not alter the meaning of v1 fields or records silently. Preserve v1 as the reference representation throughout migration preparation.
+- Introduce v2 explicitly, with its own schema version and validators.
+- Run v1 and v2 validation in parallel during migration and the transition period. The exact duration and retirement criteria must be documented in the migration plan.
+- Assign every migration a unique migration ID and record the exact source commit (and relevant source artifact identities) from which it was performed.
+- Make migration steps reversible, preserve the source snapshot, and test rollback before any production migration.
+- Do not retire v1 validation until independent D/A/P reconciliation is complete and the maintainer has explicitly approved that retirement.
+- Any compatibility exceptions or records that cannot be represented without inference must be reported, not silently coerced.
+
+**Scope boundary:** This approves the versioning and compatibility principles only. Exact version identifiers, parallel-validation duration, migration-ID format, rollback mechanics and retirement criteria must be specified in the migration plan. No schema implementation, validator change, migration, merge or publication is authorized.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-8. Schema versioning/compatibility: define v1/v2 validation period, additive-field policy, migration IDs and rollback strategy.  
 9. Identity policy: define when fatality-unit IDs are permitted and how count-based cohorts are represented without synthetic identities.  
 10. A calculation scope: specify treatment of pending and incomplete allocations, and ensure no A total is labelled certified until every required adjudication and validation gate is passed.
 

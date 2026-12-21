@@ -1,0 +1,7 @@
+incident_id,event_date,initial_D,initial_P,initial_P_checkpoint,subsequent_revision_P,subsequent_P_checkpoint,final_incident_P_through_2026-10-30,match_status,notes
+UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE,2026-10-29,13,13,148→161,2,"13→14 at 165→167; 14→15 at 167→173",15,matched,"Initial 13 plus two later one-death revisions; do not treat 15 as a new addition."
+UA-CHN-CHERNIHIV-2026-10-29-CENTRAL-DRONE-STRIKE,2026-10-29,2,2,161→163,0,,2,matched,"Two 15-year-old girls; exact +2 transition."
+UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING,2026-10-29,2,2,163→165,1,"2→3 at 165→167",3,matched,"Third death is a revision, not a separate initial incident."
+UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION,2026-10-29,4,4,167→173,0,"fifth death 4→5 not included through 421",4,matched_initial_only,"Fifth employee death is independently verified but excluded from P through 421; effective date remains null."
+UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY,2026-10-29,1,1,167→173,0,,1,matched,"Event date Oct. 29; P inclusion in Oct. 30 snapshot."
+UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO,2026-10-29,1,0,,0,,0,not_in_148_173_later_unresolved,"Separate incident; no inclusion in 148→173. Later P inclusion not established; do not call a permanent exclusion."

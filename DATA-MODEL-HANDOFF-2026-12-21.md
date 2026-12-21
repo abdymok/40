@@ -231,3 +231,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The Sloviansk Dec. 7 death is in P=518 per Method/Stage 353 and Interfax-Ukraine, but no distinct matching record exists in current `incidents.json` or `incident-ledger.csv`. Flag as P-only unmatched; do not invent an ID or merge into another incident. D backfill review required.
 - No canonical data changed.
 - Next: 518→521 (Vinnytsia +3), 521→522 (Zaporizhia +1).
+
+
+### P1 public-minimum bridge 518→522 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-518-522-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-518-522-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +4: Vinnytsia +3 (Dec. 8) and Zaporizhia +1 (Dec. 8 event, reported Dec. 9). Both match current incident records.
+- Prior 517→518 Sloviansk +1 remains P-only unmatched; this bridge does not resolve it.
+- No canonical data changed.

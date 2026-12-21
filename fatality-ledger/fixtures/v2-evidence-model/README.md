@@ -91,3 +91,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `../schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json` provides proposed structural branches for `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`.
 - `core-evidence-record-schema-fixtures-v0.1.0-proposed.json` contains 12 synthetic positive/negative scenarios. All remain `NOT_RUN`.
 - Semantic reference resolution, append-only enforcement, supersession graph integrity, vocabulary release pinning and source-version lineage remain validator responsibilities.
+
+
+## Source relationship, assessment and identity schemas
+
+- `../schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json` provides proposed structural branches for `source_relationship`, `source_assessment` and `incident_identity_decision`.
+- `source-relationship-assessment-identity-fixtures-v0.1.0-proposed.json` contains six synthetic acceptance scenarios. All remain `NOT_RUN`.

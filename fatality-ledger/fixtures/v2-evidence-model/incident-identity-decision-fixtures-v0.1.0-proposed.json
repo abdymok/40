@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-INCIDENT-IDENTITY-DECISION-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Exact nested allocation schema, operation cardinality rules, stable error codes, canonicalization and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "IIDC-001",
+      "expected": "PASS",
+      "category": "EVIDENCE_SUPPORTED_MATCH",
+      "description": "Two separately reported records are explicitly matched with supporting and contradictory evidence considered.",
+      "value": null
+    },
+    {
+      "id": "IIDC-002",
+      "expected": "BLOCK",
+      "category": "IDENTITY_AMBIGUOUS",
+      "description": "Similar date and district are insufficient; retain unresolved candidate.",
+      "value": null
+    },
+    {
+      "id": "IIDC-003",
+      "expected": "PASS",
+      "category": "REJECTED_FALSE_MATCH",
+      "description": "Evidence establishes distinct events; rejection preserves both incidents.",
+      "value": null
+    },
+    {
+      "id": "IIDC-004",
+      "expected": "PASS",
+      "category": "MERGE_LINEAGE_PRESERVED",
+      "description": "Two predecessor incidents map to one successor; predecessor IDs and histories remain resolvable.",
+      "value": null
+    },
+    {
+      "id": "IIDC-005",
+      "expected": "REJECT",
+      "category": "MERGE_MISSING_PREDECESSOR_LINEAGE",
+      "description": "Merge omits a predecessor or makes its history unreachable.",
+      "value": null
+    },
+    {
+      "id": "IIDC-006",
+      "expected": "PASS",
+      "category": "SPLIT_COMPLETE_ALLOCATION",
+      "description": "One predecessor splits into two successors with explicit claim and evidence allocation.",
+      "value": null
+    },
+    {
+      "id": "IIDC-007",
+      "expected": "PASS",
+      "category": "SPLIT_EXPLICIT_UNALLOCATED",
+      "description": "An uncertain claim remains unallocated with a reason rather than being guessed.",
+      "value": null
+    },
+    {
+      "id": "IIDC-008",
+      "expected": "REJECT",
+      "category": "SPLIT_SILENT_CLAIM_LOSS",
+      "description": "A predecessor claim disappears from the allocation record.",
+      "value": null
+    },
+    {
+      "id": "IIDC-009",
+      "expected": "BLOCK",
+      "category": "CONFLICTING_IDENTITY_EVIDENCE",
+      "description": "Materially contradictory evidence leaves identity disputed or unresolved.",
+      "value": null
+    },
+    {
+      "id": "IIDC-010",
+      "expected": "REJECT",
+      "category": "AUTOMATIC_DAP_MUTATION",
+      "description": "An identity operation attempts to alter D, A or P without separate adjudication.",
+      "value": null
+    }
+  ]
+}

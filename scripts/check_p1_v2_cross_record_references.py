@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Resolve schema-identified references among records in each embedded fixture.
+
+This is a bounded cross-record pass over record-bearing fixture scenarios. It
+never consults live production data, repairs inputs, or promotes a fixture pack
+from NOT_RUN. References whose target is outside the scenario dataset are
+reported as blockers rather than silently treated as present.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+UUID_ID = re.compile(r"^[a-z][a-z0-9]*_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
+SEVERITY = {
+    "V2-REF-002": "error",
+    "V2-REF-003": "blocker",
+    "V2-REF-004": "error",
+}
+
+
+def schema_namespaces(schema_dir: Path) -> dict[str, str]:
+    """Read primary ID prefixes from record-family definitions, not hard-coded lists."""
+    result: dict[str, str] = {}
+    for path in sorted(schema_dir.glob("*.schema.json")):
+        schema = json.loads(path.read_text(encoding="utf-8"))
+        for definition in schema.get("$defs", {}).values():
+            if not isinstance(definition, dict):
+                continue
+            props = definition.get("properties", {})
+            record_type = props.get("record_type", {}).get("const") if isinstance(props.get("record_type"), dict) else None
+            if not isinstance(record_type, str):
+                continue
+            candidates = []
+            for key, spec in props.items():
+                if not key.endswith("_id") or not isinstance(spec, dict):
+                    continue
+                pattern = spec.get("pattern")
+                if isinstance(pattern, str):
+                    match = re.match(r"^\^([A-Za-z][A-Za-z0-9]*)_", pattern)
+                    if match:
+                        candidates.append(match.group(1) + "_")
+            # The family ID property is the one whose prefix maps to its own family.
+            own = [prefix for prefix in candidates if prefix.rstrip("_") in {
+                record_type.replace("_", ""), record_type.split("_")[0]
+            }]
+            if len(own) == 1:
+                result[record_type] = own[0]
+            elif candidates:
+                # A property named <family>_id is a common primary-key convention.
+                conventional = record_type.replace("_", "") + "_"
+                matches = [p for p in candidates if p == conventional]
+                if len(matches) == 1:
+                    result[record_type] = matches[0]
+    return result
+
+
+def id_field_for(record: dict[str, Any], namespaces: dict[str, str]) -> tuple[str, str] | None:
+    family = record.get("record_type")
+    prefix = namespaces.get(family)
+    if not prefix:
+        return None
+    for key, value in record.items():
+        if key.endswith("_id") and isinstance(value, str) and value.startswith(prefix) and UUID_ID.fullmatch(value):
+            return key, value
+    return None
+
+
+def walk_values(value: Any, path: str = ""):
+    if isinstance(value, dict):
+        yield path, value
+        for key, child in value.items():
+            yield from walk_values(child, f"{path}/{key}")
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from walk_values(child, f"{path}/{index}")
+
+
+def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dict[str, Any]:
+    fixture_id = str(fixture.get("fixture_id") or fixture.get("id") or "UNIDENTIFIED")
+    records = fixture.get("records")
+    if not isinstance(records, list):
+        return {"fixture_id": fixture_id, "records": 0, "references_checked": 0, "findings": [], "state": "NOT_APPLICABLE"}
+    index: dict[tuple[str, str], int] = Counter()
+    own_ids: set[tuple[str, str]] = set()
+    for record in records:
+        if not isinstance(record, dict):
+            continue
+        family = record.get("record_type")
+        own = id_field_for(record, namespaces)
+        if isinstance(family, str) and own:
+            key = (family, own[1])
+            index[key] += 1
+            own_ids.add(key)
+
+    findings: list[dict[str, str]] = []
+    checked = 0
+    for record_index, record in enumerate(records):
+        if not isinstance(record, dict):
+            continue
+        source_family = str(record.get("record_type", "unknown"))
+        own = id_field_for(record, namespaces)
+        own_id = own[1] if own else None
+        seen_by_array: dict[str, set[tuple[str, str]]] = {}
+        for path, node in walk_values(record):
+            # Explicit typed references: exact two-key object only.
+            if set(node.keys()) == {"record_type", "record_id"}:
+                target_type, target_id = node.get("record_type"), node.get("record_id")
+                if isinstance(target_type, str) and isinstance(target_id, str) and target_id:
+                    checked += 1
+                    expected_prefix = namespaces.get(target_type)
+                    if expected_prefix and not target_id.startswith(expected_prefix):
+                        findings.append({
+                            "code": "V2-REF-002", "severity": SEVERITY["V2-REF-002"],
+                            "fixture_id": fixture_id, "source_record_type": source_family,
+                            "source_record_id": own_id or "", "json_path": path,
+                            "description": f"Typed reference declares {target_type!r} but ID {target_id!r} has a different namespace.",
+                        })
+                        continue
+                    key = (target_type, target_id)
+                    if key not in index:
+                        findings.append({
+                            "code": "V2-REF-003", "severity": SEVERITY["V2-REF-003"],
+                            "fixture_id": fixture_id, "source_record_type": source_family,
+                            "source_record_id": own_id or "", "json_path": path,
+                            "description": f"Typed reference target {target_type}:{target_id} is absent from this fixture's pinned record set.",
+                        })
+                    continue
+
+            # Schema-derived scalar IDs. Their namespace determines the target type.
+            for key, value in node.items():
+                if not isinstance(value, str) or not UUID_ID.fullmatch(value):
+                    continue
+                if value == own_id:
+                    continue
+                matching = [(family, prefix) for family, prefix in namespaces.items() if value.startswith(prefix)]
+                if len(matching) != 1:
+                    continue
+                target_type, _ = matching[0]
+                checked += 1
+                target_key = (target_type, value)
+                if target_key not in index:
+                    findings.append({
+                        "code": "V2-REF-003", "severity": SEVERITY["V2-REF-003"],
+                        "fixture_id": fixture_id, "source_record_type": source_family,
+                        "source_record_id": own_id or "", "json_path": f"{path}/{key}",
+                        "description": f"Schema-namespaced reference target {target_type}:{value} is absent from this fixture's pinned record set.",
+                    })
+
+        # Detect repeated explicit typed references in the same array.
+        def duplicate_scan(value: Any, path: str = "") -> None:
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    if isinstance(child, list):
+                        refs = [
+                            (item.get("record_type"), item.get("record_id"))
+                            for item in child if isinstance(item, dict)
+                            and set(item) == {"record_type", "record_id"}
+                        ]
+                        counts = Counter(refs)
+                        for target, count in counts.items():
+                            if count > 1:
+                                findings.append({
+                                    "code": "V2-REF-004", "severity": SEVERITY["V2-REF-004"],
+                                    "fixture_id": fixture_id, "source_record_type": source_family,
+                                    "source_record_id": own_id or "", "json_path": f"{path}/{key}",
+                                    "description": f"Duplicate logical reference {target[0]}:{target[1]} appears {count} times in one collection.",
+                                })
+                    duplicate_scan(child, f"{path}/{key}")
+            elif isinstance(value, list):
+                for i, child in enumerate(value):
+                    duplicate_scan(child, f"{path}/{i}")
+        duplicate_scan(record, f"/records/{record_index}")
+
+    # Duplicate record identities make target resolution ambiguous.
+    for key, count in index.items():
+        if count > 1:
+            findings.append({
+                "code": "V2-REF-003", "severity": "blocker",
+                "fixture_id": fixture_id, "source_record_type": key[0],
+                "source_record_id": key[1], "json_path": "/records",
+                "description": f"Record identity {key[0]}:{key[1]} occurs {count} times in the pinned fixture dataset.",
+            })
+
+    unique = {(x["code"], x["json_path"], x["description"]): x for x in findings}
+    findings = sorted(unique.values(), key=lambda x: (x["code"], x["source_record_type"], x["source_record_id"], x["json_path"], x["description"]))
+    if any(x["severity"] == "error" for x in findings):
+        state = "FAIL"
+    elif findings:
+        state = "BLOCKED"
+    else:
+        state = "PASS"
+    return {
+        "fixture_id": fixture_id, "records": len(records),
+        "references_checked": checked, "finding_count": len(findings),
+        "state": state, "findings": findings,
+    }
+
+
+def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
+    namespaces = schema_namespaces(schemas_dir)
+    results = []
+    for path in sorted(fixtures_dir.glob("*.json")):
+        pack = json.loads(path.read_text(encoding="utf-8"))
+        if pack.get("structural_validation_eligibility", "IN_SCOPE") != "IN_SCOPE":
+            continue
+        for fixture in pack.get("fixtures", []):
+            if isinstance(fixture, dict) and isinstance(fixture.get("records"), list) and fixture["records"]:
+                result = resolve_scenario(fixture, namespaces)
+                result["fixture_pack"] = path.name
+                results.append(result)
+    counts = Counter(x["state"] for x in results)
+    findings = [finding for result in results for finding in result["findings"]]
+    summary = {
+        "runner": "p1-v2-bounded-cross-record-reference-resolver",
+        "runner_version": "0.1.0-proposed",
+        "scope": "schema-namespaced scalar IDs and explicit typed references within each embedded fixture record set",
+        "fixture_scenarios_evaluated": len(results),
+        "record_instances_indexed": sum(x["records"] for x in results),
+        "references_checked": sum(x["references_checked"] for x in results),
+        "scenario_states": dict(sorted(counts.items())),
+        "finding_counts": dict(sorted(Counter(x["code"] for x in findings).items())),
+        "findings": findings,
+        "schema_id_namespaces": namespaces,
+        "production_dataset_pin_verification": "NOT_RUN",
+        "full_history_domain_release_and_migration_validation": "NOT_RUN",
+        "fixture_pack_execution_status_mutated": False,
+        "production_data_mutated": False,
+        "read_only": True,
+    }
+    # Findings are reported as FAIL/BLOCKED. The bounded resolver exits non-zero
+    # only for execution/schema errors, not for legitimate unresolved targets.
+    return summary, 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--fixtures-dir", type=Path, default=Path("fatality-ledger/fixtures/v2-evidence-model"))
+    parser.add_argument("--schemas-dir", type=Path, default=Path("fatality-ledger/schemas"))
+    args = parser.parse_args()
+    result, code = run(args.fixtures_dir, args.schemas_dir)
+    json.dump(result, sys.stdout, indent=2, sort_keys=True)
+    sys.stdout.write("\n")
+    return code
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

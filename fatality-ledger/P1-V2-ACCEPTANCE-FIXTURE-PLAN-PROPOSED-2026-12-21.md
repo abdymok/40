@@ -226,3 +226,16 @@ These are **planned fixture specifications only**. They have not been encoded as
 On 21 December 2026, the maintainer approved the D=0 and count-partition/allocation rules as the basis for the next specification revision. Accordingly, DZERO-001–006, PART-017–018 and ALLOC-017–018 are approved **expected scenario definitions** for fixture authoring, subject to conversion into exact synthetic JSON inputs and stable validator error codes.
 
 This does not mean the fixtures have been encoded or executed. No pass result is claimed. PTRANS-001–014 and PCHK-001–005 remain proposal-only because P transition and checkpoint composition rules have not been approved. P-transition composition remains blocked pending a component-level structure.
+
+
+## Additional proposed fixtures — source, claim and assessment semantics
+
+See [P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md), §10, for proposed cases:
+
+- SRCV-001–008: source/version identity, source conditions, capture failures and hashing.
+- CLM-001–005: claim atomicity, aggregate counts, conflicts and exact source-version links.
+- CSL-001–004: locator precision, multiple passages/roles and duplicate links.
+- CAS-001–007: evidence rationale, procedural reassessment, independent source/claim status and separation from A/P.
+- VOC-001–002: vocabulary governance and legacy-value preservation.
+
+These cases remain proposal-only. They are not executable fixture files and have not been run.

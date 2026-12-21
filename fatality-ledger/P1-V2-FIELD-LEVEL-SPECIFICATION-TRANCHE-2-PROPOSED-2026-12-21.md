@@ -133,25 +133,30 @@ Incremental and cumulative quantities are independent facts and may each be unkn
 
 ## 6. P checkpoint transition — `record_type: p_transition`
 
-ID: `ptrans_` + UUID. A transition connects two consecutive published checkpoints where the source history supports that relationship.
+ID: `transition_id`, prefix `ptrans_`. One immutable transition links consecutive checkpoints in one publication series. It records P arithmetic and lineage; it is not a release-authorization or publication-attempt record.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
 | `schema_version` | string | yes | `2.0`. |
 | `record_type` | string | yes | `p_transition`. |
-| `transition_id` | string | yes | Stable opaque `ptrans_` UUID. |
-| `from_checkpoint_id` | string | yes | Preceding published checkpoint. |
-| `to_checkpoint_id` | string | yes | Succeeding published checkpoint. |
-| `transition_type` | enum | yes | `addition`, `withdrawal`, `public_correction`. |
-| `quantity` | integer or null | yes | Non-negative quantity if evidenced; null if unexplained/unknown. Do not encode withdrawal as a negative addition. |
-| `incident_contribution_refs` | array[string] | yes | Incident contributions supported for this transition; may be empty where aggregate/unallocated. |
-| `aggregate_component_quantity` | integer or null | yes | Explicit aggregate/unallocated/unattributed component only where evidenced; null if unknown. |
-| `publication_evidence_refs` | array[evidence_locator] | yes | Exact external locators for the before/after publication artifacts; each item follows §13.4. |
-| `rationale` | string | yes | Explains transition and unresolved portions. |
+| `transition_id` | string | yes | Globally unique immutable `ptrans_` UUID. |
+| `publication_series_id` | string | yes | Explicit identity of the one P publication series. |
+| `from_checkpoint_id` | string | yes | Exact predecessor checkpoint. |
+| `to_checkpoint_id` | string | yes | Exact successor checkpoint. |
+| `transition_type` | enum | yes | `addition`, `withdrawal`, `reattribution`, `correction`; must agree with total/component movements. |
+| `idempotency_key` | string | yes | Immutable key scoped to publication series and predecessor checkpoint. |
+| `signed_total_delta` | integer | yes | Positive adds to P; negative withdraws; zero leaves total unchanged. |
+| `component_deltas` | array[object] | yes | Explicit signed component movements; each row identifies component kind, optional incident contribution, signed integer or unknown quantity, evidence and rationale. |
+| `composition_status` | enum | yes | `complete`, `partial`, `unknown`. |
+| `publication_evidence_refs` | array[evidence_locator] | yes | Exact external locators for relevant before/after public artifacts; each follows §13.4. |
+| `rationale` | string | yes | Explains the transition and unresolved portions. |
 | `created_at` | string | yes | Ledger creation timestamp. |
-| `supersedes_transition_id` | string or null | yes | Explicit replacement/correction lineage; never overwrite. |
+| `created_by` | string or null | yes | Actor if known. |
+| `supersedes_transition_id` | string or null | yes | Explicit correction lineage; never overwrite or reuse the prior ID/key. |
 
-Transitions preserve both checkpoint totals. They are not required to explain the entire arithmetic difference if evidence is insufficient. No incident is invented to balance a transition. Transition ordering must follow the actual publication sequence; missing or ambiguous intermediate checkpoints are blockers to asserting consecutiveness.
+The successor checkpoint total equals predecessor total plus signed delta and is non-negative. A predecessor has at most one accepted successor in a publication series. Identical canonical content replayed with the same idempotency key returns the original result; changed content under that key is a conflict. Stale/missing predecessors, out-of-order transitions, duplicate application and competing successors are rejected or quarantined for explicit reconciliation. When composition is complete, known component deltas sum exactly to the total. Partial/unknown composition preserves known movements and an explicit unknown/unallocated residual; it is not forced to balance. A zero total delta with reattribution requires evidenced offsetting component movements; a zero delta without component movements is a no-change transition, not reattribution. A correction is a new transition with explicit lineage.
+
+Decisions 143–145 separately govern authorization, release transaction commit, recovery and audit. This transition schema does not itself assert that a checkpoint was publicly released.
 
 ## 7. Timing assertion — `record_type: timing_assertion`
 

@@ -306,3 +306,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - Incomplete reproduction or composition is explicitly labelled. Reconstructed composition does not silently become authoritative or replace the actual published checkpoint fact.
 
 **Scope boundary:** Principles only. Exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests remain field-level specification work. No historical P checkpoint or evidence record is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 18 — timing and chronology semantics
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Keep distinct temporal facts distinct and preserve the precision and uncertainty of their sources.
+
+- Event time, source-publication time, retrieval time, ledger-recording time and P publication-checkpoint time are separate facts.
+- Preserve source precision: date-only remains date-only; do not manufacture a time or greater precision.
+- Preserve explicit timezone offsets where supported; never presume a missing timezone is local time or UTC.
+- Date/time corrections are auditable revisions preserving the original value and provenance.
+- Conflicting timestamps remain separately attributable until explicitly and reasonably reconciled; no averaging, silent selection or manufactured consensus.
+- Chronological order alone never establishes fatality identity, incident attribution, scope acceptance or P checkpoint membership.
+
+**Scope boundary:** Principles only. Exact fields, precision/offset representation, interval conventions, correction links and validators remain field-level specification work. No existing date/time, attribution, adjudication or P membership is changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

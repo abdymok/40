@@ -398,3 +398,17 @@ The following publication-history rules are approved:
 - If a transition or checkpoint bridge cannot be reconciled, preserve the actual published figures and flag the unresolved bridge. Do not force arithmetic agreement or manufacture missing components.
 
 **Scope boundary:** This approves transition and correction principles only. Exact event types, fields, links, ordering, arithmetic and validation rules remain field-level specification work. No historical P checkpoint, transition, figure or membership is being changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 17. Publication evidence, provenance and checkpoint reproducibility — APPROVED (21 December 2026)
+
+The following evidence and reproducibility principles are approved:
+
+- Every P checkpoint links to the exact publication or archived evidence supporting the published figure.
+- Preserve the original URL, publisher, publication timestamp and retrieval/archive details wherever available.
+- Preserve the actual published wording and figure, not merely a normalized number extracted into the ledger.
+- Missing, inaccessible or unavailable evidence and metadata remain explicit limitations. Never fabricate an archive, timestamp, publisher or source detail.
+- A checkpoint should be reproducible from its preserved publication evidence and recorded composition to the extent the evidence permits.
+- Where reproduction or composition is incomplete, label that limitation explicitly. A reconstructed composition does not silently become authoritative and must not replace the actual published checkpoint fact.
+
+**Scope boundary:** This approves provenance and reproducibility principles only. Exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests remain field-level specification work. No historical P checkpoint or evidence record is being changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

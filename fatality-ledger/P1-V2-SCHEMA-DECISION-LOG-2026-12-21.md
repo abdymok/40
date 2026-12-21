@@ -638,3 +638,12 @@ Approved principles:
 **Still open for full specification:** exact record types and JSON fields; stable ID prefixes; checkpoint transition and ordering rules; evidence-link structure; representation of unknown quantities; withdrawal/correction linkage; aggregate-component interaction; and validation preventing double counting or unsupported derivation.
 
 **Scope boundary:** Decision 36 approves P contribution semantics only. It does not authorize historical P reconstruction or certification, changes to checkpoint totals/composition, production contribution records, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+
+## Decision 37 — timing assertion records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved distinct timing assertions for event time, source-publication time, retrieval/observation time, ledger-recording time and public P-checkpoint time. Assertions link to the applicable incident, fatality unit, cohort, source/source version or decision. Preserve the precision actually supported; date-only evidence remains date-only, and timezone offsets are stored only when supported. Keep conflicting assertions separately attributable until explicit reconciliation. Corrections append a new assertion and preserve earlier values and provenance.
+
+Exact fields/types, identifiers, point/interval semantics, interval boundaries, temporal-role vocabulary, source locator requirements, unknown representation, conflict resolution, correction lineage and validation remain open. No retrospective inference, production timing records, chronology or D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication are authorized.

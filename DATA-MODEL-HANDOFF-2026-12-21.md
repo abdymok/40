@@ -641,3 +641,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Dymer +4 at391→395 and +1 at407→408 complete the 391→421 +30 bridge alongside these 18 initial records.
 - Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: review the four remaining dated initial records, the post-421 transitions, and the unresolved partial-inclusion exceptions before closing P1.
+
+
+### P1 initial-record P matching — Oct. 22–26 bridge (six records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-26-P-MATCH-2026-12-21.{md,csv}.
+- Six initial records (entry values D=7) match P=7 across 132→137 (+5), 138→141 (+1), and 143→146 (+1).
+- The 132→137 +5 is itemized as Nikopol/Marhanets 1, Lozova market initial 2, Konotop farm 1, Yarova 1.
+- Kramatorsk Oct. 25 is P=1 at143→146; Kherson minibus passenger is P=1 at138→141.
+- Lozova D=5/P=2 through421; three later hospital deaths remain excluded from 148 and421.
+- Six initial rows, six status rows and one checkpoint-inventory row updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: address the remaining historical subtotal anomalies, especially Oct. 14/16 and the Oct. 20 Chabany temporary inclusion/removal.

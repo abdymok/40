@@ -41,7 +41,7 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 ## Publication-time provenance fixtures — proposed v0.1.0
 
 - `publication-time-fixtures-v0.1.0-proposed.json`: ten synthetic cases for date-only precision, explicit timestamp offsets, unknown publication time, conflicting assertions, corroborating evidence, corrections, cross-source reference rejection, missing locators, precision conflict and separate first-publication/republication times.
-- The claim-only model remains a proposal pending maintainer approval. The fixtures are not validated against frozen JSON Schema and have not been executed (`execution_status: NOT_RUN`).
+- Decision 128 approved the claim-only model: canonical v2 source publication fields are removed, with publication time represented by a `publication_time` claim and linked `timing_assertion`. The fixtures remain unvalidated against frozen JSON Schema and unexecuted (`execution_status: NOT_RUN`).
 - They do not authorize changing source records or removing legacy fields in production.
 
 
@@ -60,3 +60,6 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 - `source-relationship-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering a supported translation, unresolved derivation with unknown direction, undirected shared origin, self-link rejection, invalid direction/type combinations, source-version mismatch, missing evidence for a supported relationship, unknown relationship type and untyped evidence references.
 - The `source_relationship` field contract is in tranche-1 successor §15. All fixtures are synthetic and `NOT_RUN`; vocabulary pinning, final schema and stable error codes remain open.
 - Related copies are not independent corroboration of the same underlying report when dependence is established, but remain separate evidence of dissemination, timing, wording, corrections and publisher treatment.
+
+
+Decision 131 approved the `source_relationship` design. See tranche-1 successor §15 and `source-relationship-fixtures-v0.1.0-proposed.json`. The ten synthetic fixtures remain `NOT_RUN`; source authority, reliability and independence remain separate dimensions.

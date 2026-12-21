@@ -9,8 +9,8 @@ The companion CSV maps every one of the 318 revision objects that lacked an expl
 | Proposed v2 revision_kind | Rows | Basis |
 |---|---:|---|
 | initial_record | 249 | First revision object in each incident history; structural position and empty old_value |
-| fatality_count_increase | 56 | Non-initial upward count revisions not identified as delayed-death cohorts |
-| delayed_death | 9 | Exact incident/revision match to the reviewed nine-row delayed-death timing crosswalk |
+| fatality_count_increase | 55 | Non-initial upward count revisions not identified as delayed-death cohorts |
+| delayed_death | 10 | Exact incident/revision match to the expanded ten-row delayed-death timing crosswalk |
 | fatality_count_decrease | 3 | The three downward corrections reviewed in the dedicated subaudit |
 | source_evidence_update | 1 | Same-value source/location correction |
 | **Total** | **318** | Complete row coverage |

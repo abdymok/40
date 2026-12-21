@@ -120,3 +120,13 @@ Decision 154 applies previously approved migration Decisions 51 and 52. Reassess
 ## Update — explicit scope-decision approval state added (21 December 2026)
 
 Decision 155 adds `approval_status`, `approved_at`, `approved_by` and `approval_ref` to scope decisions. Adjudicated status alone does not qualify a decision for certified A. The A-certification schema now requires all pinned decisions to be adjudicated and approved and partitions confirmed. Four fixtures are authored; authority verification/currentness/invalidation remain semantic requirements. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — Decisions 152–155 field-level gaps closed at design level (21 December 2026)
+
+- Decision 152: raw legacy values explicitly distinguish present, explicit JSON null and absent, bound to source pin/path.
+- Decision 153: previously approved Decision 50 is encoded as one-to-many per-destination justification/transformation/evidence/approval, independent many-to-one reconciliation, collision rejection, deterministic/testable transformations and protected identity/D/A/P/scope.
+- Decision 154: previously approved Decisions 51–52 are encoded as five reassessment dispositions and pinned, reproducible A certification with accepted-only arithmetic and independent reproduction.
+- Decision 155: scope decisions require explicit approval metadata; adjudicated status alone is not certification eligibility.
+
+New fixtures are authored for each rule set, but all remain NOT_RUN. Path grammar, transformation DSL, approval authority semantics, semantic reference validation, independent reproduction and invalidation checks remain open. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 45 of the 217 dated initial records: three in the 148→167 historical bridge and 42 in the post-421 inventory through 609. Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining initial records require review against earlier P checkpoints and the source evidence.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 53 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, and eight matched in the Oct. 26–28 bridge (P=137→148). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 164 dated initial records require review against earlier P checkpoints and the source evidence.
 
 ### 56 ordinary numeric increases
 
@@ -57,3 +57,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 3. Two null-date membership cases remain formally indeterminate (Oct. 8 Kyiv morning death and Nov. 12 Bilenke). Preserve both null dates; reopen only on new victim-level or unrounded-checkpoint evidence. Chernihiv Dec. 9 is now closed as excluded under Stage 371.
 4. Continue the historical P bridge review for 80→148 and 167→421, including the early Oct. 14 discrepancy.
 5. Only after the review is accepted, propose final revision_kind mappings and schema migration as separate approved steps.
+
+
+### P1 initial-record P matching — Oct. 26–28 cohort (eight records completed)
+
+- Report: INITIAL-RECORD-OCT26-28-P-MATCH-2026-12-21.md.
+- Crosswalk: INITIAL-RECORD-OCT26-28-P-MATCH-2026-12-21.csv.
+- Eight initial records matched: Kramatorsk 137→138; Pavlohrad and Yasnohirka within 138→141; Kyiv 141→142; Sukhanivka and Iverske within 143→146; Novodonetske 146→147; Kharkiv 147→148. The two three-death transitions include separate incidents as documented in the report.
+- No canonical data, effective dates, totals or public outputs changed.
+- Next: continue initial-record P matching from Oct. 29 onward.

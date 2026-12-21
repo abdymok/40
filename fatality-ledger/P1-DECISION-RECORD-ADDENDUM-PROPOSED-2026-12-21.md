@@ -83,7 +83,7 @@ The following remain separate approval gates:
 
 ## 6. Non-change statement
 
-This addendum is an audit proposal only. No canonical incidents.json, revision object, legacy ledger_effective_at, schema, export, D/A/P total, historical checkpoint, public chronology, dashboard, Ladder or Black Square was changed. PR #382 remains unmerged. Do not merge it or publish any v2 result without explicit user approval.
+This addendum is an audit proposal only. No canonical incidents.json, revision object, legacy ledger_effective_at, schema, canonical/public export, D/A/P total, historical checkpoint, public chronology, dashboard, Ladder or Black Square was changed. PR #382 remains unmerged. Do not merge it or publish any v2 result without explicit user approval.
 
 
 ## 7. Initial-record source-review closeout and new evidence limits

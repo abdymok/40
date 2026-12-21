@@ -180,3 +180,8 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 ### Initial-record source review progress — Dec. 21
 
 Of 249 structurally confirmed initial entries, 162 now have source-content review and 87 remain to be rechecked. The first eight-record batch covered Kramatorsk Oct. 5, Pryluky Oct. 7, Kramatorsk Oct. 8 evening car and bus incidents, Ivano-Frankivsk Oct. 8, Synelnykove Oct. 9, Zaporizhia Oct. 9 and Sloviansk Oct. 10. This does not convert either historical P indeterminacy into an inclusion or exclusion.
+
+
+### Initial-record source-review batch 2 — Dec. 21
+
+Seven further initial entries were source-content checked: Bilenke Oct. 8; Kyiv Oct. 8 morning attack (death verified, P membership still indeterminate); Kharkiv Kholodnohirskyi Oct. 12; Kyiv Darnytsky Oct. 12; Sloviansk Oct. 17 private-sector strike; Sloviansk Oct. 17 residential high-rise strike; and Kherson Korabelny Oct. 17. This brings the 249 initial records to 169 source-content-reviewed and 80 not yet reaudited. The P indeterminacy for the Kyiv morning death is preserved.

@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 131 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173), plus six matched in the Nov. 5 checkpoint cohort (P=225→229 and 230→236), including the delayed police-officer deaths, and ten matched in the Nov. 2–4 cohort (P=173→222), plus nine matched in the Nov. 5–7 cohort (P=222→256), plus seventeen matched in the Nov. 7–11 cohort (P=254→282), plus fifteen matched in the Nov. 11–15 cohort (P=282→305), plus eight matched in the Nov. 16 cohort (P=305→316). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 86 dated initial records require review against earlier P checkpoints and the source evidence.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 149 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173), plus six matched in the Nov. 5 checkpoint cohort (P=225→229 and 230→236), including the delayed police-officer deaths, and ten matched in the Nov. 2–4 cohort (P=173→222), plus nine matched in the Nov. 5–7 cohort (P=222→256), plus seventeen matched in the Nov. 7–11 cohort (P=254→282), plus fifteen matched in the Nov. 11–15 cohort (P=282→305), plus eight matched in the Nov. 16 cohort (P=305→316), plus eighteen matched in the Nov. 17–18 cohort (P=333→360). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 68 dated initial records require review against earlier P checkpoints and the source evidence.
 
 ### 56 ordinary numeric increases
 
@@ -134,3 +134,11 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Komyshuvakha 55→72 adds P=17 at 316→333; four people remained missing and are not counted.
 - Chernihiv's two scene deaths are included at 305→316; the third hospital death is separately matched to 336→337 on Nov. 17.
 - Updated eight initial-record rows and ten revision-status rows. No canonical data or public outputs changed.
+
+
+### P1 initial-record P matching — Nov. 17–18 cohort (18 records completed)
+
+- Eighteen initial records (entry values D=24) matched across 333→360; their initial P contributions total 24.
+- Two further revisions add P=2: Zaporizhia industrial cluster 1→2 at 337→338 and Odesa central strikes 3→4 at 357→358. Chernihiv's third death is separately matched at 336→337. Together these account for all +27 from 333→360.
+- Dnipro's second Nov. 16 death, Kherson water-utility operator, Zimin delayed death and Chervona Khvylia deaths are separately assigned at 345→350. Four Donetsk deaths are assigned at 353→357. Ploske and the separate Nov. 18 Kushuhum death account for 358→360.
+- Updated eighteen initial-record rows and twenty revision-status rows. No canonical data or public outputs changed.

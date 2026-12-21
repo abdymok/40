@@ -1,0 +1,96 @@
+{
+  "fixture_pack": "tranche-two-ledger-record-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Fourteen expected-outcome scenarios, two per record family. These are not executed test results. Cross-record ownership, cohort overlap, allocation arithmetic, checkpoint sequencing, transition idempotency, publication authorization/commit and timing interval semantics require a semantic validator.",
+  "fixtures": [
+    {
+      "fixture_id": "T2SC-001",
+      "scenario": "fatality_unit_one_evidenced_death",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "One fatality unit represents one independently evidenced death and contains claim or claim-source-link references."
+    },
+    {
+      "fixture_id": "T2SC-002",
+      "scenario": "fatality_unit_aggregate_quantity",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An aggregate quantity or synthetic remainder cannot be represented as an individual fatality unit."
+    },
+    {
+      "fixture_id": "T2SC-003",
+      "scenario": "count_cohort_positive_quantity",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A cohort has a positive integer quantity, evidence and explicit lineage field."
+    },
+    {
+      "fixture_id": "T2SC-004",
+      "scenario": "count_cohort_zero_or_overlap_unresolved",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Zero quantity is invalid; any cohort/unit overlap that cannot be ruled out blocks semantic acceptance."
+    },
+    {
+      "fixture_id": "T2SC-005",
+      "scenario": "scope_decision_complete_partition",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Complete allocation quantities reconcile exactly to the pinned D snapshot, with accepted/excluded/pending kept distinct."
+    },
+    {
+      "fixture_id": "T2SC-006",
+      "scenario": "scope_decision_forced_remainder_or_A_inference",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An invented allocation remainder, or A inferred from D rather than accepted allocations, is rejected."
+    },
+    {
+      "fixture_id": "T2SC-007",
+      "scenario": "p_checkpoint_preserves_published_total",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Checkpoint preserves the historically displayed P total and unknown opening composition without substituting zero."
+    },
+    {
+      "fixture_id": "T2SC-008",
+      "scenario": "p_checkpoint_total_recomputed_from_A",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Historical P is not recalculated from current A or incomplete composition."
+    },
+    {
+      "fixture_id": "T2SC-009",
+      "scenario": "p_contribution_incremental_and_cumulative_independent",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Incremental and cumulative quantities may independently be known or null and preserve membership status."
+    },
+    {
+      "fixture_id": "T2SC-010",
+      "scenario": "p_contribution_cumulative_added_twice",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Cumulative membership cannot be counted again as a new incremental contribution."
+    },
+    {
+      "fixture_id": "T2SC-011",
+      "scenario": "p_transition_signed_withdrawal",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Negative signed_total_delta records a withdrawal and successor P equals predecessor P plus delta without becoming negative."
+    },
+    {
+      "fixture_id": "T2SC-012",
+      "scenario": "p_transition_replay_or_key_conflict",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Identical key/content is idempotent; same key with changed canonical content or competing successor is rejected."
+    },
+    {
+      "fixture_id": "T2SC-013",
+      "scenario": "timing_assertion_precision_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Date, datetime, interval and unknown use only the matching value representation; original wording is retained when available."
+    },
+    {
+      "fixture_id": "T2SC-014",
+      "scenario": "timing_assertion_conflict_overwrite_or_injury_field",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Conflicting assertions remain separate; supersession is append-only and no injury field/cohort is permitted."
+    }
+  ]
+}

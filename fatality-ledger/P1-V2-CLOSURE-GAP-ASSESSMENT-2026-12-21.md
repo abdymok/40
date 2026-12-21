@@ -1,0 +1,46 @@
+# P1 v2 schema — closure and remaining-gap assessment
+
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** Consolidated design assessment; not implementation or migration approval.
+
+## 1. Completed work
+
+- Decisions 1–145 are recorded in the schema decision log, with decisions 133–145 cross-checked against field-level specification tranches and acceptance fixtures.
+- Field-level specification tranches 1–3 and a tranche-1 successor revision are present. They contain substantial proposed record contracts and invariants, but are not a frozen production schema.
+- The review evidence for Credis Dervish's bounded A–D review is recorded in `p1-audit/CREDIS-INDEPENDENT-REVIEW-SCOPE-RECONCILIATION-2026-12-21.md`. Her reported PASS is preserved and will not be requested again for the same scope.
+- The 318-row map, 318-row review-status register, nine-row event-date crosswalk, semantic review and reconciled design still match the hashes requested for the independent review. The pinned historical completeness-review blob remains retrievable even though the branch's current completeness-review file has advanced.
+- Decisions 143–145 add publication/release controls, atomic transaction/recovery rules, and authorization validity/revocation/audit controls, with ten synthetic fixtures each.
+
+## 2. Independent-review boundary
+
+Credis's PASS applies to the bounded report review areas A–D: evidence/reconciliation; classification/assessment logic; migration safety/design; and overall judgement. The original request identified exact artifact pins. The reviewer’s short reply confirms A–D but does not separately enumerate each hash, provide numbered findings or state qualifications. The reconciliation record preserves that limitation without diminishing the reported PASS.
+
+Decisions 143–145 and their new field-level material were not among the artifacts in the original request. They are subsequent additions, not part of the already completed A–D review. No duplicate review request is warranted. Any future review should be limited to genuinely new or materially changed material after the specification is consolidated.
+
+## 3. Remaining blockers before Decision 32 can pass
+
+1. **Frozen schema bundle:** publish exact machine-readable JSON Schemas for every approved record family, including required/optional/null semantics, closed/open object policy, field types, identifier grammar and schema-version policy.
+2. **Controlled vocabularies and state machines:** freeze enum values, transition rules, terminal/current-state selection and supersession semantics. Preserve unknown, pending, indeterminate, disputed, blocked and unmapped states where applicable.
+3. **Relationship and cardinality constraints:** define global typed-reference resolution, uniqueness, cardinality, cross-record consistency, non-overlap and append-only lineage constraints in executable form.
+4. **Validation contract:** define stable error codes, severity, deterministic validation ordering, report format, fail-closed conditions and validator versioning.
+5. **Executable fixtures and test runner:** convert synthetic scenarios into machine-executable tests against the frozen schema and validator; run positive, negative, boundary, concurrency and recovery cases; retain logs and exact tool/runtime pins. All currently authored fixtures remain specifications, not passes.
+6. **Publication implementation contracts:** resolve the concrete authorization/grant and identity model, policy versioning, revocation checks, artifact digest/signature and canonicalization, transaction/storage consistency, public-pointer atomicity, retry/recovery protocol and stable errors.
+7. **Migration/report contracts:** complete the ten required report schemas and acceptance criteria, exact source-to-target identity map, null/missing/empty preservation, deterministic serialization/hash rules, runtime/environment pins and rollback proof.
+8. **Partition/allocation approval:** the proposed `count_partition` and allocation-cardinality addendum requires explicit maintainer disposition and executable constraints; it is not silently treated as approved or validated.
+9. **Migration-contract defect:** PR #383 still contains injury-oriented requirements (`injury date` and `event/injury/death/report/ledger/A/P timing`) despite the project rule that injuries are not modeled. This must be corrected through PR #383's own review/approval path before that contract is treated as clean.
+10. **Independent review of the consolidated new specification:** Credis's existing PASS remains valid for its bounded A–D scope. A later review, if required, should target only the final consolidated field-level specification, fixture/validator evidence and any material additions not previously reviewed.
+
+## 4. Current repository and execution state
+
+- PR #383 — migration contract: open, draft, unmerged; 2 changed files.
+- PR #384 — reconciled schema proposal: open, draft, unmerged; 43 changed files at the time of this assessment.
+- No canonical ledger data, D/A/P figures, validators, exports or public pages have been changed by this work.
+- No production schema has been implemented; no migration or dry run has been run; no executable fixture suite has been reported as passing.
+- Decision 32 remains **FAIL / NOT YET COMPLETE**. The documents are a substantial design package, not an implementation-ready or migration-authorized release.
+
+## 5. Closure criteria for this design tranche
+
+This tranche may be called design-complete only when the maintainers have resolved the remaining design blockers above, the field-level specification is internally consistent, the ten-report contract and acceptance criteria are complete, and the consolidated artifact set is pinned and reviewed. Decision 32 must not be changed to PASS merely because all decisions have been numbered or all fixture files have been authored.
+
+Implementation, dry-run migration, canonical-data edits, validator deployment, D/A/P recalculation, merge and publication each remain separate gates requiring explicit authorization.

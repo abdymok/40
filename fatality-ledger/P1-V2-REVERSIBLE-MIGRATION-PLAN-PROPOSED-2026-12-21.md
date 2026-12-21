@@ -67,7 +67,7 @@ Passing one gate does not automatically pass the next. A reviewer pass does not 
 
 ## 5. Ten required migration reports — reconciled to parent contract
 
-The authoritative report list is §8 of the parent migration contract on branch `p1-v2-migration-contract-2026-12-21`, file `fatality-ledger/P1-V2-MIGRATION-CONTRACT-PROPOSED-2026-12-21.md` (blob SHA `8376a3688c44ab0ef259daf839297c1445c3ec65`). The exact ten required reports are:
+The authoritative report list is §8 of the parent migration contract on branch `p1-v2-migration-contract-2026-12-21`, file `fatality-ledger/P1-V2-MIGRATION-CONTRACT-PROPOSED-2026-12-21.md`. The contract has since been corrected to remove the two injury-oriented references; consult the current branch version rather than relying on a stale blob pin. The exact ten required reports are:
 
 1. **Source pin report:** exact source commit, blob IDs, source export and D/A/P checkpoint baseline.
 2. **Incident preservation report:** every legacy incident ID accounted for; no silent omissions or duplicates.
@@ -76,11 +76,11 @@ The authoritative report list is §8 of the parent migration contract on branch 
 5. **Partial-inclusion report:** all nine candidate IDs, D=53, eight partial/one full, P=39/14 remainder, checkpoint boundaries and source lineage.
 6. **Historical P inventory:** every recoverable checkpoint, actual published total, contribution evidence, carry-forward, reconciliation status and unresolved composition.
 7. **Indeterminacy/exception report:** both P-membership indeterminacies, the Kyiv Sviatoshynsky attribution exception, Izium pending scope and any other unresolved items.
-8. **Delayed-death timing report:** event, death, report, ledger, A and P timing kept distinct, including the Zimin example. The parent contract's injury-timing wording remains a known defect pending its own correction through PR #383; this plan does not introduce injury fields, injury cohorts or injury tracking.
+8. **Delayed-death timing report:** event, death, report, ledger, A and P timing kept distinct, including the Zimin example. This report distinguishes event, death, report, ledger, A and P timing only; injury fields, injury cohorts and injury tracking are excluded.
 9. **Before/after arithmetic report:** D, A and P computed independently, with every difference explained without balancing adjustments.
 10. **Compatibility report:** existing public paths, v1 consumers, CSV/JSON exports, Ladder inputs and validators remain compatible until a separately approved release.
 
-The list above supersedes the provisional report-name inventory in earlier drafts of this plan. The report schemas, exact output fields, input pins and individual acceptance criteria remain to be specified. The parent contract's §3.4 injury-wording correction remains open and must be resolved through PR #383 before any approval that would imply injury tracking.
+The list above supersedes the provisional report-name inventory in earlier drafts of this plan. The report schemas, exact output fields, input pins and individual acceptance criteria are specified in the companion `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`; those contracts remain proposed until frozen schemas and executable acceptance tests exist.
 
 ## 6. Reconciliation requirements
 

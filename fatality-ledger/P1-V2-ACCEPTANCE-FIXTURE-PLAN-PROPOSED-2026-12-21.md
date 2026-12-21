@@ -416,3 +416,8 @@ A proposed structural schema for the validation-run result artifact is provided 
 ## Decision 152 — presence-aware raw-value capture fixtures
 
 Eight synthetic scenarios `RAWV-001`–`RAWV-008` cover present values (including empty values), explicit JSON null, absent fields, invalid state/payload combinations, source pin/path mismatch and preservation of original bytes. The tranche-three structural schema now uses `raw_value_capture` wrappers for revision annotation and legacy mapping values. All fixtures remain `NOT_RUN`; source-token extraction and digest verification require semantic execution.
+
+
+## Decision 153 — legacy mapping cardinality and transformation fixtures
+
+Ten synthetic scenarios `MAPC-001`–`MAPC-010` cover one-to-one, one-to-many per-destination approval, many-to-one collision reconciliation, deterministic/testable transformations, unmapped exceptions, protected D/A/P/identity/scope, target path resolution and raw-value preservation. They remain `NOT_RUN`. Exact path grammar and transformation DSL remain open; no syntax is inferred.

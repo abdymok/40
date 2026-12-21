@@ -1,0 +1,6 @@
+incident_id,event_date,entry_D,initial_P,checkpoint,notes
+UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE,2026-11-19,1,1,360→361,"One death."
+UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE,2026-11-19,1,1,361→362,"One death."
+UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK,2026-11-19,1,1,362→363,"One death; source identifies region, not settlement."
+UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK,2026-11-20,3,3,363→366,"Initial three deaths; later +3 at 368→371 and +1 at 371→372."
+UA-LVI-LVIV-SKNYLIV-2026-11-20-RAILWAY-STATION,2026-11-20,2,2,366→368,"Two deaths."

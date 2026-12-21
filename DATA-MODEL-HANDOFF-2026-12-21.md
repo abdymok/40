@@ -305,3 +305,17 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Zolochiv event date Dec. 15, death Dec. 16, P inclusion Dec. 17; exact attack village not established.
 - No canonical data changed.
 - Next: 591→592 (Ploske), then 592→594 (Sloviansk and Troitske).
+
+
+### P1 public-minimum bridge 591→592 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-591-592-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-591-592-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- One 86-year-old man killed in Ploske on Dec. 17, reported by Synehubov Dec. 18 at 08:28; distinct from the Nov. 17 Ploske death.
+
+### P1 public-minimum bridge 592→594 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-592-594-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-592-594-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- One death in Sloviansk and one in Troitske on Dec. 17, reported in Filashkin's Dec. 18 09:42 regional summary. Victims and exact fatal strikes are unspecified; separate settlement-level incident records only.
+- Next: continue from P=594 through Dec. 17.

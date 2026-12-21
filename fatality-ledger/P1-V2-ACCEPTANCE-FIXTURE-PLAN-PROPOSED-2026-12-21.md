@@ -333,3 +333,8 @@ Ten synthetic `SREL-001`–`SREL-010` cases cover source relationship types, dir
 ## 19. Source assessment fixtures
 
 Ten synthetic fixtures (`SASM-001`–`SASM-010`) cover scoped authority/reliability assessments, pairwise independence, evidence requirements, prohibited numeric scores, typed references, dimension constraints and supersession lineage. They are authored but unexecuted (`NOT_RUN`).
+
+
+## 20. Incident identity and lineage fixtures
+
+Ten synthetic fixtures `IIDC-001`–`IIDC-010` are planned to cover evidence-supported match, ambiguous candidate left unresolved, rejected false match, valid merge with preserved predecessors, merge without lineage rejection, valid split with complete allocation, split with explicitly unallocated evidence, silent claim loss rejection, conflicting evidence/disputed status and prohibited automatic D/A/P mutation. Fixtures are proposal specifications only and remain `NOT_RUN` until an executable validator and pinned reference dataset exist.

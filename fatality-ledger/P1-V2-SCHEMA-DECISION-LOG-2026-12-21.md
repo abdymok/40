@@ -147,11 +147,27 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the versioning and compatibility principles only. Exact version identifiers, parallel-validation duration, migration-ID format, rollback mechanics and retirement criteria must be specified in the migration plan. No schema implementation, validator change, migration, merge or publication is authorized.
 
+## Decision 9 — fatality identity and count-based cohorts
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Assign fatality-unit IDs only to independently identifiable individual deaths supported by evidence. Represent group-reported or count-based populations with cohort IDs, not synthetic person IDs.
+
+**Rules:**
+- An individual fatality-unit ID requires evidence sufficient to identify that death as an individual unit. A reported number alone does not authorize creation of person-level identities.
+- A cohort may carry a supported count even where no individual identities are available.
+- Where evidence identifies some individuals within a reported group but not others, represent the supported individuals separately and retain the unidentifiable remainder as a count-based cohort. Ensure the same death is not represented in both.
+- Never split, merge or redistribute cohorts without documented evidence and an auditable reassessment.
+- Preserve source-reported counts and their provenance separately from independently verified individual identities.
+- Do not infer identities, cohort membership or equivalence merely to make totals reconcile.
+- Exact ID formats, cohort linkage and validation mechanics remain subject to complete schema approval.
+
+**Scope boundary:** This approves the identity and cohort principles only. It does not authorize creation or reassignment of production IDs, cohort edits, validator changes, migration, merge or publication.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-9. Identity policy: define when fatality-unit IDs are permitted and how count-based cohorts are represented without synthetic identities.  
 10. A calculation scope: specify treatment of pending and incomplete allocations, and ensure no A total is labelled certified until every required adjudication and validation gate is passed.
 
 **Next gate:** continue schema review one decision at a time. The reconciled schema remains a proposal until the complete schema is explicitly approved.

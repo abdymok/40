@@ -385,3 +385,20 @@ The approved field-level contract specifies:
 **Still open for full specification:** JSON Schema syntax and serialization details; exact representation of missing/unknown D provenance; edge-case validation for identity links, allocations with no individual/cohort linkage, and consistency between D snapshots and evidence-ledger revisions. These are specification tasks, not permission to infer missing data or create production records.
 
 **Scope boundary:** Decision 21 approves the proposed contract only. No production records, IDs, sidecars, validators, canonical data, implementation, migration, merge or publication are authorized.
+
+
+## 19. Decision 22 — fatality-unit and count-cohort record contract
+
+**Status:** APPROVED (21 December 2026).
+
+Approved record principles:
+
+- Individual fatality units represent only independently evidenced individual deaths; no public name or identifying personal detail is required. Use the v2 record envelope, stable opaque `funit_` ID, incident reference and claim-level evidence.
+- Count cohorts represent supported group quantities without independently established individual identities; use the v2 envelope, stable opaque `coh_` ID, positive integer quantity, incident reference, evidence and source/count basis.
+- Individual units and cohort quantities must never overlap.
+- Partially identified groups use separate individual units and a cohort for the unidentified remainder.
+- Cohort splits, merges or redistribution require new evidence and append-only reassessment preserving prior records and lineage.
+
+**Still open for full specification:** exact JSON fields, evidence threshold for individualization, cohort basis vocabulary, allocation-reference cardinality, lineage structure and validation rules.
+
+**Scope boundary:** Decision 22 approves record principles only. No production units/cohorts/IDs, canonical data, implementation, migration, validators, merge or publication are authorized.

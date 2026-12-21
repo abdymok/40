@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-EVENT-TIME-LOCATION-PRECISION",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Exact temporal/location value objects, geographic vocabulary, coordinate reference-system policy, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "ETLP-001",
+      "expected": "PASS",
+      "category": "DATE_ONLY_PRESERVED",
+      "description": "A source gives a calendar date only; no time-of-day is invented.",
+      "value": null
+    },
+    {
+      "id": "ETLP-002",
+      "expected": "REJECT",
+      "category": "APPROXIMATE_TIME_MADE_EXACT",
+      "description": "An approximate time is silently converted to an exact timestamp.",
+      "value": null
+    },
+    {
+      "id": "ETLP-003",
+      "expected": "PASS",
+      "category": "BOUNDED_INTERVAL_PRESERVED",
+      "description": "A reported time interval retains both bounds and its uncertainty.",
+      "value": null
+    },
+    {
+      "id": "ETLP-004",
+      "expected": "REJECT",
+      "category": "TIMEZONE_INFERRED",
+      "description": "A timezone or offset is added without evidence.",
+      "value": null
+    },
+    {
+      "id": "ETLP-005",
+      "expected": "PASS",
+      "category": "EVIDENCED_OFFSET_AND_UTC_PROJECTION",
+      "description": "Original local expression and evidenced offset are retained; UTC is a traceable projection.",
+      "value": null
+    },
+    {
+      "id": "ETLP-006",
+      "expected": "REJECT",
+      "category": "DISTRICT_UPGRADED_TO_STREET",
+      "description": "A district-only source is converted into an unsupported street-level location.",
+      "value": null
+    },
+    {
+      "id": "ETLP-007",
+      "expected": "PASS",
+      "category": "FACILITY_PRECISION_RETAINED",
+      "description": "A supported facility-level location remains distinguishable from district-level reporting.",
+      "value": null
+    },
+    {
+      "id": "ETLP-008",
+      "expected": "BLOCK",
+      "category": "AMBIGUOUS_PLACE_UNRESOLVED",
+      "description": "A place name has multiple plausible referents and no evidence resolves them.",
+      "value": null
+    },
+    {
+      "id": "ETLP-009",
+      "expected": "PASS",
+      "category": "DIFFERENT_GRANULARITIES_COMPATIBLE",
+      "description": "A district-level and a facility-level claim are retained and assessed for compatibility, not auto-conflicted.",
+      "value": null
+    },
+    {
+      "id": "ETLP-010",
+      "expected": "REJECT",
+      "category": "PROJECTION_HIDES_PRECISION_LOSS",
+      "description": "A timeline/map projection suppresses uncertainty or precision loss without disclosure.",
+      "value": null
+    }
+  ]
+}

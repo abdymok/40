@@ -430,3 +430,15 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Solomiansky current D=3 vs Oct. 11 P=2; Zaporizhia current D=23 vs Oct. 11 P=20. Later deaths must not be retroactively assigned to the initial checkpoint.
 - Updated the two audit CSVs and status register only; no canonical records or P totals changed.
 - Remaining positive dated initial records without completed named P matches: 212 of 217. Continue with the next dated checkpoint cohort; preserve the 172 without named post-421 matches as a broader subset, not an independent total to add to 212.
+
+
+### P1 Oct. 14 initial-record / revision checkpoint remap — completed read-only correction
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT14-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT14-P-MATCH-2026-12-21.csv`.
+- Reconciles 80→81→82→85→89→90→92 from Stage 122 and six method-page commits. Initial P cohorts: Desniansky first death +1 at 80→81; Holosiivsky first death +1 at 82→85; Lutsk initial three are part of cumulative P=4 cohort at 85→89.
+- Corrected two shifted allocations in the 42-row ordinary-increase map: Desniansky REV-002 now 81→82; REV-003 now 85→89. The previous map incorrectly placed them at 80→81 and 81→82, conflicting with the initial-record P inclusion and Stage 122 sequence.
+- P inventory rows 80→81, 81→82, 82→85, 85→89, 89→90 and 90→92 now have incident IDs and explicit attribution notes.
+- The displayed +3 at 82→85 contains only one new Holosiivsky death; two Desniansky deaths were already in P=82. The displayed +4 at 85→89 describes five distinct additions (third Desniansky + four Lutsk). Net +1 historical discrepancy remains open; no correction to P authorized.
+- No canonical records, revisions, effective dates, scope decisions, D/A/P totals or public outputs changed.
+- Next: continue initial-record P matching by dated checkpoint cohort; keep the ≈92→≈118→≈148 carry-forward discrepancy unresolved pending direct evidence.

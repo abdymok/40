@@ -221,3 +221,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Izium +1 remains D documented but scope unresolved and excluded from P. Stage 339 therefore adds D +7 and P +6; arithmetic difference widens 49→50.
 - No canonical scope adjudication or incident record changed.
 - Next: 513→517 through Dec. 7, then 517→518 and 518→521 through Dec. 8.
+
+
+### P1 public-minimum bridge 513→518 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-513-518-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-513-518-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +5: Kryvyi Rih +1, Izium +2, Naftogaz employee +1, Sloviansk +1.
+- The Sloviansk Dec. 7 death is in P=518 per Method/Stage 353 and Interfax-Ukraine, but no distinct matching record exists in current `incidents.json` or `incident-ledger.csv`. Flag as P-only unmatched; do not invent an ID or merge into another incident. D backfill review required.
+- No canonical data changed.
+- Next: 518→521 (Vinnytsia +3), 521→522 (Zaporizhia +1).

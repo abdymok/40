@@ -627,3 +627,15 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 8. A corrected or reversed transition is a new transition with a new transition ID and idempotency key, explicit reference to the prior transition, reason, evidence and compensating arithmetic. The prior transition remains immutable and auditable.
 9. Multiple publication series may exist only where each has an explicit identity and scope/definition boundary. Branches from one series cannot be silently merged or treated as a single linear public history; any consolidation requires an explicit, evidence-linked reconciliation decision and resulting checkpoint lineage.
 10. The idempotency key must be stable across retries and independent of transport attempt identifiers. Exact canonical serialization, digest algorithm, key length/character set, concurrency lock semantics, conflict status codes and series-branch reconciliation schema remain open for the consolidated contract.
+
+
+## 27. Checkpoint publication and release controls (Decision 143)
+
+1. Internal checkpoint validity MUST be represented separately from public-release authorization and publication state. A valid checkpoint is not, by itself, a published checkpoint.
+2. A public release MUST require an explicit, attributable authorization bound to the exact publication series, checkpoint/version and release action. Authorization for one checkpoint/version MUST NOT authorize a different artifact or successor implicitly.
+3. A release record MUST identify at minimum the publication series, exact checkpoint/version, released artifact identity, release time and authorization reference. The final field-level representation and identity/digest/signature mechanism remain open.
+4. Draft, preview, test and staging artifacts MUST remain distinguishable from released artifacts and MUST NOT be presented as public releases.
+5. A failed, interrupted or partially completed publication MUST NOT replace, corrupt or make unavailable the previous valid public release. The successor becomes public only after the complete release operation succeeds and its result is recorded.
+6. A correction or retraction MUST be an explicit, authorized, append-only release event linked to the affected release, with reason, evidence where applicable, actor/authority and resulting public state. Earlier release records MUST remain auditable; a correction MUST NOT silently rewrite history.
+7. Publication MUST be blocked when any required evidence, validation, authorization or ledger-integrity gate fails or remains unresolved. Operational availability or retry success MUST NOT override these gates.
+8. This contract does not prescribe a particular hosting provider, deployment mechanism, signature algorithm, identity provider, authorization role model, artifact digest, transaction protocol, stable error-code catalogue or rollback implementation. Those require a consolidated technical contract and tests.

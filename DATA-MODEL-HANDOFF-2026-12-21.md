@@ -211,3 +211,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Crosswalk: `fatality-ledger/p1-audit/P-501-507-INCIDENT-CROSSWALK-2026-12-21.csv`.
 - +6 across two distinct Zaporizhia incidents: Shevchenkivsky residential strikes +4 (successive updates 2→3→4), Balabyne shelter vicinity +2.
 - Next: 507→513; six civilian/non-combatant deaths included, one scope-unresolved Izium death excluded.
+
+
+### P1 public-minimum bridge 507→513 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-507-513-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-507-513-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +6 across five incidents: Rivne +1, Kvasyliv +1, Sloviansk +1, Kremenchuk +2, Shalyhyne +1.
+- Izium +1 remains D documented but scope unresolved and excluded from P. Stage 339 therefore adds D +7 and P +6; arithmetic difference widens 49→50.
+- No canonical scope adjudication or incident record changed.
+- Next: 513→517 through Dec. 7, then 517→518 and 518→521 through Dec. 8.

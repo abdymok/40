@@ -878,3 +878,12 @@ A certification pins the exact dataset/source snapshot, versioned scope universe
 **Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
 
 An adjudicated scope decision is not automatically approved for A certification. Each scope-decision record carries explicit `approval_status` (`approved` or `not_approved`), `approved_at`, `approved_by` and an approval reference. An approved decision must be adjudicated, have a confirmed bound count partition, and preserve the approval evidence. Pending decisions cannot be approved for A certification. A later change to the decision or partition requires a new immutable decision/certification input and invalidates any prior A certification based on the changed basis. The authority/policy for who may approve a scope decision remains separately governed; approval is never inferred from role, authorship or status alone.
+
+
+## Decision 156 — JSON Pointer grammar for legacy source and target field paths
+
+**Status:** APPROVED under the maintainer's standing instruction to proceed with previously approved mapping safeguards (21 December 2026).
+
+Use the RFC 6901 JSON Pointer string representation for `source_field_path` and each `target_field_path`. A field path is a non-empty pointer beginning with `/`; each token is separated by `/`; `~` is escaped only as `~0` or `~1`. The empty string/root pointer is not a field path. URI-fragment encoding, dotted paths, wildcards, implicit array traversal and the `-` append token are not accepted. Array elements, where a mapping targets a particular element, use an exact non-negative decimal index without leading zeroes except `0`; transformations handle any deliberate collection traversal explicitly and deterministically.
+
+The source pointer must resolve to the exact field in the pinned source record/schema; each target pointer must resolve to the intended field in the pinned target schema/record type. Resolution is checked against the exact schema version and record shape, not inferred from a similar field name. A path that is syntactically valid but does not resolve is rejected. This decision freezes path syntax only; transformation DSL, target schema path resolution mechanics and any future non-JSON data path syntax remain separate.

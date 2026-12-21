@@ -73,14 +73,14 @@
             "evidence_refs_added": [
               {
                 "record_type": "claim",
-                "record_id": "clm_synthetic_001"
+                "record_id": "clm_00000000-0000-4000-8000-000000000001"
               }
             ]
           },
           "evidence_refs": [
             {
               "record_type": "claim",
-              "record_id": "clm_synthetic_001"
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -103,7 +103,7 @@
             "resolution_refs": [
               {
                 "record_type": "scope_decision",
-                "record_id": "sdec_synthetic_001"
+                "record_id": "sdec_00000000-0000-4000-8000-000000000001"
               }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
@@ -111,7 +111,7 @@
           "evidence_refs": [
             {
               "record_type": "scope_decision",
-              "record_id": "sdec_synthetic_001"
+              "record_id": "sdec_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -220,6 +220,80 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "documented_deaths_snapshot": null,
+          "fatality_unit_refs": [],
+          "cohort_refs": [],
+          "coverage": "incomplete",
+          "partition_status": "provisional",
+          "partition_basis": "Synthetic incomplete partition included only to resolve fixture references.",
+          "evidence_refs": [],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "status": "pending",
+          "allocation_coverage": "incomplete",
+          "documented_deaths_at_decision": null,
+          "documented_deaths_evidence_ref": null,
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic pending scope decision included only as a referenced target.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "not_approved",
+          "approved_at": null,
+          "approved_by": null,
+          "approval_ref": null
         }
       ],
       "projection": {
@@ -296,14 +370,14 @@
             "evidence_refs_added": [
               {
                 "record_type": "claim",
-                "record_id": "clm_synthetic_001"
+                "record_id": "clm_00000000-0000-4000-8000-000000000001"
               }
             ]
           },
           "evidence_refs": [
             {
               "record_type": "claim",
-              "record_id": "clm_synthetic_001"
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -326,7 +400,7 @@
             "resolution_refs": [
               {
                 "record_type": "scope_decision",
-                "record_id": "sdec_synthetic_001"
+                "record_id": "sdec_00000000-0000-4000-8000-000000000001"
               }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
@@ -334,7 +408,7 @@
           "evidence_refs": [
             {
               "record_type": "scope_decision",
-              "record_id": "sdec_synthetic_001"
+              "record_id": "sdec_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -360,7 +434,7 @@
           "evidence_refs": [
             {
               "record_type": "claim",
-              "record_id": "clm_synthetic_002"
+              "record_id": "clm_00000000-0000-4000-8000-000000000002"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -469,6 +543,92 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Second synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "documented_deaths_snapshot": null,
+          "fatality_unit_refs": [],
+          "cohort_refs": [],
+          "coverage": "incomplete",
+          "partition_status": "provisional",
+          "partition_basis": "Synthetic incomplete partition included only to resolve fixture references.",
+          "evidence_refs": [],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "status": "pending",
+          "allocation_coverage": "incomplete",
+          "documented_deaths_at_decision": null,
+          "documented_deaths_evidence_ref": null,
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic pending scope decision included only as a referenced target.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "not_approved",
+          "approved_at": null,
+          "approved_by": null,
+          "approval_ref": null
         }
       ]
     },
@@ -624,6 +784,26 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
         }
       ]
     },
@@ -779,6 +959,26 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
         }
       ]
     },
@@ -847,14 +1047,14 @@
             "evidence_refs_added": [
               {
                 "record_type": "claim",
-                "record_id": "clm_synthetic_001"
+                "record_id": "clm_00000000-0000-4000-8000-000000000001"
               }
             ]
           },
           "evidence_refs": [
             {
               "record_type": "claim",
-              "record_id": "clm_synthetic_001"
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -877,7 +1077,7 @@
             "resolution_refs": [
               {
                 "record_type": "scope_decision",
-                "record_id": "sdec_synthetic_001"
+                "record_id": "sdec_00000000-0000-4000-8000-000000000001"
               }
             ],
             "resolution_rationale": "Synthetic evidence resolves the issue."
@@ -885,7 +1085,7 @@
           "evidence_refs": [
             {
               "record_type": "scope_decision",
-              "record_id": "sdec_synthetic_001"
+              "record_id": "sdec_00000000-0000-4000-8000-000000000001"
             }
           ],
           "rationale": "Synthetic fixture rationale.",
@@ -994,6 +1194,80 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "documented_deaths_snapshot": null,
+          "fatality_unit_refs": [],
+          "cohort_refs": [],
+          "coverage": "incomplete",
+          "partition_status": "provisional",
+          "partition_basis": "Synthetic incomplete partition included only to resolve fixture references.",
+          "evidence_refs": [],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "status": "pending",
+          "allocation_coverage": "incomplete",
+          "documented_deaths_at_decision": null,
+          "documented_deaths_evidence_ref": null,
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic pending scope decision included only as a referenced target.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "not_approved",
+          "approved_at": null,
+          "approved_by": null,
+          "approval_ref": null
         }
       ],
       "projection": {
@@ -1155,6 +1429,26 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
         }
       ]
     },
@@ -1310,6 +1604,26 @@
             }
           ],
           "content_hash": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
         }
       ],
       "history_assertion": "Mutating or deleting sequence-1 event after sequence-2 append must be detected and rejected."

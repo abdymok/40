@@ -440,3 +440,26 @@ The maintainer approved these revision principles:
 - Keep the 69 non-initial implicit revision rows and the nine separately typed `revision_type=event_date` corrections unmapped until each is cross-referenced to its source record and evidence. The nine date corrections remain separate from the 69-row inventory.
 
 **Scope boundary:** This approves taxonomy principles only. Exact annotation fields, final enum vocabulary, per-row mapping and validation remain open. The candidate vocabulary remains provisional pending the complete source crosswalk. No individual legacy row is reclassified; no source re-review, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 20. A calculation and certification state machine — APPROVED (21 December 2026)
+
+The maintainer approved a finite distinction between calculation status and certification status:
+
+- `not_calculated`: no current A total has been calculated.
+- `provisional`: a numeric A exists, calculated only from explicitly accepted quantities in valid current adjudications, but certification requirements have not all passed.
+- `blocked`: a numeric A exists, but identified unresolved issues prevent certification; blockers must be recorded and visible.
+- `certified`: all defined certification gates have passed for a precisely identified, source-pinned dataset.
+
+Certification requires:
+
+- Every incident in the defined in-scope universe has a current, complete adjudication.
+- No unresolved scope, identity or incident-attribution issue could change the accepted total.
+- Required source reviews are complete and material evidence conflicts have documented dispositions.
+- Allocation arithmetic and cross-record integrity checks pass.
+- Independent D/A reconciliation is complete.
+- The certification record identifies the dataset and exact source commit, review evidence, validation results, certification date and approving authority.
+
+A numeric A may exist without certification. A successful structural validator alone cannot certify A. A subsequent material change requires a new certification assessment; certification is not silently inherited.
+
+**Scope boundary:** This approves certification policy only. It does not recalculate A, certify the current register, define the exact certification record schema, change canonical data, implement validators, migrate data, merge or publish.

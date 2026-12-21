@@ -245,3 +245,8 @@ The CI runner `scripts/check_p1_v2_cross_record_references.py` now indexes recor
 ## Latest bounded cross-record run
 
 Workflow [2166](https://github.com/abdymok/40/actions/runs/50872121844) passed with the new resolver and report integration. It checked 100 references across 112 records in 22 record-bearing scenarios: six PASS and 16 BLOCKED, with 43 `V2-REF-003` findings. Those findings come from partial scenario-local datasets in the issue/vocabulary and publication-time packs; they are not production-data findings. The generated report carries the findings and remains overall BLOCKED. [Validation-run artifact](https://github.com/abdymok/40/actions/runs/50872121844/artifacts/17467898219).
+
+
+## Fixture dependency closure
+
+Workflow [2177](https://github.com/abdymok/40/actions/runs/50873345975) passed after adding the synthetic issue, claim, scope-decision, partition, source, source-version and claim-source-link targets needed by positive/self-contained cases. The structural runner checked 154 embedded records; all 11 positive record-bearing scenarios passed. The cross-record resolver checked 140 references across 22 scenarios: 20 PASS and two BLOCKED. The remaining blockers are intentional negative fixtures: IVOC-004 references a missing prior issue event; PUBTIME-007 references a missing source version. They remain blockers, not passes. [Latest validation-run artifact](https://github.com/abdymok/40/actions/runs/50873345975/artifacts/17468383361).

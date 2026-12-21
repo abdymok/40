@@ -417,3 +417,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The preceding 517→518 Sloviansk death remains a P-only unmatched item with no distinct D record located. Do not invent an incident ID or merge it into another record.
 - No canonical incidents, scope decisions, D/A/P totals, schema, exports, dashboard, Ladder or Black Square changed.
 - Next: follow the status register's row-by-row review, beginning with initial-record source-content and exact P checkpoint matching; do not treat legacy `ledger_effective_at` as proof of P inclusion.
+
+
+### P1 public-minimum bridge 246→305 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-246-305-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-246-305-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
+- Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and Zolota Balka duplicate-source deduplication.
+- Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.

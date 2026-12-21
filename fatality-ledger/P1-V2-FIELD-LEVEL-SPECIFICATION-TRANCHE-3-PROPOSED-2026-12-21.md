@@ -72,7 +72,7 @@ ID: `legacy_mapping_id`, prefix `lmap_`. This contract implements the previously
 | `source_file_path` | string | yes | Exact source file. |
 | `source_record_type` | string | yes | Legacy record family. |
 | `source_record_id` | string | yes | Exact legacy record identifier. |
-| `source_field_path` | string | yes | Exact source field path in the pinned source schema; must resolve. |
+| `source_field_path` | JSON Pointer | yes | Non-empty RFC 6901 pointer into the source record; must resolve against pinned source schema and record. |
 | `source_schema_ref` | string | yes | Exact source schema/version pin used to validate the source path. |
 | `legacy_value_raw` | `raw_value_capture` | yes | Presence-aware raw source value under Decision 152. |
 | `target_schema_ref` | string | yes | Exact target schema/version pin used to validate every destination path. |
@@ -92,7 +92,7 @@ Each `proposed_targets` item contains `target_record_type`, `target_field_path`,
 
 ### Mapping invariants
 
-- Source and target paths must resolve against the exact pinned schemas. Exact path-string grammar and transformation DSL remain open; do not assume dotted paths, JSON Pointer or another syntax until separately frozen.
+- Source and target paths must resolve against the exact pinned schemas. Paths use RFC 6901 JSON Pointer under Decision 156; transformation DSL remains open.
 - `one_to_one` has exactly one destination; `one_to_many` has at least two, each separately justified/transformed/evidenced/approved; `unmapped` has no destinations and preserves the raw source value as an exception.
 - `many_to_one` groups distinct source mappings that target the same destination. The collision is rejected unless an independent review/reconciliation record explicitly accounts for every source value and approves the result. Ambiguous many-to-one is blocked.
 - Transformations are deterministic, pure, separately versioned and testable. They cannot silently discard or manufacture source information.
@@ -317,3 +317,8 @@ All tranche-three raw legacy/proposed values use this wrapper:
 | `raw_token_sha256` | lowercase SHA-256 or null | yes | Hash of exact original JSON token bytes where the token exists and can be extracted; null when absent or unavailable. |
 
 The immutable pinned source bytes remain authoritative for exact lexical token spelling. Parsed values do not replace the original bytes. No missing field is represented as null, and no null default is allowed.
+
+
+## Decision 156 — JSON Pointer field-path grammar
+
+Source and target field paths are non-empty RFC 6901 JSON Pointer strings. Use `/` separators and only `~0`/`~1` escapes. Reject empty root pointers, URI-fragment encoding, dotted notation, wildcards, implicit array traversal and `-` append token. Array indices are exact non-negative decimal indices with no leading zeroes except `0`. The pointer must resolve against the exact pinned source/target schema and record shape. Transformation DSL remains separate and open.

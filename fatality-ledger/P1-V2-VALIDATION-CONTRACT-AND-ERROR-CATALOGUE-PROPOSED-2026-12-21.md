@@ -1,12 +1,12 @@
 # P1 v2 validation contract and proposed stable error catalogue
 
 **Date:** 21 December 2026  
-**Status:** PROPOSED CONTRACT — NOT IMPLEMENTED, FROZEN OR EXECUTED  
+**Status:** APPROVED DESIGN CONTRACT v1.0.0 — NOT IMPLEMENTED OR EXECUTED  
 **Scope:** Deterministic structural and semantic validation for the v2 evidence ledger, adjudication, P history, release controls and migration artifacts.
 
 ## 1. Purpose and boundary
 
-This document converts the known cross-record invariants into a proposed validation contract and stable machine-readable error-code catalogue. Codes are proposed and must be reviewed/frozen before implementation. No code in this document is evidence that a validator exists or that any fixture has passed.
+This document defines the approved v1.0.0 validation contract and stable machine-readable error-code catalogue under Decision 151. The catalogue is frozen as a design contract; no code in this document is evidence that a validator exists or that any fixture has passed.
 
 The validator is read-only. It must not repair records, infer missing values, create IDs, normalize raw legacy values, rebalance D/A/P, merge incidents, split cohorts, choose a source, resolve an issue, or update a public release. It reports findings and exits with a status; remediation is a separate authorized operation.
 
@@ -51,7 +51,7 @@ Overall `PASS` is allowed only when every required check for the declared gate r
 
 ## 5. Proposed stable error codes
 
-Codes below are proposed, stable identifiers. Their meanings must not be reused for different conditions after freeze. If a rule changes materially, add a new code or versioned rule; do not silently repurpose an existing code.
+Codes below are approved stable identifiers for catalogue v1.0.0. Their meanings must not be reused for different conditions after freeze. If a rule changes materially, add a new code or versioned rule; do not silently repurpose an existing code.
 
 | Code | Condition | Severity | Validation stage |
 |---|---|---|---|
@@ -157,4 +157,4 @@ Codes below are proposed, stable identifiers. Their meanings must not be reused 
 
 No validator code has been implemented or deployed by this document. No fixture has been executed. No canonical data, D/A/P value, production record, public page, PR merge or release is changed or authorized.
 
-**Status: proposed validation contract. Decision 32 remains FAIL / NOT YET COMPLETE.**
+**Status: approved validation design v1.0.0; implementation and execution remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.**

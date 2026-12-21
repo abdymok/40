@@ -46,11 +46,13 @@
           },
           "blob_sha": {
             "type": "string",
-            "pattern": "^[a-fA-F0-9]{64}$"
+            "pattern": "^[a-fA-F0-9]{40}$",
+            "description": "Git object blob SHA-1 returned by the repository object database (40 hexadecimal characters)."
           },
           "content_sha256": {
             "type": "string",
-            "pattern": "^[a-fA-F0-9]{64}$"
+            "pattern": "^[a-fA-F0-9]{64}$",
+            "description": "SHA-256 digest of the exact file content bytes (64 hexadecimal characters)."
           }
         },
         "required": [

@@ -436,3 +436,20 @@ A source's status does not mechanically determine the status of every claim link
 Claim/source status changes must be explicit, evidence-based, reasoned and auditable, preserving prior states. No silent changes or automatic claim acceptance/rejection based only on source status.
 
 **Scope boundary:** Status semantics approved; exact enums, transitions, timestamps, actor/rationale fields, multi-condition representation, reassessment links and validation remain specification work. No existing records reclassified, production records/adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## Decision 26 — evidence assessment and adjudication boundaries
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved:
+
+- Evidence claims and assessments describe what sources support, dispute or leave unresolved; they do not allocate deaths to accepted, excluded or pending scope.
+- A supported claim does not automatically change A or P.
+- Acceptance into A requires an explicit current scope decision under the approved allocation rules, linked to relevant claim-level evidence.
+- Disputed and unresolved claims remain visible and cannot silently become accepted evidence or allocations.
+- Every accepted allocation traces through its scope decision to supporting claims and preserved source versions.
+- Claim reassessment may prompt a separate adjudication but does not itself alter allocations, A or historical P. Public correction remains a distinct explicit operation.
+- Evidence assessment cannot bypass incomplete coverage, unresolved attribution, identity/cohort constraints or other adjudication requirements.
+
+**Scope boundary:** Separation and traceability principles approved; exact linkage fields, evidence sufficiency criteria, reassessment triggers/workflow and validation remain specification work. No claims reassessed, allocations/A/P changed, production records, canonical data, implementation, migration, validators, merge or publication are authorized.

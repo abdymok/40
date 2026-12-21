@@ -54,3 +54,9 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 
 - `evidence-locator-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering URL, Git commit and archive-object locators; invalid types and URL forms; SHA-256 formatting; explicit timestamp offsets; exact object keys; source-version resolution; and rejection of bare strings.
 - All cases remain `execution_status: NOT_RUN`; expected PASS/REJECT outcomes are specifications, not test results.
+
+## Source-relationship fixtures — proposed v0.1.0
+
+- `source-relationship-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering a supported translation, unresolved derivation with unknown direction, undirected shared origin, self-link rejection, invalid direction/type combinations, source-version mismatch, missing evidence for a supported relationship, unknown relationship type and untyped evidence references.
+- The `source_relationship` field contract is in tranche-1 successor §15. All fixtures are synthetic and `NOT_RUN`; vocabulary pinning, final schema and stable error codes remain open.
+- Related copies are not independent corroboration of the same underlying report when dependence is established, but remain separate evidence of dissemination, timing, wording, corrections and publisher treatment.

@@ -821,3 +821,14 @@ Timing is represented as distinct assertions rather than collapsed into one gene
 Exact record types and fields, stable identifiers, point-versus-interval semantics, interval boundaries, temporal-role vocabulary, source wording/locator requirements, unknown-value representation, conflict grouping/reconciliation, correction lineage and validation remain open.
 
 **Scope boundary:** Decision 37 approves timing assertion semantics only. It does not authorize new production timing records, retrospective timestamp inference, changes to chronology, D/A/P, canonical data, implementation, migration, validator changes, merge or publication.
+
+
+## Decision 38 — P checkpoint transition records
+
+**Status:** APPROVED (21 December 2026).
+
+Each transition between two published P checkpoints is represented explicitly and identifies its preceding and succeeding checkpoints. Additions, withdrawals and public corrections are distinct transition types. Each transition has its own quantity, supporting evidence and publication provenance. Original published checkpoint totals and the complete transition history are preserved; earlier totals are never silently rewritten and transition quantities are never silently netted. A transition may remain partly or wholly unexplained when evidence is insufficient. No incident contribution is inferred merely to balance checkpoint arithmetic.
+
+Exact record types and fields, stable identifiers, transition ordering, quantity and direction semantics, aggregate/unallocated/unattributed component handling, links to incident-level contributions and publication evidence, unknown-value representation and validation remain open.
+
+**Scope boundary:** Decision 38 approves P checkpoint-transition semantics only. It does not authorize historical P reconstruction or certification, alteration of published checkpoint totals/composition, production transition records, canonical-data changes, implementation, migration, validator changes, merge or publication.

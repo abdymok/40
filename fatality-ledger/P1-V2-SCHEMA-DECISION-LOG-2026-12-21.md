@@ -338,3 +338,20 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - Do not map the 69 non-initial implicit revision rows or the nine separately typed event-date corrections until each is cross-referenced to source records and evidence. The nine typed corrections remain separate from the 69 rows.
 
 **Scope boundary:** Principles only. Exact annotation fields, final enum vocabulary, row-level mapping and validation remain open; candidate vocabulary remains provisional pending the source crosswalk. No legacy row is reclassified, and no source re-review, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 20 — A calculation and certification state machine
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Keep the numeric accepted total distinct from its finite certification state.
+
+- `not_calculated`: no current A total has been calculated.
+- `provisional`: a numeric A exists from explicitly accepted quantities in valid current adjudications, but certification gates remain incomplete.
+- `blocked`: a numeric A exists, but identified unresolved issues prevent certification; blockers must be listed.
+- `certified`: all certification gates have passed for a precisely identified, source-pinned dataset.
+- Certification requires complete current adjudication of the defined in-scope incident universe; no unresolved scope, identity or incident-attribution issue capable of changing A; completion of required source reviews and documented dispositions of material conflicts; passing allocation arithmetic and cross-record integrity checks; independent D/A reconciliation; and a certification record identifying the dataset/source commit, review evidence, validation results, date and approving authority.
+- A numeric A may exist without certification. A green structural validator alone is insufficient.
+- Any subsequent material change requires a new certification assessment; certification is not silently inherited.
+
+**Scope boundary:** Policy only. Exact certification record fields, universe definition and validation mechanics remain field-level specification work. No A recalculation or certification, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

@@ -1,0 +1,150 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.check_p1_v2_issue_vocabulary_fixtures import evaluate_fixture, run
+
+
+def event(seq, kind, prior, change, evidence=None):
+    return {
+        "record_type": "issue_event",
+        "issue_event_id": f"event-{seq}",
+        "issue_id": "issue-1",
+        "sequence": seq,
+        "event_kind": kind,
+        "prior_event_id": prior,
+        "change": change,
+        "evidence_refs": evidence or [],
+        "vocabulary_release_id": "release-1",
+    }
+
+
+def vocab_entry(entry_id, code, status="active", supersedes=None):
+    return {
+        "record_type": "vocabulary_entry",
+        "vocab_entry_id": entry_id,
+        "vocabulary_name": "issue_event_kind",
+        "code": code,
+        "status": status,
+        "introduced_in": "release-1",
+        "supersedes_entry_id": supersedes,
+    }
+
+
+def manifest(ids, content_hash=None):
+    return {
+        "record_type": "vocabulary_release_manifest",
+        "release_id": "release-1",
+        "entries": [{"vocabulary_name": "issue_event_kind", "entry_ids": ids}],
+        "content_hash": content_hash,
+    }
+
+
+class IssueVocabularySemanticFixtureTests(unittest.TestCase):
+    def test_sequence_gap_uses_approved_code(self):
+        f = {
+            "id": "T1",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {"status": "open"}),
+                event(3, "triaged", "event-1", {"status": "under_review"}),
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "triaged"),
+                manifest(["v1", "v2"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertEqual(result["actual"], "REJECT")
+        self.assertIn("V2-ISS-001", {x["code"] for x in result["findings"]})
+
+    def test_projection_replay_mismatch_uses_approved_code(self):
+        f = {
+            "id": "T2",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {"status": "open"}),
+                event(2, "triaged", "event-1", {"status": "under_review"}),
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "triaged"),
+                manifest(["v1", "v2"]),
+            ],
+            "projection": {"issue_id": "issue-1", "status": "open", "terminal_event_id": "event-2"},
+        }
+        result = evaluate_fixture(f)
+        self.assertIn("V2-ISS-002", {x["code"] for x in result["findings"]})
+
+    def test_resolution_requires_matching_evidence_and_rationale(self):
+        f = {
+            "id": "T3",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {"status": "open"}),
+                event(2, "resolved", "event-1", {
+                    "status": "resolved",
+                    "resolution_refs": [],
+                    "resolution_rationale": "No evidence.",
+                }),
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "resolved"),
+                manifest(["v1", "v2"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertIn("V2-ISS-003", {x["code"] for x in result["findings"]})
+
+    def test_duplicate_code_is_rejected(self):
+        f = {
+            "id": "T4",
+            "expected": "REJECT",
+            "records": [
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "opened", "deprecated"),
+                manifest(["v1", "v2"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertIn("V2-VOC-002", {x["code"] for x in result["findings"]})
+
+    def test_frozen_release_without_digest_is_blocked(self):
+        f = {
+            "id": "T5",
+            "expected": "BLOCK",
+            "pinned_release": "release-1",
+            "release_state": "frozen",
+            "records": [vocab_entry("v1", "opened"), manifest(["v1"])],
+        }
+        result = evaluate_fixture(f)
+        self.assertEqual(result["actual"], "BLOCK")
+        self.assertIn("V2-VOC-004", {x["code"] for x in result["findings"]})
+
+    def test_in_place_definition_mutation_is_fatal(self):
+        before = {"vocab_entry_id": "v1", "definition": "original"}
+        after = {"vocab_entry_id": "v1", "definition": "changed"}
+        result = evaluate_fixture({
+            "id": "T6", "expected": "REJECT", "records": [],
+            "before": before, "after": after,
+        })
+        self.assertIn("V2-VOC-003", {x["code"] for x in result["findings"]})
+
+    def test_append_only_storage_requirement_remains_blocked(self):
+        result = evaluate_fixture({
+            "id": "T7", "expected": "BLOCK", "records": [],
+            "history_assertion": "A before/after storage mutation harness is required.",
+        })
+        self.assertEqual(result["actual"], "BLOCK")
+        self.assertIn("append_only_storage_mutation_harness", result["checks_not_run"])
+
+    def test_complete_decision_157_fixture_pack_matches_expected_outcomes(self):
+        path = Path("fatality-ledger/fixtures/v2-evidence-model/issue-vocabulary-fixtures-v0.1.0-proposed.json")
+        if not path.exists():
+            self.skipTest("repository fixture pack is not present in this test environment")
+        result, exit_code = run(path)
+        self.assertEqual(exit_code, 0, json.dumps(result["mismatches"], indent=2))
+        self.assertEqual(result["fixtures_evaluated"], 14)
+        self.assertEqual(result["expected_outcomes_matched"], 14)
+        self.assertFalse(result["fixture_pack_execution_status_mutated"])
+
+
+if __name__ == "__main__":
+    unittest.main()

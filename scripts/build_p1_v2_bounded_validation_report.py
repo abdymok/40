@@ -187,6 +187,9 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{issue['fixtures_evaluated']} issue/vocabulary cases; "
         f"{pointer['fixtures_evaluated']} JSON Pointer cases; "
         f"{references['fixtures_evaluated']} typed-reference cases. "
+        f"The structural runner found {structural['fixture_scenarios_discovered']} in-scope scenarios, "
+        f"{structural['scenarios_without_record_payload']} without record payloads, and "
+        f"{structural['excluded_fixture_scenarios']} explicitly excluded transitional scenarios. "
         "Overall BLOCKED because full cross-record, history, domain, authorization, release and migration checks "
         "were not executed. Descriptive-only scenarios are not treated as passes. "
         "result_digest remains null pending an approved canonicalization rule."
@@ -247,6 +250,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "vocabulary_release_pin_count": len(vocabulary_release_pins),
         "structural": {
             "schema_files": structural["schema_files"],
+            "scenarios_discovered": structural["fixture_scenarios_discovered"],
             "schema_branches": structural["schema_branches_registered"],
             "embedded_records": structural["embedded_record_instances_checked"],
             "positive_scenarios_passed": structural["positive_scenarios_structurally_valid"],

@@ -215,3 +215,8 @@ Seven further entries have been source-content reviewed: Sloviansk Nov. 26; Khar
 ### Initial-record source-review batch 8 — Dec. 21
 
 Seven further initial entries have been source-content checked: Izium Nov. 27; Krasnopillia Nov. 27; Malyn Nov. 27; Kyiv Solomiansky Nov. 28; Kyiv Sviatoshynsky Nov. 28; Dnipro Polia Avenue Nov. 29; and Kramatorsk shop Nov. 29. Izium's death is confirmed; the six separately reported acute-stress reactions are not fatalities and are not included. Malyn's victim is identified as Andriy Bernatsky. Kyiv's Solomiansky and Sviatoshynsky deaths are separate incidents. Initial-record source review: 207/249; 42 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 9 — Dec. 21
+
+Seven further initial records have been source-content reviewed: Odesa Nov. 29; Vinnytsia region Nov. 29; Zaporizhia Nov. 29; Krasnotorka Nov. 30; Chuhuiv Nov. 30; Dnipro Dec. 1; and Nikopol Dec. 1. The Vinnytsia sources confirm two deaths but do not identify the settlement. The Zaporizhia report confirms one death and a rescued 14-year-old girl. Krasnotorka's civilian-car strike killed three. Chuhuiv's early trapped-person report was superseded by confirmation of one death. Dnipro and Nikopol each had a separate death on Dec. 1: an office-building strike and a garage-cooperative FPV strike. Initial-record source review: 214/249; 35 remain. P dispositions unchanged.

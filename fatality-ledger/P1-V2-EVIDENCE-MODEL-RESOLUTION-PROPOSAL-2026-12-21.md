@@ -235,3 +235,20 @@ Until approved and translated into exact JSON Schema and executable synthetic fi
 ## 12. Non-actions
 
 No production source, source version, claim, claim-source link or assessment has been created, edited, reclassified or reassessed. No canonical data, D/A/P, scope decisions, validators, exports, public pages, migration, merge or release has been changed or authorized.
+
+
+## 13. Maintainer approval — evidence-model direction
+
+On 21 December 2026, the maintainer approved this proposal, including a distinct `source_observation` record family. The approval authorizes the next specification revision and fixture authoring; it does not authorize production implementation, migration or release.
+
+The next revision MUST distinguish:
+
+- **Source identity**: the stable publisher/source item (`source`).
+- **Source content version**: a specific retained or otherwise evidenced content state (`source_version`).
+- **Source observation**: one dated retrieval, inspection or attempted capture of a source, including a failed attempt (`source_observation`).
+
+A repeated retrieval may refer to an existing source version when content identity is established; it remains a distinct observation. A failed retrieval is an observation with an explicit outcome and MUST NOT create a source version containing fabricated or absent content. An observation may have no linked source version. Observation time MUST NOT be used as a substitute for publication time, event time or content-version identity.
+
+The normative field-level contract for the new record family, including outcome and condition semantics, is to be added to tranche 1. The existing `source_version.observed_at` field is therefore provisional and MUST NOT be treated as the authoritative capture-event record; the next revision must remove or explicitly deprecate it in favor of `source_observation.observed_at`. Source-condition history belongs to observations; any retained version-level condition field must be explicitly defined as a content/version assertion and not silently treated as observation history.
+
+The approved proposal does not close the remaining vocabulary, locator, assessment projection, JSON Schema or executable-fixture work. Decision 32 remains FAIL / NOT YET COMPLETE until the complete specification and tests are implemented and evidenced.

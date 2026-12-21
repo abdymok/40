@@ -55,7 +55,7 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `incident_id` | string | yes | Existing incident ID. |
 | `count_partition_id` | string | yes | Exact current `part_` partition for this decision. |
 | `status` | enum | yes | `pending` or `adjudicated`; no record means `not_assessed`. |
-| `allocation_coverage` | enum or null | yes | `complete` or `incomplete` when decision exists; null only when there is no decision projection. |
+| `approval_status` | enum | yes | `approved` or `not_approved`; adjudicated status alone is not approval. |\n| `approved_at` | string or null | yes | Approval timestamp; required when approved. |\n| `approved_by` | string or null | yes | Explicit approving actor/authority; required when approved. |\n| `approval_ref` | string or null | yes | Exact approval evidence/reference; required when approved. |\n| `allocation_coverage` | enum or null | yes | `complete` or `incomplete` when decision exists; null only when there is no decision projection. |
 | `documented_deaths_at_decision` | integer or null | yes | D snapshot; non-negative integer if established, null only if provenance is unavailable and a blocker is recorded. |
 | `documented_deaths_evidence_ref` | string or null | yes | Exact evidence-ledger state/revision reference; null only with blocker. |
 | `decided_at` | string | yes | Timestamp of decision, RFC 3339 with offset only if supported. |
@@ -81,10 +81,10 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 - Complete coverage: sum of accepted + excluded + pending allocations equals the D snapshot exactly.
 - Incomplete coverage: allocated sum must not exceed D; positive remainder is derived as `unallocated_quantity = D - allocated_sum`; never persisted as an allocation or disposition.
 - D=0 is permitted only with a traceable zero-D evidence snapshot; allocation array must be empty and coverage complete. This is a proposed edge-case rule requiring maintainer confirmation.
-- A equals the sum of accepted quantities in the current valid decisions only. Pending, excluded and unallocated quantities never contribute.
+- A equals the sum of accepted quantities in the current valid decisions only. For A certification, the decision must be adjudicated and explicitly approved; its bound partition must be confirmed. Pending, excluded and unallocated quantities never contribute.
 - Current projection must point to the unique terminal decision for that incident and agree with its allocations/status/coverage.
 - Supersession chains are per incident, acyclic and unbranched.
-- A complete decision cannot contain a null D snapshot. An incomplete decision with unknown D cannot pass allocation arithmetic and is a migration/certification blocker.
+- An approved decision must be adjudicated and carry approved_at, approved_by and approval_ref. A pending or not_approved decision is not eligible for A certification. A complete decision cannot contain a null D snapshot. An incomplete decision with unknown D cannot pass allocation arithmetic and is a migration/certification blocker.
 - Unit/cohort links must resolve and must not double-count. If allocation cardinality cannot be demonstrated, block rather than infer.
 
 ## 4. Historical P checkpoint — `record_type: p_checkpoint`
@@ -300,8 +300,8 @@ This package is **not yet an approved amendment**. The open items in §8 remain 
 1. D=0 is valid only for an identified evidence-ledger snapshot, incident, scope and cutoff, with a reasoned evidence basis and no unresolved positive-quantity claim that makes D unknown or greater than zero. Absence of unit/cohort records is not evidence of zero.
 2. If the evidence cannot distinguish zero from unknown, D remains null/unknown and arithmetic is blocked.
 3. A supported D=0 snapshot has an empty confirmed complete count partition: no fatality-unit or cohort components, and a derived component total of zero. The evidence basis is mandatory.
-4. A current scope decision may be adjudicated with complete allocation coverage and an empty allocation list only against that valid zero-D snapshot and partition. No zero-quantity allocation is created.
-5. A=0 follows only as the empty sum of accepted allocations in that valid, complete, adjudicated decision. It is not inferred from missing decisions, missing records or D alone.
+4. A current scope decision may be adjudicated with complete allocation coverage and an empty allocation list only against that valid zero-D snapshot and partition; it still requires explicit approval before A certification. No zero-quantity allocation is created.
+5. A=0 follows only as the empty sum of accepted allocations in that valid, complete, adjudicated and approved decision. It is not inferred from missing decisions, missing records or D alone.
 6. For non-zero partitions, each component is counted once; evidence must establish disjointness. Each component is allocated at most once in the current decision. Cohorts remain indivisible unless evidence supports successor cohorts and a successor partition. Unrepresented remainders remain unallocated and receive no disposition.
 7. A confirmed complete partition equals its D snapshot. Incomplete coverage may represent only a supported subset; no remainder is turned into a synthetic unit, cohort or allocation.
 

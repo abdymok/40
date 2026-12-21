@@ -401,3 +401,8 @@ Ten synthetic fixtures `AVRA-001`–`AVRA-010` are planned: valid exact-scope au
 ## 33. Proposed semantic validation contract and stable error-code fixtures
 
 Companion contract: `P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md`. It defines an eight-phase read-only validation pipeline, result envelope, severity/exit-state mapping and 70 proposed stable error codes across structural, reference, source/claim, identity, partition/scope, D/A/P, publication, timing, migration, issue/vocabulary, review and dry-run checks. Fourteen synthetic cases exercise representative code assignment and `PASS`/`FAIL`/`BLOCKED` distinctions in `validation-error-catalogue-fixtures-v0.1.0-proposed.json`. All remain `NOT_RUN`; codes are proposed and not yet frozen or implemented.
+
+
+## Decision 151 — approved error-code catalogue v1.0.0
+
+The 70 stable error codes, conditions, validation stages and severity assignments are approved as design catalogue version `1.0.0`. Codes cannot be repurposed; new conditions require new codes and a versioned catalogue update. The 14 error-catalogue fixtures are pinned to `1.0.0` and remain `NOT_RUN`. This freezes design semantics, not validator implementation or test results.

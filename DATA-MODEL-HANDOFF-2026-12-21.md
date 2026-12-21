@@ -167,3 +167,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 
 
 **P=484 sequence correction:** PR #329 draft files were corrected before merge after Stage 139 was re-read. The National Opera fatality is 483→484 on Dec. 2; Novooleksandrivka is 484→485 at Dec. 3 00:19 and belongs in the 484→493 bridge. Do not reuse the earlier erroneous 484 date/incident mapping.
+
+
+### P1 public-minimum bridge 484→493 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-484-493-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-484-493-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- Four P transitions; +9 total: Novooleksandrivka +1; Zaporizhia citywide revision +3 (two Dniprovsky building plus one separate Oleksandrivsky private-sector death); Oasis +4; Zaporizhia citywide +1, later allocated to Dniprovsky building.
+- Fifth Kyiv Dec. 3 citywide death remains outside P=493 pending attribution/overlap, per Method page and Stage 139. Canonical ledger revision reason currently says it was added to P; contradictory wording flagged for separate review. No ledger mutation made.
+- No canonical D/A/P totals, incident data, schema, exports, dashboard, Ladder or Black Square changed.

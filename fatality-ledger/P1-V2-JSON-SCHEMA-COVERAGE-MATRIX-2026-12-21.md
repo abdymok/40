@@ -146,3 +146,8 @@ The tranche-two schema now requires explicit `approval_status`, `approved_at`, `
 ## Current fixture inventory and newly approved mapping/certification rules
 
 The authored synthetic fixture packs now cover report schemas, core evidence, source relationships/assessments/identity, tranche two, publication attempts, count partitions, tranche three, issue/vocabulary, validation error catalogue, validation-run report, raw-value presence, legacy mapping cardinality, reassessment/A certification and scope-decision approval. Expected outcomes remain NOT_RUN. Decisions 153–155 apply previously approved migration Decisions 50–52 and add explicit scope-decision approval metadata; exact path grammar/transformation DSL and semantic execution remain open.
+
+
+## Decision 156 — source/target path grammar
+
+Legacy mapping source/target paths now use RFC 6901 JSON Pointer, with structural pattern enforcement. Eight fixtures cover escapes and invalid/unresolved paths. Array-index and pinned-schema resolution checks remain semantic.

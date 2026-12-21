@@ -195,7 +195,7 @@ Do not begin schema coding yet. First resolve the open contracts above and produ
 
 Revision normalization remains explicitly provisional pending its source cross-reference audit. The P1 addendum, migration reports, dry-run, migration plan, implementation, independent reconciliation and release remain separate approval gates.
 
-**Audit conclusion:** The eleven decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should proceed to Decision 13: fatality-unit and count-cohort semantics. Decisions 11 and 12 are approved at the principle level; their exact field-level contracts remain open.
+**Audit conclusion:** The twelve decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should proceed to Decision 13: fatality-unit and count-cohort semantics. Decisions 11 and 12 are approved at the principle level; their exact field-level contracts remain open.
 
 
 ## 9. Cross-document wording issue requiring resolution

@@ -214,3 +214,34 @@ Add `source_observation` to the shared `record_type` vocabulary. Its stable iden
 Author synthetic fixtures for: repeated identical retrievals linked to one content version; changed content creating a successor version; failed capture with no version; metadata-only observation; inaccessible publisher with a retained archive; unresolved condition; cross-source version reference rejection; duplicate observation ID rejection; and observation chronology preserved without overwriting prior history. These are fixture requirements, not executed tests.
 
 No production observations or versions are created by this specification change.
+
+
+## 12. Approved evidence-model contracts — next-revision requirements
+
+The maintainer approved the evidence-model proposal in full on 21 December 2026. The following requirements are approved for incorporation into the next proposed tranche-1 revision. They supersede the corresponding open-design questions in §8, but do not remove the need for exact JSON Schema, vocabulary registry entries, synthetic fixtures and executable validation.
+
+### 12.1 Controlled vocabularies
+
+`source_type`, `proposition_type`, `locator_type`, source-observation method and source-observation outcome MUST use extensible, versioned controlled vocabularies. Each registry entry MUST include a stable code, definition, scope, examples or inclusion/exclusion notes, version, and approval/change reference. Validators MUST NOT silently accept an unregistered new code or silently rewrite an unknown legacy value. Unknown legacy values remain preserved verbatim in the migration exception/issue record until explicitly mapped.
+
+Initial proposition codes are `death`, `quantity`, `identity`, `event_date`, `incident_attribution`, `location`, `civilian_status`, and `other`. `other` requires an explanatory subtype or issue reference. The vocabulary classifies the proposition; it does not establish truth, civilian scope, or an A/P allocation.
+
+### 12.2 Source conditions and preservation
+
+Source conditions are observation-scoped, may coexist only where independently evidenced, and are append-only across observations. An empty condition array is allowed only for unobserved legacy condition data and means unknown, never available; a material unknown requires an issue. A new observation must carry at least one evidenced condition or an explicit unresolved-condition outcome with an issue.
+
+Preserve exact original wording where lawful and proportionate. Where inline preservation is unsuitable, retain an immutable access-controlled copy reference and a precise locator. Neither a normalized paraphrase nor a later reconstruction may be represented as original wording. `preserved_wording` and `preserved_copy_ref` may coexist.
+
+SHA-256 (`sha-256`) is the required baseline for new retained byte objects. Hash the exact retained bytes, record the algorithm, and keep both fields null when no retained bytes were hashed. A hash establishes byte identity only. Verification recomputes from retained bytes and records its own result/time without overwriting the original hash. Do not derive historical hashes from reconstructed text or hash a URL as if it were content.
+
+### 12.3 Claims, links and assessments
+
+Each claim contains one independently assessable proposition. Split independently disputable propositions into separate claims. Aggregate quantity claims must not be expanded into invented person identities. One claim-source link contains exactly one locator target and one evidentiary role (`supports`, `contradicts`, or `contextualizes`); distinct passages or roles require distinct link records. Locator types are controlled and versioned; `not_available` requires a null locator value and a reason/issue where material.
+
+A substantive claim assessment requires a reasoned rationale and one or more evidence-link references. The rationale addresses directness, specificity, provenance, independence, consistency and limitations as applicable. This is a qualitative reasoning checklist, not a numeric score or fixed source-count threshold. Issue references may supplement process context but do not replace evidence links. An empty evidence-link list is permitted only for a procedural reassessment adding no new evidence, with a linked issue and explanation.
+
+Assessment history is append-only. A current assessment may be projected only when the supersession chain is unambiguous. Competing current assessments are retained and flagged; timestamp order alone MUST NOT resolve them. Source condition or source status never mechanically changes claim assessment, and claim assessment never mechanically changes D, A or P.
+
+### 12.4 Fixture status
+
+The SRCV, CLM, CSL, CAS and VOC scenarios in the evidence-model proposal are approved expected scenarios for fixture authoring. SOBS scenarios are also approved. This approval does not mean fixture files exist or tests have run. Decision 32 remains FAIL / NOT YET COMPLETE until the complete field-level specification, JSON Schema, stable error catalogue, executable fixtures and test evidence are independently reviewed.

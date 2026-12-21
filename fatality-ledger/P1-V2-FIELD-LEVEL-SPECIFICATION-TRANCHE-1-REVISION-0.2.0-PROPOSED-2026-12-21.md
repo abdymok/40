@@ -349,3 +349,42 @@ Identifier: `source_relationship_id`, prefix `srrel_`, followed by a canonical l
 ### 15.4 Controlled vocabulary and future assessment model
 
 Relationship types and direction/status codes must be pinned to a versioned controlled vocabulary before executable schema freeze. Source authority, reliability and independence must remain separate. This decision defines the relationship record and its safeguards only; it does not approve a numeric score, universal trust ranking or automatic weighting algorithm.
+## 16. Decision 132 — source authority and reliability assessment contract (approved design)
+
+The maintainer approved separate, reasoned assessments of source authority, source reliability and source independence. This is a proposed field-level contract for the next revision, not a frozen executable schema.
+
+### 16.1 Source-assessment record — `record_type: source_assessment`
+
+Identifier: `source_assessment_id`, prefix `sasm_`, followed by a canonical lowercase UUID. Records are append-only.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `source_assessment_id` | string | yes | `sasm_` + canonical UUID. |
+| `assessment_dimension` | enum | yes | `authority`, `reliability` or `independence`; dimensions are never collapsed into one trust score. |
+| `subject_refs` | array[typed_reference] | yes | Authority/reliability: exactly one `source` or `source_version`; independence: exactly two distinct `source` records or two `source_version` records. |
+| `assessment_scope` | string | yes | Explicit subject-matter/proposition scope and, where relevant, geographic, temporal or operational bounds. Must not be an unqualified universal judgment. |
+| `assessment_conclusion` | string | yes | Reasoned qualitative conclusion, including what the assessment does and does not establish. No numeric score, star rating, ordinal grade or automatic ranking. |
+| `assessment_status` | enum | yes | `current`, `disputed`, `unresolved`, `superseded`. |
+| `evidence_refs` | array[typed_reference] | yes | References to `source_version`, `source_observation`, `source_relationship` or `claim_source_link`; empty only for `unresolved`, with explicit explanation of the evidence gap. |
+| `evidence_locators` | array[evidence_locator] | yes | External retained artifacts supporting the assessment; empty when none exist. |
+| `rationale` | string | yes | Explain the evidence, method, limitations, contrary evidence and relevance to the stated scope. |
+| `assessed_at` | timestamp | yes | Assessment time with explicit UTC offset. |
+| `assessed_by` | string or null | yes | Reviewer/actor identifier; null only for legacy provenance explicitly flagged. |
+| `supersedes_assessment_id` | string or null | yes | Prior assessment in the same dimension, subject and scope lineage; null for first assessment. |
+
+### 16.2 Dimension-specific constraints
+
+1. **Authority** is contextual competence or standing for a particular subject. It is not general trustworthiness, accuracy or independence.
+2. **Reliability** concerns demonstrated dependability for the information and scope assessed. It must identify the relevant evidence base and time/context limitations; a publisher's reputation alone is insufficient.
+3. **Independence** concerns separate evidentiary origin for the exact source pair and scope. It must cite the relevant `source_relationship` records where known. An unresolved relationship remains unresolved; absence of a recorded relationship is not proof of independence.
+4. Independence is pair- and proposition-sensitive. A source pair may be independent for one item and derivative for another; do not generalize a single relationship to all content.
+5. The `source_relationship` record remains the primary structured assertion of a specific relationship. A source assessment may summarize its significance but must not contradict or silently replace it.
+6. No numeric, ordinal or star-based score, universal source ranking, fixed source-count threshold or automatic trusted-source list is permitted.
+7. A source assessment does not automatically determine a claim assessment. The claim assessment must explain how authority, reliability and independence affect the specific proposition and evidence links.
+8. Source assessments never automatically change scope, attribution, D, A or P. No automatic arithmetic or acceptance rule may be derived from them.
+9. Supersession is append-only and must preserve prior conclusions, evidence and rationale. A changed scope is a distinct assessment lineage unless the prior record is explicitly superseded with the scope change explained.
+10. Competing current assessments are preserved as `disputed`; they must not be silently resolved by selecting the newest record or a preferred assessor.
+
+### 16.3 Separation rule
+
+`authority`, `reliability` and `independence` are distinct dimensions. A source may be authoritative but unreliable on a particular claim, reliable but not authoritative, or independent but weakly evidenced. None implies either of the others. These assessments are aids to transparent reasoning, not automatic claim adjudication.

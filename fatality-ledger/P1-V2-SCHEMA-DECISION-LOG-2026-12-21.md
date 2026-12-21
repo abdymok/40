@@ -647,3 +647,12 @@ Approved principles:
 Approved distinct timing assertions for event time, source-publication time, retrieval/observation time, ledger-recording time and public P-checkpoint time. Assertions link to the applicable incident, fatality unit, cohort, source/source version or decision. Preserve the precision actually supported; date-only evidence remains date-only, and timezone offsets are stored only when supported. Keep conflicting assertions separately attributable until explicit reconciliation. Corrections append a new assertion and preserve earlier values and provenance.
 
 Exact fields/types, identifiers, point/interval semantics, interval boundaries, temporal-role vocabulary, source locator requirements, unknown representation, conflict resolution, correction lineage and validation remain open. No retrospective inference, production timing records, chronology or D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication are authorized.
+
+
+## Decision 38 — P checkpoint transition records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved explicit records for transitions between a preceding and succeeding published P checkpoint. Additions, withdrawals and public corrections are distinct transition types; each carries its own quantity, evidence and publication provenance. Original published totals and transition history remain preserved; no silent rewriting or netting is allowed. Transitions may remain partly or wholly unexplained where evidence is insufficient, and incident contributions must not be invented to balance arithmetic.
+
+Exact record types/fields, IDs, ordering, direction/quantity semantics, aggregate-component handling, contribution/publication links, unknown representation and validation remain open. No historical P reconstruction/certification, published-total changes, production records, canonical-data changes, implementation, migration, validator changes, merge or publication are authorized.

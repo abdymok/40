@@ -310,3 +310,8 @@ A separate proposal and ten synthetic scenarios have been authored:
 - `PUBTIME-009–010`: preserve precision conflicts and distinguish first publication from correction/republication.
 
 The proposed model is claim-only, using a `publication_time` claim and linked `timing_assertion`; source-level publication fields become read-only projections or are omitted from the canonical source record. This remains awaiting maintainer approval. All ten fixtures are synthetic and `NOT_RUN`.
+
+
+## 16. Typed-reference contract fixtures
+
+Ten synthetic fixtures (`TREF-001`–`TREF-010`) cover valid fixed-target strings, valid multi-family typed references, untyped strings, forbidden target families, ID/type namespace mismatch, duplicates, dangling/cross-release references, typed objects in fixed-target fields, mixed array representations and malformed object keys. They are authored only; `execution_status: NOT_RUN`.

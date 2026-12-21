@@ -453,3 +453,19 @@ The maintainer approved:
 - Evidence assessment cannot bypass incomplete coverage, unresolved attribution, identity/cohort constraints or other adjudication requirements.
 
 **Scope boundary:** Separation and traceability principles approved; exact linkage fields, evidence sufficiency criteria, reassessment triggers/workflow and validation remain specification work. No claims reassessed, allocations/A/P changed, production records, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## Decision 27 — unresolved-case and migration-blocker register
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved:
+
+- Explicit unresolved-case records identify the affected incident, claim, source, fatality unit, count cohort, allocation, P checkpoint or migration mapping, as relevant.
+- Each records the unknown/conflict, its significance, available evidence and what evidence or decision could resolve it. Unknowns are not filled by inference.
+- Certification impact is explicit: blocking, potentially material pending assessment, or not blocking, with rationale and reference to the relevant gate. Non-blocking status requires justification.
+- An issue remains visible until explicit evidence-backed resolution. Resolution preserves the original issue and links the resolution, evidence and any resulting reassessment/correction; no silent closure or deletion.
+- Migration stops and flags cases where a required mapping or conclusion would depend on guesswork or a prohibited inference, including identity, attribution, allocation, revision classification or historical P membership.
+- A blocker record is not an adjudication and does not itself change D, A, P, scope decisions or publication history.
+
+**Scope boundary:** Principles approved; exact fields/IDs, status and impact vocabularies, resolution links, gate mapping and validation remain specification work. No existing issue is reclassified/resolved; no production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

@@ -123,7 +123,7 @@ ID: `pcorr_` + UUID.
 | `corrected_published_at` | string or null | yes | Actual publication time, precision preserved. |
 | `correction_evidence_refs` | array[string] | yes | Evidence of correction and corrected value. |
 | `correction_rationale` | string | yes | Explicit explanation. |
-| `corrected_publication_ref` | string | yes | URL/commit/archive of actual correction. |
+| `corrected_publication_ref` | evidence_locator | yes | Exact external locator for the actual published correction; follows Decision 130. |
 | `supersedes_public_correction_id` | string or null | yes | Prior correction if corrected again. |
 | `recorded_at` | string | yes | Ledger recording timestamp. |
 
@@ -168,14 +168,14 @@ ID: `mrec_` + UUID. This record describes one pinned source-to-target migration 
 | `migration_code_ref` | string | yes | Exact migration implementation/version. |
 | `configuration_hash` | string | yes | Hash of exact declared config bytes and algorithm. |
 | `record_identity_map_ref` | string | yes | Exact record-level source/target crosswalk. |
-| `report_refs` | array[string] | yes | All ten required reports, each exact artifact ref. |
-| `fixture_result_refs` | array[string] | yes | Exact fixture outputs. |
-| `v1_validation_ref` | string | yes | Unchanged v1 validator result. |
-| `v2_validation_ref` | string | yes | Proposed v2 validator result. |
-| `D_reconciliation_ref` | string | yes | Separate D reconciliation artifact. |
-| `A_reconciliation_ref` | string | yes | Separate A reconciliation artifact; may be explicitly uncertifiable. |
-| `P_reconciliation_ref` | string | yes | Separate historical P reconciliation artifact; no inferred composition. |
-| `mismatch_register_ref` | string | yes | Complete mismatch/exception register, including zero-row result if proven. |
+| `report_refs` | array[evidence_locator] | yes | All ten required report artifacts, each exact locator under Decision 130. |
+| `fixture_result_refs` | array[evidence_locator] | yes | Exact fixture-output artifacts. |
+| `v1_validation_ref` | evidence_locator | yes | Unchanged v1 validator result artifact. |
+| `v2_validation_ref` | evidence_locator | yes | Proposed v2 validator result artifact. |
+| `D_reconciliation_ref` | evidence_locator | yes | Separate D reconciliation artifact. |
+| `A_reconciliation_ref` | evidence_locator | yes | Separate A reconciliation artifact; may be explicitly uncertifiable. |
+| `P_reconciliation_ref` | evidence_locator | yes | Separate historical P reconciliation artifact; no inferred composition. |
+| `mismatch_register_ref` | evidence_locator | yes | Complete mismatch/exception register artifact, including zero-row result if proven. |
 | `reconciliation_state` | enum | yes | `pass`, `fail`, `conditional`, `not_run`. |
 | `findings_summary` | string | yes | Clear explanation and limitations. |
 | `review_signoff_ref` | string or null | yes | Independent review record, null until completed. |
@@ -203,7 +203,7 @@ ID: `review_` + UUID.
 | `overall_outcome` | enum | yes | `pass`, `pass_with_conditions`, `fail`. |
 | `conditions_or_open_findings` | array[string] | yes | Must be explicit; empty only if none. |
 | `reviewed_at` | string | yes | Date/time of review, precision preserved. |
-| `reviewer_signoff_ref` | string | yes | Exact email/PDF/signature record or review artifact reference. |
+| `reviewer_signoff_ref` | evidence_locator | yes | Exact email/PDF/signature review artifact locator under Decision 130. |
 | `maintainer_release_authorization_ref` | string or null | yes | Separate maintainer authorization; null until separately granted. |
 | `invalidated_by_change_refs` | array[string] | yes | Later material changes that invalidate or reopen review. |
 
@@ -222,13 +222,13 @@ ID: `dryrun_` + UUID.
 | `migration_code_ref` | string | yes | Exact code/version. |
 | `configuration_hash` | string | yes | Exact config hash. |
 | `runtime_environment` | string | yes | Runtime/tool versions sufficient to reproduce. |
-| `fixture_refs` | array[string] | yes | Complete approved fixture set. |
-| `expected_output_hashes` | array[object] | yes | Exact expected artifact hashes where deterministic. |
-| `actual_output_hashes` | array[object] | yes | Actual output hashes. |
-| `report_refs` | array[string] | yes | All ten required reports. |
-| `v1_validation_ref` | string | yes | v1 validator output. |
-| `v2_validation_ref` | string | yes | v2 validator output. |
-| `rollback_test_ref` | string | yes | Rollback test evidence. |
+| `fixture_refs` | array[evidence_locator] | yes | Complete approved fixture artifacts. |
+| `expected_output_hashes` | array[object] | yes | Exact expected artifact locators/digests where deterministic. |
+| `actual_output_hashes` | array[object] | yes | Exact actual output artifact locators/digests. |
+| `report_refs` | array[evidence_locator] | yes | All ten required report artifacts. |
+| `v1_validation_ref` | evidence_locator | yes | v1 validator output artifact. |
+| `v2_validation_ref` | evidence_locator | yes | v2 validator output artifact. |
+| `rollback_test_ref` | evidence_locator | yes | Rollback test evidence artifact. |
 | `acceptance_state` | enum | yes | `pass`, `fail`, `not_run`. |
 | `failure_reasons` | array[string] | yes | Required on fail; empty only if pass. |
 | `executed_at` | string | yes | Execution timestamp. |
@@ -270,3 +270,8 @@ These are open design questions, not inferred defaults. Affected requirements re
 ## 12. Explicit non-actions
 
 No migration, dry run, schema implementation, production record creation, canonical data edit, validator change, D/A/P recalculation, A certification, P reconstruction, merge or publication is performed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Decision 149 — external artifact locator consistency
+
+Decision 149 applies Decision 130 to all external artifacts referenced by tranche-three records. The public-correction publication reference, migration report/fixture/validator/reconciliation/mismatch outputs, reviewer sign-off and dry-run fixture/output/report/validator/rollback artifacts use `evidence_locator` objects. Internal v2 record IDs remain record references. Bare strings are not permitted for external artifacts.

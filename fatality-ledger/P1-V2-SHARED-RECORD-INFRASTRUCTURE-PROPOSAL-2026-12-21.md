@@ -185,3 +185,7 @@ Publication-time `subject_ref` and `evidence_refs` are fixed-target fields (`sou
 
 
 The publication-time proposal is now approved under Decision 128. Decision 129 is also approved: fixed-target references use simple IDs with strict validation; multi-target references use typed objects containing `record_type` and `record_id`. See the tranche-1 revision 0.2.0 and tranche-2 specification for the field-level application. Ten typed-reference fixtures are synthetic and unexecuted. No implementation or migration authority is conferred.
+
+## Decision 130 — external evidence locators approved
+
+Decision 130 was approved on 21 December 2026. External URLs, Git commits, archive objects and artifacts are represented by an `evidence_locator` object with exactly `locator_type`, `locator_value`, `content_digest`, `captured_at` and `source_version_id`. These are not ledger-record references and must not use the Decision 129 `record_type`/`record_id` shape. Digests identify exact bytes only; they do not establish authenticity or claim support. Source-version and timestamp fields retain their distinct meanings. The field-level contract is in tranche 2 §13.4; source `preserved_copy_ref` uses the same object or null. This approval is limited to specification and fixtures.

@@ -205,3 +205,8 @@ Seven further entries have been source-content checked: Kramatorsk and Sukhanivk
 ### Initial-record source-review batch 6 — Dec. 21
 
 Seven further November initial entries have been source-content reviewed: Bilenke Nov. 12; Horodnia woodworking enterprise Nov. 24; off-duty Kramatorsk rescuer Nov. 24; Horodnia sawmill Nov. 25; Bylbasivka post office Nov. 25; Maslii road attack Nov. 25; and Kryvyi Rih jet-drone attack Nov. 26–27. Bilenke's death is confirmed, but historical P membership remains indeterminate. The sawmill death is confirmed as a later hospital death from the Nov. 25 attack; its existing P exclusion through 609 remains. The Maslii driver is distinct from the separate two-death Dovzhyk car attack. Initial-record source review: 193/249; 56 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 7 — Dec. 21
+
+Seven further entries have been source-content reviewed: Sloviansk Nov. 26; Kharkiv Kyivskyi district private-house strike Nov. 26; Komyshany Nov. 26; Odesa region Nov. 26; Zaporizhia Dnipro district Nov. 26; Chernihiv enterprise Nov. 27; and Nizhyn enterprise Nov. 27. The Kharkiv private-house fatality is distinct from the same-day university-building strike in the same district. The Odesa victim's exact settlement remains unidentified. The Chernihiv victim's age differs between contemporaneous accounts (40/46); preserve as one death. Nizhyn's final toll is seven after rescue operations ended. Initial-record source review: 200/249; 49 remain. P dispositions unchanged.

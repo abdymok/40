@@ -448,3 +448,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Reconciles 40 transitions, +116, through Nov. 26; 67 incident-level allocations. Fills all previously partial 305→421 inventory rows.
 - Preserves interim toll replacements (Komyshuvakha, Odesa, Kyiv, Dymer), hospital-death timing (Chernihiv, Zimin, Seredyno-Budska), separate same-city incidents, and region-level attribution where no settlement is sourced.
 - Next: complete 421→609 residuals and reconcile all 167→609 matches to the 217 initial-record P review; 421→518 aggregate carry-forward remains partially unresolved.
+
+
+### P1 public-minimum bridge 525→557 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-525-557-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-525-557-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Aggregate +32 decomposed into 525→537 +12 (Bucha 2, Velykooleksandrivska 3, Krasnopillia 2, Oleksandrivskyi minibus 5) and 537→557 +20 (separate municipal bus).
+- The minibus sixth death is a separate 557→558 +1 on Dec. 12; the 20 municipal-bus deaths are a distinct incident. Aggregate 525→557 is summary only, not additive to components.
+- No canonical data changed.
+- Next: investigate the unmatched P=517→518 Sloviansk death; no incident ID should be invented.

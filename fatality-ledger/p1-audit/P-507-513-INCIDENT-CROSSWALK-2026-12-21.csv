@@ -1,0 +1,7 @@
+"incident_id","incident_date","P_from","P_to","P_quantity","D_documented_deaths","A_scope_status","source","notes"
+"UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE","2026-12-05","507","508","1","1","civilian/non-combatant confirmed","Ukrinform 17:00; National Police 17:25","Separate fatal drone strike on service-centre grounds in Rivne."
+"UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE","2026-12-05","508","509","1","1","civilian/non-combatant confirmed","National Police 17:25; Ukrinform 18:25","Separate private-household strike in Kvasyliv; not the Rivne service-centre incident."
+"UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE","2026-12-04","509","510","1","1","civilian/non-combatant confirmed","Ukrinform 17:50; Hromadske 18:15","Municipal utility worker killed in a vehicle strike."
+"UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE","2026-12-04","510","512","2","2","civilian/non-combatant confirmed","Ukrinform 19:33; RBC-Ukraine 21:08","Two killed in roadway strike; injuries excluded."
+"UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE","2026-12-04","512","513","1","1","civilian/non-combatant confirmed","Interfax-Ukraine 20:28; Ukrinform 21:57","Man died in hospital after drone attack while cycling."
+"UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE","2026-12-05","513","513","0","1","scope unresolved; excluded from P","Interfax-Ukraine 16:24; Suspilne Kharkiv Dec. 5","One death documented, but available authority reporting did not establish civilian/non-combatant status. Retained in D; excluded from the public minimum pending clarification."

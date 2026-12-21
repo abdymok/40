@@ -186,6 +186,6 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 The following remain open and require separate explicit approval:
 
-10. A calculation scope: specify treatment of pending and incomplete allocations, and ensure no A total is labelled certified until every required adjudication and validation gate is passed.
+
 
 **Next gate:** continue schema review one decision at a time. The reconciled schema remains a proposal until the complete schema is explicitly approved.

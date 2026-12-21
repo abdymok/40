@@ -601,3 +601,9 @@ Approved principles:
 **Still open for full specification:** the requirements-traceability matrix format, assignment of requirement IDs, status criteria and evidence, reviewer independence/authority for this gate, handling of disputed mappings, and the formal sign-off artifact.
 
 **Scope boundary:** Decision 32 approves the completeness-gate principles only. No completeness review has yet been performed or passed by this decision; no implementation plan or production change is authorized. No canonical data, validators, migration, merge or publication is authorized.
+
+## 11. Superseding full-decision completeness review
+
+This document's original sections 1–8 were written against the earlier ten-/fourteen-decision review stage. Their recommendation to proceed to Decision 15 and their decision-count statements are historical and are not the current completeness finding. Decisions 15–32 have since been approved and recorded.
+
+The current full traceability review is `fatality-ledger/P1-V2-SCHEMA-COMPLETENESS-REVIEW-2026-12-21.md`. It maps Decisions 1–32 to requirement IDs, classifies each requirement's coverage, reconciles the record-family inventory, identifies internal wording conflicts and missing record contracts, and records the Decision 32 outcome as FAIL / NOT YET COMPLETE. Use that review as the current status; do not rely on the earlier recommendation in section 8 as a present-day readiness decision.

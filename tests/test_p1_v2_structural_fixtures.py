@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.run_p1_v2_structural_fixtures import run
+from scripts.run_p1_v2_structural_fixtures import load_schemas, run
 
 
 class StructuralFixtureRunnerTests(unittest.TestCase):
@@ -97,6 +97,24 @@ class StructuralFixtureRunnerTests(unittest.TestCase):
         self.assertEqual(result["excluded_fixture_scenarios"], 1)
         self.assertEqual(result["embedded_record_instances_checked"], 0)
         self.assertEqual(result["packs"][0]["structural_validation_status"], "EXCLUDED")
+
+
+    def test_repository_schema_bundle_registers_all_ten_report_branches(self):
+        schemas, errors = load_schemas(Path("fatality-ledger/schemas"))
+        self.assertEqual(errors, [])
+        expected = {
+            "source_pin_report",
+            "incident_preservation_report",
+            "revision_map_report",
+            "null_effective_date_report",
+            "partial_inclusion_report",
+            "historical_p_inventory_report",
+            "indeterminacy_exception_report",
+            "delayed_death_timing_report",
+            "before_after_arithmetic_report",
+            "compatibility_report",
+        }
+        self.assertTrue(expected.issubset(set(schemas)))
 
 
 if __name__ == "__main__":

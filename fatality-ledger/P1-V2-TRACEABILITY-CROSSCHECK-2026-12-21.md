@@ -320,3 +320,8 @@ Revision annotations and legacy mappings now use a presence-aware raw-value wrap
 ## Decision 153 — mapping cardinality safeguards
 
 The tranche-three mapping schema now represents multiple destinations per source, with per-destination validation/justification/transformation/evidence/approval and an independent reconciliation reference for many-to-one groups. Ten fixtures cover these safeguards. This implements the user's earlier approved Decision 50; no re-approval request is made. Path grammar and transformation DSL remain open.
+
+
+## Decisions 51–52 applied
+
+The field-level reassessment contract now uses `affirmed`, `revised`, `withdrawn`, `unresolved` and `superseded`, preserving prior assessment and lineage. A certification now pins exact current approved scope decisions and confirmed partitions, counts accepted allocations only, retains excluded/pending rows, deduplicates components, and requires independent reproduction from identical pins. Ten fixtures are authored; all remain NOT_RUN.

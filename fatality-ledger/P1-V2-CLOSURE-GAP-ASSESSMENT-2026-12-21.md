@@ -135,3 +135,8 @@ New fixtures are authored for each rule set, but all remain NOT_RUN. Path gramma
 ## Update — JSON Pointer path grammar frozen (21 December 2026)
 
 Decision 156 adopts RFC 6901 JSON Pointer for source and target field paths, with explicit escape rules and rejection of dotted paths, wildcards, implicit array traversal and append tokens. The tranche-three schema applies a structural pattern; eight fixtures are authored. Array-index semantics and resolution against pinned schemas/records remain semantic validation. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — shared infrastructure schema contracts completed at design level (21 December 2026)
+
+Decision 157 freezes the field-level `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest` contracts. Issue event kinds and payload shapes are explicit; event history is append-only, contiguous and replayable; vocabulary entries are immutable with supersession and reserved codes; release manifests pin exact membership and are immutable after freeze. Twelve fixtures are aligned. All remain NOT_RUN. Runtime checks for replay, state transitions, reference resolution, uniqueness, append-only storage, canonical digest verification and release immutability remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -64,20 +64,31 @@ Current Ladder release: **`2026-12-21-r3`**, generated 21 December from the pinn
 
 No schema migration or semantic data-model change has been implemented. P0 is documentation and publication integrity only.
 
-### P1 — fatality ledger schema v2 (next)
+### P1 — fatality ledger schema v2
 
-**Decision-record draft:** [`fatality-ledger/P1-DECISION-RECORD-2026-12-21.md`](fatality-ledger/P1-DECISION-RECORD-2026-12-21.md). This is the current P1 approval gate. It records D/A/P, the Dec. 5 Izium pending-scope case, historical P checkpoints, nine partial incidents / 19 deaths, Zimin's delayed-death dates, and the 318/61 revision audit leads. No canonical data or schema was changed. Do not begin schema or migration work until the decision record is approved.
+**Decision record approved and merged:** [PR #301](https://github.com/abdymok/40/pull/301), merge commit `5316d10e28456c0e35944aceb1f68299549ebdb2`.
 
+**Current schema-design review:** [`fatality-ledger/P1-SCHEMA-V2-DESIGN-2026-12-21.md`](fatality-ledger/P1-SCHEMA-V2-DESIGN-2026-12-21.md), branch `p1-schema-v2-design-2026-12-21`. This is a design proposal only; do not treat it as an implemented schema.
 
-Before coding, settle and document:
-1. **Pending scope:** whether a pending-scope incident contributes to the 658 accepted contribution, is provisional only, or is excluded until resolved. Do not silently preserve the number while changing its definition.
-2. **Public-minimum attribution:** sidecar must preserve the per-incident inclusion/partial/exclusion decision at each published checkpoint, evidence, effective date and later reassessment. Later corrections must not rewrite the historical public minimum that was actually published.
-3. **Partial inclusion:** nine incidents contain 19 partially included deaths; do not label the whole incident simply `included`.
-4. **Delayed death timing:** distinguish event date, injury date, death date, report date and ledger-effective date. Zimin example: event Oct. 6, death Nov. 16, reported Nov. 17, ledger effective Nov. 18.
-5. **Revision typing:** introduce explicit revision types only after mapping all 318 implicit revisions and checking the nine event-date changes. Preserve immutable incident IDs and revision history.
-6. **`ledger_effective_at: null`:** do not give it one new meaning without accounting for the 61 existing nulls (37 historical exclusions, 24 with no explanation).
+Approved rules:
+1. D (documented deaths), A (accepted contribution) and P (public minimum at a dated checkpoint) are distinct measures.
+2. Izium 5 Dec: D=1, A=0 and P=0 while scope remains unresolved.
+3. Historical P checkpoints and incident-level decisions are immutable; corrections/reassessments are appended as new events.
+4. Nine partial-inclusion incidents / 19 deaths require quantity-level or death-level allocations, not an incident-wide Boolean.
+5. Event, injury, death, first-report, ledger-recorded, A-effective and P-effective dates must not be conflated. Zimin is the worked example.
+6. All 318 implicit revisions and 61 null legacy `ledger_effective_at` cases must be mapped before migration.
+7. Schema design, read-only audit/reporting, canonical migration and downstream publication are separate approval gates.
 
-Proposed shape from Claude: explicit ledger-contribution semantics in incident records plus a separate public-minimum attribution sidecar, since the current incident schema is closed. Review the sidecar schema and historical checkpoint model before changing records.
+The design proposes:
+- optional per-incident `scope_adjudication` with accepted/excluded/pending quantity allocations;
+- a separate append-only public-minimum checkpoint sidecar and reassessment log;
+- `fatality_timing` cohorts for delayed deaths;
+- additive normalized revision kinds after manual legacy mapping;
+- structural, semantic, historical-P and compatibility validators.
+
+**Arithmetic baseline:** pinned D=658; P=608 through Dec. 20; legacy exported A label=658 is not accepted as v2 A. Because Izium is pending, A is at most 657 before the nine partial cases are revalidated. This is an upper bound, not a certified A. D−P=50 is not a case list.
+
+No canonical records, current schema, exports, dashboard or published totals have been changed. Next step: review and approve/amend the schema design. Only then may schema files be implemented. The mandatory migration reports and read-only audit work are specified in the design document.
 
 ### P2 — observation schema v2
 
@@ -103,16 +114,19 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 
 1. Read this handoff and `DATA-CONTRACT.md`.
 2. Fetch current `main` heads and check the post-merge workflows listed above; confirm live deployments independently.
-3. Obtain Claude's revised P1/P2 semantics or agree the decisions above before editing any data.
-4. Work P1 as a separate reviewable PR; run `validate_fatality_ledger.py`, the schema validator and chronology/Pages consistency checks. Keep the public minimum historical.
-5. Work P2 as a separate reviewable PR; run observation schema and register validators and verify generated Ladder output remains compatible.
-6. Leave P3 physical migration until after Dec. 31; do not break URLs or remove records.
-7. After any publication change, regenerate all dependent feeds from one pinned snapshot, update manifest/current pointer/page pin together, validate, deploy and check the live page.
+3. Review and approve/amend the P1 schema design PR; do not implement until approved.
+4. Build read-only P1 audit reports from pinned canonical data; do not write back to canonical records.
+5. After report review, implement schema v2 in a separate PR, then migrate canonical data in another separate PR.
+6. Add validators and reconcile every historical P checkpoint before downstream publication.
+7. Work P2 as a separate reviewable PR; run observation schema and register validators and verify generated Ladder output remains compatible.
+8. Leave P3 physical migration until after Dec. 31; do not break URLs or remove records.
+9. After any publication change, regenerate all dependent feeds from one pinned snapshot, update manifest/current pointer/page pin together, validate, deploy and check the live page.
 
 ## Explicit non-actions
 
-- No P1/P2 schema v2 has been implemented.
-- No public-minimum sidecar or observation-to-incident link table has been created.
+- P1 schema v2 is designed but not implemented.
+- No public-minimum sidecar has been created.
+- No canonical fatality data has been migrated.
 - No observation source roles or sector/asset status fields have been added.
 - No observation or fatality records were rewritten in P0.
 - No export directories, repositories, public URLs or historical files were moved or deleted.

@@ -421,3 +421,8 @@ Eight synthetic scenarios `RAWV-001`–`RAWV-008` cover present values (includin
 ## Decision 153 — legacy mapping cardinality and transformation fixtures
 
 Ten synthetic scenarios `MAPC-001`–`MAPC-010` cover one-to-one, one-to-many per-destination approval, many-to-one collision reconciliation, deterministic/testable transformations, unmapped exceptions, protected D/A/P/identity/scope, target path resolution and raw-value preservation. They remain `NOT_RUN`. Exact path grammar and transformation DSL remain open; no syntax is inferred.
+
+
+## Decision 154 — reassessment and reproducible A-certification fixtures
+
+Ten synthetic scenarios `REAS-001`–`REAS-005` and `ACER-001`–`ACER-005` cover the five approved reassessment dispositions, preserved prior assessment/lineage, separation from source status and D/A/P, exact current approved scope-decision and confirmed-partition pins, accepted-allocation-only A, visible excluded/pending rows, deduplication, independent reproduction and invalidation on changed inputs. All remain `NOT_RUN`.

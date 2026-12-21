@@ -85,3 +85,8 @@ Decision 153 applies the already approved migration Decision 50 to the new tranc
 ## 10. Decision 154 — reassessment/A-certification implementation delta
 
 Decision 154 carries the already approved migration Decisions 51 and 52 into tranche-three field contracts. It adds the exact reassessment dispositions and pinned, reproducible A-certification input/output model. Ten new fixtures cover the rules. The prior A–D review is not repeated; these detailed field-level implementations are new material outside its pinned artifact set.
+
+
+## 11. Decision 155 — explicit scope-decision approval
+
+Decision 155 adds approval metadata to the scope-decision field contract and requires approved/current decisions with confirmed partitions for A certification. Four additional fixtures cover this. This is new field-level specification material; the original Credis A–D review is not repeated.

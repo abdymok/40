@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-SCOPE-ADJUDICATION-AND-ALLOCATION-INTEGRITY",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Nested allocation schema, partition vocabulary, checkpoint projection rules, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "SCAL-001",
+      "expected": "PASS",
+      "category": "EVIDENCE_LINKED_ACCEPTANCE",
+      "description": "Accepted scope disposition names the subject, policy version, evidence and rationale.",
+      "value": null
+    },
+    {
+      "id": "SCAL-002",
+      "expected": "PASS",
+      "category": "PENDING_DISTINCT_FROM_EXCLUDED",
+      "description": "Pending disposition remains unresolved and contributes nothing to accepted A.",
+      "value": null
+    },
+    {
+      "id": "SCAL-003",
+      "expected": "REJECT",
+      "category": "SCOPE_INHERITANCE_TO_OTHER_SUBJECT",
+      "description": "A decision for one subject is silently propagated to a different subject.",
+      "value": null
+    },
+    {
+      "id": "SCAL-004",
+      "expected": "PASS",
+      "category": "COMPLETE_PARTITION_EXACT_D_RECONCILIATION",
+      "description": "Mutually exclusive quantities reconcile exactly to the matching D snapshot.",
+      "value": null
+    },
+    {
+      "id": "SCAL-005",
+      "expected": "PASS",
+      "category": "INCOMPLETE_EXPLICIT_REMAINDER",
+      "description": "Incomplete partition records a non-negative unallocated remainder and reason.",
+      "value": null
+    },
+    {
+      "id": "SCAL-006",
+      "expected": "REJECT",
+      "category": "NEGATIVE_OR_HIDDEN_REMAINDER",
+      "description": "Partition hides a positive remainder or records a negative remainder.",
+      "value": null
+    },
+    {
+      "id": "SCAL-007",
+      "expected": "REJECT",
+      "category": "OVERLAP_OR_DOUBLE_COUNTING",
+      "description": "Two allocation units count the same underlying death in an additive partition.",
+      "value": null
+    },
+    {
+      "id": "SCAL-008",
+      "expected": "PASS",
+      "category": "AGGREGATE_WITHOUT_INVENTED_IDENTITIES",
+      "description": "Supported aggregate quantity is retained without fabricated person identities.",
+      "value": null
+    },
+    {
+      "id": "SCAL-009",
+      "expected": "PASS",
+      "category": "REVERSAL_PRESERVES_HISTORY",
+      "description": "Reversal creates a traceable compensating decision and preserves the original allocation.",
+      "value": null
+    },
+    {
+      "id": "SCAL-010",
+      "expected": "REJECT",
+      "category": "A_CHANGE_MUTATES_D_OR_P",
+      "description": "Accepted allocation update silently changes D or a historical/public P checkpoint.",
+      "value": null
+    }
+  ]
+}

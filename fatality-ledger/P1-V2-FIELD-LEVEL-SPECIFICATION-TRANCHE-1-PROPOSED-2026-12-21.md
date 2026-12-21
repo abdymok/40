@@ -245,3 +245,8 @@ Assessment history is append-only. A current assessment may be projected only wh
 ### 12.4 Fixture status
 
 The SRCV, CLM, CSL, CAS and VOC scenarios in the evidence-model proposal are approved expected scenarios for fixture authoring. SOBS scenarios are also approved. This approval does not mean fixture files exist or tests have run. Decision 32 remains FAIL / NOT YET COMPLETE until the complete field-level specification, JSON Schema, stable error catalogue, executable fixtures and test evidence are independently reviewed.
+
+
+## Decision 128 — approved next-revision contract (21 December 2026)
+
+The maintainer approved claim-only publication-time authority. The `published_at` and `published_date` fields shown in §2 above are retained here solely as historical proposal text and are **superseded for the next proposed tranche-1 revision**; they must not be carried into the canonical v2 `source` schema. Publication time is represented by a `publication_time` claim and a linked `timing_assertion`, supported by exact source-version claim-source links. Source-level display values, if needed, are read-only projections and never independent evidence. Conflicts remain unresolved/disputed rather than automatically selected. See `P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md` for the full contract. This approval does not authorize production data changes, migration, validators, exports, public outputs, D/A/P changes, merge or release. Exact reference typing and projection schema remain to be specified before schema freeze.

@@ -463,3 +463,43 @@ Certification requires:
 A numeric A may exist without certification. A successful structural validator alone cannot certify A. A subsequent material change requires a new certification assessment; certification is not silently inherited.
 
 **Scope boundary:** This approves certification policy only. It does not recalculate A, certify the current register, define the exact certification record schema, change canonical data, implement validators, migrate data, merge or publish.
+
+
+## 21. Scope-decision and allocation record contract — APPROVED (21 December 2026)
+
+The maintainer approved the following field-level contract for the proposed append-only `fatality-ledger/scope_decisions.jsonl` authority.
+
+**Scope-decision record**
+
+- `schema_version`: required; explicit v2 schema version.
+- `record_type`: required; `scope_decision`.
+- `decision_id`: required, stable opaque `sdec_` UUID.
+- `incident_id`: required; preserve the existing incident ID.
+- `status`: `pending` or `adjudicated`. `not_assessed` is represented by the absence of a decision, not a fabricated decision record.
+- `allocation_coverage`: `complete` or `incomplete`.
+- `documented_deaths_at_decision`: D value assessed by this decision, with provenance to the corresponding evidence-ledger state/revision.
+- `decided_at`: timestamp with explicit offset when supported; preserve source precision and uncertainty.
+- `rationale`: required explanation.
+- `evidence_refs`: claim-relevant supporting evidence references.
+- `allocations`: array of explicit allocation records.
+- `supersedes_decision_id`: optional reference to the prior decision explicitly superseded.
+
+**Allocation record**
+
+- `allocation_id`: required stable opaque `alloc_` UUID.
+- `disposition`: `accepted`, `excluded` or `pending`.
+- `quantity`: positive integer; zero allocations are prohibited.
+- `basis`: explanation of the allocation.
+- `evidence_refs`: supporting evidence references.
+- Identity linkage uses fatality-unit IDs or a count-cohort ID only where independently supported. Never create synthetic identities or overlap individual units with cohort counts.
+
+**Derived values and invariants**
+
+- Complete coverage requires allocation quantities to sum exactly to the recorded D snapshot.
+- Incomplete coverage prohibits allocated quantities exceeding D; `unallocated_quantity` is derived, not independently entered.
+- A is calculated only from accepted quantities in valid current decisions.
+- The incident's current decision pointer and readable projection must agree with the authoritative decision record.
+- Supersession chains must be unique, acyclic and unbranched.
+- The D snapshot must be traceable to the corresponding evidence-ledger state or revision. If provenance is unavailable, it remains explicitly unknown and must not be reconstructed by guesswork.
+
+**Scope boundary:** This approves the proposed record contract only. It does not authorize production records, IDs, sidecars, validators, canonical data changes, implementation, migration, merge or publication. Any remaining JSON Schema syntax, serialization details and edge-case validation must be resolved in the complete specification before implementation.

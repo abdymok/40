@@ -10,6 +10,8 @@ on:
       - 'scripts/export_fatality_ledger.py'
       - 'scripts/run_p1_v2_structural_fixtures.py'
       - 'tests/test_p1_v2_structural_fixtures.py'
+      - 'scripts/check_p1_v2_issue_vocabulary_fixtures.py'
+      - 'tests/test_p1_v2_issue_vocabulary_fixtures.py'
       - 'requirements-v2-validation.txt'
       - '.github/workflows/validate-fatality-ledger.yml'
   pull_request:

@@ -1,7 +1,7 @@
 # P1 partial-inclusion crosswalk — 21 December 2026
 
 **Status:** Read-only source reconciliation. The current Ladder export's nine-record/19-death allocation is a candidate inventory, not a validated conclusion.  
-**No canonical incident record, schema, public total, export, dashboard, Ladder or Black Square file is changed by this audit.**
+**No canonical incident record, schema, public total, canonical/public export, dashboard, Ladder or Black Square file is changed by this audit.**
 
 ## Finding
 

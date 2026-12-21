@@ -552,5 +552,49 @@
       "title_html": "Green Line reaches Slavutych but remains split across Dnipro",
       "day": "2026-12-01"
     }
+  ],
+  "2026-12-10": [
+    {
+      "id": "2026-12-10-kyiv-missile-strike-southern-bridge-metro",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-kyiv-missile-strike-southern-bridge-metro",
+      "title_html": "Russian missile strike hits bridge, disrupts Kyiv metro",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-dnipro-power-outages-emergency-cuts",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-dnipro-power-outages-emergency-cuts",
+      "title_html": "Power cuts halt electric transport in Dnipro",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-sumy-krasnopillia-family-car-drone-strike",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-sumy-krasnopillia-family-car-drone-strike",
+      "title_html": "Russian drone kills two women in Krasnopillia community",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-zaporizhia-drone-strike-five-injured",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-zaporizhia-drone-strike-five-injured",
+      "title_html": "Russian drone strike injures five in Zaporizhia",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-kyiv-darnytskyi-night-attack-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-kyiv-darnytskyi-night-attack-damage",
+      "title_html": "Russian attack damages homes, cars and garage in Kyiv",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-zaporizhia-attacks-one-killed-eight-injured",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-zaporizhia-attacks-one-killed-eight-injured",
+      "title_html": "Russian attacks kill one, injure eight in Zaporizhia region",
+      "day": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-sloviansk-attacks-two-killed-six-injured",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-10-sloviansk-attacks-two-killed-six-injured",
+      "title_html": "Russian attacks kill two in Sloviansk",
+      "day": "2026-12-10"
+    }
   ]
 }

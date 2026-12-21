@@ -300,3 +300,8 @@ This package is **not yet an approved amendment**. The open items in §8 remain 
 7. A confirmed complete partition equals its D snapshot. Incomplete coverage may represent only a supported subset; no remainder is turned into a synthetic unit, cohort or allocation.
 
 Normative field definitions, nullability, reference namespaces, validation codes and JSON Schema must now be completed against these approved rules. P checkpoint composition and P-transition arithmetic remain unresolved and are not approved by this decision.
+
+
+## 13. Decision 129 — typed reference representation
+
+The maintainer approved Decision 129 on 21 December 2026. Fixed-target reference fields use simple ID strings with strict namespace and record-family validation. Fields that may target multiple record families use typed objects with exactly `record_type` and `record_id`; mixed-family reference arrays use typed objects consistently. Validators reject untyped values in multi-family fields, unknown/forbidden types, type/namespace mismatch, dangling or cross-release references, and duplicate logical references. No heuristic type inference from prefixes is allowed. For publication-time records, `subject_ref` is fixed to `source` and `evidence_refs` fixed to `claim_source_link`, so both remain strings with strict target checks. Tranche-2 evidence arrays that allow either claims or claim-source links must use typed objects unless narrowed to one target family. This approval governs specification/schema/fixture work only; it does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.

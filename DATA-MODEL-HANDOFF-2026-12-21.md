@@ -396,3 +396,11 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Komyshuvakha interim tolls are replacements, not additive: 18→26 +8, 31→37 +6, 43→53 +10. The 207→211 Dnipro checkpoint includes only one of the final two deaths; the second remains outside that subtotal.
 - Late Oct. 30–31 deaths in 230→236 are reported Nov. 5; event dates remain unchanged. Two Nov. 1 police officers are separate from Komyshuvakha's humanitarian-hub toll.
 - Next: continue 246→421 using Stages 45–52; preserve all interim/replacement and delayed-death distinctions.
+
+
+### P1 null-date membership closeout — Chernihiv excluded, two indeterminate remain
+
+- Stage 371 recovered National Police post 84131, Chernihiv City Council post 5052 and Bryzhynskyi post 4483. It closes the Dec. 9 Chernihiv shopping-centre death's historical P membership as **excluded**: P remained 523 through Dec. 9 and rose to 525 on Dec. 10 for two Sloviansk deaths.
+- Updated `NULL-EFFECTIVE-DATE-REVIEW-2026-12-21.csv` and the 318-row review status register. Keep the Chernihiv `ledger_effective_at` null; no public addition.
+- Two membership cases remain formally indeterminate: Oct. 8 Kyiv morning fatality and Nov. 12 Bilenke fatality. Preserve both null dates.
+- No canonical incidents, revisions, schema, D/A/P totals or public outputs changed.

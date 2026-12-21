@@ -172,3 +172,8 @@ A later formal review record must identify the exact artifacts and pins, review 
 - PR #384 remains a draft proposal. PR #383 remains a separate migration-contract proposal.
 
 **This addendum records and classifies approvals. It does not declare the schema complete, pass Decision 32, or authorize implementation or release.**
+
+
+## 11. Decision 129 — typed-reference rule approved
+
+Decision 129 was approved by the maintainer on 21 December 2026. Fixed-target references use simple ID strings with strict namespace and record-family validation. Multi-target references and arrays spanning multiple families use typed objects containing exactly `record_type` and `record_id`. No mixed string/object representations or prefix-based type inference are allowed for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This is approval for specification, reference-graph and fixture work only; no production, migration, validator deployment, merge or release is authorized.

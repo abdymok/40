@@ -386,3 +386,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Stage 124: Oct. 16 95→98 adds +3 against final Kharkiv market toll 2, second +1. Both one-death overstatements are carried into ≈148 and no subtraction is recorded through 421/427.
 - Separate history: Chabany +3 temporarily included/removed, then re-included 118→121; 121→123 +2 scope change unallocated; 123→148 +25 itemized.
 - Do not reduce P=427 or later totals. Complete incident-level roster of ≈148 and 148→421 remains necessary.
+
+
+### P1 public-minimum bridge 167→246 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-167-246-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-167-246-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Replaces anchors 173/174/192 with transitions and reconciles 15 transitions, P +79, through 246. Maps the 167→173 +6 (Kyiv +1, Dnipro station +1, Izium public-health +4), 173→174 Izium +1, 174→192 Komyshuvakha +18, and 192→246 additions through Stage 45.
+- Komyshuvakha interim tolls are replacements, not additive: 18→26 +8, 31→37 +6, 43→53 +10. The 207→211 Dnipro checkpoint includes only one of the final two deaths; the second remains outside that subtotal.
+- Late Oct. 30–31 deaths in 230→236 are reported Nov. 5; event dates remain unchanged. Two Nov. 1 police officers are separate from Komyshuvakha's humanitarian-hub toll.
+- Next: continue 246→421 using Stages 45–52; preserve all interim/replacement and delayed-death distinctions.

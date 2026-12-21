@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. Of the 217 dated initial records, 190 have at least one named P transition in the checkpoint inventory. Of those, 131 have now been explicitly reconciled in the initial-record P review; 59 have a named transition but still need quantity/evidence review; 27 have no named transition yet. Counts are by unique incident_id. A named transition is not, by itself, proof that every death in an incident was included.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. Of the 217 dated initial records, 152 now have a resolved P disposition in the initial-record review. Of those, 147 are individually named in the checkpoint inventory and five are reconciled to selected subtotals without a separately named transition. A further 43 have a named checkpoint transition but still need quantity/evidence review; 22 have no named transition yet. These categories sum to 217. A named transition is not, by itself, proof that every death in an incident was included.
 
 ### 56 ordinary numeric increases
 

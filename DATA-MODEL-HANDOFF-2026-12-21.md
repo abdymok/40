@@ -622,3 +622,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Kyiv ballistic toll: initial +3 at 363→366; revision +3 at 368→371; seventh death +1 at 371→372. Final P=7, not 3+6+7.
 - Five initial-record rows and seven status-register rows updated. Nov. 20 Kryvyi Rih, Nikopol and Zaporizhia regional records are not in 363→372 and are reserved for the next checkpoint review.
 - No canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+### P1 initial-record P matching — Nov. 20–22 cohort (nine records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV20-22-P-MATCH-2026-12-21.{md,csv}.
+- Nine initial records (entry values D=14) match P=14 across 372→391: Kryvyi Rih 2; Dymer initial 2; Nikopol 1; Zaporizhia aggregate 2; Dymer later 5; Vyshneve 3; Bila Tserkva 1; Dnipro 1; Novoslobidska 1; Zaporizhia enterprise 1.
+- Dymer later recovery chain adds +4 at 391→395 and +1 at 407→408; final D=12/P=12 by Nov. 24. Do not re-add initial two bodies.
+- Stepaniivka, Dnipro and Sloviansk records with Nov. 23 public dates remain for the next checkpoint mapping.
+- Nine initial-record rows and seventeen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.

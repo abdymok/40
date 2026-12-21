@@ -632,6 +632,23 @@
                     "record_id"
                   ],
                   "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "const": "source"
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
                 }
               ]
             },

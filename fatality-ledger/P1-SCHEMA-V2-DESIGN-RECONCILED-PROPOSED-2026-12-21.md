@@ -593,3 +593,18 @@ A claim's status is an explicit evidence assessment, not a mechanical reflection
 Status changes must be auditable, attributable to the relevant evidence and rationale, and preserve prior states. No silent status changes or automatic acceptance/rejection based solely on source status are permitted.
 
 **Scope boundary:** Decision 25 approves status semantics only. Exact enums, status-transition rules, timestamps, actor/rationale fields, multi-condition source representation, claim reassessment links and validator mechanics remain specification work. No existing source or claim is reclassified; no production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 26. Evidence assessment and adjudication boundaries — APPROVED (21 December 2026)
+
+The maintainer approved the separation of evidence assessment from scope adjudication.
+
+- Evidence claims and their assessments describe what the available sources support, dispute or leave unresolved. They do not themselves allocate deaths to accepted, excluded or pending scope.
+- A claim may be assessed as supported without any automatic consequence for A or P.
+- Acceptance into A requires an explicit current scope decision under the approved allocation and adjudication rules, supported by relevant claim-level evidence.
+- Disputed and unresolved claims remain visible. They cannot silently be treated as accepted evidence or converted into accepted allocations.
+- Every accepted allocation must be traceable through its scope decision to the claim-level evidence and preserved source versions supporting it.
+- A change in claim assessment may prompt reassessment but does not itself alter an allocation, A or a historical P checkpoint. Any resulting adjudication or public correction is a separate explicit, auditable operation.
+- Evidence assessment must not be used to bypass incomplete coverage, unresolved attribution, identity/cohort constraints or other approved adjudication requirements.
+
+**Scope boundary:** Decision 26 approves the separation and traceability principles only. Exact claim-to-decision linkage fields, evidence sufficiency criteria, reassessment triggers and workflow, and validation remain specification work. No claims are reassessed, no allocations or A/P values change, and no production records, canonical data, implementation, migration, validators, merge or publication are authorized.

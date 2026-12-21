@@ -219,3 +219,10 @@ New proposed fixture ranges:
 - PCHK-001–005: checkpoint composition, explicit unknowns, duplicate components and legacy-unallocated preservation.
 
 These are **planned fixture specifications only**. They have not been encoded as fixture files, run or passed. Their expected outcomes depend on maintainer approval of the proposal and subsequent JSON Schema/validator contracts.
+
+
+## Maintainer approval status — D=0 and partition fixtures
+
+On 21 December 2026, the maintainer approved the D=0 and count-partition/allocation rules as the basis for the next specification revision. Accordingly, DZERO-001–006, PART-017–018 and ALLOC-017–018 are approved **expected scenario definitions** for fixture authoring, subject to conversion into exact synthetic JSON inputs and stable validator error codes.
+
+This does not mean the fixtures have been encoded or executed. No pass result is claimed. PTRANS-001–014 and PCHK-001–005 remain proposal-only because P transition and checkpoint composition rules have not been approved. P-transition composition remains blocked pending a component-level structure.

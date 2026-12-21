@@ -268,3 +268,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The three latter Dec. 14 records were backfilled after already being included in the P=565 public tally. No second P addition for ledger backfills.
 - No canonical data changed.
 - Next: 565→566 Richky father; later 581→582 daughter; keep death date and public inclusion date distinct.
+
+
+### P1 public-minimum bridge 566→581 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-566-581-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-566-581-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- Replaces the aggregate +15 with eight transitions: Kyiv +7; Dnipro +1; Zaporizhia +1; Kharkiv morning missile strike +1; Kropyvnytsky +2 then +1; Mariivka +1; Kamianske railway +1 after civilian status confirmed.
+- Explicitly excludes the 85-year-old Kharkiv residential-drone victim and later enterprise recoveries from this checkpoint; those are later P additions. The one Kharkiv death here is the initial morning missile-strike fatality.
+- Kamianske railway death is one documented death; status resolution moves it into P, not a new death. Stage 373's correction must be retained.
+- Next: 582→583 and 583→591; keep the later Kharkiv additions separate from 566→581.

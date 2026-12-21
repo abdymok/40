@@ -526,3 +526,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Oct. 25 cohort: six initial records and nine deaths at 123→132 (Synelnykove 4; Kharkiv Novobavarsky 1; Chernihiv 1; Dnipro 1; Kramatorsk 1; Sloviansk 1).
 - Updated initial-record P review, status register, checkpoint inventory and handoff only; no canonical data or public totals changed.
 - Next: continue initial-record P matching from Oct. 26 onward.
+
+
+### P1 initial-record P matching — Oct. 26–28 cohort (eight records completed)
+
+- Report and crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT26-28-P-MATCH-2026-12-21.{md,csv}.
+- Eight initial records matched to historical P transitions: Kramatorsk 137→138; Pavlohrad and Yasnohirka within 138→141; Kyiv 141→142; Sukhanivka and Iverske within 143→146; Novodonetske 146→147; Kharkiv 147→148.
+- The 138→141 transition also contains the separate Kherson minibus death; 143→146 also contains the separate Oct. 25 Kramatorsk death.
+- Updated the initial-record P review, 318-row status register and checkpoint inventory only. No canonical incidents, schema, revision objects, effective dates, D/A/P totals, exports, dashboard, Ladder or Black Square changed.
+- Next: continue initial-record P matching from Oct. 29 onward; preserve the Oct. 14/16 overstatements and 421→518 aggregate carry-forward as unresolved historical questions.

@@ -1,0 +1,7 @@
+incident_id,event_date,entry_D,P,checkpoint,notes
+UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING,2026-10-22,1,1,132→137,"One death."
+UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET,2026-10-22,2,2,132→137,"Two initial deaths; three later hospital deaths excluded from P through421."
+UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE,2026-10-24,1,1,132→137,"One death."
+UA-DON-YAROVA-2026-10-24-SHELLING,2026-10-24,1,1,132→137,"One death."
+UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE,2026-10-25,1,1,138→141,"Delayed hospital death; event Oct. 25, P inclusion Oct. 26."
+UA-DON-KRAMATORSK-2026-10-26-ATTACK,2026-10-25,1,1,143→146,"Event Oct. 25; regional report Oct. 26; P inclusion Oct. 27."

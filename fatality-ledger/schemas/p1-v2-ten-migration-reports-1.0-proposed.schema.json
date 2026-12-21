@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://abdymok.github.io/40/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json",
   "title": "P1 v2 ten migration report outputs",
-  "description": "Proposed structural schema only. Does not implement cross-report, source-pin existence, arithmetic, uniqueness or read-only execution checks.",
+  "description": "Proposed structural schema only. Historical P inventory rows may be checkpoint or composition-component records. Cross-report constraints, source-pin existence, arithmetic, uniqueness, temporal semantics, and read-only execution are not expressible by this schema alone and require the companion report contract and executable validator.",
   "oneOf": [
     {
       "type": "object",
@@ -1493,7 +1493,14 @@
         "rows": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/pCheckpoint"
+            "oneOf": [
+              {
+                "$ref": "#/$defs/pCheckpoint"
+              },
+              {
+                "$ref": "#/$defs/pComponent"
+              }
+            ]
           }
         },
         "totals": {

@@ -1,0 +1,132 @@
+{
+  "fixture_pack": "ten-migration-report-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "p1-v2-ten-migration-reports-1.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Scenario definitions are expected outcomes, not executed validation results. Fixtures must be converted into exact input JSON and run against the pinned structural schema plus cross-report semantic validator before any report is accepted.",
+  "fixtures": [
+    {
+      "fixture_id": "MRPT-001",
+      "scenario": "source_pin_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Valid common envelope, exact source pins and source-pin rows satisfy source_pin_report branch."
+    },
+    {
+      "fixture_id": "MRPT-002",
+      "scenario": "source_pin_report_missing_blob_digest",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Required source byte digest is missing or malformed."
+    },
+    {
+      "fixture_id": "MRPT-003",
+      "scenario": "incident_preservation_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Every legacy incident is represented once with an allowed identity disposition."
+    },
+    {
+      "fixture_id": "MRPT-004",
+      "scenario": "incident_preservation_report_duplicate_legacy_id",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Duplicate legacy incident identity rows are rejected by semantic validation."
+    },
+    {
+      "fixture_id": "MRPT-005",
+      "scenario": "revision_map_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Raw legacy values are preserved and mapping status is explicit."
+    },
+    {
+      "fixture_id": "MRPT-006",
+      "scenario": "revision_map_report_numeric_direction_inference",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A revision kind inferred only from numeric direction is rejected by semantic acceptance."
+    },
+    {
+      "fixture_id": "MRPT-007",
+      "scenario": "null_effective_date_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A null raw effective date is preserved and each row has an explicit evidence-backed disposition."
+    },
+    {
+      "fixture_id": "MRPT-008",
+      "scenario": "null_effective_date_report_filled_date",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A fabricated or inferred effective date is rejected."
+    },
+    {
+      "fixture_id": "MRPT-009",
+      "scenario": "partial_inclusion_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Nine candidate boundaries remain distinct and all reported quantities are evidence-linked."
+    },
+    {
+      "fixture_id": "MRPT-010",
+      "scenario": "partial_inclusion_report_forced_checkpoint",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Membership or checkpoint assignment inferred from current A or aggregate arithmetic is rejected."
+    },
+    {
+      "fixture_id": "MRPT-011",
+      "scenario": "historical_p_inventory_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Checkpoint and component row variants coexist under one report type and preserve known totals separately from composition."
+    },
+    {
+      "fixture_id": "MRPT-012",
+      "scenario": "historical_p_inventory_report_cumulative_as_addition",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Cumulative checkpoint membership is not accepted as a new additive contribution."
+    },
+    {
+      "fixture_id": "MRPT-013",
+      "scenario": "indeterminacy_exception_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Each unresolved case has an explicit status, impact and evidence/action linkage."
+    },
+    {
+      "fixture_id": "MRPT-014",
+      "scenario": "indeterminacy_exception_report_silent_omission",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A required unresolved case omitted from the pinned exception universe blocks acceptance."
+    },
+    {
+      "fixture_id": "MRPT-015",
+      "scenario": "delayed_death_timing_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Event, death, report, ledger, A and P temporal roles remain distinct and precision-preserving."
+    },
+    {
+      "fixture_id": "MRPT-016",
+      "scenario": "delayed_death_timing_report_injury_field",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Any injury-tracking field or injury cohort is prohibited."
+    },
+    {
+      "fixture_id": "MRPT-017",
+      "scenario": "before_after_arithmetic_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "D, A and P are reported separately with pinned definitions and no balancing adjustment."
+    },
+    {
+      "fixture_id": "MRPT-018",
+      "scenario": "before_after_arithmetic_report_measure_substitution",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A value substituted for D or P, or combined arithmetic across measures, is rejected."
+    },
+    {
+      "fixture_id": "MRPT-019",
+      "scenario": "compatibility_report_valid",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Every declared consumer has an explicit compatibility result and supporting test/evidence reference."
+    },
+    {
+      "fixture_id": "MRPT-020",
+      "scenario": "compatibility_report_untested_marked_compatible",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A consumer with no test evidence cannot be reported as compatible."
+    }
+  ]
+}

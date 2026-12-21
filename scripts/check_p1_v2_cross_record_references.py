@@ -218,7 +218,10 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
                 result["fixture_pack"] = path.name
                 results.append(result)
     counts = Counter(x["state"] for x in results)
-    findings = [finding for result in results for finding in result["findings"]]
+    findings = [
+        {**finding, "fixture_pack": result["fixture_pack"]}
+        for result in results for finding in result["findings"]
+    ]
     summary = {
         "runner": "p1-v2-bounded-cross-record-reference-resolver",
         "runner_version": "0.1.0-proposed",

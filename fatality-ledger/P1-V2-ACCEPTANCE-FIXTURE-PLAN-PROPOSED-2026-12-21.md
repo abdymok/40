@@ -319,3 +319,7 @@ Ten synthetic fixtures (`TREF-001`–`TREF-010`) cover valid fixed-target string
 ## 17. External evidence locator fixtures
 
 Ten synthetic cases (`ELOC-001`–`ELOC-010`) exercise the Decision 130 `evidence_locator` contract: valid URL, Git commit and archive-object forms; unregistered locator type; invalid URL; malformed digest; missing timestamp offset; extra object key; unresolved source-version reference; and bare-string rejection. They are authored but unexecuted (`NOT_RUN`).
+
+## 18. Source relationship fixtures
+
+Ten synthetic fixtures (`SREL-001`–`SREL-010`) cover supported translation, unresolved direction, shared origin, self-link and direction constraints, version/source consistency, evidence requirements, vocabulary membership and typed references. They are authored but unexecuted (`NOT_RUN`).

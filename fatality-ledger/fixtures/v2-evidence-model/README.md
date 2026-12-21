@@ -97,3 +97,12 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `../schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json` provides proposed structural branches for `source_relationship`, `source_assessment` and `incident_identity_decision`.
 - `source-relationship-assessment-identity-fixtures-v0.1.0-proposed.json` contains six synthetic acceptance scenarios. All remain `NOT_RUN`.
+
+
+## Tranche-two ledger schemas and publication control
+
+- `../schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` provides proposed structural branches for seven tranche-two families: fatality_unit, count_cohort, scope_decision, p_checkpoint, p_contribution, p_transition and timing_assertion.
+- `tranche-two-ledger-record-schema-fixtures-v0.1.0-proposed.json` contains 14 synthetic acceptance scenarios; all remain `NOT_RUN`.
+- `../schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` defines the separate append-only publication_attempt event record.
+- `publication-attempt-event-schema-fixtures-v0.1.0-proposed.json` contains eight synthetic scenarios; all remain `NOT_RUN`.
+- Cohort non-overlap, allocation arithmetic, transition sequence/idempotency and publication-attempt state/authorization binding require semantic validation; schema parsing is not execution.

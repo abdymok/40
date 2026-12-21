@@ -106,3 +106,10 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `../schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` defines the separate append-only publication_attempt event record.
 - `publication-attempt-event-schema-fixtures-v0.1.0-proposed.json` contains eight synthetic scenarios; all remain `NOT_RUN`.
 - Cohort non-overlap, allocation arithmetic, transition sequence/idempotency and publication-attempt state/authorization binding require semantic validation; schema parsing is not execution.
+
+
+## Count partition and allocation cardinality
+
+- Decision 148 is represented in `../schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json`: the schema now includes `count_partition`, partition IDs on units/cohorts, partition binding on scope decisions and one typed `component_refs` allocation array.
+- `count-partition-allocation-cardinality-fixtures-v0.1.0-proposed.json` contains ten synthetic scenarios. All remain `NOT_RUN`.
+- Evidence-backed pairwise disjointness, cross-partition membership uniqueness, allocation sums, cohort indivisibility and D=0 snapshot validation remain semantic checks.

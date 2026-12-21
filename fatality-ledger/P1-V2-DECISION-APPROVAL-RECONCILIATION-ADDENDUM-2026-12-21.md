@@ -274,3 +274,8 @@ Approved explicit raw-value states `present`, `explicit_null` and `absent`. Pres
 ## Decision 153 — implementation of previously approved migration Decision 50
 
 This is not a re-approval request. It carries the user's approved Decision 50 into the field-level `legacy_mapping` contract: exact source/target traceability; validated paths against pinned schemas; one-to-many only with per-destination justification, transformation, evidence and approval; many-to-one only with independently reviewed reconciliation; ambiguous collisions rejected; transformations separate/testable; unmapped values preserved as exceptions; no mapping may alter identity, D, A, P or scope. Exact path grammar and transformation DSL remain open.
+
+
+## Decision 154 — implementation of previously approved migration Decisions 51 and 52
+
+This is not a re-approval request. It carries forward Decision 51's reassessment dispositions (`affirmed`, `revised`, `withdrawn`, `unresolved`, `superseded`), prior-assessment preservation, explicit reason/evidence/actor/lineage, and separation from source status, scope and D/A/P. It also carries forward Decision 52's pinned, reproducible A certification: exact versioned scope-decision and count-partition inputs; only valid/current/approved decisions with confirmed partitions; A as accepted allocations only; excluded/pending visible but excluded; duplicate detection; record IDs/quantities/unresolved items; calculation version/input/result digests; independent reproduction from pinned inputs; invalidation on basis changes; and separation from P.

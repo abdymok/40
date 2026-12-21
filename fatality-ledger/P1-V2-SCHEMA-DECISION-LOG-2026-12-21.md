@@ -697,3 +697,17 @@ Exact fields/schema, reviewer criteria, finding taxonomy/severity, disposition a
 ## 11. Decision 129 — typed-reference rule approved
 
 Decision 129 was approved by the maintainer on 21 December 2026. Fixed-target references use simple ID strings with strict namespace and record-family validation. Multi-target references and arrays spanning multiple families use typed objects containing exactly `record_type` and `record_id`. No mixed string/object representations or prefix-based type inference are allowed for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This is approval for specification, reference-graph and fixture work only; no production, migration, validator deployment, merge or release is authorized.
+
+
+## Decision 133 — incident identity, matching, merging and splitting
+
+**Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
+
+Incident identity is stable and independent of mutable descriptions or assessments. Similar dates, locations or descriptions do not automatically establish that reports concern the same incident. Identity matches, merges and splits require explicit evidence-linked decisions, rationale and qualitative confidence; unresolved alternatives remain visible. A proposed append-only `incident_identity_decision` record preserves predecessor and successor IDs, operation type, evidence, rationale, decision status and claim/evidence allocation. Merge and split lineage never deletes or overwrites predecessor records. Unallocated claims/evidence remain explicitly unallocated. No identity operation automatically changes D, A or P; any count effect requires separate explicit adjudication. Specification and fixture work only; no production, migration, validator deployment, merge or release is authorized.
+
+
+## Decision 133 — incident identity, matching, merging and splitting
+
+**Status:** APPROVED under the maintainer's standing instruction to proceed with decisions consistent with previously approved safeguards (21 December 2026).
+
+Incident identity is stable and independent of mutable descriptions or assessments. Similar dates, locations or descriptions do not automatically establish that reports concern the same incident. Identity matches, merges and splits require explicit evidence-linked decisions, rationale and qualitative confidence; unresolved alternatives remain visible. A proposed append-only `incident_identity_decision` record preserves predecessor and successor IDs, operation type, evidence, rationale, decision status and claim/evidence allocation. Merge and split lineage never deletes or overwrites predecessor records. Unallocated claims/evidence remain explicitly unallocated. No identity operation automatically changes D, A or P; any count effect requires separate explicit adjudication. Specification and fixture work only; no production, migration, validator deployment, merge or release is authorized.

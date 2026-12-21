@@ -535,3 +535,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The 138→141 transition also contains the separate Kherson minibus death; 143→146 also contains the separate Oct. 25 Kramatorsk death.
 - Updated the initial-record P review, 318-row status register and checkpoint inventory only. No canonical incidents, schema, revision objects, effective dates, D/A/P totals, exports, dashboard, Ladder or Black Square changed.
 - Next: continue initial-record P matching from Oct. 29 onward; preserve the Oct. 14/16 overstatements and 421→518 aggregate carry-forward as unresolved historical questions.
+
+
+### P1 initial-record P matching — Oct. 29 cohort (five records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT29-P-MATCH-2026-12-21.{md,csv}.
+- Five initial records (D=22) match P=22: Dnipro station 13 (148→161); Chernihiv 2 (161→163); Kremenchuk 2 (163→165); Izium public-health institution 4 (167→173); Kyiv 1 (167→173).
+- Three subsequent revisions add P=3 separately: Dnipro 13→14 (+1 at 165→167), Dnipro 14→15 (+1 at 167→173), Kremenchuk 2→3 (+1 at 165→167). Total P contribution of the five incidents through Oct. 30 is 25.
+- The fifth Izium public-health employee death is excluded from historical P through 421; the separate 59-year-old Izium fatality is not in 148→173, and later P inclusion remains unestablished. Both retain null effective dates.
+- Five initial-record rows and ten status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: proceed to Oct. 30–Nov. 3 initial records, carefully separating event date from later P inclusion (including the Nov. 5 +6 transition at 230→236).

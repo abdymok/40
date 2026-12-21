@@ -219,3 +219,8 @@ The runner reports scenarios without record payload separately. It leaves every 
 ## Decision 156 bounded JSON Pointer checker
 
 `json-pointer-mapping-path-fixtures-v0.1.0-proposed.json` now carries concrete synthetic documents and pointer inputs for all eight JPOI scenarios. `scripts/check_p1_v2_json_pointer_fixtures.py` checks RFC 6901 escaping and resolution, non-empty field paths, wildcard/append rejection, exact array indices and unresolved targets. It does not verify production source/target pins or run transformations. The pack remains `NOT_RUN` until CI executes the bounded checker; no pointer-specific stable error codes are invented.
+
+
+## Decision 156 bounded checker result
+
+[Workflow 2141](https://github.com/abdymok/40/actions/runs/50868808015) passed. All eight JPOI expected outcomes matched using concrete synthetic documents: nested/escaped paths passed; dotted/empty paths, invalid escapes, wildcard/append tokens, leading-zero array indices and unresolved targets were rejected. Production source/target pin verification and transformation execution remain NOT_RUN. The fixture pack's `execution_status` was not changed.

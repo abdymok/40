@@ -169,3 +169,48 @@ The remaining source, source-version, claim, claim-source-link and claim-assessm
 - [P1 v2 evidence-model resolution proposal](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md)
 
 It addresses source/content-version versus observation identity, condition history, preservation and hashing, controlled vocabularies, claim atomicity, exact locators, assessment sufficiency and proposed fixtures. This is not yet approved as a field-level contract. The separate source-observation record family is explicitly flagged as a structural choice requiring approval; it has not been added to the schema.
+
+
+## 11. Approved source-observation record family — next-revision contract
+
+The maintainer approved a distinct `source_observation` record family on 21 December 2026. This section is the normative design direction for the next proposed field-level revision; it is not a production schema or implementation authorization.
+
+### 11.1 Shared envelope amendment
+
+Add `source_observation` to the shared `record_type` vocabulary. Its stable identifier is `source_observation_id` with prefix `srcobs_`, followed by a canonical lowercase UUID. It is append-only and never reused.
+
+### 11.2 Source-observation record — `record_type: source_observation`
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `source_observation_id` | string | yes | `srcobs_` + canonical UUID. |
+| `source_id` | string | yes | Existing `src_` reference. |
+| `observed_at` | string or null | yes | RFC 3339 timestamp with supported offset/precision; null only when historical time is unavailable. Never substitute migration or ledger-entry time. |
+| `observation_method` | string or null | yes | Controlled, versioned method code where known; null for unknown legacy method. Do not infer a browser, API or capture method. |
+| `outcome` | string | yes | One of `content_observed`, `metadata_only`, `inaccessible`, `removed_observed`, `capture_failed`, `condition_unresolved`. The code describes this observation, not a permanent source status. |
+| `source_condition` | array of strings | yes | Unique evidenced conditions from `available`, `inaccessible`, `removed`, `corrected`, `retracted`, `archived`; empty only for a legacy observation whose condition was not recorded. Material unknown requires an issue. |
+| `source_version_id` | string or null | yes | Existing `srcv_` reference when content identity is established; null for metadata-only, failed or unresolved observations. |
+| `attempt_reference` | string or null | yes | Existing log/capture reference where retained; never fabricate. |
+| `result_note` | string or null | yes | Factual short note about the observed result or failure; no unsupported explanation. |
+| `issue_refs` | array of strings | yes | Unique issue references for material failure, uncertainty or missing evidence; empty only when no material issue exists. |
+| `recorded_at` | string | yes | Ledger record-creation timestamp, distinct from `observed_at`. |
+| `recorded_by` | string or null | yes | Actor identifier where known; otherwise null with a governance issue where material. |
+
+### 11.3 Integrity and lifecycle rules
+
+1. Each observation belongs to exactly one source.
+2. One observation may link to zero or one source version. It MUST NOT link to a version belonging to another source.
+3. Multiple observations may link to the same source version when the content identity is established; each observation remains separately preserved.
+4. A new source version is created only when a distinct content/evidence state is established, not merely because another retrieval occurred.
+5. A failed or inaccessible capture is preserved as an observation; it does not create a source version or prove that the source was removed, retracted or corrected.
+6. `source_condition` is observation-scoped history. Do not overwrite earlier observations when conditions change. A version-level copy of condition data, if retained for compatibility, is non-authoritative and must be traceable to one or more observations.
+7. `source_version.observed_at` is provisional and must be removed or explicitly deprecated in the next revision; capture-event time is authoritative only on `source_observation.observed_at`.
+8. A source's `current_version_id` remains a convenience projection, not proof of current publisher availability. It may be null where no unique current version is established.
+9. Observation-method and outcome vocabularies require registry definitions, versioning and approval before JSON Schema is frozen.
+10. All observation and version references must resolve within the same pinned dataset; no dangling or cross-source reference is permitted.
+
+### 11.4 Required fixture additions
+
+Author synthetic fixtures for: repeated identical retrievals linked to one content version; changed content creating a successor version; failed capture with no version; metadata-only observation; inaccessible publisher with a retained archive; unresolved condition; cross-source version reference rejection; duplicate observation ID rejection; and observation chronology preserved without overwriting prior history. These are fixture requirements, not executed tests.
+
+No production observations or versions are created by this specification change.

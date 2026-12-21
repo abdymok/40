@@ -184,8 +184,8 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 ## Remaining schema decisions
 
-The following remain open and require separate explicit approval:
+No additional policy decision is currently awaiting a yes/no ruling: Decisions 1–10 above are recorded as approved, with Decision 7 explicitly limited to its approved audit-first approach and provisional vocabulary.
 
+This does **not** mean the complete schema is finished. Field-level structures, exact property names and types, nullability, identifier formats, enum finalization, cross-record relationships, validation algorithms and compatibility mechanics remain specification work. They must be documented and reviewed before the complete schema can be presented for approval.
 
-
-**Next gate:** continue schema review one decision at a time. The reconciled schema remains a proposal until the complete schema is explicitly approved.
+**Next gate:** complete the field-level schema specification and its independent completeness review. The reconciled schema remains a proposal; no implementation, migration, validator change, merge or publication is authorized.

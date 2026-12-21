@@ -231,7 +231,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     for item in report_findings:
         severity_counts[item["severity"]] += 1
     summary = (
-        "Bounded CI checks passed: legacy ledger and CSV; "
+        "Bounded CI check programs executed successfully (this does not mean all references passed): legacy ledger and CSV; "
         f"{structural['schema_files']} schema files/{structural['schema_branches_registered']} branches; "
         f"{structural['embedded_record_instances_checked']} embedded records; "
         f"{issue['fixtures_evaluated']} issue/vocabulary cases; "
@@ -243,7 +243,8 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{structural['scenarios_without_record_payload']} without record payloads, and "
         f"{structural['excluded_fixture_scenarios']} explicitly excluded transitional scenarios. "
         "Overall BLOCKED because full cross-record, history, domain, authorization, release and migration checks "
-        "were not executed. Descriptive-only scenarios are not treated as passes. "
+        "were not executed. The bounded cross-record pass found unresolved fixture-local targets and records them as blockers. "
+        "Descriptive-only scenarios are not treated as passes. "
         "result_digest remains null pending an approved canonicalization rule."
     )
     report = {

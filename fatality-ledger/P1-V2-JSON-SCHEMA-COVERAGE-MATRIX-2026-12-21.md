@@ -21,26 +21,26 @@ This matrix prevents structural-schema work from being mistaken for completion o
 | `claim_source_link` | `csl_` | Tranche 1 | proposed structural schema |
 | `claim_assessment` | `cas_` | Tranche 1 | proposed structural schema |
 | `incident_identity_decision` | `iidc_` | Decision 133 | proposed structural schema; nested allocation remains open |
-| `fatality_unit` | `funit_` | Tranche 2 | no JSON Schema file |
-| `count_cohort` | `coh_` | Tranche 2 | no JSON Schema file |
+| `fatality_unit` | `funit_` | Tranche 2 / Decision 148 | proposed structural schema; partition membership is semantic validation |
+| `count_cohort` | `coh_` | Tranche 2 / Decision 148 | proposed structural schema; overlap/indivisibility are semantic validation |
 | `count_partition` | `part_` | Decision 148 | approved partition contract; proposed structural schema added; disjointness remains semantic validation |
-| `scope_decision` | `sdec_` | Tranche 2 | no JSON Schema file; allocation and partition binding require final contract |
-| `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | no JSON Schema file; publication/release linkage open |
-| `p_contribution` | `pcon_` | Tranche 2 | no JSON Schema file; checkpoint arithmetic and correction linkage open |
-| `p_transition` | `ptrans_` | Tranche 2 / Decisions 141–146 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
+| `scope_decision` | `sdec_` | Tranche 2 / Decision 148 | proposed structural schema; partition binding and allocation arithmetic are semantic validation |
+| `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | proposed structural schema; publication-attempt linkage remains semantic |
+| `p_contribution` | `pcon_` | Tranche 2 | proposed structural schema; checkpoint arithmetic and correction linkage are semantic |
+| `p_transition` | `ptrans_` | Tranche 2 / Decisions 141–146 | proposed structural schema; ordering, idempotency and arithmetic are semantic |
 | `publication_attempt` | `pubatt_` | Decision 147 | proposed structural schema; state/event and authorization-binding semantics require semantic validation |
-| `timing_assertion` | `time_` | Tranche 2 / Decision 135 | no JSON Schema file; temporal value object and interval semantics open |
-| `revision_annotation` | `rann_` | Tranche 3 | no JSON Schema file; revision vocabulary remains provisional |
-| `issue` | `iss_` | Tranche 3 | no JSON Schema file; issue event history/projection needs consolidation |
-| `legacy_mapping` | `lmap_` | Tranche 3 | no JSON Schema file; exact raw-value and mapping path schema open |
-| `reassessment` | `reas_` | Tranche 3 | no JSON Schema file; must remain distinct from public correction |
-| `p_public_correction` | `pcorr_` | Tranche 3 | no JSON Schema file; linkage to immutable P transitions open |
-| `a_certification` | `acert_` | Tranche 3 | no JSON Schema file; universe and certification state-machine details open |
-| `migration_reconciliation` | `mrec_` | Tranche 3 | no JSON Schema file; report links and mismatch rows open |
-| `review_signoff` | `review_` | Tranche 3 | no JSON Schema file; reviewer qualification/findings schema open |
-| `dry_run_manifest` | `dryrun_` | Tranche 3 | no JSON Schema file; runtime/config/output/rollback proof schema open |
-| `issue_event` | `event ID not frozen` | Shared infrastructure proposal | approved design direction; exact event payload schema open |
-| `vocabulary_entry` | `vocab_` | Shared infrastructure proposal | approved design direction; registry and release manifest schemas open |
+| `timing_assertion` | `time_` | Tranche 2 / Decision 135 | proposed structural schema; interval/precision consistency is semantic |
+| `revision_annotation` | `rann_` | Tranche 3 / Decision 149 | proposed structural schema; revision vocabulary/crosswalk remains provisional |
+| `issue` | `iss_` | Tranche 3 | proposed structural schema; event-history projection is semantic |
+| `legacy_mapping` | `lmap_` | Tranche 3 / Decision 149 | proposed structural schema; path grammar and multi-target mapping remain open |
+| `reassessment` | `reas_` | Tranche 3 | proposed structural schema; separate correction linkage is semantic |
+| `p_public_correction` | `pcorr_` | Tranche 3 / Decision 149 | proposed structural schema; linkage to immutable P transitions is semantic |
+| `a_certification` | `acert_` | Tranche 3 | proposed structural schema; certification gates and universe completeness are semantic |
+| `migration_reconciliation` | `mrec_` | Tranche 3 / Decision 149 | proposed structural schema; report completeness and mismatch reconciliation are semantic |
+| `review_signoff` | `review_` | Tranche 3 / Decision 149 | proposed structural schema; independence and finding disposition are semantic |
+| `dry_run_manifest` | `dryrun_` | Tranche 3 / Decision 149 | proposed structural schema; deterministic output and rollback proof are semantic |
+| `issue_event` | `issev_` | Shared infrastructure proposal | proposed structural schema; sequence, projection and payload-by-kind validation are semantic |
+| `vocabulary_entry` | `vocab_` | Shared infrastructure proposal | proposed structural schema; pinned release and immutable definition checks are semantic |
 
 ## Current structural-schema artifacts
 
@@ -50,6 +50,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 4. `schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` — eight tranche-two ledger families, including count_partition.
 5. `schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` — append-only publication-attempt events.
 6. `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json` — nine tranche-three governance/migration families.
+7. `schemas/p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` — issue events, vocabulary entries and vocabulary release manifest shape.
 
 ## Status and limits
 
@@ -99,3 +100,8 @@ Tranche-three external artifacts use Decision 130 `evidence_locator` objects. In
 ## Tranche-three schema coverage
 
 The tranche-three schema adds nine branches: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest. Eighteen synthetic scenarios are authored. This brings the 27 listed ledger record families to proposed structural-schema coverage. The shared infrastructure families `issue_event` and `vocabulary_entry` remain open. All fixtures remain NOT_RUN; schema JSON parsing is not JSON Schema meta-validation or execution.
+
+
+## Issue-event and vocabulary structural coverage
+
+The shared infrastructure schema adds structural branches for `issue_event`, `vocabulary_entry` and the `vocabulary_release_manifest` artifact shape. The existing 12-scenario fixture pack has been aligned to typed evidence references and now pins each issue event to a vocabulary release ID. Event-chain sequencing, projection replay, payload-by-kind constraints, append-only enforcement, release uniqueness, canonical hash verification and historical code interpretation remain semantic requirements. All fixtures remain NOT_RUN.

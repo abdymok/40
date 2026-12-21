@@ -200,3 +200,8 @@ Seven further initial entries have been checked against contemporaneous reportin
 ### Initial-record source-review batch 5 — Dec. 21
 
 Seven further entries have been source-content checked: Kramatorsk and Sukhanivka (Oct. 26); Yasnohirka (Oct. 26); Kyiv (Oct. 26); Iverske (Oct. 27); Novodonetske (Oct. 27); and Kharkiv Osnoviansky (Oct. 28). Iverske's Oct. 28 police summary repeats the same death first reported for Oct. 27. Kharkiv reporting gives inconsistent ages (60 in the initial Oct. 28 report; 38 in the Oct. 29 regional summary) but describes one incident and one death. Source review: 186/249; 63 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 6 — Dec. 21
+
+Seven further November initial entries have been source-content reviewed: Bilenke Nov. 12; Horodnia woodworking enterprise Nov. 24; off-duty Kramatorsk rescuer Nov. 24; Horodnia sawmill Nov. 25; Bylbasivka post office Nov. 25; Maslii road attack Nov. 25; and Kryvyi Rih jet-drone attack Nov. 26–27. Bilenke's death is confirmed, but historical P membership remains indeterminate. The sawmill death is confirmed as a later hospital death from the Nov. 25 attack; its existing P exclusion through 609 remains. The Maslii driver is distinct from the separate two-death Dovzhyk car attack. Initial-record source review: 193/249; 56 remain. P dispositions unchanged.

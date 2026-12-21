@@ -135,3 +135,8 @@ The tranche-three schema and field specification now apply the previously approv
 ## Decision 154 — reassessment and A certification
 
 The tranche-three schema now encodes Decision 51's five explicit reassessment dispositions and Decision 52's pinned reproducible A-certification inputs, allocation register, excluded/pending visibility, digests and independent reproduction. Ten fixtures are authored; semantic checks for currentness, approval, deduplication and reproduction remain unexecuted.
+
+
+## Decision 155 — scope decision approval metadata
+
+The tranche-two schema now requires explicit `approval_status`, `approved_at`, `approved_by` and `approval_ref`. An adjudicated decision is not automatically eligible for A. The tranche-three A-certification schema requires all pinned decisions to be adjudicated and approved and all partitions confirmed. Four additional fixtures are authored.

@@ -78,3 +78,8 @@ Next deliverable is a reviewed crosswalk and checkpoint inventory, still read-on
 - Corrected candidate split: 249 initial records, 56 ordinary numeric increases, 9 delayed-death revisions (10 deaths), 3 downward corrections, 1 same-value correction.
 - [Partial-inclusion carry-forward review through P=609](PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md) documents the nine candidate cases without assigning any deaths to unallocated aggregates.
 - [Historical 148→167 checkpoint bridge](P-148-167-BRIDGE-2026-12-21.md) identifies the two Chernihiv deaths previously absent from the revision-only crosswalk.
+
+
+## Historical P carry-forward findings
+
+- [Oct. 14/16 subtotal discrepancies through P=427](P-OCT14-OCT16-CARRYFORWARD-TO-427-2026-12-21.md) documents two separate +1 historical overstatements, their carry-forward, and the reasons no public-minimum correction is authorized.

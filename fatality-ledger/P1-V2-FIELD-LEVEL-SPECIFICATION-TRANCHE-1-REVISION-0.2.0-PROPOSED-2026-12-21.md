@@ -281,3 +281,18 @@ Decision 128 approves this design direction for specification, vocabulary and fi
 5. Generate JSON Schema and stable error codes only after the consolidated field catalogue and reference graph are stable.
 
 No schema validation or fixture execution is claimed by this proposed revision.
+
+
+## 15. Decision 129 — approved typed-reference contract
+
+**Maintainer approval: 21 December 2026.**
+
+1. A reference field whose target record family is fixed by its field definition MUST use a simple ID string with the required namespace and target-family validation.
+2. A reference field that can target more than one record family MUST use a typed object with exactly `record_type` and `record_id`; the pair must identify one allowed family and a valid ID in that family.
+3. Arrays containing references to multiple possible families MUST use typed objects consistently. A validator MUST reject untyped strings, unknown/forbidden record types, namespace/type mismatch, dangling references, duplicate logical references and references outside the same pinned dataset/release.
+4. A field MUST NOT accept both typed objects and strings as interchangeable representations merely for convenience. No heuristic inference of target type from ID prefixes is permitted for a multi-family field.
+5. Fixed-target fields may use strings even when other fields in the same record use typed objects. This keeps the representation minimal without sacrificing determinism.
+6. For publication-time assertions, `timing_assertion.evidence_refs` is fixed to `claim_source_link_id` and therefore uses strings; every link must belong to the referenced `publication_time` claim. The claim's `subject_ref` for `publication_time` is fixed to `source_id` and therefore uses a string, with the proposition-specific same-source constraint.
+7. For tranche-2 evidence arrays that may contain either claim IDs or claim-source-link IDs, use typed objects. Where the target is narrowed to a single family, use strings and state that family in the field contract.
+
+This decision governs the next proposed schema revision, field catalogue, reference graph, fixtures and JSON Schema. It does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.

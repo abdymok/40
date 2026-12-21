@@ -220,3 +220,8 @@ Seven further initial entries have been source-content checked: Izium Nov. 27; K
 ### Initial-record source-review batch 9 — Dec. 21
 
 Seven further initial records have been source-content reviewed: Odesa Nov. 29; Vinnytsia region Nov. 29; Zaporizhia Nov. 29; Krasnotorka Nov. 30; Chuhuiv Nov. 30; Dnipro Dec. 1; and Nikopol Dec. 1. The Vinnytsia sources confirm two deaths but do not identify the settlement. The Zaporizhia report confirms one death and a rescued 14-year-old girl. Krasnotorka's civilian-car strike killed three. Chuhuiv's early trapped-person report was superseded by confirmation of one death. Dnipro and Nikopol each had a separate death on Dec. 1: an office-building strike and a garage-cooperative FPV strike. Initial-record source review: 214/249; 35 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 10 — Dec. 21
+
+Seven further December initial entries have been source-content reviewed: Kherson Korabelny Dec. 1; Kyiv combined attack Dec. 1; Kharkiv bus station Dec. 2; Kyiv citywide residual Dec. 2; Kyiv Dniprovskyi infrastructure strike Dec. 2; Kyiv Holosiivskyi district residual Dec. 2; and Kyiv Holosiivskyi roadway-debris site Dec. 2. The Kyiv citywide nine-death total allocates eight to specific incident records and one to an unattributed residual; MIA/SES reports of ten remain unreconciled at victim level, so no tenth death is added. The Holosiivskyi district total of three is reconciled as two at the roadway site plus one district residual, without inventing a site for the latter. The Dniprovskyi three-death final toll includes one person who died later in hospital. Initial-record source review: 221/249; 28 remain. P dispositions unchanged.

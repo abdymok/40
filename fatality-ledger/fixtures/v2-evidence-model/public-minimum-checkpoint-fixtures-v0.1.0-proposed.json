@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-PUBLIC-MINIMUM-CHECKPOINT-AND-TRANSITIONS",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Checkpoint/transition schemas, component vocabulary, signed-delta rules, publication-reference rules, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "PMCP-001",
+      "expected": "PASS",
+      "category": "DATED_PUBLIC_VALUE_PRESERVED",
+      "description": "Exact published minimum, as-of time and publication reference are preserved.",
+      "value": null
+    },
+    {
+      "id": "PMCP-002",
+      "expected": "REJECT",
+      "category": "P_RECOMPUTED_FROM_D_OR_A",
+      "description": "Checkpoint value is overwritten by arithmetic from current D or A.",
+      "value": null
+    },
+    {
+      "id": "PMCP-003",
+      "expected": "PASS",
+      "category": "UNKNOWN_COMPOSITION_RETAINED",
+      "description": "Unknown composition remains unknown without fabricated component values.",
+      "value": null
+    },
+    {
+      "id": "PMCP-004",
+      "expected": "REJECT",
+      "category": "HISTORICAL_COMPOSITION_BACKFILLED",
+      "description": "Later evidence is inserted into a historical checkpoint as if known then.",
+      "value": null
+    },
+    {
+      "id": "PMCP-005",
+      "expected": "PASS",
+      "category": "ADDITION_LINKED_SUCCESSOR",
+      "description": "Addition creates a new checkpoint linked to its predecessor with evidence and quantity.",
+      "value": null
+    },
+    {
+      "id": "PMCP-006",
+      "expected": "PASS",
+      "category": "WITHDRAWAL_EXPLICIT",
+      "description": "Withdrawal records reason, evidence and component/total effect.",
+      "value": null
+    },
+    {
+      "id": "PMCP-007",
+      "expected": "PASS",
+      "category": "CORRECTION_PRESERVES_HISTORY",
+      "description": "Correction preserves prior and successor checkpoint values and transition.",
+      "value": null
+    },
+    {
+      "id": "PMCP-008",
+      "expected": "PASS",
+      "category": "ZERO_NET_REATTRIBUTION_COMPONENTS",
+      "description": "Zero-net transition records both evidenced component-level changes.",
+      "value": null
+    },
+    {
+      "id": "PMCP-009",
+      "expected": "REJECT",
+      "category": "PARTIAL_COMPOSITION_FORCED_TO_SUM",
+      "description": "Unknown/partial component breakdown is fabricated to reconcile total.",
+      "value": null
+    },
+    {
+      "id": "PMCP-010",
+      "expected": "REJECT",
+      "category": "INJURY_QUANTITY_IN_PUBLIC_MINIMUM",
+      "description": "Injury count or injury-derived quantity enters fatality P.",
+      "value": null
+    }
+  ]
+}

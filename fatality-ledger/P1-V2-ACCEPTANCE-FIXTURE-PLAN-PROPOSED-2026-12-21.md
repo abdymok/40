@@ -406,3 +406,8 @@ Companion contract: `P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026
 ## Decision 151 — approved error-code catalogue v1.0.0
 
 The 70 stable error codes, conditions, validation stages and severity assignments are approved as design catalogue version `1.0.0`. Codes cannot be repurposed; new conditions require new codes and a versioned catalogue update. The 14 error-catalogue fixtures are pinned to `1.0.0` and remain `NOT_RUN`. This freezes design semantics, not validator implementation or test results.
+
+
+## 34. Validation-run result artifact fixtures
+
+A proposed structural schema for the validation-run result artifact is provided at `schemas/p1-v2-validation-run-report-1.0-proposed.schema.json`. It pins the source/schema/vocabulary inputs, validator/runtime/configuration, approved error-catalogue version, read-only declaration, overall state, required/not-run checks, severity counts and ordered findings. Eight synthetic cases are in `fixtures/v2-evidence-model/validation-run-report-schema-fixtures-v0.1.0-proposed.json`. All remain `NOT_RUN`. The schema does not prove that findings are complete, ordered deterministically, correctly coded or that execution was truly read-only; those require semantic/runtime tests.

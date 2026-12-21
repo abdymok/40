@@ -485,3 +485,17 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 8. Attribution does not automatically establish civilian/combatant status, non-combatant status, scope eligibility, incident identity, death count, D, A or P. Each is a separate proposition and, where applicable, a separate adjudication.
 9. A source's assertion, an official assertion, an eyewitness assertion and a project assessment must remain distinguishable. None is automatically promoted to a project conclusion.
 10. The target identity-reference family, exact role vocabulary, multi-target joint-attribution syntax and stable error codes remain open for later schema/vocabulary governance.
+
+
+## 21. Decision 137 — civilian/non-combatant status and scope separation
+
+1. Status evidence MUST be represented as an atomic claim using `proposition_type: civilian_status` and linked to the relevant person/fatality unit or cohort only where that subject is established.
+2. Status is event-relevant and time-bounded. A status claim must identify the event/time context it addresses; status at another date or in another context must not be silently carried forward.
+3. Preserve the source's exact status wording and attribution through its source version, locator and claim-source link. A source's use of terms such as civilian, soldier, volunteer, reservist, police, security personnel or veteran is not itself a project adjudication.
+4. Distinguish descriptive status conclusions `civilian`, `combatant`, `other_non_combatant`, `unknown` and `disputed`. These labels do not create an automatic scope decision. `unknown` and `disputed` remain valid terminal/current assessment outcomes where evidence is insufficient or conflicting.
+5. Do not infer event-time status solely from military affiliation, employment, reserve status, leave status, uniform, location, occupation, prior service or another single contextual attribute. The evidence and rationale must address the person's relevant role and circumstances at the event.
+6. Civilian/non-combatant status and project inclusion are distinct questions. A status assessment does not automatically accept or exclude a death; scope eligibility requires its own explicit, evidence-linked `scope_decision` under the existing allocation contract.
+7. A scope decision must not silently rewrite the underlying status claim. New status evidence creates a new claim or assessment as appropriate; any scope consequence is separately adjudicated and preserves its history.
+8. Military fatalities remain outside the project's civilian/non-combatant register scope even where leave status or other contextual facts are recorded; no leave-status exception is inferred. Any disputed status is retained as disputed pending explicit adjudication rather than silently accepted.
+9. Status claims and assessments do not automatically change documented deaths D, accepted allocations A, or historical/public minimum P. Those values change only through their separately specified evidence-linked processes.
+10. Exact controlled status vocabulary release, event-context object, cohort application rules, status-assessment disposition mapping and stable error codes remain open for the consolidated schema contract.

@@ -1,6 +1,7 @@
 import unittest
+from pathlib import Path
 
-from scripts.check_p1_v2_cross_record_references import resolve_scenario
+from scripts.check_p1_v2_cross_record_references import resolve_scenario, schema_namespaces
 
 
 NS = {"source": "src_", "source_version": "srcv_", "claim": "clm_"}
@@ -11,6 +12,21 @@ def record(record_type, record_id, **fields):
 
 
 class CrossRecordReferenceTests(unittest.TestCase):
+    def test_primary_namespaces_are_derived_for_core_and_aliased_families(self):
+        namespaces = schema_namespaces(Path("fatality-ledger/schemas"))
+        expected = {
+            "source": "src_",
+            "claim": "clm_",
+            "fatality_unit": "funit_",
+            "count_cohort": "coh_",
+            "scope_decision": "sdec_",
+            "p_checkpoint": "pchk_",
+            "count_partition": "part_",
+            "issue_event": "issev_",
+        }
+        for family, prefix in expected.items():
+            self.assertEqual(namespaces.get(family), prefix)
+
     def test_typed_reference_resolves_within_exact_fixture_dataset(self):
         source = record("source", "src_00000000-0000-4000-8000-000000000001")
         claim = record(

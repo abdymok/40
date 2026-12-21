@@ -95,3 +95,8 @@ Added an eight-phase read-only validation contract, deterministic result envelop
 ## Update — error catalogue v1.0.0 approved (21 December 2026)
 
 Decision 151 approves the 70 stable validation error codes and severity assignments as catalogue v1.0.0. The semantic validation contract is now approved at the design level. Implementation, JSON Schema meta-validation, fixture execution, deterministic runner, fault injection and actual test evidence remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — validation result artifact specified (21 December 2026)
+
+Added a proposed structural schema for the validator's own run-result artifact, plus eight synthetic scenarios. The result artifact pins inputs, schemas, vocabulary release, runtime/configuration and catalogue version, and reports check completeness, severity counts and findings. The schema does not prove semantic correctness, deterministic ordering, severity-count consistency or read-only execution. Fixtures remain NOT_RUN; no validator exists or has run. Decision 32 remains FAIL / NOT YET COMPLETE.

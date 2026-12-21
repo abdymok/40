@@ -1,0 +1,59 @@
+# P1 implicit-revision review status register — 21 December 2026
+
+**Scope:** all 318 revision rows without an explicit legacy revision_type. This register consolidates the row-level subaudits; it does not set canonical revision_type values or authorize migration.
+
+## Corrected candidate partition
+
+| Candidate workstream | Rows |
+|---|---:|
+| Initial record entries | 249 |
+| Ordinary numeric increases | 56 |
+| Delayed-death revisions | 9 |
+| Downward count corrections | 3 |
+| Same-value source/location correction | 1 |
+| **Total** | **318** |
+
+The current map is a candidate inventory, not a final schema classification. The prior handoff's 58 ordinary / 7 delayed split is superseded: the source/timing audit identified two further delayed-death revisions, bringing the correct partition to 56 ordinary increases and 9 delayed-death revisions.
+
+## What has been reviewed
+
+### 249 initial records
+
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 45 of the 217 dated initial records: three in the 148→167 historical bridge and 42 in the post-421 inventory through 609. Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining initial records require review against earlier P checkpoints and the source evidence.
+
+### 56 ordinary numeric increases
+
+All 56 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; 39 still require exact checkpoint/quantity reconciliation and three are exceptions requiring separate treatment. Fourteen have null effective dates; the null-date review classifies seven as interim/superseded and seven as historical exclusions, with no independent P addition established.
+
+### Nine delayed-death revisions / ten deaths
+
+The delayed-death timing crosswalk covers nine revisions representing ten later deaths. Four deaths have a supported historical P inclusion; six are outside the demonstrated P subtotal (the three later Lozova deaths and three later Chornomorsk market deaths). The source review also identifies unresolved death/injury dates and report-time offsets. Preserve these as separate timing dimensions; do not convert a report date into a death date.
+
+### Three downward corrections
+
+The source review is complete, but the P effect is not a simple subtraction. The Kramatorsk bus toll of 33 versus the current incident total of 30 remains historically unresolved; the Kharkiv market correction does not authorize a retrospective P subtraction; the Nova Vodolaha 6→5 correction is distinct from its later hospital death. No canonical count or historical P checkpoint is changed here.
+
+### One same-value correction
+
+The Kharkiv source/location correction leaves the death count at 1→1 and has no P quantity effect.
+
+## Null effective dates
+
+The separate 61-row null-date review remains the source of truth for null legacy ledger_effective_at classification. It covers 53 numeric revisions and eight event-date corrections. No null value has been backfilled. The 53 numeric cases are provisionally partitioned into 35 exclusions, 12 interim/superseded revisions, two downward corrections, three historical membership indeterminacies and one zero placeholder. Event-date corrections remain a separate manual set.
+
+## What this register does not do
+
+- It does not rewrite the original 318-row candidate map or mark any legacy revision as finally classified.
+- It does not change canonical incidents.json, revision history, ledger_effective_at, scope adjudication, public-minimum checkpoints or exports.
+- It does not treat a matching incident ID in a later aggregate checkpoint as proof that the entire incident toll entered P at that checkpoint.
+- It does not resolve the remaining aggregate composition of 421→518 or the early Oct. 14 carry-forward discrepancy.
+
+The companion CSV has one row for every revision in the 318-row map and links each row to its relevant subaudit, current source-review status, P-review status and next action.
+
+## Next work
+
+1. Complete the initial-record source-content re-audit and exact P checkpoint matching, especially the 172 dated initial records without a named post-421 P match.
+2. Finish the 39 ordinary-increase checkpoint/quantity matches and three exception reviews.
+3. Resolve the three remaining null-date membership indeterminacies without filling ledger_effective_at.
+4. Continue the historical P bridge review for 80→148 and 167→421, including the early Oct. 14 discrepancy.
+5. Only after the review is accepted, propose final revision_kind mappings and schema migration as separate approved steps.

@@ -365,3 +365,14 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The two deaths previously called residual/unassigned are the two 15-year-old girls in the central Chernihiv drone strike, explicitly recorded in Stage 28's 161→163 step and matched to the current incident record. They were absent only from the 42-row revision-only crosswalk, not the public checkpoint.
 - Master P attribution report corrected to distinguish revision-only rows from complete checkpoint attribution. No canonical data changed.
 - Next unresolved historical issue: Oct. 14 early bridge net +1 discrepancy by ≈92 and exact carry-through to ≈148.
+
+
+### P1 318-row revision review status register — prepared read-only
+
+- Report: fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.md.
+- CSV: fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv (one row per each of 318 implicit revisions).
+- Corrected candidate partition: 249 initial; 56 ordinary numeric increases; 9 delayed-death revisions / 10 deaths; 3 downward corrections; 1 same-value source/location correction. This supersedes the stale 249/58/7 split in earlier handoff notes.
+- 249 initial records: structural inventory complete; 217 dated rows in P review inventory, 32 null effective dates; 45 of 217 have explicit named matches in the current P inventory (3 in 148→167 and 42 after 421), but these are not automatically initial quantities when later toll revisions exist.
+- 56 ordinary increases: 42 non-null effective dates in master P attribution map (39 exact checkpoint/quantity matches still required; 3 exceptions); 14 null dates provisionally 7 interim/superseded and 7 exclusions.
+- Nine delayed-death revisions represent ten deaths: four historical P inclusions and six outside demonstrated P (Lozova three, Chornomorsk three); timing caveats remain.
+- No canonical schema/data change; register is a source-audit status tool, not final revision_kind adjudication.

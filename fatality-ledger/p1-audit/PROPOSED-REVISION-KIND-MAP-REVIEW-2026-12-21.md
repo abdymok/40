@@ -64,6 +64,14 @@ The 318-row proposed map was joined to the current 318-row implicit-revision sta
 
 The refreshed map accounts for 249 initial records and 69 non-initial revisions. The 69 non-initial rows have source-review and P-review dispositions recorded; the nine pre-existing `revision_type=event_date` corrections remain a separate, source-reviewed crosswalk. This establishes row-level audit coverage, not approval of the proposed normalized kinds. Four delayed-death timing rows retain unresolved death-date precision; the Kyiv Sviatoshynsky initial-record attribution exception remains explicit. No legacy revision type, canonical incident, effective date, D/A/P value, schema, validator, export or public output is changed.
 
+
+
+## Maintainer approval — report preparation only — 21 December 2026
+
+The maintainer approved the 318-row semantic revision-kind map for the limited purpose of preparing a separate v2 migration report. This approval is not approval to migrate, write canonical records, implement the schema, change validators or exports, alter D/A/P, merge this PR or publish any output.
+
+The companion CSV's 318 `approval_status` values now read `APPROVED_FOR_REPORT_PREPARATION_ONLY`. The proposed semantic kinds and all source/P review dispositions are unchanged. The approval is scope-limited to report preparation; the migration report remains a proposal and cannot authorize execution.
+
 ## Approval requested
 
 Review the 318-row CSV and this summary. The proposed mapping is complete by row count, but is not approved for migration. Approval of this semantic map would authorize preparation of a separate migration report only; it would not authorize editing canonical revisions, schema, exports or public outputs.

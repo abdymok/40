@@ -54,11 +54,11 @@ This matrix prevents structural-schema work from being mistaken for completion o
 
 ## Status and limits
 
-- All 27 listed ledger record families now have proposed structural schema branches. The two shared infrastructure families, issue_event and vocabulary_entry, remain without frozen structural schemas. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- All 27 listed ledger record families and both shared infrastructure families (`issue_event`, `vocabulary_entry`) now have proposed structural schema branches. The `vocabulary_release_manifest` is also represented as an artifact-shape branch. None of these proposals is frozen or production-approved.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
-- A family with no schema file remains a specification gap even if its prose design is approved.
+- Proposed structural coverage is not semantic completeness: cross-record invariants, canonicalization, append-only storage, validator execution, error-code freeze and fault-injection evidence remain open.
 
 ## Closure rule
 

@@ -116,3 +116,8 @@ The final eight row checks cover Pryluky 18→19, 19→20 and 20→22; Kyiv Desn
 ### Initial-record source-review batch 1 — eight early records checked, Dec. 21
 
 Source content was rechecked for eight initial entries: Kramatorsk Oct. 5, Pryluky Oct. 7, Kramatorsk Oct. 8 evening car and bus incidents, Ivano-Frankivsk Oct. 8, Synelnykove Oct. 9, Zaporizhia Oct. 9 and Sloviansk Oct. 10. The 249 initial entries now comprise 162 source-content-reviewed and 87 still awaiting that review. The two historical P indeterminacies remain unchanged.
+
+
+### Initial-record source-review batch 2 — seven more checked, Dec. 21
+
+The second initial-record batch verifies Bilenke Oct. 8 (three deaths, distinct from the bus strike); the Kyiv Oct. 8 morning death (death confirmed; exact site and P membership remain indeterminate); Kharkiv Kholodnohirskyi Oct. 12 (fourth body recovered); Kyiv Darnytsky Oct. 12 (two deaths); Sloviansk Oct. 17 private-sector strike (three deaths); Sloviansk Oct. 17 residential high-rise strike (initial one-death toll); and Kherson Korabelny Oct. 17 (one ambulance driver killed). Source URLs and notes are in the row-level register. Initial-record source review now stands at 169/249, with 80 remaining. No P disposition was changed.

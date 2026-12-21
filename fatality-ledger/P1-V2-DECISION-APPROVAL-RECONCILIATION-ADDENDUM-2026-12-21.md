@@ -177,3 +177,8 @@ A later formal review record must identify the exact artifacts and pins, review 
 ## 11. Decision 129 — typed-reference rule approved
 
 Decision 129 was approved by the maintainer on 21 December 2026. Fixed-target references use simple ID strings with strict namespace and record-family validation. Multi-target references and arrays spanning multiple families use typed objects containing exactly `record_type` and `record_id`. No mixed string/object representations or prefix-based type inference are allowed for multi-family fields. Publication-time source and claim-source-link references are fixed-target strings. This is approval for specification, reference-graph and fixture work only; no production, migration, validator deployment, merge or release is authorized.
+
+
+## Decision 129 — typed-reference representation approved (21 December 2026)
+
+The maintainer approved fixed-target string references and multi-target typed objects containing exactly `record_type` and `record_id`. Multi-family arrays must use typed objects consistently; no heuristic prefix inference, mixed representation or silent coercion. Wrong type, namespace mismatch, dangling/cross-release target and duplicate logical reference are rejection conditions. Publication-time `subject_ref` and `evidence_refs` remain fixed-target strings (`source` and `claim_source_link`). Tranche-2 evidence arrays that span families use typed objects. This approval authorizes specification, reference-graph and fixture work only, not production changes, migration, validator deployment, merge or release.

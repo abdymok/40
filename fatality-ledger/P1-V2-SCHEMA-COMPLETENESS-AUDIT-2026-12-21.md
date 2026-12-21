@@ -631,3 +631,12 @@ Exact fields, IDs, proposition vocabulary, source-version cardinality, source lo
 Claim assessments are explicit, reasoned, evidence-linked records distinct from source records, claims and scope decisions. The approved statuses are `supported`, `disputed`, `superseded` and `unresolved`. Assessment changes are auditable and preserve prior assessments; claim supersession is a separate relationship from assessment-record supersession. Source condition/status does not mechanically determine claim status. Accessibility, repetition or source count alone does not establish support. Claim assessment does not itself allocate scope or change incident attribution, D, accepted allocations, A or P; any such effect requires a separate explicit decision under the relevant rules.
 
 Exact fields/IDs, transition rules, current-assessment projection, rationale/evidence requirements, actor metadata, timestamp precision, reassessment and supersession links, concurrent-assessment handling and validation remain open. No existing claims are reassessed and no production records, source records, adjudications, D/A/P, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## Decision 36 — P contribution records
+
+**Status:** APPROVED (21 December 2026).
+
+P contribution records identify an incident and a specific published checkpoint, while distinguishing checkpoint-specific incremental contribution from cumulative incident membership at that checkpoint. The two quantities are separately evidenced and may remain independently unknown. Cumulative membership is never summed as a new addition. Withdrawals/corrections remain separately typed; aggregate, unallocated and unattributed components remain separate. No quantity or incident membership is inferred from D/A, dates, residual arithmetic or later totals.
+
+Exact record types/fields, identifiers, checkpoint ordering, evidence links, unknown-value representation, correction linkage, aggregate interaction and validation remain open. No historical P reconstruction/certification or production data changes are authorized.

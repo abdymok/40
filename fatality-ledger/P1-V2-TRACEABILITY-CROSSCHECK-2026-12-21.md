@@ -265,3 +265,8 @@ Status: provisionally specified at logical and structural-schema level; not JSON
 ## Core evidence record schema coverage (21 December 2026)
 
 A proposed structural JSON Schema now covers six core evidence families: `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`. Twelve synthetic scenarios are authored. This advances these six families to provisional structural-schema coverage only; JSON Schema meta-validation, cross-record resolution, lineage/acyclicity, vocabulary registry pinning, actor semantics and fixture execution remain open. The remaining record families are not covered by this schema. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Additional evidence-model schema coverage (21 December 2026)
+
+Proposed structural JSON Schema branches now cover `source_relationship`, `source_assessment` and `incident_identity_decision`, with six synthetic scenarios. Combined with the six core evidence families, nine tranche-1/addendum families have structural-schema proposals. Semantic checks remain necessary for source-pair identity, version ownership, dimension-specific subject cardinality, identity-operation cardinality, claim/evidence allocation and append-only supersession. Not meta-validated or executed. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -1,0 +1,36 @@
+import json
+import subprocess
+import unittest
+from pathlib import Path
+
+from scripts.build_p1_v2_bounded_validation_report import git_bytes
+
+
+class BoundedValidationReportTests(unittest.TestCase):
+    def test_source_pin_uses_real_git_blob_sha1_and_exact_commit_bytes(self):
+        commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+        path = "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json"
+        blob_sha, content = git_bytes(commit, path)
+        self.assertEqual(len(blob_sha), 40)
+        self.assertEqual(content, Path(path).read_bytes())
+
+    def test_report_schema_distinguishes_git_blob_sha1_from_content_sha256(self):
+        schema = json.loads(Path(
+            "fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json"
+        ).read_text(encoding="utf-8"))
+        source_pin = schema["properties"]["source_pins"]["items"]["properties"]
+        self.assertEqual(source_pin["blob_sha"]["pattern"], "^[a-fA-F0-9]{40}$")
+        self.assertEqual(source_pin["content_sha256"]["pattern"], "^[a-fA-F0-9]{64}$")
+
+    def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
+        config = json.loads(Path(
+            "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json"
+        ).read_text(encoding="utf-8"))
+        self.assertTrue(config["read_only"])
+        self.assertIn("full_history_and_lineage_validation", config["checks_not_run"])
+        self.assertIn("migration_certification_and_rollback", config["checks_not_run"])
+        self.assertIn("canonical_vocabulary_manifest_digest_verification", config["checks_not_run"])
+
+
+if __name__ == "__main__":
+    unittest.main()

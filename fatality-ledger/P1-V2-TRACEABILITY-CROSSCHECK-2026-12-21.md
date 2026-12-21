@@ -221,3 +221,7 @@ A dedicated [claim-only publication-time provenance proposal](P1-V2-PUBLICATION-
 ## Decision 129 — typed-reference coverage update
 
 Decision 129 is approved and recorded. The tranche-2 field rows now use `array[typed_reference]` where the evidence array spans multiple record families; fixed-target references remain strings. External publication artifact locators are explicitly distinguished from record references and remain a separate schema task. Ten synthetic `TREF-001`–`TREF-010` fixtures were added; they have not been executed. This does not mean the global reference graph or JSON Schema is complete.
+
+## Decision 130 — external evidence locator coverage
+
+Decision 130 is approved. The field-level specification defines one external locator object and applies it to P checkpoint/transition publication evidence and source retained-copy references. Ten synthetic `ELOC-001`–`ELOC-010` fixtures are added, unexecuted. External locators are distinct from ledger record references and in-source passage locators. Exact URL/commit/archive grammar and frozen schema remain open.

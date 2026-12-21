@@ -546,3 +546,17 @@ The maintainer approved the following principles for connecting preserved source
 - Evidence references must resolve to preserved source records; unresolved references are validation failures or explicitly recorded unresolved items, not grounds for inventing replacement evidence.
 
 **Scope boundary:** Decision 23 approves the claim-level evidence principles only. Exact claim record fields, claim identifiers, source-location representation, claim status vocabulary, many-to-many link structure, conflict-resolution workflow and validator mechanics remain specification work. No claim records, production source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 24. Source preservation and version history — APPROVED (21 December 2026)
+
+The maintainer approved the following source-preservation principles:
+
+- Preserve the original source record, original URL and available publisher, publication, retrieval and archival metadata.
+- Once a source record is referenced by a claim, decision or other historical record, do not silently overwrite or erase it. A correction to source metadata or source representation creates an auditable new version linked to the prior version.
+- Preserve archived copies or snapshots where available. Record content hashes and retrieval details where technically supported and actually obtained; never invent a snapshot, hash, retrieval time or archive reference.
+- Distinguish source inaccessibility, removal or later modification from evidence withdrawal, retraction or disproof. These are different states and must not be conflated.
+- Historical claims and decisions must remain resolvable to the exact source version they relied upon, even when a later source version exists.
+- A later publisher correction or retraction is recorded as new source/version information and may prompt reassessment; it does not silently rewrite the earlier evidence or automatically change an adjudication or published P checkpoint.
+
+**Scope boundary:** Decision 24 approves preservation and version-history principles only. Exact source-version fields, version identifiers, content-addressing/hash rules, snapshot storage, source-state vocabulary, retraction/correction links and validator mechanics remain specification work. No source records are altered or re-reviewed; no production versions or snapshots are created; no adjudication, canonical data, implementation, migration, validators, merge or publication is authorized.

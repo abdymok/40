@@ -27,7 +27,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 | `scope_decision` | `sdec_` | Tranche 2 | no JSON Schema file; allocation and partition binding require final contract |
 | `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | no JSON Schema file; publication/release linkage open |
 | `p_contribution` | `pcon_` | Tranche 2 | no JSON Schema file; checkpoint arithmetic and correction linkage open |
-| `p_transition` | `ptr_` | Tranche 2 / Decisions 141–145 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
+| `p_transition` | `ptrans_` | Tranche 2 / Decisions 141–145 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
 | `timing_assertion` | `time_` | Tranche 2 / Decision 135 | no JSON Schema file; temporal value object and interval semantics open |
 | `revision_annotation` | `rann_` | Tranche 3 | no JSON Schema file; revision vocabulary remains provisional |
 | `issue` | `iss_` | Tranche 3 | no JSON Schema file; issue event history/projection needs consolidation |
@@ -60,3 +60,8 @@ This matrix prevents structural-schema work from being mistaken for completion o
 Decision 32 cannot pass until every approved record family has one internally consistent, versioned structural schema; every cross-record invariant has executable semantic validation; stable error codes and deterministic validation behavior are specified; fixtures execute with pinned inputs/runtime and actual results; and all unresolved design blockers are dispositioned. The number of decisions or documents is not a substitute for these conditions.
 
 **Current result: FAIL / NOT YET COMPLETE.** No implementation, canonical-data edit, migration, merge or release is authorized.
+
+
+## Decision 146 reconciliation
+
+The tranche-2 P-transition identifier is `ptrans_` and its arithmetic field is `signed_total_delta`; the earlier `ptr_` matrix shorthand and non-negative `quantity` draft field are superseded. See Decision 146 in the schema decision log. Publication authorization/attempt state is a separate record contract, not inferred from a transition.

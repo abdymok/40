@@ -105,3 +105,8 @@ Added a proposed structural schema for the validator's own run-result artifact, 
 ## Update — presence-aware raw legacy values specified (21 December 2026)
 
 Decision 152 approves a wrapper distinguishing `present`, `explicit_null` and `absent`, with exact source pin/file/record/field path. The tranche-three schema applies it to revision annotations and legacy mappings; eight fixtures are authored. Immutable source bytes remain authoritative for exact lexical spelling. Exact source-token extraction/digest checks are not implemented; fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — approved legacy mapping safeguards encoded (21 December 2026)
+
+Decision 153 applies the user's previously approved Decision 50 to the field-level mapping schema: validated source/target paths, per-destination one-to-many controls, independent many-to-one reconciliation, collision rejection, separate deterministic/testable transformations, preserved unmapped exceptions, and no mapping-driven identity/D/A/P/scope changes. Ten fixtures are authored. Exact path grammar and transformation DSL remain open. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

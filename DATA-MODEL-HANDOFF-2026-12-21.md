@@ -787,3 +787,8 @@ Six further revisions were checked against contemporaneous reports: Darnytsky 1�
 ### Ordinary-increase source-review closeout — Dec. 21
 
 All 55 ordinary numeric increases have now been source-content reviewed against contemporaneous reports. The final eight checks covered Pryluky 18→19, 19→20 and 20→22; Kyiv Desniansky 1→2 and 2→3; Zaporizhia Dec. 2 2→4 and 4→5; and Obolon Oasis mall 3→4. Source URLs and row-level notes are preserved in the proposed map and status register. This closes the source-content review for all 69 non-initial revisions (55 ordinary increases, 10 delayed-death revisions, three decreases and one same-value correction). The 249 initial entries remain structurally classified but not comprehensively source-content re-audited.
+
+
+### Initial-record source-review batch 1 — Dec. 21
+
+Eight initial entries have now been source-content rechecked: Kramatorsk Oct. 5 ambulance/high-rise death; Pryluky Oct. 7 initial 14-death toll; Kramatorsk Oct. 8 evening FPV car strike; Kramatorsk Oct. 8 initial bus toll; Ivano-Frankivsk Oct. 8 drone-debris death; Synelnykove Oct. 9 death; Zaporizhia Oct. 9 guided-bomb death; and Sloviansk Oct. 10 death. Of 249 initial records, 162 are source-content reviewed and 87 remain. Source URLs are recorded row-by-row. No P dispositions were changed.

@@ -195,3 +195,8 @@ Three further initial records were source-checked: Uman Oct. 21 (86-year-old wom
 ### Initial-record source-review batch 4 — Dec. 21
 
 Seven further initial entries have been checked against contemporaneous reporting and official statements: Kramatorsk Oct. 9; Nova Vodolaha Oct. 19; Druzhkivka Oct. 21; Komyshuvakha–Shchaslyve Oct. 21; Kushuhum Oct. 21; Kramatorsk Oct. 22; and Pavlohrad Oct. 26. For Kramatorsk, preserve the Oct. 22 02:20 private-house death separately from the regional administration's Oct. 21 Kramatorsk death tally. The Nova Vodolaha source trail records the interim five-death update and subsequent six-death confirmation after a child died in hospital. Initial-record source review: 179/249; 70 remain. P dispositions unchanged.
+
+
+### Initial-record source-review batch 5 — Dec. 21
+
+Seven further entries have been source-content checked: Kramatorsk and Sukhanivka (Oct. 26); Yasnohirka (Oct. 26); Kyiv (Oct. 26); Iverske (Oct. 27); Novodonetske (Oct. 27); and Kharkiv Osnoviansky (Oct. 28). Iverske's Oct. 28 police summary repeats the same death first reported for Oct. 27. Kharkiv reporting gives inconsistent ages (60 in the initial Oct. 28 report; 38 in the Oct. 29 regional summary) but describes one incident and one death. Source review: 186/249; 63 remain. P dispositions unchanged.

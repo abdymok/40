@@ -281,3 +281,9 @@ A focused field-level addendum has now been drafted in tranche 2 (§10) to addre
 - It specifies positive and negative/blocking validator cases, including duplicate references, overlapping cohorts, unit/cohort overlap, invalid totals, out-of-partition references and partial-cohort allocation.
 
 **Status:** proposed field-level closure only; not an approved schema decision. The addendum does not establish that different IDs are disjoint, does not certify any existing partition, and does not change D/A/P. Maintainer review is required before this can advance beyond provisional specification. Decision 32 remains FAIL / NOT YET COMPLETE. No implementation, migration, canonical-data edit or release is authorized.
+
+## 22. Ten migration-report contract closure — proposed field/output contracts
+
+Companion contract added: `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`. It defines a common JSON report envelope, report-specific row fields and acceptance criteria for all ten reports required by the parent migration contract: source pins; incident preservation; revision map; null effective dates; partial inclusion; historical P inventory; indeterminacy/exceptions; delayed-death timing; before/after arithmetic; compatibility.
+
+This closes the prior gap at the **proposed logical/output-contract level**: the ten reports are no longer name-only placeholders. It does not close the machine-schema or execution gate. Exact JSON Schema dialect and files, ID grammar, canonical serialization, error codes, complete source/consumer inventory pins, runner/runtime and actual test results remain open. All acceptance outcomes remain `not_run` until executed. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -22,7 +22,11 @@ All seven candidates are supported as later deaths among people injured in the o
 
 ## Timestamp integrity warning
 
-The source inventory stores Lozova's Oct. 23 Interfax timestamp as `09:58+02:00` and the Oct. 25 Ukrinform timestamp as `07:47+03:00`. Kyiv's 2026 daylight-saving transition occurred on Oct. 25 at 04:00 local time (UTC+3 to UTC+2). Thus both stored offsets appear inconsistent with Kyiv local time for their respective dates. The article pages display clock times without an explicit timezone. Preserve the original source strings and stored values for now; do not normalize or rewrite either timestamp until the source timezone is established.
+The source inventory stores Lozova's Oct. 23 Interfax timestamp as `09:58+02:00` and the Oct. 25 Ukrinform timestamp as `07:47+03:00`. Kyiv's 2026 daylight-saving transition occurred on Oct. 25 at 04:00 local time (UTC+3 to UTC+2). Thus both stored offsets appear inconsistent with Kyiv local time for their respective dates. The article pages display clock times without an explicit timezone. Preserve the original source strings and stored values for now; do not normalize or rewrite either timestamp until the source timezone is established. A separate mismatch also remains for Chornomorsk REV-002: the ledger says `recorded_at=14:06`, while the recovered Suspilne chronology says the three-death status was known by 14:29. The original official post that might establish an earlier 14:06 report has not yet been recovered. Do not silently move the revision timestamp.
+
+## Timestamp integrity warning — additional mismatch
+
+Chornomorsk REV-002 is stored as recorded at 14:06 on Nov. 11, but the recovered Suspilne article states that the toll had reached three by 14:29. This is not necessarily a contradiction if an earlier official post exists, but the exact contemporaneous source has not been recovered. The original official OVA/Kiper update should be located before treating 14:06 as verified.
 
 ## Mapping to v2
 

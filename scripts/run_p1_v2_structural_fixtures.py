@@ -199,10 +199,11 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
 
     result = {
         "runner": "p1-v2-structural-fixture-runner",
-        "runner_version": "0.1.1-proposed",
+        "runner_version": "0.1.2-proposed",
         "scope": "JSON Schema Draft 2020-12 meta-validation and structural validation of embedded fixture records only",
         "schema_files": len(list(schemas_dir.glob("*.schema.json"))),
         "schema_branches_registered": len(schemas_by_type),
+        "schema_types_registered": sorted(schemas_by_type),
         "schema_errors": schema_errors,
         "fixture_packs": len(pack_summaries),
         "fixture_scenarios_discovered": total_scenarios,

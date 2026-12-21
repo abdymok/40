@@ -73,12 +73,25 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the semantic distinction and requirement to record both measures. Exact field names, record layout, reconciliation rules and implementation remain subject to complete schema approval. No production checkpoint file, historical P rewrite, validator, migration or publication is authorized.
 
+## Decision 5 — reassessment and public correction
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Model reassessment and public correction as separate, linkable event types.
+
+**Rules:**
+- A **reassessment** records an internal change to an incident's evidence, classification or accepted allocation. It does not by itself change any previously published P checkpoint.
+- A **public correction** explicitly corrects a previously published figure, links to the original checkpoint, and records the reason and the change.
+- A reassessment may provide the basis for a public correction, but it does not automatically trigger one.
+- Historical P remains the amount actually published at each checkpoint. Any correction must be explicit, attributable and auditable; it must not silently rewrite the original publication record.
+- The exact event fields, linkage structure and implementation remain subject to complete schema approval.
+
+**Scope boundary:** This approves the conceptual separation and linkage of the two event types only. No production reassessment or correction records, checkpoint edits, validator, migration, merge or publication are authorized.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-4. P contribution granularity: confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.  
-5. Reassessment model: decide whether reassessment and public correction are one event type with a correction flag or separate linked event types.  
 6. Timing granularity: decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.  
 7. Revision normalization: approve vocabulary only after the 69-row mapping and all nine typed event-date corrections are cross-referenced; do not infer kinds from numeric changes.  
 8. Schema versioning/compatibility: define v1/v2 validation period, additive-field policy, migration IDs and rollback strategy.  

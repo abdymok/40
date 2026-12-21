@@ -98,3 +98,8 @@ Seven further initial entries were checked against contemporaneous sources. The 
 ## Initial-record source-review batch 7 — Dec. 21
 
 Seven further initial entries were checked against contemporaneous reporting: the Nov. 26 Sloviansk FAB-250 strike; the separate Nov. 26 Kharkiv Kyivskyi district private-house fatality; the Nov. 26 Komyshany vehicle strike; the Nov. 26 Odesa-region fatality; the Nov. 26 Zaporizhia Dnipro district attack; the Nov. 27 Chernihiv enterprise fatality; and the Nov. 27 Nizhyn enterprise strike. The Kharkiv private-house death is not the university-building death; the Odesa victim's precise settlement is not identified; the Chernihiv age discrepancy (40/46) is preserved without creating a second victim; and the Nizhyn final toll is seven after rescue operations. No P disposition changed.
+
+
+## Initial-record source-review batch 8 — Dec. 21
+
+Seven further initial entries were checked against contemporaneous reporting and official statements. The Izium overnight attack killed one woman; six people separately reported with acute-stress reactions are not added to the death count. Sumy police confirmed the Nov. 27 Krasnopillia guided-bomb death of a 62-year-old woman. Zhytomyr police confirmed one man killed in the Nov. 27 Malyn enterprise attack; Malyn City Council identified him as Andriy Bernatsky. The Nov. 28 Kyiv Solomiansky administrative-building debris incident killed one woman; a separate Nov. 28 Sviatoshynsky strike killed a 47-year-old woman. Dnipro police and Ukrinform confirmed one death in the Polia Avenue apartment strike on Nov. 29. Donetsk police confirmed one woman killed in the Nov. 29 Kramatorsk shop FPV strike. No P disposition changed.

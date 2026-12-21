@@ -753,3 +753,22 @@ Approved principles:
 **Still open for full specification:** exact JSON fields and requiredness/nullability; source and source-version ID prefix registry; version identity and deduplication rules; current-version pointer semantics; multi-condition source-state representation; original-content storage/reference policy; hash algorithm and canonicalization; version-lineage cardinality; claim/decision exact-version link cardinality; and validation rules.
 
 **Scope boundary:** Decision 33 approves record-family and preservation principles only. It does not authorize source re-review, creation or modification of production source/source-version records, new snapshots or hashes, claim reassessment, adjudication changes, canonical-data changes, implementation, migration, validator changes, merge or publication.
+
+## Decision 34 — claim records and source links
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Represent each evidential proposition as a distinct claim record with a stable opaque, type-prefixed identifier. A claim states one clearly defined proposition, such as death, quantity, identity, event date, incident attribution or another relevant fact.
+- Link each claim to the exact source-version record relied upon, not merely to a publisher/source identity.
+- Where available, identify the supporting passage, paragraph, page, timestamp or other source location. If source-location precision is unavailable, preserve that limitation explicitly; never invent a locator.
+- Preserve source-reported wording and quantities separately from project interpretation, normalized values, D, scope adjudication, A and P.
+- One source version may support multiple distinct claims; a claim may have multiple supporting or conflicting source-version references where evidence warrants it.
+- Conflicting or inconsistent claims remain separately visible and attributable. Do not silently select, average or manufacture consensus.
+- Claims may be linked to scope decisions, fatality units, count cohorts and other adjudications as supporting evidence, but a claim is not itself a scope allocation or an automatic change to D, A or P.
+- Superseding a claim requires an explicit link to the later claim and preserves the earlier claim and its provenance. Claim status and assessment transitions remain governed by the separately approved status/evidence-assessment principles; they do not silently rewrite the claim history.
+
+**Still open for full specification:** exact claim and claim-source-link JSON fields; claim ID prefix and UUID syntax; proposition-type vocabulary; source-version link cardinality; source-location representation; source wording/content preservation; claim-to-decision/unit/cohort link structure; conflicting-claim grouping; supersession rules; and validation requirements. Exact claim status/assessment record fields and transitions remain separate field-level work.
+
+**Scope boundary:** Decision 34 approves the claim record family and source-link principles only. It does not authorize source re-review, creation or modification of production claims or links, claim reassessment, source changes, adjudication changes, D/A/P changes, canonical-data changes, implementation, migration, validator changes, merge or publication.

@@ -169,3 +169,16 @@ The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION
 5. Require exact source-version evidence and locators.
 
 This approval authorizes incorporation into the next proposed specification revision, vocabulary registry and fixture/schema work. It does not authorize altering production/canonical records, migrating or deleting legacy fields, changing validators/exports/public outputs, changing D/A/P, merging the PR or releasing. Exact reference typing, timing-evidence reference typing and deterministic projection schema remain implementation/specification details to resolve before schema freeze.
+
+
+## 5. Decision 129 — typed references (approved)
+
+Decision 129 establishes one consistent representation rule across all record families:
+
+- Fixed-target reference field: simple ID string, with strict target-family and namespace validation.
+- Multi-target reference field: object with exactly `record_type` and `record_id`.
+- Multi-family reference array: typed objects throughout; no mixed string/object forms.
+- Reject unknown/forbidden types, ID/type mismatch, dangling references, duplicate logical references and cross-dataset/release references.
+- Never infer a multi-target reference type heuristically from an ID prefix.
+
+Publication-time `subject_ref` and `evidence_refs` are fixed-target fields (`source` and `claim_source_link`, respectively), so strings are sufficient with strict checks. Tranche-2 evidence arrays permitting either claims or source links require typed objects unless narrowed to one family. Approved for specification and fixture work only; not implementation or migration authorization.

@@ -461,3 +461,8 @@ CI workflow [2135](https://github.com/abdymok/40/actions/runs/50868386002) passe
 ## Decision 156 bounded JSON Pointer checker
 
 `scripts/check_p1_v2_json_pointer_fixtures.py` evaluates the eight JPOI cases against supplied synthetic documents. It checks RFC 6901 token decoding and resolution, rejects empty/dotted paths, invalid escapes, wildcard/append tokens and non-canonical array indices, and distinguishes a valid syntax from an unresolved target. Pointer-specific diagnostics do not receive invented error codes because catalogue v1.0.0 has no pointer-specific code. Production pin verification, schema/record resolution and transformation execution remain outside this checker.
+
+
+## 37. Bounded Decision 156 JSON Pointer execution
+
+CI workflow [2141](https://github.com/abdymok/40/actions/runs/50868808015) passed at commit `73ea4631e9fea81f7d2a4a55083c06139d609770`. All eight JPOI scenarios were evaluated against concrete synthetic documents and all eight expected outcomes matched. The checker resolves nested and escaped tokens and rejects dotted/empty paths, invalid tilde escapes, wildcard/append tokens, non-canonical array indices and unresolved targets. It does not verify production source/target pins or execute transformations. No stable catalogue code was invented for pointer-specific conditions. The fixture pack's execution status remains NOT_RUN; the bounded checker output is evidence for this subset only.

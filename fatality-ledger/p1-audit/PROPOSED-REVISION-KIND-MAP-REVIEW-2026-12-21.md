@@ -22,7 +22,7 @@ No row is presently proposed as scope_adjudication, public_minimum_attribution o
 The proposed revision_kind describes what the ledger revision did. It does not state that every upward count revision added deaths to P.
 
 - Interim and superseded upward tolls remain fatality_count_increase events even where their separate P addition is zero.
-- The nine delayed_death events remain a separate kind even though their stored old/new values are numeric increases.
+- The ten delayed_death events remain a separate kind even though their stored old/new values are numeric increases.
 - Downward corrections change the current documented toll D; they do not automatically subtract from an already published P checkpoint.
 - A same-value source/location correction is source_evidence_update, not a count increase.
 - P membership and quantity remain in the existing P-review register and crosswalks. They are not overwritten by this proposed semantic mapping.
@@ -31,15 +31,15 @@ The proposed revision_kind describes what the ledger revision did. It does not s
 
 The 249 initial_record rows are classified with STRUCTURAL_HIGH confidence because each is the first revision object in its incident history (revision_index 0, empty old_value). This is a structural classification, not a certification that the source content of all 249 entries has been comprehensively re-audited. The row-level source_review_status is retained so that distinction remains visible.
 
-The 56 ordinary upward revisions are proposed as fatality_count_increase from their numeric transition and incident history, after removing the nine exact delayed-death revisions. Their P dispositions are already reviewed separately. Source-content review is complete for 32; the remaining 24 are marked ROW_INVENTORIED; REASON AND SOURCE REFERENCES RECORDED and still require source-content review before migration. The CSV distinguishes these as SOURCE_REVIEWED versus STRUCTURE_AND_REASON_ONLY, with one additional TIMING_REVIEW_REQUIRED flag.
+The 55 ordinary upward revisions are proposed as fatality_count_increase from their numeric transition and incident history, after removing the ten exact delayed-death revisions. Their P dispositions are already reviewed separately. Source-content review is complete for 32; the remaining 23 are marked ROW_INVENTORIED; REASON AND SOURCE REFERENCES RECORDED and still require source-content review before migration. The CSV distinguishes these as SOURCE_REVIEWED versus STRUCTURE_AND_REASON_ONLY.
 
-The nine delayed-death matches were made against the incident ID and exact revision suffix in DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv. Some crosswalk rows abbreviate the revision ID with an ellipsis; the mapping joins on the incident ID plus the exact terminal revision suffix. All nine are matched. One additional revision — the second death in the Oct. 17 Kherson Korabelny strike (REV-002) — is flagged TIMING_REVIEW_REQUIRED because source references report a second death after the attack, but it is absent from the nine-row timing crosswalk. Do not finalize its kind until the actual death timing is verified. Unknown injury/death dates remain unknown; report-time fields are not substituted for death dates.
+The ten delayed-death matches were made against the incident ID and exact revision suffix in DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv. Some crosswalk rows abbreviate the revision ID with an ellipsis; the mapping joins on the incident ID plus the exact terminal revision suffix. The Korabelny revision was added after source verification: MOST reported at 20:12 on Oct. 18 that the 58-year-old injured in the Oct. 17 attack had died in hospital. Its event date (Oct. 17), death date (Oct. 18) and report timestamp are preserved separately. Unknown injury/death dates in other cases remain unknown; report-time fields are not substituted for death dates.
 
 The three downward corrections and one same-value correction have dedicated source reviews. Their proposed kinds do not authorize canonical edits or retrospective P adjustments.
 
-## Specific timing exception
+## Recently resolved timing classification
 
-The Korabelny Oct. 17 second-death revision is not silently folded into the nine-case delayed-death set. Its source IDs refer to a second death reported on Oct. 18. The existing P review establishes no P contribution through 421, but that does not settle whether its semantic kind should be delayed_death. Verify the actual death date (not just the report date) and update the timing crosswalk only if the source evidence supports it.
+The Korabelny Oct. 17 second-death revision is now classified as delayed_death. MOST's Oct. 18 report states that the 58-year-old man injured in the previous day's airstrike died in hospital. The revised timing crosswalk records event date Oct. 17, death date Oct. 18, and report time Oct. 18 at 20:12. The revision is absent from the itemized historical P bridge through P=609; its P contribution remains zero through that checkpoint.
 
 ## Separate queue: eight explicitly typed event-date corrections
 

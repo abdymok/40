@@ -503,3 +503,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - 105→116 also includes the cumulative Sloviansk high-rise P=9 final-toll cohort; earlier interim tolls 1/6 are not additive.
 - Updated the initial-record review, 318-row status register, P checkpoint inventory and handoff only; no canonical data or public total changed.
 - Next: initial-record P matching from Oct. 22 onward; 121→123 Zaporizhia +2 is now directly attributed by Stage 130, third victim excluded.
+
+
+### P1 D backfill review: unmatched Sloviansk death at 517→518
+
+- Report: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md.
+- Candidate crosswalk: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.csv (companion CSV is already on main).
+- Interfax-Ukraine (Dec. 8, 11:13) and Novosti Donbas (Dec. 8, 08:34), both citing Donetsk OVA head Vadym Filashkin, support one resident killed in Sloviansk on Dec. 7; Novosti identifies a 51-year-old man. Two injuries are excluded.
+- P=517→518 +1 is evidence-supported, but no distinct canonical incident exists. Exact site and original Filashkin post URL remain unverified. No incident ID assigned and no canonical data changed.
+- Next: verify original Filashkin post and approve city-level D backfill before creating a record.

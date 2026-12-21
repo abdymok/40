@@ -110,3 +110,8 @@ Decision 152 approves a wrapper distinguishing `present`, `explicit_null` and `a
 ## Update — approved legacy mapping safeguards encoded (21 December 2026)
 
 Decision 153 applies the user's previously approved Decision 50 to the field-level mapping schema: validated source/target paths, per-destination one-to-many controls, independent many-to-one reconciliation, collision rejection, separate deterministic/testable transformations, preserved unmapped exceptions, and no mapping-driven identity/D/A/P/scope changes. Ten fixtures are authored. Exact path grammar and transformation DSL remain open. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — approved reassessment and A-certification safeguards encoded (21 December 2026)
+
+Decision 154 applies previously approved migration Decisions 51 and 52. Reassessment now uses the five approved dispositions and preserves prior assessment, evidence, actor and lineage without changing source status or D/A/P. A certification pins exact current approved scope decisions and confirmed partitions, includes a full allocation register, counts accepted allocations only, retains exclusions/pending/unresolved items, records calculation/input/result digests, requires independent reproduction and is invalidated by basis changes. Ten fixtures are authored. Semantic validation remains outstanding; all fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

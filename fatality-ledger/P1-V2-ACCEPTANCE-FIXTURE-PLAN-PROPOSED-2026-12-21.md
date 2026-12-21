@@ -436,3 +436,8 @@ Four synthetic scenarios `SAPP-001`–`SAPP-004` cover the distinction between a
 ## Decision 156 — JSON Pointer mapping path fixtures
 
 Eight synthetic scenarios `JPOI-001`–`JPOI-008` cover valid nested/escaped pointers, dotted paths, invalid tilde escapes, root pointer, wildcard/append tokens, array-index formatting and unresolved target paths. All remain `NOT_RUN`; schema syntax validation is not path resolution.
+
+
+## Decision 157 — issue-event and vocabulary registry fixtures
+
+The 12 `IVOC-001`–`IVOC-012` synthetic scenarios now align to five strict issue-event payload variants and exact vocabulary release membership. Cases cover valid event chains, reopen history, sequence/prior-link defects, projection replay mismatch, evidence-backed resolution, append-only mutation harness requirement, exact code-to-release pinning, missing vocabulary codes, immutable/deprecated entries and definition mutation. All remain `NOT_RUN`; no runtime pass is claimed.

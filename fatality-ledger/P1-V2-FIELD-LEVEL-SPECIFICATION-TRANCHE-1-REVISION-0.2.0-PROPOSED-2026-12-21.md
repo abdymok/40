@@ -583,3 +583,33 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 3. A P correction does not automatically alter D or A. Any corresponding ledger change must be separately evidenced and adjudicated under those contracts.
 4. Injury quantities and injury-derived totals are prohibited from P and all fatality-register projections.
 5. Exact checkpoint and transition object schemas, signed-delta encoding, component identity vocabulary, partial-composition reconciliation semantics, publication-artifact reference rules and stable error codes remain open for the consolidated contract.
+
+
+## 25. Decision 141 — signed transition and arithmetic contract
+
+### 25.1 Sign and numeric representation
+
+1. All public-minimum quantities and transition deltas MUST be integers in the checkpoint's declared unit. Fractional quantities are invalid.
+2. The sign convention is fixed: positive signed delta means an addition to P; negative signed delta means a withdrawal from P; zero means no total change.
+3. A transition MUST record the exact predecessor checkpoint reference and value, signed total delta, computed successor value, and successor checkpoint reference. Values are not free-standing operator-entered totals.
+4. The arithmetic invariant is `successor_P = predecessor_P + total_delta`. The successor value MUST be a non-negative integer. A transition producing a negative successor is invalid.
+5. The implementation MUST use checked integer arithmetic and reject overflow, non-integer input, malformed numeric strings, ambiguous signs and values outside the declared numeric bounds. The exact integer-width/maximum remains to be pinned in the consolidated contract.
+
+### 25.2 Component movements
+
+1. Each known component movement MUST carry a signed integer delta using the same sign convention and a stable component reference or explicit unresolved component label.
+2. When the predecessor/successor composition is declared complete and fully known, the sum of component signed deltas MUST equal the total signed delta exactly.
+3. When composition is partial or unknown, preserve known component movements and explicitly represent the remaining component effect as unknown/unallocated. Do not fabricate component quantities, force known components to sum to the total, or claim full component reconciliation.
+4. A reattribution between components records both the negative movement from the predecessor component and the positive movement to the successor component. If total P is unchanged, the total signed delta is zero and the component movements sum to zero when all affected components are known.
+5. A zero total delta with no component movements is a no-change transition, not a reattribution. A zero total delta with non-zero offsetting component movements must identify and evidence each movement.
+6. A component movement cannot be counted twice, silently netted away, or assigned to an invented component to make arithmetic balance.
+
+### 25.3 Transition integrity
+
+1. The successor checkpoint value MUST equal the predecessor checkpoint value plus the transition's signed total delta. A mismatch rejects the transition.
+2. Each transition is applied once to its identified predecessor. Duplicate application, out-of-order application, forked successors without explicit branching governance, or a transition referencing a non-predecessor checkpoint is invalid.
+3. A withdrawal cannot exceed the predecessor total. A negative successor is prohibited even when a source or operator supplies that value.
+4. Component reconciliation status MUST be explicit: `complete`, `partial` or `unknown`; only `complete` permits an exact component-sum assertion.
+5. Transition arithmetic does not create evidence. Every delta and component movement still requires the evidence and decision provenance defined in Decision 140.
+6. P arithmetic is isolated from D and A. No transition may derive its quantity from D/A or silently mutate those metrics.
+7. Exact numeric bounds, decimal/serialization canonicalization, component-reference rules, unknown-residual representation, duplicate-application key and stable error codes remain open for the consolidated contract.

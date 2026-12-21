@@ -608,3 +608,18 @@ The maintainer approved the separation of evidence assessment from scope adjudic
 - Evidence assessment must not be used to bypass incomplete coverage, unresolved attribution, identity/cohort constraints or other approved adjudication requirements.
 
 **Scope boundary:** Decision 26 approves the separation and traceability principles only. Exact claim-to-decision linkage fields, evidence sufficiency criteria, reassessment triggers and workflow, and validation remain specification work. No claims are reassessed, no allocations or A/P values change, and no production records, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 27. Unresolved-case and migration-blocker register — APPROVED (21 December 2026)
+
+The maintainer approved explicit, traceable representation of unresolved matters that could affect evidence, adjudication, certification or migration.
+
+- An unresolved-case record identifies the affected incident, claim, source, fatality unit, count cohort, allocation, checkpoint or migration mapping, as applicable.
+- It states the specific unknown or conflict, why it matters, the evidence currently available and what additional evidence or decision could resolve it. Unknown information remains unknown; the record must not manufacture a resolution.
+- The record distinguishes an issue that can affect D, A, P, scope, identity or incident attribution from one that is informational or does not affect a specified certification gate.
+- Certification impact is explicit: an issue is identified as blocking, potentially material pending assessment, or not blocking, with rationale and reference to the applicable gate. No issue may be deemed non-blocking merely because it is inconvenient or difficult to resolve.
+- Unresolved matters remain visible until an explicit, evidence-backed resolution is recorded. Resolution preserves the original issue and links the resolution, evidence and any resulting reassessment or correction; no silent closure or deletion.
+- Migration must stop and flag a case whenever a required mapping, identity, attribution, allocation, revision type or historical P membership would otherwise depend on guesswork or a prohibited inference.
+- A migration blocker is not itself an adjudication. Recording or clearing a blocker does not automatically change D, A, P, scope decisions or published history.
+
+**Scope boundary:** Decision 27 approves unresolved-case and blocker principles only. Exact record fields and identifiers, status and impact vocabularies, resolution/supersession links, gate mapping and validator mechanics remain specification work. No existing unresolved case is reclassified or resolved; no production issue records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

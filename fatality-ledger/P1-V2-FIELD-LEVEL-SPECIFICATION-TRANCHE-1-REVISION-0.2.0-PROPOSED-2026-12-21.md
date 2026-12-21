@@ -530,3 +530,28 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 5. Changes to D or A MUST NOT silently rewrite a historical/public P checkpoint. P changes only through the separately governed public-minimum checkpoint transition process.
 6. No automatic balancing, forced attribution, invented identity, negative remainder, hidden overlap or implicit scope inheritance is permitted.
 7. Exact nested allocation object schema, partition-key vocabulary, treatment of split/merged aggregate units, checkpoint projection formula, stable error codes and executable validation remain open for the consolidated contract.
+
+
+## 23. Decision 139 — documented-death zero snapshot contract
+
+### 23.1 Required snapshot boundary
+
+1. A `documented_death_snapshot` with `documented_death_total: 0` MUST be supported by an explicit, completed evidence-review snapshot. Zero is not the default value of an empty collection.
+2. The snapshot MUST identify: `snapshot_id`; exact scope and scope-policy/version; as-of/cutoff time and timezone/precision; documented-death definition/version; source inventory and source-version/snapshot references; review/search coverage; inclusion and exclusion rules; unresolved candidate items; known gaps/limitations; review completion status; assessor and provenance; and a reproducible reference to the reviewed evidence set.
+3. The evidence boundary MUST be explicit enough for another reviewer to understand what was searched, what was not searched, which periods/locations/populations were covered, and what a zero result does and does not assert.
+4. A zero total is valid only when the defined review is complete for the declared boundary, no qualifying documented-death unit remains identified within that boundary, and no unresolved candidate could change the total.
+
+### 23.2 Incomplete and unresolved states
+
+1. Missing register rows, an empty file, missing source inventory, failed ingestion, unavailable source, incomplete review, unresolved candidate, or unbounded scope MUST NOT be represented as a verified D=0.
+2. Where review is incomplete or coverage is materially limited, the snapshot MUST use an explicit non-final state such as `incomplete`, `unknown` or `provisional`, with the reason and outstanding work. Exact enum values remain subject to the shared status vocabulary contract.
+3. An unresolved candidate death that may qualify prevents a definitive zero. It must be retained with its evidence and unresolved disposition rather than silently excluded.
+4. A zero finding applies only to its declared scope, time boundary, definition and evidence coverage. It does not establish that no deaths occurred outside those limits or in populations/territories not reviewed.
+5. A later-discovered qualifying unit creates a new snapshot/revision with explicit lineage and reason; it must not overwrite the historical zero snapshot.
+
+### 23.3 Metric separation
+
+1. D=0 does not imply A=0. Accepted-allocation state must be independently established against the relevant D snapshot and allocation contract.
+2. D=0 does not imply P=0. A public-minimum checkpoint requires its own dated, evidence-linked composition and transition history.
+3. No automated default, empty-array reduction, import fallback or serializer behavior may create a zero snapshot without the required review evidence.
+4. Exact source-coverage taxonomy, review completion evidence, zero-snapshot object schema, status enum release, stable error codes and executable validator remain open for the consolidated contract.

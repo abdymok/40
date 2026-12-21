@@ -65,3 +65,8 @@ The A–D review remains complete for the exact bounded scope in §2 and the art
 4. Any material change after a future review must be compared by exact artifact pins; only changed/new artifacts and their dependencies need review, not the already reviewed A–D package.
 
 **Current conclusion:** Credis's original review is not being repeated. It remains valid for A–D. The new field-level/schema/fixture/validation package is not yet independently reviewed or execution-verified.
+
+
+## 7. Additional new material since the A–D review
+
+The new material list in §6 is extended by: the shared issue/vocabulary infrastructure schema and aligned fixtures; the approved validation error catalogue v1.0.0 (70 codes); the separate validation-run result artifact schema; and eight additional validation-result scenarios. These remain outside Credis's bounded A–D review. No repeat request has been sent.

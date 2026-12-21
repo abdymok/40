@@ -403,3 +403,19 @@ The maintainer approved:
 - Evidence references resolve to preserved source records; unresolved references remain explicit and are not replaced by invented evidence.
 
 **Scope boundary:** Principles approved; exact claim fields, IDs, source-location representation, claim status vocabulary, link structure, conflict-resolution workflow and validation remain specification work. No production claim records, source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## Decision 24 — source preservation and version history
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved:
+
+- Preserve original source records, URLs and available publisher, publication, retrieval and archive metadata.
+- Once referenced, a source record is not silently overwritten or erased. Corrections create auditable new versions linked to the prior version.
+- Preserve archived copies/snapshots where available; record hashes and retrieval details only where actually obtained and technically supported. Never fabricate them.
+- Distinguish inaccessibility, removal or later modification from withdrawal, retraction or disproof.
+- Historical claims and decisions remain resolvable to the exact source version used at the time.
+- Later corrections or retractions are new source/version facts that may prompt reassessment; they do not silently rewrite prior evidence or automatically alter adjudications or P checkpoints.
+
+**Scope boundary:** Principles approved; exact version fields and IDs, hash/content-addressing rules, snapshot storage, source-state vocabulary, correction/retraction links and validation remain specification work. No source re-review or source-record changes, production versions/snapshots, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

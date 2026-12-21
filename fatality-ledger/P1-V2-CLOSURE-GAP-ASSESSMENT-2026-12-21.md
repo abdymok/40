@@ -80,3 +80,8 @@ The tranche-two schema now has eight record branches, including `count_partition
 ## Update — all 27 ledger record families structurally covered (21 December 2026)
 
 A proposed tranche-three structural schema now covers the final nine listed ledger record families: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest. Eighteen scenarios are authored. The coverage matrix now records proposed structural schema branches for all 27 listed ledger record families. This is not full schema completion: shared issue_event and vocabulary_entry infrastructure schemas remain open; no JSON Schema meta-validation or fixture execution has occurred; semantic validators, stable errors, runtime tests and final review remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — shared infrastructure schema branches added (21 December 2026)
+
+The final shared infrastructure proposals now have structural schema branches: `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest`. The coverage matrix has been corrected to show actual proposed schema coverage for all 27 ledger record families plus the two shared infrastructure families. The existing 12-scenario issue/vocabulary pack has been aligned with typed references and vocabulary-release IDs. Event-chain integrity, projection replay, vocabulary-release pinning, canonical hash verification and append-only controls remain unimplemented semantic/runtime gates. All fixture packs remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

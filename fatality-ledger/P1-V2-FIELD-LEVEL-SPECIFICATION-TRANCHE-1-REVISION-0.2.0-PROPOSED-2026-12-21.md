@@ -613,3 +613,17 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 5. Transition arithmetic does not create evidence. Every delta and component movement still requires the evidence and decision provenance defined in Decision 140.
 6. P arithmetic is isolated from D and A. No transition may derive its quantity from D/A or silently mutate those metrics.
 7. Exact numeric bounds, decimal/serialization canonicalization, component-reference rules, unknown-residual representation, duplicate-application key and stable error codes remain open for the consolidated contract.
+
+
+## 26. Decision 142 — transition identity, ordering and idempotency contract
+
+1. Every transition MUST have an immutable globally unique `public_minimum_transition_id` and an `idempotency_key` scoped to its `publication_series_id` and `predecessor_checkpoint_id`.
+2. The transition identity, idempotency key, predecessor, successor, signed delta, component effects, evidence references and canonical content digest are immutable after acceptance.
+3. Repeated submission with the same series, predecessor and idempotency key and identical canonical content MUST return/reference the original accepted transition result and MUST NOT apply the delta again.
+4. Reuse of the same idempotency key with different canonical content MUST be rejected as an idempotency conflict. It must not overwrite, amend or replace the earlier transition.
+5. Each transition MUST reference exactly one predecessor checkpoint and one successor checkpoint in the same publication series. A successor checkpoint MUST identify the transition that created it.
+6. A transition may be applied only when its predecessor is the current valid tip of that series, unless a separately governed historical reconstruction/reconciliation operation explicitly authorizes another state path.
+7. Missing predecessor, stale predecessor, out-of-order transition, duplicate application, invalid series reference or concurrent competing successor MUST be rejected or placed in an explicit unresolved conflict state. Last-write-wins is prohibited.
+8. A corrected or reversed transition is a new transition with a new transition ID and idempotency key, explicit reference to the prior transition, reason, evidence and compensating arithmetic. The prior transition remains immutable and auditable.
+9. Multiple publication series may exist only where each has an explicit identity and scope/definition boundary. Branches from one series cannot be silently merged or treated as a single linear public history; any consolidation requires an explicit, evidence-linked reconciliation decision and resulting checkpoint lineage.
+10. The idempotency key must be stable across retries and independent of transport attempt identifiers. Exact canonical serialization, digest algorithm, key length/character set, concurrency lock semantics, conflict status codes and series-branch reconciliation schema remain open for the consolidated contract.

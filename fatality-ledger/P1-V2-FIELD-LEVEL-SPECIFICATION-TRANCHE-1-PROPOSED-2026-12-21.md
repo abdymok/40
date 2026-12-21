@@ -160,3 +160,12 @@ These are real design decisions, not permission to invent defaults. Until resolv
 ## 9. Explicit non-actions
 
 This tranche does not implement JSON Schema, create production JSONL sidecars, assign production IDs, populate records, reclassify sources/claims, adjudicate scope, calculate or certify A, reconstruct P, change D/A/P, modify validators, migrate legacy data, merge PR #384 or publish outputs.
+
+
+## 10. Evidence-model resolution proposal
+
+The remaining source, source-version, claim, claim-source-link and claim-assessment design questions have been consolidated into a decision-ready proposal:
+
+- [P1 v2 evidence-model resolution proposal](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md)
+
+It addresses source/content-version versus observation identity, condition history, preservation and hashing, controlled vocabularies, claim atomicity, exact locators, assessment sufficiency and proposed fixtures. This is not yet approved as a field-level contract. The separate source-observation record family is explicitly flagged as a structural choice requiring approval; it has not been added to the schema.

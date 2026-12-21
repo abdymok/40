@@ -75,3 +75,8 @@ The new material list in §6 is extended by: the shared issue/vocabulary infrast
 ## 8. Decision 152 — raw-value preservation delta
 
 Decision 152 and the updated tranche-three schema add a presence-aware wrapper for legacy raw values, distinguishing present, explicit JSON null and absent. Eight new fixtures cover this behavior. This is new specification material outside Credis's A–D review. The original review request is not repeated.
+
+
+## 9. Decision 153 — legacy mapping implementation delta
+
+Decision 153 applies the already approved migration Decision 50 to the new tranche-three field-level contract. It adds a per-destination one-to-many structure, independently reviewed many-to-one reconciliation, explicit collision rejection, deterministic/testable transformations and protected identity/D/A/P/scope boundaries. Ten new fixtures are authored. This field-level implementation detail is new material outside the pinned A–D review artifacts; the original A–D request is not repeated.

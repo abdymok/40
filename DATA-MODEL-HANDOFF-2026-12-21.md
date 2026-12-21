@@ -777,3 +777,8 @@ All proposed kinds remain PROPOSED_NOT_APPROVED. No canonical revision, effectiv
 ### Ordinary-increase source review — Dec. 21 update
 
 Nine further ordinary-increase revisions were checked against contemporaneous original reporting and their source URLs were recorded in the row-level status register and proposed semantic map: Pryluky 14→16 and 16→18; Kramatorsk bus 12→30 and 30→33 (preserve the official 30/33 conflict); Solomiansky shop 2→3; Zaporizhia Oct. 10 20→23; Kyiv Holosiivsky 1→2; Kharkiv bus station 3→6; and Nova Vodolaha 3→6. The 55 ordinary increases now comprise 41 source-content-reviewed and 14 still row-inventoried. Their P dispositions are unchanged.
+
+
+### Ordinary-increase source review batch 2 — Dec. 21
+
+Six further revisions were checked against contemporaneous reports: Darnytsky 1→2, Lutsk 3→4 and 4→6, Sloviansk 1→6 and 6→9, and Komyshuvakha 42→43. The source URLs and notes are preserved row-by-row. Of the 55 ordinary increases, 47 are now source-content reviewed and eight remain row-inventoried. P dispositions remain unchanged.

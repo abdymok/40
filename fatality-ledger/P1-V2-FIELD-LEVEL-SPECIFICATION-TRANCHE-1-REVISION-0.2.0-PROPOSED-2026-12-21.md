@@ -555,3 +555,31 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 2. D=0 does not imply P=0. A public-minimum checkpoint requires its own dated, evidence-linked composition and transition history.
 3. No automated default, empty-array reduction, import fallback or serializer behavior may create a zero snapshot without the required review evidence.
 4. Exact source-coverage taxonomy, review completion evidence, zero-snapshot object schema, status enum release, stable error codes and executable validator remain open for the consolidated contract.
+
+
+## 24. Decision 140 — public-minimum checkpoint and transition contract
+
+### 24.1 Checkpoint identity and contents
+
+1. Each P checkpoint MUST be an immutable, uniquely identified record representing a specific public statement at a specific point in time.
+2. Required checkpoint attributes: `public_minimum_checkpoint_id`; exact integer `published_minimum`; as-of time and precision; publication time; publication artifact/reference or explicit reason unavailable; scope and definition/version; evidence-set references; checkpoint status; composition state; and creation/provenance metadata.
+3. The recorded `published_minimum` is the exact public minimum stated at that checkpoint. It is not recalculated from current D, current A, current ledger composition or later evidence.
+4. Composition state MUST distinguish known, partially known and unknown composition. Unknown components must remain explicitly unknown; do not fabricate a breakdown to make the total appear complete.
+5. The checkpoint records what was publicly stated and supported at that time. Later-discovered evidence belongs to a later checkpoint/transition and must not be silently backfilled into the historical checkpoint.
+
+### 24.2 Append-only transitions
+
+1. Any change from a prior P checkpoint MUST be represented by an explicit `public_minimum_transition` linked to the predecessor and successor checkpoint.
+2. A transition MUST identify type (`addition`, `withdrawal`, `correction`, `reattribution` or other governed type), reason, evidence references, effective/as-of time, decision/publication provenance, and signed quantity/component effects.
+3. A correction or reattribution MUST preserve the prior component attribution and the revised component attribution where known. If a component is unknown, retain that uncertainty rather than assigning it by inference.
+4. A zero-net transition is valid only when its component-level additions and withdrawals/reassignments are both recorded and evidenced. A zero total delta must not conceal material component changes.
+5. Transitions are append-only. A prior checkpoint and its transition history are never overwritten or deleted; corrections create a new linked state.
+6. A checkpoint may explicitly state that its composition is unavailable or only partially reconciled. Do not force its component values to sum to the total when the underlying breakdown is unknown; record the reconciliation state and limitation.
+
+### 24.3 Separation from D and A
+
+1. P MUST NOT be inferred or populated by arithmetic from D or A. D, A and P have distinct definitions, evidence boundaries and update processes.
+2. A change in D or A does not automatically change an existing P checkpoint. Any public change requires an explicit P transition and a new checkpoint where the public statement changes.
+3. A P correction does not automatically alter D or A. Any corresponding ledger change must be separately evidenced and adjudicated under those contracts.
+4. Injury quantities and injury-derived totals are prohibited from P and all fatality-register projections.
+5. Exact checkpoint and transition object schemas, signed-delta encoding, component identity vocabulary, partial-composition reconciliation semantics, publication-artifact reference rules and stable error codes remain open for the consolidated contract.

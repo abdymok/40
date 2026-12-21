@@ -173,3 +173,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `reassessment-A-certification-fixtures-v0.1.0-proposed.json` — ten Decision 154 scenarios applying previously approved Decisions 51–52.
 - `scope-decision-approval-fixtures-v0.1.0-proposed.json` — four Decision 155 scenarios.
 - All remain `NOT_RUN`; no fixture pass is claimed.
+
+
+## JSON Pointer mapping paths
+
+- `json-pointer-mapping-path-fixtures-v0.1.0-proposed.json` contains eight Decision 156 scenarios. All remain `NOT_RUN`.
+- Source/target mapping paths use non-empty RFC 6901 JSON Pointer; no dotted notation, wildcards, implicit array traversal or `-` append token.

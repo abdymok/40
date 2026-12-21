@@ -179,3 +179,8 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `json-pointer-mapping-path-fixtures-v0.1.0-proposed.json` contains eight Decision 156 scenarios. All remain `NOT_RUN`.
 - Source/target mapping paths use non-empty RFC 6901 JSON Pointer; no dotted notation, wildcards, implicit array traversal or `-` append token.
+
+
+## Shared issue/vocabulary infrastructure — Decision 157
+
+The existing `p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` now specifies strict payload variants for five issue event kinds and the structural vocabulary entry/release-manifest contracts. The 12 `IVOC` fixtures were aligned to include all five event-kind vocabulary entries and pinned manifest membership. Null manifest hashes are draft-only; frozen release hash verification remains an execution gate. All fixtures remain NOT_RUN.

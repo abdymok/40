@@ -287,6 +287,19 @@ The six migration-contract decisions and the ten schema-design decisions below a
 
 These approved decisions are not invitations to modify canonical data. The remaining field-level specification work is listed in the schema-completeness audit. No implementation is authorized by this proposal.
 
+
+
+11. **Record envelope and identifier policy — APPROVED (21 December 2026):**
+
+- Every v2 record carries explicit `schema_version` and `record_type` values, including records stored in separate JSONL sidecars.
+- New v2 records use opaque, stable, type-prefixed UUID identifiers (for example, `sdec_` for scope decisions, `coh_` for count cohorts and `pchk_` for P checkpoints). The complete prefix registry and exact UUID encoding are part of the field-level specification.
+- Existing incident IDs and source IDs are preserved exactly; they are not renumbered or regenerated.
+- IDs are never derived from names, dates, row order, reported counts or inferred identity.
+- Once referenced, a record ID remains stable. Corrections and reassessments create new records and preserve prior records rather than replacing them.
+- Migration runs use the same opaque unique-ID principle; exact source commit and artifact hashes are recorded as separate provenance fields.
+
+**Scope boundary:** This approves the record-envelope and identifier principles only. It does not approve exact JSON schemas, the complete prefix registry, production record creation, migration IDs or migration implementation. No canonical data, schema, validator, sidecar, migration, merge or publication is authorized.
+
 ## 10. Explicit non-actions
 
 Until separate approvals are obtained:

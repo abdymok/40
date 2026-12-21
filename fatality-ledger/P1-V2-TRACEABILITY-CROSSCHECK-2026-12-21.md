@@ -300,3 +300,8 @@ Proposed structural schema branches now cover both shared infrastructure familie
 ## Validation contract and stable error catalogue
 
 Added a proposed eight-phase read-only validation contract, deterministic result envelope and 70 proposed error codes, with 14 synthetic cases for code/severity/state behavior. The codes are not frozen or implemented, and fixtures remain NOT_RUN. Structural schemas alone do not satisfy semantic validation or Decision 32.
+
+
+## Decision 151 — error catalogue version 1.0.0
+
+The 70 validation error codes and their conditions/severities are now approved as design version `1.0.0`. Codes are non-reusable and cannot be repurposed. The validator and fixtures must identify this exact catalogue version. This does not mean a validator exists or tests have run.

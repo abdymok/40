@@ -100,3 +100,8 @@ Decision 151 approves the 70 stable validation error codes and severity assignme
 ## Update — validation result artifact specified (21 December 2026)
 
 Added a proposed structural schema for the validator's own run-result artifact, plus eight synthetic scenarios. The result artifact pins inputs, schemas, vocabulary release, runtime/configuration and catalogue version, and reports check completeness, severity counts and findings. The schema does not prove semantic correctness, deterministic ordering, severity-count consistency or read-only execution. Fixtures remain NOT_RUN; no validator exists or has run. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — presence-aware raw legacy values specified (21 December 2026)
+
+Decision 152 approves a wrapper distinguishing `present`, `explicit_null` and `absent`, with exact source pin/file/record/field path. The tranche-three schema applies it to revision annotations and legacy mappings; eight fixtures are authored. Immutable source bytes remain authoritative for exact lexical spelling. Exact source-token extraction/digest checks are not implemented; fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

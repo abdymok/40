@@ -44,3 +44,9 @@ Decisions 143–145 and their new field-level material were not among the artifa
 This tranche may be called design-complete only when the maintainers have resolved the remaining design blockers above, the field-level specification is internally consistent, the ten-report contract and acceptance criteria are complete, and the consolidated artifact set is pinned and reviewed. Decision 32 must not be changed to PASS merely because all decisions have been numbered or all fixture files have been authored.
 
 Implementation, dry-run migration, canonical-data edits, validator deployment, D/A/P recalculation, merge and publication each remain separate gates requiring explicit authorization.
+
+## Update — ten migration-report contracts (21 December 2026)
+
+The ten report outputs now have a proposed common envelope, report-specific row contracts and acceptance criteria in `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`. A structural JSON Schema with ten report variants is in `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`. Twenty synthetic scenarios (one positive and one negative per report) are in `fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json`.
+
+This closes the previous name-only report-definition gap at the proposed logical/structural level. It does not close execution, cross-report semantics, exact source/consumer inventory, stable error codes, JSON Schema meta-validation, or test-runner requirements. All 20 scenarios remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.

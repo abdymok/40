@@ -275,7 +275,7 @@ The fixture plan must assert both the expected pass/fail result and the exact bl
 
 ### 10.5 Decisions deliberately left open
 
-This addendum does not settle the D=0 edge case, cohort split evidentiary threshold beyond the requirement for explicit support, exact JSON Schema syntax, UUID generation, append-only storage enforcement, actor authority, or concurrency controls. These remain explicit design/implementation decisions. The addendum does not approve migration, implementation, A certification or release.
+This addendum originally left the D=0 edge case open. The maintainer subsequently approved the D=0 and count-partition/allocation rules in the linked foundational arithmetic resolution proposal as the basis for the next specification revision. Exact JSON Schema syntax, UUID generation, append-only storage enforcement, actor authority and concurrency controls remain design/implementation work. This approval does not authorize migration, production implementation, A certification or release.
 
 
 ## 11. Foundational arithmetic decision package (proposal)
@@ -285,3 +285,18 @@ A decision-ready proposal now details the D=0 evidence rule, empty-partition/emp
 - [P1 v2 foundational arithmetic resolution proposal](P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md)
 
 This package is **not yet an approved amendment**. The open items in §8 remain open until the maintainer accepts or revises the proposed rules. It introduces no production authority, JSON Schema, executable validator or migration permission.
+
+
+## 12. Approved design direction — D=0 and count partition
+
+**Maintainer approval recorded 21 December 2026.** The following rules are approved as the basis for the next specification revision; they are not yet an executable schema or validator contract.
+
+1. D=0 is valid only for an identified evidence-ledger snapshot, incident, scope and cutoff, with a reasoned evidence basis and no unresolved positive-quantity claim that makes D unknown or greater than zero. Absence of unit/cohort records is not evidence of zero.
+2. If the evidence cannot distinguish zero from unknown, D remains null/unknown and arithmetic is blocked.
+3. A supported D=0 snapshot has an empty confirmed complete count partition: no fatality-unit or cohort components, and a derived component total of zero. The evidence basis is mandatory.
+4. A current scope decision may be adjudicated with complete allocation coverage and an empty allocation list only against that valid zero-D snapshot and partition. No zero-quantity allocation is created.
+5. A=0 follows only as the empty sum of accepted allocations in that valid, complete, adjudicated decision. It is not inferred from missing decisions, missing records or D alone.
+6. For non-zero partitions, each component is counted once; evidence must establish disjointness. Each component is allocated at most once in the current decision. Cohorts remain indivisible unless evidence supports successor cohorts and a successor partition. Unrepresented remainders remain unallocated and receive no disposition.
+7. A confirmed complete partition equals its D snapshot. Incomplete coverage may represent only a supported subset; no remainder is turned into a synthetic unit, cohort or allocation.
+
+Normative field definitions, nullability, reference namespaces, validation codes and JSON Schema must now be completed against these approved rules. P checkpoint composition and P-transition arithmetic remain unresolved and are not approved by this decision.

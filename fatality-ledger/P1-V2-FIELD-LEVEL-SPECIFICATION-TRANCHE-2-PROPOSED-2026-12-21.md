@@ -55,7 +55,11 @@ ID: `decision_id`, prefix `sdec_`. Authoritative append-only JSONL sidecar propo
 | `incident_id` | string | yes | Existing incident ID. |
 | `count_partition_id` | string | yes | Exact current `part_` partition for this decision. |
 | `status` | enum | yes | `pending` or `adjudicated`; no record means `not_assessed`. |
-| `approval_status` | enum | yes | `approved` or `not_approved`; adjudicated status alone is not approval. |\n| `approved_at` | string or null | yes | Approval timestamp; required when approved. |\n| `approved_by` | string or null | yes | Explicit approving actor/authority; required when approved. |\n| `approval_ref` | string or null | yes | Exact approval evidence/reference; required when approved. |\n| `allocation_coverage` | enum or null | yes | `complete` or `incomplete` when decision exists; null only when there is no decision projection. |
+| `approval_status` | enum | yes | `approved` or `not_approved`; adjudicated status alone is not approval. | 
+| `approved_at` | string or null | yes | Approval timestamp; required when approved. | 
+| `approved_by` | string or null | yes | Explicit approving actor/authority; required when approved. | 
+| `approval_ref` | string or null | yes | Exact approval evidence/reference; required when approved. | 
+| `allocation_coverage` | enum or null | yes | `complete` or `incomplete` when decision exists; null only when there is no decision projection. |
 | `documented_deaths_at_decision` | integer or null | yes | D snapshot; non-negative integer if established, null only if provenance is unavailable and a blocker is recorded. |
 | `documented_deaths_evidence_ref` | string or null | yes | Exact evidence-ledger state/revision reference; null only with blocker. |
 | `decided_at` | string | yes | Timestamp of decision, RFC 3339 with offset only if supported. |

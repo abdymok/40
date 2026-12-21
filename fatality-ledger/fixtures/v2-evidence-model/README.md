@@ -199,3 +199,8 @@ python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
 ```
 
 The runner reports scenarios without record payload separately. It leaves every fixture pack's `execution_status` unchanged. Negative scenarios are observed but not graded as structural or semantic negatives unless their validation layer is explicit. Cross-record references, issue replay, history/immutability, D/A/P invariants, authorization, release and migration gates remain `NOT_RUN`; this runner is not the production v2 validator and cannot certify the migration.
+
+
+## First bounded structural CI result (21 December 2026)
+
+[Workflow run 2128](https://github.com/abdymok/40/actions/runs/50867779458) passed at commit `38479ad1ee7a81739d605a590826b0add0d3d52a`. Eight proposed schema files passed Draft 2020-12 meta-validation; 41 record/report branches registered. The runner discovered 342 in-scope scenarios across 34 packs and checked 105 embedded records. All 11 positive scenarios with record payloads passed structural validation. 322 scenarios had no embedded record payload; ten transitional source-observation scenarios were explicitly excluded pending reconciliation. One negative scenario's structural errors were observed but not graded because the expected rejection layer is unspecified. Fixture-pack `execution_status` fields were not changed; all remain `NOT_RUN`. Semantic checks remain outside this runner.

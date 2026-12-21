@@ -196,3 +196,11 @@ Do not begin schema coding yet. First resolve the open contracts above and produ
 Revision normalization remains explicitly provisional pending its source cross-reference audit. The P1 addendum, migration reports, dry-run, migration plan, implementation, independent reconciliation and release remain separate approval gates.
 
 **Audit conclusion:** The ten decisions are faithfully reflected, but the complete schema is not yet implementation-ready. The next maintainer review should begin with Decision 11: record envelope and identifier policy.
+
+
+## 9. Cross-document wording issue requiring resolution
+
+The governing migration-contract proposal currently describes the delayed-death timing report as keeping “event/injury/death/report/ledger/A/P timing” distinct. The reconciled schema proposal correctly says the register does not track injuries and must not add an injury-tracking field. These statements are inconsistent. Before finalizing the timing specification, the contract wording must be corrected through its own review/approval path; this audit does not amend the contract or authorize injury data.
+
+The reconciled schema's timing subsection also lists proposed fields such as `death_date`, `first_reported_at`, `ledger_recorded_at` and `accepted_effective_at` without fully specifying their physical placement. Decision 6 approves a separate timing sidecar. The field-level specification must make that placement explicit and preserve existing `incident_date` and `ledger_effective_at` semantics unless a separate approved mapping says otherwise.
+

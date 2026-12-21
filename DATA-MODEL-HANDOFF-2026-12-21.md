@@ -727,3 +727,23 @@ The two status-register next actions now point to the evidence-limit reopening c
 ### Next action
 
 Maintainer review of the original P1 decision record and proposed addendum. Do not merge PR #382, edit canonical data, assign final revision kinds, migrate schema, or regenerate public outputs without explicit approval. Current PR-head validation must be checked again after the documentation updates.
+
+
+---
+
+## Proposed semantic revision-kind map — Dec. 21, 2026
+
+Created a proposed row-by-row mapping for all 318 revisions lacking an explicit legacy revision_type:
+- 249 initial_record (structural first entries; source-content review of all 249 is not complete);
+- 56 fatality_count_increase (32 source-content reviewed; 24 still only row-inventoried with reasons/source IDs);
+- nine delayed_death (matched to the existing timing crosswalk);
+- three fatality_count_decrease;
+- one source_evidence_update.
+
+Artifacts:
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
+
+One additional candidate needs explicit timing review: Kherson Korabelny Oct. 17 REV-002, the second death, reported after the attack and not included in the nine-row delayed-death crosswalk. It remains provisionally fatality_count_increase with TIMING_REVIEW_REQUIRED; do not finalize the kind until actual death date is verified. Eight separately explicit event_date revisions in the 61-row null-date inventory are outside the 318 implicit-type map.
+
+All proposed rows are marked PROPOSED_NOT_APPROVED. No canonical revision, schema, effective date, P checkpoint, export or public output was changed. Next: source-review the 24 upward revisions still marked row-inventoried, resolve the Korabelny timing exception, then request approval of the semantic map. Only after approval should a read-only migration report be prepared.

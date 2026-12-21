@@ -310,3 +310,8 @@ The 70 validation error codes and their conditions/severities are now approved a
 ## Validation result artifact schema
 
 A separate proposed schema now defines the validator's own result artifact, including source/schema/vocabulary pins, runtime/configuration, error-catalogue version, read-only declaration, overall state, severity counts and findings. Eight synthetic cases are authored. They remain NOT_RUN; no validator execution is implied.
+
+
+## Decision 152 — raw-value preservation
+
+Revision annotations and legacy mappings now use a presence-aware raw-value wrapper distinguishing present, explicit JSON null and absent. Eight scenarios cover the states and source pin/path integrity. The schema cannot prove exact token extraction/digest without pinned-source semantic validation; fixtures remain NOT_RUN.

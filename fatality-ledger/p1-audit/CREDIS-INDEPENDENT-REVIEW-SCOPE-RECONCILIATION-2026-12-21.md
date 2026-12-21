@@ -95,3 +95,8 @@ Decision 155 adds approval metadata to the scope-decision field contract and req
 ## 12. Decisions 152–155 — later field-level implementation delta
 
 The post-review field-level work now also applies the prior approved raw-value, legacy mapping, reassessment and A-certification decisions: Decision 152 adds presence-aware raw captures; Decision 153 applies the already approved migration Decision 50 to one-to-many/many-to-one mapping; Decision 154 applies the already approved Decisions 51–52 to reassessment and reproducible A certification; Decision 155 adds explicit approval state to scope decisions. These are new field-level schema expressions and fixture packs, not a reason to repeat the bounded A–D review. No further Credis request has been sent.
+
+
+## 13. Decision 156 — mapping path grammar
+
+Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The tranche-three schema and eight fixtures are new field-level material outside the pinned A–D review. The original review is not repeated.

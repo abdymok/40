@@ -81,3 +81,8 @@ This inventory consolidates the record families currently named across the three
 7. Independent review against exact artifact pins; only then reconsider Decision 32 and the separate implementation gate.
 
 No production data, validators, migration, D/A/P values, public outputs, merge or release are changed or authorized.
+
+
+## F. Publication-time provenance status
+
+The [publication-time provenance proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) proposes using the existing `claim` and `timing_assertion` families together, adding `publication_time` to the proposition vocabulary, and removing independently writable `published_at` / `published_date` fields from `source`. The ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`. Both remain proposals pending maintainer approval. The `timing_assertion` family is already counted among the 22 named families.

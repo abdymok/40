@@ -229,3 +229,8 @@ Decision 130 is approved. The field-level specification defines one external loc
 ## Decision 131 — source relationship coverage update
 
 Decision 131 is approved and recorded in tranche-1 successor §15. The `source_relationship` family captures evidence-linked relationships between sources, with explicit direction, unresolved states and append-only supersession. Ten synthetic `SREL-001`–`SREL-010` fixtures have been added; they remain `NOT_RUN`. The family does not create a universal source ranking or automatically change claim assessment. Source authority, reliability and independence remain separate dimensions. The record-family inventory now names 23 families. Frozen vocabulary, JSON Schema, executable validator and fixture runner remain outstanding.
+
+
+## Decision 132 — source assessment coverage update
+
+Decision 132 is approved and recorded in tranche-1 successor §16. The proposed `source_assessment` family separates contextual authority, scoped reliability and pairwise/proposition-sensitive independence. It requires qualitative reasoning, evidence, assessor and supersession; it prohibits numeric/ordinal scoring, universal rankings, fixed source-count thresholds and automatic claim weighting. Ten synthetic `SASM-001`–`SASM-010` fixtures are authored and remain `NOT_RUN`. The inventory now names 24 families. Frozen schema, vocabulary releases, executable validation and tests remain outstanding.

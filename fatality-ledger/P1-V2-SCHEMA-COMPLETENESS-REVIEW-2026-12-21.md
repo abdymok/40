@@ -60,7 +60,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 33 | R-SRC-VER-01 | Separate stable source identity from append-only source-version/evidence-state records; preserve exact version references | Decision 33; source/source-version principles approved | provisionally_specified | Define JSON fields, ID prefixes, current-version pointer, version identity/deduplication, multi-condition status, content/hash policy, lineage and exact claim/decision links. |
 | 34 | R-CLAIM-LINK-01 | Distinct proposition claims linked to exact source versions and source locations; preserve conflicts and supersession | Decision 34; claim and claim-source-link principles approved | provisionally_specified | Define claim/link JSON schemas, ID prefix, proposition vocabulary, locator representation, link cardinality, adjudication references, conflict grouping and supersession rules. |
 
-**Coverage count:** 0 specified; 22 provisionally specified; 2 blocked; 9 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 23 provisionally specified; 2 blocked; 9 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 
@@ -202,6 +202,6 @@ The injury-wording defect in the parent migration contract remains open and must
 
 Decision 33 approves separate source identity and append-only source-version record families. This advances the source/source-version requirements from not yet specified to provisionally specified at the principle/record-family level. Exact JSON contracts and source-version resolution remain open; this does not close claim, claim-source evidence-link or claim-assessment specifications. Updated matrix coverage: 0 specified; 21 provisionally specified; 2 blocked; 10 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE pending field-level contracts and independent review.
 
-## 12. Decision 34 — claim record coverage update
+## 12. Decision 34 — claim records and source links
 
-Decision 34 approves a distinct claim record family and claim-to-exact-source-version links, with source locators where available, preservation of source wording/quantities, visible conflicts and auditable supersession. Requirement R-CLAIM-01 advances from not yet specified to provisionally specified. Exact schemas, proposition vocabulary, link cardinality, source locators, adjudication references and validation remain open. Claim-status/assessment records are not closed by this decision. Updated matrix coverage: 0 specified; 22 provisionally specified; 2 blocked; 9 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.
+Decision 34 approves a distinct claim record family and claim-to-exact-source-version links, with source locators where available, preservation of source wording/quantities, visible conflicts and auditable supersession. Requirement R-CLAIM-01 advances from not yet specified to provisionally specified. Exact schemas, proposition vocabulary, link cardinality, source locators, adjudication references and validation remain open. Claim-status/assessment records are not closed by this decision. Updated matrix coverage: 0 specified; 23 provisionally specified; 2 blocked; 9 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.

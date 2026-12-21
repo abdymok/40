@@ -190,3 +190,8 @@ Seven further initial entries were source-content checked: Bilenke Oct. 8; Kyiv 
 ### Initial-record source-review batch 3 — Dec. 21
 
 Three further initial records were source-checked: Uman Oct. 21 (86-year-old woman died Oct. 26 after burn injuries), Lozova Oct. 24 warehouse strike, and DTEK driver Vitalii Shcherbyna killed Oct. 25. The Uman event and death dates remain distinct. Initial-record source review now stands at 172/249; 77 remain.
+
+
+### Initial-record source-review batch 4 — Dec. 21
+
+Seven further initial entries have been checked against contemporaneous reporting and official statements: Kramatorsk Oct. 9; Nova Vodolaha Oct. 19; Druzhkivka Oct. 21; Komyshuvakha–Shchaslyve Oct. 21; Kushuhum Oct. 21; Kramatorsk Oct. 22; and Pavlohrad Oct. 26. For Kramatorsk, preserve the Oct. 22 02:20 private-house death separately from the regional administration's Oct. 21 Kramatorsk death tally. The Nova Vodolaha source trail records the interim five-death update and subsequent six-death confirmation after a child died in hospital. Initial-record source review: 179/249; 70 remain. P dispositions unchanged.

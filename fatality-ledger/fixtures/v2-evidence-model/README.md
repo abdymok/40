@@ -120,3 +120,10 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `../schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json` provides proposed structural branches for nine families: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest.
 - `tranche-three-governance-migration-schema-fixtures-v0.1.0-proposed.json` contains 18 synthetic scenarios; all remain `NOT_RUN`.
 - External artifacts use Decision 130 evidence_locator objects under Decision 149. Cross-record, certification, review independence, report completeness and dry-run execution semantics remain validator requirements.
+
+
+## Issue-event and vocabulary infrastructure
+
+- `../schemas/p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` provides structural branches for `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest`.
+- `issue-vocabulary-fixtures-v0.1.0-proposed.json` contains 12 synthetic scenarios. Issue-event evidence references now use typed references and events carry a vocabulary release ID. All remain `NOT_RUN`.
+- Event-chain sequencing, issue projection replay, payload-by-kind checks, append-only protection, vocabulary uniqueness, pinned-release membership and hash verification remain semantic/runtime gates.

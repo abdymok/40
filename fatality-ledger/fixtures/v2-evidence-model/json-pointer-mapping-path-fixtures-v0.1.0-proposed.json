@@ -1,0 +1,60 @@
+{
+  "fixture_pack": "json-pointer-mapping-path-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Eight Decision 156 scenarios. Structural pattern checks syntax only; array index rules and resolution against pinned schema/record require semantic validation. These are expected outcomes, not executed results.",
+  "fixtures": [
+    {
+      "fixture_id": "JPOI-001",
+      "scenario": "valid_nested_json_pointer",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A non-empty RFC 6901 pointer with valid tokens resolves against the pinned schema and record."
+    },
+    {
+      "fixture_id": "JPOI-002",
+      "scenario": "valid_escaped_tilde_and_slash",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Property names containing tilde/slash use ~0 and ~1 escapes and resolve exactly."
+    },
+    {
+      "fixture_id": "JPOI-003",
+      "scenario": "dotted_path_not_json_pointer",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Dotted notation is rejected as a source/target field path."
+    },
+    {
+      "fixture_id": "JPOI-004",
+      "scenario": "invalid_tilde_escape",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A tilde not followed by 0 or 1 is rejected."
+    },
+    {
+      "fixture_id": "JPOI-005",
+      "scenario": "empty_root_pointer",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "The empty root pointer is not a field path for a mapping."
+    },
+    {
+      "fixture_id": "JPOI-006",
+      "scenario": "wildcard_or_append_token",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Wildcard tokens, implicit array traversal and '-' append token are rejected."
+    },
+    {
+      "fixture_id": "JPOI-007",
+      "scenario": "array_index_leading_zero",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Array indices use exact non-negative decimal indices without leading zeroes except 0."
+    },
+    {
+      "fixture_id": "JPOI-008",
+      "scenario": "syntactically_valid_but_unresolved_target",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A syntactically valid pointer that does not resolve in the pinned target schema/record is rejected."
+    }
+  ]
+}

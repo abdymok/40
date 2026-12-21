@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
   "title": "P1 v2 tranche-three governance and migration record schemas",
-  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator objects; Decision 152 applies presence-aware raw_value_capture; Decision 153 applies per-destination one-to-many mapping and independently reviewed many-to-one collision controls. Exact path grammar, transformation DSL, group-wide collision analysis and source/target schema path resolution require semantic validation.",
+  "description": "Proposed structural schemas for nine tranche-three families. Decision 149 applies evidence_locator; Decision 152 applies presence-aware raw_value_capture; Decision 153 applies one-to-many and many-to-one mapping controls; Decision 154 applies explicit reassessment dispositions and pinned reproducible A certification. Cross-record validity/currentness/approval, allocation deduplication, independent reproduction and invalidation remain semantic validation.",
   "oneOf": [
     {
       "$ref": "#/$defs/revision_annotation"
@@ -1248,10 +1248,11 @@
         },
         "disposition": {
           "enum": [
-            "no_change",
-            "scope_redecision_required",
-            "P_correction_considered",
-            "other_action_required"
+            "affirmed",
+            "revised",
+            "withdrawn",
+            "unresolved",
+            "superseded"
           ]
         },
         "new_scope_decision_id": {
@@ -1290,6 +1291,60 @@
               "type": "null"
             }
           ]
+        },
+        "prior_assessment_ref": {
+          "type": "object",
+          "properties": {
+            "record_type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "record_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "record_type",
+            "record_id"
+          ],
+          "additionalProperties": false
+        },
+        "resulting_assessment_ref": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "record_type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "record_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "record_type",
+                "record_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_reassessment_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^reas_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -1305,9 +1360,55 @@
         "new_scope_decision_id",
         "public_correction_id",
         "recorded_at",
-        "recorded_by"
+        "recorded_by",
+        "prior_assessment_ref",
+        "resulting_assessment_ref",
+        "supersedes_reassessment_id"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "disposition": {
+                "enum": [
+                  "revised",
+                  "superseded"
+                ]
+              }
+            },
+            "required": [
+              "disposition"
+            ]
+          },
+          "then": {
+            "properties": {
+              "resulting_assessment_ref": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "disposition": {
+                "const": "affirmed"
+              }
+            },
+            "required": [
+              "disposition"
+            ]
+          },
+          "then": {
+            "properties": {
+              "resulting_assessment_ref": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
     },
     "p_public_correction": {
       "type": "object",
@@ -1661,6 +1762,292 @@
         "rationale": {
           "type": "string",
           "minLength": 1
+        },
+        "scope_decision_pins": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "decision_id": {
+                "type": "string",
+                "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "incident_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "decision_state": {
+                "enum": [
+                  "pending",
+                  "adjudicated"
+                ]
+              },
+              "approval_status": {
+                "enum": [
+                  "approved",
+                  "not_approved",
+                  "revoked"
+                ]
+              }
+            },
+            "required": [
+              "decision_id",
+              "incident_id",
+              "content_digest",
+              "decision_state",
+              "approval_status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "count_partition_pins": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "partition_id": {
+                "type": "string",
+                "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "incident_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "documented_deaths_snapshot": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "partition_status": {
+                "const": "confirmed"
+              }
+            },
+            "required": [
+              "partition_id",
+              "incident_id",
+              "content_digest",
+              "documented_deaths_snapshot",
+              "partition_status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "allocation_register": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "decision_id": {
+                "type": "string",
+                "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "allocation_id": {
+                "type": "string",
+                "pattern": "^alloc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "disposition": {
+                "enum": [
+                  "accepted",
+                  "excluded",
+                  "pending"
+                ]
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "component_refs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "component_type": {
+                      "enum": [
+                        "fatality_unit",
+                        "count_cohort"
+                      ]
+                    },
+                    "component_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "component_type",
+                    "component_id"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "content_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "decision_id",
+              "allocation_id",
+              "disposition",
+              "quantity",
+              "component_refs",
+              "evidence_refs",
+              "content_digest"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unresolved_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_refs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "certification_impact": {
+                "enum": [
+                  "blocking",
+                  "non_blocking"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "open",
+                  "under_review",
+                  "resolved",
+                  "superseded"
+                ]
+              }
+            },
+            "required": [
+              "record_refs",
+              "rationale",
+              "certification_impact",
+              "status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "calculation_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_set_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "result_digest": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "independent_reproduction": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "reviewer_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "reproduced_A": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "input_set_digest": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "result_digest": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "matches": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "reviewer_ref",
+                "reproduced_A",
+                "input_set_digest",
+                "result_digest",
+                "matches"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_certification_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^acert_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -1678,9 +2065,80 @@
         "validation_report_refs",
         "certified_at",
         "approved_by",
-        "rationale"
+        "rationale",
+        "scope_decision_pins",
+        "count_partition_pins",
+        "allocation_register",
+        "unresolved_items",
+        "calculation_version",
+        "input_set_digest",
+        "result_digest",
+        "independent_reproduction",
+        "supersedes_certification_id"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "certified"
+              }
+            },
+            "required": [
+              "state"
+            ]
+          },
+          "then": {
+            "properties": {
+              "scope_decision_pins": {
+                "minItems": 1
+              },
+              "count_partition_pins": {
+                "minItems": 1
+              },
+              "calculated_A": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "result_digest": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "independent_review_ref": {
+                "type": "string",
+                "pattern": "^review_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "reconciliation_report_ref": {
+                "type": "string",
+                "pattern": "^mrec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "validation_report_refs": {
+                "minItems": 1
+              },
+              "certified_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "approved_by": {
+                "type": "string",
+                "minLength": 1
+              },
+              "independent_reproduction": {
+                "type": "object",
+                "properties": {
+                  "matches": {
+                    "const": true
+                  }
+                }
+              },
+              "blocking_issue_refs": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
     },
     "migration_reconciliation": {
       "type": "object",

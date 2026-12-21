@@ -16,36 +16,16 @@ from typing import Any
 from jsonschema import Draft202012Validator, FormatChecker
 
 
-def record_type_constants(node: Any) -> set[str]:
-    found: set[str] = set()
-    if isinstance(node, dict):
-        properties = node.get("properties")
-        if isinstance(properties, dict):
-            record_type = properties.get("record_type")
-            if isinstance(record_type, dict) and isinstance(record_type.get("const"), str):
-                found.add(record_type["const"])
-        for value in node.values():
-            found.update(record_type_constants(value))
-    elif isinstance(node, list):
-        for value in node:
-            found.update(record_type_constants(value))
-    return found
-
-
-def report_type_constants(node: Any) -> set[str]:
-    found: set[str] = set()
-    if isinstance(node, dict):
-        properties = node.get("properties")
-        if isinstance(properties, dict):
-            report_type = properties.get("report_type")
-            if isinstance(report_type, dict) and isinstance(report_type.get("const"), str):
-                found.add(report_type["const"])
-        for value in node.values():
-            found.update(report_type_constants(value))
-    elif isinstance(node, list):
-        for value in node:
-            found.update(report_type_constants(value))
-    return found
+def direct_const(node: Any, property_name: str) -> str | None:
+    if not isinstance(node, dict):
+        return None
+    properties = node.get("properties")
+    if not isinstance(properties, dict):
+        return None
+    definition = properties.get(property_name)
+    if isinstance(definition, dict) and isinstance(definition.get("const"), str):
+        return definition["const"]
+    return None
 
 
 def load_schemas(schema_dir: Path) -> tuple[dict[str, dict[str, Any]], list[dict[str, str]]]:
@@ -63,21 +43,45 @@ def load_schemas(schema_dir: Path) -> tuple[dict[str, dict[str, Any]], list[dict
             errors.append({"file": path.name, "error": f"schema parse/meta-validation: {exc}"})
             continue
 
-        validator = Draft202012Validator(schema, format_checker=FormatChecker())
-        record_types = record_type_constants(schema)
-        report_types = report_type_constants(schema)
-        for family in sorted(record_types | report_types):
+        candidates: list[tuple[str, dict[str, Any]]] = []
+        root_record_type = direct_const(schema, "record_type")
+        if root_record_type:
+            candidates.append((root_record_type, schema))
+
+        definitions = schema.get("$defs", {})
+        if isinstance(definitions, dict):
+            for definition_name, definition in definitions.items():
+                family = direct_const(definition, "record_type")
+                if family:
+                    # Keep the full $defs registry available to local references,
+                    # while validating only the selected record-family definition.
+                    branch_schema = {
+                        "$schema": schema.get("$schema", "https://json-schema.org/draft/2020-12/schema"),
+                        "$defs": definitions,
+                        "$ref": f"#/$defs/{definition_name}",
+                    }
+                    candidates.append((family, branch_schema))
+
+        branches = schema.get("oneOf", [])
+        if isinstance(branches, list):
+            for branch in branches:
+                report_type = direct_const(branch, "report_type")
+                if report_type:
+                    candidates.append((report_type, schema))
+
+        validator_cache: dict[int, Draft202012Validator] = {}
+        for family, branch_schema in candidates:
             if family in schemas_by_type:
                 errors.append({
                     "file": path.name,
-                    "error": f"record/report type is defined by more than one schema: {family}",
+                    "error": f"record/report type is defined by more than one schema branch: {family}",
                 })
-            else:
-                schemas_by_type[family] = {
-                    "path": path.name,
-                    "schema": schema,
-                    "validator": validator,
-                }
+                continue
+            validator = validator_cache.get(id(branch_schema))
+            if validator is None:
+                validator = Draft202012Validator(branch_schema, format_checker=FormatChecker())
+                validator_cache[id(branch_schema)] = validator
+            schemas_by_type[family] = {"path": path.name, "validator": validator}
 
     return schemas_by_type, errors
 
@@ -116,6 +120,8 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
     positive_structurally_valid = 0
     scenarios_without_payload = 0
     negative_structural_observations = 0
+    excluded_packs = 0
+    excluded_scenarios = 0
 
     for path in pack_paths:
         try:
@@ -127,6 +133,21 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         fixtures = pack.get("fixtures", [])
         if not isinstance(fixtures, list):
             schema_errors.append({"file": path.name, "error": "fixtures must be an array"})
+            continue
+
+        eligibility = pack.get("structural_validation_eligibility", "IN_SCOPE")
+        if eligibility != "IN_SCOPE":
+            excluded_packs += 1
+            excluded_scenarios += len(fixtures)
+            pack_summaries.append({
+                "pack": path.name,
+                "declared_execution_status": pack.get("execution_status", "NOT_DECLARED"),
+                "scenarios": len(fixtures),
+                "embedded_records": 0,
+                "scenarios_without_record_payload": 0,
+                "structural_validation_status": "EXCLUDED",
+                "exclusion_reason": pack.get("structural_validation_exclusion_reason", "No exclusion reason supplied."),
+            })
             continue
 
         pack_records = 0
@@ -173,11 +194,12 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
             "scenarios": len(fixtures),
             "embedded_records": pack_records,
             "scenarios_without_record_payload": pack_without_payload,
+            "structural_validation_status": "CHECKED",
         })
 
     result = {
         "runner": "p1-v2-structural-fixture-runner",
-        "runner_version": "0.1.0-proposed",
+        "runner_version": "0.1.1-proposed",
         "scope": "JSON Schema Draft 2020-12 meta-validation and structural validation of embedded fixture records only",
         "schema_files": len(list(schemas_dir.glob("*.schema.json"))),
         "schema_branches_registered": len(schemas_by_type),
@@ -189,6 +211,8 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         "positive_scenarios_structurally_valid": positive_structurally_valid,
         "scenarios_without_record_payload": scenarios_without_payload,
         "negative_scenarios_with_structural_errors_not_graded": negative_structural_observations,
+        "excluded_fixture_packs": excluded_packs,
+        "excluded_fixture_scenarios": excluded_scenarios,
         "positive_scenario_failures": positive_failures,
         "semantic_validation": "NOT_RUN",
         "cross_record_reference_resolution": "NOT_RUN",
@@ -205,16 +229,8 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--fixtures-dir",
-        type=Path,
-        default=Path("fatality-ledger/fixtures/v2-evidence-model"),
-    )
-    parser.add_argument(
-        "--schemas-dir",
-        type=Path,
-        default=Path("fatality-ledger/schemas"),
-    )
+    parser.add_argument("--fixtures-dir", type=Path, default=Path("fatality-ledger/fixtures/v2-evidence-model"))
+    parser.add_argument("--schemas-dir", type=Path, default=Path("fatality-ledger/schemas"))
     args = parser.parse_args()
     result, exit_code = run(args.fixtures_dir, args.schemas_dir)
     json.dump(result, sys.stdout, indent=2, sort_keys=True)

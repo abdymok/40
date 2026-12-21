@@ -545,3 +545,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The fifth Izium public-health employee death is excluded from historical P through 421; the separate 59-year-old Izium fatality is not in 148→173, and later P inclusion remains unestablished. Both retain null effective dates.
 - Five initial-record rows and ten status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: proceed to Oct. 30–Nov. 3 initial records, carefully separating event date from later P inclusion (including the Nov. 5 +6 transition at 230→236).
+
+
+### P1 initial-record P matching — Nov. 5 checkpoint cohort (six records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV5-P-MATCH-2026-12-21.{md,csv}.
+- Six initial records match P=8: five late-reported Oct. 30–31 incidents contribute six deaths at 230→236; the Nov. 1 Komyshuvakha police-vehicle incident contributes two delayed deaths at 225→229.
+- 225→229 (+4) is separated into Komyshuvakha 40→42 (+2) and the two police officers (+2); no conflation with the 72-death humanitarian-hub incident.
+- Separate Oct. 31 Sloviansk death is not in 230→236; later P membership remains unresolved and its effective date stays null.
+- Six initial-record rows and eight status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: proceed to Nov. 2–3 records and reconstruct the Komyshuvakha cumulative revision chain without double-counting intermediate totals.

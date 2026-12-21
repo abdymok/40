@@ -295,3 +295,8 @@ A proposed structural schema now covers all nine tranche-three record families, 
 ## Shared infrastructure schema coverage
 
 Proposed structural schema branches now cover both shared infrastructure families, `issue_event` and `vocabulary_entry`, plus the vocabulary release manifest artifact shape. The issue/vocabulary fixture pack contains 12 scenarios and is aligned to typed evidence references and release-pinned events. This completes proposed structural branch coverage for all 27 ledger record families and the two shared infrastructure families. No meta-validation or fixture execution has occurred.
+
+
+## Validation contract and stable error catalogue
+
+Added a proposed eight-phase read-only validation contract, deterministic result envelope and 70 proposed error codes, with 14 synthetic cases for code/severity/state behavior. The codes are not frozen or implemented, and fixtures remain NOT_RUN. Structural schemas alone do not satisfy semantic validation or Decision 32.

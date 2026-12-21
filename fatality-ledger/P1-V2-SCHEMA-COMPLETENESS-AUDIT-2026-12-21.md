@@ -278,4 +278,22 @@ The maintainer approved the following principles:
 
 **Still open:** exact checkpoint/contribution/correction fields, transition semantics, aggregate-component representation and validation. No historical P value or membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
-**Next design decision:** checkpoint transitions, withdrawals and correction semantics (Decision 16).
+**Next design decision:** publication evidence, provenance and checkpoint reproducibility (Decision 17).
+
+
+## 14. Decision 16 — P checkpoint transitions, withdrawals and corrections
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved the following rules:
+
+- Published checkpoints are immutable; later publications create new checkpoints.
+- Additions and withdrawals are separately typed, evidenced transitions between identified checkpoints.
+- A public correction is a distinct linked record; the original checkpoint and originally published figure remain preserved.
+- Each transition identifies its source checkpoint, resulting checkpoint and supporting evidence.
+- Internal incident reassessment does not automatically change P; public correction requires an explicit publication decision and evidence trail.
+- Unreconciled transitions remain flagged; published figures are preserved and no arithmetic agreement or missing component is manufactured.
+
+**Still open:** exact event types, fields, links, ordering, arithmetic and validation rules. No historical checkpoint or P figure/membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+**Next design decision:** publication evidence, provenance and checkpoint reproducibility (Decision 17).

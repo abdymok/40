@@ -23,3 +23,8 @@ Covers repeated retrieval, changed content, failed capture, metadata-only observ
 The current tranche-1 draft still contains the provisional `source_version.observed_at` and version-level `source_condition` fields. The approved next revision moves capture-event time and condition history to `source_observation`; therefore these fixtures must be reconciled against the consolidated schema before executable validation. The legacy version fields are included only to reflect the currently documented transitional shape, not to endorse them as final normative fields.
 
 No canonical data, D/A/P values, production records, validators, migration scripts or public outputs are touched.
+
+
+## Current fixture triage
+
+The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, SOBS-004, SOBS-005, SOBS-007 and SOBS-008 are positive/negative record-set candidates for later executable validation. SOBS-003 and SOBS-006 are blocked pending the issue-record schema and resolvable issue references. SOBS-009 is blocked pending a before/after append-only mutation harness. SOBS-010 is blocked because publication-time provenance is not modeled, so a static validator cannot reliably distinguish copied observation time from an independently evidenced publication time. These are design blockers, not failed tests.

@@ -604,3 +604,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Chernihiv two scene deaths are included at 305→316; the third hospital death is separately matched at 336→337 on Nov. 17.
 - Eight initial-record rows and ten revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: continue with the remaining Nov. 16–18 delayed and later-reported deaths, especially Dnipro, Kramatorsk, Sloviansk, Kherson, Svitlovodsk, Mykolaiv and Zaporizhia records.
+
+
+### P1 initial-record P matching — Nov. 17–18 cohort (18 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV17-18-P-MATCH-2026-12-21.{md,csv}.
+- Eighteen initial records (entry values D=24) matched across 333→360; initial P=24. Two further revisions add P=2 (Zaporizhia industrial 1→2 at 337→338; Odesa central strikes 3→4 at 357→358). Chernihiv's third hospital death is separately mapped at 336→337. Together these account for the full +27.
+- The Dnipro second death, Kherson water-utility operator, doctor Zimin's delayed death and Chervona Khvylia are at 345→350; four Donetsk deaths at 353→357; Ploske and separate Nov. 18 Kushuhum deaths at 358→360.
+- Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 18 onward, keeping later revisions and event dates separate.

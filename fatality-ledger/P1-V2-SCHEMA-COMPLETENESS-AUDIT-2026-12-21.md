@@ -685,3 +685,12 @@ Exact fields/types, IDs, source pins, evidence/rationale, transitions, reviewer 
 Migration reconciliation is represented by a durable, independently reviewable record with exact source/target pins, record-level identity links, record-count and D reconciliation, separately evidenced D/A/P results, a visible mismatch register, validation/dry-run links, and reviewer findings and approval evidence distinct from release authorization. No balancing arithmetic or silent correction is allowed; unresolved mismatches may block migration.
 
 Exact schemas, matching rules, thresholds, mismatch handling, reviewer requirements, approval evidence and validation remain open. No migration or certification is performed or authorized.
+
+
+## Decision 42 — independent review and sign-off records
+
+**Status:** APPROVED (21 December 2026).
+
+Independent review/sign-off is represented separately from release authorization. The record captures reviewer identity, qualification and independence; exact reviewed artifacts and pins; findings, severity, evidence and disposition; acceptance/rejection/conditional acceptance; authority and approval time; and material changes that invalidate prior sign-off.
+
+Exact schema, reviewer criteria, finding taxonomy, transitions, authority, timestamp precision, invalidation, history and validation remain open. No review or release is performed or authorized.

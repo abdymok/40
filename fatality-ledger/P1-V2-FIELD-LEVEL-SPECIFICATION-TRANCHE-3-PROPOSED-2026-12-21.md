@@ -1,0 +1,272 @@
+# V2 FIELD-LEVEL SPECIFICATION — TRANCHE 3 (PROPOSED)
+**Date:** 21 December 2026  
+**Status:** PROPOSAL ONLY — NOT IMPLEMENTED OR APPROVED FOR PRODUCTION  
+**Companions:** Field-level specification tranches 1 and 2.
+
+This tranche specifies proposed fields for revision annotations, unresolved issues, legacy mappings, reassessments/public corrections, A certification, migration reconciliation, dry-run manifests and independent review/sign-off. It does not approve any migration execution.
+
+## 1. Revision annotation — `record_type: revision_annotation`
+
+ID: `revision_annotation_id`, prefix `rann_`. Append-only annotation linked to the immutable legacy revision; it never replaces the legacy row.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `revision_annotation`. |
+| `revision_annotation_id` | string | yes | Stable opaque `rann_` UUID. |
+| `legacy_source_pin` | string | yes | Exact source commit/snapshot identifier. |
+| `legacy_file_path` | string | yes | Exact source path. |
+| `incident_id` | string | yes | Existing incident ID. |
+| `legacy_revision_id` | string | yes | Exact legacy revision ID. |
+| `legacy_revision_index` | integer or null | yes | Original index, unchanged; null only if absent in source. |
+| `legacy_old_value_raw` | JSON value | yes | Exact original value and type. |
+| `legacy_new_value_raw` | JSON value | yes | Exact original value and type. |
+| `legacy_effective_at_raw` | JSON value | yes | Exact original value, including null/absence representation. |
+| `proposed_revision_kind` | string or null | yes | Proposed normalized kind; null when unmapped. Vocabulary remains subject to approved crosswalk and later specification. |
+| `mapping_status` | enum | yes | `confirmed`, `provisional`, `blocked`, `unmapped`. |
+| `evidence_refs` | array[string] | yes | Exact claim/source-version/review artifact references supporting classification. |
+| `rationale` | string | yes | Explicit reasoned mapping. |
+| `supersedes_annotation_id` | string or null | yes | Prior annotation for same exact legacy revision; null for first. |
+| `recorded_at` | string | yes | Ledger recording timestamp. |
+| `recorded_by` | string or null | yes | Actor identifier if known. |
+
+Original legacy fields are copied as raw JSON values, not normalized strings. The source pin/path/record ID must resolve. The annotation's mapping status and proposed kind are separate: an annotation may be provisional, blocked or unmapped. Only `confirmed` may be considered for a migration mapping, and only after independent approval and report-level acceptance. No automatic classification from numeric direction. Supersession is append-only and acyclic.
+
+## 2. Unresolved issue / blocker — `record_type: issue`
+
+ID: `issue_id`, prefix `iss_`.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `issue`. |
+| `issue_id` | string | yes | Stable opaque `iss_` UUID. |
+| `issue_category` | enum | yes | `evidence`, `identity`, `attribution`, `scope`, `D`, `A`, `P`, `revision_mapping`, `migration`, `validation`, `governance`, `other`. |
+| `affected_record_refs` | array[object] | yes | One or more typed `{record_type, record_id}` references; must be non-empty. |
+| `unknown_or_conflict` | string | yes | Exact unresolved question/fact. |
+| `materiality` | enum | yes | `blocking`, `potentially_material`, `non_blocking`. |
+| `affected_gates` | array[string] | yes | Applicable gates, e.g. `A_certification`, `migration`, `validation`, `release`; empty only if explicitly informational. |
+| `why_it_matters` | string | yes | Consequence if unresolved. |
+| `evidence_refs` | array[string] | yes | Available supporting/contradicting evidence. |
+| `next_action` | string or null | yes | Evidence/action needed, if known. |
+| `status` | enum | yes | `open`, `under_review`, `resolved`, `superseded`. |
+| `resolution_refs` | array[string] | yes | Evidence/decision references for resolution; empty unless resolved/superseded. |
+| `resolution_rationale` | string or null | yes | Required for resolved/superseded. |
+| `supersedes_issue_id` | string or null | yes | Prior issue if this is a distinct replacement. |
+| `created_at` | string | yes | Creation timestamp. |
+| `created_by` | string or null | yes | Actor identifier if known. |
+| `updated_by_event_id` | string or null | yes | Append-only event/history reference for latest state; null only for initial open state. |
+
+Issues are not edited in place after publication: each state change is an appended issue event or superseding issue record, preserving actor/time/evidence. A blocker is not an adjudication and cannot change D/A/P. Clearing an issue does not itself authorize migration or release.
+
+## 3. Legacy mapping / exception — `record_type: legacy_mapping`
+
+ID: `legacy_mapping_id`, prefix `lmap_`.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `legacy_mapping`. |
+| `legacy_mapping_id` | string | yes | Stable opaque `lmap_` UUID. |
+| `source_pin` | string | yes | Exact source commit/snapshot. |
+| `source_file_path` | string | yes | Exact file path. |
+| `source_record_type` | string | yes | Legacy record family. |
+| `source_record_id` | string | yes | Exact legacy record identifier. |
+| `source_field_path` | string | yes | Exact field path within source record. |
+| `legacy_value_raw` | JSON value | yes | Original value and type, unchanged. |
+| `proposed_target_record_type` | string or null | yes | Proposed v2 target family; null if unmapped. |
+| `proposed_target_field_path` | string or null | yes | Proposed target field; null if unmapped. |
+| `proposed_value_raw` | JSON value | yes | Proposed value, preserving type; null only if no mapping proposed. |
+| `mapping_status` | enum | yes | `confirmed`, `provisional`, `blocked`, `unmapped`. |
+| `evidence_refs` | array[string] | yes | Evidence for proposed mapping. |
+| `rationale` | string | yes | Reasoning and limitations. |
+| `exception_issue_id` | string or null | yes | Linked issue where blocked/unmapped or material uncertainty exists. |
+| `supersedes_mapping_id` | string or null | yes | Prior mapping record; null for first. |
+| `recorded_at` | string | yes | Ledger recording timestamp. |
+| `recorded_by` | string or null | yes | Actor identifier if known. |
+
+Legacy raw value and source pin/path/field must remain exactly recoverable. Proposed mapping is separate and never overwrites source. A mapping cannot be `confirmed` without evidence, reasoned review and an explicit reviewer disposition. A provisional/blocked/unmapped mapping is an exception, not a successful target value.
+
+## 4. Reassessment event — `record_type: reassessment`
+
+ID: `reassessment_id`, prefix `reas_`.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `reassessment`. |
+| `reassessment_id` | string | yes | Stable opaque `reas_` UUID. |
+| `affected_record_refs` | array[object] | yes | Exact typed references to incident/decision/checkpoint/contribution/claim as applicable. |
+| `prior_state_summary` | string | yes | Explicit prior finding/state, not a mutable pointer alone. |
+| `new_finding` | string | yes | What has changed or been newly established. |
+| `evidence_refs` | array[string] | yes | New/relevant evidence. |
+| `rationale` | string | yes | Reasoned assessment. |
+| `disposition` | enum | yes | `no_change`, `scope_redecision_required`, `P_correction_considered`, `other_action_required`. |
+| `new_scope_decision_id` | string or null | yes | Separate new decision if one has been made; never inferred from reassessment. |
+| `public_correction_id` | string or null | yes | Separate public correction if actually issued. |
+| `recorded_at` | string | yes | Timestamp. |
+| `recorded_by` | string or null | yes | Actor if known. |
+
+A reassessment preserves prior state and does not itself alter D, A or P. It cannot contain a replacement checkpoint total. Any new scope allocation is a separate scope-decision record; any public correction is a separate P record.
+
+## 5. Public correction — `record_type: p_public_correction`
+
+ID: `pcorr_` + UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `p_public_correction`. |
+| `public_correction_id` | string | yes | Stable opaque `pcorr_` UUID. |
+| `original_checkpoint_id` | string | yes | Published checkpoint being corrected. |
+| `corrected_displayed_total` | integer | yes | Actual corrected figure published; non-negative. |
+| `corrected_published_at` | string or null | yes | Actual publication time, precision preserved. |
+| `correction_evidence_refs` | array[string] | yes | Evidence of correction and corrected value. |
+| `correction_rationale` | string | yes | Explicit explanation. |
+| `corrected_publication_ref` | string | yes | URL/commit/archive of actual correction. |
+| `supersedes_public_correction_id` | string or null | yes | Prior correction if corrected again. |
+| `recorded_at` | string | yes | Ledger recording timestamp. |
+
+Original checkpoint remains unchanged. A correction is recorded only if actually published; a proposed correction is not a public-correction record.
+
+## 6. A certification record — `record_type: a_certification`
+
+ID: `acert_` + UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `a_certification`. |
+| `certification_id` | string | yes | Stable opaque `acert_` UUID. |
+| `state` | enum | yes | `not_calculated`, `provisional`, `blocked`, `certified`. |
+| `dataset_commit` | string | yes | Exact dataset/source commit. |
+| `scope_universe_ref` | string | yes | Exact definition/version of in-scope incident universe. |
+| `calculated_A` | integer or null | yes | Non-negative integer only when calculated; null otherwise. |
+| `calculation_method_ref` | string or null | yes | Exact calculation code/version. |
+| `blocking_issue_refs` | array[string] | yes | Open material blockers. |
+| `independent_review_ref` | string or null | yes | Independent review sign-off; required for certified. |
+| `reconciliation_report_ref` | string or null | yes | Exact independent D/A/P reconciliation report. |
+| `validation_report_refs` | array[string] | yes | Exact validator outputs. |
+| `certified_at` | string or null | yes | Required only when certified. |
+| `approved_by` | string or null | yes | Authorized approver; required only when certified. |
+| `rationale` | string | yes | State and limitations. |
+
+Certification requires complete current adjudication of the defined in-scope universe; no unresolved scope/identity/attribution issue capable of changing A; required source reviews and material conflict dispositions; passing allocation arithmetic and integrity checks; independent D/A reconciliation; and pinned evidence/validation/sign-off. A numeric A may exist while certification remains blocked or provisional. Certification status never changes P and does not follow automatically from successful validation.
+
+## 7. Migration reconciliation report — `record_type: migration_reconciliation`
+
+ID: `mrec_` + UUID. This record describes one pinned source-to-target migration attempt or dry run.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `migration_reconciliation`. |
+| `reconciliation_id` | string | yes | Stable opaque `mrec_` UUID. |
+| `migration_id` | string | yes | Unique migration/run identifier. |
+| `source_commit` | string | yes | Exact v1 source commit. |
+| `target_commit` | string or null | yes | Exact proposed target artifact commit; null for pre-write planning only. |
+| `migration_code_ref` | string | yes | Exact migration implementation/version. |
+| `configuration_hash` | string | yes | Hash of exact declared config bytes and algorithm. |
+| `record_identity_map_ref` | string | yes | Exact record-level source/target crosswalk. |
+| `report_refs` | array[string] | yes | All ten required reports, each exact artifact ref. |
+| `fixture_result_refs` | array[string] | yes | Exact fixture outputs. |
+| `v1_validation_ref` | string | yes | Unchanged v1 validator result. |
+| `v2_validation_ref` | string | yes | Proposed v2 validator result. |
+| `D_reconciliation_ref` | string | yes | Separate D reconciliation artifact. |
+| `A_reconciliation_ref` | string | yes | Separate A reconciliation artifact; may be explicitly uncertifiable. |
+| `P_reconciliation_ref` | string | yes | Separate historical P reconciliation artifact; no inferred composition. |
+| `mismatch_register_ref` | string | yes | Complete mismatch/exception register, including zero-row result if proven. |
+| `reconciliation_state` | enum | yes | `pass`, `fail`, `conditional`, `not_run`. |
+| `findings_summary` | string | yes | Clear explanation and limitations. |
+| `review_signoff_ref` | string or null | yes | Independent review record, null until completed. |
+| `created_at` | string | yes | Run/report creation time. |
+| `created_by` | string or null | yes | Preparer/executor identity. |
+
+The record must not claim pass if any required report/fixture/validator/reconciliation is absent or failed. Aggregate totals do not replace record-level matching. Mismatches are explicit records, not silently balanced. D, A and P remain separate; an uncertified A is labelled as such, and P composition uncertainty is retained.
+
+## 8. Independent review/sign-off — `record_type: review_signoff`
+
+ID: `review_` + UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `review_signoff`. |
+| `review_id` | string | yes | Stable opaque `review_` UUID. |
+| `reviewer_identity` | string | yes | Reviewer identity; private contact data belongs outside public repo where appropriate. |
+| `reviewer_qualifications` | string | yes | Relevant expertise and basis for review competence. |
+| `independence_declaration` | string | yes | Explicit statement of no material role in preparation/execution and any conflicts disclosed. |
+| `review_channel` | enum | yes | `email`, `github`, `other`. |
+| `reviewed_artifact_pins` | array[object] | yes | Exact path, commit/blob SHA and hash algorithm/value for each artifact reviewed. |
+| `review_scope` | array[string] | yes | Areas actually examined; must not imply review of unexamined areas. |
+| `findings` | array[object] | yes | Finding ID, severity, artifact/line, evidence, rationale, recommendation and disposition. |
+| `overall_outcome` | enum | yes | `pass`, `pass_with_conditions`, `fail`. |
+| `conditions_or_open_findings` | array[string] | yes | Must be explicit; empty only if none. |
+| `reviewed_at` | string | yes | Date/time of review, precision preserved. |
+| `reviewer_signoff_ref` | string | yes | Exact email/PDF/signature record or review artifact reference. |
+| `maintainer_release_authorization_ref` | string or null | yes | Separate maintainer authorization; null until separately granted. |
+| `invalidated_by_change_refs` | array[string] | yes | Later material changes that invalidate or reopen review. |
+
+Reviewer must not be the preparer or executor and must disclose conflicts. A review via email is valid if the review package is artifact-pinned, reviewer identity/qualifications/independence are recorded, findings are reasoned and dispositioned, and explicit sign-off is retained. An informal “looks good” is insufficient. Review sign-off is not release authorization. Any material change to reviewed pins invalidates the affected sign-off until re-review.
+
+## 9. Dry-run manifest and acceptance record — `record_type: dry_run_manifest`
+
+ID: `dryrun_` + UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `dry_run_manifest`. |
+| `dry_run_id` | string | yes | Stable opaque `dryrun_` UUID. |
+| `source_commit` | string | yes | Exact immutable source pin. |
+| `migration_code_ref` | string | yes | Exact code/version. |
+| `configuration_hash` | string | yes | Exact config hash. |
+| `runtime_environment` | string | yes | Runtime/tool versions sufficient to reproduce. |
+| `fixture_refs` | array[string] | yes | Complete approved fixture set. |
+| `expected_output_hashes` | array[object] | yes | Exact expected artifact hashes where deterministic. |
+| `actual_output_hashes` | array[object] | yes | Actual output hashes. |
+| `report_refs` | array[string] | yes | All ten required reports. |
+| `v1_validation_ref` | string | yes | v1 validator output. |
+| `v2_validation_ref` | string | yes | v2 validator output. |
+| `rollback_test_ref` | string | yes | Rollback test evidence. |
+| `acceptance_state` | enum | yes | `pass`, `fail`, `not_run`. |
+| `failure_reasons` | array[string] | yes | Required on fail; empty only if pass. |
+| `executed_at` | string | yes | Execution timestamp. |
+| `executed_by` | string | yes | Executor identity. |
+
+A dry run fails closed on missing outputs, failed fixtures, missing provenance, non-deterministic outputs where determinism is required, failed validators, unreconciled material mismatches or failed rollback. It must run against a pinned copy and cannot write canonical data.
+
+## 10. State transitions and validation constraints
+
+- All IDs unique, stable, prefixed and UUID-formatted.
+- All cross-record references resolve to exact type and pinned dataset.
+- Legacy raw values remain byte/value recoverable from source pin.
+- Revision annotations and mappings are append-only, supersession chains acyclic/unbranched.
+- Issue history is retained; no issue disappears because a later report omits it.
+- Reassessment, scope decision, public correction, A certification, reconciliation, dry run and review are distinct records and cannot be collapsed into one event.
+- A certification cannot be `certified` without required independent review, reconciliation, validation and absence of material blockers.
+- A reconciliation cannot pass with missing required reports or unresolved material mismatches.
+- A dry run cannot pass with a missing fixture, validator, report or rollback test.
+- Review outcome `pass_with_conditions` must list conditions; `fail` cannot authorize downstream gate.
+- No record in this tranche can itself authorize merge, publication or release.
+
+## 11. Open design decisions before implementation
+
+- Raw JSON preservation mechanics for missing-vs-null-vs-explicit-empty legacy fields.
+- Revision-kind vocabulary and exact confirmation authority after row-level independent review.
+- Issue event-history representation versus immutable issue-version records.
+- Allowed target field path grammar and multiple-target mappings.
+- Reassessment disposition taxonomy and when a public correction is actually required.
+- A certification universe representation and exact independent calculation procedure.
+- The ten report schemas and per-report acceptance criteria are not yet defined by this tranche; references are placeholders pending a separate report-contract specification.
+- Exact record-level identity map structure and matching exceptions need a separate contract.
+- Hash algorithm allowlist, canonical serialization, runtime environment pin format and deterministic comparison rules need resolution.
+- Reviewer qualification thresholds and conflict/independence policy need explicit maintainer approval.
+- Email retention, privacy and redaction policy for reviewer identity/contact details needs a documented procedure.
+- Rollback test protocol and proof of source snapshot restoration remain to be specified.
+
+These are open design questions, not inferred defaults. Affected requirements remain provisional until resolved and validated.
+
+## 12. Explicit non-actions
+
+No migration, dry run, schema implementation, production record creation, canonical data edit, validator change, D/A/P recalculation, A certification, P reconstruction, merge or publication is performed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -6,55 +6,136 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "note": "Eight Decision 156 scenarios. Structural pattern checks syntax only; array index rules and resolution against pinned schema/record require semantic validation. These are expected outcomes, not executed results.",
+  "note": "Eight Decision 156 scenarios now carry concrete synthetic documents and JSON Pointer inputs. The bounded checker validates RFC 6901 escaping, non-empty field paths, forbidden wildcard/append tokens, exact array indices and resolution against the supplied synthetic document. It does not verify production schema/record pins or execute mapping transformations. Expected outcomes are not test results.",
   "fixtures": [
     {
       "fixture_id": "JPOI-001",
       "scenario": "valid_nested_json_pointer",
       "expected_outcome": "PASS",
-      "acceptance_criterion": "A non-empty RFC 6901 pointer with valid tokens resolves against the pinned schema and record."
+      "acceptance_criterion": "A non-empty RFC 6901 pointer with valid tokens resolves against the pinned schema and record.",
+      "validation_layer": "syntax_and_resolution",
+      "pointer": "/source/metadata/title",
+      "document": {
+        "source": {
+          "metadata": {
+            "title": "Synthetic title"
+          }
+        }
+      },
+      "expected_value": "Synthetic title"
     },
     {
       "fixture_id": "JPOI-002",
       "scenario": "valid_escaped_tilde_and_slash",
       "expected_outcome": "PASS",
-      "acceptance_criterion": "Property names containing tilde/slash use ~0 and ~1 escapes and resolve exactly."
+      "acceptance_criterion": "Property names containing tilde/slash use ~0 and ~1 escapes and resolve exactly.",
+      "validation_layer": "syntax_and_resolution",
+      "pointer": "/labels/a~1b/~0name",
+      "document": {
+        "labels": {
+          "a/b": {
+            "~name": "Synthetic escaped value"
+          }
+        }
+      },
+      "expected_value": "Synthetic escaped value"
     },
     {
       "fixture_id": "JPOI-003",
       "scenario": "dotted_path_not_json_pointer",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "Dotted notation is rejected as a source/target field path."
+      "acceptance_criterion": "Dotted notation is rejected as a source/target field path.",
+      "validation_layer": "syntax",
+      "pointer": "source.metadata.title",
+      "document": {
+        "source": {
+          "metadata": {
+            "title": "Synthetic title"
+          }
+        }
+      }
     },
     {
       "fixture_id": "JPOI-004",
       "scenario": "invalid_tilde_escape",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "A tilde not followed by 0 or 1 is rejected."
+      "acceptance_criterion": "A tilde not followed by 0 or 1 is rejected.",
+      "validation_layer": "syntax",
+      "pointer": "/source/~2name",
+      "document": {
+        "source": {
+          "metadata": {
+            "title": "Synthetic title"
+          }
+        }
+      }
     },
     {
       "fixture_id": "JPOI-005",
       "scenario": "empty_root_pointer",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "The empty root pointer is not a field path for a mapping."
+      "acceptance_criterion": "The empty root pointer is not a field path for a mapping.",
+      "validation_layer": "syntax",
+      "pointer": "",
+      "document": {
+        "source": {
+          "metadata": {
+            "title": "Synthetic title"
+          }
+        }
+      }
     },
     {
       "fixture_id": "JPOI-006",
       "scenario": "wildcard_or_append_token",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "Wildcard tokens, implicit array traversal and '-' append token are rejected."
+      "acceptance_criterion": "Wildcard tokens, implicit array traversal and '-' append token are rejected.",
+      "validation_layer": "syntax",
+      "pointers": [
+        "/items/*/name",
+        "/items/-/name"
+      ],
+      "document": {
+        "items": [
+          {
+            "name": "zero"
+          },
+          {
+            "name": "one"
+          }
+        ]
+      }
     },
     {
       "fixture_id": "JPOI-007",
       "scenario": "array_index_leading_zero",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "Array indices use exact non-negative decimal indices without leading zeroes except 0."
+      "acceptance_criterion": "Array indices use exact non-negative decimal indices without leading zeroes except 0.",
+      "validation_layer": "array_resolution",
+      "pointer": "/items/01/name",
+      "document": {
+        "items": [
+          {
+            "name": "zero"
+          },
+          {
+            "name": "one"
+          }
+        ]
+      }
     },
     {
       "fixture_id": "JPOI-008",
       "scenario": "syntactically_valid_but_unresolved_target",
       "expected_outcome": "REJECT",
-      "acceptance_criterion": "A syntactically valid pointer that does not resolve in the pinned target schema/record is rejected."
+      "acceptance_criterion": "A syntactically valid pointer that does not resolve in the pinned target schema/record is rejected.",
+      "validation_layer": "resolution",
+      "pointer": "/target/missing/value",
+      "document": {
+        "target": {
+          "present": "here"
+        }
+      }
     }
   ]
 }

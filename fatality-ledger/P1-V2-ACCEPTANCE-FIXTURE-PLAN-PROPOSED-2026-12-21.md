@@ -164,7 +164,7 @@ The event/death/report/ledger/A/P distinctions in P1-007 are required. The paren
 
 ## 9. Current blockers exposed by fixture design
 
-1. Cohort/unit non-overlap cannot yet be proven without an explicit partition/membership representation.
+1. A proposed count-partition and allocation-cardinality model is now specified in tranche 2 §10; it remains a blocker until maintainer approval, JSON Schema encoding and executable positive/negative fixtures prove the invariants.
 2. D=0 allocation behavior requires maintainer decision.
 3. P checkpoint aggregate/unallocated arithmetic and transition quantity semantics need formal rules.
 4. Claim proposition and source-condition vocabularies need final enum/extension rules.
@@ -179,3 +179,29 @@ No fixture is yet executable against a frozen schema. This document is a test-de
 ## 10. Explicit non-actions
 
 No test runner, JSON Schema, validator, fixture data, migration script or dry run is created or executed by this plan. No canonical data, D/A/P values, exports or public pages change. PR #384 remains a draft proposal. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 11. Additional partition and allocation-cardinality fixtures (proposed)
+
+These cases are required by the tranche 2 §10 partition addendum. They are design scenarios, not executable tests, and remain blocked until the partition model is approved and encoded.
+
+| ID | Scenario | Expected result |
+|---|---|---|
+| PART-001 | Complete partition of individually evidenced fatality units whose total equals D | Pass; derived component total equals D. |
+| PART-002 | Mixed partition of individually evidenced units and a residual cohort, with evidence establishing pairwise disjointness and total equal to D | Pass; no unit/cohort overlap. |
+| PART-003 | Successor partition carries forward unchanged components and explicitly supersedes its predecessor | Pass; historical partitions are not jointly summed. |
+| PART-004 | Same-disposition allocation references both unit and cohort components, quantity equals component total | Pass. |
+| PART-005 | Two distinct cohort IDs have no evidence of disjointness | Block; IDs alone do not prove distinct deaths. |
+| PART-006 | Same component appears twice in one partition or in two concurrent active partitions | Reject/block; duplicate active membership. |
+| PART-007 | Fatality unit and cohort represent overlapping deaths | Block; partition disjointness is not established. |
+| PART-008 | Complete partition component total is below or above D | Reject; complete partition must equal D. |
+| PART-009 | Incomplete partition component total exceeds D, or D is unknown for arithmetic | Reject/block; no residual arithmetic from unknown D. |
+| PART-010 | Allocation references a component outside the decision's partition | Reject. |
+| PART-011 | One component is referenced by multiple allocations, including different dispositions | Reject; component may be assigned once per current decision. |
+| PART-012 | Allocation quantity differs from the exact total of its referenced components | Reject. |
+| PART-013 | Allocation references the derived unrepresented remainder | Reject; remainder is not a component or disposition. |
+| PART-014 | A cohort is split between accepted and pending/excluded dispositions without evidenced successor subcohorts | Reject/block; no partial cohort allocation. |
+| PART-015 | Complete allocation coverage is claimed against an incomplete, provisional or blocked partition | Reject/block. |
+| PART-016 | A cohort is replaced by two evidenced, mutually exclusive successor cohorts in a new partition, then allocated separately | Pass if all partition and decision arithmetic checks pass. |
+
+Every negative case must assert the exact stable error/block category, not merely a warning. These fixtures must not create synthetic person IDs or convert an unrepresented remainder into a cohort.

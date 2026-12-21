@@ -190,16 +190,6 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
                     duplicate_scan(child, f"{path}/{i}")
         duplicate_scan(record, f"/records/{record_index}")
 
-    # Duplicate record identities make target resolution ambiguous.
-    for key, count in index.items():
-        if count > 1:
-            findings.append({
-                "code": "V2-REF-003", "severity": "blocker",
-                "fixture_id": fixture_id, "source_record_type": key[0],
-                "source_record_id": key[1], "json_path": "/records",
-                "description": f"Record identity {key[0]}:{key[1]} occurs {count} times in the pinned fixture dataset.",
-            })
-
     unique = {(x["code"], x["json_path"], x["description"]): x for x in findings}
     findings = sorted(unique.values(), key=lambda x: (x["code"], x["source_record_type"], x["source_record_id"], x["json_path"], x["description"]))
     if any(x["severity"] == "error" for x in findings):

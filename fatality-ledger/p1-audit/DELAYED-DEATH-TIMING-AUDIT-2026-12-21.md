@@ -1,6 +1,6 @@
 # Delayed-death timing audit — 21 December 2026
 
-**Status:** Read-only, source-by-source review of the seven candidate delayed-death revisions (eight deaths) in the pinned 318-row implicit-revision inventory. This is not a v2 migration file and does not assign final revision kinds.
+**Status:** Read-only, source-by-source review of the nine candidate delayed-death revisions (ten deaths) in the pinned 318-row implicit-revision inventory. This is not a v2 migration file and does not assign final revision kinds.
 
 ## Finding
 
@@ -12,6 +12,8 @@ All seven candidates are supported as later deaths among people injured in the o
 | Dnipro railway station | +1 | Oct. 30, 05:17 official post | Oct. 30 | Included in 167→173 |
 | Chornomorsk market | +2, +1 | By 14:29; then 18:37 official update, Nov. 11 | null for both | All three later deaths excluded from 421 |
 | Chernihiv enterprises | +1 | Nov. 17, 09:11 official post | Nov. 17 | Included in running minimum on Nov. 17 |
+| Nova Vodolaha | +1 | Oct. 26, 17:22 Ukrinform | Exact date not stated | Included Oct. 27 |
+| Dymer | +1 | Nov. 24, 08:23 official post / UP | Nov. 24 | Included Nov. 24 |
 
 ## Source review notes
 
@@ -19,6 +21,8 @@ All seven candidates are supported as later deaths among people injured in the o
 - **Dnipro:** Hanzha's Oct. 30 official Telegram update and Ukrinform confirm the 40-year-old man died in hospital, taking the toll 14→15. The historical 167→173 bridge explicitly includes this +1.
 - **Chornomorsk:** Suspilne's chronology records one death initially, three by 14:29 after two hospital deaths, and four by 18:37. Kiper's 18:37 official update confirms the fourth. The three later hospital deaths are excluded from the historical 421 public subtotal.
 - **Chernihiv:** The City Council's 09:30 Nov. 17 bulletin says two men died at the scene and a third died in hospital; Ukrainska Pravda at 09:40 independently confirms the hospital death. The third death entered the running minimum on Nov. 17.
+- **Nova Vodolaha:** Ukrinform at 17:22 on Oct. 26 reports that 12-year-old Artem Koval died in a Kyiv hospital after injuries from the Oct. 19 park strike; OHCHR's October report independently confirms six civilians killed. The +1 entered P on Oct. 27. The actual death date is not stated in the accessible report and remains null.
+- **Dymer:** Tkachenko's official post and Ukrainska Pravda at 08:23 on Nov. 24 confirm that a 79-year-old woman rescued alive at 03:28 on Nov. 23 died in hospital on Nov. 24. The 11→12 increment entered P on Nov. 24.
 
 ## Timestamp integrity warning
 
@@ -39,6 +43,8 @@ The crosswalk records:
 - historical P treatment as a separately evidenced decision.
 
 The revision's `recorded_at` is not silently relabelled `ledger_recorded_at`. That semantic mapping needs a separate source/history review.
+
+The corrected nine-revision list represents ten deaths: three Lozova, one Dnipro, three Chornomorsk, one Chernihiv, one Nova Vodolaha and one Dymer.
 
 ## Source references
 

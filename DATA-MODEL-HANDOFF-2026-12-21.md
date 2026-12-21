@@ -482,3 +482,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Oct. 16 Kharkiv market: historical P=3 / current D=2, transition 95→98. Later official correction did not subtract one from the historical subtotal; preserve both values and do not adjust P retrospectively.
 - No canonical data or public totals changed.
 - Next initial-record cohort: Oct. 19 onward; keep the Oct. 14 and Oct. 16 one-death historical overstatements distinct.
+
+
+### P1 D backfill review: unmatched Sloviansk death at 517→518
+
+- Report: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md.
+- Candidate crosswalk: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.csv (companion CSV already present on main).
+- Interfax-Ukraine (Dec. 8, 11:13) and Novosti Donbas (Dec. 8, 08:34), both citing Donetsk OVA head Vadym Filashkin, support one resident killed in Sloviansk on Dec. 7; Novosti identifies a 51-year-old man. Two injuries are excluded.
+- P=517→518 +1 is evidence-supported, but no distinct canonical incident exists. Exact site and original Filashkin post URL remain unverified. No incident ID assigned and no canonical data changed.
+- Next: verify original Filashkin post and approve city-level D backfill before creating a record.

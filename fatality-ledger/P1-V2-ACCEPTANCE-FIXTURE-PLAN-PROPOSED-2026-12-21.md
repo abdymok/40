@@ -276,3 +276,10 @@ Current triage:
 - Blocked: SOBS-003 and SOBS-006 pending the issue-record schema and resolvable issue references; SOBS-009 pending a before/after append-only mutation harness; SOBS-010 pending explicit publication-time provenance so a validator can distinguish independently evidenced publication time from copied observation time.
 
 The fixture pack deliberately labels all data synthetic. No case has been executed, no result is reported as passed, and no canonical or production data has been used. The current transitional source-version fields are identified in the pack README as needing reconciliation in the consolidated schema.
+
+
+## 13. Shared infrastructure proposal — issue events and vocabulary registry
+
+A new design proposal has been added: [P1 v2 shared record infrastructure proposal](P1-V2-SHARED-RECORD-INFRASTRUCTURE-PROPOSAL-2026-12-21.md). It addresses the missing append-only `issue_event` family, immutable versioned vocabulary entries/release manifests, and explicit source publication-time provenance.
+
+The proposal defines fixture requirements for issue-event replay and mutation, vocabulary pinning and immutable meaning, and publication-time evidence/provenance. These are scenario requirements only; they are not yet approved, encoded as fixture JSON or executed. Do not treat proposed event kinds, registry fields or publication-time projections as frozen schema. See the [record-family inventory](P1-V2-RECORD-FAMILY-INVENTORY-2026-12-21.md) for dependencies and status.

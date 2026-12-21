@@ -102,25 +102,28 @@ Each `proposed_targets` item contains `target_record_type`, `target_field_path`,
 
 ## 4. Reassessment event — `record_type: reassessment`
 
-ID: `reassessment_id`, prefix `reas_`.
+ID: `reassessment_id`, prefix `reas_`. This contract implements previously approved migration Decision 51.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
 | `schema_version` | string | yes | `2.0`. |
 | `record_type` | string | yes | `reassessment`. |
 | `reassessment_id` | string | yes | Stable opaque `reas_` UUID. |
-| `affected_record_refs` | array[object] | yes | Exact typed references to incident/decision/checkpoint/contribution/claim as applicable. |
-| `prior_state_summary` | string | yes | Explicit prior finding/state, not a mutable pointer alone. |
-| `new_finding` | string | yes | What has changed or been newly established. |
-| `evidence_refs` | array[string] | yes | New/relevant evidence. |
-| `rationale` | string | yes | Reasoned assessment. |
-| `disposition` | enum | yes | `no_change`, `scope_redecision_required`, `P_correction_considered`, `other_action_required`. |
-| `new_scope_decision_id` | string or null | yes | Separate new decision if one has been made; never inferred from reassessment. |
-| `public_correction_id` | string or null | yes | Separate public correction if actually issued. |
+| `affected_record_refs` | array[typed_reference] | yes | Exact references to the assessment subject(s), incident and related records. |
+| `prior_assessment_ref` | typed reference | yes | Exact prior assessment; must resolve and remain immutable. |
+| `resulting_assessment_ref` | typed reference or null | yes | New assessment for `revised`/`superseded`; null for `affirmed`, `withdrawn` or `unresolved` unless a separate resulting assessment exists. |
+| `prior_state_summary` | string | yes | Explicit description of the prior finding/state. |
+| `new_finding` | string | yes | What has changed or has newly been established; explicit for `revised`/`superseded`, otherwise explains why the prior state stands, is withdrawn or remains unresolved. |
+| `evidence_refs` | array[typed_reference or evidence_locator] | yes | Exact supporting/contradicting evidence. |
+| `rationale` | string | yes | Reasoned disposition and limitations. |
+| `disposition` | enum | yes | `affirmed`, `revised`, `withdrawn`, `unresolved`, `superseded`. |
+| `new_scope_decision_id` | string or null | yes | Separate new scope decision if actually created; never inferred from reassessment. |
+| `public_correction_id` | string or null | yes | Separate public correction if actually published. |
+| `supersedes_reassessment_id` | string or null | yes | Prior reassessment in the same subject history; null for first. |
 | `recorded_at` | string | yes | Timestamp. |
 | `recorded_by` | string or null | yes | Actor if known. |
 
-A reassessment preserves prior state and does not itself alter D, A or P. It cannot contain a replacement checkpoint total. Any new scope allocation is a separate scope-decision record; any public correction is a separate P record.
+Dispositions mean: `affirmed` retains the prior assessment; `revised` records a changed assessment with a resulting assessment reference; `withdrawn` withdraws reliance on the prior assessment without deleting it; `unresolved` preserves uncertainty without a definitive replacement; `superseded` links a successor assessment and preserves the superseded one. A reassessment is distinct from source status, scope adjudication and any D/A/P update. It does not itself alter D, A or P. Invalid disposition transitions, missing assessment references, cycles or broken lineage fail validation. Any scope allocation or public correction is a separate record.
 
 ## 5. Public correction — `record_type: p_public_correction`
 
@@ -144,7 +147,7 @@ Original checkpoint remains unchanged. A correction is recorded only if actually
 
 ## 6. A certification record — `record_type: a_certification`
 
-ID: `acert_` + UUID.
+ID: `certification_id`, prefix `acert_`. This contract implements previously approved migration Decision 52. A certification is a reproducible calculation record, not a mutable total or a public P checkpoint.
 
 | Field | Type | Required | Contract |
 |---|---|---:|---|
@@ -152,19 +155,28 @@ ID: `acert_` + UUID.
 | `record_type` | string | yes | `a_certification`. |
 | `certification_id` | string | yes | Stable opaque `acert_` UUID. |
 | `state` | enum | yes | `not_calculated`, `provisional`, `blocked`, `certified`. |
-| `dataset_commit` | string | yes | Exact dataset/source commit. |
-| `scope_universe_ref` | string | yes | Exact definition/version of in-scope incident universe. |
-| `calculated_A` | integer or null | yes | Non-negative integer only when calculated; null otherwise. |
-| `calculation_method_ref` | string or null | yes | Exact calculation code/version. |
-| `blocking_issue_refs` | array[string] | yes | Open material blockers. |
-| `independent_review_ref` | string or null | yes | Independent review sign-off; required for certified. |
-| `reconciliation_report_ref` | string or null | yes | Exact independent D/A/P reconciliation report. |
-| `validation_report_refs` | array[string] | yes | Exact validator outputs. |
+| `dataset_commit` | string | yes | Exact immutable dataset/source commit. |
+| `scope_universe_ref` | string | yes | Exact versioned definition of the in-scope incident universe. |
+| `scope_decision_pins` | array[object] | yes | Exact current scope-decision IDs, incident IDs, content digests and approval status; only valid/current/approved decisions are eligible. |
+| `count_partition_pins` | array[object] | yes | Exact partition IDs, incident IDs, content digests, D snapshot and confirmed status for every eligible decision. |
+| `allocation_register` | array[object] | yes | Every included accepted allocation plus excluded/pending allocations, with decision/allocation IDs, disposition, quantity, component IDs and evidence pins. |
+| `unresolved_items` | array[object] | yes | Every unresolved/blocking item, linked record IDs, rationale and certification impact. |
+| `calculated_A` | integer or null | yes | Sum of accepted allocation quantities only; null if not calculated. |
+| `calculation_version` | string | yes | Exact calculation algorithm/version. |
+| `input_set_digest` | string | yes | Digest of exact pinned certification inputs. |
+| `result_digest` | string or null | yes | Digest of reproducible calculation result; null if not calculated. |
+| `blocking_issue_refs` | array[string] | yes | Open material issue IDs. |
+| `independent_review_ref` | string or null | yes | Independent review/sign-off record; required for certified. |
+| `independent_reproduction` | object or null | yes | Reviewer reproduction result from the same pinned input set, including reproduced A, input/result digests and match outcome; required for certified. |
+| `reconciliation_report_ref` | string or null | yes | Exact independent D/A/P reconciliation artifact. |
+| `validation_report_refs` | array[evidence_locator] | yes | Exact validator outputs. |
 | `certified_at` | string or null | yes | Required only when certified. |
 | `approved_by` | string or null | yes | Authorized approver; required only when certified. |
-| `rationale` | string | yes | State and limitations. |
+| `supersedes_certification_id` | string or null | yes | Prior certification replaced by this new certification. |
+| `invalidated_by_change_refs` | array[evidence_locator] | yes | Later material input changes that invalidate/reopen this certification. |
+| `rationale` | string | yes | State, exclusions, unresolved limits and certification conclusion. |
 
-Certification requires complete current adjudication of the defined in-scope universe; no unresolved scope/identity/attribution issue capable of changing A; required source reviews and material conflict dispositions; passing allocation arithmetic and integrity checks; independent D/A reconciliation; and pinned evidence/validation/sign-off. A numeric A may exist while certification remains blocked or provisional. Certification status never changes P and does not follow automatically from successful validation.
+Certification requires every eligible decision to be valid, current and approved and every bound partition to be confirmed. A equals accepted allocation quantities only. Excluded and pending quantities remain visible in the allocation register but do not contribute. Duplicate components or allocation IDs are rejected. The independent reviewer must reproduce the same A from identical pinned inputs and match both input and result digests. A change to the scope universe, decision, partition, allocation, evidence basis or calculation version invalidates the earlier certification; a new append-only certification is required. A numeric A may exist while state remains provisional/blocked. Certification is independent of P and cannot change public checkpoints or publication history.
 
 ## 7. Migration reconciliation report — `record_type: migration_reconciliation`
 

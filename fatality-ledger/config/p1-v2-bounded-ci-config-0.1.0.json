@@ -1,0 +1,64 @@
+{
+  "configuration_version": "0.1.0",
+  "scope": "bounded_ci_fixture_validation",
+  "validator_version": "p1-v2-bounded-ci-0.1.0",
+  "schema_bundle_version": "p1-v2-proposed-schema-bundle-2026-12-21",
+  "error_catalogue_version": "1.0.0",
+  "read_only": true,
+  "canonical_write_detected": false,
+  "executed_checks": [
+    "legacy_incident_ledger_validation",
+    "incident_csv_consistency",
+    "json_schema_draft_2020_12_meta_validation",
+    "embedded_record_structural_validation",
+    "issue_vocabulary_semantic_subset",
+    "json_pointer_semantic_subset",
+    "typed_reference_resolution_subset"
+  ],
+  "checks_required": [
+    "input_pin_integrity",
+    "legacy_incident_ledger_validation",
+    "incident_csv_consistency",
+    "schema_meta_validation",
+    "embedded_record_structural_validation",
+    "full_cross_record_reference_resolution",
+    "full_history_and_lineage_validation",
+    "full_domain_invariant_validation",
+    "authorization_and_release_gate_validation",
+    "migration_certification_and_rollback",
+    "append_only_storage_integrity",
+    "canonical_vocabulary_manifest_digest_verification",
+    "complete_acceptance_fixture_execution",
+    "deterministic_full_validation_result_digest"
+  ],
+  "checks_not_run": [
+    "full_cross_record_reference_resolution",
+    "full_history_and_lineage_validation",
+    "full_domain_invariant_validation",
+    "authorization_and_release_gate_validation",
+    "migration_certification_and_rollback",
+    "append_only_storage_mutation_proof",
+    "canonical_vocabulary_manifest_digest_verification",
+    "complete_acceptance_fixture_execution_322_scenarios_without_record_payload",
+    "source_observation_transitional_fixtures_10_excluded_pending_reconciliation",
+    "production_source_target_pin_verification",
+    "deterministic_full_validation_result_digest_canonicalization"
+  ],
+  "source_pin_globs": [
+    "fatality-ledger/fixtures/v2-evidence-model/*.json",
+    "fatality-ledger/schemas/*.schema.json"
+  ],
+  "fixed_source_paths": [
+    "fatality-ledger/incidents.json",
+    "fatality-ledger/incident-ledger.csv",
+    "scripts/validate_fatality_ledger.py",
+    "scripts/export_fatality_ledger.py",
+    "scripts/run_p1_v2_structural_fixtures.py",
+    "scripts/check_p1_v2_issue_vocabulary_fixtures.py",
+    "scripts/check_p1_v2_json_pointer_fixtures.py",
+    "scripts/check_p1_v2_typed_reference_fixtures.py",
+    "scripts/build_p1_v2_bounded_validation_report.py",
+    "requirements-v2-validation.txt",
+    ".github/workflows/validate-fatality-ledger.yml"
+  ]
+}

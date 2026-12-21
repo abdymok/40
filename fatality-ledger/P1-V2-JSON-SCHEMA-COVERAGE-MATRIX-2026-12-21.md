@@ -130,3 +130,8 @@ The tranche-three schema now defines `raw_value_capture` and applies it to all l
 ## Decision 153 — legacy mapping contract
 
 The tranche-three schema and field specification now apply the previously approved Decision 50: one-to-many destinations require individual justification/transformation/evidence/approval; many-to-one collisions require independent reconciliation; ambiguous collisions are rejected; transformations are deterministic, pure and testable; unmapped raw values remain exceptions; mapping cannot change identity, D, A, P or scope. Ten fixtures are authored. Exact path grammar and transformation DSL remain open.
+
+
+## Decision 154 — reassessment and A certification
+
+The tranche-three schema now encodes Decision 51's five explicit reassessment dispositions and Decision 52's pinned reproducible A-certification inputs, allocation register, excluded/pending visibility, digests and independent reproduction. Ten fixtures are authored; semantic checks for currentness, approval, deduplication and reproduction remain unexecuted.

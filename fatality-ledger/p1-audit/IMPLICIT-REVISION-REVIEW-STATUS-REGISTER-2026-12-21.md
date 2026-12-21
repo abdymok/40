@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 58 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 164 dated initial records require review against earlier P checkpoints and the source evidence.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. The current P inventory contains explicit named transitions for 64 of the 217 dated initial records: three in the 148→167 historical bridge, 42 in the post-421 inventory through 609, eight matched in the Oct. 26–28 bridge (P=137→148), and five matched in the Oct. 29 bridge (P=148→173), plus six matched in the Nov. 5 checkpoint cohort (P=225→229 and 230→236). Those matches are not automatically the initial-record quantity where the same incident also has later toll revisions. The remaining 164 dated initial records require review against earlier P checkpoints and the source evidence.
 
 ### 56 ordinary numeric increases
 
@@ -75,3 +75,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Three subsequent revisions separately add P=3: Dnipro 13→14 (+1 at 165→167), Dnipro 14→15 (+1 at 167→173), Kremenchuk 2→3 (+1 at 165→167). Thus the five incidents contribute P=25 through Oct. 30, without double-counting initial totals.
 - Izium's fifth public-health employee death is not in P through 421; the separate 59-year-old Izium fatality is not in 148→173 and later inclusion remains unestablished. Both remain null-dated.
 - Updated five initial-record review rows and ten status-register rows. No canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+### P1 initial-record P matching — Nov. 5 checkpoint cohort (six records completed)
+
+- Report/crosswalk: INITIAL-RECORD-NOV5-P-MATCH-2026-12-21.md and .csv.
+- Six initial records match P=8: five late-reported Oct. 30–31 incidents contribute six deaths at 230→236 (Nov. 5); the separate Nov. 1 Komyshuvakha police-vehicle incident contributes two delayed deaths at 225→229 (Nov. 5).
+- The 225→229 +4 is decomposed into Komyshuvakha 40→42 (+2) and the two police officers (+2). The Komyshuvakha revision row was updated separately.
+- The separate Oct. 31 Sloviansk incident is not in 230→236; later P inclusion remains unresolved and its effective date stays null.
+- Updated six initial-record review rows and eight revision-status rows. No canonical data or public outputs changed.

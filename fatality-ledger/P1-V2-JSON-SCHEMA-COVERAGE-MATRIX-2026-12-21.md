@@ -47,10 +47,12 @@ This matrix prevents structural-schema work from being mistaken for completion o
 1. `schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json` — six families: source, source_version, source_observation, claim, claim_source_link, claim_assessment.
 2. `schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json` — three families: source_relationship, source_assessment, incident_identity_decision.
 3. `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` — ten migration-report output variants; these are reports, not ledger record families.
+4. `schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json` — seven tranche-two ledger families.
+5. `schemas/p1-v2-publication-attempt-1.0-proposed.schema.json` — append-only publication-attempt events.
 
 ## Status and limits
 
-- Sixteen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- Seventeen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
@@ -71,3 +73,8 @@ The tranche-2 P-transition identifier is `ptrans_` and its arithmetic field is `
 ## Decision 147 reconciliation
 
 `publication_attempt` is a separate append-only event family (`pubatt_`). It is the release-attempt and authorization-verification audit trail; `p_transition` remains arithmetic/lineage only. See Decision 147 and tranche-2 §14. Its state sequencing and commit-time authorization binding require semantic validation.
+
+
+## Tranche-two and publication-attempt additions
+
+The tranche-two schema covers seven families: fatality_unit, count_cohort, scope_decision, p_checkpoint, p_contribution, p_transition and timing_assertion. The publication-attempt schema covers the separate `publication_attempt` event family. Fourteen tranche-two and eight publication-attempt synthetic scenarios are authored; all remain NOT_RUN. The tranche-two count-cohort schema does not prove cohort/unit non-overlap; that remains a semantic validation blocker until the partition model is executable.

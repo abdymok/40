@@ -402,3 +402,22 @@ Approved record principles:
 **Still open for full specification:** exact JSON fields, evidence threshold for individualization, cohort basis vocabulary, allocation-reference cardinality, lineage structure and validation rules.
 
 **Scope boundary:** Decision 22 approves record principles only. No production units/cohorts/IDs, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 20. Decision 23 — claim-level evidence model
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- One source may support multiple distinct claims.
+- Each claim identifies the proposition supported: for example, a death, quantity, identity, event date or incident attribution.
+- Claim-to-source links identify the supporting passage or source location where available; unavailable precision remains unknown.
+- Conflicting claims remain separately visible and attributable, without silent selection, averaging or manufactured consensus.
+- A source record or source count alone does not establish claim truth, sufficiency or acceptance.
+- Scope decisions, fatality units, count cohorts and other adjudications link to the relevant claims.
+- Evidence references resolve to preserved source records; unresolved references remain explicit.
+
+**Still open for full specification:** exact claim fields and IDs, source-location representation, claim status vocabulary, link cardinality, conflict-resolution workflow and validation.
+
+**Scope boundary:** Decision 23 approves principles only. No production claim records, source changes, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

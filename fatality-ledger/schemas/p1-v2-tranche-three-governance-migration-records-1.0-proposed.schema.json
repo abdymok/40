@@ -2092,7 +2092,17 @@
           "then": {
             "properties": {
               "scope_decision_pins": {
-                "minItems": 1
+                "minItems": 1,
+                "items": {
+                  "properties": {
+                    "decision_state": {
+                      "const": "adjudicated"
+                    },
+                    "approval_status": {
+                      "const": "approved"
+                    }
+                  }
+                }
               },
               "count_partition_pins": {
                 "minItems": 1
@@ -2134,6 +2144,16 @@
               },
               "blocking_issue_refs": {
                 "maxItems": 0
+              },
+              "unresolved_items": {
+                "type": "array",
+                "items": {
+                  "properties": {
+                    "certification_impact": {
+                      "const": "non_blocking"
+                    }
+                  }
+                }
               }
             }
           }

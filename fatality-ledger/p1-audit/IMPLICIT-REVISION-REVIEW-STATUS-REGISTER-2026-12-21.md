@@ -7,8 +7,8 @@
 | Candidate workstream | Rows |
 |---|---:|
 | Initial record entries | 249 |
-| Ordinary numeric increases | 56 |
-| Delayed-death revisions | 9 |
+| Ordinary numeric increases | 55 |
+| Delayed-death revisions | 10 |
 | Downward count corrections | 3 |
 | Same-value source/location correction | 1 |
 | **Total** | **318** |
@@ -23,7 +23,7 @@ All 249 are structurally identified as first entries in their incident histories
 
 ### 55 ordinary numeric increases
 
-All 56 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; their P membership/quantity dispositions are now matched to the checkpoint sequence, including the previously open 13 master-map rows. Fourteen have null effective dates; the null-date review classifies seven as interim/superseded and seven as historical exclusions, with no independent P addition established. Legacy effective dates remain evidence inputs, not automatic P certifications.
+All 55 are inventoried in the ordinary-increase crosswalk. Forty-two have non-null legacy effective dates and are represented in the 42-row master P attribution map; their P membership/quantity dispositions are now matched to the checkpoint sequence, including the previously open 13 master-map rows. Thirteen have null effective dates; the null-date review classifies the ordinary-increase cases among interim/superseded and historical exclusions, with no independent P addition established. Legacy effective dates remain evidence inputs, not automatic P certifications.
 
 ### Ten delayed-death revisions / eleven deaths
 

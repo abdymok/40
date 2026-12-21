@@ -631,3 +631,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Dymer later recovery chain adds +4 at 391→395 and +1 at 407→408; final D=12/P=12 by Nov. 24. Do not re-add initial two bodies.
 - Stepaniivka, Dnipro and Sloviansk records with Nov. 23 public dates remain for the next checkpoint mapping.
 - Nine initial-record rows and seventeen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+### P1 initial-record P matching — Nov. 23–26 cohort (18 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV23-26-P-MATCH-2026-12-21.{md,csv}.
+- Eighteen initial records (entry values D=25) match P=25 across 395→421. Contributions include Sloviansk 2 + Stepaniivka 1; Zaporizhia clinic 3; two separate Nikopol deaths; Zaporizhia residential 2 + Kramatorsk evacuation vehicle 2; Korosten, Bila Tserkva, Odesa district, Podilsk, Fedorivka, Sumy car, Seredyno-Budska delayed death, Malyn, Kharkiv Novobavarsky 2, Sloviansk Nov. 25, and Dovzhyk 2.
+- Sloviansk Nov. 22 cumulative toll is 2 at395→398, +3 at430→433, +5 at470→475; final P=10 through Dec. 2.
+- Dymer +4 at391→395 and +1 at407→408 complete the 391→421 +30 bridge alongside these 18 initial records.
+- Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: review the four remaining dated initial records, the post-421 transitions, and the unresolved partial-inclusion exceptions before closing P1.

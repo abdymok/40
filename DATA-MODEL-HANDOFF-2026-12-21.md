@@ -458,3 +458,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The minibus sixth death is a separate 557→558 +1 on Dec. 12; the 20 municipal-bus deaths are a distinct incident. Aggregate 525→557 is summary only, not additive to components.
 - No canonical data changed.
 - Next: investigate the unmatched P=517→518 Sloviansk death; no incident ID should be invented.
+
+
+### P1 D backfill review: unmatched Sloviansk death at 517→518
+
+- Report: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.md.
+- Candidate crosswalk: fatality-ledger/p1-audit/P-517-518-SLOVIANSK-D-BACKFILL-REVIEW-2026-12-21.csv.
+- Interfax-Ukraine (Dec. 8, 11:13) and Novosti Donbas (Dec. 8, 08:34), both citing Donetsk OVA head Vadym Filashkin, support one resident killed in Sloviansk on Dec. 7; Novosti identifies a 51-year-old man. Two injuries are excluded.
+- P=517→518 +1 is therefore evidence-supported, but no distinct canonical incident exists. Exact site and original Filashkin post URL remain unverified. No incident ID assigned and no canonical data changed.
+- Next: verify original Filashkin post and approve city-level D backfill before creating a record.

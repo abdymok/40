@@ -146,22 +146,22 @@ The approved Decision 30 fixture set also requires the specific P1 edge cases: p
 
 ## 7. Ten migration reports — dependency and readiness check
 
-The proposal §8 repeats the ten required report titles. Their existence as a list is not equivalent to complete report specifications. Each needs an owner, pinned inputs, record-level output shape, pass/fail criteria, exception handling and retained artifact identity.
+The ten report titles have now been expanded into proposed row-level output contracts in `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`, with a companion structural JSON Schema at `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`.
 
-| # | Required report | Schema dependency | Readiness |
-|---:|---|---|---|
-| 1 | Source pin report | Source/export identity, commit/blob hashes, D/A/P baseline | provisionally specified; exact artifact contract open |
-| 2 | Incident preservation report | Incident ID mapping and duplicate/omission detection | provisionally specified; exact reconciliation output open |
-| 3 | Revision map | Revision annotation and legacy revision crosswalk | provisionally specified; row-level crosswalk complete; semantic map approval and report contract open |
-| 4 | Null effective-date report | Legacy mapping/exception record | not yet specified |
-| 5 | Partial-inclusion report | P contribution/checkpoint evidence and row-level crosswalk | source facts identified; output contract open |
-| 6 | Historical P inventory | Checkpoint, contribution, aggregate component and publication evidence records | not yet specified |
-| 7 | Indeterminacy/exception report | Unresolved issue register and claim/decision links | not yet specified |
-| 8 | Delayed-death timing report | Timing sidecar and Zimin linkage | blocked on timing contract and correction of injury wording in PR #383 |
-| 9 | Before/after arithmetic report | D/A/P definitions, certification state and reconciliation report | not yet specified |
-| 10 | Compatibility report | Version/consumer mapping, paths, validators and release pin | provisionally specified; detailed compatibility matrix open |
+| # | Required report | Logical/output contract | Structural schema | Execution |
+|---:|---|---|---|---|
+| 1 | Source pin report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 2 | Incident preservation report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 3 | Revision map | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 4 | Null effective-date report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 5 | Partial-inclusion report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 6 | Historical P inventory | checkpoint and component row types specified | proposed schema branch | NOT RUN |
+| 7 | Indeterminacy/exception report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 8 | Delayed-death timing report | specified in proposed report contract; injury tracking excluded | proposed schema branch | NOT RUN |
+| 9 | Before/after arithmetic report | specified in proposed report contract | proposed schema branch | NOT RUN |
+| 10 | Compatibility report | specified in proposed report contract | proposed schema branch | NOT RUN |
 
-No report is certified complete by this review.
+This advances the ten reports beyond name-only placeholders. It does not certify the report schemas or reports as complete: cross-report arithmetic, source-pin existence, row uniqueness, temporal semantics, controlled-vocabulary pins, exact consumer inventory, stable error codes and executable acceptance checks remain outside the structural JSON Schema and must be implemented and tested. No report has been generated or executed by this specification work.
 
 ## 8. Priority closure plan
 
@@ -196,7 +196,7 @@ The following straightforward document-level findings were corrected on the sche
 - Duplicate Decision 27 log headings were consolidated into one approval record, preserving the combined requirements.
 - Proposal §9 now identifies Decisions 1–10 as the original baseline and acknowledges Decisions 11–32; the earlier completeness audit is explicitly superseded by this review.
 
-The injury-wording defect in the parent migration contract remains open and must be corrected through PR #383's own approval path. This batch does not close any field-level schema requirement, revision crosswalk, report specification or independent-review gate. Decision 32 remains FAIL / NOT YET COMPLETE.
+The two injury-oriented references in the parent migration contract were corrected on PR #383 and re-fetched with no remaining injury references. This wording correction does not close any field-level schema requirement, revision crosswalk or independent-review gate. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 
 ## 11. Decision 33 — source and source-version coverage update

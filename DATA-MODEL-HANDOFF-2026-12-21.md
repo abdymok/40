@@ -782,3 +782,8 @@ Nine further ordinary-increase revisions were checked against contemporaneous or
 ### Ordinary-increase source review batch 2 — Dec. 21
 
 Six further revisions were checked against contemporaneous reports: Darnytsky 1→2, Lutsk 3→4 and 4→6, Sloviansk 1→6 and 6→9, and Komyshuvakha 42→43. The source URLs and notes are preserved row-by-row. Of the 55 ordinary increases, 47 are now source-content reviewed and eight remain row-inventoried. P dispositions remain unchanged.
+
+
+### Ordinary-increase source-review closeout — Dec. 21
+
+All 55 ordinary numeric increases have now been source-content reviewed against contemporaneous reports. The final eight checks covered Pryluky 18→19, 19→20 and 20→22; Kyiv Desniansky 1→2 and 2→3; Zaporizhia Dec. 2 2→4 and 4→5; and Obolon Oasis mall 3→4. Source URLs and row-level notes are preserved in the proposed map and status register. This closes the source-content review for all 69 non-initial revisions (55 ordinary increases, 10 delayed-death revisions, three decreases and one same-value correction). The 249 initial entries remain structurally classified but not comprehensively source-content re-audited.

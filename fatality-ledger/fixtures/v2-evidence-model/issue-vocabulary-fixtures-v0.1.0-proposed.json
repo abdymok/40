@@ -606,7 +606,7 @@
           "inclusion_notes": "Use only where the stated definition applies.",
           "exclusion_notes": "Do not infer from adjacent status or unrelated metadata.",
           "status": "deprecated",
-          "introduced_in": "vocab-release-0.1.0",
+          "introduced_in": "vocab-release-0.0.9",
           "supersedes_entry_id": null,
           "approval_ref": "maintainer-approval-2026-12-21",
           "recorded_at": "2026-01-01T00:00:00Z",

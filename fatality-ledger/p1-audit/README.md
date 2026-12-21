@@ -91,7 +91,7 @@ Created a complete 318-row proposed map:
 
 Proposed counts: 249 initial_record; 55 fatality_count_increase; ten delayed_death; three fatality_count_decrease; one source_evidence_update. All rows remain PROPOSED_NOT_APPROVED.
 
-The 55 ordinary upward revisions are split by source review: 41 source-content reviewed; 14 have only row inventory/reason/source references and require source-content review before migration. The Korabelny REV-002 has been moved to delayed_death after source verification and is now included in the ten-row timing crosswalk.
+The 55 ordinary upward revisions are split by source review: 47 source-content reviewed; eight have only row inventory/reason/source references and require source-content review before migration. The Korabelny REV-002 has been moved to delayed_death after source verification and is now included in the ten-row timing crosswalk.
 
 The eight event-date corrections in the 61-row null-effective-date review already have explicit legacy revision_type=event_date and are outside the 318 implicit-type map. Keep their classification separate.
 
@@ -101,3 +101,8 @@ This map is a proposal, not an approved migration mapping. It changes no canonic
 ### Source-review batch — nine ordinary increases verified, Dec. 21
 
 The row-level status register and proposed semantic map now record contemporaneous-source checks for nine further increases: Pryluky 14→16 and 16→18; Kramatorsk bus 12→30 and 30→33 (the 30/33 conflict is retained); Solomiansky shop 2→3; Zaporizhia Oct. 10 20→23; Kyiv Holosiivsky 1→2; Kharkiv bus station 3→6; and Nova Vodolaha 3→6. Source URLs and review notes are preserved per row. This brings the 55 ordinary increases to 41 source-content-reviewed and 14 still row-inventoried. No P membership or canonical data was changed by this source review.
+
+
+### Source-review batch 2 — six more ordinary increases verified, Dec. 21
+
+Additional contemporaneous reporting was checked for Darnytsky 1→2, Lutsk 3→4 and 4→6, Sloviansk 1→6 and 6→9, and Komyshuvakha 42→43. URLs and review notes are preserved in the row-level status register and proposed semantic map. The ordinary-increase source review now stands at 47/55, with eight still row-inventoried. P dispositions remain unchanged.

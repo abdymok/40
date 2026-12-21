@@ -296,3 +296,17 @@ The maintainer approved the issue-event and immutable vocabulary registry/releas
 - IVOC-011–012: reject in-place meaning mutation; accept a new code with explicit supersession.
 
 All cases declare `execution_status: NOT_RUN`. These are authored fixtures, not executed tests. The event-specific `change` payload schemas, exact vocabulary manifest schema, canonicalization/hash rules and stable validator error codes remain open. The publication-time provenance design is also still open and is not covered by the approval above.
+
+
+## 15. Publication-time provenance fixture pack
+
+A separate proposal and ten synthetic scenarios have been authored:
+
+- `PUBTIME-001–002`: preserve date-only precision and explicit timestamp offsets.
+- `PUBTIME-003`: unknown publication time; do not substitute observation time.
+- `PUBTIME-004–005`: retain conflicting assertions and corroborating links.
+- `PUBTIME-006`: append a correction without erasing the earlier assertion.
+- `PUBTIME-007–008`: reject cross-source evidence and block claims without exact evidence links.
+- `PUBTIME-009–010`: preserve precision conflicts and distinguish first publication from correction/republication.
+
+The proposed model is claim-only, using a `publication_time` claim and linked `timing_assertion`; source-level publication fields become read-only projections or are omitted from the canonical source record. This remains awaiting maintainer approval. All ten fixtures are synthetic and `NOT_RUN`.

@@ -2,7 +2,7 @@
 
 **Status:** Reconciled technical proposal for maintainer review; not an approved schema and not implementation.  
 **Prepared:** 21 December 2026  
-**Branch:** `p1-v2-migration-contract-2026-12-21`  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Related proposal retained unchanged:** `P1-SCHEMA-V2-DESIGN-2026-12-21.md`  
 **Governing contract:** `P1-V2-MIGRATION-CONTRACT-PROPOSED-2026-12-21.md`  
 **Decision log:** `P1-V2-MIGRATION-DECISION-LOG-2026-12-21.md`
@@ -134,7 +134,7 @@ Allocation quantities are positive integers. An allocation may refer to stable f
 
 For complete coverage, accepted + excluded + pending quantities must equal D exactly. For incomplete coverage, allocated quantities must not exceed D; the remaining quantity is exposed as unallocated/incomplete, not silently assigned to any disposition. A is the sum of accepted quantities in the current valid adjudications only. Pending, excluded and unallocated quantities do not contribute to A.
 
-**Decision history:** each adjudication version needs a stable decision ID, decision timestamp, rationale, evidence references and optional supersedes link. Preserve every prior decision. The exact physical mechanism (embedded immutable history or append-only decision sidecar plus a current incident projection) remains an explicit schema-design choice; whichever is selected must avoid conflicting duplicate authorities and must be validator-enforced.
+**Decision history (approved design choice 1):** each adjudication version has a stable decision ID, decision timestamp, rationale, evidence references and optional `supersedes_decision_id`. The authoritative history is an append-only JSONL sidecar, proposed path `fatality-ledger/scope_decisions.jsonl`. Each incident carries `current_decision_id` plus the readable current allocation projection in `scope_adjudication`; that projection is a cache/view of the referenced authoritative decision, not a second authority. A decision is never edited in place: a changed adjudication appends a new decision and points to the prior decision it supersedes. Validators must check unique decision IDs, valid incident references, supersedes-chain integrity, and exact agreement between the incident's current pointer/projection and the latest applicable decision. This is a design approval only; the production sidecar, incident fields and validators remain unimplemented pending the remaining schema and implementation gates.
 
 Do not infer civilian/non-combatant status from age, occupation, silence, location or incident category. The scope rule and evidence must support the decision.
 
@@ -274,7 +274,7 @@ Every fixture must assert both the expected preserved state and the prohibited i
 
 The six migration-contract decisions are approved. They do **not** approve this exact schema. The following technical choices need review before schema approval:
 
-1. **Decision history storage:** embedded immutable decision history versus append-only decision sidecar plus a current incident projection.
+1. **Decision history storage — APPROVED (21 December 2026):** append-only `fatality-ledger/scope_decisions.jsonl` is authoritative; each incident stores a pointer to its current decision and a readable current allocation projection. The projection is not a competing authority. See the schema decision log.
 2. **Incomplete allocation representation:** confirm the distinction between complete partition, explicit pending allocation and unallocated remainder; never invent a residual disposition.
 3. **P checkpoint representation:** settle how checkpoint-level aggregate carry-forward and incident-level inclusion assessments are represented without turning unknown membership into zero.
 4. **P contribution granularity:** confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.

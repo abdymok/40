@@ -1,0 +1,138 @@
+# V2 SHARED RECORD INFRASTRUCTURE — PROPOSAL
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** DESIGN PROPOSAL — NOT APPROVED AS NORMATIVE SCHEMA; NOT IMPLEMENTED
+
+## Purpose
+
+Close cross-cutting gaps exposed by the source-observation fixture pack and the field-level tranche review. This proposal defines (A) append-only issue history, (B) versioned vocabulary registry records, and (C) provenance for source publication-time assertions. It is a design proposal only. It creates no production records, does not change D/A/P, and does not authorize migration, validators, merge or release.
+
+## 1. Issue state versus issue history
+
+The existing tranche-3 `issue` record is the stable identity/current projection for one unresolved question or blocker. It MUST NOT be rewritten in place to conceal earlier states. Every lifecycle change is represented by a separate immutable `issue_event` record. The current issue state is a projection of the ordered event chain, not a mutable field trusted independently of that chain.
+
+### 1.1 Issue record — retained identity and initial projection
+
+Keep the existing `issue` record family and its `issue_id` (`iss_` UUID). Clarify that fields describing current state (status, materiality, affected gates, resolution data) are a projection only. The authoritative history is the set of issue events. If a materialized issue projection is stored, it MUST be reproducible from the event chain and carry the terminal event ID/hash.
+
+### 1.2 Issue-event record — `record_type: issue_event`
+
+Identifier: `issue_event_id`, prefix `issev_` + canonical lowercase UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0` for this proposed schema release. |
+| `record_type` | string | yes | Literal `issue_event`. |
+| `issue_event_id` | string | yes | Stable, unique, never reused. |
+| `issue_id` | string | yes | Existing `iss_` identity. |
+| `sequence` | integer | yes | Positive, contiguous within one issue, beginning at 1. |
+| `event_kind` | string | yes | Versioned vocabulary: `opened`, `triaged`, `materiality_changed`, `gate_scope_changed`, `evidence_added`, `resolution_proposed`, `resolved`, `reopened`, `superseded`. |
+| `occurred_at` | string or null | yes | RFC 3339 timestamp if evidenced; null only for unknown historical event time. |
+| `recorded_at` | string | yes | Ledger recording time; not substituted for occurred_at. |
+| `actor_id` | string or null | yes | Authenticated actor if known; historical unknown remains null and is flagged where material. |
+| `prior_event_id` | string or null | yes | Previous event for this issue; null only for sequence 1. |
+| `change` | object | yes | Event-specific typed payload describing only fields changed; must not be an untyped arbitrary patch. |
+| `evidence_refs` | array[string] | yes | Evidence/decision references supporting the event; empty only for a purely procedural event with rationale in change payload. |
+| `rationale` | string | yes | Reason for the state transition. |
+| `event_hash` | string or null | yes | SHA-256 over canonical event content excluding this field; null only before hash computation in authoring fixtures. |
+
+### 1.3 Issue-event invariants
+
+1. Each issue has exactly one sequence-1 `opened` event; no other event kind may initialize an issue.
+2. Event sequence is contiguous and prior_event_id points to the immediately preceding event for the same issue. No branches, cycles, gaps or cross-issue links.
+3. Events are append-only. Corrections are represented by a later corrective event, never by mutation/deletion of an earlier event.
+4. `resolved` requires resolution evidence or an explicit decision reference and a reasoned resolution payload. `reopened` requires new evidence or an identified failure of the prior resolution.
+5. `superseded` requires a reference to the replacement issue; it does not erase the superseded issue or its history.
+6. A projection is valid only when it is derived from the unique terminal event. A stored projection that disagrees with replay is invalid.
+7. Event occurrence time and ledger recording time are separate. Missing historical occurrence time remains null; it is not backfilled from recorded_at.
+8. Issue events do not themselves adjudicate a claim, decide scope, allocate deaths, change D/A/P, or authorize migration/release.
+9. A materiality/gate change must explicitly state old and new values and rationale. Gate removal cannot be inferred from issue resolution without the resolving event's explicit payload.
+10. Event hash canonicalization and actor authentication depend on the shared integrity/security contracts and remain prerequisites to production use.
+
+## 2. Vocabulary registry
+
+Free-text enum-like values scattered across record families are not governable. Introduce a versioned `vocabulary_registry` record family and a pinned vocabulary manifest for each dataset/schema release.
+
+### 2.1 Vocabulary entry — `record_type: vocabulary_entry`
+
+Identifier: `vocab_entry_id`, prefix `vocab_` + canonical lowercase UUID.
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | Literal `vocabulary_entry`. |
+| `vocab_entry_id` | string | yes | Stable immutable entry ID. |
+| `vocabulary_name` | string | yes | Stable namespace, e.g. `source_condition`, `proposition_type`, `issue_event_kind`. |
+| `code` | string | yes | Stable machine code within vocabulary_name. |
+| `definition` | string | yes | Normative meaning, not just a synonym. |
+| `scope` | string | yes | Records/fields to which code applies. |
+| `inclusion_notes` | string | yes | When the code is appropriate. |
+| `exclusion_notes` | string | yes | Similar cases that must use another code or remain unknown. |
+| `status` | string | yes | `active`, `deprecated`, `retired`. Retired codes remain resolvable for historical data. |
+| `introduced_in` | string | yes | Vocabulary release identifier. |
+| `supersedes_entry_id` | string or null | yes | Explicit successor lineage; does not rewrite prior code meaning. |
+| `approval_ref` | string | yes | Maintainer decision/change record authorizing definition or change. |
+| `recorded_at` | string | yes | Ledger recording timestamp. |
+| `recorded_by` | string or null | yes | Actor if known. |
+
+### 2.2 Vocabulary release manifest
+
+A dataset/schema release MUST pin an immutable manifest listing each vocabulary namespace, release version, included entry IDs and canonical content hash. A record is validated against the pinned release, not whatever happens to be the latest registry. Adding a code requires a new vocabulary release and explicit approval; it must not silently alter the meaning of an existing code. Deprecated/retired codes remain valid for historical records under their original pinned release. Migration of unknown legacy values preserves the raw value and creates an issue/exception; it does not coerce the value to `other` without an explicit approved mapping.
+
+### 2.3 Registry invariants
+
+- Code uniqueness is scoped to vocabulary_name and release; entry IDs are globally unique.
+- A code's normative meaning is immutable. Meaning changes require a new code and a supersession relation, not editing the old definition.
+- The schema/fixture pack pins the exact vocabulary release and hash.
+- Unknown codes fail validation for a pinned release unless explicitly preserved as raw legacy data in a migration exception.
+- Registry records are not an excuse to add unbounded free text to operational fields; extension is governed and reviewable.
+
+## 3. Source publication-time provenance
+
+The source record currently carries `published_at` and `published_date` but does not say which retained evidence supports them. Add explicit provenance rather than relying on timestamp resemblance or observation time.
+
+Proposed additions to `source`:
+
+- `publication_time_claim_id`: string or null, reference to a claim whose proposition type is `publication_time` and which states the publication date/time with its supported precision.
+- `publication_time_status`: `asserted`, `unknown`, or `disputed`, derived from the current assessment chain for that claim; it is a projection, not independent evidence.
+
+The publication-time claim must link through one or more claim-source-link records to exact source versions and locators. If no publication-time evidence exists, both published fields remain null and status is unknown. A source observation timestamp MUST NOT be copied into a publication field absent independent evidence. If sources conflict, preserve competing claims and mark disputed/unresolved; do not choose the earliest/latest by default. A date-only assertion must remain date-only. This proposal requires updating the proposition vocabulary with `publication_time` and defining whether the published fields are materialized projections or removed in favor of the claim.
+
+## 4. Cross-family reference rules
+
+- Every typed reference includes both record_type and record_id when represented as an object; string-only references are allowed only where the target family is fixed by field definition.
+- All references resolve within one pinned dataset/release unless explicitly retained as unresolved migration exceptions.
+- Issue references are not interchangeable with evidence claims. An issue records uncertainty/process; a claim records an evidence-assessable proposition.
+- Vocabulary-entry references are pinned by vocabulary release; records must not depend on mutable latest-registry lookups.
+- Source observations link to a source and optionally one source version. Publication-time claims link to exact source versions, never to an unversioned mutable URL alone.
+
+## 5. Fixture requirements
+
+Author synthetic fixtures for:
+
+- issue open → triage → evidence added → resolution, with exact replayed terminal projection;
+- issue reopen after new contradictory evidence;
+- issue event sequence gap, duplicate sequence, wrong prior_event_id and cross-issue prior reference;
+- mutation/deletion of an earlier event detected by before/after integrity harness;
+- projection disagreement with event replay;
+- missing resolution evidence and unauthorized gate removal;
+- vocabulary code valid under pinned release, unknown code rejected, deprecated historical code accepted under its pinned release;
+- attempted in-place meaning change rejected; new code with explicit supersession accepted;
+- source publication date/time supported by a precise claim locator;
+- publication time unknown, conflicting, date-only, and observation-time substitution rejected/blocked.
+
+These are scenario requirements, not executed tests. Stable error codes, exact JSON Schema, event canonicalization and authenticated actor model remain to be defined.
+
+## 6. Open decisions / dependencies
+
+1. Approve or revise the issue-event record family and event-kind semantics.
+2. Approve or revise the vocabulary-entry and immutable release-manifest model.
+3. Decide whether source publication time remains a source-level projection or is represented solely by claims.
+4. Define event payload schemas per event_kind; arbitrary JSON patch payloads are prohibited.
+5. Define canonical serialization, event hashing, actor authentication and storage-layer immutability.
+6. Define whether all legacy issue states can be reconstructed from evidence or must begin with an explicit legacy-import event and unknown prior history.
+7. Add the required new fixture pack and exact error-code catalogue only after these contracts are approved.
+
+## 7. Non-actions
+
+No production issue/event/vocabulary/claim records are created. No source metadata, D/A/P, validators, migration scripts, public outputs, branches outside the proposal branch, merge or release are changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.

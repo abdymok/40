@@ -384,3 +384,17 @@ The following historical-publication principles are approved:
 - Never infer historical P membership or contribution from D, A, event dates, arithmetic residuals or current incident status.
 
 **Scope boundary:** This approves historical P representation principles only. Exact checkpoint, contribution, correction and aggregate-component fields; transition semantics; and validation rules remain field-level specification work. No historical checkpoint values or memberships are being changed or certified by this decision. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 16. P checkpoint transitions, withdrawals and corrections — APPROVED (21 December 2026)
+
+The following publication-history rules are approved:
+
+- Each published checkpoint is immutable. A later publication is represented by a new checkpoint, not by overwriting the earlier one.
+- Additions and withdrawals are explicit, separately typed and evidenced transitions between identified checkpoints.
+- A correction to a previously published P figure is a distinct, linked correction record. Preserve the original checkpoint and its originally published figure; record the correction and corrected publication separately.
+- Each transition identifies its source checkpoint, resulting checkpoint and supporting evidence.
+- An internal reassessment of incident evidence does not automatically change P. A public correction requires an explicit publication decision and its own evidence trail.
+- If a transition or checkpoint bridge cannot be reconciled, preserve the actual published figures and flag the unresolved bridge. Do not force arithmetic agreement or manufacture missing components.
+
+**Scope boundary:** This approves transition and correction principles only. Exact event types, fields, links, ordering, arithmetic and validation rules remain field-level specification work. No historical P checkpoint, transition, figure or membership is being changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

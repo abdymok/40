@@ -439,3 +439,20 @@ Approved principles:
 **Still open for full specification:** source-version fields and IDs, hash/content-addressing rules, snapshot storage, source-state vocabulary, correction/retraction links and validation.
 
 **Scope boundary:** Decision 24 approves principles only. No source re-review, source-record changes, production versions/snapshots, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 22. Decision 25 — explicit source and claim status
+
+**Status:** APPROVED (21 December 2026).
+
+Approved semantics keep source conditions separate from claim assessments.
+
+- Source conditions distinguish available, inaccessible, removed, corrected, retracted and archived. These may coexist; an archived copy does not establish publisher availability or reliability.
+- Claim assessments distinguish supported, disputed, superseded and unresolved. Supersession links a later claim and preserves the earlier claim.
+- Source status does not automatically determine claim status. A correction, removal, access failure or retraction may prompt reassessment but does not mechanically invalidate or validate linked claims.
+- Accessibility or repetition alone does not establish evidential support.
+- All status changes are explicit, evidence-based, reasoned and auditable, preserving prior states.
+
+**Still open for full specification:** exact enums, transition rules, timestamps, actor/rationale fields, multi-condition source representation, claim reassessment links and validation.
+
+**Scope boundary:** Decision 25 approves semantics only. No existing source/claim reclassification, production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

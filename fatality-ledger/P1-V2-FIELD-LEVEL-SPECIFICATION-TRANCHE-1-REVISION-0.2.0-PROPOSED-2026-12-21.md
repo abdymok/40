@@ -455,3 +455,33 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 10. Derived incident timelines and maps must identify their input claims, transformation rules and precision loss. They are reproducible projections, not independent evidence.
 11. Event-time and location claims do not automatically establish incident identity, attribution, civilian status, death quantity, D, A or P. Each requires its own evidence and applicable adjudication.
 12. Exact structured temporal/location value objects, coordinate reference-system policy, geographic vocabulary release, interval syntax and stable error codes remain open for the consolidated schema contract.
+
+
+## 20. Decision 136 — incident attribution claim contract
+
+### 20.1 Claim representation
+
+1. Incident attribution MUST use an atomic claim with `proposition_type: incident_attribution`; it is not a mutable incident label or an automatic property of the incident record.
+2. Each claim MUST describe one attributable proposition and one target. If a source attributes an event to multiple distinct actors, create separate claims unless the source explicitly identifies a single joint actor/entity.
+3. Add the following proposed fields to the `claim` record for attribution propositions; they are null/not applicable for other proposition types:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `attribution_target_type` | enum or null | yes | `person`, `organization`, `state`, `armed_group`, `unknown`, `other`; null for non-attribution claims. |
+| `attribution_target_label` | string or null | yes | Exact target wording from the source or explicit project formulation; null only when the target is genuinely unidentified. |
+| `attribution_target_ref` | string or null | yes | Existing verified identity reference if one exists; otherwise null. No inferred or fabricated target IDs. |
+| `attribution_role` | string or null | yes | Exact role/action attributed (for example, launched, carried out, ordered, supported); preserve source wording and do not collapse distinct roles. |
+| `attribution_basis` | enum or null | yes | `direct_observation`, `official_statement`, `eyewitness_statement`, `analytical_assessment`, `unverified_allegation`, `denial`, `other`; descriptive provenance only. |
+
+### 20.2 Attribution safeguards
+
+1. The source's exact wording, source version, locator and claim-source-link role remain the evidence record. Structured attribution fields do not replace that provenance.
+2. `attribution_basis` describes how the attribution is presented or sourced; it is not a reliability rating, truth value or automatic assessment status.
+3. A denial is recorded as a separate, attributable claim with its own source links; it does not erase the allegation it disputes.
+4. Competing attributions remain separate claims. A claim assessment must explain the evidence, directness, limitations, contradictions and source relationships relevant to that particular proposition.
+5. A stable `attribution_target_ref` is permitted only when it resolves to an existing, appropriate identity record in the pinned dataset. Otherwise preserve the exact label and null reference.
+6. Do not infer an actor from weapon type, trajectory, direction, geographic proximity, political context or other circumstantial indicators alone. Such material may be preserved as contextual evidence but does not become attribution without an explicit, reasoned assessment.
+7. Unknown target, unknown role or unresolved attribution remains explicitly unknown; never invent a person, unit, organization or command relationship.
+8. Attribution does not automatically establish civilian/combatant status, non-combatant status, scope eligibility, incident identity, death count, D, A or P. Each is a separate proposition and, where applicable, a separate adjudication.
+9. A source's assertion, an official assertion, an eyewitness assertion and a project assessment must remain distinguishable. None is automatically promoted to a project conclusion.
+10. The target identity-reference family, exact role vocabulary, multi-target joint-attribution syntax and stable error codes remain open for later schema/vocabulary governance.

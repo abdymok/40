@@ -197,6 +197,6 @@ The following straightforward document-level findings were corrected on the sche
 The injury-wording defect in the parent migration contract remains open and must be corrected through PR #383's own approval path. This batch does not close any field-level schema requirement, revision crosswalk, report specification or independent-review gate. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 
-## 11. Decision 33 coverage update — source/source-version foundation
+## 11. Decision 33 — source and source-version coverage update
 
 Decision 33 approves separate source identity and append-only source-version record families. This advances the source/source-version requirements from not yet specified to provisionally specified at the principle/record-family level. Exact JSON contracts and source-version resolution remain open; this does not close claim, claim-source evidence-link or claim-assessment specifications. Updated matrix coverage: 0 specified; 21 provisionally specified; 2 blocked; 10 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE pending field-level contracts and independent review.

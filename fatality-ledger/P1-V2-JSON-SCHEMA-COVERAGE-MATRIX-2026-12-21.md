@@ -105,3 +105,8 @@ The tranche-three schema adds nine branches: revision_annotation, issue, legacy_
 ## Issue-event and vocabulary structural coverage
 
 The shared infrastructure schema adds structural branches for `issue_event`, `vocabulary_entry` and the `vocabulary_release_manifest` artifact shape. The existing 12-scenario fixture pack has been aligned to typed evidence references and now pins each issue event to a vocabulary release ID. Event-chain sequencing, projection replay, payload-by-kind constraints, append-only enforcement, release uniqueness, canonical hash verification and historical code interpretation remain semantic requirements. All fixtures remain NOT_RUN.
+
+
+## Validation contract and error catalogue
+
+`P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md` defines eight ordered validation phases, deterministic output requirements and 70 proposed stable error codes. Fourteen error-catalogue fixtures are authored. Codes remain proposed; no validator exists or has run. A full pass requires all checks for the declared gate to execute, with no errors, blockers or fatal findings.

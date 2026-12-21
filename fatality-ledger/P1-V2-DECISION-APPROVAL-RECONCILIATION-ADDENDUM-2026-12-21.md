@@ -279,3 +279,8 @@ This is not a re-approval request. It carries the user's approved Decision 50 in
 ## Decision 154 — implementation of previously approved migration Decisions 51 and 52
 
 This is not a re-approval request. It carries forward Decision 51's reassessment dispositions (`affirmed`, `revised`, `withdrawn`, `unresolved`, `superseded`), prior-assessment preservation, explicit reason/evidence/actor/lineage, and separation from source status, scope and D/A/P. It also carries forward Decision 52's pinned, reproducible A certification: exact versioned scope-decision and count-partition inputs; only valid/current/approved decisions with confirmed partitions; A as accepted allocations only; excluded/pending visible but excluded; duplicate detection; record IDs/quantities/unresolved items; calculation version/input/result digests; independent reproduction from pinned inputs; invalidation on basis changes; and separation from P.
+
+
+## Decision 155 — explicit scope-decision approval state (approved under standing maintainer instruction, 21 December 2026)
+
+Approved that scope decisions carry explicit `approval_status` (`approved`/`not_approved`), `approved_at`, `approved_by` and an approval reference. Adjudicated status alone does not authorize inclusion in certified A. Only adjudicated, explicitly approved decisions bound to confirmed partitions are eligible. Pending decisions cannot be approved for A certification; later basis changes invalidate prior certification. Approval authority is not inferred from role or authorship.

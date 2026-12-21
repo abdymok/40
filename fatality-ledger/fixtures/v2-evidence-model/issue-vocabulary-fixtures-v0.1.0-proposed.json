@@ -226,7 +226,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -549,7 +554,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -790,7 +800,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -965,7 +980,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -1200,7 +1220,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -1435,7 +1460,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],
@@ -1610,7 +1640,12 @@
           "record_type": "issue",
           "issue_id": "iss_00000000-0000-4000-8000-000000000001",
           "issue_category": "validation",
-          "affected_record_refs": [],
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
           "unknown_or_conflict": "Synthetic fixture issue record.",
           "materiality": "non_blocking",
           "affected_gates": [],

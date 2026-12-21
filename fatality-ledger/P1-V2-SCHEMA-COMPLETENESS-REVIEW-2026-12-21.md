@@ -61,7 +61,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 34 | R-CLAIM-LINK-01 | Distinct proposition claims linked to exact source versions and source locations; preserve conflicts and supersession | Decision 34; claim and claim-source-link principles approved | provisionally_specified | Define claim/link JSON schemas, ID prefix, proposition vocabulary, locator representation, link cardinality, adjudication references, conflict grouping and supersession rules. |
 | 35 | R-CLAIM-ASSESS-01 | Explicit reasoned claim assessments; independent source and claim status; append-only reassessment; no automatic scope/A/P effect | Decision 35; claim-assessment semantics approved | provisionally_specified | Define assessment JSON schema, ID, transition rules, current projection, evidence/rationale and actor fields, timestamps, supersession links, concurrency and validators. |
 
-**Coverage count:** 0 specified; 24 provisionally specified; 2 blocked; 9 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 25 provisionally specified; 2 blocked; 8 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 
@@ -207,6 +207,6 @@ Decision 33 approves separate source identity and append-only source-version rec
 
 Decision 34 approves a distinct claim record family and claim-to-exact-source-version links, with source locators where available, preservation of source wording/quantities, visible conflicts and auditable supersession. Requirement R-CLAIM-01 advances from not yet specified to provisionally specified. Exact schemas, proposition vocabulary, link cardinality, source locators, adjudication references and validation remain open. Claim-status/assessment records are not closed by this decision. Updated matrix coverage: 0 specified; 23 provisionally specified; 2 blocked; 9 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.
 
-## 13. Decision 35 — claim-assessment coverage update
+## 13. Decision 35 — claim assessments
 
-Decision 35 approves explicit claim-assessment records and the statuses `supported`, `disputed`, `superseded` and `unresolved`, with reasoned/evidence-linked, auditable changes that preserve prior assessments. Source status remains independent of claim status; assessment alone cannot alter scope, D, A or P. Requirement R-STATUS-01 advances to provisionally specified and a separate R-CLAIM-ASSESS-01 row records the assessment contract. Exact fields, transition rules, current projection, actor/evidence metadata, timestamp precision, supersession and validation remain open. Updated matrix coverage: 0 specified; 24 provisionally specified; 2 blocked; 9 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.
+Decision 35 approves explicit claim-assessment records and the statuses `supported`, `disputed`, `superseded` and `unresolved`, with reasoned/evidence-linked, auditable changes that preserve prior assessments. Source status remains independent of claim status; assessment alone cannot alter scope, D, A or P. Requirement R-STATUS-01 advances to provisionally specified and a separate R-CLAIM-ASSESS-01 row records the assessment contract. Exact fields, transition rules, current projection, actor/evidence metadata, timestamp precision, supersession and validation remain open. Updated matrix coverage: 0 specified; 25 provisionally specified; 2 blocked; 8 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE.

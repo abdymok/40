@@ -274,6 +274,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "findings": report_findings,
         "summary": summary,
         "result_digest": None,
+        "result_digest_profile": "RFC8785-JCS-SHA256-v1",
     }
 
     schema = json.loads(REPORT_SCHEMA_PATH.read_text(encoding="utf-8"))

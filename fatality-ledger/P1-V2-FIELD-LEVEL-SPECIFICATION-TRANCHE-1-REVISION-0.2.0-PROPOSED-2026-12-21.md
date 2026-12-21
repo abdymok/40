@@ -424,3 +424,18 @@ Add `incident_identity_decision` (`iidc_` / `incident_identity_decision_id`) as 
 10. No identity operation automatically changes D, A, P, scope classification, attribution or publication. Any count consequence requires a separate explicit, evidence-linked adjudication.
 11. Identity decisions and their supersession are append-only. No predecessor record, prior decision or allocation history may be deleted or overwritten.
 12. The exact nested allocation-object schema, stable error codes, operation-specific cardinality rules and canonicalization remain to be frozen in the executable schema contract.
+
+
+## 18. Decision 134 — incident facts and event descriptions
+
+The existing `claim`, `claim_source_link` and `claim_assessment` families are the sole proposed model for incident facts; no separate mutable `incident_fact` family is introduced.
+
+1. An incident-specific claim MUST reference its stable `incident_id`. `subject_ref` identifies a fatality unit, cohort or incident only where the subject is established; it remains null where identity is not established.
+2. Each independently assessable proposition MUST be a separate atomic claim. Event date, location, damage type, incident attribution, identity, quantity and civilian status are distinct propositions when independently assessable. Existing controlled proposition types are used where available; the exact damage-type vocabulary remains a separate vocabulary-governance dependency.
+3. A source's statement is preserved through its exact source version, claim-source link, locator and wording where available. A source report does not become an accepted incident fact merely because it is recorded.
+4. Contradictory accounts are separate claims with separate source links and assessments. Do not average quantities, silently choose a narrative, or overwrite a competing proposition.
+5. Claim content is immutable after creation. A changed or corrected proposition is represented by a new claim with explicit supersession only when it is the same proposition lineage; otherwise it is a distinct claim. Assessment changes append a new assessment and preserve the prior one.
+6. A correction to one proposition must not overwrite unrelated claims. A derived incident summary must identify its projection rules and source claim/assessment set; it is not independent evidence and must be reproducible.
+7. No claim, assessment or summary automatically changes scope disposition, incident attribution, D, A or P. Those effects require the separate explicit, evidence-linked decision appropriate to that ledger.
+8. Unknown facts remain unknown. A null subject, unresolved assessment or missing locator must not be replaced with inferred identity, invented precision or fabricated source detail.
+9. Exact damage-type vocabulary, projection schema, projection versioning and stable error codes remain open for later vocabulary and projection contracts.

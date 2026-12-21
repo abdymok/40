@@ -57,6 +57,22 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 **Scope boundary:** This approves the logical separation of checkpoint facts and checkpoint composition only. Exact record shape, field names, reconciliation states and sidecar implementation remain subject to complete schema approval. No production checkpoint file, historical P rewrite, validator, migration or publication is authorized.
 
 
+## Decision 4 — P contribution granularity
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Record both checkpoint-specific incremental contribution and cumulative incident-level membership at each historical P checkpoint, with distinct explicit semantics and evidence links.
+
+**Rules:**
+- An incremental contribution records the amount attributable to the incident at that checkpoint as a new addition to P.
+- Cumulative incident-level membership records the amount from that incident included in P by that checkpoint.
+- These measures are not interchangeable. Cumulative membership must never be summed as though it were a new increment.
+- Do not infer an increment from a cumulative total unless source evidence supports that increment.
+- Preserve aggregate/unallocated or unreconciled components separately whenever incident-level attribution is unsupported.
+- Link each recorded measure to its checkpoint and supporting evidence; preserve the historical checkpoint total independently under approved Decision 3.
+
+**Scope boundary:** This approves the semantic distinction and requirement to record both measures. Exact field names, record layout, reconciliation rules and implementation remain subject to complete schema approval. No production checkpoint file, historical P rewrite, validator, migration or publication is authorized.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:

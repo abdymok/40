@@ -17,18 +17,18 @@ The two known one-death overstatements cannot be used as a stand-alone correctio
 
 - **99→102 / 103→100:** three Chabany deaths were temporarily included and then removed after the source basis was judged insufficient. This is a separate correction within the Oct. 20 sequence.
 - **118→121:** the three Chabany deaths were later included again after corroboration. They remain in the historical P sequence, although the current structured ledger excludes them because the later review judged the source basis insufficient.
-- **121→123:** the dashboard changed from a selected-incident subtotal to a nationwide documented minimum and rose by two. No incident identities were named. Do not allocate these two deaths to the ledger by arithmetic.
+- **121→123:** Stage 130 supersedes the preliminary Stage 63/124 interpretation. The contemporaneous project update at 16:53:38 UTC explicitly attributes the +2 to two victims of the Oct. 22 Zaporizhia private-house strike (OVA post 68556). The third victim was reported at 18:22 UTC, after the 16:52:18 UTC dashboard commit, and is an established P exclusion. The initial two deaths are included; the third is not.
 - **123→148:** the Oct. 25–28 sequence adds 25 through itemized updates.
 - **148→167:** now fully allocated as Dnipro railway station 14 + Chernihiv 2 + Kremenchuk 3 = 19. The two Chernihiv deaths previously absent from the revision-only 42-row map are identified in Stage 28's 161→163 transition.
 - **148→421 and 421→427:** the surviving bridge is additive and contains no recorded subtraction for either one-death overstatement.
 
-The 148 baseline is not a complete incident roster. It contains the two known one-death historical subtotal overstatements, the three Chabany deaths in the 118→121 historical inclusion, and the unallocated +2 scope transition. Other current-ledger incidents also have unresolved membership in the 148 baseline or 421 carry-forward. Positive and negative differences cannot be collapsed into one correction without a complete incident-level roster.
+The 148 baseline is not a complete incident roster. It contains the two known one-death historical subtotal overstatements, the three Chabany deaths in the 118→121 historical inclusion, and the two Zaporizhia deaths explicitly allocated to 121→123. Other current-ledger incidents also have unresolved membership in the 148 baseline or 421 carry-forward. Positive and negative differences cannot be collapsed into one correction without a complete incident-level roster.
 
 ## Evidence trail
 
 - [Stage 122 — Oct. 14 82→92 arithmetic](../STAGE-122-CHECKPOINT.md).
 - [Stage 124 — Oct. 14/16 discrepancies through ≈148](../STAGE-124-CHECKPOINT.md).
-- [Stage 63 — Chabany and 121→123 scope change](../STAGE-63-CHECKPOINT.md).
+- [Stage 130 — direct 121→123 attribution to two Zaporizhia victims; Stage 63 is superseded on this point](../STAGE-63-CHECKPOINT.md).
 - [Stage 100 — 123→148 bridge](../STAGE-100-CHECKPOINT.md).
 - [Stage 106 — 148→421 carry-forward](../STAGE-106-CHECKPOINT.md).
 - [P 148→167 incident reconciliation](P-148-167-BRIDGE-2026-12-21.md).

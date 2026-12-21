@@ -113,3 +113,10 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - Decision 148 is represented in `../schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json`: the schema now includes `count_partition`, partition IDs on units/cohorts, partition binding on scope decisions and one typed `component_refs` allocation array.
 - `count-partition-allocation-cardinality-fixtures-v0.1.0-proposed.json` contains ten synthetic scenarios. All remain `NOT_RUN`.
 - Evidence-backed pairwise disjointness, cross-partition membership uniqueness, allocation sums, cohort indivisibility and D=0 snapshot validation remain semantic checks.
+
+
+## Tranche-three governance and migration schemas
+
+- `../schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json` provides proposed structural branches for nine families: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest.
+- `tranche-three-governance-migration-schema-fixtures-v0.1.0-proposed.json` contains 18 synthetic scenarios; all remain `NOT_RUN`.
+- External artifacts use Decision 130 evidence_locator objects under Decision 149. Cross-record, certification, review independence, report completeness and dry-run execution semantics remain validator requirements.

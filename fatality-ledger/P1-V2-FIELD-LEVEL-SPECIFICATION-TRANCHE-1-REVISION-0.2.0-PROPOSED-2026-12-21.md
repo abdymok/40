@@ -499,3 +499,34 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 8. Military fatalities remain outside the project's civilian/non-combatant register scope even where leave status or other contextual facts are recorded; no leave-status exception is inferred. Any disputed status is retained as disputed pending explicit adjudication rather than silently accepted.
 9. Status claims and assessments do not automatically change documented deaths D, accepted allocations A, or historical/public minimum P. Those values change only through their separately specified evidence-linked processes.
 10. Exact controlled status vocabulary release, event-context object, cohort application rules, status-assessment disposition mapping and stable error codes remain open for the consolidated schema contract.
+
+
+## 22. Decision 138 — scope adjudication and allocation integrity contract
+
+### 22.1 Scope decision
+
+1. Scope eligibility MUST be recorded as an explicit `scope_decision`, not inferred from a source label, source authority, attribution claim, status assessment or incident summary.
+2. Each scope decision MUST identify: the subject being adjudicated; the applicable scope-policy identifier and version; disposition; decision status; evidence/claim references considered; rationale; decision time; and assessor/decision provenance.
+3. Dispositions MUST distinguish `accepted`, `excluded`, `pending` and `indeterminate`. Pending and indeterminate are not aliases for excluded, and neither may be silently counted as accepted.
+4. A scope decision applies only to its identified subject and stated scope. It must not silently propagate to other people, deaths, incidents or periods.
+5. A later reassessment creates a new append-only decision linked to the decision it supersedes or revises. The previous decision, evidence basis and effective allocation remain auditable.
+
+### 22.2 Quantity allocation
+
+1. Each allocation MUST identify its source documented-death unit or aggregate unit, target accepted contribution/ledger unit, quantity and evidence-backed decision basis. Quantity MUST be a positive integer; zero allocations are represented by absence of an allocation plus an explicit decision outcome, not a zero-quantity row.
+2. Allocation units within a declared partition MUST be mutually exclusive. Overlapping allocation units or double-counting the same death are invalid unless the partition contract explicitly models a non-additive relationship.
+3. A complete allocation partition MUST reconcile exactly: sum(accepted allocations) + sum(other explicitly classified partition quantities) = D for the same snapshot, scope and unit of measure. The partition must declare its completeness and the exact D snapshot it reconciles against.
+4. An incomplete partition MUST retain an explicit `unallocated_remainder` with a non-negative quantity and a reason/status. The remainder is not an accepted contribution and is not silently discarded. Do not label a partition complete while a positive remainder or unresolved overlap remains.
+5. Allocation quantities must be supported by evidence and explicit adjudication. Aggregate quantities may remain aggregate; do not manufacture person-level identities to satisfy a quantity or partition.
+6. If D itself is unknown, provisional, conflicted or tied to a different snapshot/scope, the allocation partition cannot claim exact complete reconciliation against it. Preserve the unresolved state and identify the blocking dependency.
+7. Pending, excluded and indeterminate scope outcomes do not enter accepted allocations. Any separately recorded non-accepted quantities must not be conflated with accepted A.
+
+### 22.3 History and metric separation
+
+1. Scope decisions, allocation decisions, reversals and corrections are append-only. A correction references the prior decision/allocation, states the reason and evidence, and records its own effective time and decision provenance.
+2. Reversal does not delete the original allocation; it creates a traceable compensating decision/event and preserves the historical state before and after the reversal.
+3. A is a projection of valid accepted allocations at a specified checkpoint and schema/policy version. It is not independently typed in by an operator or calculated from source statements without adjudication.
+4. Changes to accepted allocations may change A, but MUST NOT silently alter D. D changes only through its own documented-death evidence and correction process.
+5. Changes to D or A MUST NOT silently rewrite a historical/public P checkpoint. P changes only through the separately governed public-minimum checkpoint transition process.
+6. No automatic balancing, forced attribution, invented identity, negative remainder, hidden overlap or implicit scope inheritance is permitted.
+7. Exact nested allocation object schema, partition-key vocabulary, treatment of split/merged aggregate units, checkpoint projection formula, stable error codes and executable validation remain open for the consolidated contract.

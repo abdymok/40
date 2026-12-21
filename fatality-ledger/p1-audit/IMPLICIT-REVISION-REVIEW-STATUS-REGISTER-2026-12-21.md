@@ -185,3 +185,8 @@ Of 249 structurally confirmed initial entries, 162 now have source-content revie
 ### Initial-record source-review batch 2 — Dec. 21
 
 Seven further initial entries were source-content checked: Bilenke Oct. 8; Kyiv Oct. 8 morning attack (death verified, P membership still indeterminate); Kharkiv Kholodnohirskyi Oct. 12; Kyiv Darnytsky Oct. 12; Sloviansk Oct. 17 private-sector strike; Sloviansk Oct. 17 residential high-rise strike; and Kherson Korabelny Oct. 17. This brings the 249 initial records to 169 source-content-reviewed and 80 not yet reaudited. The P indeterminacy for the Kyiv morning death is preserved.
+
+
+### Initial-record source-review batch 3 — Dec. 21
+
+Three further initial records were source-checked: Uman Oct. 21 (86-year-old woman died Oct. 26 after burn injuries), Lozova Oct. 24 warehouse strike, and DTEK driver Vitalii Shcherbyna killed Oct. 25. The Uman event and death dates remain distinct. Initial-record source review now stands at 172/249; 77 remain.

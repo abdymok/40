@@ -63,3 +63,9 @@ The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, S
 
 
 Decision 131 approved the `source_relationship` design. See tranche-1 successor §15 and `source-relationship-fixtures-v0.1.0-proposed.json`. The ten synthetic fixtures remain `NOT_RUN`; source authority, reliability and independence remain separate dimensions.
+
+
+## Source-assessment fixtures — proposed v0.1.0
+
+- `source-assessment-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering scoped reliability and authority assessments, pairwise independence with relationship evidence, missing/universal scope, forbidden numeric scoring, subject cardinality, absent independence evidence, invalid dimension, untyped references and supersession lineage.
+- Decision 132's proposed `source_assessment` field contract is in tranche-1 successor §16. All fixtures remain `NOT_RUN`; final schema, controlled vocabulary pins and stable error codes remain outstanding.

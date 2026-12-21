@@ -260,3 +260,8 @@ Decisions 133–145 have documented design principles and synthetic acceptance s
 All ten required migration reports now have proposed row-level contracts and acceptance criteria, a proposed JSON Schema with ten report variants, and twenty synthetic positive/negative scenarios. See `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`, `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`, and `fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json`.
 
 Status: provisionally specified at logical and structural-schema level; not JSON-Schema-meta-validated, not semantically validated, not executed. Source pin verification, cross-report joins/arithmetic, global uniqueness, compatibility consumer inventory, stable error codes, deterministic runner and read-only enforcement remain open. No report is generated. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Core evidence record schema coverage (21 December 2026)
+
+A proposed structural JSON Schema now covers six core evidence families: `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`. Twelve synthetic scenarios are authored. This advances these six families to provisional structural-schema coverage only; JSON Schema meta-validation, cross-record resolution, lineage/acyclicity, vocabulary registry pinning, actor semantics and fixture execution remain open. The remaining record families are not covered by this schema. Decision 32 remains FAIL / NOT YET COMPLETE.

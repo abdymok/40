@@ -205,3 +205,17 @@ These cases are required by the tranche 2 §10 partition addendum. They are desi
 | PART-016 | A cohort is replaced by two evidenced, mutually exclusive successor cohorts in a new partition, then allocated separately | Pass if all partition and decision arithmetic checks pass. |
 
 Every negative case must assert the exact stable error/block category, not merely a warning. These fixtures must not create synthetic person IDs or convert an unrepresented remainder into a cohort.
+
+
+## Additional proposed fixtures — D=0 and P arithmetic
+
+The decision-ready cases are specified in [P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-FOUNDATIONAL-ARITHMETIC-RESOLUTION-PROPOSAL-2026-12-21.md), §6.
+
+New proposed fixture ranges:
+
+- DZERO-001–006: evidence-backed zero-D, unknown-vs-zero and invalid empty-state cases.
+- PART-017–018 and ALLOC-017–018: empty zero-D partition and allocation cardinality.
+- PTRANS-001–014: movement direction, magnitude, correction, partial composition and checkpoint-pair arithmetic.
+- PCHK-001–005: checkpoint composition, explicit unknowns, duplicate components and legacy-unallocated preservation.
+
+These are **planned fixture specifications only**. They have not been encoded as fixture files, run or passed. Their expected outcomes depend on maintainer approval of the proposal and subsequent JSON Schema/validator contracts.

@@ -158,3 +158,8 @@ Codes below are approved stable identifiers for catalogue v1.0.0. Their meanings
 No validator code has been implemented or deployed by this document. No fixture has been executed. No canonical data, D/A/P value, production record, public page, PR merge or release is changed or authorized.
 
 **Status: approved validation design v1.0.0; implementation and execution remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.**
+
+
+## 10. First bounded structural runner execution (21 December 2026)
+
+The separate bounded structural runner completed in [workflow run 2128](https://github.com/abdymok/40/actions/runs/50867779458), commit `38479ad1ee7a81739d605a590826b0add0d3d52a`. All eight proposed schema files passed Draft 2020-12 meta-validation; 41 record/report branches were registered. It checked 105 embedded records, and all 11 positive scenarios with record payloads were structurally valid. It found 342 in-scope scenarios across 34 packs: 322 had no embedded record payload, and ten transitional source-observation scenarios were explicitly excluded pending reconciliation. All fixture-pack execution labels remain NOT_RUN. This does not implement the eight-phase semantic validator or satisfy the required validation-run result artifact; cross-record semantics, deterministic finding codes/order, read-only proof, release/migration gates and certification remain open. The first run also exposed and corrected a duplicate `required` entry in the migration report schema, a typed source-subject omission in the claim schema, and untyped references in publication-time fixtures.

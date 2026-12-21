@@ -283,3 +283,16 @@ The fixture pack deliberately labels all data synthetic. No case has been execut
 A new design proposal has been added: [P1 v2 shared record infrastructure proposal](P1-V2-SHARED-RECORD-INFRASTRUCTURE-PROPOSAL-2026-12-21.md). It addresses the missing append-only `issue_event` family, immutable versioned vocabulary entries/release manifests, and explicit source publication-time provenance.
 
 The proposal defines fixture requirements for issue-event replay and mutation, vocabulary pinning and immutable meaning, and publication-time evidence/provenance. These are scenario requirements only; they are not yet approved, encoded as fixture JSON or executed. Do not treat proposed event kinds, registry fields or publication-time projections as frozen schema. See the [record-family inventory](P1-V2-RECORD-FAMILY-INVENTORY-2026-12-21.md) for dependencies and status.
+
+
+## 14. Issue-event and vocabulary fixture pack
+
+The maintainer approved the issue-event and immutable vocabulary registry/release-manifest design direction on 21 December 2026. Twelve synthetic scenarios have now been authored in `fixtures/v2-evidence-model/issue-vocabulary-fixtures-v0.1.0-proposed.json`:
+
+- IVOC-001–002: valid event-chain replay and reopening after resolution.
+- IVOC-003–006: sequence gap, invalid prior link, projection/replay mismatch and resolution without evidence.
+- IVOC-007: append-only mutation proof (blocked pending a mutation harness).
+- IVOC-008–010: pinned vocabulary membership and historical deprecated-code interpretation.
+- IVOC-011–012: reject in-place meaning mutation; accept a new code with explicit supersession.
+
+All cases declare `execution_status: NOT_RUN`. These are authored fixtures, not executed tests. The event-specific `change` payload schemas, exact vocabulary manifest schema, canonicalization/hash rules and stable validator error codes remain open. The publication-time provenance design is also still open and is not covered by the approval above.

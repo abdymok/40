@@ -85,3 +85,8 @@ A proposed tranche-three structural schema now covers the final nine listed ledg
 ## Update — shared infrastructure schema branches added (21 December 2026)
 
 The final shared infrastructure proposals now have structural schema branches: `issue_event`, `vocabulary_entry` and `vocabulary_release_manifest`. The coverage matrix has been corrected to show actual proposed schema coverage for all 27 ledger record families plus the two shared infrastructure families. The existing 12-scenario issue/vocabulary pack has been aligned with typed references and vocabulary-release IDs. Event-chain integrity, projection replay, vocabulary-release pinning, canonical hash verification and append-only controls remain unimplemented semantic/runtime gates. All fixture packs remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — semantic validation contract and error catalogue proposed (21 December 2026)
+
+Added an eight-phase read-only validation contract, deterministic result envelope, severity/exit-state rules and 70 proposed stable error codes. Fourteen synthetic error-catalogue scenarios are authored. This closes the documentation gap at the proposed validation-contract level only. Error codes are not frozen, no validator is implemented or deployed, and fixtures remain NOT_RUN. Cross-record semantic execution, deterministic runner, fault injection and actual test evidence remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.

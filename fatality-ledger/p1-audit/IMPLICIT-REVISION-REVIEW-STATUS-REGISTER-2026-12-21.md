@@ -19,7 +19,7 @@ The current map is a candidate inventory, not a final schema classification. The
 
 ### 249 initial records
 
-All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. Of the 217 dated initial records, 152 now have a resolved P disposition in the initial-record review. Of those, 147 are individually named in the checkpoint inventory and five are reconciled to selected subtotals without a separately named transition. A further 43 have a named checkpoint transition but still need quantity/evidence review; 22 have no named transition yet. These categories sum to 217. A named transition is not, by itself, proof that every death in an incident was included.
+All 249 are structurally identified as first entries in their incident histories. Their source content has not been comprehensively re-audited. Of these, 217 have a non-null legacy ledger_effective_at and appear in the initial-record P review inventory; 32 have null effective dates and are represented in the null-date review. Of the 217 dated initial records, 158 now have a resolved P disposition in the initial-record review. Of those, 153 are individually named in the checkpoint inventory and five are reconciled to selected subtotals without a separately named transition. A further 41 have a named checkpoint transition but still need quantity/evidence review; 18 have no named transition yet. These categories sum to 217. A named transition is not, by itself, proof that every death in an incident was included.
 
 ### 56 ordinary numeric increases
 
@@ -165,3 +165,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 - Sloviansk Nov. 22 cumulative revision chain is now mapped: initial P=2 at395→398, +3 at430→433, +5 at470→475; final D=10/P=10 through Dec. 2. The +5 and +10 tolls are not additive.
 - Together with Dymer's +4 at391→395 and +1 at407→408, this closes the 391→421 bridge (+30).
 - Updated eighteen initial-record rows and twenty revision-status rows. No canonical data or public outputs changed.
+
+
+### P1 initial-record P matching — Oct. 22–26 bridge (six records completed)
+
+- Six initial records (entry values D=7) match P=7 across 132→137 (+5), 138→141 (+1), and 143→146 (+1).
+- The 132→137 five-death transition is now fully itemized: Nikopol/Marhanets 1; Lozova market initial 2; Konotop-area farm strike 1; Yarova 1.
+- Kramatorsk Oct. 25 is P=1 at143→146; the Kherson minibus passenger is P=1 at138→141. Event/report/P dates remain distinct.
+- Lozova current D=5/P=2 through421; three later hospital deaths are excluded from 148 and 421. No subtraction or retrospective canonical edit.
+- Updated six initial-record rows, six revision-status rows and the 132→137 checkpoint attribution. No canonical data or public outputs changed.

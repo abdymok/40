@@ -805,9 +805,35 @@
           "title": "Synthetic publication-time source",
           "source_type": "web_article",
           "language": "en",
-          "current_version_id": null,
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000012",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000011",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved source version 11.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000012",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved source version 12.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
         }
       ],
       "projection": {
@@ -933,9 +959,35 @@
           "title": "Synthetic publication-time source",
           "source_type": "web_article",
           "language": "en",
-          "current_version_id": null,
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000014",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000013",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved source version 13.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000014",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved source version 14.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
         }
       ],
       "projection": {

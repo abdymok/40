@@ -667,3 +667,12 @@ Exact fields/types, IDs, ordering, direction semantics, aggregate-component trea
 A dedicated issue register records unresolved cases and migration blockers with stable IDs, affected-record references, the precise unknown, materiality and gate impact, evidence and next action where known, and an auditable resolution history including actor, time and evidence. Issue history is retained even when later reports omit an issue.
 
 Exact fields/types, IDs, categories, status transitions, authority/time, cardinality, evidence/action links, resolution/supersession and validation remain open. No existing issue is resolved and no adjudication or production change is authorized.
+
+
+## Decision 40 — legacy mapping and exception records
+
+**Status:** APPROVED (21 December 2026).
+
+Legacy values remain exactly preserved. Separate mapping/exception records identify the exact source snapshot, file, field and original value, and store any proposed v2 mapping with evidence and rationale. Statuses are `confirmed`, `provisional`, `blocked` and `unmapped`. Mapping changes and reviewer decisions retain auditable history; unresolved mappings remain exceptions rather than being forced into a v2 category.
+
+Exact fields/types, IDs, source pins, evidence/rationale, transitions, reviewer requirements, history, reporting and validation remain open. No existing row is mapped and no production change is authorized.

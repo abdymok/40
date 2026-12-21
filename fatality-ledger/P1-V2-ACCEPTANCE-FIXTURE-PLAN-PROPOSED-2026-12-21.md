@@ -309,7 +309,7 @@ A separate proposal and ten synthetic scenarios have been authored:
 - `PUBTIME-007–008`: reject cross-source evidence and block claims without exact evidence links.
 - `PUBTIME-009–010`: preserve precision conflicts and distinguish first publication from correction/republication.
 
-The proposed model is claim-only, using a `publication_time` claim and linked `timing_assertion`; source-level publication fields become read-only projections or are omitted from the canonical source record. This remains awaiting maintainer approval. All ten fixtures are synthetic and `NOT_RUN`.
+Decision 128 approved the claim-only model: canonical source publication fields are removed from the proposed v2 schema, with publication time represented by a `publication_time` claim and linked `timing_assertion`. All ten fixtures are synthetic and `NOT_RUN`.
 
 
 ## 16. Typed-reference contract fixtures
@@ -323,3 +323,8 @@ Ten synthetic cases (`ELOC-001`–`ELOC-010`) exercise the Decision 130 `evidenc
 ## 18. Source relationship fixtures
 
 Ten synthetic fixtures (`SREL-001`–`SREL-010`) cover supported translation, unresolved direction, shared origin, self-link and direction constraints, version/source consistency, evidence requirements, vocabulary membership and typed references. They are authored but unexecuted (`NOT_RUN`).
+
+
+## Decision 131 — source relationship fixture coverage
+
+Ten synthetic `SREL-001`–`SREL-010` cases cover source relationship types, direction, unresolved origin, source-version ownership and evidence requirements. They remain `NOT_RUN`. The source-relationship family is a proposal; no source reliability/authority scoring or automatic claim weighting is introduced.

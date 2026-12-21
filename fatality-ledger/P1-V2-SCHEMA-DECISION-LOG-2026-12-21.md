@@ -461,30 +461,14 @@ The maintainer approved:
 
 The maintainer approved:
 
-- Explicit unresolved-case records identify the affected incident, claim, source, fatality unit, count cohort, allocation, P checkpoint or migration mapping, as relevant.
-- Each records the unknown/conflict, its significance, available evidence and what evidence or decision could resolve it. Unknowns are not filled by inference.
-- Certification impact is explicit: blocking, potentially material pending assessment, or not blocking, with rationale and reference to the relevant gate. Non-blocking status requires justification.
-- An issue remains visible until explicit evidence-backed resolution. Resolution preserves the original issue and links the resolution, evidence and any resulting reassessment/correction; no silent closure or deletion.
+- Explicit unresolved-case records identify the affected incident, claim, source, fatality unit, count cohort, allocation, P checkpoint, migration mapping or other relevant record.
+- Each issue records what is unknown or conflicting, why it matters, available evidence, and what evidence or action could resolve it. Unknowns are not filled by inference.
+- Certification impact is explicit: blocking, potentially material pending assessment, or not blocking, with rationale and reference to the relevant gate. The record distinguishes A-certification blockers from issues that do not affect certification; not every open issue blocks A, and non-blocking status requires justification.
+- An issue remains visible until explicit, reasoned, evidence-linked resolution. Resolution preserves the original issue and links the resolution, evidence and any resulting reassessment or correction; no silent closure or deletion.
 - Migration stops and flags cases where a required mapping or conclusion would depend on guesswork or a prohibited inference, including identity, attribution, allocation, revision classification or historical P membership.
 - A blocker record is not an adjudication and does not itself change D, A, P, scope decisions or publication history.
 
-**Scope boundary:** Principles approved; exact fields/IDs, status and impact vocabularies, resolution links, gate mapping and validation remain specification work. No existing issue is reclassified/resolved; no production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
-
-## Decision 27 — unresolved cases and migration blockers
-
-**Status:** APPROVED (21 December 2026).
-
-Approved principles:
-
-- Unresolved issues are explicit, trackable records rather than notes that can be lost during migration.
-- Each issue identifies the affected incident, claim, source, allocation or other record, and states what is unknown, why it matters and what evidence or action could resolve it.
-- The record distinguishes blockers to A certification from issues that do not affect certification; it does not imply that every open issue blocks A.
-- Resolution is explicit, reasoned and evidence-linked, preserving the prior unresolved state and its history.
-- Migration stops wherever a required mapping or disposition would depend on unsupported inference; the issue remains visible for review.
-
-**Still open for full specification:** exact issue record fields and IDs, issue categories/severity, blocker-impact vocabulary, ownership and review workflow, resolution/supersession links, closure criteria and validation.
-
-**Scope boundary:** Decision 27 approves principles only. It creates no production issue records, does not resolve or reclassify existing uncertainties, does not change A/P or canonical data, and authorizes no implementation, migration, validator changes, merge or publication.
+**Scope boundary:** Principles approved; exact fields/IDs, status and impact vocabularies, resolution links, gate mapping, ownership/review workflow, closure criteria and validation remain specification work. No existing issue is reclassified/resolved; no production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
 
 
 ## Decision 28 — migration treatment of unresolved legacy fields

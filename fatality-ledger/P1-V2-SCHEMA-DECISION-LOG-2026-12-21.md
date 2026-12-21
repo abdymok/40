@@ -419,3 +419,20 @@ The maintainer approved:
 - Later corrections or retractions are new source/version facts that may prompt reassessment; they do not silently rewrite prior evidence or automatically alter adjudications or P checkpoints.
 
 **Scope boundary:** Principles approved; exact version fields and IDs, hash/content-addressing rules, snapshot storage, source-state vocabulary, correction/retraction links and validation remain specification work. No source re-review or source-record changes, production versions/snapshots, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## Decision 25 — explicit source and claim status
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved separate source and claim status semantics.
+
+**Source conditions:** distinguish `available`, `inaccessible`, `removed`, `corrected`, `retracted` and `archived`. These conditions are not interchangeable. More than one may apply: for example, an archived copy may exist while the publisher's source is inaccessible. Archival preservation does not itself establish reliability.
+
+**Claim assessments:** distinguish `supported`, `disputed`, `superseded` and `unresolved`. Supersession explicitly links a later claim and preserves the earlier claim historically.
+
+A source's status does not mechanically determine the status of every claim linked to it. Correction, inaccessibility, removal or retraction may prompt reassessment but does not automatically accept or invalidate claims. Accessibility and repetition alone do not establish support.
+
+Claim/source status changes must be explicit, evidence-based, reasoned and auditable, preserving prior states. No silent changes or automatic claim acceptance/rejection based only on source status.
+
+**Scope boundary:** Status semantics approved; exact enums, transitions, timestamps, actor/rationale fields, multi-condition representation, reassessment links and validation remain specification work. No existing records reclassified, production records/adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

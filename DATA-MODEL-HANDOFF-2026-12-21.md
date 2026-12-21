@@ -575,3 +575,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Komyshuvakha's 43→50→53 source sequence contributes net +10 at 236→246; the 50 report is interim, not an extra +7.
 - Nine initial-record rows and eleven status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: continue from Nov. 7 onward, with particular attention to the 254→256 delayed-death bridge and subsequent Komyshuvakha revisions.
+
+
+### P1 initial-record P matching — Nov. 7–11 cohort (17 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV7-11-P-MATCH-2026-12-21.{md,csv}.
+- Seventeen initial records (D=25) match P=25 across 254→282. Lypova Dolyna is the second death in 254→256 alongside Brovary; the later checkpoints map the listed Bilenke/Druzhkivka/Kramatorsk, Odesa, Bezruky, Dnipro/Nikopol, warehouse, Kramatorsk/Sloviansk, Vyshhorod, Ladyzhyn, Dnipro and Marhanets contributions.
+- Komyshuvakha 53→55 adds P=2 at 263→265. Stage 46 leaves Kramatorsk and Dnipro multi-death groups at the supported aggregate level; no individual strike allocation is inferred.
+- Seventeen initial-record rows and eighteen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 11 onward, checking later checkpoint records for the two Yahotyn incidents and Chornomorsk market attack rather than assigning them from the Nov. 11 date alone.

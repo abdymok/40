@@ -355,3 +355,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - Any subsequent material change requires a new certification assessment; certification is not silently inherited.
 
 **Scope boundary:** Policy only. Exact certification record fields, universe definition and validation mechanics remain field-level specification work. No A recalculation or certification, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 21 — scope-decision and allocation record contract
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved this proposed field-level contract:
+
+- The authoritative history is append-only `fatality-ledger/scope_decisions.jsonl`.
+- A scope-decision record requires `schema_version` (explicit v2), `record_type=scope_decision`, stable opaque `decision_id` (`sdec_` UUID), existing `incident_id`, `status` (`pending` or `adjudicated`), `allocation_coverage` (`complete` or `incomplete`), `documented_deaths_at_decision` (D snapshot with evidence-ledger provenance), `decided_at`, required `rationale`, claim-relevant `evidence_refs`, and an `allocations` array. `supersedes_decision_id` is optional. `not_assessed` is represented by no decision record.
+- Each allocation requires stable opaque `allocation_id` (`alloc_` UUID), `disposition` (`accepted`, `excluded`, `pending`), positive integer `quantity`, explanatory `basis` and supporting `evidence_refs`. Identity links use evidence-supported fatality-unit IDs or a count-cohort ID; no synthetic identities or overlapping individual/cohort representation.
+- Complete allocations sum exactly to D. Incomplete allocations cannot exceed D; `unallocated_quantity` is derived, never independently entered.
+- A sums accepted quantities in valid current decisions only. The incident's current pointer and readable projection must match the authoritative record. Supersession chains must be unique, acyclic and unbranched.
+- The D snapshot must be traceable to its corresponding evidence-ledger state/revision. If provenance is unavailable, it remains unknown; it is never reconstructed by guesswork.
+
+**Scope boundary:** Contract approval only. JSON Schema syntax, serialization details and remaining edge-case validation belong in the complete specification. No production record/ID/sidecar, canonical data change, validator implementation, migration, merge or publication is authorized.

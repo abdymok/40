@@ -503,3 +503,15 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - 105→116 also includes the cumulative Sloviansk high-rise P=9 final-toll cohort; earlier interim tolls 1/6 are not additive.
 - Updated the initial-record review, 318-row status register, P checkpoint inventory and handoff only; no canonical data or public total changed.
 - Next: initial-record P matching from Oct. 22 onward; 121→123 Zaporizhia +2 is now directly attributed by Stage 130, third victim excluded.
+
+
+### P1 initial-record P matching — Oct. 22–25 cohort (eight rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-25-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-25-P-MATCH-2026-12-21.csv`.
+- Oct. 22 initial records: Lymanivka +1 at 116→117; Kyiv Dniprovsky ballistic attack +1 at 117→118.
+- Chabany +3 re-included historically at 118→121 after corroboration; no current canonical record/ID. The current structured ledger later excludes these deaths.
+- Zaporizhia initial two deaths +2 at 121→123 are directly attributed under Stage 130; the third victim remains excluded (separate report).
+- Oct. 25 cohort: six initial records and nine deaths at 123→132 (Synelnykove 4; Kharkiv Novobavarsky 1; Chernihiv 1; Dnipro 1; Kramatorsk 1; Sloviansk 1).
+- Updated initial-record P review, status register, checkpoint inventory and handoff only; no canonical data or public totals changed.
+- Next: continue initial-record P matching from Oct. 26 onward.

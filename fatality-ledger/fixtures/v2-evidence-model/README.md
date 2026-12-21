@@ -140,3 +140,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `../schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation output envelope and finding shape.
 - `validation-run-report-schema-fixtures-v0.1.0-proposed.json` contains eight synthetic scenarios, pinned to error catalogue `1.0.0`. All remain `NOT_RUN`.
+
+
+## Presence-aware raw-value capture
+
+- `presence-aware-raw-value-capture-fixtures-v0.1.0-proposed.json` contains eight Decision 152 scenarios. All remain `NOT_RUN`.
+- The tranche-three schema uses `raw_value_capture` for legacy raw/proposed values, distinguishing present, explicit null and absent. The immutable source snapshot remains authoritative for exact lexical token bytes.

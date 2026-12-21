@@ -111,3 +111,8 @@ Additional contemporaneous reporting was checked for Darnytsky 1→2, Lutsk 3→
 ### Source-review closeout — all 55 ordinary increases checked, Dec. 21
 
 The final eight row checks cover Pryluky 18→19, 19→20 and 20→22; Kyiv Desniansky 1→2 and 2→3; Zaporizhia Dec. 2 2→4 and 4→5; and Obolon Oasis mall 3→4. All 55 ordinary increase revisions now have source-content review. The 249 initial records remain structural first-entry classifications, not a comprehensive re-audit of their original source content.
+
+
+### Initial-record source-review batch 1 — eight early records checked, Dec. 21
+
+Source content was rechecked for eight initial entries: Kramatorsk Oct. 5, Pryluky Oct. 7, Kramatorsk Oct. 8 evening car and bus incidents, Ivano-Frankivsk Oct. 8, Synelnykove Oct. 9, Zaporizhia Oct. 9 and Sloviansk Oct. 10. The 249 initial entries now comprise 162 source-content-reviewed and 87 still awaiting that review. The two historical P indeterminacies remain unchanged.

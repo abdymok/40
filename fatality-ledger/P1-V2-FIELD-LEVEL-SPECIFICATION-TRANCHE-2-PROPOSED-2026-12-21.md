@@ -193,3 +193,86 @@ Affected contracts remain provisional until these points are resolved and encode
 ## 9. Explicit non-actions
 
 No production records, IDs, sidecars, JSON Schema, validators, migrations, exports or public pages are created or changed. No scope adjudication, D/A/P recalculation, A certification, historical P reconstruction, PR merge or release is authorized.
+
+
+## 10. Proposed partition and allocation-cardinality addendum (maintainer review required)
+
+This addendum resolves the two foundational open points in §§2–3 as a concrete proposal. It is not an approved schema decision and must not be treated as production authority until the maintainer accepts or revises it.
+
+### 10.1 Count partition — new record family
+
+Proposed record type: `count_partition`; stable opaque ID prefix `part_`.
+
+A count partition is a versioned, incident-specific statement of the mutually exclusive components used to represent the incident's documented-death count at one identified D snapshot. It is the machine-checkable boundary between individual fatality units, non-overlapping count cohorts and any documented but not yet represented remainder.
+
+Proposed fields:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | `2.0`. |
+| `record_type` | string | yes | `count_partition`. |
+| `partition_id` | string | yes | Stable opaque `part_` UUID. |
+| `incident_id` | string | yes | Existing incident ID. |
+| `documented_deaths_snapshot` | integer or null | yes | Non-negative D snapshot; null only if unavailable and a blocker is recorded. |
+| `fatality_unit_refs` | array[string] | yes | Distinct unit IDs included in this partition. |
+| `cohort_refs` | array[string] | yes | Distinct cohort IDs included in this partition. |
+| `coverage` | enum | yes | `complete` or `incomplete`. |
+| `partition_status` | enum | yes | `provisional`, `confirmed`, `blocked`, `superseded`. |
+| `partition_basis` | string | yes | Explicit explanation of why components are mutually exclusive and collectively account for the represented quantity. |
+| `evidence_refs` | array[string] | yes | Claim/claim-source evidence supporting membership, quantity and disjointness. |
+| `supersedes_partition_id` | string or null | yes | Prior partition for this incident; null for first. |
+| `created_at` | string | yes | Ledger creation timestamp. |
+| `created_by` | string or null | yes | Actor if known. |
+
+Partition invariants:
+
+1. Every referenced unit and cohort exists, belongs to the same incident and is included at most once in the partition. The combined unit/cohort reference set is unique.
+2. Each unit contributes exactly one. Each cohort contributes its declared positive integer quantity. Component total is derived, never independently entered.
+3. The partition's components must be evidenced as pairwise disjoint. Distinct IDs do not prove distinct deaths. If evidence cannot establish non-overlap, status is `blocked`; the validator must not infer disjointness from different IDs, dates, names, source rows or arithmetic.
+4. A component may belong to only one non-superseded partition for an incident. A replacement partition supersedes the previous partition; historical partitions remain immutable and are not summed together. Reuse of an unchanged component in a successor partition is permitted only as explicit carry-forward with preserved identity and no concurrent active membership.
+5. For `coverage=complete`, D must be known and the derived component total must equal the D snapshot exactly. For `coverage=incomplete`, D must still be known and the component total must not exceed D; the unrepresented remainder is derived as D minus component total and is not a unit, cohort, allocation or disposition. If D is unknown, the partition is blocked from arithmetic validation.
+6. A partition is `confirmed` only when the evidence supports both the component quantities and their non-overlap. `provisional` preserves a proposed partition without certifying disjointness; `blocked` prevents downstream allocation/certification; `superseded` is historical only.
+7. Splitting, merging or changing a cohort quantity creates new cohort record(s) and a successor partition with explicit lineage and evidence. Existing cohort/partition records are never edited in place. A split is permitted only where evidence supports the new components as mutually exclusive; otherwise it remains blocked.
+
+### 10.2 Fatality-unit and cohort membership
+
+Add `partition_id` to each fatality-unit and count-cohort record as the partition in which that component is first introduced. The authoritative current membership is resolved through the incident's terminal non-superseded partition, not by independently summing every historical unit/cohort record. Successor partitions may carry forward unchanged components by reference. A unit or cohort is not silently copied into two concurrent active partitions.
+
+A cohort is an indivisible count component for scope allocation. If evidence supports different dispositions for portions of one cohort, the cohort must first be replaced by evidenced, mutually exclusive subcohorts in a successor partition. Do not split a cohort by arithmetic alone, create synthetic identities, or allocate the same cohort quantity twice.
+
+### 10.3 Scope-decision link and allocation cardinality
+
+Add required `count_partition_id` to each scope-decision record. Its D snapshot must equal `documented_deaths_snapshot` in that partition. A decision cannot be adjudicated against a provisional or blocked partition; it may remain pending while partition evidence is unresolved.
+
+Replace the two potentially co-present allocation reference arrays with one typed component reference set:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `allocation_id` | string | yes | Stable opaque `alloc_` UUID. |
+| `disposition` | enum | yes | `accepted`, `excluded`, `pending`. |
+| `quantity` | integer | yes | Positive integer, exactly equal to the referenced component total. |
+| `component_refs` | array[object] | yes | Non-empty; each object has `component_type` (`fatality_unit` or `count_cohort`) and `component_id`. |
+| `basis` | string | yes | Reason for this disposition. |
+| `evidence_refs` | array[string] | yes | Evidence supporting the disposition of every referenced component. |
+
+Allocation invariants:
+
+1. One allocation may contain one or more components, but every component in that allocation receives the same disposition. A unit contributes one; a cohort contributes its full declared quantity. Mixed unit/cohort references are permitted in one allocation only if all components share that disposition and their quantities sum exactly to `quantity`.
+2. A component is assigned at most once across all allocations in one current scope decision. Duplicate component references, including a unit/cohort reference repeated under a different disposition, fail validation.
+3. A cohort cannot be partially allocated. Different dispositions within a formerly single cohort require an evidence-backed cohort split and successor partition before adjudication.
+4. An allocation may reference only components in the decision's `count_partition_id`. It may not reference the derived unrepresented remainder of an incomplete partition.
+5. Complete allocation coverage requires a confirmed, complete partition; every partition component assigned exactly once; no unrepresented remainder; and the allocation quantity sum equal to D. Incomplete coverage may leave whole partition components unallocated and/or retain the partition's derived unrepresented remainder, but allocated quantity cannot exceed D. Neither remainder is assigned a disposition or included in A.
+6. A is the sum of quantities in accepted allocations only. No quantity is inferred from a component count, residual or unallocated remainder.
+7. Superseding a scope decision does not mutate its historical partition or allocations. A changed component partition requires a new partition and a new scope decision referencing it.
+
+### 10.4 Required validator and fixture behaviour
+
+Positive cases: a complete partition with individually evidenced units; a mixed partition of units and a residual cohort with evidence of disjointness; a successor partition carrying forward unchanged components; separate allocations by disposition over distinct components; one same-disposition allocation containing both units and cohorts.
+
+Negative/blocking cases: duplicate component in one partition; one component in two concurrent active partitions; overlapping cohorts despite different IDs; unit/cohort overlap; partition component total above D; complete partition total below/above D; unknown D used for arithmetic; allocation component outside its partition; duplicate allocation reference; cohort quantity split across dispositions without a new evidenced partition; allocation quantity unequal to referenced component total; allocation against an unrepresented remainder; complete allocation coverage against an incomplete/provisional/blocked partition.
+
+The fixture plan must assert both the expected pass/fail result and the exact blocked/error reason. No fixture creates a synthetic person ID or fills an unknown remainder.
+
+### 10.5 Decisions deliberately left open
+
+This addendum does not settle the D=0 edge case, cohort split evidentiary threshold beyond the requirement for explicit support, exact JSON Schema syntax, UUID generation, append-only storage enforcement, actor authority, or concurrency controls. These remain explicit design/implementation decisions. The addendum does not approve migration, implementation, A certification or release.

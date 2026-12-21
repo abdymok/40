@@ -16,6 +16,8 @@ on:
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
       - 'scripts/check_p1_v2_typed_reference_fixtures.py'
       - 'tests/test_p1_v2_typed_reference_fixtures.py'
+      - 'scripts/check_p1_v2_cross_record_references.py'
+      - 'tests/test_p1_v2_cross_record_references.py'
       - 'scripts/build_p1_v2_bounded_validation_report.py'
       - 'tests/test_p1_v2_bounded_validation_report.py'
       - 'requirements-v2-validation.txt'

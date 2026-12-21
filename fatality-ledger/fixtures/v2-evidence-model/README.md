@@ -184,3 +184,18 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 ## Shared issue/vocabulary infrastructure — Decision 157
 
 The existing `p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json` now specifies strict payload variants for five issue event kinds and the structural vocabulary entry/release-manifest contracts. The 12 `IVOC` fixtures were aligned to include all five event-kind vocabulary entries and pinned manifest membership. Null manifest hashes are draft-only; frozen release hash verification remains an execution gate. All fixtures remain NOT_RUN.
+
+
+## Bounded structural runner
+
+`scripts/run_p1_v2_structural_fixtures.py` is the first executable v2 check. It meta-validates the proposed Draft 2020-12 schema files and structurally validates embedded record payloads in fixture scenarios. It does not execute descriptive-only scenarios, infer their inputs, or grade semantic expectations where a fixture does not identify the validation layer.
+
+Run it after installing the pinned dependency:
+
+```sh
+python -m pip install --requirement requirements-v2-validation.txt
+python scripts/run_p1_v2_structural_fixtures.py
+python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
+```
+
+The runner reports scenarios without record payload separately. It leaves every fixture pack's `execution_status` unchanged. Negative scenarios are observed but not graded as structural or semantic negatives unless their validation layer is explicit. Cross-record references, issue replay, history/immutability, D/A/P invariants, authorization, release and migration gates remain `NOT_RUN`; this runner is not the production v2 validator and cannot certify the migration.

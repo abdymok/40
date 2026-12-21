@@ -12,7 +12,7 @@ All 42 rows now have a source/checkpoint attribution group or an explicit zero-P
 - **Kramatorsk bus strike:** Oct. 11 public snapshot carries 33, while later City Council/police evidence establishes final D=30. Preserve the historical P=33 and the three-death discrepancy; do not reallocate the difference arithmetically.
 - **Lutsk:** the 85→89 checkpoint describes four Lutsk deaths plus one Desniansky death, five distinct additions against displayed +4. The later 90→92 step adds two further Lutsk deaths.
 - **Sloviansk high-rise:** 105→116 includes the final nine-death toll, not just the 6→9 revision delta.
-- **Dnipro railway station / Kremenchuk:** 148→167 includes final incident contributions of 14 and 3 respectively; two deaths in the aggregate +19 remain outside these two mapped contributions.
+- **Dnipro railway station / Chernihiv / Kremenchuk:** 148→167 is fully allocated as Dnipro 14 + Chernihiv 2 + Kremenchuk 3 = 19. The two Chernihiv deaths are the 161→163 initial-record contribution documented in Stage 28; they were outside the 42-row revision-only crosswalk, not unassigned in the checkpoint.
 - **Komyshuvakha:** 14 revisions map to 72 total P deaths. Three interim tolls (18→24, 31→33, 43→50) were not separately added; replacement checkpoints carry the combined increments.
 - **Dymer:** 2 initial deaths were already in 374→379; revisions 2→7 contribute +5 in 379→391, 7→11 contribute +4 in 391→395, and delayed 11→12 contributes +1 in 407→408.
 - **Kharkiv bus station:** interim 3 was superseded by final 6; P includes six once in 427→484, not three plus six.
@@ -23,7 +23,7 @@ All 42 rows now have a source/checkpoint attribution group or an explicit zero-P
 
 - Oct. 14 early bridge: displayed changes contain a net +1 discrepancy by ≈92; exact carry-through to ≈148 remains unresolved.
 - Oct. 16 Kharkiv market: public subtotal retained three while final D=2.
-- Oct. 29 148→167: 14 Dnipro +3 Kremenchuk =17 of the +19; two additional deaths remain to be separately identified.
+- Oct. 29 148→167: fully reconciled as 13 initial Dnipro +2 Chernihiv +2 initial Kremenchuk +1 later Kremenchuk +1 later Dnipro =19. The two Chernihiv girls are the previously unassigned initial-record contribution.
 - Nov. 4 Komyshuvakha 212→218 checkpoint timestamp (11:38) precedes the recovered 11:52 report for toll 37.
 - Nov. 26 Sloviansk 2→5: legacy effective date Nov. 26; recovered public sequence 430→433 appears in the Nov. 27 method-page update.
 - Mixed checkpoints are not fully attributable to one incident; the CSV preserves the shared checkpoint and each incident's quantity allocation without assigning the residual to a named incident.

@@ -355,3 +355,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - No later named P increment for these nine IDs appears in the P inventory through 609 or in 518→609 post-snapshot increments. 421→518 aggregate carry-forward composition remains unresolved; absence of named increment does not prove no inclusion inside an unallocated aggregate.
 - Do not alter approved nine/19 decision record or infer P=609 allocations. This is a user-review report only; no canonical changes.
 - Next: continue row-by-row review of 318 implicit revisions and unresolved historical P composition.
+
+
+### P1 148→167 historical checkpoint bridge — completed read-only reconciliation
+
+- Report: fatality-ledger/p1-audit/P-148-167-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-148-167-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Replaces anchors 161/163/165/167 with transitions: Dnipro initial +13; Chernihiv +2; Kremenchuk initial +2; combined Kremenchuk +1 and Dnipro +1. Total +19 fully assigned.
+- The two deaths previously called residual/unassigned are the two 15-year-old girls in the central Chernihiv drone strike, explicitly recorded in Stage 28's 161→163 step and matched to the current incident record. They were absent only from the 42-row revision-only crosswalk, not the public checkpoint.
+- Master P attribution report corrected to distinguish revision-only rows from complete checkpoint attribution. No canonical data changed.
+- Next unresolved historical issue: Oct. 14 early bridge net +1 discrepancy by ≈92 and exact carry-through to ≈148.

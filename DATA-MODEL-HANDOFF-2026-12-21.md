@@ -288,3 +288,20 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Explicitly excludes the 85-year-old Kharkiv residential-drone victim and later enterprise recoveries from this checkpoint; those are later P additions. The one Kharkiv death here is the initial morning missile-strike fatality.
 - Kamianske railway death is one documented death; status resolution moves it into P, not a new death. Stage 373's correction must be retained.
 - Next: 582→583 and 583→591; keep later Kharkiv additions separate from 566→581.
+
+
+### P1 public-minimum bridge 582→583 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-582-583-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-582-583-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- One woman killed in a Dec. 16 attack on Zaporizhia's Dniprovsky district; P=582→583.
+
+### P1 public-minimum bridge 583→591 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-583-591-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-583-591-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- P +8 across six transitions: Lubny +2; Kharkiv +2 (second enterprise death + separate 85-year-old woman); Stepne +1; Kharkiv district-level recovery +1 (later linked to enterprise); Zolochiv +1; Kharkiv enterprise fourth death +1.
+- The first Kharkiv enterprise death was already included in 566→581. This bridge adds only the remaining three enterprise deaths plus the separate residential fatality. The 22:11 district-level recovery is not a separate incident; later reporting links it to the enterprise. The fourth man died in hospital Dec. 17.
+- Zolochiv event date Dec. 15, death Dec. 16, P inclusion Dec. 17; exact attack village not established.
+- No canonical data changed.
+- Next: 591→592 (Ploske), then 592→594 (Sloviansk and Troitske).

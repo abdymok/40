@@ -1,6 +1,6 @@
 name: Validate fatality ledger
 
-# Synthetic fixture dependencies are pinned per scenario; unresolved targets remain blockers.
+# Positive fixture scenarios carry structural target records; deliberate dangling negatives remain blockers.
 
 on:
   push:

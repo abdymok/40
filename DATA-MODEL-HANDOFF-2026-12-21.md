@@ -396,3 +396,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Komyshuvakha interim tolls are replacements, not additive: 18→26 +8, 31→37 +6, 43→53 +10. The 207→211 Dnipro checkpoint includes only one of the final two deaths; the second remains outside that subtotal.
 - Late Oct. 30–31 deaths in 230→236 are reported Nov. 5; event dates remain unchanged. Two Nov. 1 police officers are separate from Komyshuvakha's humanitarian-hub toll.
 - Next: continue 246→421 using Stages 45–52; preserve all interim/replacement and delayed-death distinctions.
+
+
+### P1 public-minimum bridge 246→305 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-246-305-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-246-305-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Reconciles 22 transitions, +59, through Nov. 15; 42 incident-level allocations. Fills all previously partial 246→305 inventory rows.
+- Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and duplicate regional reporting for Zolota Balka.
+- Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.

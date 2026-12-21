@@ -550,5 +550,7 @@
         }
       ]
     }
-  ]
+  ],
+  "structural_validation_eligibility": "EXCLUDED_PENDING_SCHEMA_RECONCILIATION",
+  "structural_validation_exclusion_reason": "This legacy transitional pack retains source_version.observed_at and version-level source_condition fields that the current proposed schema explicitly moved to source_observation. Reconcile the record payloads before structural execution; no fixture outcome is inferred."
 }

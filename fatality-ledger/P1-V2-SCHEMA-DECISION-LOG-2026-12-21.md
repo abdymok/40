@@ -88,11 +88,25 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the conceptual separation and linkage of the two event types only. No production reassessment or correction records, checkpoint edits, validator, migration, merge or publication are authorized.
 
+## Decision 6 — timing cohort representation and precision
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Store timing cohorts in a separate sidecar rather than embedding them in incident records.
+
+**Rules:**
+- Store timestamps in ISO 8601 with explicit timezone offsets when the source supports that precision.
+- Preserve the source's original wording and precision; do not manufacture precision or convert a date-only source into an invented time.
+- Distinguish **event time**, **source-publication time** and **ledger-recording time**. They are separate temporal facts and must not be substituted for one another.
+- Preserve source provenance for each timing assertion and allow multiple timing cohorts/intervals to be associated with an incident without bloating or ambiguating the core incident record.
+- The exact sidecar record fields, interval semantics and validation remain subject to complete schema approval.
+
+**Scope boundary:** This approves the sidecar location and timing principles only. No production sidecar, incident edits, validators, migration, merge or publication are authorized.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-6. Timing granularity: decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.  
 7. Revision normalization: approve vocabulary only after the 69-row mapping and all nine typed event-date corrections are cross-referenced; do not infer kinds from numeric changes.  
 8. Schema versioning/compatibility: define v1/v2 validation period, additive-field policy, migration IDs and rollback strategy.  
 9. Identity policy: define when fatality-unit IDs are permitted and how count-based cohorts are represented without synthetic identities.  

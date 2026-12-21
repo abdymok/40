@@ -1,5 +1,7 @@
 name: Validate fatality ledger
 
+# Bounded fixture checks report evidence and blockers; full v2 certification remains gated.
+
 on:
   push:
     branches:

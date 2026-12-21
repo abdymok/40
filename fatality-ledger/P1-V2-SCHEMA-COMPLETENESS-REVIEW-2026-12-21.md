@@ -48,7 +48,7 @@ These statuses assess design coverage, not whether any production data exists or
 | 21 | R-SD-REC-01 | Exact scope-decision/allocation record contract and D snapshot provenance | §5.2; Decision 21 | provisionally_specified | Translate approved field list to JSON Schema; define D snapshot reference, evidence/claim refs, nullable fields and projection agreement. |
 | 22 | R-FUNIT-REC-01 | Fatality-unit and count-cohort record envelopes, IDs, incident/evidence links, quantities | §5.2; Decision 22 | provisionally_specified | Define exact fields, identity-link cardinality, count basis and non-overlap/lineage validators. |
 | 23 | R-CLAIM-01 | Claim-level propositions and claim-to-source passage/location links | Decision 23; not represented as a full record family in §5 | not_yet_specified | Add claim record, claim-source assertion/link record, proposition type, source version and source-location fields; preserve conflicting claims separately. |
-| 24 | R-SRCVER-01 | Immutable source versions and auditable correction/retraction/snapshot history | Decision 24; source metadata currently attached to incident | not_yet_specified | Define source-version record, version lineage, snapshot/hash availability, publisher-state history and exact source-version resolution from claims/decisions. |
+| 24 | R-SRCVER-01 | Immutable source versions and auditable correction/retraction/snapshot history | Decisions 24 and 33; source/source-version separation now approved at principle level | provisionally_specified | Define exact source-version schema, version lineage/deduplication, snapshot/hash availability, multi-condition publisher state and exact claim/decision version links. |
 | 25 | R-STATUS-01 | Explicit multi-condition source status and claim assessment status | Decision 25; no complete status record in §5 | not_yet_specified | Define source-condition representation allowing coexistence; define claim status and supersession links; status changes must be evidenced and append-only. |
 | 26 | R-EVIDADJ-01 | Evidence assessment does not itself allocate scope or alter A/P | Decision 26; conceptual boundary only | provisionally_specified | Define claim-assessment record and explicit links into decisions; enforce no automatic A/P mutation from claim status changes. |
 | 27 | R-ISSUE-01 | Trackable unresolved-case/migration-blocker records with impact and resolution history | Decision 27; no issue record in §5 inventory | not_yet_specified | Add issue register schema, affected-record references, unknown/impact/action, blocker class, evidence, resolution and supersession fields. |
@@ -57,8 +57,9 @@ These statuses assess design coverage, not whether any production data exists or
 | 30 | R-DRYRUN-01 | Pinned non-writing dry run; ten reports; fixtures; fail-closed and deterministic outputs | Proposal §8; contract §8; Decision 30 | provisionally_specified | Define exact report schemas/pass criteria, fixture IDs/expected outputs, config/runtime pinning and deterministic artifact comparison. |
 | 31 | R-REVIEW-01 | Independent reviewer, auditable findings, artifact-pinned sign-off; release remains separate | Decision 31; no review record in §5 inventory | not_yet_specified | Define review/sign-off record, reviewer qualification/independence, authority, finding disposition and material-change invalidation. |
 | 32 | R-TRACE-01 | Complete decision-to-requirement traceability and independent completeness gate | Decision 32; this review document | provisionally_specified | Independent reviewer must verify this matrix against the complete proposal and decision log; record formal pass/fail and unresolved exceptions. |
+| 33 | R-SRC-VER-01 | Separate stable source identity from append-only source-version/evidence-state records; preserve exact version references | Decision 33; source/source-version principles approved | provisionally_specified | Define JSON fields, ID prefixes, current-version pointer, version identity/deduplication, multi-condition status, content/hash policy, lineage and exact claim/decision links. |
 
-**Coverage count:** 0 specified; 19 provisionally specified; 2 blocked; 11 not yet specified. The count is a review classification, not a score or approval.
+**Coverage count:** 0 specified; 21 provisionally specified; 2 blocked; 10 not yet specified. The count is a review classification, not a score or approval.
 
 ## 4. Record-family inventory reconciliation
 
@@ -194,3 +195,8 @@ The following straightforward document-level findings were corrected on the sche
 - Proposal §9 now identifies Decisions 1–10 as the original baseline and acknowledges Decisions 11–32; the earlier completeness audit is explicitly superseded by this review.
 
 The injury-wording defect in the parent migration contract remains open and must be corrected through PR #383's own approval path. This batch does not close any field-level schema requirement, revision crosswalk, report specification or independent-review gate. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 11. Decision 33 coverage update — source/source-version foundation
+
+Decision 33 approves separate source identity and append-only source-version record families. This advances the source/source-version requirements from not yet specified to provisionally specified at the principle/record-family level. Exact JSON contracts and source-version resolution remain open; this does not close claim, claim-source evidence-link or claim-assessment specifications. Updated matrix coverage: 0 specified; 21 provisionally specified; 2 blocked; 10 not yet specified. Decision 32 remains FAIL / NOT YET COMPLETE pending field-level contracts and independent review.

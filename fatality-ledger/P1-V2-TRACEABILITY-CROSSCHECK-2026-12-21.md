@@ -325,3 +325,8 @@ The tranche-three mapping schema now represents multiple destinations per source
 ## Decisions 51–52 applied
 
 The field-level reassessment contract now uses `affirmed`, `revised`, `withdrawn`, `unresolved` and `superseded`, preserving prior assessment and lineage. A certification now pins exact current approved scope decisions and confirmed partitions, counts accepted allocations only, retains excluded/pending rows, deduplicates components, and requires independent reproduction from identical pins. Ten fixtures are authored; all remain NOT_RUN.
+
+
+## Decision 155 — scope-decision approval
+
+Scope-decision records now carry explicit approval state, approver, timestamp and approval evidence. A certification requires exact pinned decisions to be adjudicated and approved and their partitions confirmed. Four fixtures cover missing/invalid approval and invalidation after input changes; all remain NOT_RUN.

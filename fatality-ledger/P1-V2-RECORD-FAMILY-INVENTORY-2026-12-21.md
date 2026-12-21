@@ -1,0 +1,83 @@
+# V2 RECORD-FAMILY INVENTORY AND DEPENDENCY MAP
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** AUDIT / PROPOSAL INVENTORY — NOT A FROZEN SCHEMA
+
+## Purpose
+
+This inventory consolidates the record families currently named across the three field-level tranches and identifies shared infrastructure dependencies. It is a navigation and completeness aid, not a claim that all fields, schemas, references or validators are complete.
+
+## A. Families already named in the three tranches
+
+| Family | ID prefix / identifier | Tranche | Main responsibility | Key unresolved dependencies |
+|---|---|---:|---|---|
+| `source` | `src_` / `source_id` | 1 | Stable publisher/source identity and metadata projection | Publication-time provenance; source metadata history; current-version projection |
+| `source_version` | `srcv_` / `source_version_id` | 1 | Immutable retained/evidenced content state | Remove/deprecate `observed_at` and version-level condition as authoritative; canonical byte hashing |
+| `source_observation` | `srcobs_` / `source_observation_id` | 1 addendum | Retrieval/inspection/attempt event | Controlled method/outcome registry; issue refs; exact outcome/condition semantics |
+| `claim` | `clm_` / `claim_id` | 1 | Atomic evidence-assessable proposition | Contradiction links; full proposition vocabulary; incident attribution relationship |
+| `claim_source_link` | `csl_` / `claim_source_link_id` | 1 | Exact source-version locator and evidentiary role | Locator registry; source independence/relationship; authority/weight separation |
+| `claim_assessment` | `cas_` / `claim_assessment_id` | 1 | Reasoned, append-only assessment history | Assessment supersession projection; sufficiency and conflict handling |
+| `fatality_unit` | `funit_` / `fatality_unit_id` | 2 | One evidence-supported individual death | Exact evidence-reference namespace; partition membership/cardinality |
+| `count_cohort` | `coh_` / `cohort_id` | 2 | Evidence-supported aggregate count without invented identities | Cohort lineage and disjointness; membership in successor partitions |
+| `scope_decision` | `sdec_` / `decision_id` | 2 | Explicit disposition/allocation against D snapshot | Exact evidence snapshot pin; typed refs; D=0 schema details; authority |
+| `p_checkpoint` | `pchk_` / `checkpoint_id` | 2 | Historical public minimum at a dated checkpoint | Composition, unallocated/unknown components and immutable checkpoint arithmetic |
+| `p_contribution` | `pcon_` / `contribution_id` | 2 | Contribution represented at a public checkpoint | Distinct additions/reclassifications/withdrawals; attribution lineage |
+| `p_transition` | `ptr_` / `transition_id` | 2 | Explicit change between P checkpoints | Component-level signed quantities, offsetting corrections, reason and evidence |
+| `timing_assertion` | `time_` / `timing_assertion_id` | 2 | Date/time/interval/unknown temporal assertion | Inclusivity, open intervals, timezone ambiguity, source provenance |
+| `revision_annotation` | `rann_` / `revision_annotation_id` | 3 | Annotation of immutable legacy revision | Revision-kind vocabulary; source pins; review authority |
+| `issue` | `iss_` / `issue_id` | 3 | Stable identity/current projection of unresolved issue | Current-state projection must derive from event history |
+| `legacy_mapping` | `lmap_` / `legacy_mapping_id` | 3 | Lossless source-to-target mapping/exception | Path grammar; multiple destinations; identity map; raw absence/null/empty |
+| `reassessment` | `reas_` / `reassessment_id` | 3 | Explicit reassessment of prior disposition | Complete disposition taxonomy and public-correction trigger |
+| `p_public_correction` | `pcorr_` / `correction_id` | 3 | Public correction distinct from internal reassessment | Link to exact P transition/checkpoint and correction notice evidence |
+| `a_certification` | `acert_` / `certification_id` | 3 | Independent A-universe certification | Universe pin, reproducible calculation, independent review gates |
+| `migration_reconciliation` | `mrec_` / `reconciliation_id` | 3 | Reconcile legacy and v2 representations | Ten report contracts, exact matching and exception rules |
+| `review_signoff` | `review_` / `review_id` | 3 | Pinned independent review and outcome | Qualification/independence, privacy, findings and invalidation |
+| `dry_run_manifest` | `dryrun_` / `dry_run_id` | 3 | Pinned dry-run execution and acceptance evidence | Runtime/config pins, reports, actual result hashes and rollback proof |
+
+**Count:** 22 record families are named in the current tranches/addenda. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
+
+## B. Shared infrastructure proposed but not yet approved as normative
+
+| Proposed family / artifact | Purpose | Status |
+|---|---|---|
+| `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Proposed in shared infrastructure proposal; maintainer approval required |
+| `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Proposed; approval required |
+| vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Proposed; approval required |
+| source publication-time claim/provenance | Prevents observation time being mistaken for publisher time | Proposed; design choice on projection versus claim remains open |
+| source relationship / independence record | Distinguishes mirrors, reposts, syndication and independent reporting | Not yet specified |
+| incident identity/lineage records | Matching, merge/split and unresolved identity outcomes | Not yet specified |
+| actor/authorization and audit records | Authenticated accountability, RBAC and protected actions | Separate security/operations specification required |
+
+## C. Global invariants every family must satisfy
+
+1. Every persisted record has a pinned schema version, record type and stable unique ID.
+2. References are typed, resolve within the pinned dataset, and cannot silently cross record families.
+3. Immutable evidence and decision history is append-only; projections are reproducible from authoritative history.
+4. Event time, source publication time, event/death time and ledger recording time are distinct concepts.
+5. Unknown, absent, null, empty, zero and false remain distinct where source semantics distinguish them.
+6. No arithmetic residual becomes a synthetic person, cohort, allocation or disposition.
+7. Source status, claim assessment, scope disposition and public publication are separate decisions.
+8. D, A and P remain distinct and are never silently derived from one another.
+9. No injury record family or injury metric is introduced.
+10. Operational/security/API/release controls belong in separate policy and architecture artifacts, not as improvised fatality fields.
+
+## D. Completeness findings
+
+- Tranche 1 still has a historical contradiction: §1's shared `record_type` list predates `source_observation`; the next consolidated revision must update it and remove/deprecate `source_version.observed_at` and authoritative version-level `source_condition`.
+- Tranche 2's D=0 and partition design direction is approved, but exact machine-readable constraints and stable validator outcomes are not yet authored.
+- P checkpoint composition and P-transition component arithmetic remain unresolved and unapproved.
+- Tranche 3 defines an `issue` record but not the complete issue-event payload contract; the new `issue_event` proposal addresses this gap.
+- Vocabulary governance is approved in principle for source/claim vocabularies, but a concrete immutable registry/release-manifest family is still a proposal.
+- There is no consolidated JSON Schema bundle, stable error-code catalogue, complete fixture runner, or executed test evidence.
+
+## E. Next closure sequence
+
+1. Obtain maintainer approval/revision of the shared `issue_event`, vocabulary registry and publication-time provenance proposal.
+2. Consolidate the 22 named families plus approved shared infrastructure into one authoritative field catalogue and global reference graph.
+3. Resolve source relationship/independence and incident identity/lineage.
+4. Close P checkpoint composition and component-level P transition semantics.
+5. Freeze exact JSON Schemas, stable error codes and requirement-to-fixture mapping.
+6. Encode and execute all synthetic fixtures in isolated test infrastructure; retain run evidence.
+7. Independent review against exact artifact pins; only then reconsider Decision 32 and the separate implementation gate.
+
+No production data, validators, migration, D/A/P values, public outputs, merge or release are changed or authorized.

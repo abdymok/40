@@ -1,0 +1,174 @@
+# P1 v2 decision-approval reconciliation addendum
+
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** REVIEW ADDENDUM — draft for maintainer review  
+**Parent decision log:** `P1-V2-SCHEMA-DECISION-LOG-2026-12-21.md`  
+**Related requirements review:** `P1-V2-SCHEMA-COMPLETENESS-REVIEW-2026-12-21.md`
+
+## 1. Purpose
+
+This addendum reconciles the schema-design decisions recorded in the repository with the additional decisions approved by the maintainer in the conversation on 21 December 2026.
+
+It does not replace or rewrite the original decision log. The original log contains Decisions 1–42. Decisions 43–127 were approved in conversation but are not represented in that log at the time this addendum was prepared. This document records that distinction rather than retroactively representing conversation approvals as earlier repository entries.
+
+The companion requirements-traceability addendum maps the additional decisions to requirements, destination documents, completeness status and next evidence.
+
+## 2. Three distinct states
+
+The following states MUST remain distinct:
+
+1. **Conversation approval:** the maintainer explicitly approved the decision in the conversation.
+2. **Repository record:** the decision and its scope are recorded in a version-controlled decision document.
+3. **Implementation/evidence:** a requirement is implemented, validated or operationally tested, with evidence tied to exact artifact versions.
+
+An approval does not by itself create a repository record or implement a requirement. A repository record does not prove implementation. A passing test does not establish factual truth, scope adjudication, D/A/P values or release authority.
+
+## 3. Decision-series reconciliation
+
+| Series | Decisions | Current record | Meaning |
+|---|---:|---|---|
+| Schema design | 1–42 | Recorded in the parent schema decision log on this branch | Existing approved schema-design decisions; exact field-level closure remains incomplete. |
+| Schema / architecture / operations extensions | 43–127 | Approved in the 21 December conversation; not yet added to the parent decision log | Conversation approvals captured by this addendum; formal repository integration remains a review action. |
+| Migration contract | 1–6 | Separate migration-contract decision log on the migration-contract branch | A separate decision series. Do not renumber or merge it into the schema series. |
+
+The existing `P1-V2-SCHEMA-COMPLETENESS-REVIEW-2026-12-21.md` already contains a decision-to-requirement matrix for the earlier schema work and an inventory of 35 requirements. Its reported coverage counts are a historical snapshot of that review, not a count of all decisions now approved through Decision 127. The companion addendum extends that traceability; it does not silently rewrite the historical review result.
+
+## 4. Additional approved decisions: 43–81
+
+These decisions primarily extend core data semantics, evidence, adjudication, migration controls and review authority. Their approval is recorded here as conversation approval; exact schemas, tests and implementation status remain separate.
+
+| Decision | Approved subject | Primary destination |
+|---:|---|---|
+| 43 | Partition integrity and allocation cardinality | Core schema / field specification / validators |
+| 44 | D=0 handling | Core schema / arithmetic invariants / fixtures |
+| 45 | P transition arithmetic and direction | P history model / validators |
+| 46 | Timing precision and interval semantics | Timing contract / fixtures |
+| 47 | Lossless preservation of legacy values | Migration contract / mapping records |
+| 48 | Unresolved issue history | Issue record / audit policy |
+| 49 | Revision-kind vocabulary and approval authority | Revision mapping / migration governance |
+| 50 | Legacy mapping target paths | Legacy mapping contract |
+| 51 | Reassessment disposition taxonomy | Reassessment record / workflow |
+| 52 | A certification universe and calculation | A certification / adjudication contract |
+| 53 | Record identity and matching | Identity mapping / migration reconciliation |
+| 54 | Hashing, canonical serialization and reproducibility | Artifact integrity / migration and audit policy |
+| 55 | Independent reviewer qualifications and independence | Review governance |
+| 56 | Reviewer privacy, email retention and public redaction | Review/privacy policy |
+| 57 | Rollback protocol and proof of restoration | Reversible migration / recovery plan |
+| 58 | Migration report contracts and acceptance criteria | Migration report specification |
+| 59 | Source-condition and claim-proposition vocabularies | Evidence schema |
+| 60 | P checkpoint composition and reconciliation | P checkpoint / contribution schema |
+| 61 | Source-condition and claim-vocabulary governance | Evidence vocabulary governance |
+| 62 | Source-condition transition history | Source-version and status history |
+| 63 | Claim supersession and contradiction | Claim/evidence schema |
+| 64 | Claim granularity and atomicity | Claim schema / validators |
+| 65 | Evidence sufficiency and assessment rationale | Claim-assessment contract |
+| 66 | Evidence independence and source relationships | Evidence provenance model |
+| 67 | Preservation of original source wording | Source-version contract |
+| 68 | Source hash algorithms and verification | Source provenance / integrity policy |
+| 69 | Source capture failures and unavailable evidence | Source-version / issue handling |
+| 70 | Source identity and duplicate detection | Source registry / validators |
+| 71 | Source authority and evidentiary weight | Evidence assessment policy |
+| 72 | Claim-to-incident attribution | Claim / incident relationship |
+| 73 | Incident identity and event matching | Incident identity / migration matching |
+| 74 | Incident merge and split mechanics | Incident lifecycle / lineage |
+| 75 | Incident date, location and event description | Incident schema / temporal and location semantics |
+| 76 | Incident attribution and responsibility | Incident assessment / provenance |
+| 77 | Incident status and lifecycle | Incident lifecycle model |
+| 78 | Incident review and approval authority | Adjudication governance |
+| 79 | Approval revocation and invalidation | Approval/audit lifecycle |
+| 80 | Dependency tracking and impact analysis | Requirements and change governance |
+| 81 | Change control and authorization boundaries | Governance / release controls |
+
+## 5. Additional approved decisions: 82–120
+
+These decisions establish system-wide operational, security, release, requirements, testing, archival and interoperability controls. They MUST NOT be converted automatically into fields on fatality, incident, source or claim records. Their primary home is architecture, operational policy, requirements governance, test governance or migration/export specifications.
+
+| Decision | Approved subject | Primary destination |
+|---:|---|---|
+| 82 | Concurrency and simultaneous changes | Architecture / transaction controls |
+| 83 | Append-only enforcement and immutable records | Storage architecture / audit controls |
+| 84 | Actor identity and accountability | Identity and audit policy |
+| 85 | Role and permission matrix | Authorization policy |
+| 86 | Audit-log retention and integrity | Audit/security policy |
+| 87 | Backup strategy and disaster recovery | Operations / recovery plan |
+| 88 | Backup frequency and recovery objectives | Operations / recovery objectives |
+| 89 | Disaster-recovery authority and procedure | Operations / incident response |
+| 90 | Disaster-recovery exercises and evidence | Operations / test evidence |
+| 91 | Operational monitoring and alerting | Operations / observability |
+| 92 | Incident response and security-event management | Security operations |
+| 93 | Security incident severity and escalation | Security operations |
+| 94 | Vulnerability management and security updates | Security operations / supply-chain |
+| 95 | Software supply-chain integrity | Build and release policy |
+| 96 | Development, testing and production separation | Environment and deployment policy |
+| 97 | Configuration management and reproducibility | Configuration / build governance |
+| 98 | Release versioning and artifact identification | Release policy |
+| 99 | Release rollback and forward-fix policy | Release / recovery policy |
+| 100 | Release acceptance and go/no-go criteria | Release governance |
+| 101 | Requirements traceability | Requirements register |
+| 102 | Requirements conflict resolution | Requirements governance |
+| 103 | Requirements change and impact control | Change governance |
+| 104 | Requirements completeness and closure | Requirements governance |
+| 105 | Specification publication and document control | Document governance |
+| 106 | Specification structure and normative language | Specification governance |
+| 107 | Schema versioning and compatibility policy | Schema/version policy |
+| 108 | Field definitions and nullability | Field-level schema |
+| 109 | Field naming and semantic consistency | Field-level schema |
+| 110 | Schema constraints and cross-record integrity | JSON Schema / validators |
+| 111 | Validation architecture | Validator architecture |
+| 112 | Validation error classification and remediation | Validator contract / operations |
+| 113 | Validation coverage and test completeness | Test plan / acceptance criteria |
+| 114 | Test data governance and fixture provenance | Test governance |
+| 115 | Test execution isolation and reproducibility | Test execution policy |
+| 116 | Test result interpretation and evidence sufficiency | Acceptance policy |
+| 117 | Test failure triage and regression control | Test / release policy |
+| 118 | Performance and scalability requirements | Non-functional requirements / performance tests |
+| 119 | Data archival and long-term accessibility | Data lifecycle / archive policy |
+| 120 | Data export and interoperability | Export contract / interoperability tests |
+
+## 6. Additional approved decisions: 121–127
+
+| Decision | Approved subject | Primary destination |
+|---:|---|---|
+| 121 | Import controls and external data ingestion | Import contract / ingestion controls |
+| 122 | Import reconciliation and conflict handling | Import reconciliation / issue workflow |
+| 123 | External system integrations and API governance | Integration architecture |
+| 124 | API authentication and authorization | API security policy |
+| 125 | API rate limits, availability and failure handling | API operational policy |
+| 126 | API observability and operational diagnostics | Observability / audit policy |
+| 127 | Operational maintenance and service lifecycle | Operations / maintenance policy |
+
+## 7. Cross-cutting interpretation rules
+
+- The D/A/P separation remains mandatory: D is documented deaths, A is the result of explicit accepted-contribution adjudication, and P is the actual published public minimum at a dated checkpoint. None is derived from another.
+- No unknown, pending, indeterminate, unreconciled, partial or source-conflicted state may be converted to zero, silently resolved or filled by arithmetic.
+- Individual fatality units require evidence for individual deaths. Count cohorts represent supported quantities without invented identities. Units and cohorts must not overlap.
+- Historical P checkpoints remain records of what was actually published. Corrections append new events; they do not overwrite historical checkpoints.
+- Evidence status, claim assessment, incident status, scope allocation and publication status are distinct concepts. A change in one does not automatically change another.
+- Append-only and auditability requirements require enforcement and tests; a prose promise alone is not implementation evidence.
+- Operational success, validator success, reviewer sign-off and release authorization are distinct gates.
+- No decision in this addendum authorizes canonical-data changes, D/A/P recalculation, A certification, migration execution, production validator changes, PR merge, publication or release.
+
+## 8. Known cross-document issue: injury wording
+
+The parent migration-contract proposal on PR #383 contains a timing phrase that refers to injury dates. The schema proposal and the standing project scope exclude injury tracking. No injury field, injury cohort or injury analysis is authorized or to be introduced.
+
+The wording defect must be corrected through the migration-contract PR's own review path. This addendum does not edit PR #383 or silently alter its approved decision log. If exact raw legacy source text contains injury references, such text may only be retained as source provenance where necessary; it is not a modeled injury datum.
+
+## 9. Independent review record: bounded statement
+
+The maintainer reported that independent reviewer Credis Dervish replied: “PASS” after reviewing items A–D. That is recorded as a reviewer-reported result for those items only. The brief reply, as currently evidenced, does not enumerate the exact artifact hashes, review date, qualifications, detailed findings or conditions. It must not be represented as an independent pass of the entire 1–127 decision set, the complete schema, the migration, or Decision 32.
+
+A later formal review record must identify the exact artifacts and pins, review scope, reviewer qualification/independence, findings, severity, evidence, disposition and approval authority.
+
+## 10. Current gate and non-actions
+
+- Decisions 1–42 are present in the repository decision log.
+- Decisions 43–127 have conversation approval and are listed in this addendum; their formal incorporation into the main decision log remains a document-governance action.
+- The existing requirements review covers its stated baseline and must be read with the companion addendum.
+- Exact field contracts, JSON Schema, complete enums, cross-record constraints, executable validators, fixture execution and migration-report acceptance remain open to the extent identified in the companion register.
+- No implementation, migration or dry run is authorized or claimed.
+- No canonical data, sidecars, D/A/P values, production validators, exports, dashboards or public pages have been changed by this addendum.
+- PR #384 remains a draft proposal. PR #383 remains a separate migration-contract proposal.
+
+**This addendum records and classifies approvals. It does not declare the schema complete, pass Decision 32, or authorize implementation or release.**

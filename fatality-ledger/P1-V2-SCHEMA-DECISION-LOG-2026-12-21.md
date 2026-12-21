@@ -322,3 +322,19 @@ This does **not** mean the complete schema is finished. Field-level structures, 
 - Chronological order alone never establishes fatality identity, incident attribution, scope acceptance or P checkpoint membership.
 
 **Scope boundary:** Principles only. Exact fields, precision/offset representation, interval conventions, correction links and validators remain field-level specification work. No existing date/time, attribution, adjudication or P membership is changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 19 — revision, correction and supersession taxonomy
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Keep distinct revision causes and preserve every prior state with its evidence.
+
+- Distinguish source corrections, event-date corrections, documented count increases, documented count decreases, scope reassessments and public-minimum publication corrections.
+- Supersession is an explicit relationship between immutable records, not a revision type that erases an earlier record.
+- Preserve original and revised values/states, reason, supporting evidence and ledger-recording time at available precision. Retain legacy revision objects and provenance alongside any v2 annotation.
+- Use `unclassified` when evidence does not support a specific normalized kind.
+- Never infer revision type from numerical direction or size alone; the evidence must establish what changed.
+- Do not map the 69 non-initial implicit revision rows or the nine separately typed event-date corrections until each is cross-referenced to source records and evidence. The nine typed corrections remain separate from the 69 rows.
+
+**Scope boundary:** Principles only. Exact annotation fields, final enum vocabulary, row-level mapping and validation remain open; candidate vocabulary remains provisional pending the source crosswalk. No legacy row is reclassified, and no source re-review, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

@@ -68,7 +68,7 @@ The 61 null-effective-date rows are now classified:
 
 No null effective date was populated. The 53 numeric revisions' +96 net arithmetic is a mixed classification sum, not a casualty total or public addition.
 
-The nine already-typed legacy `revision_type=event_date` revisions were audited separately. Eight are among these 61 null-effective-date entries; the ninth is the Kamianske railway-infrastructure correction (Dec. 16→15), whose `ledger_effective_at=2026-12-15` remains unchanged. All nine are source-supported date corrections, not count changes, and none changes P. They are separate from the 318 implicit-revision rows in the proposed semantic map.
+The nine already-typed legacy `revision_type=event_date` revisions were audited separately. Eight are among these 61 null-effective-date entries; the ninth is the Kamianske railway-infrastructure correction (Dec. 16→15), whose `ledger_effective_at=2026-12-15` remains unchanged. All nine are source-supported date corrections, not count changes, and none changes P. They are separate from the 318 implicit-revision rows in the proposed semantic map. See `p1-audit/EVENT-DATE-CORRECTION-AUDIT-2026-12-21.md` for the nine-row source crosswalk and P-effect assessment.
 
 ## 5. Completion status and remaining gates
 

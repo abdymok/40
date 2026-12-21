@@ -378,3 +378,8 @@ Ten synthetic fixtures `PMCP-001`–`PMCP-010` are planned: exact published P is
 ## 28. Signed transition arithmetic fixtures
 
 Ten synthetic fixtures `PSTA-001`–`PSTA-010` are planned: positive addition computes successor correctly; negative withdrawal computes successor correctly; withdrawal below zero is rejected; complete known component deltas reconcile exactly; partial composition retains an explicit unknown residual; zero-net reattribution records offsetting component movements; zero delta without component movement is a no-change transition; fractional or malformed quantities are rejected; duplicate transition application is rejected; and successor mismatch/overflow is rejected. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen numeric bounds, canonicalization, component references, unknown-residual representation, transition idempotency key, stable error codes and executable validator.
+
+
+## 29. Transition identity and ordering fixtures
+
+Ten synthetic fixtures `PTIO-001`–`PTIO-010` are planned: identical retry returns original result without duplicate application; same idempotency key with changed content is rejected; unique transition ID collision is rejected; valid predecessor-to-successor application is accepted; stale predecessor is rejected; out-of-order transition is rejected; concurrent competing successors are held/rejected rather than last-write-wins; correction creates a new linked transition; independent publication series remain separate; and silent merge of divergent series histories is rejected. Fixtures are proposal specifications only and remain `NOT_RUN` pending canonical serialization/digest, key format, concurrency semantics, stable error codes and executable validator.

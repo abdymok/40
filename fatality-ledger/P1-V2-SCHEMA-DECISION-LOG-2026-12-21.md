@@ -103,11 +103,37 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the sidecar location and timing principles only. No production sidecar, incident edits, validators, migration, merge or publication are authorized.
 
+## Decision 7 — revision normalization vocabulary and audit gate
+
+**Status:** APPROACH APPROVED; VOCABULARY PROVISIONAL PENDING CROSS-REFERENCE AUDIT  
+**Approved:** 21 December 2026  
+**Decision:** Adopt a controlled candidate vocabulary for revision normalization, but do not finalize the vocabulary or assign categories to individual historical rows until the complete cross-reference audit has been performed and reviewed.
+
+**Candidate vocabulary:**
+- `count_increase`
+- `count_decrease`
+- `event_date_correction`
+- `source_correction`
+- `scope_reassessment`
+- `publication_correction`
+- `other_documented`
+- `unclassified`
+
+**Mandatory audit and classification rules:**
+- Cross-reference all **69 non-initial implicit revision rows** to their source records and supporting evidence.
+- Separately cross-reference all **nine typed event-date corrections**; do not fold them into the 69-row set or assume the two populations are interchangeable.
+- Assign a category only where the source record and evidence support what the revision actually represents.
+- Never infer a revision type from a numerical increase or decrease alone.
+- Use `unclassified` and flag the row for review where evidence does not support a category. Do not force a mapping merely to complete the table.
+- Record the mapping, evidence reference, rationale and unresolved status for each row; retain the original legacy representation and provenance.
+- The vocabulary remains provisional until the cross-reference audit is complete, exceptions are documented, and the result is reviewed and separately approved.
+
+**Scope boundary:** This approves the candidate vocabulary and the audit-first approach only. It does not approve any individual row classification, change to canonical revision data, validator, migration, merge or publication.
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-7. Revision normalization: approve vocabulary only after the 69-row mapping and all nine typed event-date corrections are cross-referenced; do not infer kinds from numeric changes.  
 8. Schema versioning/compatibility: define v1/v2 validation period, additive-field policy, migration IDs and rollback strategy.  
 9. Identity policy: define when fatality-unit IDs are permitted and how count-based cohorts are represented without synthetic identities.  
 10. A calculation scope: specify treatment of pending and incomplete allocations, and ensure no A total is labelled certified until every required adjudication and validation gate is passed.

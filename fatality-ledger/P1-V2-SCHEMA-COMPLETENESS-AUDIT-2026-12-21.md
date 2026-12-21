@@ -333,3 +333,18 @@ The maintainer approved these rules:
 **Still open:** exact fields, precision/offset representation, interval conventions, correction links and validators. No existing dates, attributions, adjudications or P memberships have been changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
 **Next design decision:** revision, correction and supersession event taxonomy (Decision 19).
+
+
+## Decision 19 — revision, correction and supersession taxonomy
+
+**Status:** APPROVED (21 December 2026).
+
+Completeness-audit record of the approved principles:
+
+- Revision causes remain distinct: source correction, event-date correction, documented count increase, documented count decrease, scope reassessment and public-minimum publication correction.
+- Supersession links immutable records; it does not erase the prior record or act as a revision type.
+- Each change preserves original and revised values/states, reason, evidence and ledger-recording time at supported precision, alongside legacy provenance.
+- `unclassified` is required where evidence is insufficient. Numerical direction/size alone never determines revision type.
+- The 69 non-initial implicit revision rows and nine separately typed event-date corrections remain unmapped until source-level cross-reference; the nine are not folded into the 69.
+
+**Still open:** exact annotation fields, final enum vocabulary, row-level mapping and validation. No individual row has been reclassified; no canonical data, schema implementation, migration, validator, merge or publication is authorized.

@@ -28,3 +28,11 @@ No canonical data, D/A/P values, production records, validators, migration scrip
 ## Current fixture triage
 
 The authored pack contains ten cases. As of this revision, SOBS-001, SOBS-002, SOBS-004, SOBS-005, SOBS-007 and SOBS-008 are positive/negative record-set candidates for later executable validation. SOBS-003 and SOBS-006 are blocked pending the issue-record schema and resolvable issue references. SOBS-009 is blocked pending a before/after append-only mutation harness. SOBS-010 is blocked because publication-time provenance is not modeled, so a static validator cannot reliably distinguish copied observation time from an independently evidenced publication time. These are design blockers, not failed tests.
+
+
+## Issue-event and vocabulary fixtures — proposed v0.1.0
+
+- `issue-vocabulary-fixtures-v0.1.0-proposed.json`: twelve synthetic scenarios covering issue event replay, reopening, sequence/prior-link integrity, projection mismatch, resolution evidence, append-only mutation, pinned vocabulary membership, deprecated historical codes, immutable definitions and explicit code supersession.
+- Maintainer approval on 21 December 2026 covers the issue-event and immutable vocabulary registry/release-manifest design direction. It does not freeze event-specific payload schemas, canonical serialization, hash rules, stable error codes or JSON Schema.
+- The vocabulary release manifest is represented as a proposed fixture shape only; its exact normative record schema remains to be completed.
+- All cases remain `NOT_RUN`. PASS/REJECT/BLOCK are expected outcomes, not observed test results. BLOCK means the scenario requires a capability or contract not yet implemented; it is not a pass.

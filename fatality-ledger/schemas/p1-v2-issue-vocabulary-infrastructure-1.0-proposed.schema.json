@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
   "title": "P1 v2 issue-event and vocabulary infrastructure schemas",
-  "description": "Proposed structural contracts for issue_event, vocabulary_entry and vocabulary_release_manifest. Issue-event payloads are constrained to the five approved event kinds and their payload shapes. Semantic validation must resolve every event kind against an active entry in the exact pinned release; verify contiguous per-issue sequence/prior-event chain, allowed state transitions, replayed projection, evidence-backed resolution/reopening, append-only storage, immutable vocabulary definitions, unique codes per vocabulary/release, release membership, and canonical manifest/event hashes. A null manifest hash is permitted only for an unfrozen draft manifest; a released/frozen manifest requires a verified SHA-256 digest under the separately approved canonicalization contract.",
+  "description": "Proposed structural contracts for issue_event, vocabulary_entry and vocabulary_release_manifest. Issue-event payloads are constrained to the five approved event kinds and their payload shapes. Semantic validation must resolve every event kind against an active entry in the exact pinned release; verify contiguous per-issue sequence/prior-event chain, allowed state transitions, replayed projection, evidence-backed resolution/reopening, append-only storage, immutable vocabulary definitions, unique codes per vocabulary/release, release membership, and canonical manifest/event hashes. A null manifest hash is permitted only for an unfrozen draft manifest; a released/frozen manifest requires a verified SHA-256 digest under the separately approved canonicalization contract. Digest-bearing event and manifest records identify the pinned RFC8785-JCS-SHA256-v1 profile.",
   "oneOf": [
     {
       "$ref": "#/$defs/issue_event"
@@ -253,6 +253,9 @@
               "type": "null"
             }
           ]
+        },
+        "event_hash_profile": {
+          "const": "RFC8785-JCS-SHA256-v1"
         }
       },
       "required": [
@@ -270,7 +273,8 @@
         "change",
         "evidence_refs",
         "rationale",
-        "event_hash"
+        "event_hash",
+        "event_hash_profile"
       ],
       "additionalProperties": false
     },
@@ -414,6 +418,9 @@
         },
         "schema_version": {
           "const": "2.0"
+        },
+        "content_hash_profile": {
+          "const": "RFC8785-JCS-SHA256-v1"
         }
       },
       "required": [
@@ -421,7 +428,8 @@
         "release_id",
         "entries",
         "content_hash",
-        "schema_version"
+        "schema_version",
+        "content_hash_profile"
       ],
       "additionalProperties": false
     }

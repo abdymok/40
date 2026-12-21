@@ -182,6 +182,23 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 
 **Scope boundary:** This approves the calculation and certification principles only. It does not authorize production recalculation, migration, validator changes, exports, publication, merge or release.
 
+
+
+## Decision 11 — record envelope and identifier policy
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Adopt explicit record typing/versioning and opaque, stable identifiers for new v2 records.
+
+- Every v2 record carries `schema_version` and `record_type`, including records in separate JSONL sidecars.
+- New v2 records use opaque, stable, type-prefixed UUID identifiers (examples: `sdec_`, `coh_`, `pchk_`). The full prefix registry and exact encoding remain field-level specification work.
+- Preserve existing incident IDs and source IDs exactly; do not renumber or regenerate them.
+- Never derive IDs from names, dates, row order, reported counts or inferred identity.
+- Referenced record IDs remain stable. Corrections and reassessments create new records rather than replacing historical records.
+- Migration runs use the same opaque unique-ID principle; exact source commit and artifact hashes are separate provenance fields.
+
+**Scope boundary:** This approves the principles only, not exact JSON schemas, the complete prefix registry, production record creation, migration IDs or migration implementation. No canonical data, schema, validator, sidecar, migration, merge or publication is authorized.
+
 ## Remaining schema decisions
 
 No additional policy decision is currently awaiting a yes/no ruling: Decisions 1–10 above are recorded as approved, with Decision 7 explicitly limited to its approved audit-first approach and provisional vocabulary.

@@ -475,3 +475,21 @@ Approved separation:
 **Still open for full specification:** claim-to-decision linkage, evidence sufficiency criteria, reassessment workflow/triggers and validation.
 
 **Scope boundary:** Decision 26 approves principles only. No claims reassessed, allocations/A/P changed, production records, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 24. Decision 27 — unresolved-case and migration-blocker register
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Unresolved-case records explicitly identify the affected incident, claim, source, unit, cohort, allocation, P checkpoint or migration mapping.
+- They state the unknown/conflict, why it matters, available evidence and what could resolve it.
+- Certification impact is explicit and justified: blocking, potentially material pending assessment, or not blocking, tied to a defined gate.
+- Issues remain visible until explicit evidence-backed resolution. Preserve the original issue and link resolution, evidence and resulting reassessment/correction.
+- Migration stops and flags any required mapping or conclusion that would rely on guesswork or prohibited inference.
+- Blocker tracking is not adjudication and does not itself change D, A, P or published history.
+
+**Still open for full specification:** record fields/IDs, status and impact vocabularies, resolution links, gate mapping and validation.
+
+**Scope boundary:** Decision 27 approves principles only. No existing issue reclassified/resolved, production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

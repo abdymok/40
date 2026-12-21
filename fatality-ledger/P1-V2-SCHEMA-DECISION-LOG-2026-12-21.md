@@ -683,3 +683,12 @@ Exact fields/types, IDs, source-pin granularity, evidence/rationale, status tran
 Approved a durable, independently reviewable migration-reconciliation record containing exact source/target snapshot pins, record-level identity links, record-count and documented-death reconciliation, separately evidenced D/A/P results, an explicit mismatch register, validation and dry-run report links, and reviewer findings/approval evidence distinct from release authorization. Mismatches remain visible; no arithmetic balancing or silent correction is permitted.
 
 Exact report schemas, matching rules, acceptance thresholds, mismatch taxonomy/treatment, reviewer qualification/fields, approval structure and validation remain open. This decision performs or certifies no migration, resolves no mismatch, certifies no A, reconstructs no P, and authorizes no implementation, canonical-data/validator change, merge, publication or release.
+
+
+## Decision 42 — independent review and sign-off records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved a distinct review/sign-off record capturing reviewer identity, qualification and independence from preparation/execution; exact reviewed artifacts and source/target pins; findings, severity, evidence and required disposition; explicit acceptance, rejection or conditional acceptance; authority and approval timestamp; material-change invalidation of prior sign-off; and release authorization separately from review sign-off.
+
+Exact fields/schema, reviewer criteria, finding taxonomy/severity, disposition and approval transitions, authority, timestamp precision, invalidation rules, sign-off history and validation remain open. No review is conducted and no artifact, migration, implementation, A, P, canonical data, validator, merge, publication or release is approved by this decision.

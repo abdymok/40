@@ -239,3 +239,23 @@ See [P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md](P1-V2-EVIDENCE-MODE
 - VOC-001–002: vocabulary governance and legacy-value preservation.
 
 These cases remain proposal-only. They are not executable fixture files and have not been run.
+
+
+## Additional approved fixture family — source observations
+
+The maintainer approved the separate `source_observation` record family. Add the following scenarios to the fixture authoring backlog; exact synthetic JSON and stable validator error codes remain to be written:
+
+| Fixture ID | Scenario | Expected |
+|---|---|---|
+| SOBS-001 | Two identical retrievals link to the same established source version | PASS; two distinct observations, one version |
+| SOBS-002 | Retrieval captures materially changed content | PASS; new successor source version and separate observation |
+| SOBS-003 | Capture fails and no content is available | PASS as observation; no source version created |
+| SOBS-004 | Metadata-only inspection | PASS; observation has null source_version_id |
+| SOBS-005 | Publisher inaccessible while an archived copy is retained | PASS; observation and archive condition remain distinct |
+| SOBS-006 | Condition cannot be established | BLOCK or legacy-unknown only with issue; never infer availability |
+| SOBS-007 | Observation references a source version belonging to another source | FAIL |
+| SOBS-008 | Duplicate source_observation_id | FAIL |
+| SOBS-009 | Later observation overwrites or deletes earlier observation history | FAIL |
+| SOBS-010 | Observation time is substituted for publication/event time | FAIL |
+
+These scenarios are approved for authoring only. They are not executable fixture files and have not been run. The observation-method and outcome vocabularies, exact JSON Schema, error codes and fixture runner remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -82,3 +82,17 @@ The audit does not authorize schema implementation or migration. The remaining g
 ## 8. Hard boundary
 
 No changes to canonical incidents.json, revision histories, ledger_effective_at, schema, CSV/JSON exports, dashboard totals, chronology, The Ladder or Black Square were made by this read-only audit. PR #382 remains unmerged. Do not merge or publish without explicit user approval.
+
+## 9. Proposed semantic revision-kind map
+
+Created a complete 318-row proposed map:
+- PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
+- PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
+
+Proposed counts: 249 initial_record; 56 fatality_count_increase; nine delayed_death; three fatality_count_decrease; one source_evidence_update. All rows remain PROPOSED_NOT_APPROVED.
+
+The 56 upward revisions are split by source review: 32 source-content reviewed; 24 have only row inventory/reason/source references and require source-content review before migration. One of those 24 (Kherson Korabelny, Oct. 17 REV-002) is separately flagged TIMING_REVIEW_REQUIRED because a second death was reported after the attack and the row is absent from the nine-case delayed-death timing crosswalk. Do not finalize that kind until the actual death date is established.
+
+The eight event-date corrections in the 61-row null-effective-date review already have explicit legacy revision_type=event_date and are outside the 318 implicit-type map. Keep their classification separate.
+
+This map is a proposal, not an approved migration mapping. It changes no canonical revision object and does not authorize schema, effective-date or P changes.

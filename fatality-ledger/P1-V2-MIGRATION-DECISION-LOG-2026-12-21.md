@@ -68,9 +68,22 @@ Any result requiring a prohibited inference must be stopped, flagged for human r
 
 **Boundary:** This approves the prohibition rules as migration constraints. It does not approve schema implementation, migration execution, canonical edits, validator changes or publication.
 
-## Remaining decisions
+## Decision 5 — required migration reports and dry-run fixtures
 
-- Decision 5 — required migration reports and dry-run fixtures: pending.
+**Status: APPROVED by maintainer, 21 December 2026.**
+
+Approved scope: require all ten reports in section 8 and all minimum dry-run fixtures before any canonical migration begins.
+
+The reports must account for source pins and baselines; incident identity preservation; revision classification; all 61 null effective dates; the nine partial-inclusion candidates; historical P checkpoints; indeterminacies and exceptions; delayed-death timing; independent before/after D, A and P arithmetic; and compatibility with existing public paths, exports, Ladder inputs and validators.
+
+The dry-run must cover the specified partial/full inclusion, legacy A=53, P indeterminacies, attribution exception, Izium pending scope, event-date corrections including Kamianske, delayed death, null-date dispositions, aggregate-only checkpoints and non-destructive publication corrections. Each fixture must assert both the state to preserve and the prohibited inference it must catch.
+
+No canonical migration may begin until every report is complete, reviewed and its exceptions explicitly accounted for.
+
+**Boundary:** This approves the reports and dry-run fixtures as mandatory pre-migration gates. It does not authorize migration, schema implementation, canonical edits, validator changes or publication.
+
+## Remaining decision
+
 - Decision 6 — separate schema, audit, migration, validator and release gates: pending.
 
-No pending decision is implied by approval of Decisions 1–4.
+No pending decision is implied by approval of Decisions 1–5.

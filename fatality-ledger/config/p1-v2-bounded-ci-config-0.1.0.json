@@ -50,6 +50,7 @@
   ],
   "fixed_source_paths": [
     ".github/workflows/validate-fatality-ledger.yml",
+    "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json",
     "fatality-ledger/incident-ledger.csv",
     "fatality-ledger/incidents.json",
     "requirements-v2-validation.txt",

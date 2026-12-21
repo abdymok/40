@@ -417,3 +417,16 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The preceding 517→518 Sloviansk death remains a P-only unmatched item with no distinct D record located. Do not invent an incident ID or merge it into another record.
 - No canonical incidents, scope decisions, D/A/P totals, schema, exports, dashboard, Ladder or Black Square changed.
 - Next: follow the status register's row-by-row review, beginning with initial-record source-content and exact P checkpoint matching; do not treat legacy `ledger_effective_at` as proof of P inclusion.
+
+
+
+
+### P1 initial-record P matching — Oct. 11 selected subtotal (five rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT11-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT11-P-MATCH-2026-12-21.csv`.
+- Five initial records matched at incident-level P quantities: Darnytsky 2, Desniansky 2, Solomiansky 2, Pokrovske/Nikopol 1, Zaporizhia 20; total 27.
+- The Oct. 11 page label is approximate (≈80). Pryluky P=22 and Kramatorsk bus historical P=33 are separately covered in the 42-row ordinary-increase map; seven named incident rows sum to 82. Do not turn the rounded label into an exact 80.
+- Solomiansky current D=3 vs Oct. 11 P=2; Zaporizhia current D=23 vs Oct. 11 P=20. Later deaths must not be retroactively assigned to the initial checkpoint.
+- Updated the two audit CSVs and status register only; no canonical records or P totals changed.
+- Remaining positive dated initial records without completed named P matches: 212 of 217. Continue with the next dated checkpoint cohort; preserve the 172 without named post-421 matches as a broader subset, not an independent total to add to 212.

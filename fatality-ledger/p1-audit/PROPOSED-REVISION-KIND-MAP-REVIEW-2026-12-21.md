@@ -73,3 +73,8 @@ Eight early initial records were source-content rechecked against contemporaneou
 ## Initial-record source-review batch 2 — Dec. 21
 
 Seven further initial entries were checked against contemporaneous reporting: Bilenke Oct. 8; Kyiv Oct. 8 morning attack; Kharkiv Kholodnohirskyi Oct. 12; Kyiv Darnytsky Oct. 12; Sloviansk Oct. 17 private-sector strike; Sloviansk Oct. 17 residential high-rise strike; and Kherson Korabelny Oct. 17. The Kyiv morning death is source-confirmed, but its exact site and historical P membership remain indeterminate. No P disposition was changed.
+
+
+## Initial-record source-review batch 3 — Dec. 21
+
+Three further initial entries were checked against contemporaneous reporting: Uman Oct. 21 private-house attack (the 86-year-old woman died Oct. 26 after burn injuries); Lozova Oct. 24 warehouse missile strike; and DTEK driver Vitalii Shcherbyna killed Oct. 25. Event and death dates are preserved separately. No P disposition changed.

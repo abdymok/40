@@ -140,7 +140,7 @@ Do not infer civilian/non-combatant status from age, occupation, silence, locati
 
 ### 5.3 Historical public-minimum record
 
-The proposed append-only checkpoint record (candidate path: `fatality-ledger/public-minimum/checkpoints.jsonl`) represents what was actually published, not current A.
+The proposed append-only checkpoint record (candidate path: `fatality-ledger/public-minimum/checkpoints.jsonl`) represents what was actually published, not current A. **Approved design choice 3:** keep the checkpoint's published total and provenance distinct from its composition. The checkpoint record preserves the actual displayed P, publication date/time, publication evidence and documented aggregate carry-forward. Its composition records incident-level contributions only where supported, alongside any aggregate/unallocated or otherwise unreconciled component. The exact published total remains authoritative as the historical publication fact even when its full incident-level composition cannot be reconstructed.
 
 Each checkpoint should carry:
 
@@ -155,7 +155,7 @@ Each checkpoint should carry:
 - aggregate/unallocated component information where the displayed total cannot be fully attributed;
 - reconciliation status and explanation.
 
-Recommended reconciliation states: `reconciled`, `partially_reconciled`, `legacy_unallocated`. Do not use a fabricated zero carry-forward where the opening composition is unknown. A reconciled checkpoint must satisfy its documented arithmetic. A partially reconciled checkpoint preserves the actual displayed total and identifies the known and unallocated components without invented incident membership.
+Recommended reconciliation states: `reconciled`, `partially_reconciled`, `legacy_unallocated`. Do not use a fabricated zero carry-forward where the opening composition is unknown. A reconciled checkpoint must satisfy its documented arithmetic. A partially reconciled checkpoint preserves the actual displayed total and identifies the known and aggregate/unallocated components without invented incident membership. The checkpoint total and its composition are separate facts: incomplete composition does not erase or alter the total actually published.
 
 **Contribution semantics require a distinction between a checkpoint total and an incident assessment.** A contribution quantity is the evidenced quantity actually included in P. A confirmed exclusion is not an included contribution. A partial incident may have an included quantity and a separately evidenced excluded remainder. An indeterminate membership must remain indeterminate, not be encoded as an included quantity of zero. An unreconciled amount is not synonymous with an exclusion.
 
@@ -276,7 +276,7 @@ The six migration-contract decisions are approved. They do **not** approve this 
 
 1. **Decision history storage — APPROVED (21 December 2026):** append-only `fatality-ledger/scope_decisions.jsonl` is authoritative; each incident stores a pointer to its current decision and a readable current allocation projection. The projection is not a competing authority. See the schema decision log.
 2. **Incomplete allocation representation — APPROVED (21 December 2026):** complete coverage requires accepted + excluded + pending allocations to equal D. Incomplete coverage records only supported allocations and exposes the remainder as `unallocated_quantity`. Unallocated is not a disposition and is neither accepted, excluded nor pending; it never contributes to A. See the schema decision log.
-3. **P checkpoint representation:** settle how checkpoint-level aggregate carry-forward and incident-level inclusion assessments are represented without turning unknown membership into zero.
+3. **P checkpoint representation — APPROVED (21 December 2026):** preserve the actual published P total, publication date/time, evidence and documented aggregate carry-forward as checkpoint facts. Keep composition separate: record incident-level contributions only where supported and explicitly retain aggregate/unallocated or unreconciled components. An incomplete reconstruction must never alter the actual historical total or invent incident membership. See the schema decision log.
 4. **P contribution granularity:** confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.
 5. **Reassessment model:** decide whether reassessment and public correction are one event type with a correction flag or separate linked event types.
 6. **Timing granularity:** decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.

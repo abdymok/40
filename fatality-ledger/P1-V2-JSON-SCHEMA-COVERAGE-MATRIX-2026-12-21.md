@@ -27,7 +27,8 @@ This matrix prevents structural-schema work from being mistaken for completion o
 | `scope_decision` | `sdec_` | Tranche 2 | no JSON Schema file; allocation and partition binding require final contract |
 | `p_checkpoint` | `pchk_` | Tranche 2 / Decisions 140–143 | no JSON Schema file; publication/release linkage open |
 | `p_contribution` | `pcon_` | Tranche 2 | no JSON Schema file; checkpoint arithmetic and correction linkage open |
-| `p_transition` | `ptrans_` | Tranche 2 / Decisions 141–145 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
+| `p_transition` | `ptrans_` | Tranche 2 / Decisions 141–146 | no JSON Schema file; transition identity/authorization/release fields need consolidation |
+| `publication_attempt` | `pubatt_` | Decision 147 | proposed structural schema; state/event and authorization-binding semantics require semantic validation |
 | `timing_assertion` | `time_` | Tranche 2 / Decision 135 | no JSON Schema file; temporal value object and interval semantics open |
 | `revision_annotation` | `rann_` | Tranche 3 | no JSON Schema file; revision vocabulary remains provisional |
 | `issue` | `iss_` | Tranche 3 | no JSON Schema file; issue event history/projection needs consolidation |
@@ -49,7 +50,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 
 ## Status and limits
 
-- Nine of the 26 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
+- Sixteen of the 27 listed record families have proposed structural schema branches; the other families do not yet have schema files. The issue_event and vocabulary_entry infrastructure contracts are additionally tracked as approved design directions, not frozen record schemas.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
@@ -65,3 +66,8 @@ Decision 32 cannot pass until every approved record family has one internally co
 ## Decision 146 reconciliation
 
 The tranche-2 P-transition identifier is `ptrans_` and its arithmetic field is `signed_total_delta`; the earlier `ptr_` matrix shorthand and non-negative `quantity` draft field are superseded. See Decision 146 in the schema decision log. Publication authorization/attempt state is a separate record contract, not inferred from a transition.
+
+
+## Decision 147 reconciliation
+
+`publication_attempt` is a separate append-only event family (`pubatt_`). It is the release-attempt and authorization-verification audit trail; `p_transition` remains arithmetic/lineage only. See Decision 147 and tranche-2 §14. Its state sequencing and commit-time authorization binding require semantic validation.

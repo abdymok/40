@@ -328,3 +328,15 @@ This proposal is ready for technical review, not implementation. The next approv
 7. Explicit release approval before any public output is regenerated.
 
 **The six approved migration-contract decisions govern this proposal. They do not authorize schema implementation, canonical migration, validator changes, PR merge or publication.**
+
+
+## 12. Evidence and source-reference contract — APPROVED (21 December 2026)
+
+- Every source is represented by a stable source ID. Existing source IDs are preserved exactly; they are not regenerated or renumbered.
+- Preserve the original source URL and, where available, publisher, publication date, retrieval details, archived copy or snapshot reference, and other provenance needed to identify the version actually reviewed. Missing metadata remains unknown; it is not fabricated.
+- Preserve source wording and source-reported quantities as source evidence. Keep them distinct from project-entered D, scope decisions, accepted allocations and P publication membership.
+- Every scope decision and allocation must link to the evidence supporting it. Evidence references must identify the specific claim, quantity, identity, date or attribution they support, rather than merely attaching a general article without a stated relationship.
+- Conflicting or inconsistent sources remain separately represented and attributable. The schema must not silently select one, average them, or manufacture consensus. Any adjudication of a conflict requires an explicit, reasoned decision with its supporting evidence references.
+- A source reference establishes provenance, not automatic truth or acceptance. Source count, publisher reputation or repetition alone does not substitute for claim-level assessment.
+
+**Scope boundary:** This approves evidence and source-reference principles only. It does not authorize source re-review, changes to existing source records, new production IDs, adjudication of conflicting evidence, schema implementation, migration, validators, merge or publication. Exact source-record fields, claim/evidence-link structure and validation rules remain field-level specification work.

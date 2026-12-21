@@ -3,9 +3,9 @@
   "fixture_pack_version": "0.1.0-proposed",
   "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
   "validator_version": null,
-  "error_catalogue_version": "0.1-proposed",
+  "error_catalogue_version": "1.0.0",
   "execution_status": "NOT_RUN",
-  "note": "Expected outcomes and proposed error codes only. No validator is implemented and no code has been exercised. These cases test stable code assignment, severity, blocked-vs-failed distinction and deterministic output once an executable validator exists.",
+  "note": "Decision 151 approves the 70-code catalogue as design version 1.0.0. Expected outcomes and code assignments remain unexecuted; no validator is implemented. These cases test stable code assignment, severity, blocked-vs-failed distinction and deterministic output once an executable validator exists.",
   "fixtures": [
     {
       "fixture_id": "VERR-001",

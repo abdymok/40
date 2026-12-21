@@ -368,3 +368,8 @@ Ten synthetic fixtures `SCAL-001`–`SCAL-010` are planned: evidence-linked acce
 ## 26. D=0 evidence-snapshot fixtures
 
 Ten synthetic fixtures `DZSN-001`–`DZSN-010` are planned: completed bounded review with no qualifying units permits D=0; empty register alone is rejected; missing source inventory is not zero; unavailable source prevents definitive zero where coverage is material; unresolved candidate prevents definitive zero; explicit geographic/temporal boundary limits the claim; incomplete review remains incomplete; later discovery creates a linked superseding snapshot without erasing history; D=0 does not imply A=0; and D=0 does not imply P=0. Fixtures are proposal specifications only and remain `NOT_RUN` pending the frozen snapshot object, source-coverage taxonomy, status vocabulary, stable error codes and executable validator.
+
+
+## 27. Public-minimum checkpoint and transition fixtures
+
+Ten synthetic fixtures `PMCP-001`–`PMCP-010` are planned: exact published P is preserved as dated checkpoint; P is not recomputed from current D/A; unknown composition remains unknown; later evidence does not rewrite historical composition; addition creates a linked successor checkpoint; withdrawal is explicit and evidenced; correction preserves predecessor and successor values; zero-net reattribution records both component effects; partial composition is not forced to sum; and injury quantities are rejected from P. Fixtures are proposal specifications only and remain `NOT_RUN` pending frozen checkpoint/transition schemas, component vocabulary, signed-delta rules, publication-reference rules, stable error codes and executable validator.

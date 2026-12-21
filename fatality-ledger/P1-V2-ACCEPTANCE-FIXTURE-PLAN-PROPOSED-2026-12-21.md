@@ -466,3 +466,8 @@ CI workflow [2135](https://github.com/abdymok/40/actions/runs/50868386002) passe
 ## 37. Bounded Decision 156 JSON Pointer execution
 
 CI workflow [2141](https://github.com/abdymok/40/actions/runs/50868808015) passed at commit `73ea4631e9fea81f7d2a4a55083c06139d609770`. All eight JPOI scenarios were evaluated against concrete synthetic documents and all eight expected outcomes matched. The checker resolves nested and escaped tokens and rejects dotted/empty paths, invalid tilde escapes, wildcard/append tokens, non-canonical array indices and unresolved targets. It does not verify production source/target pins or execute transformations. No stable catalogue code was invented for pointer-specific conditions. The fixture pack's execution status remains NOT_RUN; the bounded checker output is evidence for this subset only.
+
+
+## 38. Bounded typed-reference resolution execution
+
+CI workflow [2145](https://github.com/abdymok/40/actions/runs/50869317973) passed at commit `f164feaa59eadec2a628dfe0fbbca848a68f4c24`. All 11 TREF scenarios matched expected outcomes: two PASS, seven REJECT and two BLOCK. The checker derives ID prefixes from the proposed schema bundle and exercises fixed-target string representation, exact typed-reference objects, field-allowed target types, namespace/type agreement, duplicate logical references, missing targets and targets outside the exact pinned dataset. It applies frozen Decision 151 codes V2-REF-001–005. Production repository/commit/release pin verification is NOT_RUN. The fixture pack remains NOT_RUN; this is bounded synthetic reference-resolution evidence, not production validation.

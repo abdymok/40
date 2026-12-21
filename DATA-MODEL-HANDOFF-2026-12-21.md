@@ -442,3 +442,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The displayed +3 at 82→85 contains only one new Holosiivsky death; two Desniansky deaths were already in P=82. The displayed +4 at 85→89 describes five distinct additions (third Desniansky + four Lutsk). Net +1 historical discrepancy remains open; no correction to P authorized.
 - No canonical records, revisions, effective dates, scope decisions, D/A/P totals or public outputs changed.
 - Next: continue initial-record P matching by dated checkpoint cohort; keep the ≈92→≈118→≈148 carry-forward discrepancy unresolved pending direct evidence.
+
+
+### P1 initial-record P matching — Oct. 15–16 (two rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT15-16-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT15-16-P-MATCH-2026-12-21.csv`.
+- Oct. 15 Kropyvnytskyi: P=3 / D=3, transition 92→95.
+- Oct. 16 Kharkiv market: historical P=3 / current D=2, transition 95→98. Later official correction did not subtract one from the historical subtotal; preserve both values and do not adjust P retrospectively.
+- No canonical data or public totals changed.
+- Next initial-record cohort: Oct. 19 onward; keep the Oct. 14 and Oct. 16 one-death historical overstatements distinct.

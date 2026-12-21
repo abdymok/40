@@ -560,3 +560,36 @@ The maintainer approved the following source-preservation principles:
 - A later publisher correction or retraction is recorded as new source/version information and may prompt reassessment; it does not silently rewrite the earlier evidence or automatically change an adjudication or published P checkpoint.
 
 **Scope boundary:** Decision 24 approves preservation and version-history principles only. Exact source-version fields, version identifiers, content-addressing/hash rules, snapshot storage, source-state vocabulary, retraction/correction links and validator mechanics remain specification work. No source records are altered or re-reviewed; no production versions or snapshots are created; no adjudication, canonical data, implementation, migration, validators, merge or publication is authorized.
+
+
+## 25. Explicit source and claim status — APPROVED (21 December 2026)
+
+The maintainer approved separate status semantics for source records and evidence claims.
+
+**Source status**
+
+The source model must distinguish, at minimum, these conditions:
+
+- `available`: the referenced source can currently be accessed.
+- `inaccessible`: it cannot currently be accessed; this alone does not establish removal, retraction or disproof.
+- `removed`: the publisher or host has removed the source from its prior location, where that fact is supported.
+- `corrected`: the publisher has issued a correction or replacement version; prior versions remain preserved.
+- `retracted`: the publisher has explicitly retracted the source or report, where supported.
+- `archived`: a preserved archival copy or snapshot exists. Archival availability is provenance and preservation information; it does not by itself establish current publisher availability or evidential reliability.
+
+These conditions must not be treated as interchangeable. Where more than one applies, the model must preserve the distinct facts rather than force a misleading single status.
+
+**Claim status**
+
+The claim model must distinguish:
+
+- `supported`: current evidence review supports the specific proposition.
+- `disputed`: material evidence conflicts or the proposition is challenged on documented grounds.
+- `superseded`: a later, explicitly linked claim replaces this claim for current use; the historical claim remains preserved.
+- `unresolved`: available evidence does not support a determinate conclusion.
+
+A claim's status is an explicit evidence assessment, not a mechanical reflection of source status. A source correction, removal, inaccessibility or retraction may prompt claim reassessment but does not automatically determine the status of every claim linked to that source. Likewise, source accessibility or repetition does not itself make a claim supported.
+
+Status changes must be auditable, attributable to the relevant evidence and rationale, and preserve prior states. No silent status changes or automatic acceptance/rejection based solely on source status are permitted.
+
+**Scope boundary:** Decision 25 approves status semantics only. Exact enums, status-transition rules, timestamps, actor/rationale fields, multi-condition source representation, claim reassessment links and validator mechanics remain specification work. No existing source or claim is reclassified; no production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.

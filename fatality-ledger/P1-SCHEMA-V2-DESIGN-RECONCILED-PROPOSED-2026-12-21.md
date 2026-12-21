@@ -352,3 +352,20 @@ This proposal is ready for technical review, not implementation. The next approv
 - Keep source-reported group quantities distinct from counts of independently verified individual identities.
 
 **Scope boundary:** This approves the identity/cohort principles only. Exact unit and cohort fields, identity evidence thresholds, overlap/lineage algorithms and validation rules remain field-level specification work. No production units, cohorts or IDs may be created or changed; no source re-review, schema implementation, migration, validators, merge or publication is authorized.
+
+
+## 14. Scope-decision and allocation state machine — APPROVED (21 December 2026)
+
+The following state combinations and invariants are approved at the policy level:
+
+- `not_assessed`: no allocations; no adjudication is asserted.
+- `pending`: unresolved adjudication may record any explicitly supported accepted, excluded and/or pending quantities. Coverage may be complete or incomplete; unresolved status must remain visible.
+- `adjudicated`: an explicit, reasoned adjudication exists. Coverage may be complete or incomplete; an adjudicated incomplete record is not represented as fully resolved.
+- Allocation quantities are positive integers. Do not create zero-quantity allocations. If no quantity has a given disposition, record no allocation for that disposition.
+- Complete coverage requires accepted + excluded + pending quantities to equal D exactly.
+- Incomplete coverage requires allocated quantities not to exceed D and exposes a positive `unallocated_quantity`, derived as D minus allocated quantities. The remainder is not a disposition and contributes neither to A nor to an exclusion.
+- An incomplete adjudication may contribute its explicitly accepted quantity to A, but its incompleteness remains visible and cannot by itself support certification of A.
+- A revised decision explicitly supersedes the prior decision. The history must not branch or cycle; no decision is silently replaced.
+- The incident's current decision pointer and readable allocation projection must agree exactly with the authoritative append-only decision record.
+
+**Scope boundary:** This approves the state-machine principles only. Exact JSON shapes, enum constraints, supersession selection algorithm, arithmetic implementation and validation rules remain field-level specification work. No production adjudication, allocation, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

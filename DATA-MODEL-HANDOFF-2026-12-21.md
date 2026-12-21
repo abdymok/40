@@ -430,3 +430,12 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Solomiansky current D=3 vs Oct. 11 P=2; Zaporizhia current D=23 vs Oct. 11 P=20. Later deaths must not be retroactively assigned to the initial checkpoint.
 - Updated the two audit CSVs and status register only; no canonical records or P totals changed.
 - Remaining positive dated initial records without completed named P matches: 212 of 217. Continue with the next dated checkpoint cohort; preserve the 172 without named post-421 matches as a broader subset, not an independent total to add to 212.
+
+
+### P1 public-minimum bridge 246→305 — completed read-only reconstruction
+
+- Report: fatality-ledger/p1-audit/P-246-305-BRIDGE-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-246-305-INCIDENT-CROSSWALK-2026-12-21.csv.
+- Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
+- Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and Zolota Balka duplicate-source deduplication.
+- Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.

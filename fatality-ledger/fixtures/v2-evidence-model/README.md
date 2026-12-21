@@ -69,3 +69,11 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 
 - `source-assessment-fixtures-v0.1.0-proposed.json`: ten synthetic cases covering scoped reliability and authority assessments, pairwise independence with relationship evidence, missing/universal scope, forbidden numeric scoring, subject cardinality, absent independence evidence, invalid dimension, untyped references and supersession lineage.
 - Decision 132's proposed `source_assessment` field contract is in tranche-1 successor §16. All fixtures remain `NOT_RUN`; final schema, controlled vocabulary pins and stable error codes remain outstanding.
+
+
+## Decisions 143–145 — publication release and authorization fixtures — proposed v0.1.0
+
+- `publication-release-controls-fixtures-v0.1.0-proposed.json`: ten synthetic cases for internal-versus-public checkpoint state, exact release authorization, preservation of the prior release on failure, corrections/retractions and artifact identity. Decision 143. All cases remain `NOT_RUN`.
+- `atomic-publication-transaction-recovery-fixtures-v0.1.0-proposed.json`: ten synthetic cases for the publication commit point, pre/post-commit failures, durable-state recovery, idempotent retries and ambiguous outcomes. Decision 144. All cases remain `NOT_RUN`.
+- `authorization-validity-revocation-audit-fixtures-v0.1.0-proposed.json`: ten synthetic cases for exact-scope authorization, expiry, revocation, audit linkage and non-retroactive policy changes. Decision 145. All cases remain `NOT_RUN`.
+- These packs specify expected acceptance outcomes only. They are not executable test results; concrete identity, transaction, storage, signature, error-code and validator contracts remain open.

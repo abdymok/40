@@ -28,6 +28,7 @@ from scripts.run_p1_v2_structural_fixtures import run as run_structural
 from scripts.check_p1_v2_issue_vocabulary_fixtures import run as run_issue_vocabulary
 from scripts.check_p1_v2_json_pointer_fixtures import run as run_json_pointer
 from scripts.check_p1_v2_typed_reference_fixtures import run as run_typed_references
+from scripts.check_p1_v2_cross_record_references import run as run_cross_record_references
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -86,24 +87,30 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         Path("fatality-ledger/fixtures/v2-evidence-model/typed-reference-fixtures-v0.1.0-proposed.json"),
         Path("fatality-ledger/schemas"),
     )
+    cross_record, cross_record_code = run_cross_record_references(
+        Path("fatality-ledger/fixtures/v2-evidence-model"),
+        Path("fatality-ledger/schemas"),
+    )
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
         "json_pointer": pointer,
         "typed_references": references,
+        "cross_record_references": cross_record,
     }
     codes = {
         "structural": structural_code,
         "issue_vocabulary": issue_code,
         "json_pointer": pointer_code,
         "typed_references": references_code,
+        "cross_record_references": cross_record_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -180,13 +187,16 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     issue = checker_results["issue_vocabulary"]
     pointer = checker_results["json_pointer"]
     references = checker_results["typed_references"]
+    cross_record = checker_results["cross_record_references"]
     summary = (
         "Bounded CI checks passed: legacy ledger and CSV; "
         f"{structural['schema_files']} schema files/{structural['schema_branches_registered']} branches; "
         f"{structural['embedded_record_instances_checked']} embedded records; "
         f"{issue['fixtures_evaluated']} issue/vocabulary cases; "
         f"{pointer['fixtures_evaluated']} JSON Pointer cases; "
-        f"{references['fixtures_evaluated']} typed-reference cases. "
+        f"{references['fixtures_evaluated']} typed-reference cases; "
+        f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
+        f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; findings {cross_record['finding_counts']}). "
         f"The structural runner found {structural['fixture_scenarios_discovered']} in-scope scenarios, "
         f"{structural['scenarios_without_record_payload']} without record payloads, and "
         f"{structural['excluded_fixture_scenarios']} explicitly excluded transitional scenarios. "
@@ -271,6 +281,13 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "typed_references": {
             "fixtures": references["fixtures_evaluated"],
             "matched": references["expected_outcomes_matched"],
+        },
+        "cross_record_references": {
+            "scenarios": cross_record["fixture_scenarios_evaluated"],
+            "records": cross_record["record_instances_indexed"],
+            "references": cross_record["references_checked"],
+            "scenario_states": cross_record["scenario_states"],
+            "finding_counts": cross_record["finding_counts"],
         },
         "checks_not_run": report["checks_not_run"],
         "result_digest": None,

@@ -278,7 +278,7 @@ The maintainer approved the following principles:
 
 **Still open:** exact checkpoint/contribution/correction fields, transition semantics, aggregate-component representation and validation. No historical P value or membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
-**Next design decision:** publication evidence, provenance and checkpoint reproducibility (Decision 17).
+**Next design decision:** timing and chronology semantics across evidence, adjudication and publication (Decision 18).
 
 
 ## 14. Decision 16 — P checkpoint transitions, withdrawals and corrections
@@ -297,3 +297,21 @@ The maintainer approved the following rules:
 **Still open:** exact event types, fields, links, ordering, arithmetic and validation rules. No historical checkpoint or P figure/membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
 **Next design decision:** publication evidence, provenance and checkpoint reproducibility (Decision 17).
+
+
+## 15. Decision 17 — publication evidence, provenance and checkpoint reproducibility
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved these principles:
+
+- Each P checkpoint links to the exact supporting publication or archive.
+- Preserve original URL, publisher, publication timestamp and retrieval/archive details where available.
+- Preserve actual published wording and figure, not just a normalized number.
+- Missing or inaccessible evidence and metadata remain explicit; never fabricate archive or source details.
+- Reproduce checkpoints from preserved evidence and recorded composition as far as the evidence allows.
+- Incomplete reproduction/composition remains labelled incomplete; reconstructed composition does not silently become authoritative or replace the actual publication fact.
+
+**Still open:** exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests. No historical P checkpoint or evidence record is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+**Next design decision:** timing and chronology semantics across evidence, adjudication and publication (Decision 18).

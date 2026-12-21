@@ -66,6 +66,9 @@ No schema migration or semantic data-model change has been implemented. P0 is do
 
 ### P1 — fatality ledger schema v2 (next)
 
+**Decision-record draft:** [`fatality-ledger/P1-DECISION-RECORD-2026-12-21.md`](fatality-ledger/P1-DECISION-RECORD-2026-12-21.md). This is the current P1 approval gate. It records D/A/P, the Dec. 5 Izium pending-scope case, historical P checkpoints, nine partial incidents / 19 deaths, Zimin's delayed-death dates, and the 318/61 revision audit leads. No canonical data or schema was changed. Do not begin schema or migration work until the decision record is approved.
+
+
 Before coding, settle and document:
 1. **Pending scope:** whether a pending-scope incident contributes to the 658 accepted contribution, is provisional only, or is excluded until resolved. Do not silently preserve the number while changing its definition.
 2. **Public-minimum attribution:** sidecar must preserve the per-incident inclusion/partial/exclusion decision at each published checkpoint, evidence, effective date and later reassessment. Later corrections must not rewrite the historical public minimum that was actually published.

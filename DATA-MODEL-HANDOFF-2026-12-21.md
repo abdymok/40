@@ -376,3 +376,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - 56 ordinary increases: 42 non-null effective dates in master P attribution map (39 exact checkpoint/quantity matches still required; 3 exceptions); 14 null dates provisionally 7 interim/superseded and 7 exclusions.
 - Nine delayed-death revisions represent ten deaths: four historical P inclusions and six outside demonstrated P (Lozova three, Chornomorsk three); timing caveats remain.
 - No canonical schema/data change; register is a source-audit status tool, not final revision_kind adjudication.
+
+
+### P1 Oct. 14/16 historical subtotal carry-forward — reconciled, no correction authorized
+
+- Report: fatality-ledger/p1-audit/P-OCT14-OCT16-CARRYFORWARD-TO-427-2026-12-21.md.
+- Crosswalk: fatality-ledger/p1-audit/P-OCT14-OCT16-CARRYFORWARD-TO-427-2026-12-21.csv.
+- Stage 122: Oct. 14 82→92 published +10 vs nine distinct additions, net +1.
+- Stage 124: Oct. 16 95→98 adds +3 against final Kharkiv market toll 2, second +1. Both one-death overstatements are carried into ≈148 and no subtraction is recorded through 421/427.
+- Separate history: Chabany +3 temporarily included/removed, then re-included 118→121; 121→123 +2 scope change unallocated; 123→148 +25 itemized.
+- Do not reduce P=427 or later totals. Complete incident-level roster of ≈148 and 148→421 remains necessary.

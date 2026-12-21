@@ -21,8 +21,8 @@ All 42 rows now have a source/checkpoint attribution group or an explicit zero-P
 
 ## Checkpoint-level caveats
 
-- Oct. 14 early bridge: displayed changes contain a net +1 discrepancy by ≈92; exact carry-through to ≈148 remains unresolved.
-- Oct. 16 Kharkiv market: public subtotal retained three while final D=2.
+- Oct. 14 82→92: ten published additions versus nine distinct deaths, a +1 subtotal overstatement. Stage 124 shows it carried into ≈148 and no subtraction in 148→421 or 421→427.
+- Oct. 16 95→98: three deaths entered the subtotal, while the final Kharkiv market incident toll is two; no -1 dashboard subtraction is recorded. This is a second +1 historical overstatement, also carried into ≈148 and with no subtraction through 421/427.
 - Oct. 29 148→167: fully reconciled as 13 initial Dnipro +2 Chernihiv +2 initial Kremenchuk +1 later Kremenchuk +1 later Dnipro =19. The two Chernihiv girls are the previously unassigned initial-record contribution.
 - Nov. 4 Komyshuvakha 212→218 checkpoint timestamp (11:38) precedes the recovered 11:52 report for toll 37.
 - Nov. 26 Sloviansk 2→5: legacy effective date Nov. 26; recovered public sequence 430→433 appears in the Nov. 27 method-page update.

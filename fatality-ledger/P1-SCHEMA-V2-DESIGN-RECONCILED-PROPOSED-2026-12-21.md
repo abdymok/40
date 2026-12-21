@@ -639,3 +639,21 @@ Approved principles:
 **Still open for full specification:** exact issue record fields and IDs, issue categories/severity, blocker-impact vocabulary, ownership and review workflow, resolution/supersession links, closure criteria and validation.
 
 **Scope boundary:** Decision 27 approves principles only. It creates no production issue records, does not resolve or reclassify existing uncertainties, does not change A/P or canonical data, and authorizes no implementation, migration, validator changes, merge or publication.
+
+
+## Decision 28 — migration treatment of unresolved legacy fields
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Preserve every unresolved legacy value exactly as present in the pinned source; retain its original representation and provenance.
+- Do not replace unknown or unresolved values with null, zero, guessed dates, inferred classifications or other apparently definitive substitutes.
+- Record any proposed v2 mapping separately from the unchanged legacy value, with its evidence and rationale.
+- Mapping status is explicit: confirmed, provisional, blocked or unmapped. A provisional mapping is not a confirmed migration result.
+- Blocked and unmapped fields cannot silently pass as completed migration; required migration gates must surface them for review.
+- Every exception is included in the relevant migration report and traceable to its source record and exact source pin.
+
+**Still open for full specification:** exact mapping-record fields and identifiers, status-transition rules, evidence threshold for confirmation, report placement, treatment of provisional mappings in dry runs, and validation/gate mechanics.
+
+**Scope boundary:** Decision 28 approves principles only. No legacy values or v2 mappings have been changed or created; no production records, canonical data, implementation, migration, validator changes, merge or publication are authorized.

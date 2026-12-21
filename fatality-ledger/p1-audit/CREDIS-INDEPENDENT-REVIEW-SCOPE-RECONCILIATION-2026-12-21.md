@@ -100,3 +100,8 @@ The post-review field-level work now also applies the prior approved raw-value, 
 ## 13. Decision 156 — mapping path grammar
 
 Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The tranche-three schema and eight fixtures are new field-level material outside the pinned A–D review. The original review is not repeated.
+
+
+## 14. Decision 157 — shared issue/vocabulary schema delta
+
+The shared infrastructure schema has now been tightened to five strict issue-event kinds/payloads, immutable vocabulary entries and exact release-manifest membership. Twelve synthetic fixtures have been aligned. This is new field-level specification work outside the original A–D review; the Credis review is not being repeated. All fixtures remain NOT_RUN and no runtime/production validation is claimed.

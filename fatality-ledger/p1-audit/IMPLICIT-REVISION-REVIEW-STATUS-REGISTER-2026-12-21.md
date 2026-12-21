@@ -39,7 +39,7 @@ The Kharkiv source/location correction leaves the death count at 1→1 and has n
 
 ## Null effective dates
 
-The separate 61-row null-date review remains the source of truth for null legacy ledger_effective_at classification. It covers 53 numeric revisions and eight event-date corrections. No null value has been backfilled. The 53 numeric cases are provisionally partitioned into 35 exclusions, 12 interim/superseded revisions, two downward corrections, two historical membership indeterminacies and one zero placeholder. The Chernihiv Dec. 9 shopping-centre death is now a confirmed historical P exclusion under Stage 371; its null effective date is retained. Event-date corrections remain a separate manual set.
+The separate 61-row null-date review remains the source of truth for null legacy ledger_effective_at classification. It covers 53 numeric revisions and eight event-date corrections. No null value has been backfilled. The 53 numeric cases are classified as 36 established exclusions, 12 interim/superseded revisions, two downward corrections, two historical-membership indeterminacies and one zero placeholder. The two indeterminate cases are the Oct. 8 Kyiv morning death and Nov. 12 Bilenke death; their evidence limits are documented in P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md. The Chernihiv Dec. 9 shopping-centre death is a confirmed historical P exclusion under Stage 371; its null effective date is retained. Event-date corrections remain a separate manual set.
 
 ## What this register does not do
 
@@ -52,12 +52,12 @@ The companion CSV has one row for every revision in the 318-row map and links ea
 
 ## Next work
 
-1. The 217 dated initial-record P dispositions are closed; do not reopen without contradictory source/checkpoint evidence. The 32 null-effective-date initial candidates remain a separate source/date review; source content for all 249 initial entries is not comprehensively re-audited.
-2. The 42 ordinary-increase master-map rows and the 69 non-initial revision rows now have P dispositions or explicit historical-boundary outcomes. The nine-revision / ten-death delayed-death audit remains the timing source of truth.
-3. The nine partial-inclusion cases have been rechecked through P=609. The 421→609 bridge has 88 additive transitions totaling exactly +188; the eight partial records' 14 remainder deaths are not included through P=609. Nova Vodolaha is fully included. See PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
-4. Preserve the two historical subtotal discrepancies: Kramatorsk bus P=33 versus current D=30, and Kharkiv market P=3 versus current D=2. No retrospective P subtraction is evidenced or authorized. Early Oct. 14–16 subtotal anomalies and the 121→123 scope change remain separately documented.
-5. The Oct. 8 Kyiv morning death and Nov. 12 Bilenke remain formally indeterminate in the null-date membership review; preserve both null dates. Chernihiv Dec. 9 remains a confirmed historical exclusion.
-6. Only after user acceptance of the audit should final revision_kind mappings and schema migration be proposed as separate approved steps.
+1. P dispositions are closed for all 249 initial records (217 dated and 32 null-effective-date), and for all 69 non-initial revision rows. The source content of all 249 initial entries has not been comprehensively re-audited; P disposition closure is not source-content certification.
+2. Two historical-membership cases remain indeterminate: the Oct. 8 Kyiv morning death and Nov. 12 Bilenke death. Preserve both null effective dates. See P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md for the exact evidence boundary and reopening conditions.
+3. The eight partial-inclusion cases retain 14 deaths outside P through P=609; Nova Vodolaha is fully included. The 421→609 bridge has 88 additive transitions totaling exactly +188. See PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
+4. Preserve the historical discrepancies: Kramatorsk bus P=33 versus current D=30; Kharkiv market P=3 versus current D=2; and the early Oct. 14–16 subtotal anomalies. The 121→123 scope/method change and Chabany temporary inclusion/removal remain separately documented. No retrospective P subtraction is evidenced or authorized.
+5. The nine/19 approved decision record has not been silently rewritten. A separate proposed addendum is the next review artifact; any revision to the decision record requires maintainer approval.
+6. Final revision_kind assignment, schema migration, canonical changes and downstream publication remain separate approval gates.
 
 
 ### P1 initial-record P matching — Oct. 26–28 cohort (eight records completed)

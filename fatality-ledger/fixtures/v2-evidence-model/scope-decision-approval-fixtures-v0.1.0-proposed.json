@@ -1,0 +1,36 @@
+{
+  "fixture_pack": "scope-decision-explicit-approval",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Four Decision 155 scenarios. Approval authority is explicit and never inferred. These are expected outcomes, not executed results; currentness, authority verification and certification invalidation require semantic validation.",
+  "fixtures": [
+    {
+      "fixture_id": "SAPP-001",
+      "scenario": "adjudicated_explicitly_approved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A scope decision records adjudicated status, approval_status=approved, approver/time/reference and a confirmed bound partition."
+    },
+    {
+      "fixture_id": "SAPP-002",
+      "scenario": "adjudicated_but_not_approved",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Adjudicated status alone is insufficient; not_approved decisions cannot contribute to certified A."
+    },
+    {
+      "fixture_id": "SAPP-003",
+      "scenario": "pending_decision_marked_approved",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Pending scope decisions cannot be approved or included in certified A."
+    },
+    {
+      "fixture_id": "SAPP-004",
+      "scenario": "decision_or_partition_changed_after_certification",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A material change to pinned decision/partition content invalidates the prior certification and requires a new certification record."
+    }
+  ]
+}

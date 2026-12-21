@@ -822,3 +822,8 @@ PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`
 ## P1 resume breadcrumb — initial source review batch 7, Dec. 21
 
 PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 200/249, leaving 49. Batch 7 checked Sloviansk Nov. 26, Kharkiv Kyivskyi private-house strike Nov. 26, Komyshany Nov. 26, Odesa-region fatality Nov. 26, Zaporizhia Dnipro district Nov. 26, Chernihiv enterprise Nov. 27 and Nizhyn enterprise Nov. 27. Preserve the Kharkiv private-house death separately from the university-building incident; retain the Odesa location at regional level; retain Chernihiv's 40/46 age discrepancy as one death; and preserve Nizhyn's final seven-death toll. No P disposition or canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 8, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 207/249, leaving 42. Batch 8 checked Izium Nov. 27, Krasnopillia Nov. 27, Malyn Nov. 27, Kyiv Solomiansky Nov. 28, Kyiv Sviatoshynsky Nov. 28, Dnipro Polia Avenue Nov. 29 and Kramatorsk shop Nov. 29. Izium's six separately reported acute-stress reactions are not fatalities. Malyn's victim is identified as Andriy Bernatsky. The two Kyiv district deaths are distinct. No P disposition or canonical data changed. Continue from remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.

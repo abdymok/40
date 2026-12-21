@@ -651,3 +651,14 @@ The existing `claim`, `claim_source_link` and `claim_assessment` families are th
 7. Recovery MUST distinguish at least `not_started`, `prepared`, `committed` and `failed_or_aborted` states. An ambiguous or inconsistent state MUST be held for explicit reconciliation; it MUST NOT be silently promoted, discarded or resolved by last-write-wins.
 8. A committed release MUST NOT be erased or rewritten to compensate for later failure or error. A correction or retraction is a new authorized, append-only event linked to the committed release, preserving the prior record.
 9. This contract does not yet select a transaction coordinator, storage consistency model, deployment platform, public-pointer implementation, retention policy, cleanup policy, timeout/retry schedule, or stable error-code catalogue. These remain implementation decisions subject to fixtures and review.
+
+## 29. Authorization validity, revocation and audit (Decision 145)
+
+1. Authorization MUST be evaluated for the exact release action, publication series, checkpoint/version and artifact identity. Authorization for one action or artifact MUST NOT imply permission for another.
+2. The applicable authorization policy and its version MUST be identifiable at the publication commit point. The verification decision MUST use the policy effective at that point, not a later policy retroactively.
+3. Before commit, authorization MUST be rejected if absent, expired, revoked, outside its declared scope, bound to different release details, or unverifiable. A failed authorization check blocks publication regardless of operational availability or prior approval.
+4. The release audit record MUST preserve, at minimum, the authorizing actor or authority reference, applicable policy/version reference, grant/authorization reference, verification time, exact action and target binding, and verification outcome. It MUST NOT store credentials, private keys, bearer tokens or other authentication secrets.
+5. The authorization verification record MUST be linked to the release attempt and resulting release event so that an auditor can determine which authorization was checked for which artifact and action.
+6. Revocation or policy change after a successful commit MUST NOT rewrite or erase the historical authorization verification record or make the system misstate the policy applied at commit. Any subsequent restriction, correction or retraction MUST be a separate explicit, authorized and auditable event.
+7. Permission MUST NOT be inferred solely from a role label, repository access, operational capability, previous authorization, or approval of a different checkpoint, version, artifact or action.
+8. This contract does not choose the identity provider, role hierarchy, delegation model, quorum, separation-of-duties policy, cryptographic signature format, revocation distribution protocol or stable error codes. Those require explicit policy and implementation decisions.

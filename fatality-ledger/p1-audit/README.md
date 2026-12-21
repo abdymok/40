@@ -181,3 +181,8 @@ The final seven initial records have now been source-content re-audited: Vinnyts
 ### Final inventory synchronization — Dec. 21
 
 The `review_status` field in `INITIAL-RECORD-INVENTORY-2026-12-21.csv` has now been synchronized from the 318-row status register for all 249 initial records. The inventory therefore no longer carries stale `SOURCE_CONTENT_NOT_REAUDITED` labels. All 249 rows show source-content review; 248 have no unresolved incident-attribution flag and one (Kyiv Sviatoshynsky Dec. 2) remains explicitly attribution-unresolved. This synchronization changes only audit metadata; no P disposition, canonical record, or D/A/P total changed.
+
+
+## Source-review closeout artifact
+
+- `INITIAL-RECORD-SOURCE-REVIEW-CLOSEOUT-2026-12-21.md` — row-level source review of all 249 initial records, the one unresolved Kyiv Sviatoshynsky incident attribution, the two separate historical P-membership indeterminacies, the Zaporizhia Dec. 2 narrative correction candidate, and the explicit non-change/approval gates.

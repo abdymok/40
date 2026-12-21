@@ -259,3 +259,8 @@ The maintainer approved the separate `source_observation` record family. Add the
 | SOBS-010 | Observation time is substituted for publication/event time | FAIL |
 
 These scenarios are approved for authoring only. They are not executable fixture files and have not been run. The observation-method and outcome vocabularies, exact JSON Schema, error codes and fixture runner remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Maintainer approval status — evidence-model fixtures
+
+On 21 December 2026, the maintainer approved the evidence-model proposal, including its SRCV-001–008, CLM-001–005, CSL-001–004, CAS-001–007 and VOC-001–002 scenarios, together with SOBS-001–010. These are approved expected scenario definitions for fixture authoring. They remain synthetic-fixture specifications only: no fixture files have been encoded, no validator has been implemented or run, and no pass result is claimed. Exact error/block codes, JSON Schema and runner remain outstanding; Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -493,3 +493,19 @@ Approved principles:
 **Still open for full specification:** record fields/IDs, status and impact vocabularies, resolution links, gate mapping and validation.
 
 **Scope boundary:** Decision 27 approves principles only. No existing issue reclassified/resolved, production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+## Decision 27 — unresolved cases and migration blockers
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Unresolved issues are explicit, trackable records rather than notes that can be lost during migration.
+- Each issue identifies the affected incident, claim, source, allocation or other record, and states what is unknown, why it matters and what evidence or action could resolve it.
+- The record distinguishes blockers to A certification from issues that do not affect certification; it does not imply that every open issue blocks A.
+- Resolution is explicit, reasoned and evidence-linked, preserving the prior unresolved state and its history.
+- Migration stops wherever a required mapping or disposition would depend on unsupported inference; the issue remains visible for review.
+
+**Still open for full specification:** exact issue record fields and IDs, issue categories/severity, blocker-impact vocabulary, ownership and review workflow, resolution/supersession links, closure criteria and validation.
+
+**Scope boundary:** Decision 27 approves principles only. It creates no production issue records, does not resolve or reclassify existing uncertainties, does not change A/P or canonical data, and authorizes no implementation, migration, validator changes, merge or publication.

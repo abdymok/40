@@ -328,3 +328,8 @@ Ten synthetic fixtures (`SREL-001`–`SREL-010`) cover supported translation, un
 ## Decision 131 — source relationship fixture coverage
 
 Ten synthetic `SREL-001`–`SREL-010` cases cover source relationship types, direction, unresolved origin, source-version ownership and evidence requirements. They remain `NOT_RUN`. The source-relationship family is a proposal; no source reliability/authority scoring or automatic claim weighting is introduced.
+
+
+## 19. Source assessment fixtures
+
+Ten synthetic fixtures (`SASM-001`–`SASM-010`) cover scoped authority/reliability assessments, pairwise independence, evidence requirements, prohibited numeric scores, typed references, dimension constraints and supersession lineage. They are authored but unexecuted (`NOT_RUN`).

@@ -674,3 +674,12 @@ Exact fields/types, ID rules, category/status vocabulary and transitions, actor/
 Approved separate legacy-mapping/exception records. Preserve each original legacy value exactly; store any proposed v2 mapping separately and link it to the exact source snapshot, file, field and original value. Record supporting evidence and rationale. Use explicit statuses `confirmed`, `provisional`, `blocked` and `unmapped`. Preserve mapping changes and reviewer decisions as auditable history; unresolved mappings remain visible exceptions and are never silently forced into a v2 category.
 
 Exact fields/types, IDs, source-pin granularity, evidence/rationale, status transitions, reviewer requirements, history/supersession, reporting and validation remain open. No existing legacy row is mapped, no legacy value or revision crosswalk is changed, and no migration, implementation, canonical-data/validator change, merge or publication is authorized.
+
+
+## Decision 41 — migration reconciliation records
+
+**Status:** APPROVED (21 December 2026).
+
+Approved a durable, independently reviewable migration-reconciliation record containing exact source/target snapshot pins, record-level identity links, record-count and documented-death reconciliation, separately evidenced D/A/P results, an explicit mismatch register, validation and dry-run report links, and reviewer findings/approval evidence distinct from release authorization. Mismatches remain visible; no arithmetic balancing or silent correction is permitted.
+
+Exact report schemas, matching rules, acceptance thresholds, mismatch taxonomy/treatment, reviewer qualification/fields, approval structure and validation remain open. This decision performs or certifies no migration, resolves no mismatch, certifies no A, reconstructs no P, and authorizes no implementation, canonical-data/validator change, merge, publication or release.

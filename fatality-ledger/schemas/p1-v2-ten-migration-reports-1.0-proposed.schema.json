@@ -3282,7 +3282,6 @@
         "outside_public_minimum_quantity",
         "membership_status",
         "evidence_boundary_ref",
-        "source_refs",
         "rationale"
       ],
       "additionalProperties": false

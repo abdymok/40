@@ -47,7 +47,7 @@ Accordingly, there is no unallocated aggregate addition left in the 421→609 in
 - Keep Nova Vodolaha fully included (six of six) by P=421, based on Stages 38–39, 98 and 100.
 - Close the eight partial records as partial inclusions with their remaining quantities excluded from the public minimum through Dec. 20.
 - Do not use D−P arithmetic; the conclusion follows from the fully reconciled additive checkpoint sequence.
-- Do not rewrite the approved nine/19 decision record. This follow-up report records the evidence boundary and is not a canonical data migration.
+- Do not rewrite the original draft decision record's nine/19 statement before maintainer approval. This follow-up report records the evidence boundary and is not a canonical data migration.
 - No canonical incidents.json, revision history, ledger_effective_at, scope decision, public total, export, dashboard, Ladder or Black Square file changed.
 
 ## Machine-readable review

@@ -584,3 +584,13 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Komyshuvakha 53→55 adds P=2 at 263→265. Stage 46 leaves Kramatorsk and Dnipro multi-death groups at the supported aggregate level; no individual strike allocation is inferred.
 - Seventeen initial-record rows and eighteen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
 - Next: continue from Nov. 11 onward, checking later checkpoint records for the two Yahotyn incidents and Chornomorsk market attack rather than assigning them from the Nov. 11 date alone.
+
+
+### P1 initial-record P matching — Nov. 11–15 cohort (15 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV11-15-P-MATCH-2026-12-21.{md,csv}.
+- Fifteen dated initial records (entry values D=22) match P=22 across 282→305.
+- Saltivsky partial inclusion: D=2/P=1 through 421. First death excluded after ≈283 baseline; second death adds 283→284 (Stage 97).
+- Chornomorsk partial inclusion: D=4/P=1 through 421. Initial scene death at 282→283; three later hospital deaths excluded through 421 (Stage 47).
+- Fifteen dated initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: reconcile Nov. 16's 305→316 cohort and the separate 316→333 Komyshuvakha 55→72 revision; retain later hospital deaths and subsequent incident cohorts as separate questions.

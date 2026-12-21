@@ -134,3 +134,9 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 - `../P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md` defines the proposed read-only validation phases, result envelope, severity rules and 70 proposed stable error codes.
 - `validation-error-catalogue-fixtures-v0.1.0-proposed.json` contains 14 synthetic expected-outcome cases. All remain `NOT_RUN`.
 - Codes are not frozen or implemented; no validation result is implied.
+
+
+## Validation-run result artifact
+
+- `../schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation output envelope and finding shape.
+- `validation-run-report-schema-fixtures-v0.1.0-proposed.json` contains eight synthetic scenarios, pinned to error catalogue `1.0.0`. All remain `NOT_RUN`.

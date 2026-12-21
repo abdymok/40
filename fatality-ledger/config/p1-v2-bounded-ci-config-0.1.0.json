@@ -39,7 +39,7 @@
     "migration_certification_and_rollback",
     "append_only_storage_mutation_proof",
     "canonical_vocabulary_manifest_digest_verification",
-    "complete_acceptance_fixture_execution_322_scenarios_without_record_payload",
+    "complete_acceptance_fixture_execution_for_scenarios_without_record_payload",
     "source_observation_transitional_fixtures_10_excluded_pending_reconciliation",
     "production_source_target_pin_verification",
     "deterministic_full_validation_result_digest_canonicalization"

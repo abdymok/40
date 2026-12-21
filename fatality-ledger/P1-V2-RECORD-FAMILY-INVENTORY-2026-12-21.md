@@ -40,9 +40,9 @@ This inventory consolidates the record families currently named across the three
 
 | Proposed family / artifact | Purpose | Status |
 |---|---|---|
-| `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Proposed in shared infrastructure proposal; maintainer approval required |
-| `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Proposed; approval required |
-| vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Proposed; approval required |
+| `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Maintainer-approved design direction (21 Dec 2026); exact event payload schema and integrity implementation remain open |
+| `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Maintainer-approved design direction (21 Dec 2026); exact registry schema remains open |
+| vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Maintainer-approved design direction (21 Dec 2026); exact manifest schema remains open |
 | source publication-time claim/provenance | Prevents observation time being mistaken for publisher time | Proposed; design choice on projection versus claim remains open |
 | source relationship / independence record | Distinguishes mirrors, reposts, syndication and independent reporting | Not yet specified |
 | incident identity/lineage records | Matching, merge/split and unresolved identity outcomes | Not yet specified |
@@ -66,8 +66,8 @@ This inventory consolidates the record families currently named across the three
 - Tranche 1 still has a historical contradiction: §1's shared `record_type` list predates `source_observation`; the next consolidated revision must update it and remove/deprecate `source_version.observed_at` and authoritative version-level `source_condition`.
 - Tranche 2's D=0 and partition design direction is approved, but exact machine-readable constraints and stable validator outcomes are not yet authored.
 - P checkpoint composition and P-transition component arithmetic remain unresolved and unapproved.
-- Tranche 3 defines an `issue` record but not the complete issue-event payload contract; the new `issue_event` proposal addresses this gap.
-- Vocabulary governance is approved in principle for source/claim vocabularies, but a concrete immutable registry/release-manifest family is still a proposal.
+- Tranche 3 defines an `issue` record but not the complete issue-event payload contract; the maintainer has approved the `issue_event` design direction, while event-specific payload schemas and integrity implementation remain open.
+- The maintainer has approved the immutable vocabulary registry/release-manifest design direction; exact entry and manifest schemas remain to be specified.
 - There is no consolidated JSON Schema bundle, stable error-code catalogue, complete fixture runner, or executed test evidence.
 
 ## E. Next closure sequence

@@ -25,40 +25,39 @@ SEVERITY = {
 
 
 def schema_namespaces(schema_dir: Path) -> dict[str, str]:
-    """Read primary ID prefixes from record-family definitions, not hard-coded lists."""
+    """Read each record family's primary-ID namespace from its schema definition."""
+    aliases = {
+        "count_cohort": "cohort_id",
+        "scope_decision": "decision_id",
+        "p_checkpoint": "checkpoint_id",
+        "p_contribution": "contribution_id",
+        "p_transition": "transition_id",
+        "count_partition": "partition_id",
+        "p_public_correction": "public_correction_id",
+        "a_certification": "certification_id",
+        "migration_reconciliation": "reconciliation_id",
+        "review_signoff": "review_id",
+        "dry_run_manifest": "dry_run_id",
+    }
     result: dict[str, str] = {}
     for path in sorted(schema_dir.glob("*.schema.json")):
         schema = json.loads(path.read_text(encoding="utf-8"))
-        for definition in schema.get("$defs", {}).values():
+        for definition_name, definition in schema.get("$defs", {}).items():
             if not isinstance(definition, dict):
                 continue
             props = definition.get("properties", {})
-            record_type = props.get("record_type", {}).get("const") if isinstance(props.get("record_type"), dict) else None
-            if not isinstance(record_type, str):
+            family = props.get("record_type", {}).get("const") if isinstance(props.get("record_type"), dict) else None
+            if not isinstance(family, str):
                 continue
-            candidates = []
-            for key, spec in props.items():
-                if not key.endswith("_id") or not isinstance(spec, dict):
-                    continue
-                pattern = spec.get("pattern")
-                if isinstance(pattern, str):
-                    match = re.match(r"^\^([A-Za-z][A-Za-z0-9]*)_", pattern)
-                    if match:
-                        candidates.append(match.group(1) + "_")
-            # The family ID property is the one whose prefix maps to its own family.
-            own = [prefix for prefix in candidates if prefix.rstrip("_") in {
-                record_type.replace("_", ""), record_type.split("_")[0]
-            }]
-            if len(own) == 1:
-                result[record_type] = own[0]
-            elif candidates:
-                # A property named <family>_id is a common primary-key convention.
-                conventional = record_type.replace("_", "") + "_"
-                matches = [p for p in candidates if p == conventional]
-                if len(matches) == 1:
-                    result[record_type] = matches[0]
+            primary_key = aliases.get(family, f"{family}_id")
+            spec = props.get(primary_key)
+            pattern = spec.get("pattern") if isinstance(spec, dict) else None
+            if not isinstance(pattern, str):
+                continue
+            match = re.match(r"^\^([A-Za-z][A-Za-z0-9]*)_", pattern)
+            if match:
+                result[family] = match.group(1) + "_"
     return result
-
 
 def id_field_for(record: dict[str, Any], namespaces: dict[str, str]) -> tuple[str, str] | None:
     family = record.get("record_type")

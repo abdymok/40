@@ -275,3 +275,8 @@ Proposed structural JSON Schema branches now cover `source_relationship`, `sourc
 ## JSON Schema family coverage matrix (21 December 2026)
 
 `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md` now inventories the 25 named families plus the count-partition and shared issue/vocabulary infrastructure. Nine record families have proposed structural schema branches; the rest remain prose-only or have unresolved record envelopes. Three schema files are tracked, including the ten report variants. None has been meta-validated or executed. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Tranche-two and publication-attempt schema coverage (21 December 2026)
+
+Seven tranche-two ledger families now have proposed structural schema branches and 14 synthetic scenarios. Decision 147 adds the separate append-only `publication_attempt` family, its proposed structural schema and eight synthetic scenarios. See `P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-2-PROPOSED-2026-12-21.md` §14 and `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md`. All fixtures remain NOT_RUN. Cohort overlap, allocation arithmetic, cross-record references, P transition sequencing/idempotency, authorization binding and atomic release-pointer behavior remain semantic/runtime validation requirements.

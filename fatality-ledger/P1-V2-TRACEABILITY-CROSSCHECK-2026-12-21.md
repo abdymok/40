@@ -1,0 +1,189 @@
+# P1 v2 traceability cross-check — field tranches and fixture plan
+
+**Date:** 21 December 2026  
+**Branch:** p1-v2-schema-reconciled-2026-12-21  
+**Status:** DOCUMENTATION AUDIT — PROPOSAL BRANCH ONLY  
+**Register:** P1-V2-REQUIREMENTS-TRACEABILITY-ADDENDUM-2026-12-21.md  
+**Decision record:** P1-V2-DECISION-APPROVAL-RECONCILIATION-ADDENDUM-2026-12-21.md
+
+## 1. Scope and method
+
+This cross-check compares every additional requirement (Decisions 43–127) against the three existing field-level specification tranches and the acceptance-fixture plan on this branch.
+
+Documents examined:
+
+- P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-1-PROPOSED-2026-12-21.md (source, source-version, claim, claim-source link, claim assessment).
+- P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-2-PROPOSED-2026-12-21.md (fatality unit, cohort, scope decision/allocation, P checkpoint/contribution/transition, timing assertion, proposed count partition).
+- P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-3-PROPOSED-2026-12-21.md (revision annotation, issue, legacy mapping, reassessment, public correction, A certification, migration reconciliation, review/sign-off, dry-run manifest).
+- P1-V2-ACCEPTANCE-FIXTURE-PLAN-PROPOSED-2026-12-21.md.
+
+The PR file list contains documentation and review CSVs only. It contains no machine-readable JSON Schema bundle, executable fixture data, validator implementation, test runner or test-result artifact. The fixture plan explicitly states that no fixtures have been executed.
+
+### Status meanings
+
+- **Draft contract:** a corresponding record/field contract or concrete policy proposal exists, but unresolved design points prevent closure.
+- **Partial coverage:** related fields or principles exist, but the approved requirement is not fully represented or controlled.
+- **Not covered:** no corresponding field contract, operational policy or sufficiently specific artifact was found in the reviewed tranches.
+- **Fixture plan only:** a scenario is described in the fixture plan; it is not an executable test and has no pass result.
+
+None of these statuses means implemented, validated, independently reviewed or passed. A field-level draft may be useful progress while remaining provisional.
+
+## 2. Cross-check: Decisions 43–81
+
+| Decision | Requirement ID | Cross-check result | Evidence / remaining gap |
+|---:|---|---|---|
+| 43 | R-PART-02 | Draft contract | Tranche 2 §10 proposes count_partition, component membership and allocation cardinality. Still maintainer-review-only; disjointness is evidence-dependent; no JSON Schema or executable validator. |
+| 44 | R-DZERO-01 | Partial coverage | Tranche 2 identifies D=0 as unresolved; fixture SCOPE-012 is explicitly BLOCKED pending a decision. |
+| 45 | R-PTRANS-02 | Draft contract | Tranche 2 defines p_transition but leaves withdrawal/correction direction and quantity semantics open. |
+| 46 | R-TIME-03 | Draft contract | Tranche 2 timing_assertion distinguishes date/datetime/interval/unknown; inclusivity, open intervals and multi-zone ambiguity remain open. |
+| 47 | R-LEGACY-RAW-01 | Draft contract | Tranche 3 preserves raw JSON values and source pins; missing-versus-null-versus-empty mechanics remain open. |
+| 48 | R-ISSUE-HIST-01 | Draft contract | Tranche 3 defines issue fields and append-only intent; event-history versus immutable issue-version representation remains open. |
+| 49 | R-REV-GOV-01 | Partial coverage | Tranche 3 revision_annotation and the CSV review crosswalk exist; proposed revision kinds remain unapproved for migration and approval authority/governance is not closed. |
+| 50 | R-MAP-PATH-01 | Draft contract | Tranche 3 has proposed_target_field_path; path grammar, target validation and multi-destination mapping rules remain open. |
+| 51 | R-REASSESS-DISP-01 | Draft contract | Tranche 3 defines reassessment dispositions, but its own open-design list says the taxonomy and public-correction trigger require resolution. |
+| 52 | R-ACERT-UNIV-01 | Draft contract | Tranche 3 defines an A certification record; the certification universe and exact independent calculation procedure remain open. |
+| 53 | R-ID-MATCH-01 | Not covered | Reconciliation references identity links, but tranche 3 explicitly leaves the record-level identity map and matching exceptions to a separate contract. |
+| 54 | R-REPRO-01 | Partial coverage | Dry-run/report artifacts refer to pinned inputs and hashes; canonical serialization, hash allowlist, runtime pins and reproducible comparison rules remain open. |
+| 55 | R-REVIEW-QUAL-01 | Partial coverage | Tranche 3 has reviewer identity/qualification fields; qualification thresholds and conflict/independence criteria remain open. |
+| 56 | R-REVIEW-PRIV-01 | Not covered | No reviewer email-retention, access, privacy or public-redaction procedure found. |
+| 57 | R-ROLLBACK-01 | Partial coverage | Dry-run manifest references rollback test evidence; rollback procedure and proof of source-state restoration are explicitly still open. |
+| 58 | R-REPORT-ACCEPT-01 | Partial coverage | Ten reports are referenced, but tranche 3 explicitly says their schemas and per-report acceptance criteria are not defined. |
+| 59 | R-EVID-VOCAB-01 | Draft contract | Tranche 1 lists source-condition and proposition values; final controlled vocabularies, definitions and extension rules remain open. |
+| 60 | R-PCOMP-01 | Draft contract | Tranche 2 has checkpoint/contribution records and aggregate references; exact aggregate/unallocated arithmetic and composition rules remain open. |
+| 61 | R-VOCAB-GOV-01 | Not covered | No vocabulary registry, owner, versioning or approval/change procedure found. |
+| 62 | R-SRC-STATE-HIST-01 | Draft contract | Tranche 1 has source_version, multi-valued source_condition and supersession; exact transition/history semantics and combinations remain open. |
+| 63 | R-CLAIM-LINEAGE-01 | Partial coverage | Tranche 1 supports claim supersession and separate contradictory claims, but has no complete explicit contradiction-link model. |
+| 64 | R-CLAIM-ATOMIC-01 | Draft contract | Tranche 1 requires one atomic proposition; atomicity criteria and review examples remain open. |
+| 65 | R-EVID-SUFF-01 | Partial coverage | Claim assessment has rationale and evidence links; no finalized sufficiency standard or reviewer decision rubric. |
+| 66 | R-EVID-INDEP-01 | Not covered | No source-to-source relationship or evidence-independence model found. |
+| 67 | R-SRC-WORDING-01 | Draft contract | Tranche 1 preserves source wording on source versions and claim links; translation/normalization separation is not fully specified. |
+| 68 | R-HASH-VERIFY-01 | Partial coverage | Source-version has hash and algorithm fields; approved algorithm allowlist, retained-byte verification procedure and failure handling remain open. |
+| 69 | R-SRC-CAPTURE-01 | Partial coverage | Source conditions include unavailable states, but failed/partial capture outcomes, retry history and capture-specific provenance are not fully modeled. |
+| 70 | R-SRC-DUP-01 | Partial coverage | Source/source-version identity exists; duplicate, repost, mirror and copied-report detection/relationship rules do not. |
+| 71 | R-SRC-AUTH-01 | Not covered | No explicit source-authority/evidentiary-weight assessment contract or rationale policy found. |
+| 72 | R-CLAIM-ATTR-01 | Partial coverage | Claim has incident_id and source links, but a distinct evidence-linked, unresolved claim-to-incident attribution relationship is not fully specified. |
+| 73 | R-INCIDENT-ID-01 | Not covered | Tranches reference existing incident IDs but do not define event matching, identity outcomes or unresolved match handling. |
+| 74 | R-INCIDENT-LINEAGE-01 | Not covered | No incident merge/split predecessor-successor contract found. Cohort lineage in tranche 2 is not incident lineage. |
+| 75 | R-INCIDENT-FACTS-01 | Partial coverage | Timing assertions cover temporal claims; no complete incident record contract for location/event description or conflicting incident assertions. |
+| 76 | R-ATTRIBUTION-01 | Not covered | No distinct responsibility/attribution claim model or controlled attribution vocabulary found. |
+| 77 | R-INCIDENT-LIFECYCLE-01 | Not covered | No incident lifecycle state machine or transition contract found. |
+| 78 | R-INCIDENT-APPROVAL-01 | Partial coverage | Review/sign-off record exists for the overall review gate; incident-level review authority and separation-of-duties matrix do not. |
+| 79 | R-APPROVAL-INVALIDATION-01 | Partial coverage | Supersession and review invalidation are discussed generally; no complete approval-revocation event contract with downstream impact is specified. |
+| 80 | R-DEPENDENCY-01 | Not covered | No machine-readable dependency graph or impact-analysis report contract found. |
+| 81 | R-CHANGE-AUTH-01 | Not covered | No general change-request/authorization workflow or protected-action matrix found. |
+
+## 3. Cross-check: Decisions 82–100
+
+These requirements concern the system and its operations, not additional fatality/incident fields. The field-level tranches are not the appropriate place to encode most of them. They require separate architecture and operational-policy artifacts.
+
+| Decision | Requirement ID | Cross-check result | Evidence / remaining gap |
+|---:|---|---|---|
+| 82 | R-CONCURRENCY-01 | Partial coverage | Tranches mention concurrency and stale/current projections as open controls; no transaction protocol, atomicity or idempotency contract. |
+| 83 | R-IMMUTABILITY-01 | Partial coverage | Append-only record behavior is specified conceptually; storage-layer enforcement, privileged exceptions and tamper tests are absent. |
+| 84 | R-ACTOR-ACCOUNTABILITY-01 | Partial coverage | created_by/recorded_by fields exist; authenticated actor namespace, delegation and attribution controls remain open. |
+| 85 | R-RBAC-01 | Not covered | No role/action permission matrix, least-privilege policy or deny-by-default tests. |
+| 86 | R-AUDIT-LOG-01 | Not covered | Record history fields are not a system audit-log retention/integrity policy. No such policy found. |
+| 87 | R-BACKUP-01 | Not covered | No backup architecture or tested restore policy. |
+| 88 | R-RPO-RTO-01 | Not covered | No approved recovery point/time objectives or measured evidence. |
+| 89 | R-DR-AUTH-01 | Not covered | No disaster-recovery triggers, authority or runbook. |
+| 90 | R-DR-EXERCISE-01 | Not covered | No recovery exercise plan/results; generic fixture planning is not a disaster-recovery exercise. |
+| 91 | R-MONITOR-01 | Not covered | No operational metrics, alerts, escalation or monitoring-history policy. |
+| 92 | R-SEC-INCIDENT-01 | Not covered | No security incident response runbook. |
+| 93 | R-SEC-SEVERITY-01 | Not covered | No security severity taxonomy or escalation targets. |
+| 94 | R-VULN-01 | Not covered | No vulnerability inventory, patch policy or exception process. |
+| 95 | R-SUPPLY-CHAIN-01 | Partial coverage | Hash/pin concepts appear in artifact and dry-run planning; no SBOM, dependency provenance, build integrity or reproducible-build policy. |
+| 96 | R-ENV-SEPARATION-01 | Not covered | No development/test/production separation or promotion policy. |
+| 97 | R-CONFIG-01 | Partial coverage | Dry-run pinning references configuration as an input, but no effective-configuration schema, secret handling or drift policy. |
+| 98 | R-RELEASE-ID-01 | Partial coverage | Proposal and artifact identities are referenced; no complete release manifest, deployed-artifact verification or release lifecycle policy. |
+| 99 | R-ROLLBACK-POLICY-01 | Partial coverage | Rollback is a required dry-run evidence reference; eligibility, forward-fix, authority and data-compatibility policy remain open. |
+| 100 | R-GO-NOGO-01 | Partial coverage | Review/certification records have outcomes, but no complete release go/no-go authority and reapproval procedure. |
+
+## 4. Cross-check: Decisions 101–120
+
+| Decision | Requirement ID | Cross-check result | Evidence / remaining gap |
+|---:|---|---|---|
+| 101 | R-REQ-TRACE-01 | Partial coverage | This requirements register maps decisions to requirement IDs and destinations; it does not yet map every row to exact implementation, test and approval evidence. |
+| 102 | R-REQ-CONFLICT-01 | Not covered | No requirements-conflict record/resolution workflow or dissent-preservation procedure. |
+| 103 | R-REQ-CHANGE-01 | Not covered | No versioned requirements baseline/change request/impact approval workflow. |
+| 104 | R-REQ-CLOSURE-01 | Partial coverage | Decision 32 and the registers preserve incomplete states; no full closure/reopen process with evidence gates. |
+| 105 | R-DOC-CONTROL-01 | Partial coverage | Documents have dated names, branch and draft labels; no formal ownership, immutable approval, withdrawal or retention procedure. |
+| 106 | R-NORMATIVE-01 | Not covered | No complete normative-language standard, glossary or automated consistency policy. |
+| 107 | R-SCHEMA-COMPAT-01 | Partial coverage | Schema version 2.0 is named and compatibility is a migration-report topic; compatibility matrix, consumer rules and deprecation policy remain open. |
+| 108 | R-FIELD-NULL-01 | Partial coverage | Field tables state types/requiredness/nullability in places; there is no complete authoritative field catalogue/JSON Schema and raw absent-vs-null-vs-empty semantics remain open. |
+| 109 | R-FIELD-NAME-01 | Partial coverage | Individual names are proposed; no global naming convention, glossary or ambiguity audit. |
+| 110 | R-SCHEMA-INTEGRITY-01 | Partial coverage | Cross-record constraints are written in prose; no machine-readable schemas or executable cross-record validators. |
+| 111 | R-VALIDATION-LAYERS-01 | Partial coverage | Validator responsibilities are described in fixture/governance prose; no implemented layered validator architecture or run contract. |
+| 112 | R-VALIDATION-ERROR-01 | Not covered | No stable machine-readable error taxonomy, severity, remediation disposition or output schema. |
+| 113 | R-TEST-COVERAGE-01 | Partial coverage | Fixture scenarios are listed by family; no complete requirement-to-test coverage map for all 1–127 decisions. |
+| 114 | R-FIXTURE-PROVENANCE-01 | Partial coverage | Fixture plan specifies IDs, versions, input hashes and expected outcomes; no fixture files, manifest or provenance artifacts exist in the PR. |
+| 115 | R-TEST-ISOLATION-01 | Partial coverage | Fixture plan requires synthetic isolated data and no canonical writes; no runner/environment/credential isolation evidence. |
+| 116 | R-TEST-EVIDENCE-01 | Partial coverage | Fixture plan specifies actual result, output hash and timestamp; no execution records or result interpretation schema. |
+| 117 | R-REGRESSION-01 | Not covered | No failure triage, regression selection, retained failure or re-run policy. |
+| 118 | R-PERFORMANCE-01 | Not covered | No workload assumptions, thresholds or performance/scalability test plan. |
+| 119 | R-ARCHIVE-01 | Not covered | No archive format, retention, retrieval or integrity policy. |
+| 120 | R-EXPORT-01 | Not covered | No export schema, semantic-losslessness/redaction policy or round-trip fixtures. |
+
+## 5. Cross-check: Decisions 121–127
+
+| Decision | Requirement ID | Cross-check result | Evidence / remaining gap |
+|---:|---|---|---|
+| 121 | R-IMPORT-01 | Partial coverage | Legacy migration mappings are specified, but a general external-ingestion contract, quarantine and import authority are not. |
+| 122 | R-IMPORT-RECON-01 | Partial coverage | Migration reconciliation preserves mismatches in principle; no general import conflict schema, pre-commit compare or repeatable resolution workflow. |
+| 123 | R-API-GOV-01 | Not covered | No integration registry or API governance contract. |
+| 124 | R-API-AUTH-01 | Not covered | No API authentication, credential lifecycle or per-operation authorization policy. |
+| 125 | R-API-RESILIENCE-01 | Not covered | No rate-limit, retry/idempotency or partial-failure handling contract for APIs. |
+| 126 | R-OBSERVABILITY-01 | Not covered | No metrics/logs/traces contract or diagnostic-versus-audit separation policy. |
+| 127 | R-MAINTENANCE-01 | Not covered | No service maintenance/lifecycle runbook or post-maintenance verification policy. |
+
+## 6. Fixture-plan coverage: what exists and what does not
+
+The fixture plan provides useful scenario inventories for:
+
+- record envelope and reference integrity;
+- source, claim and assessment behavior;
+- fatality units, cohorts and scope allocation;
+- historical P checkpoints and transitions;
+- timing and revision preservation;
+- issues, reconciliation, certification and review;
+- eleven P1-specific migration edge cases;
+- sixteen proposed partition/allocation cases.
+
+However, every item is a planned scenario, not an executed test. The plan itself says no fixture data, runner, JSON Schema, validator, migration script or dry run is created or executed. The additional partition fixtures are expressly blocked pending approval and encoding of the partition model.
+
+Specific gaps:
+
+1. No fixture execution output, actual result, runner version, output hash or retained run record.
+2. No stable error-code catalogue for negative fixtures.
+3. No complete map from each R-ID (especially 43–127) to one or more fixture IDs.
+4. No property-based test implementation, concurrency test harness, storage immutability test or production-write isolation test.
+5. No backup/restore, security, API, archive/export, performance or maintenance test suite.
+6. D=0 fixture SCOPE-012 remains blocked.
+7. Partition fixtures PART-001–016 remain proposed and blocked pending maintainer decision, JSON Schema and executable validator behavior.
+
+## 7. Consolidated audit result
+
+The three tranches provide substantive draft record contracts for the core evidence, adjudication, P-history, revision, issue, reconciliation and review families. They do not constitute a complete schema. Several decisions are represented only by a principle or placeholder; the operational/security/API/release requirements largely need separate policy documents.
+
+The acceptance-fixture plan is a scenario catalogue only. No executable tests or pass results are evidenced by the reviewed PR file set.
+
+Accordingly:
+
+- No requirement in Decisions 43–127 is promoted to implemented or passed by this audit.
+- Draft contracts remain provisional until exact machine-readable schemas, closed enums/state transitions, cardinality and cross-record constraints are specified.
+- Fixture coverage remains planned until fixtures are encoded, run and their evidence retained.
+- Operational requirements must be specified in separate architecture/policy artifacts; they should not be forced into fatality-record fields.
+- Decision 32 remains FAIL / NOT YET COMPLETE.
+- No canonical data, D/A/P, validators, exports, public pages, migration, merge or release is changed or authorized by this audit.
+
+## 8. Recommended closure order
+
+1. Resolve D=0, partition approval, allocation cardinality, P transition arithmetic and aggregate/unallocated checkpoint semantics.
+2. Close source/claim semantics: vocabularies, source capture states, independence, authority, claim contradiction, attribution and hash verification.
+3. Define incident identity, event matching, merge/split lineage, incident facts, attribution and lifecycle.
+4. Complete exact field catalogue and JSON Schema for all core record families, including absence/null/empty/zero/false.
+5. Define identity mapping and all ten migration-report schemas/acceptance criteria; resolve rollback and reproducibility contracts.
+6. Convert fixture plan into stable synthetic fixture files and executable tests, map every requirement to tests, run them in isolation and retain results.
+7. Specify the separate architecture/security/operations/release/API/archive/export policies without polluting the fatality data model.
+8. Commission independent review against exact commit/blob pins; only then reconsider Decision 32 and the separate implementation gate.
+
+**This is a traceability audit, not implementation approval or release authorization.**

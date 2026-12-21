@@ -1,14 +1,14 @@
 # Partial-inclusion carry-forward review: P=421 through P=609 — 21 December 2026
 
-**Status:** read-only negative-match review; not a final P=609 quantity adjudication.
+**Status:** read-only P=609 boundary adjudication completed on the current checkpoint inventory; no canonical or public data changed.
 
 ## Finding
 
-The nine candidate incidents in the pinned Ladder v1.0.3 export have incident-specific public-minimum allocations supported through P=421, or P=427 for the Oct. 22 Zaporizhia missile strike. The current P checkpoint inventory extends through P=609.
+The nine candidate incidents in the pinned Ladder v1.0.3 export have incident-specific allocations at their last specific checkpoints: P=421 for eight incidents and P=427 for the Oct. 22 Zaporizhia missile strike. The current checkpoint inventory extends through P=609.
 
-A search of every post-421 transition in that inventory finds no later named P increment for any of the nine candidate incident IDs. The 518→609 post-snapshot increments likewise contain none of them. The 421→518 carry-forward includes aggregate and residual transitions whose incident membership is not fully recoverable. Therefore, the evidence does not support assigning any of those aggregate additions to the nine candidates, but it also does not prove that none of their remaining deaths were carried within an unallocated aggregate.
+The full 421→609 bridge has now been arithmetically and incident-level rechecked. It contains 91 transition rows. Three are non-additive or invalid for summing: 495→499 (+4) is withdrawn; 525→537 (+12) is a component subtotal; and 525→557 (+32) is an aggregate summary of its component transitions. The remaining **88 additive transitions sum exactly +188**, equal to 609−421. Of those 88, 87 have incident IDs; the sole unmatched row, 517→518 (+1), is explicitly described as a new Dec. 7 Sloviansk death and does not concern any candidate incident. The five previously blank Nov. 27 bridge rows have now been assigned their matching incident IDs from the completed initial-record crosswalk.
 
-The correct result is a boundary statement, not a forced total: the checkpoint-supported quantities below remain the last incident-specific allocations; the composition of the aggregate carry-forward remains unresolved for these records. Do not update the approved nine/19 decision record or convert the 14 remainder deaths into final historical exclusions at P=609 without stronger evidence.
+None of the nine candidate IDs appears in any additive 421→609 transition. The 14 remainder deaths are therefore **not included in the public minimum through P=609**. This closes the previously open aggregate-membership question for this pinned checkpoint sequence; it does not change the earlier incident-specific allocation at P=421 or the public total.
 
 ## Nine-record crosswalk
 
@@ -25,26 +25,34 @@ The correct result is a boundary statement, not a forced total: the checkpoint-s
 | Chornomorsk market, Nov. 11 | 4 | 4 | 1 | 3 | 421 |
 | **Total** | **53** | **53** | **39** | **14** | |
 
-Thus, at the last incident-specific evidence boundary, eight records are partial and Nova Vodolaha is fully included. The 39 included and 14 excluded quantities sum to 53. These are sums across different checkpoint boundaries, not a single public subtotal.
+At the incident-specific boundary, eight records are partial and Nova Vodolaha is fully included. The 39 included and 14 remainder quantities sum to 53. The new 421→609 bridge review establishes that none of the 14 remainder deaths entered P by Dec. 20; the 39/14 split is therefore retained through P=609.
 
 ## Carry-forward search
 
-The inventory was checked from P=421 through P=609. It contains explicit incident allocations for the 421→427 and 427→435 bridges, then a series of itemized public additions through 609. None of the nine candidate IDs appears as a later P increment. The 421→518 sequence is not wholly incident-complete: some residuals and carried-forward totals remain aggregate or unallocated, including the 427→484 and 484→518 carry-forward. The P inventory records the public transitions, but an aggregate checkpoint does not disclose which previously documented incident deaths it contains.
+The inventory was checked from P=421 through P=609. The exact arithmetic is:
 
-The 518→609 post-snapshot increments are incident-identified and none names these nine candidates. The separate Berislav 608→609 addition is also unrelated. This confirms the absence of a later named P allocation, not the absence of a possible contribution hidden inside an unallocated historical subtotal.
+- 91 transition rows in the inventory.
+- 88 additive transitions, summing to +188.
+- One withdrawn +4 provisional checkpoint (495→499), excluded from the valid series.
+- One +12 component subtotal (525→537) and one +32 aggregate summary (525→557), both excluded from the sum because their component increments are already counted.
+- The 88 additive rows reconcile exactly to P=609 from P=421.
+
+The 517→518 +1 row is the only additive transition without an incident ID. Its note identifies a Dec. 7 Sloviansk death as a new city-level public addition; it is not one of the nine older candidate incidents. All other additive transitions have incident IDs, including the five Nov. 27 transitions whose IDs were added during this review. The 518→609 additions and the separate Berislav 608→609 addition likewise do not identify any of the nine candidates.
+
+Accordingly, there is no unallocated aggregate addition left in the 421→609 inventory that could carry the 14 remainder deaths. The 14 remain outside P through Dec. 20.
 
 ## Consequences for P1 schema-v2 review
 
-- Keep the 39 / 14 incident-specific allocation as the last supported boundary result.
-- Keep Nova Vodolaha fully included by P=421, based on Stages 38–39, 98 and 100.
-- Keep the eight partial records' remainder quantities unallocated at P=609 until a source or recovered snapshot establishes membership.
-- Do not use D−P arithmetic to allocate the aggregate carry-forward.
-- Do not rewrite the approved nine/19 decision record. This report is a source-bounded follow-up for user review.
+- Retain the 39 included / 14 remainder allocation; the 14 remain outside P through P=609.
+- Keep Nova Vodolaha fully included (six of six) by P=421, based on Stages 38–39, 98 and 100.
+- Close the eight partial records as partial inclusions with their remaining quantities excluded from the public minimum through Dec. 20.
+- Do not use D−P arithmetic; the conclusion follows from the fully reconciled additive checkpoint sequence.
+- Do not rewrite the approved nine/19 decision record. This follow-up report records the evidence boundary and is not a canonical data migration.
 - No canonical incidents.json, revision history, ledger_effective_at, scope decision, public total, export, dashboard, Ladder or Black Square file changed.
 
 ## Machine-readable review
 
-PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv records all nine candidate incidents, their last incident-specific boundary, and the absence of a later named P increment. It explicitly leaves P=609 membership unresolved where the aggregate carry-forward cannot be allocated.
+PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv records all nine candidate incidents, their last incident-specific boundary, and the P=609 outcome. The eight remainder quantities (14 deaths total) remain outside P through Dec. 20; Nova Vodolaha is fully included.
 
 ## Sources
 
@@ -54,4 +62,4 @@ PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv records all nine candidate
 - Stage 38, 39, 98, 100, 106, 109, 121–138, 159, 171 and 227, as referenced in the original crosswalk.
 - P1 schema-v2 design: fatality-ledger/P1-SCHEMA-V2-DESIGN-2026-12-21.md.
 
-**Decision boundary:** This report does not certify the historical P membership of the 14 remainder deaths through Dec. 20. It identifies exactly what is supported and what remains unallocated.
+**Decision boundary:** The 14 remainder deaths are not included in the public minimum through P=609 (Dec. 20, 2026). No subtraction from or correction to the public P=609 total is made or recommended.

@@ -63,3 +63,6 @@ PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv records all nine candidate
 - P1 schema-v2 design: fatality-ledger/P1-SCHEMA-V2-DESIGN-2026-12-21.md.
 
 **Decision boundary:** The 14 remainder deaths are not included in the public minimum through P=609 (Dec. 20, 2026). No subtraction from or correction to the public P=609 total is made or recommended.
+
+
+**A-measure qualification:** The `legacy_export_A_label` field in the companion CSV reproduces the legacy export value for provenance only. This P carry-forward review does not independently adjudicate A for the nine candidate incidents; A remains uncertified under the P1 decision record.

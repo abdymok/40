@@ -402,6 +402,6 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 
 - Report: fatality-ledger/p1-audit/P-246-305-BRIDGE-2026-12-21.md.
 - Crosswalk: fatality-ledger/p1-audit/P-246-305-INCIDENT-CROSSWALK-2026-12-21.csv.
-- Reconciles 22 transitions, +59, through Nov. 15; 42 incident-level allocations. Fills all previously partial 246→305 inventory rows.
+- Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
 - Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and duplicate regional reporting for Zolota Balka.
 - Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.

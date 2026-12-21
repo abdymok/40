@@ -39,11 +39,29 @@ This log records explicit maintainer decisions on technical schema choices. Appr
 **Scope boundary:** This approves the logical semantics only. Exact field names, requiredness, validation implementation and production migration remain subject to complete schema approval and later gates. No canonical records or validators are changed by this decision.
 
 
+
+## Decision 3 — historical P checkpoint representation
+
+**Status:** APPROVED  
+**Approved:** 21 December 2026  
+**Decision:** Keep the historical checkpoint's actual published P total and publication provenance distinct from the checkpoint's incident-level composition. The checkpoint preserves the number actually published, its publication date/time, publication evidence and any documented aggregate carry-forward. Composition records incident-level contributions only where supported and explicitly preserves aggregate/unallocated or otherwise unreconciled components.
+
+**Rules:**
+- The displayed checkpoint total is a historical publication fact; incomplete reconstruction of its composition does not erase, revise or reduce that total.
+- Record incident-level contributions only where evidence supports membership and quantity.
+- Preserve aggregate carry-forward where documented. If the opening composition is unknown, do not fabricate a zero carry-forward.
+- Retain aggregate/unallocated or unreconciled components explicitly; do not force them into incident-level records or infer membership from arithmetic differences.
+- A fully reconciled checkpoint must satisfy its documented arithmetic. A partially reconciled or legacy-unallocated checkpoint retains the actual displayed total and states the limits of its composition.
+- Current A, current D, or a later incident adjudication must never be used to reconstruct or rewrite historical P membership.
+
+**Scope boundary:** This approves the logical separation of checkpoint facts and checkpoint composition only. Exact record shape, field names, reconciliation states and sidecar implementation remain subject to complete schema approval. No production checkpoint file, historical P rewrite, validator, migration or publication is authorized.
+
+
 ## Remaining schema decisions
 
 The following remain open and require separate explicit approval:
 
-3. P checkpoint representation: settle how checkpoint-level aggregate carry-forward and incident-level inclusion assessments are represented without turning unknown membership into zero.  
+4. P contribution granularity: confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.  
 4. P contribution granularity: confirm whether contributions record per-checkpoint increments, cumulative incident membership, or both with explicit semantics.  
 5. Reassessment model: decide whether reassessment and public correction are one event type with a correction flag or separate linked event types.  
 6. Timing granularity: decide whether timing cohorts are embedded in incidents or held in a sidecar, and specify precision/timezone requirements.  

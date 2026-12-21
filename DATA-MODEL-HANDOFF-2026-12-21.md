@@ -195,3 +195,11 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - The original Stage 171 P=500 and Stage 328 P=502 anchors are marked withdrawn. Corrected P=498 after Stage 336 and P=500 through Dec. 4 after Merefa are added as separate anchors.
 - No canonical D/A/P totals, incident records, schema, exports, dashboard, Ladder or Black Square changed.
 - Next: 500→501 (Khmelnytsky district, Dec. 5), then 501→507 and 507→513.
+
+
+### P1 public-minimum bridge 500→501 — completed read-only reconstruction
+
+- Report: `fatality-ledger/p1-audit/P-500-501-BRIDGE-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/P-500-501-INCIDENT-CROSSWALK-2026-12-21.csv`.
+- One death: a woman killed in a Dec. 5 residential strike in Khmelnytsky district. P=500→501; exact settlement remains unspecified.
+- Next: 501→507, two distinct Zaporizhia incidents.

@@ -1,3 +1,5 @@
+> **Data model and provenance:** See [DATA-CONTRACT.md](DATA-CONTRACT.md) for the canonical chronology and fatality sources, the private observation-register boundary, and the pinned Ladder publication snapshot.
+
 # ukraine@war
 
 A source-led chronology of Russian attacks on Kyiv and critical infrastructure in Ukraine, with supporting evidence, a provisional civilian-fatality register and Kyiv air-alert accounting. The project is maintained through 31 December 2026.

@@ -640,3 +640,12 @@ Exact fields/IDs, transition rules, current-assessment projection, rationale/evi
 P contribution records identify an incident and a specific published checkpoint, while distinguishing checkpoint-specific incremental contribution from cumulative incident membership at that checkpoint. The two quantities are separately evidenced and may remain independently unknown. Cumulative membership is never summed as a new addition. Withdrawals/corrections remain separately typed; aggregate, unallocated and unattributed components remain separate. No quantity or incident membership is inferred from D/A, dates, residual arithmetic or later totals.
 
 Exact record types/fields, identifiers, checkpoint ordering, evidence links, unknown-value representation, correction linkage, aggregate interaction and validation remain open. No historical P reconstruction/certification or production data changes are authorized.
+
+
+## Decision 37 — timing assertion records
+
+**Status:** APPROVED (21 December 2026).
+
+Timing assertions distinguish event, source-publication, retrieval/observation, ledger-recording and public P-checkpoint times. Each assertion links to the applicable incident, unit, cohort, source/source version or decision. Precision is preserved; date-only remains date-only and timezone offsets are recorded only when supported. Conflicting assertions remain separately attributable pending explicit reconciliation. Corrections append a new assertion without erasing prior values or provenance.
+
+Exact fields, identifiers, point/interval semantics, boundaries, temporal roles, source locators, unknown representation, conflict reconciliation, correction lineage and validation remain open. No retrospective inference or production change is authorized.

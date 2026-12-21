@@ -435,7 +435,7 @@ Four synthetic scenarios `SAPP-001`–`SAPP-004` cover the distinction between a
 
 ## Decision 156 — JSON Pointer mapping path fixtures
 
-Eight synthetic scenarios `JPOI-001`–`JPOI-008` cover valid nested/escaped pointers, dotted paths, invalid tilde escapes, root pointer, wildcard/append tokens, array-index formatting and unresolved target paths. All remain `NOT_RUN`; schema syntax validation is not path resolution.
+Eight synthetic scenarios `JPOI-001`–`JPOI-008` now carry concrete synthetic documents and pointers. The bounded Decision 156 checker exercises RFC 6901 decoding, nested property resolution, escaped slash/tilde, empty/dotted path rejection, wildcard/append rejection, exact array indices and unresolved targets. It does not verify production source/target pins or execute mapping transformations; the fixture pack remains `NOT_RUN` pending CI evidence.
 
 
 ## Decision 157 — issue-event and vocabulary registry fixtures
@@ -456,3 +456,8 @@ A read-only, deliberately bounded semantic checker now exercises the 14 IVOC cas
 ## 36. Bounded Decision 157 semantic execution
 
 CI workflow [2135](https://github.com/abdymok/40/actions/runs/50868386002) passed at commit `af7538d6006e72b5b4d1451dabf31f2f9158a284`. The bounded semantic checker evaluated all 14 IVOC scenarios and matched every expected outcome: five PASS, seven REJECT and two BLOCK. It exercises approved codes for issue-event sequence/prior links, projection replay, evidence-backed resolution, pinned vocabulary membership, duplicate codes and immutable/superseding vocabulary entries. The two BLOCK outcomes preserve the append-only storage mutation and frozen-release canonical digest checks as not run. The separate structural stage passed all eight schema meta-validations, registered 41 branches, and structurally validated 112 embedded records; all 11 positive record-bearing scenarios passed. 322 scenarios still lack record payloads, and ten transitional source-observation scenarios remain explicitly excluded pending reconciliation. The legacy ledger validator and CSV check passed. Acceptance packs retain NOT_RUN. This is a bounded subset, not the complete v2 semantic validator or migration certification.
+
+
+## Decision 156 bounded JSON Pointer checker
+
+`scripts/check_p1_v2_json_pointer_fixtures.py` evaluates the eight JPOI cases against supplied synthetic documents. It checks RFC 6901 token decoding and resolution, rejects empty/dotted paths, invalid escapes, wildcard/append tokens and non-canonical array indices, and distinguishes a valid syntax from an unresolved target. Pointer-specific diagnostics do not receive invented error codes because catalogue v1.0.0 has no pointer-specific code. Production pin verification, schema/record resolution and transformation execution remain outside this checker.

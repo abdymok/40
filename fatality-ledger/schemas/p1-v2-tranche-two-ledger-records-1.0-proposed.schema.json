@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
   "title": "P1 v2 tranche-two ledger record schemas",
-  "description": "Proposed structural schema for eight tranche-two families. Decision 148's partition linkage and single typed allocation component_refs are included. Cross-record existence, incident ownership, disjointness, active partition uniqueness, D arithmetic, allocation cardinality and cohort indivisibility remain semantic validation.",
+  "description": "Proposed structural schema for eight tranche-two families. Decision 148 partition linkage/component_refs and Decision 155 explicit scope-decision approval metadata are included. Cross-record existence, approval authority, disjointness, active partition uniqueness, D arithmetic, allocation cardinality and A projection remain semantic validation.",
   "oneOf": [
     {
       "$ref": "#/$defs/fatality_unit"
@@ -390,6 +390,117 @@
         "count_partition_id": {
           "type": "string",
           "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "approval_status": {
+          "enum": [
+            "approved",
+            "not_approved"
+          ]
+        },
+        "approved_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approved_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval_ref": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "locator_type": {
+                  "enum": [
+                    "url",
+                    "git_commit",
+                    "archive_object",
+                    "artifact"
+                  ]
+                },
+                "locator_value": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "content_digest": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[a-fA-F0-9]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "captured_at": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source_version_id": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "locator_type",
+                "locator_value",
+                "content_digest",
+                "captured_at",
+                "source_version_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "record_type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "record_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "record_type",
+                "record_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -407,9 +518,70 @@
         "allocations",
         "supersedes_decision_id",
         "recorded_by",
-        "count_partition_id"
+        "count_partition_id",
+        "approval_status",
+        "approved_at",
+        "approved_by",
+        "approval_ref"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "approval_status": {
+                "const": "approved"
+              }
+            },
+            "required": [
+              "approval_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "status": {
+                "const": "adjudicated"
+              },
+              "approved_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "approved_by": {
+                "type": "string",
+                "minLength": 1
+              },
+              "approval_ref": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "approval_status": {
+                "const": "not_approved"
+              }
+            },
+            "required": [
+              "approval_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approved_at": {
+                "type": "null"
+              },
+              "approved_by": {
+                "type": "null"
+              },
+              "approval_ref": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
     },
     "p_checkpoint": {
       "type": "object",

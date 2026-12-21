@@ -1,0 +1,284 @@
+#!/usr/bin/env python3
+"""Build a pinned, explicitly BLOCKED validation-run artifact for bounded CI.
+
+The report records the checks that actually execute in this CI workflow and
+keeps every full-v2 phase that has not been implemented in checks_not_run.
+It writes only to the CI artifacts directory, never to canonical ledger data.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import platform
+import subprocess
+import sys
+import uuid
+from datetime import datetime, timezone
+from importlib.metadata import version
+from pathlib import Path
+from typing import Any
+
+from jsonschema import Draft202012Validator, FormatChecker
+
+from scripts.run_p1_v2_structural_fixtures import run as run_structural
+from scripts.check_p1_v2_issue_vocabulary_fixtures import run as run_issue_vocabulary
+from scripts.check_p1_v2_json_pointer_fixtures import run as run_json_pointer
+from scripts.check_p1_v2_typed_reference_fixtures import run as run_typed_references
+
+
+CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
+REPORT_SCHEMA_PATH = Path("fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json")
+ISSUE_FIXTURE_PATH = Path("fatality-ledger/fixtures/v2-evidence-model/issue-vocabulary-fixtures-v0.1.0-proposed.json")
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def git_bytes(commit: str, path: str) -> tuple[str, bytes]:
+    blob_sha = subprocess.check_output(
+        ["git", "rev-parse", f"{commit}:{path}"], text=True
+    ).strip()
+    content = subprocess.check_output(["git", "show", f"{commit}:{path}"])
+    if len(blob_sha) != 40:
+        raise RuntimeError(f"Unexpected Git blob SHA length for {path}: {blob_sha}")
+    local_path = Path(path)
+    if not local_path.is_file() or local_path.read_bytes() != content:
+        raise RuntimeError(f"Working-tree content does not match pinned commit for {path}")
+    return blob_sha, content
+
+
+def source_paths(config: dict[str, Any]) -> list[str]:
+    paths = set(config["fixed_source_paths"])
+    for pattern in config.get("source_pin_globs", []):
+        paths.update(str(path) for path in Path(".").glob(pattern))
+    return sorted(paths)
+
+
+def run_legacy_checks() -> None:
+    commands = [
+        [sys.executable, "scripts/validate_fatality_ledger.py"],
+        [sys.executable, "scripts/export_fatality_ledger.py", "--check"],
+    ]
+    for command in commands:
+        completed = subprocess.run(command, capture_output=True, text=True)
+        if completed.returncode != 0:
+            raise RuntimeError(
+                f"Required bounded CI check failed: {' '.join(command)}\n"
+                f"stdout:\n{completed.stdout}\nstderr:\n{completed.stderr}"
+            )
+
+
+def run_bounded_checkers() -> dict[str, dict[str, Any]]:
+    structural, structural_code = run_structural(
+        Path("fatality-ledger/fixtures/v2-evidence-model"),
+        Path("fatality-ledger/schemas"),
+    )
+    issue, issue_code = run_issue_vocabulary(ISSUE_FIXTURE_PATH)
+    pointer, pointer_code = run_json_pointer(
+        Path("fatality-ledger/fixtures/v2-evidence-model/json-pointer-mapping-path-fixtures-v0.1.0-proposed.json")
+    )
+    references, references_code = run_typed_references(
+        Path("fatality-ledger/fixtures/v2-evidence-model/typed-reference-fixtures-v0.1.0-proposed.json"),
+        Path("fatality-ledger/schemas"),
+    )
+    results = {
+        "structural": structural,
+        "issue_vocabulary": issue,
+        "json_pointer": pointer,
+        "typed_references": references,
+    }
+    codes = {
+        "structural": structural_code,
+        "issue_vocabulary": issue_code,
+        "json_pointer": pointer_code,
+        "typed_references": references_code,
+    }
+    failures = [name for name, code in codes.items() if code != 0]
+    if failures:
+        raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
+    if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
+        raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
+    for name in ("issue_vocabulary", "json_pointer", "typed_references"):
+        if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
+            raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
+    if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
+        raise RuntimeError("Not every positive record-bearing structural scenario passed.")
+    return results
+
+
+def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
+    started_at = utc_now()
+    config_bytes = CONFIG_PATH.read_bytes()
+    config = json.loads(config_bytes)
+    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    repository = os.environ.get("GITHUB_REPOSITORY", "abdymok/40")
+    run_id = os.environ.get("GITHUB_RUN_ID", f"local-{commit[:12]}")
+    run_attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "1")
+    actor = os.environ.get("GITHUB_ACTOR")
+    validation_uuid = uuid.uuid5(
+        uuid.NAMESPACE_URL,
+        f"https://github.com/{repository}/actions/runs/{run_id}/attempts/{run_attempt}",
+    )
+
+    run_legacy_checks()
+    checker_results = run_bounded_checkers()
+
+    paths = source_paths(config)
+    source_pins = []
+    content_by_path: dict[str, bytes] = {}
+    for path in paths:
+        blob_sha, content = git_bytes(commit, path)
+        content_by_path[path] = content
+        source_pins.append({
+            "repository": f"https://github.com/{repository}",
+            "commit": commit,
+            "path": path,
+            "blob_sha": blob_sha,
+            "content_sha256": hashlib.sha256(content).hexdigest(),
+        })
+
+    schema_paths = sorted(str(path) for path in Path("fatality-ledger/schemas").glob("*.schema.json"))
+    schema_pins = []
+    for path in schema_paths:
+        content = content_by_path[path]
+        schema_pins.append({
+            "locator_type": "git_commit",
+            "locator_value": f"https://github.com/{repository}/blob/{commit}/{path}",
+            "content_digest": hashlib.sha256(content).hexdigest(),
+            "captured_at": started_at,
+            "source_version_id": None,
+        })
+
+    issue_pack_bytes = content_by_path[str(ISSUE_FIXTURE_PATH)]
+    issue_pack = json.loads(issue_pack_bytes)
+    release_ids = sorted({
+        record.get("release_id")
+        for fixture in issue_pack.get("fixtures", [])
+        for record in fixture.get("records", [])
+        if isinstance(record, dict)
+        and record.get("record_type") == "vocabulary_release_manifest"
+        and isinstance(record.get("release_id"), str)
+    })
+    vocabulary_release_pins = [{
+        "release_id": release_id,
+        "manifest_locator": {
+            "locator_type": "git_commit",
+            "locator_value": f"https://github.com/{repository}/blob/{commit}/{ISSUE_FIXTURE_PATH}",
+            "content_digest": hashlib.sha256(issue_pack_bytes).hexdigest(),
+            "captured_at": started_at,
+            "source_version_id": None,
+        },
+    } for release_id in release_ids]
+
+    completed_at = utc_now()
+    structural = checker_results["structural"]
+    issue = checker_results["issue_vocabulary"]
+    pointer = checker_results["json_pointer"]
+    references = checker_results["typed_references"]
+    summary = (
+        "Bounded CI checks passed: legacy ledger and CSV; "
+        f"{structural['schema_files']} schema files/{structural['schema_branches_registered']} branches; "
+        f"{structural['embedded_record_instances_checked']} embedded records; "
+        f"{issue['fixtures_evaluated']} issue/vocabulary cases; "
+        f"{pointer['fixtures_evaluated']} JSON Pointer cases; "
+        f"{references['fixtures_evaluated']} typed-reference cases. "
+        "Overall BLOCKED because full cross-record, history, domain, authorization, release and migration checks "
+        "were not executed. Descriptive-only scenarios are not treated as passes. "
+        "result_digest remains null pending an approved canonicalization rule."
+    )
+    report = {
+        "schema_version": "1.0",
+        "record_type": "validation_run_report",
+        "validation_run_id": f"run_{validation_uuid}",
+        "validator_version": config["validator_version"],
+        "schema_bundle_version": config["schema_bundle_version"],
+        "error_catalogue_version": config["error_catalogue_version"],
+        "source_pins": source_pins,
+        "schema_pins": schema_pins,
+        "configuration_digest": hashlib.sha256(config_bytes).hexdigest(),
+        "runtime_environment": (
+            f"Python {platform.python_version()}; jsonschema {version('jsonschema')}; "
+            f"{platform.platform()}; GitHub Actions"
+        ),
+        "vocabulary_release_pins": vocabulary_release_pins,
+        "started_at": started_at,
+        "completed_at": completed_at,
+        "executed_by": actor,
+        "read_only": True,
+        "canonical_write_detected": False,
+        "overall_state": "BLOCKED",
+        "checks_required": config["checks_required"],
+        "checks_not_run": config["checks_not_run"],
+        "severity_counts": {
+            "info": 0,
+            "warning": 0,
+            "error": 0,
+            "blocker": 0,
+            "fatal": 0,
+        },
+        "findings": [],
+        "summary": summary,
+        "result_digest": None,
+    }
+
+    schema = json.loads(REPORT_SCHEMA_PATH.read_text(encoding="utf-8"))
+    validator = Draft202012Validator(schema, format_checker=FormatChecker())
+    errors = sorted(
+        validator.iter_errors(report),
+        key=lambda error: (list(map(str, error.absolute_path)), error.validator or "", error.message),
+    )
+    if errors:
+        messages = [
+            f"/{'/'.join(map(str, error.absolute_path))}: {error.message}"
+            for error in errors
+        ]
+        raise RuntimeError("Generated validation-run report failed its schema:\n" + "\n".join(messages))
+
+    metadata = {
+        "validation_run_id": report["validation_run_id"],
+        "overall_state": report["overall_state"],
+        "source_pin_count": len(source_pins),
+        "schema_pin_count": len(schema_pins),
+        "vocabulary_release_pin_count": len(vocabulary_release_pins),
+        "structural": {
+            "schema_files": structural["schema_files"],
+            "schema_branches": structural["schema_branches_registered"],
+            "embedded_records": structural["embedded_record_instances_checked"],
+            "positive_scenarios_passed": structural["positive_scenarios_structurally_valid"],
+            "positive_scenarios_with_records": structural["positive_scenarios_with_record_payload"],
+            "scenarios_without_payload": structural["scenarios_without_record_payload"],
+            "excluded_packs": structural["excluded_fixture_packs"],
+            "excluded_scenarios": structural["excluded_fixture_scenarios"],
+        },
+        "issue_vocabulary": {
+            "fixtures": issue["fixtures_evaluated"],
+            "matched": issue["expected_outcomes_matched"],
+            "outcome_counts": issue["outcome_counts"],
+        },
+        "json_pointer": {
+            "fixtures": pointer["fixtures_evaluated"],
+            "matched": pointer["expected_outcomes_matched"],
+        },
+        "typed_references": {
+            "fixtures": references["fixtures_evaluated"],
+            "matched": references["expected_outcomes_matched"],
+        },
+        "checks_not_run": report["checks_not_run"],
+        "result_digest": None,
+    }
+    return report, metadata
+
+
+def main() -> int:
+    report, metadata = build_report()
+    output = Path("artifacts/p1-v2-validation-run-report.json")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    print(json.dumps({"artifact_path": str(output), **metadata}, indent=2, sort_keys=True))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

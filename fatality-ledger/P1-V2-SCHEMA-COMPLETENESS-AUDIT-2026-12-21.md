@@ -278,7 +278,7 @@ The maintainer approved the following principles:
 
 **Still open:** exact checkpoint/contribution/correction fields, transition semantics, aggregate-component representation and validation. No historical P value or membership has been changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
-**Next design decision:** timing and chronology semantics across evidence, adjudication and publication (Decision 18).
+**Next design decision:** revision, correction and supersession event taxonomy (Decision 19).
 
 
 ## 14. Decision 16 — P checkpoint transitions, withdrawals and corrections
@@ -315,3 +315,21 @@ The maintainer approved these principles:
 **Still open:** exact evidence fields, archive identifiers, snapshot/hash requirements, retrieval metadata and reproducibility tests. No historical P checkpoint or evidence record is changed or certified. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
 
 **Next design decision:** timing and chronology semantics across evidence, adjudication and publication (Decision 18).
+
+
+## 16. Decision 18 — timing and chronology semantics
+
+**Status:** APPROVED (21 December 2026).
+
+The maintainer approved these rules:
+
+- Event, source-publication, retrieval, ledger-recording and P publication-checkpoint times are distinct.
+- Source precision is preserved; date-only stays date-only and no unsupported time is manufactured.
+- Explicit timezone offsets are retained where supported; missing zones are not presumed local or UTC.
+- Date/time corrections preserve original values and provenance in auditable revisions.
+- Conflicting timestamps remain separately attributable until explicitly reconciled; no averaging or silent selection.
+- Chronology alone cannot establish identity, incident attribution, scope acceptance or P membership.
+
+**Still open:** exact fields, precision/offset representation, interval conventions, correction links and validators. No existing dates, attributions, adjudications or P memberships have been changed. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+**Next design decision:** revision, correction and supersession event taxonomy (Decision 19).

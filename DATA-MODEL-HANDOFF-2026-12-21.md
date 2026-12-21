@@ -439,3 +439,27 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Reconciles 22 transitions, +59, through Nov. 15; 41 incident-level allocations. Fills all previously partial 246→305 inventory rows.
 - Preserves Brovary's Nov. 6 event/Nov. 7 hospital-death timing; Chornomorsk's one initial P death versus three later hospital deaths; Saltivsky's second death only; Yahotyn's separate initial/repeat strikes; passenger-bus delayed death; separate Kosmichny industrial victim and Cobra rescuer; and Zolota Balka duplicate-source deduplication.
 - Next: continue 305→421 through Stages 47–52, retaining unresolved aggregate clusters and hospital-death distinctions.
+
+
+
+
+### P1 Oct. 14 initial-record / revision checkpoint remap — completed read-only correction
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT14-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT14-P-MATCH-2026-12-21.csv`.
+- Reconciles 80→81→82→85→89→90→92 from Stage 122 and six method-page commits. Initial P cohorts: Desniansky first death +1 at 80→81; Holosiivsky first death +1 at 82→85; Lutsk initial three are part of cumulative P=4 cohort at 85→89.
+- Corrected two shifted allocations in the 42-row ordinary-increase map: Desniansky REV-002 now 81→82; REV-003 now 85→89. The previous map incorrectly placed them at 80→81 and 81→82, conflicting with the initial-record P inclusion and Stage 122 sequence.
+- P inventory rows 80→81, 81→82, 82→85, 85→89, 89→90 and 90→92 now have incident IDs and explicit attribution notes.
+- The displayed +3 at 82→85 contains only one new Holosiivsky death; two Desniansky deaths were already in P=82. The displayed +4 at 85→89 describes five distinct additions (third Desniansky + four Lutsk). Net +1 historical discrepancy remains open; no correction to P authorized.
+- No canonical records, revisions, effective dates, scope decisions, D/A/P totals or public outputs changed.
+- Next: continue initial-record P matching by dated checkpoint cohort; keep the ≈92→≈118→≈148 carry-forward discrepancy unresolved pending direct evidence.
+
+
+### P1 initial-record P matching — Oct. 15–16 (two rows completed)
+
+- Report: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT15-16-P-MATCH-2026-12-21.md`.
+- Crosswalk: `fatality-ledger/p1-audit/INITIAL-RECORD-OCT15-16-P-MATCH-2026-12-21.csv`.
+- Oct. 15 Kropyvnytskyi: P=3 / D=3, transition 92→95.
+- Oct. 16 Kharkiv market: historical P=3 / current D=2, transition 95→98. Later official correction did not subtract one from the historical subtotal; preserve both values and do not adjust P retrospectively.
+- No canonical data or public totals changed.
+- Next initial-record cohort: Oct. 19 onward; keep the Oct. 14 and Oct. 16 one-death historical overstatements distinct.

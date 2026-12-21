@@ -31,7 +31,13 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Install pinned v2 structural validation dependency
+        run: python -m pip install --requirement requirements-v2-validation.txt
       - name: Validate ledger and revision history
         run: python scripts/validate_fatality_ledger.py
+      - name: Test v2 structural fixture runner
+        run: python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
+      - name: Run bounded v2 structural fixture checks
+        run: python scripts/run_p1_v2_structural_fixtures.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check

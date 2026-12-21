@@ -456,3 +456,22 @@ Approved semantics keep source conditions separate from claim assessments.
 **Still open for full specification:** exact enums, transition rules, timestamps, actor/rationale fields, multi-condition source representation, claim reassessment links and validation.
 
 **Scope boundary:** Decision 25 approves semantics only. No existing source/claim reclassification, production records, adjudications, canonical data, implementation, migration, validators, merge or publication are authorized.
+
+
+## 23. Decision 26 — evidence assessment and adjudication boundaries
+
+**Status:** APPROVED (21 December 2026).
+
+Approved separation:
+
+- Evidence claims and assessments describe source support, dispute or uncertainty; they do not themselves allocate deaths to scope.
+- A supported claim does not automatically affect A or P.
+- Accepted contribution to A requires an explicit current scope decision under the approved allocation rules and links to relevant claim-level evidence.
+- Disputed/unresolved claims remain visible and cannot silently become accepted evidence or allocations.
+- Accepted allocations trace through decisions to supporting claims and preserved source versions.
+- Claim reassessment does not itself change allocations, A or historical P; any adjudication or public correction is separate and auditable.
+- Evidence assessment cannot bypass incomplete coverage or identity, attribution and allocation constraints.
+
+**Still open for full specification:** claim-to-decision linkage, evidence sufficiency criteria, reassessment workflow/triggers and validation.
+
+**Scope boundary:** Decision 26 approves principles only. No claims reassessed, allocations/A/P changed, production records, canonical data, implementation, migration, validators, merge or publication are authorized.

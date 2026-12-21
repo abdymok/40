@@ -559,3 +559,21 @@ Approved principles:
 **Still open for full specification:** reviewer qualification and independence criteria, approval authority/role, materiality/change-impact rules, review-record fields, finding severity and closure criteria, and the exact relationship between independent sign-off and maintainer release approval.
 
 **Scope boundary:** Decision 31 approves governance principles only. No reviewer has been appointed, no review or migration has been performed, and no approval or release has been granted. No canonical data, validators, implementation, migration, merge or publication is authorized.
+
+## Decision 32 — final schema completeness gate
+
+**Status:** APPROVED (21 December 2026).
+
+Approved principles:
+
+- Every approved schema decision (Decisions 1–31) must map to one or more explicit, traceable schema requirements.
+- Every requirement must map to a defined record type, field, relationship, constraint or validation rule, or be explicitly identified as a policy/governance requirement outside the data schema.
+- The completeness review must identify contradictions, omissions, duplicate or competing authorities, ambiguous semantics and principles without a feasible implementation path. Approved principles must not be weakened or silently dropped to make the specification appear complete.
+- Every unresolved field-level or implementation question must be listed with its impact, dependency and next action; unresolved questions cannot be represented as settled specification.
+- The audit must distinguish at least: specified, provisionally_specified, blocked and not_yet_specified, with explicit criteria for each status.
+- An independent completeness pass must examine the full reconciled proposal against the decision log and requirements traceability, not merely confirm that decisions are present in the log.
+- Passing this gate means only that the design is sufficiently specified to prepare a separate implementation plan. It does not approve implementation, migration, production data changes, validator changes, merge or publication.
+
+**Still open for full specification:** the requirements-traceability matrix format, assignment of requirement IDs, status criteria and evidence, reviewer independence/authority for this gate, handling of disputed mappings, and the formal sign-off artifact.
+
+**Scope boundary:** Decision 32 approves the completeness-gate principles only. No completeness review has yet been performed or passed by this decision; no implementation plan or production change is authorized. No canonical data, validators, migration, merge or publication is authorized.

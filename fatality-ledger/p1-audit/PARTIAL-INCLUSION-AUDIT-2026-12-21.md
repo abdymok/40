@@ -97,6 +97,8 @@ The 518→608 increment list in the pinned Ladder export contains none of the ni
 
 **Checkpoint conclusion:** the per-incident allocations through 421/427 are evidence-backed as described above. The 421→518 and later aggregate carry-forward is only partially reconciled. Preserve the displayed totals and mark composition `partially_reconciled` / `legacy_unallocated` where the surviving evidence does not support an incident-level allocation. Do not invent contributions to force the ledger to the dashboard total.
 
+A machine-readable first-pass inventory is included in [`P-CHECKPOINT-INVENTORY-2026-12-21.csv`](P-CHECKPOINT-INVENTORY-2026-12-21.csv). It covers the recovered P=421–518 anchors and all structured 518–609 transitions available in the pinned export/current Method page. It is intentionally marked as a first pass: pre-421 rounded/selected-subtotal snapshots and full incident-level composition for aggregate-only transitions still require a separate inventory pass.
+
 ## Source pins
 
 - Canonical `incidents.json` blob at the export's pinned source commit: `da015629f6fa6bcf0eef056696ce48c92d430619` in `abdymok/40`.

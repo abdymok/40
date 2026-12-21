@@ -84,9 +84,9 @@ No canonical migration may begin until every report is complete, reviewed and it
 
 ## Decision 6 — separate schema, audit, migration, validator and release gates
 
-**Status: PENDING maintainer confirmation.**
+**Status: APPROVED by maintainer, 21 December 2026.**
 
-Proposed scope for approval: keep the stages and approval boundaries in section 10 separate:
+Approved scope: keep the stages and approval boundaries in section 10 separate:
 
 1. P1 decision record and proposed addendum approval.
 2. Migration-contract approval.
@@ -101,6 +101,6 @@ Approval of one stage does not imply approval of the next. In particular, approv
 
 **Boundary:** This approves the governance and approval sequence only. It does not authorize any implementation, migration, validator change, merge or release.
 
-## Decision status
+## All six maintainer decisions recorded
 
-Decisions 1–5 are approved within the boundaries stated above. Decision 6 remains pending maintainer confirmation. The proposal remains subject to the separate P1 addendum, exact schema, migration-plan, implementation, reconciliation and release approvals.
+Decisions 1–6 are approved within the boundaries stated above. The proposal remains subject to the separate P1 addendum, exact schema, migration-plan, implementation, reconciliation and release approvals.

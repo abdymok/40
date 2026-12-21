@@ -14,6 +14,8 @@ on:
       - 'tests/test_p1_v2_issue_vocabulary_fixtures.py'
       - 'scripts/check_p1_v2_json_pointer_fixtures.py'
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
+      - 'scripts/check_p1_v2_typed_reference_fixtures.py'
+      - 'tests/test_p1_v2_typed_reference_fixtures.py'
       - 'requirements-v2-validation.txt'
       - '.github/workflows/validate-fatality-ledger.yml'
   pull_request:
@@ -52,5 +54,9 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_json_pointer_fixtures.py'
       - name: Run bounded Decision 156 JSON Pointer checks
         run: python scripts/check_p1_v2_json_pointer_fixtures.py
+      - name: Test typed-reference fixture checks
+        run: python -m unittest discover -s tests -p 'test_p1_v2_typed_reference_fixtures.py'
+      - name: Run bounded typed-reference fixture checks
+        run: python scripts/check_p1_v2_typed_reference_fixtures.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check

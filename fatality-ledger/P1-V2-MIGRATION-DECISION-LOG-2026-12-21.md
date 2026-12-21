@@ -37,11 +37,29 @@ The maintainer approved keeping current adjudication separate from historical pu
 
 **Boundary:** This approves the logical separation and explicit allocation principle only. It does not approve exact field names, identifiers, nullability, versioning, sidecar serialization, schema implementation, canonical edits, migration, validator changes, or publication.
 
+## Decision 3 — P1 evidence constraints as migration inputs
+
+**Status: APPROVED by maintainer, 21 December 2026.**
+
+Approved scope: adopt section 5 of the proposed migration contract as binding migration inputs, retaining the reviewed row-level crosswalks, source audit trail, evidence boundaries and qualifications.
+
+The approved constraints include:
+
+- Nine original candidates: D=53 across the nine incidents; eight genuinely partial incidents and one fully included incident (Nova Vodolaha). Their P-included portions total 39, while 14 remain outside P through the P=609 checkpoint. These are incident-level sums across different last-defensible evidence boundaries, not a single checkpoint subtotal.
+- Two historical P-membership indeterminacies: Kyiv, 8 October, and Bilenke, 12 November. Neither may be converted into a confirmed inclusion or exclusion.
+- A separate Kyiv Sviatoshynsky, 2 December incident-attribution issue, which is not a third historical P-membership indeterminacy. Its existing disposition must not be reassigned during migration.
+- The P=421→609 bridge: 91 transition rows, with valid additive transitions totalling +188; withdrawn and overlapping summary rows are not additive.
+- All nine source-supported event-date corrections, preserving original and corrected dates, evidence and revision identities. They do not themselves change D, A or P.
+- Other unresolved or bounded findings, including the Izium 5 December pending-scope case, the unresolved initial-record attribution flag and checkpoint-composition limitations.
+
+The legacy export's A=53 label is not a certified v2 accepted-contribution result. This P audit must not become an A adjudication.
+
+**Boundary:** This approval accepts the audit findings as migration constraints. It does not authorize changing canonical data, resolving open cases by assumption, certifying A, implementing migration or publishing revised totals.
+
 ## Remaining decisions
 
-- Decision 3 — adopt P1 evidence constraints as migration inputs: pending.
 - Decision 4 — prohibited-inference rules as hard migration constraints: pending.
 - Decision 5 — required migration reports and dry-run fixtures: pending.
 - Decision 6 — separate schema, audit, migration, validator and release gates: pending.
 
-No pending decision is implied by approval of Decisions 1 or 2.
+No pending decision is implied by approval of Decisions 1–3.

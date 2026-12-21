@@ -82,8 +82,25 @@ No canonical migration may begin until every report is complete, reviewed and it
 
 **Boundary:** This approves the reports and dry-run fixtures as mandatory pre-migration gates. It does not authorize migration, schema implementation, canonical edits, validator changes or publication.
 
-## Remaining decision
+## Decision 6 — separate schema, audit, migration, validator and release gates
 
-- Decision 6 — separate schema, audit, migration, validator and release gates: pending.
+**Status: APPROVED by maintainer, 21 December 2026.**
 
-No pending decision is implied by approval of Decisions 1–5.
+Approved scope: keep the stages and approval boundaries in section 10 separate:
+
+1. P1 decision record and proposed addendum approval.
+2. Migration-contract approval.
+3. Exact v2 schema and sidecar-design approval.
+4. Completion and review of read-only migration reports and dry-run fixtures.
+5. Separate approval of a migration plan with reversible snapshot and exact source pin.
+6. Separate, reviewable implementation PRs for schema, migration and validators.
+7. Independent reconciliation of D, A and every P checkpoint.
+8. Explicit release approval before exports or public-facing outputs are regenerated.
+
+Approval of one stage does not imply approval of the next. In particular, approval of this contract does not approve the P1 addendum, certify A, authorize schema implementation, authorize canonical migration, or authorize publication.
+
+**Boundary:** This approves the governance and approval sequence only. It does not authorize any implementation, migration, validator change, merge or release.
+
+## All six maintainer decisions recorded
+
+Decisions 1–6 are approved within the boundaries stated above. The proposal remains subject to the separate P1 addendum, exact schema, migration-plan, implementation, reconciliation and release approvals.

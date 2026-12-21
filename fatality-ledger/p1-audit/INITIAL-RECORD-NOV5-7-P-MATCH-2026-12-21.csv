@@ -1,0 +1,10 @@
+incident_id,event_date,current_D,P_matched,P_checkpoint,notes
+UA-ZAP-BILENKE-2026-11-04-RSZO,2026-11-04,1,1,222→225,"One death; P inclusion Nov. 5."
+UA-ZAP-VILNIANSK-2026-11-04-RESIDENTIAL-DRONES,2026-11-04,2,2,222→225,"Two deaths; P inclusion Nov. 5."
+UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE,2026-11-04,2,2,246→254,"Two deaths in the Nov. 4 Serhiivka attack."
+UA-DON-YASNOHIRKA-2026-11-04-GUIDED-BOMBS,2026-11-04,2,2,246→254,"Two deaths; distinct from Nov. 3 Yasnohirka."
+UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK,2026-11-04,1,1,246→254,"One death."
+UA-SUM-PUTYVL-2026-11-04-DRONE-STRIKE,2026-11-04,1,1,246→254,"One death."
+UA-DON-KRAMATORSK-2026-11-05-FPV-CIVILIAN-CAR,2026-11-05,1,1,246→254,"One death; event Nov. 5."
+UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK,2026-11-06,1,1,246→254,"One death; event Nov. 6."
+UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT,2026-11-06,1,1,254→256,"One delayed hospital death; event Nov. 6, death/P inclusion Nov. 7."

@@ -351,7 +351,7 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 
 - Report: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md.
 - CSV: fatality-ledger/p1-audit/PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv.
-- Nine candidates / D=53 / A=53. Last incident-specific boundary: P=421 for eight records, P=427 for Oct. 22 Zaporizhia missile strike. Incident-specific P=39 / remainder 14 at those boundaries; eight partial, Nova Vodolaha fully included.
+- Nine candidates / D=53 / legacy export A label=53 (not independently adjudicated or v2-certified). Last incident-specific boundary: P=421 for eight records, P=427 for Oct. 22 Zaporizhia missile strike. Incident-specific P=39 / remainder 14 at those boundaries; eight partial, Nova Vodolaha fully included.
 - No later named P increment for these nine IDs appears in the P inventory through 609 or in 518→609 post-snapshot increments. 421→518 aggregate carry-forward composition remains unresolved; absence of named increment does not prove no inclusion inside an unallocated aggregate.
 - Do not alter approved nine/19 decision record or infer P=609 allocations. This is a user-review report only; no canonical changes.
 - Next: continue row-by-row review of 318 implicit revisions and unresolved historical P composition.
@@ -526,3 +526,339 @@ Policy direction is approved; physical reorganisation is deferred until after 31
 - Oct. 25 cohort: six initial records and nine deaths at 123→132 (Synelnykove 4; Kharkiv Novobavarsky 1; Chernihiv 1; Dnipro 1; Kramatorsk 1; Sloviansk 1).
 - Updated initial-record P review, status register, checkpoint inventory and handoff only; no canonical data or public totals changed.
 - Next: continue initial-record P matching from Oct. 26 onward.
+
+
+### P1 initial-record P matching — Oct. 26–28 cohort (eight records completed)
+
+- Report and crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT26-28-P-MATCH-2026-12-21.{md,csv}.
+- Eight initial records matched to historical P transitions: Kramatorsk 137→138; Pavlohrad and Yasnohirka within 138→141; Kyiv 141→142; Sukhanivka and Iverske within 143→146; Novodonetske 146→147; Kharkiv 147→148.
+- The 138→141 transition also contains the separate Kherson minibus death; 143→146 also contains the separate Oct. 25 Kramatorsk death.
+- Updated the initial-record P review, 318-row status register and checkpoint inventory only. No canonical incidents, schema, revision objects, effective dates, D/A/P totals, exports, dashboard, Ladder or Black Square changed.
+- Next: continue initial-record P matching from Oct. 29 onward; preserve the Oct. 14/16 overstatements and 421→518 aggregate carry-forward as unresolved historical questions.
+
+
+### P1 initial-record P matching — Oct. 29 cohort (five records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT29-P-MATCH-2026-12-21.{md,csv}.
+- Five initial records (D=22) match P=22: Dnipro station 13 (148→161); Chernihiv 2 (161→163); Kremenchuk 2 (163→165); Izium public-health institution 4 (167→173); Kyiv 1 (167→173).
+- Three subsequent revisions add P=3 separately: Dnipro 13→14 (+1 at 165→167), Dnipro 14→15 (+1 at 167→173), Kremenchuk 2→3 (+1 at 165→167). Total P contribution of the five incidents through Oct. 30 is 25.
+- The fifth Izium public-health employee death is excluded from historical P through 421; the separate 59-year-old Izium fatality is not in 148→173, and later P inclusion remains unestablished. Both retain null effective dates.
+- Five initial-record rows and ten status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: proceed to Oct. 30–Nov. 3 initial records, carefully separating event date from later P inclusion (including the Nov. 5 +6 transition at 230→236).
+
+
+### P1 initial-record P matching — Nov. 5 checkpoint cohort (six records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV5-P-MATCH-2026-12-21.{md,csv}.
+- Six initial records match P=8: five late-reported Oct. 30–31 incidents contribute six deaths at 230→236; the Nov. 1 Komyshuvakha police-vehicle incident contributes two delayed deaths at 225→229.
+- 225→229 (+4) is separated into Komyshuvakha 40→42 (+2) and the two police officers (+2); no conflation with the 72-death humanitarian-hub incident.
+- Separate Oct. 31 Sloviansk death is not in 230→236; later P membership remains unresolved and its effective date stays null.
+- Six initial-record rows and eight status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: proceed to Nov. 2–3 records and reconstruct the Komyshuvakha cumulative revision chain without double-counting intermediate totals.
+
+
+### P1 initial-record P matching — Nov. 2–4 cohort (ten records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV2-4-P-MATCH-2026-12-21.{md,csv}.
+- Ten initial records matched. Komyshuvakha initial one-death report plus 1→18 revision = P=18 at 174→192; four Donetsk-region deaths = P=4 at 200→207; separate Izium death = P=1 at 173→174; four Nov. 3 records = P=4 across 207→211, 211→212 and 221→222.
+- Komyshuvakha cumulative chain contributes P=40 through Nov. 4. Interim 24 and 33 reports are not separate P additions.
+- Dnipro morning strike final D=2, but only one death is assigned to 207→211; second death remains unresolved for later P inclusion.
+- Current D across these ten incidents is 82; P through Nov. 4 is 49. The 33 difference is not classified as permanent exclusion; A remains unassessed.
+- Ten initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue Nov. 4–6 and later P checkpoints, including delayed deaths and the Komyshuvakha 42→43, 43→50→53 sequence.
+
+
+### P1 initial-record P matching — Nov. 5–7 cohort (nine records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV5-7-P-MATCH-2026-12-21.{md,csv}.
+- Nine initial records (D=12) match P=12: Bilenke +1 and Vilniansk +2 at 222→225; Serhiivka +2, Yasnohirka +2, Putyvl +1, Antonivka +1, Kramatorsk +1 and Sarny +1 within 246→254; Brovary delayed death +1 at 254→256.
+- Komyshuvakha's 43→50→53 source sequence contributes net +10 at 236→246; the 50 report is interim, not an extra +7.
+- Nine initial-record rows and eleven status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 7 onward, with particular attention to the 254→256 delayed-death bridge and subsequent Komyshuvakha revisions.
+
+
+### P1 initial-record P matching — Nov. 7–11 cohort (17 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV7-11-P-MATCH-2026-12-21.{md,csv}.
+- Seventeen initial records (D=25) match P=25 across 254→282. Lypova Dolyna is the second death in 254→256 alongside Brovary; the later checkpoints map the listed Bilenke/Druzhkivka/Kramatorsk, Odesa, Bezruky, Dnipro/Nikopol, warehouse, Kramatorsk/Sloviansk, Vyshhorod, Ladyzhyn, Dnipro and Marhanets contributions.
+- Komyshuvakha 53→55 adds P=2 at 263→265. Stage 46 leaves Kramatorsk and Dnipro multi-death groups at the supported aggregate level; no individual strike allocation is inferred.
+- Seventeen initial-record rows and eighteen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 11 onward, checking later checkpoint records for the two Yahotyn incidents and Chornomorsk market attack rather than assigning them from the Nov. 11 date alone.
+
+
+### P1 initial-record P matching — Nov. 11–15 cohort (15 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV11-15-P-MATCH-2026-12-21.{md,csv}.
+- Fifteen dated initial records (entry values D=22) match P=22 across 282→305.
+- Saltivsky partial inclusion: D=2/P=1 through 421. First death excluded after ≈283 baseline; second death adds 283→284 (Stage 97).
+- Chornomorsk partial inclusion: D=4/P=1 through 421. Initial scene death at 282→283; three later hospital deaths excluded through 421 (Stage 47).
+- Fifteen dated initial-record rows and nineteen revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: reconcile Nov. 16's 305→316 cohort and the separate 316→333 Komyshuvakha 55→72 revision; retain later hospital deaths and subsequent incident cohorts as separate questions.
+
+
+### P1 initial-record P matching — Nov. 16 cohort (eight records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV16-P-MATCH-2026-12-21.{md,csv}.
+- Eight initial records (D=11) match P=11 at 305→316 on Nov. 16.
+- Komyshuvakha 55→72 contributes P=17 at 316→333; four missing persons are not counted.
+- Chernihiv two scene deaths are included at 305→316; the third hospital death is separately matched at 336→337 on Nov. 17.
+- Eight initial-record rows and ten revision-status rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue with the remaining Nov. 16–18 delayed and later-reported deaths, especially Dnipro, Kramatorsk, Sloviansk, Kherson, Svitlovodsk, Mykolaiv and Zaporizhia records.
+
+
+### P1 initial-record P matching — Nov. 17–18 cohort (18 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV17-18-P-MATCH-2026-12-21.{md,csv}.
+- Eighteen initial records (entry values D=24) matched across 333→360; initial P=24. Two further revisions add P=2 (Zaporizhia industrial 1→2 at 337→338; Odesa central strikes 3→4 at 357→358). Chernihiv's third hospital death is separately mapped at 336→337. Together these account for the full +27.
+- The Dnipro second death, Kherson water-utility operator, doctor Zimin's delayed death and Chervona Khvylia are at 345→350; four Donetsk deaths at 353→357; Ploske and separate Nov. 18 Kushuhum deaths at 358→360.
+- Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: continue from Nov. 18 onward, keeping later revisions and event dates separate.
+
+
+### P1 initial-record P matching — Nov. 19–20 cohort (five records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV19-20-P-MATCH-2026-12-21.{md,csv}.
+- Five initial records (entry values D=8) match initial P=8 across 360→368. Chernihiv-region roundup fatality is matched at 362→363 but remains geographically unlocated in the source.
+- Kyiv ballistic toll: initial +3 at 363→366; revision +3 at 368→371; seventh death +1 at 371→372. Final P=7, not 3+6+7.
+- Five initial-record rows and seven status-register rows updated. Nov. 20 Kryvyi Rih, Nikopol and Zaporizhia regional records are not in 363→372 and are reserved for the next checkpoint review.
+- No canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+### P1 initial-record P matching — Nov. 20–22 cohort (nine records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV20-22-P-MATCH-2026-12-21.{md,csv}.
+- Nine initial records (entry values D=14) match P=14 across 372→391: Kryvyi Rih 2; Dymer initial 2; Nikopol 1; Zaporizhia aggregate 2; Dymer later 5; Vyshneve 3; Bila Tserkva 1; Dnipro 1; Novoslobidska 1; Zaporizhia enterprise 1.
+- Dymer later recovery chain adds +4 at 391→395 and +1 at 407→408; final D=12/P=12 by Nov. 24. Do not re-add initial two bodies.
+- Stepaniivka, Dnipro and Sloviansk records with Nov. 23 public dates remain for the next checkpoint mapping.
+- Nine initial-record rows and seventeen status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+### P1 initial-record P matching — Nov. 23–26 cohort (18 records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-NOV23-26-P-MATCH-2026-12-21.{md,csv}.
+- Eighteen initial records (entry values D=25) match P=25 across 395→421. Contributions include Sloviansk 2 + Stepaniivka 1; Zaporizhia clinic 3; two separate Nikopol deaths; Zaporizhia residential 2 + Kramatorsk evacuation vehicle 2; Korosten, Bila Tserkva, Odesa district, Podilsk, Fedorivka, Sumy car, Seredyno-Budska delayed death, Malyn, Kharkiv Novobavarsky 2, Sloviansk Nov. 25, and Dovzhyk 2.
+- Sloviansk Nov. 22 cumulative toll is 2 at395→398, +3 at430→433, +5 at470→475; final P=10 through Dec. 2.
+- Dymer +4 at391→395 and +1 at407→408 complete the 391→421 +30 bridge alongside these 18 initial records.
+- Eighteen initial-record rows and twenty status-register rows updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: review the four remaining dated initial records, the post-421 transitions, and the unresolved partial-inclusion exceptions before closing P1.
+
+
+### P1 initial-record P matching — Oct. 22–26 bridge (six records completed)
+
+- Report/crosswalk: fatality-ledger/p1-audit/INITIAL-RECORD-OCT22-26-P-MATCH-2026-12-21.{md,csv}.
+- Six initial records (entry values D=7) match P=7 across 132→137 (+5), 138→141 (+1), and 143→146 (+1).
+- The 132→137 +5 is itemized as Nikopol/Marhanets 1, Lozova market initial 2, Konotop farm 1, Yarova 1.
+- Kramatorsk Oct. 25 is P=1 at143→146; Kherson minibus passenger is P=1 at138→141.
+- Lozova D=5/P=2 through421; three later hospital deaths remain excluded from 148 and421.
+- Six initial rows, six status rows and one checkpoint-inventory row updated. No canonical incident, revision, effective date, D/A/P total or public output changed.
+- Next: address the remaining historical subtotal anomalies, especially Oct. 14/16 and the Oct. 20 Chabany temporary inclusion/removal.
+
+
+### P1 historical subtotal anomalies — Oct. 14 and Oct. 16 (read-only finding)
+
+- Stage 122 reconstructs 82→92: 82→85 adds +3 to the displayed subtotal although only one new death is distinct (two Desniansky deaths are repeated); 85→89 adds +4 although five distinct deaths are described (third Desniansky +1 and Lutsk +4); 89→90 adds the second Holosiivsky death +1; 90→92 adds two Lutsk deaths +2. Distinct additions total nine; displayed P rises ten. Conditional on the ≈82 baseline, P≈92 is one above the ≈91 distinct-death arithmetic.
+- Stage 124 separately confirms the Oct. 16 Kharkiv market update added P=3 while current incident D=2; no -1 dashboard correction is recorded.
+- Chabany temporary inclusion/removal and the later 118→121 P-only re-inclusion are separate from these two anomalies.
+- The 121→123 +2 is a scope/method change with no incident allocation; do not assign it to two deaths.
+- The 148→421 bridge is additive and contains no recorded subtraction for either overstatement, but it is not a complete incident roster. No correction to current P=427 is authorized by these findings alone.
+- No canonical incident, effective date, D/A/P total or public output changed. Report: P-HISTORICAL-SUBTOTAL-ANOMALIES-OCT14-OCT16-2026-12-21.md.
+
+
+---
+
+## P1 read-only audit continuation — 21 December 2026
+
+**Working branch:** `p1-initial-record-oct26-28-p-match-2026-12-21`  
+**PR:** [#382 — P1 read-only audit](https://github.com/abdymok/40/pull/382)  
+**Latest completed work:** initial-record P closeout, revision-level P mapping, and P=609 partial-inclusion carry-forward.
+
+### Closed in this pass
+
+- **All 249 initial records** now have explicit P dispositions. The 217 dated records are 196 MATCHED, 19 MATCHED_TO, one HISTORICAL P=, and one INCLUDED IN CUMULATIVE. The 32 null-effective-date records are 24 confirmed exclusions through P=609, five interim/superseded initial tolls with no separate P addition, two indeterminate historical-membership cases, and one zero placeholder. See `INITIAL-RECORD-P-REVIEW-CLOSEOUT-2026-12-21.md` and `INITIAL-RECORD-NULL-DATE-P-CLOSEOUT-2026-12-21.md`.
+- **69/69 non-initial revision rows** in the 318-row status register now have a P disposition or an explicit bounded historical outcome. The 13 remaining master-map rows were matched; 11 interim/superseded/exclusion rows were closed; the three downward-correction cases retain their historical P-vs-current-D distinctions.
+- The five previously blank Nov. 27 checkpoint rows (427→435) now carry incident IDs from the completed initial-record crosswalk.
+- **Partial inclusion through P=609:** eight partial incidents retain 14 deaths outside P; Nova Vodolaha is fully included (six of six). The 421→609 inventory has 91 transition rows; 88 additive transitions sum exactly +188 (=609−421). Excluded from that sum are the withdrawn 495→499 +4, the 525→537 +12 component subtotal, and the 525→557 +32 aggregate summary. The only additive row without an incident ID is 517→518 +1, described as a new Dec. 7 Sloviansk death, unrelated to the nine candidates. No candidate ID appears in any additive transition. See `PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.md` and its CSV.
+- Kramatorsk bus P=33/current D=30 and Kharkiv market P=3/current D=2 are retained as historical discrepancies. No negative P checkpoint is evidenced; do not subtract by arithmetic.
+
+### Still open — do not call P1 globally complete
+
+1. All 249 structurally inventoried initial records now have P dispositions: 217 dated records and 32 null-effective-date records. The 32 null-date dispositions are 24 confirmed exclusions through P=609, five interim/superseded initial tolls with no separate P addition, two indeterminate historical-membership cases (Oct. 8 Kyiv morning and Nov. 12 Bilenke), and one zero placeholder. The source content of all 249 records has not been comprehensively re-audited; preserve both indeterminate null dates.
+2. The early Oct. 14–16 subtotal anomalies, 121→123 scope/method change and Chabany temporary inclusion/removal remain separately documented. No public correction is authorized.
+3. The nine/19 approved decision record has not been rewritten. The P=609 carry-forward follow-up closes the eight remainder quantities (14 deaths) through the current checkpoint sequence, but any formal decision-record revision requires separate user review.
+4. Final `revision_kind` assignment, schema migration, canonical changes and downstream publication remain separate approval gates.
+
+### Safety boundary
+
+All work above is confined to read-only audit artifacts and handoff notes. No canonical `incidents.json`, schema, revision object, `ledger_effective_at`, D/A/P total, export, chronology, dashboard, Ladder or Black Square output was changed. PR #382 remains unmerged. Check the latest workflow runs for the current PR head before describing validation as green. Do not merge or publish without explicit user approval.
+
+
+---
+
+## P1 evidence-limit closeout and documentation consistency sweep — Dec. 21, 2026
+
+The 318-row P register is closed at the disposition level: 249 initial records and 69 later implicit revisions all have explicit P dispositions or bounded historical outcomes. All 249 initial records have row-level contemporaneous source-content review (248 without an unresolved incident-attribution flag; one Kyiv Sviatoshynsky Dec. 2 attribution unresolved). This is not an exhaustive re-audit of every underlying source document and does not certify A; final semantic revision-kind assignment remains proposed, not approved.
+
+### Two remaining historical-membership cases
+
+The only explicit P membership indeterminacies are:
+- Oct. 8 Kyiv morning fatality: distinct from the Solomiansky shop deaths, but inclusion in the rounded ≈80 Oct. 11 selected subtotal cannot be established.
+- Nov. 12 Bilenke fatality: incident death established, but no victim-level crosswalk to the 288→292 public increment or unrounded subtotal has been recovered.
+
+Both remain INDETERMINATE with null ledger_effective_at. The evidence review is closed at the current source boundary; reopen only on the specific evidence listed in `fatality-ledger/p1-audit/P-HISTORICAL-MEMBERSHIP-EVIDENCE-LIMITS-2026-12-21.md`.
+
+### Updated decision proposal
+
+Created `fatality-ledger/P1-DECISION-RECORD-ADDENDUM-PROPOSED-2026-12-21.md` for review; the original decision record remains unchanged. It proposes:
+- distinguish pinned snapshot D=658/P=608 from current-main D=659/P=609 through Dec. 20;
+- replace the candidate nine/19 partial-inclusion allocation with the evidence-supported eight partial / 14 remainder plus one fully included Nova Vodolaha result;
+- retain the two indeterminate P memberships;
+- keep A uncertified until the approved scope adjudication/migration process.
+
+### Documentation consistency
+
+Refreshed:
+- `fatality-ledger/p1-audit/README.md`;
+- `INITIAL-RECORD-P-REVIEW-CLOSEOUT-2026-12-21.md`;
+- `NULL-EFFECTIVE-DATE-AUDIT-2026-12-21.md`;
+- `IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.md` and its CSV.
+
+The two status-register next actions now point to the evidence-limit reopening conditions, not the already-completed post-421 bridge.
+
+### Next action
+
+Maintainer review of the original P1 decision record and proposed addendum. Do not merge PR #382, edit canonical data, assign final revision kinds, migrate schema, or regenerate public outputs without explicit approval. Current PR-head validation must be checked again after the documentation updates.
+
+
+---
+
+## Proposed semantic revision-kind map — Dec. 21, 2026
+
+Created a proposed row-by-row mapping for all 318 revisions lacking an explicit legacy revision_type:
+- 249 initial_record (all 249 now have row-level contemporaneous source-content review; one incident-attribution exception remains);
+- 56 fatality_count_increase (32 source-content reviewed; 24 still only row-inventoried with reasons/source IDs);
+- nine delayed_death (matched to the existing timing crosswalk);
+- three fatality_count_decrease;
+- one source_evidence_update.
+
+Artifacts:
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
+
+One additional candidate needs explicit timing review: Kherson Korabelny Oct. 17 REV-002, the second death, reported after the attack and not included in the nine-row delayed-death crosswalk. It remains provisionally fatality_count_increase with TIMING_REVIEW_REQUIRED; do not finalize the kind until actual death date is verified. Eight separately explicit event_date revisions in the 61-row null-date inventory are outside the 318 implicit-type map.
+
+All proposed rows are marked PROPOSED_NOT_APPROVED. No canonical revision, schema, effective date, P checkpoint, export or public output was changed. Next: source-review the 24 upward revisions still marked row-inventoried, resolve the Korabelny timing exception, then request approval of the semantic map. Only after approval should a read-only migration report be prepared.
+
+
+### Semantic-map correction — Korabelny delayed death verified, Dec. 21
+
+The prior proposed 56 ordinary / 9 delayed split is superseded. MOST's Oct. 18 report (20:12) states that the 58-year-old injured in the Oct. 17 Kherson Korabelnyi attack died in hospital on Oct. 18:
+https://most.ks.ua/en/news/url/u-likarni-pomer-cholovik-travmovanij-aviaudarom-po-korabelnomu-rajonu/
+
+The timing crosswalk now has ten revisions representing eleven deaths. The proposed 318-row semantic map is now:
+- 249 initial_record;
+- 55 fatality_count_increase;
+- 10 delayed_death;
+- 3 fatality_count_decrease;
+- 1 source_evidence_update.
+
+The Korabelny death is outside P through P=609: it is absent from the itemized 98→421 historical bridge and the 421→609 additive checkpoint inventory. Four delayed deaths are included in historical P; seven are outside P through 609 (three Lozova, three Chornomorsk, one Korabelny). The 55 ordinary increases comprise 32 source-content-reviewed rows and 23 rows still requiring source-content review. The Korabelny row is now evidence-reviewed, with event date Oct. 17 and death date Oct. 18 separately preserved.
+
+Updated artifacts:
+- fatality-ledger/p1-audit/DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv
+- fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-REVIEW-2026-12-21.md
+- fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv and .md
+- fatality-ledger/p1-audit/REVISION-LEVEL-P-REVIEW-CLOSEOUT-2026-12-21.md
+- fatality-ledger/p1-audit/README.md
+
+All proposed kinds remain PROPOSED_NOT_APPROVED. No canonical revision, effective date, schema, P checkpoint, export or public output was changed.
+
+
+### Ordinary-increase source review — Dec. 21 update
+
+Nine further ordinary-increase revisions were checked against contemporaneous original reporting and their source URLs were recorded in the row-level status register and proposed semantic map: Pryluky 14→16 and 16→18; Kramatorsk bus 12→30 and 30→33 (preserve the official 30/33 conflict); Solomiansky shop 2→3; Zaporizhia Oct. 10 20→23; Kyiv Holosiivsky 1→2; Kharkiv bus station 3→6; and Nova Vodolaha 3→6. The 55 ordinary increases now comprise 41 source-content-reviewed and 14 still row-inventoried. Their P dispositions are unchanged.
+
+
+### Ordinary-increase source review batch 2 — Dec. 21
+
+Six further revisions were checked against contemporaneous reports: Darnytsky 1→2, Lutsk 3→4 and 4→6, Sloviansk 1→6 and 6→9, and Komyshuvakha 42→43. The source URLs and notes are preserved row-by-row. Of the 55 ordinary increases, 47 are now source-content reviewed and eight remain row-inventoried. P dispositions remain unchanged.
+
+
+### Ordinary-increase source-review closeout — Dec. 21
+
+All 55 ordinary numeric increases have now been source-content reviewed against contemporaneous reports. The final eight checks covered Pryluky 18→19, 19→20 and 20→22; Kyiv Desniansky 1→2 and 2→3; Zaporizhia Dec. 2 2→4 and 4→5; and Obolon Oasis mall 3→4. Source URLs and row-level notes are preserved in the proposed map and status register. This closes the source-content review for all 69 non-initial revisions (55 ordinary increases, 10 delayed-death revisions, three decreases and one same-value correction). The 249 initial entries remain structurally classified but not comprehensively source-content re-audited.
+
+
+### Initial-record source-review batch 1 — Dec. 21
+
+Eight initial entries have now been source-content rechecked: Kramatorsk Oct. 5 ambulance/high-rise death; Pryluky Oct. 7 initial 14-death toll; Kramatorsk Oct. 8 evening FPV car strike; Kramatorsk Oct. 8 initial bus toll; Ivano-Frankivsk Oct. 8 drone-debris death; Synelnykove Oct. 9 death; Zaporizhia Oct. 9 guided-bomb death; and Sloviansk Oct. 10 death. Of 249 initial records, 162 are source-content reviewed and 87 remain. Source URLs are recorded row-by-row. No P dispositions were changed.
+
+
+### Initial-record source-review batch 2 — Dec. 21
+
+Seven further initial records were source-content checked: Bilenke Oct. 8; Kyiv Oct. 8 morning death; Kharkiv Kholodnohirskyi Oct. 12; Kyiv Darnytsky Oct. 12; Sloviansk Oct. 17 private-sector strike; Sloviansk Oct. 17 residential high-rise strike; and Kherson Korabelny Oct. 17. The Kyiv morning death is verified as a distinct fatality, but the exact site and historical P membership remain indeterminate. Of 249 initial records, 169 now have source-content review and 80 remain. No P disposition changed.
+
+
+### Initial-record source-review batch 3 — Dec. 21
+
+Three further initial records were source-content rechecked: Uman Oct. 21 private-house attack (86-year-old woman died Oct. 26 after burn injuries); Lozova Oct. 24 warehouse missile strike; and DTEK driver Vitalii Shcherbyna killed Oct. 25. Uman's event date and death date remain separate. Initial-record source review now stands at 172/249, with 77 remaining. No P disposition changed.
+
+
+## P1 resume breadcrumb — initial source review batch 4, Dec. 21
+
+Branch `p1-initial-record-oct26-28-p-match-2026-12-21`; PR #382 remains open and unmerged. The 318-row semantic proposal remains unapproved. All 69 non-initial revisions have source-content review; initial-record source review is 179/249, leaving 70. Batch 4 checked Kramatorsk Oct. 9, Nova Vodolaha Oct. 19, Druzhkivka Oct. 21, Komyshuvakha–Shchaslyve Oct. 21, Kushuhum Oct. 21, Kramatorsk Oct. 22 and Pavlohrad Oct. 26. Preserve the Kramatorsk Oct. 22 02:20 private-house death as distinct from the Oct. 21 Kramatorsk death in the regional tally. Preserve Nova Vodolaha's five-death interim report and subsequent six-death confirmation after the hospital death. No P dispositions or canonical data changed. Continue chronologically with the next 18 remaining records in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`, filtered by `SOURCE_CONTENT_NOT_REAUDITED` in the status register. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 5, Dec. 21
+
+PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 186/249, leaving 63. All 69 non-initial revisions remain source-reviewed. Batch 5 checked Kramatorsk Oct. 26, Sukhanivka Oct. 26, Yasnohirka Oct. 26, Kyiv Oct. 26, Iverske Oct. 27, Novodonetske Oct. 27 and Kharkiv Osnoviansky Oct. 28. Iverske's Oct. 28 police summary repeats the Oct. 27 death. Kharkiv's victim age is inconsistent (60 vs 38) but describes one death. No P disposition or canonical data changed. Continue from the `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`; the next pending initial record is the Nov. 12 Bilenke incident, followed by Nov. 24–Dec. 1 records. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 6, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 193/249, leaving 56. Batch 6 checked Bilenke Nov. 12; Horodnia woodworking enterprise Nov. 24; off-duty Kramatorsk rescuer Nov. 24; Horodnia sawmill Nov. 25; Bylbasivka post office Nov. 25; Maslii road attack Nov. 25; and Kryvyi Rih jet-drone attack Nov. 26–27. Bilenke's fatality is verified but historical P membership remains indeterminate. The sawmill fatality is a later hospital death from the Nov. 25 event and remains excluded from P through 609. Maslii's driver death is distinct from the separate Dovzhyk two-death car attack. No P disposition or canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 7, Dec. 21
+
+PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 200/249, leaving 49. Batch 7 checked Sloviansk Nov. 26, Kharkiv Kyivskyi private-house strike Nov. 26, Komyshany Nov. 26, Odesa-region fatality Nov. 26, Zaporizhia Dnipro district Nov. 26, Chernihiv enterprise Nov. 27 and Nizhyn enterprise Nov. 27. Preserve the Kharkiv private-house death separately from the university-building incident; retain the Odesa location at regional level; retain Chernihiv's 40/46 age discrepancy as one death; and preserve Nizhyn's final seven-death toll. No P disposition or canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 8, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 207/249, leaving 42. Batch 8 checked Izium Nov. 27, Krasnopillia Nov. 27, Malyn Nov. 27, Kyiv Solomiansky Nov. 28, Kyiv Sviatoshynsky Nov. 28, Dnipro Polia Avenue Nov. 29 and Kramatorsk shop Nov. 29. Izium's six separately reported acute-stress reactions are not fatalities. Malyn's victim is identified as Andriy Bernatsky. The two Kyiv district deaths are distinct. No P disposition or canonical data changed. Continue from remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 9, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 214/249, leaving 35. Batch 9 checked Odesa Nov. 29, Vinnytsia region Nov. 29, Zaporizhia Nov. 29, Krasnotorka Nov. 30, Chuhuiv Nov. 30, Dnipro Dec. 1 and Nikopol Dec. 1. Preserve the regional-only Vinnytsia location; the Zaporizhia death is separate from the 14-year-old rescued from rubble; Chuhuiv's early trapped-person report is superseded by the confirmed one-death update; Dnipro's office-building death and Nikopol's garage-cooperative security-guard death are separate. No P disposition or canonical data changed. Continue from remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 10, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 221/249, leaving 28. Batch 10 checked Kherson Korabelny Dec. 1, Kyiv combined attack Dec. 1, Kharkiv bus station Dec. 2, Kyiv citywide residual Dec. 2, Kyiv Dniprovskyi infrastructure strike Dec. 2, Kyiv Holosiivskyi district residual Dec. 2 and the Holosiivskyi roadway-debris site. Preserve Kyiv's nine-death mayoral total as eight specifically represented incident deaths plus one citywide residual; MIA/SES reports of ten remain unreconciled at victim level, so do not add a tenth. Preserve the Holosiivskyi district three-death subtotal as two roadway-site deaths plus one unattributed district residual; do not invent a location. Dniprovskyi's final three include one later hospital death. No P disposition or canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 11, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 228/249: 227 source-content reviewed without an unresolved-attribution flag, one source-content-reviewed with unresolved incident attribution, and 21 outstanding. Batch 11 checked Kyiv National Opera Dec. 2, Kyiv Sviatoshynsky residential-debris Dec. 2, Zaporizhia Dniprovsky building Dec. 2, Zaporizhia Oleksandrivsky private house Dec. 2, Kyiv Dec. 3 citywide residual, Oasis mall Dec. 3 and Novooleksandrivka Dec. 3. The Sviatoshynsky death's site attribution is unresolved; KCMA retracted its earlier district-fatality notice, and the later hospital-death update does not identify the site. Do not change P or totals. Zaporizhia primary sources allocate five deaths to the Dniprovsky building and one to the separate Oleksandrivsky house; the Dniprovsky canonical narrative has a stale sentence to correct after P1, not now. The two historical P-membership indeterminacies (Oct. 8 Kyiv morning death and Nov. 12 Bilenke death) remain distinct from this incident-attribution issue. No canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 resume breadcrumb — initial source review batch 12, Dec. 21
+
+PR #382 remains open/unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. Initial-record source review is 235/249: 234 source-content reviewed without an unresolved-attribution flag, one attribution unresolved (Kyiv Sviatoshynsky Dec. 2), and 14 outstanding. Batch 12 checked Sloviansk Dec. 4, Merefa Dec. 4, Kyiv Dec. 4 evening ballistic attack, Kremenchuk Dec. 4, Shalyhyne Dec. 4, Izium Dec. 5 and Khmelnytsky district Dec. 5. Preserve Kyiv's one site-attributed death plus one citywide residual; Kremenchuk's final toll is two, not one plus two; Shalyhyne's cyclist died in hospital; Izium's 14:45 Lancet fatality is separate from the earlier no-casualty strike; and the Khmelnytsky settlement remains unidentified. No P disposition or canonical data changed. Continue from the remaining `SOURCE_CONTENT_NOT_REAUDITED` rows in `INITIAL-RECORD-INVENTORY-2026-12-21.csv`. Do not merge or publish without explicit approval.
+
+
+## P1 source-review closeout — Dec. 21
+
+PR #382 remains open and unmerged on `p1-initial-record-oct26-28-p-match-2026-12-21`. All 318 semantic-proposal rows have explicit classifications; all 69 non-initial revisions have source-content review; all 249 initial-record rows now have source-content review. Initial source-review status: 248 source-content reviewed without an unresolved-attribution flag; one with unresolved incident attribution (Kyiv Sviatoshynsky Dec. 2), zero pending. This is row-level contemporaneous source review, not a claim that every underlying source document has been exhaustively re-audited. Two historical P-membership cases remain formally indeterminate: Oct. 8 Kyiv morning death and Nov. 12 Bilenke death. A separate Dec. 2 Sviatoshynsky fatality-site attribution remains unresolved; preserve existing P disposition and totals pending separate adjudication. A post-P1 editorial correction candidate is recorded for the Zaporizhia Dec. 2 Dniprovsky building description, whose stale sentence conflicts with primary sources allocating five deaths to that building and one to the separate Oleksandrivsky house. No canonical incident record, revision object, effective date, schema, D/A/P total or public output was changed. Do not merge or publish without explicit user approval.
+
+
+## Final inventory synchronization — Dec. 21
+
+`INITIAL-RECORD-INVENTORY-2026-12-21.csv` now has its `review_status` field synchronized from `IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv` for all 249 initial rows. No stale `SOURCE_CONTENT_NOT_REAUDITED` status remains in the inventory. The source-review outcome is 249/249 rows reaudited; 248 have no unresolved incident-attribution flag and one (Kyiv Sviatoshynsky Dec. 2) remains explicitly attribution-unresolved. This is audit metadata only; no canonical incident, revision, effective date, D/A/P total or public output changed.
+
+
+## Final P1 addendum review breadcrumb — Dec. 21
+
+The proposed addendum was checked against the original decision record and supporting P1 artifacts. Two precision corrections were made: (1) the 53 in the partial-inclusion files is explicitly identified as the legacy export A label, not a certified v2 A result; (2) the nine already-typed `revision_type=event_date` revisions are explicitly reconciled separately from the 318 implicit-revision map—eight are among the 61 null-effective-date entries, while the ninth (Kamianske, Dec. 16→15) retains `ledger_effective_at=2026-12-15`. All nine are source-supported date corrections with no count or P change. The partial-inclusion companion CSV headers now say `legacy_export_A_label` to avoid implying A adjudication. P1 addendum remains proposed and unapproved. No canonical data or public outputs changed.

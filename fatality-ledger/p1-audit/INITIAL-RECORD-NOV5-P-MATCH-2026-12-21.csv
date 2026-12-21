@@ -1,0 +1,8 @@
+incident_id,event_date,initial_D,P_matched,P_checkpoint,match_status,notes
+UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK,2026-10-30,1,1,230→236,matched,"One late-reported Oct. 30 death; P inclusion Nov. 5."
+UA-DON-SLOVIANSK-2026-10-30-ATTACKS,2026-10-30,2,2,230→236,matched,"Two deaths in the Oct. 30 Sloviansk attacks; distinct from Oct. 31 incident."
+UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE,2026-10-30,1,1,230→236,matched,"Late-reported Oct. 30 death; P inclusion Nov. 5."
+UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE,2026-10-30,1,1,230→236,matched,"Late-reported Oct. 30 death; P inclusion Nov. 5."
+UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK,2026-10-31,1,1,230→236,matched,"Event date Oct. 31; P inclusion Nov. 5."
+UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE,2026-11-01,2,2,225→229,matched,"Two police officers died Nov. 4 in hospital; separate from humanitarian-hub incident."
+UA-DON-SLOVIANSK-2026-10-31-ATTACK,2026-10-31,1,0,,unresolved_not_in_230_236,"Separate incident; no inclusion in Stage 45 230→236, later P membership not established; null effective date preserved."

@@ -1,0 +1,10 @@
+incident_id,event_date,D,P,checkpoint,notes
+UA-ZAP-BILENKE-2026-11-16-FPV,2026-11-16,1,1,305→316,"One death."
+UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE,2026-11-16,1,1,305→316,"Morning road-strike death; separate evening Dnipro citywide death is counted later."
+UA-ZAP-ZAPORIZHIA-KHORTYTSKY-2026-11-16-DRONE,2026-11-16,1,1,305→316,"One death."
+UA-KHE-SADOVE-2026-11-16-MOPED-DRONE,2026-11-16,1,1,305→316,"One death."
+UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS,2026-11-15,3,3,305→316,"Three deaths."
+UA-DON-LVIVKA-2026-11-15-ATTACK,2026-11-15,1,1,305→316,"One death."
+UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE,2026-11-16,2,2,305→316,"Two scene deaths; third hospital death separately at 336→337 on Nov. 17."
+UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE,2026-11-16,1,1,305→316,"One death."
+UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB,2026-11-02,72,17,316→333,"55→72 cumulative toll revision; four missing persons not counted."

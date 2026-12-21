@@ -369,3 +369,18 @@ The following state combinations and invariants are approved at the policy level
 - The incident's current decision pointer and readable allocation projection must agree exactly with the authoritative append-only decision record.
 
 **Scope boundary:** This approves the state-machine principles only. Exact JSON shapes, enum constraints, supersession selection algorithm, arithmetic implementation and validation rules remain field-level specification work. No production adjudication, allocation, canonical data change, schema implementation, migration, validator change, merge or publication is authorized.
+
+
+## 15. P checkpoint and contribution model — APPROVED (21 December 2026)
+
+The following historical-publication principles are approved:
+
+- A P checkpoint preserves the actual published public-minimum total, publication date/time at the precision available, and supporting publication evidence.
+- Incident-level contributions are recorded only where evidence supports membership in that specific checkpoint.
+- Record checkpoint-specific incremental contributions separately from cumulative incident-level membership. Cumulative membership is not an additive flow and must never be summed as new additions.
+- Preserve aggregate, unallocated or unreconciled components separately whenever incident-level membership cannot be established. Do not invent incident attribution to force a complete composition.
+- Withdrawals and public corrections are explicitly typed and evidenced; do not silently net them into additions or rewrite the original checkpoint.
+- A checkpoint retains its actual published total even when its composition is only partially reconciled.
+- Never infer historical P membership or contribution from D, A, event dates, arithmetic residuals or current incident status.
+
+**Scope boundary:** This approves historical P representation principles only. Exact checkpoint, contribution, correction and aggregate-component fields; transition semantics; and validation rules remain field-level specification work. No historical checkpoint values or memberships are being changed or certified by this decision. No canonical data change, schema implementation, migration, validator change, merge or publication is authorized.

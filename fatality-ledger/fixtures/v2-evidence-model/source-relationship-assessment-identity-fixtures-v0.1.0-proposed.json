@@ -1,0 +1,48 @@
+{
+  "fixture_pack": "source-relationship-assessment-identity-schema",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Scenario definitions only; no validator execution. Cross-record identity, subject cardinality, source/version ownership, supersession acyclicity and nested allocation validation remain semantic requirements.",
+  "fixtures": [
+    {
+      "fixture_id": "SRAI-001",
+      "scenario": "source_relationship_valid_directional_derivation",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A supported derived_from relationship uses an evidenced direction and exact source/version references."
+    },
+    {
+      "fixture_id": "SRAI-002",
+      "scenario": "source_relationship_self_reference_or_invalid_direction",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A source cannot relate to itself; shares_origin_with requires undirected direction and directional relationship types cannot use undirected."
+    },
+    {
+      "fixture_id": "SRAI-003",
+      "scenario": "source_assessment_valid_scoped_dimension",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A qualitative authority/reliability/independence assessment names its dimension, explicit scope, rationale and evidence."
+    },
+    {
+      "fixture_id": "SRAI-004",
+      "scenario": "source_assessment_collapsed_numeric_trust_score",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Numeric/ordinal trust scores or an invalid subject count for the dimension are rejected."
+    },
+    {
+      "fixture_id": "SRAI-005",
+      "scenario": "incident_identity_merge_with_lineage",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "An accepted merge preserves at least two predecessor incident identities and one successor with explicit evidence allocation."
+    },
+    {
+      "fixture_id": "SRAI-006",
+      "scenario": "incident_identity_split_without_allocation",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A split without claim/evidence allocation or explicit unallocated reasons is rejected."
+    }
+  ]
+}

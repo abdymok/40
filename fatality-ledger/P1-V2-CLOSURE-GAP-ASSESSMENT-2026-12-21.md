@@ -75,3 +75,8 @@ Proposed structural schemas now cover seven tranche-two families (fatality_unit,
 ## Update — Decision 148 partition model encoded structurally (21 December 2026)
 
 The tranche-two schema now has eight record branches, including `count_partition`. Fatality units and cohorts identify their introduction partition; scope decisions bind to a partition; allocations use one typed `component_refs` collection. Ten additional fixtures are authored. This does not prove non-overlap, partition lineage, cross-record ownership, exact allocation arithmetic or D=0 evidence. Fixtures remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — all 27 ledger record families structurally covered (21 December 2026)
+
+A proposed tranche-three structural schema now covers the final nine listed ledger record families: revision_annotation, issue, legacy_mapping, reassessment, p_public_correction, a_certification, migration_reconciliation, review_signoff and dry_run_manifest. Eighteen scenarios are authored. The coverage matrix now records proposed structural schema branches for all 27 listed ledger record families. This is not full schema completion: shared issue_event and vocabulary_entry infrastructure schemas remain open; no JSON Schema meta-validation or fixture execution has occurred; semantic validators, stable errors, runtime tests and final review remain outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.

@@ -1,0 +1,70 @@
+import unittest
+
+from scripts.check_p1_v2_cross_record_references import resolve_scenario
+
+
+NS = {"source": "src_", "source_version": "srcv_", "claim": "clm_"}
+
+
+def record(record_type, record_id, **fields):
+    return {"record_type": record_type, f"{record_type}_id": record_id, **fields}
+
+
+class CrossRecordReferenceTests(unittest.TestCase):
+    def test_typed_reference_resolves_within_exact_fixture_dataset(self):
+        source = record("source", "src_00000000-0000-4000-8000-000000000001")
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "source",
+                "record_id": source["source_id"],
+            },
+        )
+        result = resolve_scenario({"id": "XREF-001", "records": [source, claim]}, NS)
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["finding_count"], 0)
+        self.assertEqual(result["references_checked"], 1)
+
+    def test_dangling_target_blocks_instead_of_passing(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "source",
+                "record_id": "src_00000000-0000-4000-8000-000000000099",
+            },
+        )
+        result = resolve_scenario({"id": "XREF-002", "records": [claim]}, NS)
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-003")
+
+    def test_type_namespace_disagreement_is_error(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "source",
+                "record_id": "clm_00000000-0000-4000-8000-000000000099",
+            },
+        )
+        result = resolve_scenario({"id": "XREF-003", "records": [claim]}, NS)
+        self.assertEqual(result["state"], "FAIL")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-002")
+
+    def test_duplicate_typed_reference_in_one_array_is_error(self):
+        source_id = "src_00000000-0000-4000-8000-000000000001"
+        source = record("source", source_id)
+        ref = {"record_type": "source", "record_id": source_id}
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            evidence_refs=[ref, ref],
+        )
+        result = resolve_scenario({"id": "XREF-004", "records": [source, claim]}, NS)
+        self.assertEqual(result["state"], "FAIL")
+        self.assertIn("V2-REF-004", {item["code"] for item in result["findings"]})
+
+
+if __name__ == "__main__":
+    unittest.main()

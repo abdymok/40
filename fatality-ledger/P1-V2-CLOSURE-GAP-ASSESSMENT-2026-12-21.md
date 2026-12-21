@@ -50,3 +50,8 @@ Implementation, dry-run migration, canonical-data edits, validator deployment, D
 The ten report outputs now have a proposed common envelope, report-specific row contracts and acceptance criteria in `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`. A structural JSON Schema with ten report variants is in `schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json`. Twenty synthetic scenarios (one positive and one negative per report) are in `fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json`.
 
 This closes the previous name-only report-definition gap at the proposed logical/structural level. It does not close execution, cross-report semantics, exact source/consumer inventory, stable error codes, JSON Schema meta-validation, or test-runner requirements. All 20 scenarios remain NOT_RUN. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — six core evidence-family schemas (21 December 2026)
+
+A proposed structural JSON Schema has been added for `source`, `source_version`, `source_observation`, `claim`, `claim_source_link` and `claim_assessment`, with 12 synthetic acceptance scenarios. The schema JSON was parsed after retrieval; it has not been checked by a JSON Schema meta-validator or executed against a fixture runner. Cross-record resolution, source-version lineage, supersession graph rules, vocabulary pins and actor/audit controls remain semantic validation requirements. This is coverage of six families only, not the complete 25-family model. Decision 32 remains FAIL / NOT YET COMPLETE.

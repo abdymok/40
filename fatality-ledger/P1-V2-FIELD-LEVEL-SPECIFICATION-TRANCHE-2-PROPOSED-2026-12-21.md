@@ -100,9 +100,9 @@ ID: `checkpoint_id`, prefix `pchk_`. Proposed path: `fatality-ledger/public-mini
 | `as_of_date` | string or null | yes | Explicit data cutoff date where known. |
 | `displayed_total` | integer | yes | Actual P value published; non-negative integer. |
 | `method_ref` | string or null | yes | Exact method/version reference where known. |
-| `publication_evidence_refs` | array[string] | yes | URL/commit/archive/artifact references proving the publication. |
+| `publication_evidence_refs` | array[evidence_locator] | yes | Exact external locators for the actual publication artifact(s); each item follows §13.4. |
 | `opening_carry_forward_quantity` | integer or null | yes | Only if explicitly documented; null means unknown, not zero. |
-| `opening_carry_forward_evidence_refs` | array[string] | yes | Evidence for opening carry-forward; empty if unknown. |
+| `opening_carry_forward_evidence_refs` | array[typed_reference] | yes | References to `claim` or `claim_source_link` records supporting the opening carry-forward; each item has exactly `record_type` and `record_id`. |
 | `reconciliation_status` | enum | yes | `reconciled`, `partially_reconciled`, `legacy_unallocated`. |
 | `reconciliation_note` | string | yes | Explains composition and known gaps. |
 | `created_at` | string | yes | Ledger recording time. |
@@ -146,7 +146,7 @@ ID: `ptrans_` + UUID. A transition connects two consecutive published checkpoint
 | `quantity` | integer or null | yes | Non-negative quantity if evidenced; null if unexplained/unknown. Do not encode withdrawal as a negative addition. |
 | `incident_contribution_refs` | array[string] | yes | Incident contributions supported for this transition; may be empty where aggregate/unallocated. |
 | `aggregate_component_quantity` | integer or null | yes | Explicit aggregate/unallocated/unattributed component only where evidenced; null if unknown. |
-| `publication_evidence_refs` | array[string] | yes | Evidence of the actual before/after publication and transition. |
+| `publication_evidence_refs` | array[evidence_locator] | yes | Exact external locators for the before/after publication artifacts; each item follows §13.4. |
 | `rationale` | string | yes | Explains transition and unresolved portions. |
 | `created_at` | string | yes | Ledger creation timestamp. |
 | `supersedes_transition_id` | string or null | yes | Explicit replacement/correction lineage; never overwrite. |
@@ -337,3 +337,23 @@ Fields named `publication_evidence_refs` and similar external artifact/URL/commi
 4. Duplicate logical references are rejected.
 5. No coercion from a string to a typed reference, no mixed object/string array and no inference by prefix is allowed for multi-family fields.
 6. A fixed-target string field rejects a typed object, even if its record type is otherwise valid.
+
+### 13.4 Decision 130 — external evidence locator object
+
+**Maintainer approval: 21 December 2026.** External artifacts are not ledger record references. A field containing external publication/artifact locators MUST use an `evidence_locator` object, never a bare string and never a `record_type`/`record_id` object.
+
+The proposed object has exactly these fields:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `locator_type` | enum | yes | One of `url`, `git_commit`, `archive_object`, `artifact`. This identifies locator form, not source credibility. |
+| `locator_value` | string | yes | Exact locator as captured; preserve URL spelling and commit/object identifier exactly. No silent canonicalization or URL rewriting. |
+| `content_digest` | string or null | yes | SHA-256 digest of exact retained bytes in lowercase hexadecimal; null if bytes were not retained or digest is unavailable. Never hash a URL string and label it a content digest. |
+| `captured_at` | timestamp or null | yes | Time the artifact bytes or locator were captured/recorded, with explicit UTC offset; null if unknown. This is not publication time. |
+| `source_version_id` | string or null | yes | Fixed-target `source_version` ID when the artifact is the retained version of a source; null otherwise. |
+
+No additional keys are allowed in this v0.1 proposal. `locator_type` controls syntax checks: `git_commit` requires a repository commit identifier; `url` requires an absolute URL; `archive_object` and `artifact` require a stable exact object/artifact locator. Exact grammar, URL policy, allowed digest algorithms beyond SHA-256, timestamp precision and object-store naming remain to be frozen in the consolidated locator registry. If a URL points to mutable content, the URL alone does not identify immutable bytes; retain a snapshot and digest where possible.
+
+`content_digest` proves byte identity only, not authenticity, publisher identity, truth or evidentiary support. A locator's existence never proves a claim. Claim support still requires a claim-source link to an exact source version and precise locator, or another explicitly defined evidence relationship. `source_version_id`, when non-null, MUST resolve to the same pinned dataset/release and to the source represented by the artifact. It is a fixed-target string, not a typed-reference object.
+
+The two `p_checkpoint.publication_evidence_refs` and `p_transition.publication_evidence_refs` fields are arrays of `evidence_locator` objects. `p_checkpoint.opening_carry_forward_evidence_refs` remains an array of typed ledger references to claims or claim-source links; it is not an external locator field. Any additional external-locator field discovered in the field catalogue MUST use the same object contract. This approval governs schema, reference-graph and fixture work only; it does not authorize production changes, migration, validator deployment, D/A/P changes, merge or release.

@@ -49,16 +49,21 @@
     "fatality-ledger/schemas/*.schema.json"
   ],
   "fixed_source_paths": [
-    "fatality-ledger/incidents.json",
+    ".github/workflows/validate-fatality-ledger.yml",
     "fatality-ledger/incident-ledger.csv",
-    "scripts/validate_fatality_ledger.py",
-    "scripts/export_fatality_ledger.py",
-    "scripts/run_p1_v2_structural_fixtures.py",
+    "fatality-ledger/incidents.json",
+    "requirements-v2-validation.txt",
+    "scripts/build_p1_v2_bounded_validation_report.py",
     "scripts/check_p1_v2_issue_vocabulary_fixtures.py",
     "scripts/check_p1_v2_json_pointer_fixtures.py",
     "scripts/check_p1_v2_typed_reference_fixtures.py",
-    "scripts/build_p1_v2_bounded_validation_report.py",
-    "requirements-v2-validation.txt",
-    ".github/workflows/validate-fatality-ledger.yml"
+    "scripts/export_fatality_ledger.py",
+    "scripts/run_p1_v2_structural_fixtures.py",
+    "scripts/validate_fatality_ledger.py",
+    "tests/test_p1_v2_bounded_validation_report.py",
+    "tests/test_p1_v2_issue_vocabulary_fixtures.py",
+    "tests/test_p1_v2_json_pointer_fixtures.py",
+    "tests/test_p1_v2_structural_fixtures.py",
+    "tests/test_p1_v2_typed_reference_fixtures.py"
   ]
 }

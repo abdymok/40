@@ -206,3 +206,19 @@ No additional policy decision is currently awaiting a yes/no ruling: Decisions 1
 This does **not** mean the complete schema is finished. Field-level structures, exact property names and types, nullability, identifier formats, enum finalization, cross-record relationships, validation algorithms and compatibility mechanics remain specification work. They must be documented and reviewed before the complete schema can be presented for approval.
 
 **Next gate:** complete the field-level schema specification and its independent completeness review. The reconciled schema remains a proposal; no implementation, migration, validator change, merge or publication is authorized.
+
+
+## Decision 12 — evidence and source-reference contract
+
+**Status:** APPROVED (21 December 2026).
+
+**Decision:** Adopt stable, provenance-preserving source references and claim-level evidence links for v2.
+
+- Every source has a stable source ID. Preserve existing source IDs exactly; do not regenerate or renumber them.
+- Preserve original URLs and available publisher, publication-date, retrieval and archive/snapshot metadata. Unknown metadata remains unknown; never fabricate it.
+- Preserve source wording and source-reported quantities separately from project D, scope adjudication, accepted allocations and P membership.
+- Every scope decision and allocation links to the evidence supporting it. References identify the particular claim, quantity, identity, date or attribution supported, not merely a general article.
+- Conflicting sources remain separately visible and attributable. Do not silently select, average or manufacture consensus; resolving a conflict requires an explicit reasoned decision with evidence references.
+- A source reference is provenance, not automatic truth or acceptance. Repetition or source count alone is not claim-level assessment.
+
+**Scope boundary:** This approves the principles only. It does not authorize source re-review, changes to source records, new production IDs, adjudication, schema implementation, migration, validators, merge or publication. Exact source-record fields, claim/evidence-link structure and validation rules remain field-level specification work.

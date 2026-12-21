@@ -1428,12 +1428,37 @@
       "id": "IVOC-009",
       "expected": "REJECT",
       "category": "VOCABULARY_CODE_NOT_IN_PINNED_RELEASE",
-      "description": "A record uses a code absent from its pinned vocabulary release.",
+      "description": "The pinned draft vocabulary release contains a valid source_condition code but omits the requested issue_event_kind code; event-kind resolution must reject it.",
       "records": [
         {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000099",
+          "vocabulary_name": "source_condition",
+          "code": "removed",
+          "definition": "The source is no longer available at its original publication location.",
+          "scope": "Source availability condition only.",
+          "inclusion_notes": "Use only when the source has been removed from its original location.",
+          "exclusion_notes": "Do not infer that source content is false or that an archived copy is absent.",
+          "status": "deprecated",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_fixture_legacy_entry",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "vocabulary_release_manifest",
           "release_id": "vocab-release-0.1.0",
-          "entries": [],
+          "entries": [
+            {
+              "vocabulary_name": "source_condition",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000099"
+              ]
+            }
+          ],
           "content_hash": null
         }
       ],

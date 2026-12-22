@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 
 from scripts.check_p1_v2_cross_record_references import (
-    resolve_scenario, schema_fixed_reference_fields, schema_namespaces,
+    resolve_scenario, resolve_dataset, schema_fixed_reference_fields, schema_namespaces,
 )
 
 
@@ -128,6 +128,104 @@ class CrossRecordReferenceTests(unittest.TestCase):
         }, NS)
         self.assertEqual(result["state"], "BLOCKED")
         self.assertFalse(result["expected_outcome_matched"])
+
+    def test_whole_dataset_graph_resolves_references_across_record_partitions(self):
+        source = record("source", "src_00000000-0000-4000-8000-000000000001")
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "source", "record_id": source["source_id"]},
+            partition_label="claims",
+        )
+        source["partition_label"] = "sources"
+        result = resolve_dataset({
+            "dataset_id": "PINNED-SYNTHETIC-DATASET",
+            "dataset_pin": {
+                "repository": "example/repo", "commit": "a" * 40,
+                "path": "records.json", "blob_sha": "b" * 40,
+                "byte_sha256": "c" * 64,
+            },
+            "records": [claim, source],
+        }, {"source": "src_", "claim": "clm_"})
+        self.assertEqual(result["state"], "PASS", result["findings"])
+        self.assertEqual(result["record_count"], 2)
+        self.assertEqual(result["references_checked"], 1)
+        self.assertEqual(result["dataset_pin_verification"], "NOT_RUN")
+
+    def test_whole_dataset_unlisted_missing_target_remains_blocked(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "source", "record_id": "src_00000000-0000-4000-8000-000000000099"},
+        )
+        result = resolve_dataset({
+            "dataset_id": "PINNED-SYNTHETIC-DATASET",
+            "dataset_pin": {
+                "repository": "example/repo", "commit": "a" * 40,
+                "path": "records.json", "blob_sha": "b" * 40,
+                "byte_sha256": "c" * 64,
+            },
+            "records": [claim],
+        }, {"source": "src_", "claim": "clm_"})
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-003")
+
+    def test_external_incident_reference_is_explicitly_reported_as_ref005(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "source", "record_id": "src_00000000-0000-4000-8000-000000000099"},
+        )
+        pin = {
+            "pin_id": "legacy-source-pin",
+            "repository": "example/repo", "commit": "d" * 40,
+            "path": "legacy/incidents.json", "blob_sha": "e" * 40,
+            "byte_sha256": "f" * 64,
+        }
+        result = resolve_dataset({
+            "dataset_id": "PINNED-SYNTHETIC-DATASET",
+            "dataset_pin": {
+                "repository": "example/repo", "commit": "a" * 40,
+                "path": "records.json", "blob_sha": "b" * 40,
+                "byte_sha256": "c" * 64,
+            },
+            "records": [claim],
+            "external_pins": [pin],
+            "external_reference_manifest": [{
+                "record_type": "source",
+                "record_id": "src_00000000-0000-4000-8000-000000000099",
+                "pin_id": "legacy-source-pin",
+                "reason": "Legacy source identity is intentionally retained outside this v2 dataset.",
+            }],
+        }, {"source": "src_", "claim": "clm_"})
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertEqual(result["external_reference_blockers"], 1)
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-005")
+        self.assertIn("External target content has not been loaded", result["findings"][0]["description"])
+
+    def test_external_reference_without_a_declared_pin_is_rejected(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "source", "record_id": "src_00000000-0000-4000-8000-000000000099"},
+        )
+        result = resolve_dataset({
+            "dataset_id": "PINNED-SYNTHETIC-DATASET",
+            "dataset_pin": {
+                "repository": "example/repo", "commit": "a" * 40,
+                "path": "records.json", "blob_sha": "b" * 40,
+                "byte_sha256": "c" * 64,
+            },
+            "records": [claim],
+            "external_reference_manifest": [{
+                "record_type": "source",
+                "record_id": "src_00000000-0000-4000-8000-000000000099",
+                "pin_id": "missing-pin",
+                "reason": "Claimed external target.",
+            }],
+        }, {"source": "src_", "claim": "clm_"})
+        self.assertEqual(result["state"], "FAIL")
+        self.assertTrue(any("declared external pin" in x for x in result["manifest_errors"]))
 
     def test_type_namespace_disagreement_is_error(self):
         claim = record(

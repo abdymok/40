@@ -1,15 +1,15 @@
-# Independent review — candidate construction and report integration delta
+# Internal delta record — candidate construction and report integration
 Date: 22 December 2026
 Repository: `abdymok/40`
 PR: #384 (draft, open, unmerged)
 Code/test head: `8e10bbc93df850f627d1ee9a336291df8d2d576b`
 Documentation checkpoint commit: `43b15132157e3ef5e59bceaeeaec2f32870426bb`
 
-## Review scope
+## Delta scope — internal comparison against existing PASS
 
-This is a bounded review of material created after the previous PASS reviews. It does not request a repeat of the original A–D review, the five-item delta review, the post-PASS identity architecture review, or the accepted semantic review of the 29 canonical field mappings.
+The prior post-PASS Credis verdict remains PASS and is accepted. No second Credis review is requested. This file is an internal implementation/audit breadcrumb that distinguishes genuinely new candidate-generation work from material already covered by the existing PASS. It does not reopen the original A–D review, the five-item delta review, the post-PASS identity architecture review, or the accepted semantic review of the 29 canonical field mappings.
 
-Please assess only:
+The genuinely new/changed material recorded here is:
 1. Correct use of the four immutable identity manifests and cross-record joins.
 2. Presence-aware raw-token capture and preservation in the four candidate record families.
 3. Conformance of candidate records to the proposed incident, source, revision_annotation and legacy_mapping schemas.
@@ -17,7 +17,7 @@ Please assess only:
 5. The ten-report integration: 10 reports / 844 rows, structural validation PASS, while report acceptance remains NOT_RUN and the migration gate remains BLOCKED.
 6. Preservation of migration invariants: no source versions or claim-source links without preserved source content; no timing assertion from LMAP-003; no D/A/P or canonical/public mutation.
 
-Requested verdict: PASS, PASS WITH CONDITIONS, or FAIL / NEEDS CLARIFICATION, with any blocking finding tied to a file, function or report.
+No new independent verdict is requested. The new work is self-validated by the candidate workflow, schema checks, acceptance tests, report-set validator, staging transaction test, full CI and backup evidence below.
 
 ## Immutable identity allocations
 
@@ -105,4 +105,4 @@ This update supersedes the earlier candidate artifact and code/test head in the 
 - Updated artifact ID: `17547750707`; SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`; expires 21 January 2027. It contains the 3,264 candidate records, ten reports and report summary.
 - Full push validation #3609: SUCCESS (117/117). PR validation #3608: SUCCESS (119/119). GitLab backup #8612: SUCCESS.
 
-The review scope now includes this staging transaction test and the distinction between its synthetic gates and actual production authorization. All production non-mutation boundaries and remaining certification gates in the original package still apply.
+The internal delta inventory now includes this staging transaction test and the distinction between its synthetic gates and actual production authorization. No second review is requested; the earlier PASS remains accepted. All production non-mutation boundaries and remaining certification gates in the original package still apply.

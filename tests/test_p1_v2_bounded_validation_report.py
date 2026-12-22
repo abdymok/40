@@ -29,6 +29,10 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(cross_record["expected_outcomes_matched"], 58)
         self.assertEqual(cross_record["unexpected_outcomes"], [])
         self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 56})
+        semantic = results["source_relationship_assessment_semantics"]
+        self.assertEqual(semantic["fixtures_evaluated"], 18)
+        self.assertEqual(semantic["expected_outcomes_matched"], 18)
+        self.assertEqual(semantic["outcome_counts"], {"PASS": 8, "REJECT": 10})
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

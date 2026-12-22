@@ -168,3 +168,6 @@ jobs:
       - name: Test legacy consumer compatibility pins
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_legacy_consumer_compatibility.py'
+      - name: Test ten-report fixture inventory and version pin
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_fixture_inventory.py'

@@ -18,10 +18,7 @@ ALLOWED_DISPOSITIONS = {"blocked", "provisional", "unmapped_exception"}
 ALLOWED_CARDINALITIES = {"undetermined", "one_to_one", "one_to_many", "many_to_one", "unmapped"}
 PRESENCE_POLICY = "preserve_present_null_absent"
 PROTECTED_SOURCE_POINTERS = {
-    "/incident_id",
     "/documented_deaths",
-    "/scope_classification",
-    "/evidence_classification",
 }
 PROTECTED_TARGET_NAMES = {"D", "A", "P", "scope", "scope_classification", "incident_identity"}
 

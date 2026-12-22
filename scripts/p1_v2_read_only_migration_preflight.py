@@ -43,6 +43,12 @@ AUDIT_FILES = [
     "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json",
 ]
+ENGINE_FILES = [
+    "scripts/p1_v2_read_only_migration_preflight.py",
+    ".github/workflows/validate-fatality-ledger.yml",
+    "requirements-v2-validation.txt",
+    "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json",
+]
 CSV_EXPECTATION_PATHS = {
     "p_inventory_rows": AUDIT_FILES[0],
     "p_609_616_rows": AUDIT_FILES[1],
@@ -177,6 +183,9 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         pins.append(pin)
     for path in AUDIT_FILES:
         payloads[path], pin = _pin(root, audit_commit, path, "audit_or_proposed_target_contract")
+        pins.append(pin)
+    for path in ENGINE_FILES:
+        _, pin = _pin(root, audit_commit, path, "execution_code_runtime_or_configuration")
         pins.append(pin)
 
     incidents = json.loads(payloads[SOURCE_FILES[0]].decode("utf-8"))
@@ -327,6 +336,12 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         "A": {"status": "NOT_COMPUTED", "value": None},
         "schema_state": {"registry_version": registry.get("registry_version"),
             "registry_status": schema_status, "migration_transform_authorized_by_this_tool": False},
+        "execution_environment": {
+            "python_version": sys.version,
+            "python_implementation": sys.implementation.name,
+            "platform": sys.platform,
+            "preflight_dependency_profile": "Python standard library only",
+        },
         "audit_row_counts": {key: len(rows) for key, rows in audit_rows.items()},
         "pins": pins, "checks": checks, "blocking_failures": failures,
         "explicit_non_actions": [

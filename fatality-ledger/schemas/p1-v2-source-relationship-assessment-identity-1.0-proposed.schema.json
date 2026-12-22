@@ -589,9 +589,142 @@
         },
         "claim_evidence_allocation": {
           "type": "array",
+          "description": "Explicit claim/evidence-to-successor mapping. Every item in evidence_refs must be represented exactly once unless a documented shared application allocates it to multiple successors.",
           "items": {
-            "type": "object"
-          }
+            "type": "object",
+            "properties": {
+              "item_ref": {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "enum": [
+                      "claim",
+                      "claim_source_link",
+                      "source_version",
+                      "source_observation"
+                    ]
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              "allocation_status": {
+                "enum": [
+                  "allocated",
+                  "unallocated"
+                ]
+              },
+              "successor_incident_ref": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "record_type": {
+                        "const": "incident"
+                      },
+                      "record_id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "record_type",
+                      "record_id"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "unallocated_reason": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "shared_application_rationale": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "item_ref",
+              "allocation_status",
+              "successor_incident_ref",
+              "unallocated_reason",
+              "shared_application_rationale",
+              "rationale"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "allocation_status": {
+                      "const": "allocated"
+                    }
+                  },
+                  "required": [
+                    "allocation_status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "successor_incident_ref": {
+                      "type": "object"
+                    },
+                    "unallocated_reason": {
+                      "type": "null"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "allocation_status": {
+                      "const": "unallocated"
+                    }
+                  },
+                  "required": [
+                    "allocation_status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "successor_incident_ref": {
+                      "type": "null"
+                    },
+                    "unallocated_reason": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "shared_application_rationale": {
+                      "type": "null"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 0
         },
         "decided_at": {
           "type": "string",
@@ -636,7 +769,55 @@
         "decided_by",
         "supersedes_decision_id"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "merge"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "predecessor_incident_refs": {
+                "minItems": 2
+              },
+              "successor_incident_refs": {
+                "minItems": 1,
+                "maxItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "split"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "predecessor_incident_refs": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "successor_incident_refs": {
+                "minItems": 2
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

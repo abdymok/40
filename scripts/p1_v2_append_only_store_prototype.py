@@ -17,6 +17,34 @@ from scripts.p1_v2_digest import canonical_json_bytes
 
 ZERO_HASH = "0" * 64
 
+# Prototype-level guard: identity, claim and source operations cannot carry
+# fields that directly set or adjust protected D/A/P measures.
+MEASURE_ISOLATED_OPERATION_TYPES = {
+    "incident_identity_decision", "claim", "claim_source_link", "claim_assessment",
+    "source", "source_version", "source_observation", "source_relationship",
+    "source_assessment", "revision_annotation", "issue", "issue_event", "reassessment",
+}
+FORBIDDEN_OPERATION_FIELDS = {
+    "D", "A", "P", "d_delta", "a_delta", "p_delta",
+    "documented_deaths_delta", "additional_deaths_delta", "public_minimum_delta",
+    "documented_deaths", "additional_deaths", "public_minimum",
+}
+
+
+def _forbidden_measure_paths(value: Any, prefix: str = "") -> list[str]:
+    found = []
+    if isinstance(value, dict):
+        for key, child in value.items():
+            path = f"{prefix}.{key}" if prefix else str(key)
+            if key in FORBIDDEN_OPERATION_FIELDS:
+                found.append(path)
+            found.extend(_forbidden_measure_paths(child, path))
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            found.extend(_forbidden_measure_paths(child, f"{prefix}[{index}]"))
+    return found
+
+
 RECORD_ID_FIELDS = {
     "source": "source_id",
     "source_version": "source_version_id",
@@ -123,6 +151,13 @@ class AppendOnlySQLiteStore:
             record_id = record.get(id_field)
             if not isinstance(record_id, str) or not record_id:
                 raise AppendOnlyStoreError(f"{record_type} record has no {id_field}")
+            if record_type in MEASURE_ISOLATED_OPERATION_TYPES:
+                forbidden_paths = _forbidden_measure_paths(record)
+                if forbidden_paths:
+                    raise AppendOnlyStoreError(
+                        f"{record_type} operation cannot set protected D/A/P fields: "
+                        + ", ".join(forbidden_paths)
+                    )
             if record_id in batch_ids:
                 raise AppendOnlyStoreError(f"duplicate record ID in one batch: {record_id}")
             batch_ids.add(record_id)

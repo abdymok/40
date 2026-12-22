@@ -15,7 +15,7 @@ from typing import Any
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 ALLOWED_DISPOSITIONS = {"blocked", "provisional", "unmapped_exception"}
-ALLOWED_CARDINALITIES = {"one_to_one", "one_to_many", "many_to_one", "unmapped"}
+ALLOWED_CARDINALITIES = {"undetermined", "one_to_one", "one_to_many", "many_to_one", "unmapped"}
 PRESENCE_POLICY = "preserve_present_null_absent"
 PROTECTED_SOURCE_POINTERS = {
     "/incident_id",
@@ -182,6 +182,27 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         if cardinality == "many_to_one":
             add("MAP-044", base + "/cardinality", "many-to-one is blocked until independent reconciliation, schema freeze and explicit approval exist")
 
+    declared_templates = plan.get("source_field_templates")
+    declared_keys: set[tuple[str, str]] = set()
+    if not isinstance(declared_templates, list):
+        add("MAP-047", "/source_field_templates", "complete pinned source-field template inventory is required")
+        declared_templates = []
+    for i, item in enumerate(declared_templates):
+        if not isinstance(item, dict):
+            add("MAP-048", f"/source_field_templates/{i}", "source-field inventory item must be an object")
+            continue
+        family, pointer = item.get("source_record_family"), item.get("source_pointer_template")
+        if not isinstance(family, str) or family not in {"incident", "source", "revision"} or not _valid_pointer_template(pointer):
+            add("MAP-048", f"/source_field_templates/{i}", "source-field inventory item has invalid family or pointer template")
+            continue
+        key = (family, pointer)
+        if key in declared_keys:
+            add("MAP-049", f"/source_field_templates/{i}", "source-field inventory contains a duplicate template")
+        declared_keys.add(key)
+    for key in sorted(declared_keys - source_keys):
+        add("MAP-050", "/mappings", f"source field is not covered by a mapping or explicit exception: {key[0]}:{key[1]}")
+    for key in sorted(source_keys - declared_keys):
+        add("MAP-051", "/source_field_templates", f"mapping references a field outside the pinned source inventory: {key[0]}:{key[1]}")
     for group, rows in groups.items():
         counts = [r.get("destination_count") for r in rows]
         indexes = [r.get("destination_index") for r in rows]
@@ -198,6 +219,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         "mapping_count": len(mappings),
         "unique_mapping_count": len(ids),
         "source_field_template_count": len(source_keys),
+        "declared_source_field_template_count": len(declared_keys),
         "issue_count": len(issues),
         "issues": issues,
         "target_generation_authorized": False,

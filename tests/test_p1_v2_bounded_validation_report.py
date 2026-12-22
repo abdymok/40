@@ -25,10 +25,10 @@ class BoundedValidationReportTests(unittest.TestCase):
     def test_cross_record_expected_negative_outcomes_are_explicitly_matched(self):
         results = run_bounded_checkers()
         cross_record = results["cross_record_references"]
-        self.assertEqual(cross_record["fixtures_evaluated"], 34)
-        self.assertEqual(cross_record["expected_outcomes_matched"], 34)
+        self.assertEqual(cross_record["fixtures_evaluated"], 44)
+        self.assertEqual(cross_record["expected_outcomes_matched"], 44)
         self.assertEqual(cross_record["unexpected_outcomes"], [])
-        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 32})
+        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 42})
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

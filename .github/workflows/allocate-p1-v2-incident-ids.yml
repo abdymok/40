@@ -1,0 +1,88 @@
+name: Allocate approved P1 v2 incident IDs
+
+on:
+  push:
+    branches:
+      - p1-v2-schema-reconciled-2026-12-21
+    paths:
+      - fatality-ledger/p1-audit/EXECUTE-INCIDENT-ID-ALLOCATION-2026-12-22.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: p1-v2-incident-id-allocation
+  cancel-in-progress: false
+
+jobs:
+  allocate:
+    if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the authorized migration branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Verify the exact maintainer authorization and pinned skeleton
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTOR" = "abdymok"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          control = json.loads(Path("fatality-ledger/p1-audit/EXECUTE-INCIDENT-ID-ALLOCATION-2026-12-22.json").read_text())
+          expected = {
+              "operation": "allocate_p1_v2_incident_ids",
+              "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
+              "authorized_at": "2026-12-22T12:01:12Z",
+              "authorized_by": "abdymok",
+              "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+              "source_blob_sha1": "d3d14459599ef778f5c869629a47695444918567",
+              "expected_incident_count": 291
+          }
+          if control != expected:
+              raise SystemExit("Authorization control does not match the exact reviewed maintainer approval.")
+          output = Path("fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json")
+          if output.exists():
+              raise SystemExit("Allocated manifest already exists; refusing a second allocation.")
+          PY
+
+      - name: Allocate all 291 incident IDs atomically
+        env:
+          AUTHORIZATION_REF: https://github.com/abdymok/40/pull/384#issuecomment-7950011818
+          AUTHORIZED_AT: "2026-12-22T12:01:12Z"
+          AUTHORIZED_BY: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          python scripts/allocate_p1_v2_incident_ids.py \
+            --manifest fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-SKELETON-2026-12-22.json \
+            --allocate \
+            --authorization-ref "$AUTHORIZATION_REF" \
+            --authorized-by "$AUTHORIZED_BY" \
+            --authorized-at "$AUTHORIZED_AT" \
+            --output fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json
+
+      - name: Verify the complete allocation and immutable replay manifest
+        run: |
+          set -euo pipefail
+          python scripts/allocate_p1_v2_incident_ids.py \
+            --manifest fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json
+
+      - name: Commit the allocation manifest without touching canonical data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json
+          git commit -m "Allocate approved P1 v2 incident entity IDs"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

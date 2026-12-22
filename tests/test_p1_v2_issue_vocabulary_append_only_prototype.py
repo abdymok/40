@@ -20,7 +20,7 @@ def fixture_records():
     manifest = copy.deepcopy(next(r for r in records if r.get("record_type") == "vocabulary_release_manifest"))
     events = [copy.deepcopy(r) for r in records if r.get("record_type") == "issue_event"]
     for event in events:
-        event["event_hash"] = compute_record_digest(event)
+        event["event_hash"] = compute_record_digest(event, ("/sequence",))
     manifest["content_hash"] = compute_record_digest(manifest)
     return entries, manifest, events
 
@@ -95,7 +95,7 @@ class IssueVocabularyAppendOnlyPrototypeTests(unittest.TestCase):
                     "vocabulary_release_id": release2["release_id"],
                     "event_hash": None,
                 })
-                new_event["event_hash"] = compute_record_digest(new_event)
+                new_event["event_hash"] = compute_record_digest(new_event, ("/sequence",))
                 store.insert_issue_event(new_event)
                 self.assertTrue(store.verify_issue_chain(new_event["issue_id"]))
                 self.assertEqual(
@@ -116,7 +116,7 @@ class IssueVocabularyAppendOnlyPrototypeTests(unittest.TestCase):
                 unknown_release_event["issue_event_id"] = "issev_00000000-0000-4000-8000-000000000006"
                 unknown_release_event["issue_id"] = "iss_00000000-0000-4000-8000-000000000003"
                 unknown_release_event["vocabulary_release_id"] = "missing-release"
-                unknown_release_event["event_hash"] = compute_record_digest(unknown_release_event)
+                unknown_release_event["event_hash"] = compute_record_digest(unknown_release_event, ("/sequence",))
                 with self.assertRaisesRegex(ValueError, "unknown vocabulary release"):
                     store.insert_issue_event(unknown_release_event)
 

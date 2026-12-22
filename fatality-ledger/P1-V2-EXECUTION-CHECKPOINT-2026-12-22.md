@@ -1,3 +1,13 @@
+## 22 December update — corrected 318 + 9 + 48 partition validated
+
+The corrected three-way revision partition is now enforced in CI. GitHub Actions push run #2857 (`50990069762`) passed **86/86 steps**, including the exact source-coverage test and report-generation test. PR validation #2858 (`50990076530`) passed; GitLab backup #8155 (`50990069756`) passed.
+
+The corrected candidate report set is artifact `p1-v2-blocked-migration-report-set`, ID `17518985617`; archive SHA-256 `be017e4e811575fb85e4bc846e5f95354a5a29a190913b30da8048d34c23581d`. It contains ten reports and 834 rows, 30 verified source pins and nine proposed-schema pins. The RPT-07 revision-coverage issue now states the exact 318 + 9 + 48 partition and requires review only of the 48 residual records. Structural validation is PASS; source pins are VERIFIED; every report remains blocked and every report acceptance result remains NOT_RUN.
+
+The earlier 57-row register was corrected by removing the nine event-date corrections already covered by their separate crosswalk. The nine are not part of the residual review queue. The corrected test proves that the 318 review-status IDs, nine event-date IDs and 48 residual-gap IDs are pairwise disjoint and exactly cover all 375 source revision IDs.
+
+No incident, source, revision, D/A/P measure or public output was changed by this correction. The migration remains BLOCKED and certification NOT_RUN.
+
 ## 22 December correction — revision coverage partition (supersedes earlier 57-row notes)
 
 A deeper crosswalk comparison found that the earlier 57-row gap register included all nine event-date corrections already covered by the separate `EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv`. Those nine must not be counted as unreviewed or sent back for review.

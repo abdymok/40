@@ -217,3 +217,23 @@ This update supersedes the earlier statement above that the Decision 158 tranche
 No canonical ledger data, D/A/P values, production validators, exports, public pages, migration or release were changed or authorized. PR #384 remains open, draft and unmerged. Credis's completed A–D review is not being repeated.
 
 **Next work, in order:** (1) reconcile the fixture-level expected-negative policy without weakening V2-REF-003; (2) implement and test production vocabulary-manifest and persisted issue-event digest verification against exact pins; (3) close the 333 no-payload scenarios and ten transitional exclusions with source-backed fixtures; (4) implement full history/lineage and domain invariants; (5) complete authorization, append-only, migration/rollback and release gates; (6) rerun and retain a final reproducible report. Keep all production writes and release actions disabled until their explicit gates are approved.
+
+## Update — expected negative cross-record outcomes are now explicit (22 December 2026)
+
+This update supersedes the previous checkpoint's proposed next step to reconcile the fixture-level expected-negative policy. The policy is now explicit and tested.
+
+- IVOC-004 and PUBTIME-007 now declare expected_cross_record_state = BLOCKED, independently of their domain-level expected = REJECT.
+- All other record-bearing scenarios default to expected cross-record state PASS.
+- The resolver now reports expected_outcomes_matched, evaluated fixture count, outcome counts and unexpected outcomes. A mismatch fails the checker; an expected BLOCKED result remains a blocker finding and is never suppressed.
+- Unit tests cover both an expected BLOCKED negative and an unexpected BLOCKED outcome.
+- The report builder includes the matched-outcome count and asserts 22/22, rather than relying on absent/null counters.
+
+**Verified run:** [GitHub Actions run 50946006502](https://github.com/abdymok/40/actions/runs/50946006502) completed SUCCESS at exact head 0959eb9affa4f8ab57db4afa23e542e68954b401. All 23 steps passed. PR #384 remained open and draft at that exact head.
+
+**Latest artifact:** p1-v2-bounded-validation-run-report, artifact ID 17498888392; GitHub artifact ZIP SHA-256 f66ffb44f6ae3eba7a8c082dac7cbdce5d3ca38499fb27f4a901bc42b107df79. Extracted report SHA-256 8ac37e255b52ad6fe888115d76c50099d1bf1d7ebcda37d15de6bac9196cb53c. Decision 158 result_digest 2094f535c2f05de0a841125f8f457cc9858c579d61a92af651e5c22dd4b9e1be. Report explicitly records expected outcomes 22/22, while retaining two V2-REF-003 blocker findings and overall_state BLOCKED.
+
+The 22/22 result means the resolver's observed scenario states matched their explicit cross-record expectations: 20 PASS and two expected BLOCKED. It does not mean all 22 scenarios passed or that the two blocker findings were cleared.
+
+**Remaining work is unchanged:** full history/lineage and domain validation; all 333 no-payload scenarios; ten transitional source-observation scenarios; production source/target pin verification; production vocabulary-manifest and persisted issue-event digest verification; full validation-result reproducibility; authorization/release gates; append-only storage proof; migration and rollback certification. Decision 32 remains FAIL / NOT YET COMPLETE. No production data, public pages, exports, migration or release were changed or authorized.
+
+**Next implementation tranche:** production digest verification for vocabulary manifests and persisted issue-event records, beginning with a read-only inventory and exact source/commit pins. Do not infer production coverage from synthetic fixture success. Keep writes and release actions disabled.

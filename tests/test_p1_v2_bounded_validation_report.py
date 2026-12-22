@@ -65,6 +65,12 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(dap["expected_outcomes_matched"], 10)
         self.assertEqual(dap["outcome_counts"], {"BLOCKED": 1, "PASS": 4, "REJECT": 5})
         self.assertEqual(dap["production_operation_integration_proof"], "NOT_RUN")
+        meta = results["schema_meta_validation"]
+        self.assertEqual(meta["state"], "PASS")
+        self.assertEqual(meta["schema_count"], 8)
+        self.assertEqual(meta["meta_valid_schema_count"], 8)
+        self.assertGreater(meta["internal_references_checked"], 0)
+        self.assertEqual(meta["external_references"], [])
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

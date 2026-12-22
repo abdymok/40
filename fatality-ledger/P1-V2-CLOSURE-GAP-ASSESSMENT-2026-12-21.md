@@ -406,3 +406,18 @@ A PASS/REJECT result above means the bounded checker matched its expected outcom
 ### Closure rule
 
 The design/implementation tranche is not closed merely because the bounded CI is green. Close only after the blockers above have either been satisfied with pinned evidence and independent sign-off, or explicitly retained as out-of-scope with a maintainer-approved decision that does not misrepresent the system as production-ready. PR #383 and PR #384 remain draft and unmerged pending that decision.
+
+
+## Update — Decision 157 event contract execution (22 December 2026)
+
+The Decision 157 issue-event structural contract and bounded semantic checks have been tightened and executed.
+
+- The issue-event JSON Schema now conditionally binds each of the five approved event kinds (opened, triaged, evidence_added, resolved, reopened) to its corresponding required payload fields and status value. An event labelled with one kind but carrying another kind's payload is structurally rejected.
+- The bounded semantic checker now requires exactly one opened event at sequence 1 for each issue history and checks that a reopened event references the exact preceding resolution event.
+- The issue/vocabulary fixture pack contains 17 scenarios; all 17 expected outcomes matched in CI. Added negative controls cover event-kind/payload mismatch, a history beginning with a non-opened event, and a reopened event pointing to the wrong prior event.
+- Latest verified code commit: 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35.
+- GitHub Actions run #2383 passed; GitLab backup #7889 passed. Validation artifact ID 17506376502, SHA-256 65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4.
+
+The latest bounded structural inventory is 38 fixture packs, 370 scenarios discovered and 513 embedded record instances checked. Three packs / 33 scenarios remain explicitly excluded from structural validation; 15 negative scenarios with structural errors are observed but not graded; 14 explicit negative structural outcomes are matched. The cross-record resolver evaluated 94 scenarios (92 PASS, two BLOCKED).
+
+This closes only the identified Decision 157 payload/history subset. It does not prove durable append-only storage, complete issue/vocabulary reference resolution over production history, vocabulary manifest digest verification, authenticated actor identity, full-history semantic validity or production readiness. Earlier statements that all issue/vocabulary fixtures were unexecuted are superseded by this bounded result; NOT_RUN and BLOCKED production gates remain open.

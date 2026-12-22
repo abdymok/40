@@ -3,16 +3,16 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Latest verified branch checkpoint:** `109f8520f42119d95d54d37866cf6e4b083473c0` (schema branch synchronized with the latest migration-contract base; Decision 148 disposition corrected).  
+**Latest verified implementation checkpoint:** `50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35` (Decision 157 event-kind/payload and issue-history invariants implemented in the proposal branch).  
 **Implementation/schema checkpoint:** `0fca36570b5c3c59c4c34824174ae4309c9861b4`  
-**Last verified implementation checkpoint:** `4520fb32454c42cdd4e1d09f73fd10eb2e717345`
+
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2373**: passed; all 39 workflow stages completed successfully.
-- GitLab backup run **#7884**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17505753244`.
-- Artifact SHA-256: `02b6ca2e59ab2149f15fde53d30b363ff798f6ece19f5c73249bf495350d96a4`.
+- GitHub Actions validation run **#2383**: passed; all 42 workflow steps completed successfully.
+- GitLab backup run **#7889**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17506376502`.
+- Artifact SHA-256: `65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4`.
 - The branch synchronization merged the latest migration-contract base into the proposal branch; it did not merge either PR into the production/default branch.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 
@@ -38,6 +38,7 @@
 18. Draft 2020-12 meta-validation of all eight proposed schemas: 8/8 valid, eight unique schema IDs, 44 internal references checked, zero broken or external references.
 19. Machine-readable schema-family registry: 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches mapped; 29 record-family contracts verify record_type, schema_version, required primary ID and additionalProperties=false.
 20. Bounded validation-run report generation, schema validation and artifact upload.
+21. Decision 157 issue-event kind/payload correspondence: the schema now binds all five event kinds to their exact payload requirements; semantic checks require exactly one `opened` event at sequence 1 and require `reopened` to reference the exact preceding resolution event. The issue/vocabulary fixture pack now has 17 scenarios, all 17 expected outcomes matched, including one structural negative control and two semantic lineage negative controls.
 
 The identity-allocation regression tests additionally cover explicit unallocation with a reason, successor membership, shared application rationale and duplicate target allocation. The append-only snapshot suite rejects deletion, duplicate identity and changes to prior claim/assessment/identity records.
 
@@ -47,7 +48,7 @@ Supersession is represented by a new record's explicit predecessor reference. Th
 
 A green bounded CI run means the implemented checks and registered scenarios passed. It does **not** certify the full v2 system or authorize migration, production writes, publication changes, merge or release.
 
-Latest bounded inventories: 37 fixture packs, 367 scenarios discovered and 469 embedded record instances structurally checked; 23 scenarios remain excluded from structural grading and 14 negative structural cases are not graded. The cross-record resolver evaluated 91 fixture scenarios (89 PASS, two BLOCKED). Source relationship/assessment/lineage semantics evaluated 30 scenarios (11 PASS, 19 REJECT). The append-only snapshot suite evaluated 13 scenarios (six PASS, seven REJECT).
+Latest bounded inventories: 38 fixture packs, 370 scenarios discovered and 513 embedded record instances structurally checked; three packs / 33 scenarios are explicitly excluded from structural validation, 15 negative scenarios with structural errors are observed but not graded, and 14 explicit negative structural outcomes are matched. The cross-record resolver evaluated 94 fixture scenarios (92 PASS, two BLOCKED). Source relationship/assessment/lineage semantics evaluated 30 scenarios (11 PASS, 19 REJECT). The append-only snapshot suite evaluated 13 scenarios (six PASS, seven REJECT). The Decision 157 issue/vocabulary semantic subset evaluated 17 scenarios, with 17 expected outcomes matched.
 
 The D/A/P non-mutation suite compares synthetic before/after measure snapshots only. It does not execute production identity, claim or source operations; production operation integration remains NOT_RUN.
 

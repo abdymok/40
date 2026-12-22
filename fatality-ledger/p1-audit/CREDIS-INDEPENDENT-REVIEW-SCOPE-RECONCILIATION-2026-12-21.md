@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable branch snapshot: commit `109f8520f42119d95d54d37866cf6e4b083473c0`.
-- GitHub Actions validation run #2373 for that exact commit: passed (all 39 workflow stages).
-- GitLab backup run #7884 for that exact commit: passed.
-- Validation artifact ID `17505753244`; SHA-256 `02b6ca2e59ab2149f15fde53d30b363ff798f6ece19f5c73249bf495350d96a4`.
+- Latest reviewable implementation snapshot: commit `50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35`.
+- GitHub Actions validation run #2383 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7889 for that exact commit: passed.
+- Validation artifact ID `17506376502`; SHA-256 `65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4`.
 
 ### Requested independent delta review
 
@@ -134,3 +134,10 @@ Review only the post-A–D additions listed above and the updated closure-gap as
 4. Identify material omissions or contradictions in the revised closure gates and confirm whether the remaining whole-history, production-persistence, operation-level D/A/P, migration and release gates are correctly stated.
 
 Do not re-review the original A–D artifacts or ask the reviewer to repeat the same assessment. This is a focused delta review, not a request to certify production readiness, approve migration, change D/A/P, merge either PR or authorize release. No response to this delta has yet been received; the review remains pending.
+
+
+## 16. Decision 157 issue-event enforcement delta — 22 December 2026
+
+The latest reviewable snapshot adds a conditional structural contract binding all five approved issue-event kinds to their required payloads/statuses, plus semantic enforcement of one initial opened event and exact resolution-event linkage on reopening. Three negative controls were added; the complete issue/vocabulary pack now has 17/17 expected outcomes matched. This is new material for the focused delta review and was not part of the original A–D review.
+
+The implementation is pinned to commit 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35, GitHub Actions run #2383 (passed), GitLab backup #7889 (passed), artifact ID 17506376502, SHA-256 65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4. Production persistence, full-history issue/vocabulary replay and manifest digest verification remain NOT_RUN/BLOCKED.

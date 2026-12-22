@@ -317,3 +317,21 @@ SRAI-005 and SRAI-006 remain without record payloads because the incident-identi
 No production records, D/A/P values, public exports, production validators, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 **Next work:** (1) freeze the claim_evidence_allocation item contract and explicit unallocated-reason semantics for incident identity merge/split; (2) implement the semantic source-relationship and source-assessment checks, including ownership, evidence sufficiency and scope/lineage; (3) move to tranche-two count partitions and D/A/P invariants. Do not conflate structural fixture execution with those semantic gates.
+
+## Update — Decision 131/132 bounded semantic subset now executable (22 December 2026)
+
+A read-only semantic checker now evaluates the 18 record-bearing source-relationship and source-assessment cases with explicit semantic expectations across SREL, SASM and the source portions of SRAI. It checks source-pair identity, relationship direction/type semantics, source-version ownership, evidence requirements, source-assessment dimension cardinality, universal-scope rejection, numeric/ordinal score rejection, independence evidence and assessment supersession lineage. It does not claim full semantic coverage or production certification.
+
+Expected outcomes: eight semantic PASS and ten semantic REJECT, all 18/18 matched. The rejected cases are deliberate negative fixtures: self-link, version/source mismatch, missing evidence, universal scope, numeric score, independence subject cardinality, unsupported definitive independence and supersession lineage mismatch. The checker uses descriptive issue messages and does not invent stable production error codes.
+
+**Verified run:** [GitHub Actions run 50948184981](https://github.com/abdymok/40/actions/runs/50948184981) completed SUCCESS at head 26a3436a376ae73ff4dbdf57f686a04ed65e095b. The new semantic unit tests and checker passed, as did all existing bounded validation stages and report generation.
+
+**Latest report artifact:** artifact ID 17501282556; ZIP SHA-256 39780c41d5f9a0957a18a73bb455604dda9921b18ce9b9b39401a6725fa33f01; extracted report SHA-256 e0b4af40bc7c8356b72d50225a4169bd4453a02baa55634f862e0697bc399b4a; Decision 158 result_digest 2677c80c04c6008dee264d8eca520c56c31751c16303eb81a3c960b46003a909.
+
+**Coverage at this head:** 296 embedded records; 58 record-bearing cross-record scenarios with 350 references and 58/58 expected outcomes matched (56 PASS, two expected BLOCKED); 18/18 source relationship/assessment semantic outcomes matched (eight PASS, ten REJECT); 297 in-scope scenarios still lack record payloads; ten source-observation scenarios remain excluded. The report retains only IVOC-004 and PUBTIME-007 as V2-REF-003 blocker findings and remains overall BLOCKED.
+
+**Scope boundary:** the semantic checker is a bounded synthetic subset for Decisions 131 and 132. It does not validate every source-assessment/relationship rule, complete supersession acyclicity, competing-current assessment handling, exact controlled-vocabulary release pins, incident-identity allocation, append-only persistence or production source evidence. Those remain open.
+
+PR #384 remains open, draft and unmerged. No production data, D/A/P values, public outputs, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+**Next work:** resolve the two identity-allocation scenarios by freezing the nested allocation object and operation-specific cardinality contract; then continue with tranche-two count-partition and D/A/P semantic fixtures. Keep full source semantic validation, production digest verification and release certification explicitly open.

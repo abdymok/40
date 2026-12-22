@@ -10,6 +10,7 @@
 - D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. Migration gate BLOCKED; certification NOT_RUN; no target v2 records or production mutation.
 - The current-state gate list in `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md` supersedes earlier stale numbered gate lists in this historical checkpoint.
 - Legacy mapping readiness (read-only): 50 field templates; 16 blocked / 34 provisional / 0 confirmed / 0 unmapped exceptions; 37 candidate target-family labels, zero candidate target-field pointers; all 50 cardinalities undetermined; zero approvals, transformations or executed mappings. The metadata validator PASS is not mapping approval or execution; target generation remains unauthorized. It separates completed bounded evidence from the remaining production blockers; no gate is marked complete solely because a prototype or synthetic fixture passed.
+- Revision mapping schema gap: the proposed `revision_annotation` lacks distinct raw captures for legacy `recorded_at`, `reason`, `revision_type` and `source_ids`. The similarly named v2 fields have different semantics; no substitution is permitted. The readiness report now records these required presence-aware raw captures (or an equivalent lossless legacy payload) before any affected mapping can be confirmed.
 - Latest scenario artifact `17524866604`; schema-fixture artifact `17525355161`; read-only preflight artifact `17524098369`.
 ### FULL-WAL durability and reopen/recovery prototype — 22 December
 

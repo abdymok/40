@@ -59,6 +59,12 @@ def schema_namespaces(schema_dir: Path) -> dict[str, str]:
                 result[family] = match.group(1) + "_"
     return result
 
+SCALAR_ID_ARRAY_REFERENCE_FIELDS = {
+    "fatality_unit_refs": "fatality_unit",
+    "cohort_refs": "count_cohort",
+    "evidence_link_ids": "claim_source_link",
+}
+
 PRIMARY_ID_FIELDS = {
     "count_cohort": "cohort_id",
     "scope_decision": "decision_id",
@@ -121,6 +127,31 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
         own_id = own[1] if own else None
         seen_by_array: dict[str, set[tuple[str, str]]] = {}
         for path, node in walk_values(record):
+            # Known schema fields that carry arrays of bare, namespaced IDs.
+            # These are references even though they are not typed-reference objects.
+            for key, value in node.items():
+                target_type = SCALAR_ID_ARRAY_REFERENCE_FIELDS.get(key)
+                if not target_type or not isinstance(value, list):
+                    continue
+                expected_prefix = namespaces.get(target_type)
+                for item_index, target_id in enumerate(value):
+                    if not isinstance(target_id, str) or not target_id:
+                        continue
+                    checked += 1
+                    if expected_prefix and not target_id.startswith(expected_prefix):
+                        findings.append({
+                            "code": "V2-REF-002", "severity": SEVERITY["V2-REF-002"],
+                            "fixture_id": fixture_id, "source_record_type": source_family,
+                            "source_record_id": own_id or "", "json_path": f"{path}/{key}/{item_index}",
+                            "description": f"Reference field {key} must target {target_type} IDs with prefix {expected_prefix}.",
+                        })
+                    elif (target_type, target_id) not in index:
+                        findings.append({
+                            "code": "V2-REF-003", "severity": SEVERITY["V2-REF-003"],
+                            "fixture_id": fixture_id, "source_record_type": source_family,
+                            "source_record_id": own_id or "", "json_path": f"{path}/{key}/{item_index}",
+                            "description": f"Schema-namespaced reference target {target_type}:{target_id} is absent from this fixture's pinned record set.",
+                        })
             # Explicit typed references: exact two-key object only.
             if set(node.keys()) == {"record_type", "record_id"}:
                 target_type, target_id = node.get("record_type"), node.get("record_id")

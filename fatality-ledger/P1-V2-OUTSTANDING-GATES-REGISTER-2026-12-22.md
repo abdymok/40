@@ -1,26 +1,27 @@
-# Current execution snapshot — 22 December 2026, after approved freeze
-
-This is the authoritative current status; older historical sections below are retained for audit context and are superseded where they conflict.
+# Latest authoritative gate state — 22 December 2026, branch head c254d864
 
 | Gate | Current state | Evidence / next action |
 |---|---|---|
-| G1 — schema/DSL and construction | **Freeze CLOSED.** Exact nine-schema, registry, 29-writer catalog and digest contract frozen under `P1-V2-FREEZE-2026-12-22-01`. Target construction/evidence lineage remains open. | Use frozen pins. Metadata-only sources remain versionless; no source versions or claim-source links without exact preserved content, locator, digest and capture timestamp. |
-| G2 — residual revision disposition | CLOSED at review-register-only boundary. | Preserve canonical source-register classifications absent a separate evidence-based decision. |
-| G3 — ten reports | 10/10 structurally validated; 844 rows. BLOCKED / report-specific acceptance NOT_RUN. | Acceptance requires the exact authorized target-output set; current candidate-only output is not accepted production migration output. |
-| G4 — consumers | Legacy interfaces preserved; Ladder and Black Square v2 feed certification NOT_RUN. | Build/test versioned v2 adapters against the frozen schema and exact candidate output; keep live legacy paths/releases unchanged. Kyiv, Interrupted remains out of scope. |
-| G5 — operational safety | Synthetic candidate-record and issue/vocabulary SQLite prototypes PASS; production acceptance NOT_RUN. | Production-like isolated adapter/environment; prove append-only, whole-graph resolution, D/A/P non-mutation, authorization/revocation, rollback/replay and backup/restore/recovery. |
-| G6 — independent review | CLOSED for accepted review scope. | Prior post-PASS PASS remains accepted; no second Credis review. |
-| G7 — certification/release | OPEN; PR #384 draft/unmerged. | Final certification and separate release decision after technical gates. |
+| G1 — schema/DSL and construction | **Freeze CLOSED.** Exact nine-schema, registry, 29-writer catalog and RFC8785-JCS-SHA256-v1 contract frozen. Source-version/claim-source evidence lineage remains open. | Preserve URL-only source references as metadata-only until exact content, immutable locator, digest and capture provenance exist. |
+| G2 — field mapping | **29 canonical writers approved; execution NOT_RUN.** | Keep the 50-row inventory proposal-only; execute only through the approved catalog and technical gates. |
+| G3 — ten reports | **Structural validation PASS:** 10 reports / 848 rows; 38 source pins and 13 frozen target-contract pins. Report-specific acceptance NOT_RUN; reports remain BLOCKED. | Run report acceptance against an authorized complete target output; no production output exists yet. |
+| G4 — consumers | **NOT_RUN.** Exact anti-join found six current incidents absent from Ladder r3, totaling D=8. Black Square production shares the r3 fatality snapshot. | Build versioned D/A/P-aware adapters and browser/data-contract tests. Do not map legacy accepted contribution 658 to A; do not modify live r3 releases. |
+| G5 — operational safety | **Synthetic prototypes PASS.** Includes append-only store, candidate-bundle staging, issue/vocabulary staging, scoped authorization/revocation, atomic rollback, backup/restore and hash-chain recovery. | Production adapter/environment, real authorization/revocation, full-graph resolution and production rollback/recovery remain NOT_RUN. |
+| G6 — independent review | **CLOSED** for accepted review scope. | Prior post-PASS PASS remains accepted; no second Credis review. |
+| G7 — certification/release | **OPEN.** PR #384 remains draft/unmerged. | Final certification and separate release decision only after remaining technical gates. |
 
-## Latest verified freeze and validation
+## Current evidence and validation
 
 - Freeze manifest: `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json`; freeze ID `P1-V2-FREEZE-2026-12-22-01`.
-- The mapping-plan target registry pin and target-path verifier were aligned with the frozen registry status/blob after the first post-freeze push exposed the stale PROPOSED pin.
-- At corrected head `7e68a3507b6bf811b64b409302c821037c70b291`: PR validation #3672 SUCCESS (120 steps, zero failures); GitLab backup #8654 SUCCESS. Intermediate push validation #3671 failed on the preceding incomplete intermediate commit, not the corrected head.
-- All 29 canonical writers remain approved; execution NOT_RUN. Candidate-only output remains 3,264 records; source versions 0; claim-source links 0.
-- No production writes, canonical ledger mutation, D/A/P change, public export change, merge or release.
+- Candidate workflow #14 SUCCESS; artifact ID `17550331494`: https://github.com/abdymok/40/actions/runs/51066582220 (expires 21 Jan 2027).
+- Candidate records: 291 incidents / 866 sources / 375 revision annotations / 1,732 legacy mappings = 3,264. Reports: 10 / 848 rows. Source pins: 38. Frozen target-contract pins: 13.
+- Candidate remains staging-only; source versions 0; claim-source links 0; production data and public exports unchanged.
+- Exact consumer delta: 40/main 291 incidents / D=666 versus Ladder r3 285 / D=658; six absent incidents total D=8. Exact IDs are listed in the compatibility report.
+- Measures: D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
+- Current head `c254d86408111112927f2c678ccf751ec1bde53a`: push validation #3704 SUCCESS; PR validation #3705 SUCCESS; GitLab backup #8678 SUCCESS. Black Square r3 desktop/mobile/touch browser tests and read-only source preflight passed.
+- No production storage adapter, real authorization service, consumer v2 feed, report acceptance, merge or release has been certified.
 
-Invariants: D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED.
+Historical gate notes below are retained for audit context and are superseded where they conflict with this latest state.
 
 ---
 

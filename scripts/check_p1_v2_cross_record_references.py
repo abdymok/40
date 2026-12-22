@@ -21,6 +21,7 @@ SEVERITY = {
     "V2-REF-002": "error",
     "V2-REF-003": "blocker",
     "V2-REF-004": "error",
+    "V2-REF-005": "blocker",
 }
 
 
@@ -325,6 +326,159 @@ def resolve_scenario(
         "findings": findings,
     }
 
+
+
+def resolve_dataset(
+    dataset: dict[str, Any],
+    namespaces: dict[str, str],
+    fixed_reference_fields: dict[tuple[str, str], str] | None = None,
+) -> dict[str, Any]:
+    """Resolve one pinned dataset as a single graph, across all record partitions.
+
+    External references are never silently accepted: a separately pinned external
+    target declaration converts an otherwise dangling reference to V2-REF-005
+    (BLOCKED), until that target dataset is included in the resolved graph.
+    """
+    if not isinstance(dataset, dict):
+        return {
+            "dataset_id": "UNIDENTIFIED", "state": "FAIL",
+            "records": 0, "references_checked": 0, "findings": [],
+            "manifest_errors": ["dataset must be an object"],
+            "dataset_pin_syntax": "FAIL", "dataset_pin_verification": "NOT_RUN",
+            "production_data_mutated": False, "read_only": True,
+        }
+
+    dataset_id = dataset.get("dataset_id")
+    records = dataset.get("records")
+    pin = dataset.get("dataset_pin")
+    manifest_errors: list[str] = []
+    if not isinstance(dataset_id, str) or not dataset_id.strip():
+        manifest_errors.append("dataset_id must be a non-empty string")
+    if not isinstance(records, list):
+        manifest_errors.append("records must be an array")
+        records = []
+    required_pin = ("repository", "commit", "path", "blob_sha", "byte_sha256")
+    if not isinstance(pin, dict) or any(not isinstance(pin.get(k), str) or not pin[k].strip() for k in required_pin):
+        manifest_errors.append("dataset_pin must contain repository, commit, path, blob_sha and byte_sha256")
+    else:
+        if not re.fullmatch(r"[0-9a-f]{40}", pin["commit"]):
+            manifest_errors.append("dataset_pin.commit must be a full lowercase 40-character SHA")
+        if not re.fullmatch(r"[0-9a-f]{40}", pin["blob_sha"]):
+            manifest_errors.append("dataset_pin.blob_sha must be a full lowercase 40-character Git blob SHA")
+        if not re.fullmatch(r"[0-9a-f]{64}", pin["byte_sha256"]):
+            manifest_errors.append("dataset_pin.byte_sha256 must be a full lowercase 64-character SHA-256")
+
+    external_pins = dataset.get("external_pins", [])
+    external_refs = dataset.get("external_reference_manifest", [])
+    if not isinstance(external_pins, list):
+        manifest_errors.append("external_pins must be an array")
+        external_pins = []
+    if not isinstance(external_refs, list):
+        manifest_errors.append("external_reference_manifest must be an array")
+        external_refs = []
+
+    pin_ids: set[str] = set()
+    for i, external_pin in enumerate(external_pins):
+        if not isinstance(external_pin, dict):
+            manifest_errors.append(f"external_pins[{i}] must be an object")
+            continue
+        pin_id = external_pin.get("pin_id")
+        if not isinstance(pin_id, str) or not pin_id.strip() or pin_id in pin_ids:
+            manifest_errors.append(f"external_pins[{i}].pin_id must be non-empty and unique")
+            continue
+        pin_ids.add(pin_id)
+        for key in required_pin:
+            if not isinstance(external_pin.get(key), str) or not external_pin[key].strip():
+                manifest_errors.append(f"external_pins[{i}].{key} is required")
+        if isinstance(external_pin.get("commit"), str) and not re.fullmatch(r"[0-9a-f]{40}", external_pin["commit"]):
+            manifest_errors.append(f"external_pins[{i}].commit must be a full lowercase 40-character SHA")
+        if isinstance(external_pin.get("blob_sha"), str) and not re.fullmatch(r"[0-9a-f]{40}", external_pin["blob_sha"]):
+            manifest_errors.append(f"external_pins[{i}].blob_sha must be a full lowercase 40-character Git blob SHA")
+        if isinstance(external_pin.get("byte_sha256"), str) and not re.fullmatch(r"[0-9a-f]{64}", external_pin["byte_sha256"]):
+            manifest_errors.append(f"external_pins[{i}].byte_sha256 must be a full lowercase 64-character SHA-256")
+
+    external_targets: dict[tuple[str, str], dict[str, str]] = {}
+    for i, item in enumerate(external_refs):
+        if not isinstance(item, dict):
+            manifest_errors.append(f"external_reference_manifest[{i}] must be an object")
+            continue
+        target_type, target_id = item.get("record_type"), item.get("record_id")
+        pin_id, reason = item.get("pin_id"), item.get("reason")
+        if not isinstance(target_type, str) or not target_type.strip() or not isinstance(target_id, str) or not target_id.strip():
+            manifest_errors.append(f"external_reference_manifest[{i}] requires record_type and record_id")
+            continue
+        if not isinstance(pin_id, str) or pin_id not in pin_ids:
+            manifest_errors.append(f"external_reference_manifest[{i}] must reference a declared external pin")
+            continue
+        if not isinstance(reason, str) or not reason.strip():
+            manifest_errors.append(f"external_reference_manifest[{i}] requires a non-empty reason")
+            continue
+        key = (target_type, target_id)
+        if key in external_targets:
+            manifest_errors.append(f"external reference {target_type}:{target_id} is declared more than once")
+            continue
+        external_targets[key] = {"pin_id": pin_id, "reason": reason}
+
+    if manifest_errors:
+        return {
+            "dataset_id": dataset_id if isinstance(dataset_id, str) else "UNIDENTIFIED",
+            "state": "FAIL" if records else "BLOCKED",
+            "records": len(records), "references_checked": 0, "findings": [],
+            "manifest_errors": manifest_errors,
+            "dataset_pin_syntax": "FAIL", "dataset_pin_verification": "NOT_RUN",
+            "production_dataset_pin_verification": "NOT_RUN",
+            "full_history_domain_release_and_migration_validation": "NOT_RUN",
+            "production_data_mutated": False, "read_only": True,
+        }
+
+    result = resolve_scenario(
+        {"fixture_id": dataset_id, "records": records},
+        namespaces,
+        fixed_reference_fields,
+    )
+    findings = result["findings"]
+    for finding in findings:
+        if finding["code"] != "V2-REF-003":
+            continue
+        for (target_type, target_id), declaration in external_targets.items():
+            if f"{target_type}:{target_id}" in finding["description"]:
+                finding["code"] = "V2-REF-005"
+                finding["severity"] = SEVERITY["V2-REF-005"]
+                finding["description"] += (
+                    f" Target is explicitly declared outside this dataset under pin "
+                    f"{declaration['pin_id']}; {declaration['reason']} External target "
+                    "content has not been loaded into this graph."
+                )
+                break
+
+    findings = sorted(findings, key=lambda x: (
+        x["code"], x.get("source_record_type", ""), x.get("source_record_id", ""),
+        x.get("json_path", ""), x.get("description", ""),
+    ))
+    if any(x["severity"] == "error" for x in findings):
+        state = "FAIL"
+    elif findings:
+        state = "BLOCKED"
+    else:
+        state = "PASS"
+    return {
+        "runner": "p1-v2-whole-dataset-cross-record-reference-resolver",
+        "runner_version": "0.1.0-proposed",
+        "dataset_id": dataset_id,
+        "state": state,
+        "record_count": len(records),
+        "references_checked": result["references_checked"],
+        "finding_count": len(findings),
+        "findings": findings,
+        "external_reference_declarations": len(external_targets),
+        "external_reference_blockers": sum(1 for x in findings if x["code"] == "V2-REF-005"),
+        "dataset_pin_syntax": "PASS",
+        "dataset_pin_verification": "NOT_RUN",
+        "production_dataset_pin_verification": "NOT_RUN",
+        "full_history_domain_release_and_migration_validation": "NOT_RUN",
+        "production_data_mutated": False,
+        "read_only": True,
+    }
 
 def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
     namespaces = schema_namespaces(schemas_dir)

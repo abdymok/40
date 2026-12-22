@@ -13,7 +13,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -23,7 +23,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -31,7 +31,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000002",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Darnytsky district, Kyiv.",
           "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
@@ -46,7 +46,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -56,7 +56,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kharkiv.",
           "supersedes_claim_id": null
@@ -64,7 +64,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000002",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Darnytsky district, Kyiv.",
           "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
@@ -79,7 +79,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -89,7 +89,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000002",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Darnytsky district, Kyiv.",
           "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
@@ -104,7 +104,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -114,7 +114,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred in Kyiv.",
           "supersedes_claim_id": null
@@ -122,7 +122,7 @@
         {
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident-1",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "Duplicate copy.",
           "supersedes_claim_id": null

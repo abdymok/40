@@ -147,6 +147,11 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
 
             # Schema-derived scalar IDs. Their namespace determines the target type.
             for key, value in node.items():
+                # A malformed primary ID is a structural/schema defect, not a
+                # reference to another record. Do not reinterpret it as one.
+                primary_key = PRIMARY_ID_FIELDS.get(source_family, f"{source_family}_id")
+                if key == primary_key:
+                    continue
                 if not isinstance(value, str) or not UUID_ID.fullmatch(value):
                     continue
                 if value == own_id:

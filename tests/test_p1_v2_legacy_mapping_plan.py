@@ -235,6 +235,7 @@ class LegacyMappingPlanTests(unittest.TestCase):
     def test_publication_time_requires_date_datetime_branch(self):
         value = plan()
         row = value["mappings"][0]
+        row.pop("cardinality_rule", None)
         row.update({
             "source_record_family": "source",
             "source_pointer_template": "/published_at",

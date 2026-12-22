@@ -272,8 +272,8 @@ def make_report(report_type, report_id, run_id, generated_at, rows, totals,
         "row_count": len(rows), "rows": rows, "totals": totals,
         "limitations": [
             "Read-only candidate report generated from pinned legacy and audit artifacts.",
-            "No target v2 record was generated; target_refs remain empty.",
-            "Proposed schemas and mapping plan are not frozen or approved.",
+            "No production target v2 record was written; target_refs remain empty because staging candidates are not production records.",
+            "Proposed schemas and the full mapping plan remain unfrozen; the 29 canonical field writers have maintainer approval.",
             "Report-specific acceptance remains NOT_RUN; this report does not certify migration.",
         ],
         "issues": [{

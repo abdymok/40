@@ -43,7 +43,7 @@ Observed rows: 286 in each representation. D sum: 659 in each representation. Th
 | `fatality-ledger/incidents.json` | `d3d14459599ef778f5c869629a47695444918567` | 1,027,660 |
 | `fatality-ledger/incident-ledger.csv` | `6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9` | 272,935 |
 
-Observed rows: 291 in each representation. D sum: 666 in each representation. Current Method/Chronology pages publish P=616 through 21 December; the current P checkpoint inventory remains 609 through 20 December and contains no 609→616 rows. P=616 is published but partially reconciled pending the row-level crosswalk. A: NOT_COMPUTED.
+Observed rows: 291 in each representation. D sum: 666 in each representation. Current Method/Chronology pages publish P=616 through 21 December. The 21 Dec main-branch P inventory remains the historical 223-row inventory through P609; the proposal branch adds a 227-row 22 Dec inventory and an itemized 609→616 crosswalk. The incremental bridge is itemized; cumulative P history remains partially reconciled. A: NOT_COMPUTED.
 
 ## 3. P and migration-evidence pins
 
@@ -62,7 +62,7 @@ The following audit artifacts are pinned at migration-contract commit `813c45758
 | `NULL-EFFECTIVE-DATE-CLASSIFICATION-2026-12-21.csv` | `ed2f1c2de5e64a1679d8b2eb535437b850d9174d` | 59,543 |
 | `INITIAL-RECORD-CROSSWALK-2026-12-21.csv` | `5aafebea5f9df1047b46b7c59736753132f05e53` | 148,802 |
 
-The pinned P audit supports the 608→609 bridge and the contract's reviewed P1 allocation inputs. The current-main Method page separately publishes P=610 through 20 Dec and P=616 through 21 Dec, but the current 223-row P checkpoint inventory still ends at 609 and has no 609→610 or 610→616 rows. The seven published additions are Artur Avagyan (+1) and six deaths in four incidents on 21 Dec; the disputed third Sloviansk utility worker is excluded. This later page claim remains partially reconciled for migration until a row-level crosswalk and refreshed inventory are prepared. The P1 constraints remain: nine candidates, D=53; eight partial and one full inclusion; P=39/14 split; two P-membership indeterminacies; and the separate Kyiv attribution exception. No victim identities or missing P memberships are inferred.
+The pinned P audit supports the 608→609 bridge and the contract's reviewed P1 allocation inputs. The 22 Dec proposal-branch P crosswalk now itemizes the later current-main publication: Artur Avagyan (+1) and six deaths in four incidents on 21 Dec; the disputed third Sloviansk utility worker is excluded. The 609→610 and 610→616 increments are both marked `itemized_increment` in the 227-row 22 Dec inventory. The cumulative P610/P616 anchors remain partially reconciled because earlier P membership exceptions persist; independent review remains pending. The P1 constraints remain: nine candidates, D=53; eight partial and one full inclusion; P=39/14 split; two P-membership indeterminacies; and the separate Kyiv attribution exception. No victim identities or missing P memberships are inferred.
 
 ## 4. Read-only checks performed
 
@@ -86,3 +86,11 @@ Before a migration dry-run, the source pin must be refreshed to the exact then-c
 - Current-main `fatality-ledger/p1-audit/P-CHECKPOINT-INVENTORY-2026-12-21.csv` blob: `be635bd113f33b4ae7e4afb531ae60e9b518e506`; 223 data rows, with the latest transition still 608→609 through 20 Dec.
 
 The P=616 public page claim is not discarded, but it is not represented as a fully reconciled structured checkpoint in this migration inventory. The last fully crosswalked P remains 609 through 20 Dec. RPT-09 carries both facts and marks the later published figure partially reconciled.
+
+
+## Current proposal-branch P extension pins
+
+- `P-609-616-BRIDGE-2026-12-22.md`: blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee`.
+- `P-609-616-CROSSWALK-2026-12-22.csv`: blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`; six rows, accepted component sum +7, disputed third Sloviansk component excluded.
+- `P-CHECKPOINT-INVENTORY-2026-12-22.csv`: blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`; 227 rows, including itemized 609→610 and 610→616 transitions.
+- The 21 Dec main-branch inventory (223 rows, through P609) remains preserved as the prior checkpoint. The 22 Dec extension is on the proposal branch and does not alter current main or public pages.

@@ -192,9 +192,9 @@
             "properties": {
               "field_path": {
                 "enum": [
+                  "/published_at",
                   "/supports",
-                  "/supports/*",
-                  "/published_at"
+                  "/supports/*"
                 ]
               },
               "capture": {

@@ -15,10 +15,14 @@ from typing import Any
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 ALLOWED_DISPOSITIONS = {"blocked", "provisional", "unmapped_exception"}
-ALLOWED_CARDINALITIES = {"undetermined", "one_to_one", "one_to_many", "many_to_one", "unmapped"}
+ALLOWED_CARDINALITIES = {"undetermined", "one_to_one", "one_to_many", "one_to_many_variable", "many_to_one", "unmapped"}
 PRESENCE_POLICY = "preserve_present_null_absent"
 RAW_PRESERVATION_ONLY_TARGETS = {
     "/documented_deaths": ("incident", "legacy_field_captures"),
+}
+DYNAMIC_EXPANSION_RULES = {
+    "/revision_history": ("revision_annotation", "legacy_revision_id", "expand_revision_history_elements_in_source_order"),
+    "/sources": ("source", "source_id", "expand_source_objects_in_source_order_without_url_deduplication"),
 }
 PROTECTED_TARGET_NAMES = {"D", "A", "P", "scope", "scope_classification", "incident_identity"}
 
@@ -199,8 +203,14 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
                 add("MAP-042", base, "one-to-many requires a valid destination_index and destination_count")
             if _is_nonempty_string(group):
                 groups.setdefault(group, []).append(row)
-        elif any(k in row for k in ("destination_group_id", "destination_count", "destination_index")):
-            add("MAP-043", base, "destination group metadata is only valid for one-to-many mappings")
+        elif cardinality == "one_to_many_variable":
+            expected = DYNAMIC_EXPANSION_RULES.get(pointer)
+            if not expected or candidate_family != expected[0] or candidate_field != expected[1] or row.get("cardinality_rule") != expected[2]:
+                add("MAP-057", base, "variable one-to-many requires the exact registered collection expansion rule and target")
+            if any(k in row for k in ("destination_group_id", "destination_count", "destination_index")):
+                add("MAP-043", base, "variable one-to-many uses its cardinality_rule, not fixed destination group metadata")
+        elif any(k in row for k in ("destination_group_id", "destination_count", "destination_index", "cardinality_rule")):
+            add("MAP-043", base, "destination group or cardinality rule metadata is only valid for its matching one-to-many cardinality")
 
         if cardinality == "many_to_one":
             add("MAP-044", base + "/cardinality", "many-to-one is blocked until independent reconciliation, schema freeze and explicit approval exist")

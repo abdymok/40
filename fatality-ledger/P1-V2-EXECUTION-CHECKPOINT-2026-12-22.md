@@ -3,7 +3,7 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Last verified code checkpoint:** `5bc670ea3b52526cf9f5c0688c6e8e3113e6fc44`
+**Last verified code checkpoint:** `fc2c2e2cff46fa2a2b01a435c3205dddceb88dc6`
 
 ## Latest verified CI
 
@@ -33,7 +33,8 @@
 16. Read-only legacy dataset source/revision graph verification: 286 incidents, 858 unique source IDs, 370 unique revision IDs and 744 revision-to-source references; zero duplicates or dangling references.
 17. Synthetic D/A/P non-mutation operation subset: ten scenarios (four PASS, five REJECT, one BLOCKED); a separate adjudication reference remains blocked pending independent validation.
 18. Draft 2020-12 meta-validation of all eight proposed schemas: 8/8 valid, eight unique schema IDs, 44 internal references checked, zero broken or external references.
-19. Bounded validation-run report generation, schema validation and artifact upload.
+19. Machine-readable schema-family registry: 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches mapped.
+20. Bounded validation-run report generation, schema validation and artifact upload.
 
 The identity-allocation regression tests additionally cover explicit unallocation with a reason, successor membership, shared application rationale and duplicate target allocation. The append-only snapshot suite rejects deletion, duplicate identity and changes to prior claim/assessment/identity records.
 

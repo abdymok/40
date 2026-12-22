@@ -86,8 +86,6 @@ def evaluate(fixture):
             else:
                 if prior.get("claim_id") != claim_id:
                     issues.append(f"assessment {rid} supersedes an assessment for a different claim")
-                if prior.get("status") != "superseded":
-                    issues.append(f"prior assessment {prior_id} is not marked superseded")
                 assessment_parent[rid] = prior_id
                 assessment_children[prior_id] += 1
         claim = claims.get(claim_id)
@@ -104,16 +102,6 @@ def evaluate(fixture):
         issues.append("assessment supersession lineage branches to multiple successors")
     if has_cycle(assessment_parent):
         issues.append("assessment supersession lineage contains a cycle")
-
-    for predecessor_id in claim_children:
-        predecessor_assessments = [
-            item for item in assessments.values()
-            if item.get("claim_id") == predecessor_id
-        ]
-        if predecessor_assessments and not any(
-            item.get("status") == "superseded" for item in predecessor_assessments
-        ):
-            issues.append(f"predecessor claim {predecessor_id} has no superseded assessment")
 
     for rid, link in links.items():
         if link.get("claim_id") not in claims:

@@ -22,15 +22,15 @@ The v2 source schema requires `source_id` in the form `src_<UUID>`; legacy IDs a
 
 Candidate policy for review:
 
-- Derive a UUIDv5 from a fixed, governance-approved namespace UUID and the exact legacy `source_id` string encoded as UTF-8.
-- Prefix the canonical lowercase UUID with `src_`.
-- Do not normalize, case-fold, trim, transliterate, or otherwise rewrite the legacy ID before derivation.
-- Retain the exact legacy ID in a separately governed crosswalk/legacy-identifier field or migration record; do not overload the v2 source ID.
-- Make the namespace UUID a versioned, immutable migration policy constant. Do not derive the namespace from a moving branch name, current commit, run timestamp, or URL.
-- Fail closed on missing/empty legacy IDs, malformed IDs, duplicate legacy IDs in a pinned input snapshot, or a crosswalk collision.
-- Before approval, test determinism, UUID format, case sensitivity, Unicode handling, duplicate detection, repeat-run stability, and compatibility with already-issued v2 IDs.
+- Derive a UUIDv5 from one fixed namespace UUID and the exact legacy `source_id` UTF-8 string.
+- Proposed namespace candidate (NOT APPROVED): `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`. This is a one-time UUIDv4 constant proposed for governance review, not derived from a source ID, URL, branch, commit or run timestamp. If approved, freeze it as the immutable namespace for source-ID policy version 1; never rotate it for later snapshots.
+- Prefix the canonical lowercase UUIDv5 result with `src_`.
+- Do not normalize, case-fold, trim, transliterate, or otherwise rewrite the legacy ID before derivation. The exact original string is the UUIDv5 name input.
+- Retain the exact legacy ID in the separately governed `legacy_mapping` crosswalk; do not overload the v2 source ID.
+- Fail closed on missing/empty IDs, duplicate legacy IDs within one pinned snapshot, malformed values, crosswalk collisions, or an existing v2 ID that conflicts with the deterministic result. The same exact legacy ID in a later snapshot must resolve to the same v2 ID; a changed content record under that same ID requires review rather than minting a second identity.
+- Before approval, test determinism, UUID format, case sensitivity, Unicode handling, duplicate detection, repeat-run stability, and compatibility with already-issued v2 IDs. Keep URL-based deduplication prohibited.
 
-This is a policy proposal, not an approved algorithm. No namespace UUID is selected here and no target IDs have been generated. A stable namespace must be approved before implementation. The exact-snapshot uniqueness finding supports the candidate one-object-to-one-source expansion, but does not itself establish global identity policy.
+This is a concrete proposal, not an approved algorithm. The namespace candidate and transformation remain unapproved; no target IDs have been generated. The exact-snapshot uniqueness finding supports one candidate v2 source identity per legacy source object, but does not establish global identity policy.
 
 ## 2A. Legacy-ID crosswalk record shape available in the proposed schema
 
@@ -63,21 +63,18 @@ Across the 866 source objects, `published_at` is:
 
 The date-only values must remain dates. Do not invent a midnight time, timezone, or time precision. The eight explicit nulls must remain distinguishable from dates and from absent values in the preservation crosswalk.
 
-## 4. Candidate mapping to v2 timing assertions
+## 4. Publication-time preservation under Decision 128
 
-The v2 `source` record has no `published_at` field. The tranche-two `timing_assertion` schema provides:
+The v2 `source` record has no semantic `published_at` property. The current proposal therefore preserves the legacy value in `source.legacy_field_captures` using `field_path = /published_at` and the common presence-aware capture structure.
 
-- `subject_type = source`
-- `subject_id = <the corresponding v2 source_id>`
-- `temporal_role = source_publication_time`
-- `value_kind = datetime` with `datetime_value` for the 668 date-time strings
-- `value_kind = date` with `date_value` for the 190 date-only strings
+- The exact lexical value is retained in `parsed_value` and its raw-token digest/source locator are retained with the capture.
+- Date-only strings remain date-shaped strings; offset-aware datetime strings remain datetime-shaped strings. The exact lexical shape is not converted, rounded, timezone-normalized or upgraded.
+- The eight explicit null values remain explicit-null captures. An absent field remains absent and is not converted into null.
+- This mapping does not create a `timing_assertion`.
 
-All other value slots should be null, not inferred. Preserve the original lexical value in `original_wording` if the migration policy requires exact source-string preservation. `evidence_refs` must not be fabricated: the legacy source object's own URL is not, by itself, a v2 source-version, claim, or claim-source-link record. A separate approved evidence-linking policy is required.
+Under approved Decision 128, a normalized publication-time assertion is claim-only: it requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp and its URL alone cannot manufacture that evidence chain. The proposed raw capture preserves the source fact without asserting that the claim/evidence chain exists.
 
-For the eight explicit null values, do not create a timing assertion with an invented date. Preserve the explicit-null state in the legacy crosswalk/raw preservation record. This distinction must survive migration reporting.
-
-Do not map `published_at` to `source.created_at`, `source_version.recorded_at`, `source_observation.observed_at`, or `timing_assertion.recorded_at`. Those fields describe different events. The source schema's `created_at` is a v2 record-creation timestamp and requires an explicit migration-time policy; it is not recoverable from the legacy publication date.
+Do not map `published_at` to `source.created_at`, `source_version.recorded_at`, `source_observation.observed_at`, or `timing_assertion.recorded_at`. Those fields describe different events. The source schema's `created_at` is a v2 record-creation timestamp and requires a separate explicit migration-time policy; it is not recoverable from the legacy publication date.
 
 ## 5. Incident dates are a separate temporal subject
 

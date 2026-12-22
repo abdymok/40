@@ -104,7 +104,8 @@ class SourceRevisionIdentityAllocationTests(unittest.TestCase):
 
     def test_duplicate_revision_identity_pair_fails_closed(self):
         changed = copy.deepcopy(self.incidents)
-        changed[1]["revision_history"][0]["revision_id"] = changed[0]["revision_history"][0]["revision_id"]
+        index = next(i for i, item in enumerate(changed) if len(item.get("revision_history", [])) >= 2)
+        changed[index]["revision_history"][1]["revision_id"] = changed[index]["revision_history"][0]["revision_id"]
         with self.assertRaisesRegex(ValueError, "legacy incident/revision identity pairs must be unique"):
             build_manifests(
                 changed, self.skeleton, self.incident_manifest,

@@ -1,3 +1,19 @@
+## 22 December update — independent review scope recovered and pinned
+
+The Gmail review correspondence has been retrieved. Credis replied on 21 December 2026 at 15:59:55 UTC:
+
+> So, my assessment is PASS! I have reviewed items A thru D, and everything checks out.
+
+The review request covered the bounded A–D review of the 21 Dec revision-migration proposal and the exact artifact blob pins listed in `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md`. The central report blob `66792618ae9d33d41cbe2e1a7fa9b3e83c03599a`, review-status register, event-date crosswalk, semantic review record and design proposal still match their requested pins. The proposed revision-kind map and schema-completeness review have changed since the review; their current blobs are recorded in the review-scope note.
+
+This PASS is preserved and will not be requested again for the same A–D package. It does not cover the later 57-row gap register, the P609→P616 bridge, the ten-report candidate set, or the changed map/completeness-review blobs. Only those post-review deltas need independent review; no one is being asked to repeat the original review.
+
+The review record is now included in the ten-report source-pin report as PIN-012. A new blocking item `ISSUE-INDEPENDENT-REVIEW-DELTA` records the exact boundary and asks for review of only the post-review changes.
+
+GitHub Actions #2824 (`50988059145`) passed **86/86 steps**; PR validation #2825 (`50988066288`) passed; GitLab backup #8138 (`50988059080`) passed. The report-generation test confirms the review note is pinned and the delta issue is present.
+
+The refreshed ten-report candidate artifact is `p1-v2-blocked-migration-report-set`, ID `17517237105`; archive SHA-256 `8f820e403e372a92aa9d93c6e04a9bd1bc480d3ab62dece04f015170dd6a1f88`. It contains ten reports and 833 rows, 29 verified source pins and nine proposed-schema pins. RPT-07 now has 12 issue rows, including the review-scope delta. Compatibility remains 20 compatible, 0 incompatible, 19 not applicable and 3 not tested. Structural validation is PASS and source pins are VERIFIED, but all reports remain blocked, acceptance remains NOT_RUN, migration gate remains BLOCKED and certification remains NOT_RUN.
+
 ## 22 December update — pinned Black Square r3 browser/touch compatibility completed
 
 The current Black Square production r3 snapshot has now passed its existing Playwright browser suite, executed read-only from its exact production commit `0530001f8d730aebd1adfd81a145ce6c6d82f729`. No Black Square repository or production page was modified.

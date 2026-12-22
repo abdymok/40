@@ -1,3 +1,30 @@
+## Latest authoritative update — 22 December 2026, shared consumer preview generated
+
+Current branch head before this checkpoint: `6d258a2ccb53fff80655f718b7909e331bbd3b07`. PR #384 remains draft/open/unmerged.
+
+### Candidate consumer feed
+- Candidate workflow #18 SUCCESS; artifact ID `17552036679`: https://github.com/abdymok/40/actions/runs/51069425034.
+- Shared proposed preview feed for The Ladder and Black Square: `consumer-preview/p1-v2-shared-consumer-preview-0.1.0-proposed.json`.
+- Feed-contract tests PASS: 291 incidents, 866 metadata-only source references; D=666; A=NOT_COMPUTED; P=616 through 21 Dec, cumulative history PARTIAL, no per-incident P allocation.
+- Feed explicitly imports no legacy accepted-contribution value, creates no source versions or claim-source links, and creates no timing assertions. Contract status is `PROPOSED_NOT_FROZEN`; this is not a public feed or consumer release.
+- Compatibility report rows COMP-036 and COMP-039 now record the preview and data-contract test evidence. Both remain `not_tested` pending actual downstream integration and browser/touch tests. The exact six-incident / D=8 gap from Ladder r3 remains documented.
+
+### Current candidate/report state
+- Candidate set: 3,264 records (291 incidents / 866 sources / 375 revision annotations / 1,732 legacy mappings).
+- Ten reports: 848 rows; 38 source pins; 13 frozen target-contract pins. Candidate reports remain BLOCKED and report-specific acceptance remains NOT_RUN.
+- Source versions=0; claim-source links=0. URL-only sources remain metadata-only until exact preserved content and defensible capture provenance exist.
+- D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+### Validation at this head
+- Push validation #3712: SUCCESS.
+- PR validation #3713: SUCCESS.
+- GitLab backup #8686: SUCCESS.
+- Candidate workflow #18: SUCCESS, including the new D/A/P consumer preview and its five contract tests.
+
+Gates: G1 freeze CLOSED, source lineage open; G2 29 writers approved, execution NOT_RUN; G3 report acceptance NOT_RUN; G4 feed contract preview PASS but consumer integration/browser tests NOT_RUN; G5 synthetic safety prototypes PASS, production adapter/recovery NOT_RUN; G6 CLOSED; G7 OPEN. No production/canonical data, D/A/P, public export or downstream consumer release was changed.
+
+---
+
 ## Authoritative state — 22 December 2026, after freeze, consumer reconciliation and safety prototype
 
 Branch head at this checkpoint: `c254d86408111112927f2c678ccf751ec1bde53a`. PR #384 remains draft/open/unmerged.

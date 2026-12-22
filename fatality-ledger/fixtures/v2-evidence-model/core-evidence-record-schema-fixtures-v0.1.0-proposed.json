@@ -416,9 +416,9 @@
           "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
-          "locator_type": "not_available",
+          "locator_type": "page",
           "locator_value": "page 3",
-          "source_wording": "Synthetic source wording.",
+          "source_wording": null,
           "link_role": "supports",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic"

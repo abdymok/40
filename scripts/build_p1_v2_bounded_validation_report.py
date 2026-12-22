@@ -251,7 +251,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{references['fixtures_evaluated']} typed-reference cases; "
         f"{canonical_digest['fixtures_evaluated']} canonical JSON digest-profile cases; "
         f"{source_semantics['fixtures_evaluated']} source relationship/assessment semantic cases; "
-        f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} "
+        f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} ({source_semantics['outcome_counts']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "

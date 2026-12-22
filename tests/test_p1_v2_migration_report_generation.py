@@ -44,6 +44,8 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertEqual(revision_report["totals"]["initial_rows_accounted"], 291)
             self.assertEqual(revision_report["totals"]["initial_rows_in_review_status_register"], 249)
             self.assertEqual(revision_report["totals"]["initial_rows_in_residual_gap_register"], 42)
+            self.assertEqual(revision_report["totals"]["review_status_register_total"], 318)
+            self.assertEqual(revision_report["totals"]["residual_gap_register_total"], 48)
             self.assertEqual(revision_report["totals"]["non_initial_rows_total"], 75)
             self.assertEqual(revision_report["totals"]["non_initial_rows_in_review_status_register"], 69)
             self.assertEqual(revision_report["totals"]["non_initial_rows_in_residual_gap_register"], 6)

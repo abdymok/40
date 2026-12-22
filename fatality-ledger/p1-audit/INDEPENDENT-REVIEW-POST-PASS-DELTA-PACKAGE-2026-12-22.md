@@ -5,7 +5,7 @@
 **Prior review record:** `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-CREDIS-2026-12-22.md`.  
 **Prior scope:** the five bounded items in the earlier delta package (318-row status/note-only map update; schema/report/digest completeness; 48 residual-row preservation; P609→P616 bridge; ten blocked reports and synthetic results). Do not repeat that review.  
 **Current PR branch head:** `c31ddba4dcd483e46b1d18ff13173ff4e2667330`.  
-**Pre-response branch head:** `ba5f91805698` (the commit immediately preceding the commit that records Credis's PASS).  
+**Pre-response branch head:** `ba5f9180569866bff3c8c36a85d3d7c19555e597` (the commit immediately preceding the commit that records Credis's PASS).  
 **Scope:** material design, schema, mapping, preservation and validation changes made after the PASS. This package is not an authorization request.
 
 ## 1. Review boundary

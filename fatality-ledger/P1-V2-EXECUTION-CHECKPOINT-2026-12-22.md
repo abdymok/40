@@ -1,7 +1,7 @@
 ## Latest authoritative state — 22 December 2026 (supersedes earlier status summaries in this checkpoint)
 
-- Current verified PR #384 head: `c31ddba4dcd483e46b1d18ff13173ff4e2667330`.
-- GitHub Actions full push validation #3310: PASS, 93/93 steps. Pull-request validation #3311: PASS (48 executed steps passed; 43 conditional steps skipped). GitLab backup #8423: PASS.
+- Latest verified code/schema head before this documentation reconciliation: `332d113864f6a2992f63af2baad1bb535d115559`.
+- GitHub Actions full push validation #3312: PASS, 93/93 steps. GitLab backup #8424: PASS. The preceding PR validation #3311 passed 48 executed steps; 43 conditional steps were skipped.
 - The provisional mapping inventory is complete at 50/50: 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED, zero EXECUTED; all 50 have candidate target families and candidate target fields. Cardinality is fully specified at proposal level: 46 one-to-one, two variable one-to-many, two narrowly registered many-to-one raw-array groupings; zero undetermined.
 - The two many-to-one rules preserve nested legacy source-ID array items in the parent raw array at original source ordinals. They create no evidence references or source relationships. Semantic aggregation remains rejected.
 - Publication-time mapping is reconciled with Decision 128: preserve the exact legacy `published_at` value and presence state in `source.legacy_field_captures`, retaining date-versus-datetime lexical kind. Do not create a `timing_assertion` from a legacy timestamp alone. A normalized publication-time assertion requires a `publication_time` claim, linked timing assertion and exact source-version evidence lineage. No midnight, timezone or precision is inferred.
@@ -11,7 +11,7 @@
 - Synthetic evidence: 70/70 migration scenarios and 28/28 report-schema scenarios matched expected outcomes. The ten-report candidate set has 844 rows, 34 verified source pins and zero structural, semantic or cross-report validation issues in its latest generated artifact; all ten reports nevertheless remain BLOCKED as migration candidates and report-specific acceptance remains NOT_RUN.
 - D=666 documented deaths; P=616 published through 21 December, with historical P coverage still PARTIAL; A=NOT_COMPUTED. D/A/P remain separate.
 - Migration gate remains BLOCKED; independent migration certification NOT_RUN. No v2 target records have been generated; no mapping has been executed; no canonical ledger or production data has been mutated. PR #384 and parent PR #383 remain draft/open/unmerged.
-- A post-Credis-PASS delta package is prepared at `p1-audit/INDEPENDENT-REVIEW-POST-PASS-DELTA-PACKAGE-2026-12-22.md`; it has NOT been sent. It requests review only of later changes, not a repeat of the already completed review.
+- The post-Credis-PASS delta package is prepared at `p1-audit/INDEPENDENT-REVIEW-POST-PASS-DELTA-PACKAGE-2026-12-22.md`; it has NOT been sent. It requests review only of later changes, not a repeat of the already completed review.
 - Remaining gates include approval of the source-ID namespace and crosswalk policy; revision-annotation ID policy; final field/transformation approvals; production report acceptance; compatibility inventory/testing; production persistence, authorization/revocation, rollback/replay and backup/restore proof; independent review of post-PASS changes; and explicit authorization for merge, schema freeze and migration execution.
 
 

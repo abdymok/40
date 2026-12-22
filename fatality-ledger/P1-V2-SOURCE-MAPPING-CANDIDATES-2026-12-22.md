@@ -30,8 +30,8 @@ These are candidates only. The source schema's required fields, record IDs and s
 
 ## 3. Fields that must not be copied by resemblance
 
-- `/sources/*/source_id`: legacy values are descriptive identifiers (for example, `KRAMATORSK-05-UKRINFORM-2026-10-06`), while the proposed v2 `source_id` requires `src_<UUID>`. A deterministic, collision-resistant ID derivation and legacy-ID crosswalk are required. Blind copying is invalid.
-- `/sources/*/published_at`: the proposed `source` record has no `published_at` property. This is a distinct source-publication time and may require a `timing_assertion`; it must not be copied into retrieval time, source-version recording time or ledger-recording time.
+- `/sources/*/source_id`: legacy values are descriptive identifiers (for example, `KRAMATORSK-05-UKRINFORM-2026-10-06`), while the proposed v2 `source_id` requires `src_<UUID>`. A deterministic UUIDv5 derivation and exact legacy-ID crosswalk are proposed. Candidate namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc` is NOT APPROVED; no IDs have been generated. Blind copying is invalid.
+- `/sources/*/published_at`: preserve the exact value and presence state in `source.legacy_field_captures`, retaining date-versus-datetime lexical kind. Under Decision 128, do not create a `timing_assertion` without a `publication_time` claim and exact source-version evidence lineage. Do not copy it into retrieval time, source-version recording time or ledger-recording time.
 - `/sources/*/supports`: the legacy support labels are not v2 source IDs or source-version evidence references. They require a separately specified vocabulary/claim-link interpretation; preserve raw values and leave semantic mapping blocked.
 - `/sources/*/notes`: the proposed `source` schema has no equivalent notes field. Do not force notes into `title`, preserved wording or an assessment rationale without a separately approved semantic rule.
 

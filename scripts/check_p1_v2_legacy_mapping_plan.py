@@ -215,8 +215,8 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
                 add("MAP-057", base, "variable one-to-many requires the exact registered collection expansion rule and target")
             if any(k in row for k in ("destination_group_id", "destination_count", "destination_index")):
                 add("MAP-043", base, "variable one-to-many uses its cardinality_rule, not fixed destination group metadata")
-        elif any(k in row for k in ("destination_group_id", "destination_count", "destination_index", "cardinality_rule")):
-            add("MAP-043", base, "destination group or cardinality rule metadata is only valid for its matching one-to-many cardinality")
+        elif cardinality != "many_to_one" and any(k in row for k in ("destination_group_id", "destination_count", "destination_index", "cardinality_rule")):
+            add("MAP-043", base, "destination group or cardinality rule metadata is only valid for its matching one-to-many or registered raw-array many-to-one cardinality")
 
         if cardinality == "many_to_one":
             expected_group = MANY_TO_ONE_RAW_GROUP_RULES.get((family, pointer))

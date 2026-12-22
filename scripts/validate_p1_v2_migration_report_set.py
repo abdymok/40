@@ -74,9 +74,16 @@ def verify_source_pin(pin: dict[str, Any], root: Path) -> list[str]:
 
 
 def _row_errors(report: dict[str, Any]) -> list[str]:
-    errors = list(semantic_errors(report))
+    rows = report.get("rows")
+    if not isinstance(rows, list):
+        return ["rows must be an array"]
+    if not all(isinstance(row, dict) for row in rows):
+        return ["every report row must be an object"]
+    try:
+        errors = list(semantic_errors(report))
+    except Exception as exc:
+        errors = [f"semantic validation could not safely inspect malformed report: {exc}"]
     report_type = report.get("report_type")
-    rows = report.get("rows") or []
     ids = [row.get("row_id") for row in rows if isinstance(row, dict)]
     if len(ids) != len(set(ids)):
         errors.append("row_id is duplicated within report")
@@ -147,7 +154,9 @@ def validate_report_set(
         if report_id in report_ids:
             add("RPTSET-004", "error", report_type, "report_id is duplicated")
         report_ids.add(report_id)
-        run_ids.add(report.get("migration_run_id"))
+        run_id = report.get("migration_run_id")
+        if isinstance(run_id, str):
+            run_ids.add(run_id)
 
         validation_errors = sorted(error.message for error in validator.iter_errors(report))
         if validation_errors:
@@ -163,8 +172,16 @@ def validate_report_set(
         if report.get("row_count") != len(report.get("rows", [])):
             add("RPTSET-007", "error", report_type, "row_count does not equal rows length")
 
-        for pin in report.get("source_pins", []):
-            key = (pin.get("repository", ""), pin.get("path", ""))
+        source_pins = report.get("source_pins")
+        if not isinstance(source_pins, list):
+            source_pins = []
+        for pin in source_pins:
+            if not isinstance(pin, dict):
+                continue
+            repository, pin_path = pin.get("repository"), pin.get("path")
+            if not isinstance(repository, str) or not isinstance(pin_path, str):
+                continue
+            key = (repository, pin_path)
             identity = (pin.get("commit", ""), pin.get("blob_sha", ""), pin.get("byte_sha256", ""))
             prior = pin_index.get(key)
             if prior is not None and prior != identity:
@@ -180,10 +197,16 @@ def validate_report_set(
                 for message in pin_errors:
                     add("RPTSET-009", "error", report_type, f"{key[1]}: {message}")
 
-        blocking = [issue for issue in report.get("issues", []) if issue.get("blocking") is True]
-        if blocking and report.get("acceptance", {}).get("result") == "pass":
+        report_issues = report.get("issues")
+        if not isinstance(report_issues, list):
+            report_issues = []
+        blocking = [issue for issue in report_issues if isinstance(issue, dict) and issue.get("blocking") is True]
+        acceptance = report.get("acceptance")
+        if not isinstance(acceptance, dict):
+            acceptance = {}
+        if blocking and acceptance.get("result") == "pass":
             add("RPTSET-010", "error", report_type, "report claims acceptance PASS while blocking issues exist")
-        if report.get("status") == "complete" and report.get("acceptance", {}).get("result") != "pass":
+        if report.get("status") == "complete" and acceptance.get("result") != "pass":
             add("RPTSET-011", "error", report_type, "complete report must have acceptance result PASS")
 
     missing = sorted(set(REPORT_TYPES) - set(by_type))
@@ -207,7 +230,12 @@ def validate_report_set(
             for report in reports if isinstance(report, dict)
             for pin in report.get("source_pins", [])
         }
-        for row in by_type["source_pin_report"].get("rows", []):
+        pin_rows = by_type["source_pin_report"].get("rows")
+        if not isinstance(pin_rows, list):
+            pin_rows = []
+        for row in pin_rows:
+            if not isinstance(row, dict):
+                continue
             identity = (row.get("repository"), row.get("commit"), row.get("path"),
                         row.get("blob_sha"), row.get("byte_sha256"))
             if identity not in envelope_pins:

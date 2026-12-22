@@ -1,6 +1,6 @@
 # P1 v2 incident target-ID allocation policy — proposal — 22 December 2026
 
-Status: RECOMMENDATION ONLY / NOT APPROVED / NOT ALLOCATED
+Status: DESIGN POLICY APPROVED 2026-12-22 / NOT ALLOCATED
 Scope: proposal branch PR #384 only
 Pinned source: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`
 Pinned source file: `fatality-ledger/incidents.json`
@@ -37,3 +37,13 @@ Thus the allocation is reproducible from the persisted manifest and transaction 
 ## Decision requested later
 
 Approve or reject the one-time UUIDv4-plus-committed-manifest policy as the incident primary-ID allocation method. Until then, `target_incident_entity_id` remains null and allocation status remains `PENDING_SEPARATE_AUTHORIZATION`.
+
+## Maintainer approval — 22 December 2026
+
+Approved by the maintainer in the project conversation on 22 December 2026.
+
+- APPROVED: one-time opaque UUIDv4 incident primary-ID allocation policy, with a single all-or-nothing allocation transaction and a committed 291-row manifest used for every replay.
+- APPROVED: two-assertion event-time supersession chain for each of the nine audited date corrections (18 planned assertions; nine active corrected dates).
+- This approves the design policies only. It does not authorize allocating IDs, generating target records, running a migration, modifying canonical data, changing D/A/P, freezing schemas, merging PR #384, or publishing.
+- Incident ID allocation remains separately gated pending explicit execution authorization and completion of schema/field-mapping approval.
+- Timing assertion IDs and target records remain ungenerated pending the same downstream construction and execution gates.

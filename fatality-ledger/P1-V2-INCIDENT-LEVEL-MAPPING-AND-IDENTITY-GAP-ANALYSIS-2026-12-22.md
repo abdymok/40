@@ -70,7 +70,7 @@ No injury field is present in this source-field inventory. No injury field, coho
 | `/incident_date` | `timing_assertion`: subject incident, temporal role `event_time`, value kind `date` | 291 date strings. Requires incident identity resolution and date-correction lineage; do not invent a time. |
 | `/incident_description` | Candidate `claim` with proposition type `other` | Preserve exact wording and source links; one-claim-per-incident policy and assessment requirements remain to be approved. |
 | `/location` and its components | Candidate `claim` with proposition type `location`; preserve each original component and presence state in the legacy mapping/raw capture | No dedicated structured location record or location component fields exist in the listed target families. Do not flatten away field names, nulls, or distinctions. |
-| `/documented_deaths` | Candidate `count_cohort.quantity`, with appropriate count partition and evidence lineage | Aggregate D only. Do not manufacture person-level fatality units from aggregate counts. Preserve D separately from A and P. |
+| `/documented_deaths` | `incident.legacy_field_captures`, raw aggregate preservation only | Do not create count_cohort records, allocate counts to partitions, manufacture person-level fatality units, or treat D as A. Any future count-cohort semantic mapping is a separate approval gate. |
 | `/scope_classification` | Candidate `claim` with proposition type `civilian_status`, retaining the exact legacy label | `scope_decision.status` means pending/adjudicated workflow state, not the legacy scope category. Do not map one directly to the other. |
 | `/evidence_classification` | No direct target field identified | `claim_assessment.status` (supported/disputed/superseded/unresolved) is not an evidence-composition label. Preserve raw value until semantics are approved. |
 | `/last_verified_date` | No direct temporal role identified | It is a verification date, not event time, source publication time, retrieval time, or ledger-recording time. Preserve raw value; do not relabel it. |
@@ -84,14 +84,13 @@ The current 50-template plan remains PROPOSED / NOT_RUN:
 - Incident templates: 33 total, 13 blocked, 20 provisional.
 - Revision templates: 9 total, 1 blocked, 8 provisional.
 - Source templates: 8 total, 2 blocked, 6 provisional.
-- Overall after the approved incident-entity and source raw-capture proposals: 1 blocked, 49 provisional, zero confirmed, zero executed mappings.
+- Overall after the approved incident-entity and source raw-capture proposals: zero blocked, 50 provisional, zero confirmed, zero executed mappings.
 
-The aggregate-death template remains blocked:
-- `/documented_deaths`
+The aggregate-death template is now provisional as raw preservation only; it is not a count-cohort or person-level mapping.
 
 The following eleven incident templates are now provisional as raw-preservation-only candidates: `/incident_id` targets `incident.legacy_identity.legacy_incident_id` in the exact pinned crosswalk; `/incident_description`, `/last_verified_date`, `/location`, `/location/country`, `/location/district`, `/location/region`, `/location/settlement`, `/scope_classification`, `/evidence_classification`, `/sources/*/supports`, and `/sources/*/supports/*` target `incident.legacy_field_captures`, one capture per source-field occurrence. The legacy `revision_type` template is also provisional against `revision_annotation.legacy_revision_type_raw`. These are unapproved candidates, not semantic mappings or transformations. They preserve raw values and presence states only.
 
-The source-family support templates (`/supports` and `/supports/*`) are now provisional raw-preservation candidates on `source.legacy_field_captures`; no evidence-link interpretation is permitted. The only blocked template is incident `/documented_deaths`, pending the separate aggregate count-cohort, partition and D-basis decision. No mapping is confirmed or executed.
+The source-family support templates (`/supports` and `/supports/*`) are provisional raw-preservation candidates on `source.legacy_field_captures`; no evidence-link interpretation is permitted. There are no blocked templates, but all 50 remain provisional and unexecuted. Semantic count-cohort mapping for `/documented_deaths` remains unapproved. No mapping is confirmed or executed.
 
 ## 5. Next decision package
 

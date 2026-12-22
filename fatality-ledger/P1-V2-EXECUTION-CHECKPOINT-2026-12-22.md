@@ -3,14 +3,16 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Last verified code checkpoint:** `4520fb32454c42cdd4e1d09f73fd10eb2e717345`
+**Latest branch checkpoint (documentation-only refresh):** `0fca36570b5c3c59c4c34824174ae4309c9861b4`  
+**Last verified implementation checkpoint:** `4520fb32454c42cdd4e1d09f73fd10eb2e717345`
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2357**: passed, all **39 workflow stages**.
-- GitLab backup run **#7862**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17505336828`.
-- Artifact SHA-256: `978c184798b0abc53efbc2f825ad3b3da94669c66e6f4ffd66f356ad3161ba84`.
+- GitHub Actions validation run **#2358**: passed; its `validate` job completed successfully.
+- GitLab backup run **#7863**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17505880363`.
+- Artifact SHA-256: `f2dca3e82de756abb835ea52438946a66f091621b7e95ebea819d61dc7fa7db7`.
+- The prior implementation checkpoint also passed GitHub Actions run #2357 (39 workflow stages) and GitLab backup #7862.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 
 ## Executed bounded work

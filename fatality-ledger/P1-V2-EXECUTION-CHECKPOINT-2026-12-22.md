@@ -5,6 +5,17 @@
 ### Full report generation and synthetic acceptance run — 22 December
 ### Compatibility-count correction and clean rerun — 22 December
 ### v0.3 timing and D/A/P arithmetic semantic coverage — 22 December
+### 48-row residual revision disposition proposal and CI integration — 22 December
+
+- Created `fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv` and its explanatory note. The proposal covers all 48 residual rows exactly once: 42 initial-history rows and six later revisions.
+- The 42 initial rows are proposed as initial records, not count revisions. P crosswalk: 37 identities already represented through P609 (no new P increment assigned from their raw initial values); five identities in the P609→P616 bridge contribute +7 (1+2+1+2+1).
+- The six later rows are source-evidence reviewed and supported, with proposed classifications: three same-incident toll/recovery updates, two delayed deaths and one site-attribution/manual-type-review increment. Their historical P increments total +7 and are already represented in existing checkpoint history; this is distinct from the separate P609→P616 +7.
+- Every proposal row retains source-register status `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION` and `disposition_state=PROPOSED_NOT_APPLIED`. The 42-row P crosswalk is not represented as source-content review. No source register or canonical data was changed.
+- Added unit tests for exact 48-row coverage, 42/6 partition, five bridge identities/+7, 37 through-P609 identities, six reviewed later rows/+7 and non-mutation. Wired the test into the proposal-branch workflow and renamed the report fixture execution step to 28 scenarios.
+- Full GitHub Actions run #2925 (ID `50998549940`) passed 87/87 steps; GitLab backup #8195 (ID `50998549947`) succeeded. The new 48-row proposal test passed.
+- The v0.3 report fixture artifact (ID `17520908749`) again matched 28/28 outcomes (13 PASS / 15 REJECT; zero mismatches); pack remains NOT_RUN. Latest report-set artifact (ID `17521596586`) validated 10/10 reports with zero schema errors, zero semantic errors and zero cross-report issues; SHA-256 `69ec0ca931553639bd812a4d494d9870598793944c895a91591fb7f2af2c0bdc`. Gate remains BLOCKED; certification NOT_RUN; production_data_mutated=false.
+- Formal disposition application and independent review of this new proposal remain open. No D/A/P or public output changed.
+
 
 - Preserved the v0.2.0 fixture pack unchanged and created a versioned v0.3.0 pack with four additional scenarios (MRPT-025–MRPT-028). The new pack remains `execution_status=NOT_RUN`; execution evidence is separate and the runner does not mutate the pack.
 - Extended the synthetic report-fixture runner to validate RPT-08 temporal value-kind consistency: date-only values, offset-aware datetimes, interval endpoints/order and explicit unknown values. Contradictory typed values are rejected.

@@ -22,8 +22,8 @@ Git blob IDs below are exact Git object IDs from the named commits. Sizes are by
 
 | Path | Git blob ID | Bytes |
 |---|---|---:|
-| `fatality-ledger/incidents.json` | `da015629f6fa6bcf0eef056696ce48c92d430619` | verified from tree at pinned commit |
-| `fatality-ledger/incident-ledger.csv` | `67969f2cdee6202a91faec0badad3044af75233e` | verified from tree at pinned commit |
+| `fatality-ledger/incidents.json` | `da015629f6fa6bcf0eef056696ce48c92d430619` | 1,012,049 |
+| `fatality-ledger/incident-ledger.csv` | `67969f2cdee6202a91faec0badad3044af75233e` | 268,574 |
 
 Observed rows: 285 in each representation. D sum: 658 in each representation. P checkpoint: 608, as recorded in the migration contract's historical export baseline. A: NOT_COMPUTED.
 

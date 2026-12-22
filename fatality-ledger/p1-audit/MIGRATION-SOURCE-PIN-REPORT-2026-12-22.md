@@ -8,11 +8,11 @@ Status: prepared, read-only, review pending. This report pins three distinct sna
 |---|---|---:|---:|---:|---|
 | Historical export baseline, before Berislav addition | `54171041605f9c8273268714664a86a89139b30e` | 285 | 658 | 608 | NOT_COMPUTED |
 | Migration-contract source snapshot | `813c45758ad3189427a41ec732064dcecc67ecba` | 286 | 659 | 609 through 20 December 2026 | NOT_COMPUTED |
-| Later current `main` snapshot | `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | Last separately pinned checkpoint remains 609 through 20 December 2026; no later P checkpoint is pinned here | NOT_COMPUTED |
+| Later current `main` snapshot | `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | Current Method page and chronology dashboard publish P=616 through 21 December; the structured P inventory remains crosswalked through 609 through 20 December, with the 609→616 crosswalk pending | NOT_COMPUTED |
 
 D was calculated independently by summing the `documented_deaths` field in `incidents.json` and the `documented_deaths` column in `incident-ledger.csv`. Both representations agree at each snapshot. P is not calculated from D or from the CSV; it is taken only from the separate P-checkpoint/crosswalk evidence listed below. A is deliberately not inferred or calculated in this report.
 
-The current `main` snapshot is newer than the migration-contract snapshot. Its D total is 666, while the last separately evidenced P checkpoint remains 609 through 20 December. The later documented deaths must not be presumed to have entered P. A refreshed P checkpoint and a new source pin are required before any future migration dry-run is treated as current.
+The current `main` snapshot is newer than the migration-contract snapshot. Its D total is 666. The current Method page and chronology dashboard publish P=616 through 21 December, but the pinned structured P inventory still ends at P=609 through 20 December. The published 609→616 increase comprises Artur Avagyan (+1, incident dated 20 Dec) and six deaths in four incidents on 21 Dec; the disputed third Sloviansk utility worker is excluded. Treat P=616 as a published page claim with row-level crosswalk pending, and P=609 as the last fully crosswalked checkpoint. A remains NOT_COMPUTED.
 
 ## 2. Canonical source file pins
 
@@ -43,7 +43,7 @@ Observed rows: 286 in each representation. D sum: 659 in each representation. Th
 | `fatality-ledger/incidents.json` | `d3d14459599ef778f5c869629a47695444918567` | 1,027,660 |
 | `fatality-ledger/incident-ledger.csv` | `6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9` | 272,935 |
 
-Observed rows: 291 in each representation. D sum: 666 in each representation. No later P checkpoint is included in this report; the last separately pinned P checkpoint is 609 through 20 December. A: NOT_COMPUTED.
+Observed rows: 291 in each representation. D sum: 666 in each representation. Current Method/Chronology pages publish P=616 through 21 December; the current P checkpoint inventory remains 609 through 20 December and contains no 609→616 rows. P=616 is published but partially reconciled pending the row-level crosswalk. A: NOT_COMPUTED.
 
 ## 3. P and migration-evidence pins
 
@@ -62,7 +62,7 @@ The following audit artifacts are pinned at migration-contract commit `813c45758
 | `NULL-EFFECTIVE-DATE-CLASSIFICATION-2026-12-21.csv` | `ed2f1c2de5e64a1679d8b2eb535437b850d9174d` | 59,543 |
 | `INITIAL-RECORD-CROSSWALK-2026-12-21.csv` | `5aafebea5f9df1047b46b7c59736753132f05e53` | 148,802 |
 
-The P audit supports the 608→609 bridge and the contract's reviewed P1 allocation inputs. It does not establish a P increment for the later main-head additions. The P1 constraints remain: nine candidates, D=53; eight partial and one full inclusion; P=39/14 split; two P-membership indeterminacies; and the separate Kyiv attribution exception. No victim identities or missing P memberships are inferred.
+The pinned P audit supports the 608→609 bridge and the contract's reviewed P1 allocation inputs. The current-main Method page separately publishes P=610 through 20 Dec and P=616 through 21 Dec, but the current 223-row P checkpoint inventory still ends at 609 and has no 609→610 or 610→616 rows. The seven published additions are Artur Avagyan (+1) and six deaths in four incidents on 21 Dec; the disputed third Sloviansk utility worker is excluded. This later page claim remains partially reconciled for migration until a row-level crosswalk and refreshed inventory are prepared. The P1 constraints remain: nine candidates, D=53; eight partial and one full inclusion; P=39/14 split; two P-membership indeterminacies; and the separate Kyiv attribution exception. No victim identities or missing P memberships are inferred.
 
 ## 4. Read-only checks performed
 
@@ -77,3 +77,12 @@ The P audit supports the 608→609 bridge and the contract's reviewed P1 allocat
 This report is source pinning only. It does not establish full incident-preservation reconciliation, validate all 69 implicit revision rows or 61 null effective-date rows, complete all ten required reports, execute the migration, prove rollback, certify the v2 graph, prove storage-layer append-only behavior or authorize any canonical update.
 
 Before a migration dry-run, the source pin must be refreshed to the exact then-current source commit, the later P checkpoint (if any) must be separately evidenced, A must be calculated only under its own approved acceptance rules, and the report must receive independent review. No production data, D/A/P value or public output was changed in preparing this report.
+
+
+## Current-main publication check after the pinned P inventory
+
+- Current-main `method/index.html` blob: `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`; it publishes P=610 through 20 Dec and P=616 through 21 Dec.
+- Current-main `articles/critical-infrastructure-damage.html` blob: `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`; the dashboard displays ≥616.
+- Current-main `fatality-ledger/p1-audit/P-CHECKPOINT-INVENTORY-2026-12-21.csv` blob: `be635bd113f33b4ae7e4afb531ae60e9b518e506`; 223 data rows, with the latest transition still 608→609 through 20 Dec.
+
+The P=616 public page claim is not discarded, but it is not represented as a fully reconciled structured checkpoint in this migration inventory. The last fully crosswalked P remains 609 through 20 Dec. RPT-09 carries both facts and marks the later published figure partially reconciled.

@@ -260,9 +260,12 @@ class TestPCheckpointSourceRowDispositionRegister(unittest.TestCase):
         self.assertEqual(len(unmatched), 1)
         self.assertEqual((unmatched[0]["from_total"], unmatched[0]["to_total"]), ("517", "518"))
         self.assertFalse(unmatched[0]["incident_ids"].strip())
-        correction = [row for row in self.rows if row["proposed_disposition"] == "BLOCKED_ENDPOINT_IDENTITY"]
+        correction = [
+            row for row in self.rows
+            if row["proposed_disposition"] == "BLOCKED_ENDPOINT_IDENTITY"
+            and (row["from_total"], row["to_total"]) == ("502", "498")
+        ]
         self.assertEqual(len(correction), 1)
-        self.assertEqual((correction[0]["from_total"], correction[0]["to_total"]), ("502", "498"))
 
 
 

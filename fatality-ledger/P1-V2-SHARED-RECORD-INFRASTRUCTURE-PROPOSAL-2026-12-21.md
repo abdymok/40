@@ -26,7 +26,7 @@ Identifier: `issue_event_id`, prefix `issev_` + canonical lowercase UUID.
 | `issue_event_id` | string | yes | Stable, unique, never reused. |
 | `issue_id` | string | yes | Existing `iss_` identity. |
 | `sequence` | integer | yes | Positive, contiguous within one issue, beginning at 1. |
-| `event_kind` | string | yes | Versioned vocabulary: `opened`, `triaged`, `materiality_changed`, `gate_scope_changed`, `evidence_added`, `resolution_proposed`, `resolved`, `reopened`, `superseded`. |
+| `event_kind` | string | yes | Versioned vocabulary under Decision 157: `opened`, `triaged`, `evidence_added`, `resolved`, `reopened`. Each kind has exactly one corresponding strict payload shape; no generic patch or additional event kind is accepted in this release. |
 | `occurred_at` | string or null | yes | RFC 3339 timestamp if evidenced; null only for unknown historical event time. |
 | `recorded_at` | string | yes | Ledger recording time; not substituted for occurred_at. |
 | `actor_id` | string or null | yes | Authenticated actor if known; historical unknown remains null and is flagged where material. |
@@ -34,7 +34,7 @@ Identifier: `issue_event_id`, prefix `issev_` + canonical lowercase UUID.
 | `change` | object | yes | Event-specific typed payload describing only fields changed; must not be an untyped arbitrary patch. |
 | `evidence_refs` | array[string] | yes | Evidence/decision references supporting the event; empty only for a purely procedural event with rationale in change payload. |
 | `rationale` | string | yes | Reason for the state transition. |
-| `event_hash` | string or null | yes | SHA-256 over canonical event content excluding this field; null only before hash computation in authoring fixtures. |
+| `event_hash` | string or null | yes | Digest under `RFC8785-JCS-SHA256-v1`, excluding this digest field from its preimage; null only in pre-persistence draft/synthetic fixtures. Persisted events require a verified digest. |\n| `event_hash_profile` | string | yes | Exact literal `RFC8785-JCS-SHA256-v1`, including when the draft/synthetic event hash is null. |
 
 ### 1.3 Issue-event invariants
 
@@ -42,12 +42,12 @@ Identifier: `issue_event_id`, prefix `issev_` + canonical lowercase UUID.
 2. Event sequence is contiguous and prior_event_id points to the immediately preceding event for the same issue. No branches, cycles, gaps or cross-issue links.
 3. Events are append-only. Corrections are represented by a later corrective event, never by mutation/deletion of an earlier event.
 4. `resolved` requires resolution evidence or an explicit decision reference and a reasoned resolution payload. `reopened` requires new evidence or an identified failure of the prior resolution.
-5. `superseded` requires a reference to the replacement issue; it does not erase the superseded issue or its history.
+5. Issue supersession is represented by a new issue identity with explicit `supersedes_issue_id` lineage and its own sequence-1 `opened` event; there is no `superseded` issue-event kind in the Decision 157 vocabulary. The prior issue and event history remain intact.
 6. A projection is valid only when it is derived from the unique terminal event. A stored projection that disagrees with replay is invalid.
 7. Event occurrence time and ledger recording time are separate. Missing historical occurrence time remains null; it is not backfilled from recorded_at.
 8. Issue events do not themselves adjudicate a claim, decide scope, allocate deaths, change D/A/P, or authorize migration/release.
-9. A materiality/gate change must explicitly state old and new values and rationale. Gate removal cannot be inferred from issue resolution without the resolving event's explicit payload.
-10. Event hash canonicalization and actor authentication depend on the shared integrity/security contracts and remain prerequisites to production use.
+9. Decision 157's five event kinds do not define a post-opening materiality or affected-gate mutation payload. Those fields are fixed by the `opened` event for this release; a changed issue scope must be represented through explicit issue supersession, not by mutating the projection. Any additional event kind or payload requires a separately approved decision and schema revision.
+10. Persisted event hashes use the approved RFC 8785 JCS / SHA-256 profile and identify it in `event_hash_profile`; a null hash is allowed only before persistence. Hash verification does not establish actor authenticity, authority or authorization. Actor authentication and storage-layer immutability remain prerequisites to production use.
 
 ## 2. Vocabulary registry
 
@@ -125,8 +125,8 @@ These are scenario requirements, not executed tests. Stable error codes, exact J
 
 ## 6. Open decisions / dependencies
 
-1. Define event payload schemas per event_kind; arbitrary JSON patch payloads are prohibited.
-2. Define canonical serialization, event hashing, actor authentication and storage-layer immutability.
+1. Decision 157 freezes five event kinds and their strict payload shapes; the proposed JSON Schema now binds kind to payload. Any post-opening materiality/gate change beyond explicit issue supersession remains outside this release and requires a separately approved extension.
+2. Implement and independently verify canonical event hashing under `RFC8785-JCS-SHA256-v1`, actor authentication and storage-layer immutability.
 3. Define whether all legacy issue states can be reconstructed from evidence or must begin with an explicit legacy-import event and unknown prior history.
 4. Decide whether source publication time remains a source-level projection or is represented solely by claims.
 5. Add the required new fixture pack and exact error-code catalogue; encode and execute only in a separately authorized test implementation phase.
@@ -201,3 +201,14 @@ Relationship records do not automatically downgrade claims, determine claim asse
 The maintainer approved separate, scoped and reasoned source assessments. Authority means contextual competence/standing for the subject; reliability means demonstrated dependability for the relevant information and scope; independence means separate evidentiary origin for the source pair and proposition. These dimensions are not proxies for one another.
 
 A proposed append-only `source_assessment` record captures dimension, typed subject references, explicit scope, qualitative conclusion, status, evidence, rationale, assessor and supersession. No numeric/ordinal scores, star ratings, universal rankings, fixed source-count thresholds or automatic trusted-source lists are permitted. Independence assessments must use relevant source-relationship evidence; an absent relationship record does not prove independence. A source assessment never automatically decides claim status or changes D/A/P. The tranche-1 successor §16 specifies the proposed field contract.
+
+## 11. Decision 157–159 reconciliation — 22 December 2026
+
+This section supersedes conflicting earlier wording in §§1.2–1.3 and §6.
+
+- The only approved issue-event kinds are opened, triaged, evidence_added, resolved and reopened. The earlier nine-kind list (including materiality_changed, gate_scope_changed, resolution_proposed and superseded) is withdrawn for this schema release.
+- Each kind has one strict payload shape, now enforced by the proposed structural schema and the bounded semantic checker. A mismatched kind/payload is rejected.
+- An issue history has exactly one opened event at sequence 1. Reopening must identify the exact preceding resolution event. Issue supersession uses a new issue identity and explicit supersedes_issue_id lineage; it is not an issue_event kind.
+- Materiality and affected-gate values are established by the opened event. The approved five-kind vocabulary has no post-opening mutation payload; any such extension requires a separately approved decision and schema revision. Do not mutate the issue projection outside the event history.
+- event_hash_profile is required and equals RFC8785-JCS-SHA256-v1. Persisted issue events require a verified digest; null is limited to pre-persistence draft/synthetic fixtures. Digest profile identity is retained even when a draft digest is null.
+- The five-kind event vocabulary and field/payload correspondence are approved design and bounded fixture-tested; durable append-only persistence, authenticated actor identity and full production-history replay remain unimplemented and NOT_RUN.

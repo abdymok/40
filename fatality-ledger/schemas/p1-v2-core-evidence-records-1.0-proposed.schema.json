@@ -186,14 +186,15 @@
         },
         "legacy_field_captures": {
           "type": "array",
-          "description": "Presence-aware raw legacy source fields that have no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links.",
+          "description": "Presence-aware raw legacy source fields with no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links and preserve legacy publication-time values without creating claims or timing assertions.",
           "items": {
             "type": "object",
             "properties": {
               "field_path": {
                 "enum": [
                   "/supports",
-                  "/supports/*"
+                  "/supports/*",
+                  "/published_at"
                 ]
               },
               "capture": {
@@ -322,7 +323,8 @@
               "field_path",
               "capture"
             ],
-            "additionalProperties": false
+            "additionalProperties": false,
+            "description": "Presence-aware raw legacy source fields with no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links and preserve legacy publication-time values without creating claims or timing assertions."
           }
         }
       },

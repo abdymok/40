@@ -338,7 +338,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         or row.get("disposition") != "PRESERVE_WITHOUT_CLASSIFICATION"
         for row in revision_gaps
     ):
-        raise ValueError("Revision coverage gap register must retain exactly 57 unreviewed, unassigned rows")
+        raise ValueError("Revision coverage gap register must retain exactly 48 residual unreviewed, unassigned rows")
     null_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['null_dates']}"])
     partial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['partial']}"])
     p_inventory = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_inventory']}"])

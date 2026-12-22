@@ -94,6 +94,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_semantics.py'
       - name: Run incident identity merge/split semantic subset
         run: python scripts/check_p1_v2_incident_identity_semantics.py
+      - name: Test claim and assessment lineage semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_claim_lineage_semantics.py'
+      - name: Run claim and assessment lineage semantic subset
+        run: python scripts/check_p1_v2_claim_lineage_semantics.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
       - name: Test bounded validation-run report builder

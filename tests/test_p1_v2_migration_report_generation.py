@@ -51,7 +51,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertEqual(exceptions["row_count"], 11)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
-            self.assertIn("57-row gap register", revision_issue["unknown_or_conflict"])
+            self.assertIn("remaining 57 source revisions across 51 incidents", revision_issue["unknown_or_conflict"])
             self.assertIn("249 initial-record rows are separately accounted for", revision_issue["unknown_or_conflict"])
             self.assertTrue(any("REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv" in ref
                                 for ref in revision_issue["evidence_refs"]))

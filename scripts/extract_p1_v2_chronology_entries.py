@@ -212,6 +212,8 @@ def extract_dataset(
     source_files: list[dict[str, Any]] = []
     entries: list[dict[str, Any]] = []
     archive_ids: dict[str, set[str]] = {}
+    archive_index_count = 0
+    unindexed_archive_articles: list[dict[str, str]] = []
 
     page_specs = [(path, index, "monthly_archive") for path, index in ARCHIVE_SOURCES]
     page_specs.append((CURRENT_SOURCE, None, "current_page"))
@@ -274,15 +276,26 @@ def extract_dataset(
         if index_path:
             index_raw = (repo_root / index_path).read_bytes()
             index_doc = json.loads(index_raw.decode("utf-8"))
-            expected_ids = {item["id"] for items in index_doc.values() for item in items}
+            index_rows = [item for items in index_doc.values() for item in items]
+            index_by_id = {item["id"]: item for item in index_rows}
+            expected_ids = set(index_by_id)
             actual_ids = {item["chronology_entry_id"] for item in page_entries}
-            if expected_ids != actual_ids:
-                missing = sorted(expected_ids - actual_ids)
-                extra = sorted(actual_ids - expected_ids)
+            missing = sorted(expected_ids - actual_ids)
+            if missing:
                 raise ValueError(
-                    f"archive index/article mismatch for {page_path}: "
-                    f"missing={missing[:5]} extra={extra[:5]}"
+                    f"archive index references missing articles in {page_path}: {missing[:10]}"
                 )
+            extras = sorted(actual_ids - expected_ids)
+            for item in page_entries:
+                index_item = index_by_id.get(item["chronology_entry_id"])
+                item["archive_index_status"] = "INDEXED" if index_item else "ARTICLE_PRESENT_NOT_INDEXED"
+                item["archive_index_entry"] = index_item
+                if index_item is None:
+                    unindexed_archive_articles.append({
+                        "source_file_path": page_path,
+                        "chronology_entry_id": item["chronology_entry_id"],
+                    })
+            archive_index_count += len(index_rows)
             source_files.append({
                 "path": index_path,
                 "role": "monthly_archive_index",
@@ -290,7 +303,7 @@ def extract_dataset(
                 "byte_sha256": hashlib.sha256(index_raw).hexdigest(),
                 "byte_length": len(index_raw),
             })
-            archive_ids[page_path] = expected_ids
+            archive_ids[page_path] = actual_ids
         entries.extend(page_entries)
 
     ids = [entry["chronology_entry_id"] for entry in entries]
@@ -319,14 +332,18 @@ def extract_dataset(
         "counts": {
             "total_entries": len(entries),
             "monthly_archive_entries": sum(len(ids) for ids in archive_ids.values()),
+            "monthly_archive_index_entries": archive_index_count,
+            "archive_articles_not_in_index": len(unindexed_archive_articles),
             "current_page_entries": len(entries) - sum(len(ids) for ids in archive_ids.values()),
             "in_scope_date_candidates": len(in_scope),
             "outside_scope_date_candidates": len(out_scope),
             "unresolved_date_candidates": len(unresolved),
             "entries_with_source_links": sum(bool(entry["source_links"]) for entry in entries),
         },
+        "unindexed_archive_articles": unindexed_archive_articles,
         "entries": entries,
         "limitations": [
+            "Monthly archive HTML is treated as the article source of record for extraction; its JSON index is an auxiliary navigation index and may omit article entries. Missing index entries are retained and explicitly listed.",
             "This extraction preserves chronology entries and their linked URLs; it does not classify every entry as infrastructure damage.",
             "Article IDs are stable source-entry identities, not canonical incident identities.",
             "A chronology entry may describe multiple incidents or a multi-location summary; no one-to-one incident mapping is inferred.",

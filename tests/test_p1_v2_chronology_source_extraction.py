@@ -14,12 +14,26 @@ class ChronologySourceExtractionTests(unittest.TestCase):
 
     def test_all_source_articles_are_extracted_and_indexed(self):
         counts = self.dataset["counts"]
-        self.assertEqual(counts["total_entries"], 681)
-        self.assertEqual(counts["monthly_archive_entries"], 629)
+        self.assertEqual(counts["total_entries"], 687)
+        self.assertEqual(counts["monthly_archive_entries"], 635)
+        self.assertEqual(counts["monthly_archive_index_entries"], 629)
+        self.assertEqual(counts["archive_articles_not_in_index"], 6)
         self.assertEqual(counts["current_page_entries"], 52)
-        self.assertEqual(counts["in_scope_date_candidates"], 676)
+        self.assertEqual(counts["in_scope_date_candidates"], 682)
         self.assertEqual(counts["outside_scope_date_candidates"], 5)
         self.assertEqual(counts["unresolved_date_candidates"], 0)
+
+    def test_archive_index_gaps_are_preserved_not_dropped(self):
+        self.assertEqual(len(self.dataset["unindexed_archive_articles"]), 6)
+        unindexed = {row["chronology_entry_id"] for row in self.dataset["unindexed_archive_articles"]}
+        self.assertEqual(unindexed, {
+            "2026-12-13-zhytomyr-city-power-outage",
+            "2026-12-13-chernihiv-region-power-outage-67000",
+            "2026-12-13-ivano-frankivsk-warehouse-fire",
+            "2026-12-12-bridge-status-kyiv-kaniv-zaporizhia",
+            "2026-12-12-zaporizhia-voznesenivskyi-strike-one-injured",
+            "2026-12-12-dnipro-parking-lot-drone-strike",
+        })
 
     def test_article_ids_are_unique_and_date_candidates_are_preserved(self):
         entries = self.dataset["entries"]

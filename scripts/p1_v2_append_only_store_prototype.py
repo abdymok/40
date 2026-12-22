@@ -11,7 +11,7 @@ import hashlib
 import json
 import sqlite3
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable
 
 from scripts.p1_v2_digest import canonical_json_bytes
 
@@ -150,7 +150,13 @@ class AppendOnlySQLiteStore:
     def append(self, record: dict[str, Any]) -> dict[str, Any]:
         return self.append_batch([record])[0]
 
-    def append_batch(self, records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
+    def append_batch(
+        self,
+        records: Iterable[dict[str, Any]],
+        *,
+        transaction_guard: Callable[[sqlite3.Connection], None] | None = None,
+        transaction_audit: Callable[[sqlite3.Connection, list[dict[str, Any]]], None] | None = None,
+    ) -> list[dict[str, Any]]:
         batch = list(records)
         if not batch:
             return []
@@ -183,6 +189,8 @@ class AppendOnlySQLiteStore:
         emitted = []
         try:
             self.connection.execute("BEGIN IMMEDIATE")
+            if transaction_guard is not None:
+                transaction_guard(self.connection)
             last = self.connection.execute(
                 "SELECT sequence, event_hash FROM event_log ORDER BY sequence DESC LIMIT 1"
             ).fetchone()
@@ -229,6 +237,8 @@ class AppendOnlySQLiteStore:
                 })
                 sequence += 1
                 previous_hash = event_hash
+            if transaction_audit is not None:
+                transaction_audit(self.connection, emitted)
             self.connection.execute("COMMIT")
             return emitted
         except Exception:

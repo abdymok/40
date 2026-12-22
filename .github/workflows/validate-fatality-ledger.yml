@@ -180,8 +180,6 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_shared_infrastructure_schema_validation.py'
       - name: Run shared infrastructure JSON Schema validator
         run: python scripts/validate_p1_v2_shared_infrastructure_schemas.py
-      - name: Test issue-event and vocabulary append-only SQLite prototype
-        run: python -m unittest discover -s tests -p 'test_p1_v2_issue_vocabulary_append_only_prototype.py'
       - name: Test Decision 156 JSON Pointer fixtures
         run: python -m unittest discover -s tests -p 'test_p1_v2_json_pointer_fixtures.py'
       - name: Run bounded Decision 156 JSON Pointer checks

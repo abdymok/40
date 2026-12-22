@@ -84,7 +84,7 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
                     {"public_minimum_included": "true", "component_deaths": "7",
                      "decision": "accepted", "notes": ""},
                     {"public_minimum_included": "false", "component_deaths": "1",
-                     "decision": "third_disputed_excluded", "notes": "third disputed excluded"},
+                     "decision": "excluded_pending_corroboration", "notes": "third disputed excluded"},
                 ])
             elif path.endswith(".csv"):
                 write_csv(target, [{"id": "TEST-ROW-001"}])

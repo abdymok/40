@@ -50,7 +50,7 @@ All current revision source references resolve to a source ID in the current inc
 ## 4. D/A/P separation
 
 - D: 659 at baseline; 666 at current main, independently summed from both JSON and CSV.
-- P: the historical export checkpoint is 608 and the migration-contract checkpoint is 609 through 20 December, both separately pinned. Current main's Method page and chronology dashboard subsequently publish P=616 through 21 December. The structured P inventory still ends at 609; the 609→616 page claim is published but its row-level crosswalk is pending. The +7 consists of Artur Avagyan (+1) and six deaths in four incidents on 21 December; the disputed third Sloviansk utility worker is excluded. Do not treat the five incident additions as a fully reconciled P crosswalk until those rows are itemized.
+- P: the historical export checkpoint is 608 and the migration-contract checkpoint is 609 through 20 December. Current main's Method page and chronology dashboard publish P=616 through 21 December. The proposal branch now contains a six-row 609→616 crosswalk and a 227-row 22 Dec P inventory: 609→610 is +1 (Artur Avagyan), and 610→616 is +6 across four 21 Dec incidents. Both transitions are `itemized_increment`; the disputed third Sloviansk utility worker contributes zero. The cumulative P610/P616 anchors remain partially reconciled because older P history has unresolved components; independent review is pending.
 - A: NOT_COMPUTED. No accepted-contribution total is inferred from D or P.
 
 The five new incidents do not automatically enter P. Their P treatment requires a separate checkpoint/evidence decision. No balancing adjustment or retroactive inference is applied.
@@ -65,3 +65,8 @@ This is a two-snapshot preservation comparison, not a complete migration dry-run
 ## Subsequent current-main P publication
 
 The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec. The chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616. The current P checkpoint inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and ends at 608→609. This is a publication-to-crosswalk gap, not a reason to erase either figure. D=666 remains verified; A remains NOT_COMPUTED.
+
+
+## P609→P616 itemized bridge
+
+The proposal branch pins `P-609-616-CROSSWALK-2026-12-22.csv` (blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`), `P-CHECKPOINT-INVENTORY-2026-12-22.csv` (blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`) and bridge note (blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee`). The six crosswalk rows contain five accepted incident identities with +7 deaths and one excluded disputed third-worker component with zero contribution. This preserves the public P=616 publication while keeping the older cumulative P exceptions visible.

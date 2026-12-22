@@ -58,8 +58,8 @@ def verify(
         issues.append({"code": code, "path": path, "message": message})
 
     registry_pin = plan.get("target_schema_registry_pin", {})
-    if registry_pin.get("status") != "PROPOSED":
-        add("TARGET_PATH-001", "/target_schema_registry_pin/status", "Registry must remain PROPOSED.")
+    if registry_pin.get("status") != "FROZEN":
+        add("TARGET_PATH-001", "/target_schema_registry_pin/status", "Registry must remain FROZEN under the approved freeze decision.")
     if registry_blob_sha != registry_pin.get("blob_sha"):
         add("TARGET_PATH-002", "/target_schema_registry_pin/blob_sha", "Registry bytes do not match the pinned Git blob SHA.")
 
@@ -77,8 +77,8 @@ def verify(
             add("TARGET_PATH-005", f"/target_schema_file_pins/{index}/path", "Schema paths must be non-empty and unique.")
             continue
         pin_by_path[path] = pin
-        if pin.get("status") != "PROPOSED":
-            add("TARGET_PATH-006", f"/target_schema_file_pins/{index}/status", "Schema pin must remain PROPOSED.")
+        if pin.get("status") != "FROZEN":
+            add("TARGET_PATH-006", f"/target_schema_file_pins/{index}/status", "Schema pin must remain FROZEN under the approved freeze decision.")
         if schema_blob_shas.get(path) != pin.get("blob_sha"):
             add("TARGET_PATH-007", f"/target_schema_file_pins/{index}/blob_sha", "Schema bytes do not match the pinned Git blob SHA.")
 
@@ -140,7 +140,7 @@ def verify(
         "non_field_write_rows": non_field_write_rows,
         "issue_count": len(issues),
         "issues": issues,
-        "target_schema_status": "PROPOSED",
+        "target_schema_status": "FROZEN",
         "mapping_approval_status": "NOT_APPROVED",
         "mapping_execution": "NOT_RUN",
         "target_generation_authorized": False,

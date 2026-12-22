@@ -38,17 +38,17 @@ class MigrationReportGenerationTests(unittest.TestCase):
             result = validate_report_set(reports, schema, ROOT)
             compatibility = next(r for r in reports if r["report_type"] == "compatibility_report")
             self.assertEqual(compatibility["totals"], {
-                "compatible": 18, "incompatible": 0, "not_applicable": 19, "not_tested": 5
+                "compatible": 19, "incompatible": 0, "not_applicable": 19, "not_tested": 4
             })
             untested = {r["consumer_id"] for r in compatibility["rows"]
                         if r["compatibility_result"] == "not_tested"}
-            self.assertEqual(untested, {"COMP-022", "COMP-036", "COMP-037", "COMP-039", "COMP-042"})
+            self.assertEqual(untested, {"COMP-036", "COMP-037", "COMP-039", "COMP-042"})
             exceptions = next(r for r in reports if r["report_type"] == "indeterminacy_exception_report")
             self.assertEqual(exceptions["row_count"], 11)
             self.assertTrue(any(r["issue_id"] == "ISSUE-REVISION-COVERAGE" for r in exceptions["rows"]))
             self.assertTrue(any("eleven listed issues" in limitation for limitation in exceptions["limitations"]))
             compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
-            self.assertIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
+            self.assertNotIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertEqual(exceptions["row_count"], 11)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
             self.assertIn("remaining 57 source revisions across 51 incidents", revision_issue["unknown_or_conflict"])

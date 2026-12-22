@@ -109,24 +109,25 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 - A pinned 866-row source identity crosswalk skeleton now enumerates one row per embedded source object in exact source order. All 866 legacy source IDs are unique; every target source ID remains null and pending separate authorization.
 - The exact pinned source is commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, blob `d3d14459599ef778f5c869629a47695444918567`, byte SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`. The validator re-reads the pinned Git object and checks exact source rows and ordinals.
 - Fifty-seven URL values are reused across multiple source objects. URL deduplication is explicitly unauthorized.
+- The pinned-source validator passed in full run #3326: 866/866 rows, 866 unique legacy IDs, zero issues, `source_snapshot_reconciliation=PASS`, and zero target IDs allocated.
 - Review question: Does the source crosswalk preserve one source identity candidate per legacy source object without accidental URL-based merging or target-ID allocation?
 
 ## 3. Current verification pins
 
 ### Branch and CI
 
-- PR #384 proposal implementation head: `6e453d9a6627cd502c8ef7b1cc950324f75503d4`.
-- Full push validation #3324 (run ID `51026792258`): PASS, 96/96.
-- Pull-request validation #3325 (run ID `51026804272`): PASS, 51 executed steps passed; 43 conditional steps skipped.
-- GitLab backup #8430 (run ID `51026792268`): PASS.
+- PR #384 proposal implementation head: `31d67d87d358c41e08c69e217464d3135e177db3`.
+- Full push validation #3326 (run ID `51027274279`): PASS, 96/96.
+- Pull-request validation #3327 (run ID `51027287020`): PASS, 51 executed steps passed; 43 conditional steps skipped.
+- GitLab backup #8431 (run ID `51027274177`): PASS.
 - Latest full-run artifacts from #3324:
-  - blocked ten-report set: `17533342097`;
-  - report schema fixtures: `17532313791`;
-  - 70-scenario acceptance results: `17533168841`;
-  - bounded validation report: `17533438235`;
-  - exact revision raw-token capture: `17533841134`;
-  - Black Square r3 compatibility: `17532508593`;
-  - read-only migration preflight: `17533836145`.
+  - blocked ten-report set: `17532653584`;
+  - report schema fixtures: `17533902387`;
+  - 70-scenario acceptance results: `17532538857`;
+  - bounded validation report: `17533039541`;
+  - exact revision raw-token capture: `17533697975`;
+  - Black Square r3 compatibility: `17532984882`;
+  - read-only migration preflight: `17533517234`.
 
 ### Exact source and proposal blobs
 
@@ -156,6 +157,7 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 | 866-row source identity crosswalk skeleton | `585257bcdc16814749a10b9aff569d968350ce59` |
 | Source identity crosswalk validator | `9f95c42edea1db312dd33d4f8f0297ba8cb2f6c0` |
 | Source identity crosswalk tests | `ae78460e00e1e53ba5a4f3912a11ad6af9e0a855` |
+| Workflow with exact source-commit fetch and crosswalk check | `cb502cddf3a616f36300c80430d77aa83bf435e0` |
 | Legacy field mapping readiness | `c171fbfbe22ea0f20370066f5c113f20bd9abb52` |
 
 ## 4. Remaining blockers and explicit non-claims

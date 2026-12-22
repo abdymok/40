@@ -1,0 +1,98 @@
+# P1 v2 field-mapping disposition register — 22 December 2026
+
+Status: READ-ONLY WORKING REGISTER. No mapping is confirmed or executed.
+Branch: `p1-v2-schema-reconciled-2026-12-21`
+Plan: `fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json`
+Source pin: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-ledger/incidents.json`, blob `d3d14459599ef778f5c869629a47695444918567`, SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`.
+
+## 1. Current disposition
+
+- 50 mapping templates: 50 PROVISIONAL, 0 BLOCKED, 0 CONFIRMED, 0 EXECUTED.
+- Roles: 44 field captures, 2 collection expansions, 2 expanded-record field captures, 2 parent-array grouping assertions.
+- Cardinalities: 46 one-to-one, 2 variable one-to-many, 2 many-to-one raw-array groupings.
+- All 50 candidate target JSON Pointers have been structurally resolved against proposed schema pins. This is not semantic approval.
+- The mapping plan remains PROPOSED; target schemas remain PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains unauthorized.
+- No production target IDs, source IDs, timing IDs, annotations or target records have been generated.
+
+## 2. Row-by-row disposition
+
+| Mapping | Exact source template | Candidate destination | Role / cardinality | Transformation family | Semantic boundary | Remaining acceptance gate |
+|---|---|---|---|---|---|---|
+| LMAP-001 | `incident:/documented_deaths` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Exact presence-aware capture; no death-count semantics. | Exact token capture for all 291 incident rows; target incident ID; field approval. |
+| LMAP-002 | `incident:/evidence_classification` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve label; do not infer source reliability. | Exact token capture; target incident ID; field approval. |
+| LMAP-003 | `incident:/incident_date` | `timing_assertion:/date_value` | field_capture / one_to_one | event-date assertion | Date-only event_time candidate; no time/timezone. | Incident ID; source-version/claim evidence; reconcile nine corrections and supersession chain. |
+| LMAP-004 | `incident:/incident_description` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve narrative verbatim; no automatic claim splitting. | Exact token capture; target incident ID; field approval. |
+| LMAP-005 | `incident:/incident_id` | `incident:/legacy_identity/legacy_incident_id` | field_capture / one_to_one | incident identity crosswalk | Exact legacy ID in incident identity; target ID is separate UUIDv4. | 291-row crosswalk; separately authorized atomic allocation; mapping approval. |
+| LMAP-006 | `incident:/last_verified_date` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Verification datum only; not event/publication/recording time. | Exact token capture; target incident ID; field approval. |
+| LMAP-007 | `incident:/location` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve full location object; no flattening. | Exact token capture; target incident ID; field approval. |
+| LMAP-008 | `incident:/location/country` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve country component and presence. | Exact token capture; target incident ID; field approval. |
+| LMAP-009 | `incident:/location/district` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve district including explicit null. | Exact token capture; target incident ID; field approval. |
+| LMAP-010 | `incident:/location/region` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve region component and presence. | Exact token capture; target incident ID; field approval. |
+| LMAP-011 | `incident:/location/settlement` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve settlement including explicit null. | Exact token capture; target incident ID; field approval. |
+| LMAP-012 | `incident:/revision_history` | `revision_annotation:/legacy_revision_id` | collection_expansion / one_to_many_variable | revision collection expansion | One annotation candidate per original array element, source order. | Approved expansion rule; source pin; incident IDs; annotation ID construction; transaction provenance. |
+| LMAP-013 | `incident:/revision_history/*` | `revision_annotation:/legacy_revision_id` | expanded_record_field_capture / one_to_one | expanded revision identity capture | Member row fields belong to expanded annotation; must not emit a second record. | Approved expansion; exact 375-row crosswalk; source order/index; incident IDs. |
+| LMAP-014 | `incident:/revision_history/*/ledger_effective_at` | `revision_annotation:/legacy_effective_at_raw` | field_capture / one_to_one | revision raw capture | Preserve legacy effective time; not event or P time. | Exact raw token capture (375-row batch exists); annotation ID/incident ID; field approval. |
+| LMAP-015 | `incident:/revision_history/*/new_value` | `revision_annotation:/legacy_new_value_raw` | field_capture / one_to_one | revision raw capture | Preserve exact new-value token/presence. | Exact raw token capture (375-row batch exists); annotation ID/incident ID; field approval. |
+| LMAP-016 | `incident:/revision_history/*/old_value` | `revision_annotation:/legacy_old_value_raw` | field_capture / one_to_one | revision raw capture | Preserve exact old-value token/presence. | Exact raw token capture (375-row batch exists); annotation ID/incident ID; field approval. |
+| LMAP-017 | `incident:/revision_history/*/reason` | `revision_annotation:/legacy_reason_raw` | field_capture / one_to_one | revision raw capture | Preserve reason; do not promote to v2 rationale. | Exact raw token capture (375-row batch exists); annotation ID/incident ID; field approval. |
+| LMAP-018 | `incident:/revision_history/*/recorded_at` | `revision_annotation:/legacy_recorded_at_raw` | field_capture / one_to_one | revision raw capture | Preserve legacy recorded_at separately from v2 transaction time. | Exact raw token capture (375-row batch exists); annotation ID/incident ID; field approval. |
+| LMAP-019 | `incident:/revision_history/*/revision_id` | `revision_annotation:/legacy_revision_id` | field_capture / one_to_one | revision identity capture | Exact legacy revision ID; not a new v2 ID. | 375-row unique identity crosswalk; deterministic annotation ID; field approval. |
+| LMAP-020 | `incident:/revision_history/*/revision_type` | `revision_annotation:/legacy_revision_type_raw` | field_capture / one_to_one | revision raw capture | Preserve revision_type; do not infer proposed_revision_kind. | Exact raw token capture (375-row batch exists); no semantic classification; field approval. |
+| LMAP-021 | `incident:/revision_history/*/source_ids` | `revision_annotation:/legacy_source_ids_raw` | field_capture / one_to_one | revision array capture | Preserve complete source_ids array; not v2 evidence refs. | Exact raw token capture; retain item order/duplicates; field approval. |
+| LMAP-022 | `incident:/revision_history/*/source_ids/*` | `revision_annotation:/legacy_source_ids_raw` | parent_array_grouping_assertion / many_to_one | revision child grouping assertion | Child source_ids values reconcile to parent array by original ordinal; no separate evidence links. | Approved grouping contract; original ordinals; parent capture; field approval. |
+| LMAP-023 | `incident:/scope_classification` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident raw capture | Preserve scope label; no adjudicated scope decision or P effect. | Exact token capture; target incident ID; field approval. |
+| LMAP-024 | `incident:/sources` | `source:/source_id` | collection_expansion / one_to_many_variable | source collection expansion | One source candidate per embedded object; no URL deduplication. | Approved expansion rule; 866-row source crosswalk; source ID policy; atomic allocation authorization. |
+| LMAP-025 | `incident:/sources/*` | `source:/source_id` | expanded_record_field_capture / one_to_one | expanded source identity capture | Expanded source row; derive src_ ID from exact legacy source_id, not copy it. | Approved UUIDv5 rule; 866-row crosswalk; collision/replay validation; separate allocation authorization. |
+| LMAP-026 | `incident:/sources/*/notes` | `legacy_mapping:/legacy_value_raw` | field_capture / one_to_one | source notes audit capture | Keep notes raw in legacy_mapping; no title/wording/rationale reinterpretation. | Exact token capture; complete legacy_mapping record contract; test/evidence/approval refs. |
+| LMAP-027 | `incident:/sources/*/published_at` | `source:/legacy_field_captures` | field_capture / one_to_one | source publication raw capture | Preserve date/datetime/null lexical kind; create no timing assertion. | Exact token capture for all 866; Decision 128 lineage gate; field approval. |
+| LMAP-028 | `incident:/sources/*/publisher` | `source:/publisher` | field_capture / one_to_one | source metadata direct capture | Preserve publisher wording exactly; no entity normalization. | Presence/null policy; target source ID; field approval. |
+| LMAP-029 | `incident:/sources/*/source_id` | `legacy_mapping:/legacy_value_raw` | field_capture / one_to_one | source identity audit capture | Retain exact legacy source_id in crosswalk; not as v2 src_ ID. | Exact token capture; 866-row crosswalk; mapping-record test/evidence/approval refs. |
+| LMAP-030 | `incident:/sources/*/source_type` | `source:/source_type` | field_capture / one_to_one | source metadata direct capture | Preserve exact source_type string; schema field is nullable string, not enum. | Presence/null policy; target source ID; field approval. |
+| LMAP-031 | `incident:/sources/*/supports` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident nested support raw capture | Preserve `/sources/*/supports` at original incident nested path; no dual-write. | Exact token capture; explicit ownership rationale; target incident ID; field approval. |
+| LMAP-032 | `incident:/sources/*/supports/*` | `incident:/legacy_field_captures` | field_capture / one_to_one | incident nested support raw capture | Preserve each nested support label at original ordinal/path; no semantic link. | Exact token capture; explicit ownership rationale; target incident ID; field approval. |
+| LMAP-033 | `incident:/sources/*/url` | `source:/original_url` | field_capture / one_to_one | source metadata direct capture | Preserve exact URL; no canonicalization/deduplication. | Presence/null policy; target source ID; field approval. |
+| LMAP-034 | `revision:/ledger_effective_at` | `revision_annotation:/legacy_effective_at_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened revision effective-time token. | Exact token capture; row-to-incident linkage; annotation ID; field approval. |
+| LMAP-035 | `revision:/new_value` | `revision_annotation:/legacy_new_value_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened revision new-value token. | Exact token capture; row-to-incident linkage; annotation ID; field approval. |
+| LMAP-036 | `revision:/old_value` | `revision_annotation:/legacy_old_value_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened revision old-value token. | Exact token capture; row-to-incident linkage; annotation ID; field approval. |
+| LMAP-037 | `revision:/reason` | `revision_annotation:/legacy_reason_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened revision reason. | Exact token capture; row-to-incident linkage; annotation ID; field approval. |
+| LMAP-038 | `revision:/recorded_at` | `revision_annotation:/legacy_recorded_at_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened legacy recorded_at separately from v2 recorded_at. | Exact token capture; row-to-incident linkage; annotation ID; field approval. |
+| LMAP-039 | `revision:/revision_id` | `revision_annotation:/legacy_revision_id` | field_capture / one_to_one | revision identity capture | Preserve exact flattened legacy revision ID. | Exact identity crosswalk; deterministic annotation ID; field approval. |
+| LMAP-040 | `revision:/revision_type` | `revision_annotation:/legacy_revision_type_raw` | field_capture / one_to_one | revision raw capture | Preserve flattened revision_type; no kind inference. | Exact token capture; no semantic classification; field approval. |
+| LMAP-041 | `revision:/source_ids` | `revision_annotation:/legacy_source_ids_raw` | field_capture / one_to_one | revision array capture | Preserve flattened source_ids array as raw provenance. | Exact token capture; retain order/duplicates; field approval. |
+| LMAP-042 | `revision:/source_ids/*` | `revision_annotation:/legacy_source_ids_raw` | parent_array_grouping_assertion / many_to_one | revision child grouping assertion | Flattened child items reconcile to parent source_ids array; no separate evidence links. | Approved grouping contract; original ordinals; parent capture; field approval. |
+| LMAP-043 | `source:/notes` | `legacy_mapping:/legacy_value_raw` | field_capture / one_to_one | source notes audit capture | Keep top-level source notes raw in legacy_mapping. | Exact token capture; complete legacy_mapping record contract; test/evidence/approval refs. |
+| LMAP-044 | `source:/published_at` | `source:/legacy_field_captures` | field_capture / one_to_one | source publication raw capture | Preserve date/datetime/null lexical kind; create no timing assertion. | Exact token capture; Decision 128 claim/source-version lineage; field approval. |
+| LMAP-045 | `source:/publisher` | `source:/publisher` | field_capture / one_to_one | source metadata direct capture | Preserve publisher wording exactly. | Presence/null policy; target source ID; field approval. |
+| LMAP-046 | `source:/source_id` | `legacy_mapping:/legacy_value_raw` | field_capture / one_to_one | source identity audit capture | Retain exact legacy source_id; do not copy into v2 src_ ID. | Exact token capture; source ID crosswalk; mapping-record test/evidence/approval refs. |
+| LMAP-047 | `source:/source_type` | `source:/source_type` | field_capture / one_to_one | source metadata direct capture | Preserve exact source_type string; no vocabulary substitution. | Presence/null policy; target source ID; field approval. |
+| LMAP-048 | `source:/supports` | `source:/legacy_field_captures` | field_capture / one_to_one | source support raw capture | Preserve source-family `/supports` array; no evidence-link interpretation. | Exact token capture; source ID; field approval. |
+| LMAP-049 | `source:/supports/*` | `source:/legacy_field_captures` | field_capture / one_to_one | source support raw capture | Preserve source-family `/supports/*` items at original ordinals. | Exact token capture; source ID; field approval. |
+| LMAP-050 | `source:/url` | `source:/original_url` | field_capture / one_to_one | source metadata direct capture | Preserve exact URL; no canonicalization or URL-based identity merge. | Presence/null policy; target source ID; field approval. |
+
+## 3. Cross-cutting construction rules
+
+1. Presence is tri-state: present, explicit null and absent are never collapsed. Raw capture must use exact source-token bytes and SHA-256, not reserialized JSON.
+2. The raw-token helper `scripts/p1_v2_raw_token_capture.py` is tested synthetically. The exact pinned 375-row revision-history capture is complete. Equivalent exact-token capture for all incident/source templates remains to be completed before target construction.
+3. Incident IDs use the separately approved UUIDv4 all-or-nothing allocation policy; the 291-row manifest remains a skeleton with zero target IDs. Actual allocation is separately unauthorized.
+4. Source IDs use the separately approved UUIDv5 design from the exact legacy `source_id` UTF-8 string; the 866-row crosswalk remains unallocated. URLs are not identity keys and duplicates must remain distinct.
+5. Revision annotation IDs use the separately approved UUIDv5 design from the ordered exact pair [legacy incident_id, legacy revision_id]. All 375 raw revision rows remain candidates; preserve original zero-based source-array ordinal.
+6. Legacy `published_at` is raw source metadata only. Do not create a timing assertion without the Decision 128 publication_time claim, source-version evidence and linked timing assertion. Date-only values remain date-only; no midnight or timezone is inferred.
+7. Legacy `source_ids` and `supports` arrays remain raw provenance. They are not v2 evidence references, claim-source links or source identities.
+8. Source metadata-only rows do not prove that external source content was captured. The source mapping analysis proposes `current_version_id=null` and no `source_version` until a verified copy/content snapshot exists. This remains a policy proposal, not a frozen production rule.
+9. A conforming `legacy_mapping` target record needs a target-specific deterministic/pure transformation specification, at least one test reference, at least one evidence reference and an approval reference. The 50-row mapping plan does not yet contain those complete records.
+10. V2 `created_at`/`recorded_at` values must come from the actual authorized migration transaction and authenticated principal, not legacy publication or revision timestamps.
+
+## 4. Ownership note: embedded support labels
+
+The proposed incident schema permits original nested capture paths `/sources/*/supports` and `/sources/*/supports/*`; the proposed source schema separately permits source-relative `/supports` and `/supports/*`. LMAP-031/032 currently preserve the original nested path on the incident raw-capture collection. This is structurally valid and avoids an unreviewed dual-write. The semantic owner remains a documented open question; no target-family change is implied by the fact that both schemas permit a raw capture.
+
+## 5. What can be closed without inventing evidence
+
+- Complete the exact raw-token capture for all remaining incident and source field templates against the same pinned source bytes, with source ordinal and pointer verification.
+- Add field-specific synthetic transformations and negative tests for tri-state presence, date-vs-datetime preservation, UUID derivation, no URL deduplication, and no semantic promotion of `supports`/`source_ids`.
+- Resolve the remaining semantic ownership and lineage decisions in one delta review.
+- Populate per-target `legacy_mapping` records only after the frozen mapping contract, source/evidence refs, test refs and explicit field approvals exist.
+
+## 6. Explicit non-actions
+
+No schema freeze, mapping approval, production ID allocation, source-version creation, timing assertion creation, target-record generation, canonical data mutation, D/A/P change, PR merge or release is performed by this register.

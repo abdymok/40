@@ -17,12 +17,12 @@ The 50-template proposed plan was checked read-only against its own inventory:
 
 - Six `blocked`; 44 `provisional`; zero confirmed; zero explicit unmapped exceptions.
 - All 44 provisional rows name a candidate target record family; 42 name a candidate target field.
-- Twelve cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
+- Ten cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the six blocked templates, the twelve undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the six blocked templates, the ten undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 

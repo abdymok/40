@@ -16,7 +16,7 @@ The v2 registry names 28 ledger record families and two shared infrastructure fa
 The 50-template proposed plan was checked read-only against its own inventory:
 
 - Zero `blocked`; 50 `provisional`; zero confirmed; zero explicit unmapped exceptions.
-- All 50 provisional rows name a candidate target record family; 48 name a candidate target field.
+- All 50 provisional rows name a candidate target record family and target field.
 - No cardinalities remain `undetermined`: 48 are proposed `one_to_one`, and two use explicit variable `one_to_many_variable` expansion rules.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
@@ -40,7 +40,7 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | last_verified_date | `incident.legacy_field_captures`, distinct verification datum | PROVISIONAL | Do not reinterpret as event, publication, retrieval or v2 recording time. |
 | embedded `sources/*/url`, `publisher`, `source_type` | Candidate `source.original_url`, `source.publisher`, `source.source_type` | PROVISIONAL | Preserve exact wording; no URL canonicalization, publisher normalization or silent vocabulary substitution. |
 | embedded `sources/*/source_id` | `legacy_mapping.legacy_value_raw` crosswalk candidate | PROVISIONAL | Legacy IDs are descriptive strings, not `src_<UUID>`; namespace and deterministic allocation policy remain unapproved. |
-| embedded `sources/*/published_at` | Candidate `timing_assertion` with date/datetime branch by source value kind | PROVISIONAL | Preserve 668 datetime, 190 date-only, eight explicit-null values; do not invent midnight or timezone. |
+| embedded `sources/*/published_at` | `source.legacy_field_captures`, raw publication value and date/datetime kind only | PROVISIONAL | Preserve 668 datetime, 190 date-only, eight explicit-null values; do not create timing assertions until Decision 128 claim/evidence lineage is established; do not invent midnight or timezone. |
 | embedded `sources/*/notes` | `legacy_mapping.legacy_value_raw` raw-preservation candidate | PROVISIONAL | Do not force notes into title, preserved wording or assessment rationale. |
 | embedded `sources/*/supports` and nested labels | `incident.legacy_field_captures`, raw-preservation only | PROVISIONAL | Do not reinterpret labels as source IDs, claim links or evidence references. |
 | source-family `/supports` and `/supports/*` | `source.legacy_field_captures`, raw-preservation only | PROVISIONAL | Preserve the exact array and each label; do not convert support labels into v2 evidence references or claim/source links. |

@@ -10,6 +10,7 @@ from scripts.p1_v2_read_only_migration_preflight import (
     ENGINE_FILES,
     CSV_EXPECTATION_PATHS,
     PreflightError,
+    _residual_revision_proposal_status,
     run_preflight,
 )
 
@@ -170,6 +171,46 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         self.assertEqual(revision_null["value_type"], "null")
         self.assertEqual(field_inventory["families"]["source"]["record_count"], 1)
         self.assertEqual(before, git(self.root, "status", "--porcelain"))
+
+
+    def test_approved_review_register_does_not_change_canonical_source_status(self):
+        rows = [{
+            "revision_id": "REV-001",
+            "revision_index": "0",
+            "disposition_state": "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY",
+            "source_register_status": "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION",
+            "source_evidence_review": "NOT_REVIEWED_IN_THIS_TRANCHE",
+        }]
+        result = _residual_revision_proposal_status(rows, {"REV-001"})
+        self.assertTrue(all(result.values()))
+        self.assertTrue(result["review_register_approved_only"])
+        self.assertTrue(result["source_register_states_unchanged"])
+
+    def test_preflight_rejects_any_canonical_source_register_status_change(self):
+        rows = [{
+            "revision_id": "REV-001",
+            "revision_index": "0",
+            "disposition_state": "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY",
+            "source_register_status": "REVIEWED / ACCEPTED",
+            "source_evidence_review": "NOT_REVIEWED_IN_THIS_TRANCHE",
+        }]
+        result = _residual_revision_proposal_status(rows, {"REV-001"})
+        self.assertTrue(result["review_register_approved_only"])
+        self.assertFalse(result["source_register_states_unchanged"])
+        self.assertFalse(all(result.values()))
+
+    def test_preflight_rejects_unapproved_or_misapplied_review_register_rows(self):
+        rows = [{
+            "revision_id": "REV-001",
+            "revision_index": "0",
+            "disposition_state": "PROPOSED_NOT_APPLIED",
+            "source_register_status": "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION",
+            "source_evidence_review": "NOT_REVIEWED_IN_THIS_TRANCHE",
+        }]
+        result = _residual_revision_proposal_status(rows, {"REV-001"})
+        self.assertFalse(result["review_register_approved_only"])
+        self.assertTrue(result["source_register_states_unchanged"])
+        self.assertFalse(all(result.values()))
 
     def test_refuses_output_inside_repository(self):
         with self.assertRaises(PreflightError):

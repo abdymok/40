@@ -40,6 +40,8 @@ on:
       - 'scripts/check_p1_v2_legacy_mapping_plan.py'
       - 'tests/test_p1_v2_legacy_mapping_plan.py'
       - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
+      - 'scripts/verify_p1_v2_mapping_field_inventory.py'
+      - 'tests/test_p1_v2_mapping_field_inventory.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'scripts/check_p1_v2_schema_meta_validation.py'
@@ -214,6 +216,15 @@ jobs:
           --source-commit e2b1390884c56db3f3708ede7a8ff8482d1af8f6
           --audit-commit "$GITHUB_SHA"
           --output-dir "$RUNNER_TEMP/p1-v2-read-only-preflight"
+      - name: Test mapping field inventory verifier
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_field_inventory.py'
+      - name: Verify mapping plan against pinned legacy field census
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/verify_p1_v2_mapping_field_inventory.py
+          --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+          --field-inventory "$RUNNER_TEMP/p1-v2-read-only-preflight/legacy-field-inventory.json"
       - name: Upload read-only migration preflight artifacts
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         uses: actions/upload-artifact@v4

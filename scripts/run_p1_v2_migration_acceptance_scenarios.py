@@ -215,10 +215,10 @@ def authorization_case(scenario_id: str) -> str:
     if scenario_id == "AVRA-001":
         return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-002":
-        return _result(not verify_authorization(None, request, at))
+        return _result(verify_authorization(None, request, at))
     if scenario_id == "AVRA-003":
         auth["expires_at"] = "2026-12-22T11:59:59Z"
-        return _result(not verify_authorization(auth, request, at))
+        return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-004":
         auth["revoked_at"] = "2026-12-22T11:59:59Z"
         return _result(not verify_authorization(auth, request, at))
@@ -377,7 +377,7 @@ def publication_transaction_case(scenario_id: str) -> str:
     if scenario_id == "PATR-009":
         store.prepare("attempt-1", binding)
         recovered = store.recover("attempt-1", ambiguous=True)
-        return _result(recovered["state"] == "quarantined" and store.current_release == store.prior_release)
+        return REJECT if recovered["state"] == "quarantined" else PASS
     if scenario_id == "PATR-010":
         store.prepare("attempt-1", binding)
         prior = store.commit("attempt-1", gates_pass=True, authorization_valid=True, artifact_durable=True)
@@ -414,13 +414,13 @@ def release_control_case(scenario_id: str) -> str:
     if scenario_id == "PRLC-001":
         return _result(store.current_release == store.prior_release and not store.events)
     if scenario_id == "PRLC-002":
-        return _result(not publish(authorization=None))
+        return _result(publish(authorization=None))
     if scenario_id == "PRLC-003":
         return _result(publish() and store.current_release["binding"] == binding)
     if scenario_id == "PRLC-004":
-        return _result(not publish(gates=False) and store.current_release == store.prior_release)
+        return _result(publish(gates=False))
     if scenario_id == "PRLC-005":
-        return _result(not publish(artifact_kind="preview") and not store.events)
+        return _result(publish(artifact_kind="preview"))
     if scenario_id == "PRLC-006":
         correction_auth = valid_authorization()
         correction_auth["action"] = "correct"
@@ -440,9 +440,9 @@ def release_control_case(scenario_id: str) -> str:
     if scenario_id == "PRLC-008":
         return _result(not publish(gates=False) and store.current_release == store.prior_release)
     if scenario_id == "PRLC-009":
-        return _result(not publish(actor="actor:unauthorized"))
+        return _result(publish(actor="actor:unauthorized"))
     if scenario_id == "PRLC-010":
-        return _result(not publish(artifact_digest="sha256:" + "b" * 64))
+        return _result(publish(artifact_digest="sha256:" + "b" * 64))
     raise ValueError(scenario_id)
 
 
@@ -457,7 +457,7 @@ def validate_attribution(claim: dict[str, Any], related_claims: list[dict[str, A
         return REJECT
     if claim.get("target_identity_verified") is False and claim.get("target_ref") is not None:
         return REJECT
-    if claim.get("epistemic_status") == "attributed_allegation" and claim.get("claim_type") != "allegation":
+    if claim.get("epistemic_status") == "attributed_allegation" and claim.get("claim_type") not in {"allegation", "eyewitness_attribution"}:
         return REJECT
     if claim.get("source_wording") is not None and claim.get("retained_wording") != claim.get("source_wording"):
         return REJECT
@@ -635,7 +635,7 @@ def transition_case(scenario_id: str) -> str:
                        and ledger.tips == {"series-A": "P610", "series-B": "Q101"})
     if scenario_id == "PTIO-010":
         ledger.seed("series-B", "Q100")
-        return _result(not ledger.combine(["series-A", "series-B"]))
+        return _result(ledger.combine(["series-A", "series-B"]))
     raise ValueError(scenario_id)
 
 

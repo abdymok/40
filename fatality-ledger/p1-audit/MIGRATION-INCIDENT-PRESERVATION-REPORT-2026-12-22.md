@@ -64,7 +64,7 @@ This is a two-snapshot preservation comparison, not a complete migration dry-run
 
 ## Subsequent current-main P publication
 
-The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec. The chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616. The current P checkpoint inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and ends at 608→609. This is a publication-to-crosswalk gap, not a reason to erase either figure. D=666 remains verified; A remains NOT_COMPUTED.
+The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec. The chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616. The 21 Dec main-branch P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains the 223-row predecessor through 608→609. The proposal branch now adds a 227-row 22 Dec inventory and six-row P609→P616 crosswalk; both increments are itemized and sum +7. The P610/P616 cumulative anchors remain partially reconciled due older P history, and independent review is pending. D=666 remains verified; A remains NOT_COMPUTED.
 
 
 ## P609→P616 itemized bridge

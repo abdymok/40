@@ -6,10 +6,10 @@ This is the authoritative current position as of proposal-branch head `86ae8d4aa
 - Revision source coverage is **318 + 9 + 48 = 375**, pairwise disjoint. The residual queue is **48 rows across 43 incidents**: 42 at revision index 0 and six later revisions (four index 1, one index 2, one index 3). This is positional accounting, not semantic classification. All 48 remain `NOT_REVIEWED`, `UNASSIGNED`, `P_review_status=NOT_REVIEWED`, `PRESERVE_WITHOUT_CLASSIFICATION`. The nine event-date corrections remain in their separate crosswalk. Do not repeat their review.
 - P609→P610→P616 is itemized as +1 then +6, total +7 across five accepted incident identities. The disputed third Sloviansk worker remains excluded at zero. Cumulative P history remains PARTIAL; A remains NOT_COMPUTED.
 - The ten-report candidate set remains structurally validated with source pins verified, but all ten reports are blocked and report-specific acceptance remains NOT_RUN. No target v2 records or production after-state have been generated.
-- Credis's 21 Dec PASS applies to the original pinned A–D package only. The delta-only review package is at `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`; the original review must not be repeated. A reply draft requesting review of only these deltas has been prepared in Gmail but has **not been sent**.
+- Credis's original 21 Dec PASS on the pinned A–D package remains preserved. Her 22 Dec reply gives **PASS** on the bounded post-review delta package (`fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`). The concise reply and its scope/limitations are recorded in `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-CREDIS-2026-12-22.md`. Do not repeat either review.
 - PR #384 remains open, draft and unmerged. Its description has been corrected to the 48-row partition and latest CI position. No migration, canonical edit, merge, or publication is authorized.
 
-**Next action:** send the prepared delta-only review request to Credis, then complete the 48-row evidence review and independent delta disposition. Production-operation persistence, D/A/P non-mutation, authorization/revocation, rollback/replay, and certification remain separate unrun gates.
+**Next action:** complete the bounded 48-row evidence review and resolve the ten-report envelope/error-catalogue mismatch. Credis's delta PASS is recorded; production-operation persistence, D/A/P non-mutation, authorization/revocation, rollback/replay, and certification remain separate unrun gates.
 
 ---
 

@@ -1,3 +1,17 @@
+## 22 December update — COMP-022 README status compatibility test completed
+
+The dated fatality-ledger README status note is no longer left untested. A new regression test reads the exact pinned current-main README at `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` and verifies that its 22 Dec status section reports 291 incidents, D=666, 866 sources, 375 revisions, P=616 through 21 Dec and P=610 through 20 Dec. It also verifies that older totals are explicitly under a superseded historical heading and that the current status does not reuse the old 286/D659/P609 snapshot.
+
+- Test: `tests/test_p1_v2_compatibility_readme_status.py` (2/2 passed).
+- GitHub Actions push run #2798 (`50986078676`) passed **77/77 steps**.
+- Pull-request run #2799 (`50986084827`) passed.
+- GitLab backup run #8125 (`50986078607`) passed.
+- COMP-022 is now `compatible`, test ref `50985811312` (run #2792, which passed the new test).
+
+The compatibility inventory now totals **19 compatible, 0 incompatible, 19 not applicable and 4 not tested**. The four remaining untested items are Ladder v2 feed, current Black Square r3 browser/touch validation, Black Square v2 feed, and proposed v2 output/schema/runner. The current Black Square static data-contract check remains distinct from browser/touch testing.
+
+The refreshed blocked candidate report artifact is `p1-v2-blocked-migration-report-set`, ID `17516766339`; archive SHA-256 `afb5eff7af0db388b830ac17728af86f090f98de90518f1b2560a6d6723fa00e`. It contains ten reports and 831 rows, 28 verified source pins and nine proposed-schema pins. Structural validation is PASS and source pins are VERIFIED, but all reports remain blocked, acceptance remains NOT_RUN, migration gate remains BLOCKED and certification remains NOT_RUN. No v2 target records or production/public data were changed.
+
 ## 22 December update — complete revision-history coverage accounting and refreshed blocked report set
 
 A source-level comparison identified 57 revision-history records in the pinned current-main dataset that were not present in the 318-row review-status register. They are now explicitly inventoried rather than silently omitted:

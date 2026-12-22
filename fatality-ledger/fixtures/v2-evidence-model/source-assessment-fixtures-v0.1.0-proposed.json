@@ -117,7 +117,8 @@
           "record_type": "source_assessment"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SASM-002",
@@ -220,7 +221,8 @@
           "record_type": "source_assessment"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SASM-003",
@@ -362,7 +364,8 @@
           "record_type": "source_assessment"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SASM-004",

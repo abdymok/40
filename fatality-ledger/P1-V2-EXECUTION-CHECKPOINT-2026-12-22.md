@@ -759,7 +759,7 @@ Current proposed mapping-plan inventory:
 - 50 source templates total.
 - 44 PROVISIONAL; six BLOCKED; zero CONFIRMED; zero explicit unmapped exceptions; zero EXECUTED.
 - All 44 provisional rows now name a candidate target record family; 42 name a candidate target field.
-- Twelve cardinalities remain `undetermined`; the remainder are proposed `one_to_one`.
+- Ten cardinalities remain `undetermined`; the remainder are proposed `one_to_one`.
 - Candidate field assignments are proposals only. They do not authorize transformation, target ID allocation, target record creation or production writes.
 - The six blocked templates are `incident:/incident_id`, `incident:/documented_deaths`, `incident:/scope_classification`, `incident:/evidence_classification`, `source:/supports` and `source:/supports/*`.
 

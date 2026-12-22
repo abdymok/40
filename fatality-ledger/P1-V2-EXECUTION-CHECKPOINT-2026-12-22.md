@@ -1,3 +1,21 @@
+## 22 December execution update — 70 synthetic acceptance scenarios executed; whole proposal CI green
+
+GitHub Actions validation run #2866 (`50990772122`) completed **86/86 steps successfully** at commit `d0584f642293c706182752a3c5af0c6cf2e63f17`. Pull-request validation #2867 (`50990779424`) passed. GitLab backup #8163 also passed. This run includes the pinned read-only source preflight, report-set generation/validation, the separate 70-scenario synthetic acceptance execution, legacy field-census mapping-plan verification and current Black Square r3 browser/touch compatibility checks.
+
+The seven-pack synthetic acceptance runner executed 70 scenarios: **70/70 expected outcomes matched** (37 PASS, 33 REJECT, zero mismatches). This is an execution result for the seven synthetic acceptance contracts only. It does not mutate or promote the source fixture packs: their authoring/execution status remains `NOT_RUN`. Production authorization, publication, transformation and migration certification were not performed.
+
+Artifacts from run #2866:
+- `p1-v2-70-scenario-acceptance-results`, ID `17518239236`: 70/70 expected outcomes matched; seven pinned fixture packs; production data mutation false.
+- `p1-v2-blocked-migration-report-set`, ID `17518009950`: ten JSON report candidates, 834 rows, 30 source pins and nine proposed-schema pins; schema errors 0, semantic errors 0, source-pin checks pass. Report set SHA-256: `4bd5521756d1f90718051024d32423233a88b5dbc49022cab61ad3f44d5a52c2`.
+- `p1-v2-read-only-migration-preflight`, ID `17517369774`: pinned current-main source snapshot, 291 incidents, D=666, 866 sources, 375 revisions and 752 revision/source links; P bridge itemizes +7; A remains NOT_COMPUTED.
+- `p1-v2-black-square-r3-browser-touch-compatibility`, ID `17518257649`: pinned production r3 consumer test output.
+
+The ten JSON reports remain explicitly `blocked`; the report-set validator records `migration_gate=BLOCKED` and `migration_certification=NOT_RUN`. The 48 residual revisions across 43 incidents remain `NOT_REVIEWED/UNASSIGNED`; the nine event-date corrections remain a separate crosswalk. Independent review of the post-Credis delta, including the P609→P616 bridge and the 48-row residual treatment, remains pending. The 70 synthetic passes do not close those source-review or production-operation gates.
+
+Current measure boundary remains D=666; P=616 published through 21 Dec with cumulative historical reconciliation PARTIAL; A=NOT_COMPUTED. No v2 production records, canonical incident/revision records, D/A/P values, public pages, feeds or production consumer releases were changed.
+
+**Decision:** continue proposal-only work. Do not merge PR #383 or #384, create a production after-state, or publish v2 outputs until the remaining source review, contract freeze, actual-operation persistence/non-mutation, authorization/revocation, rollback/replay and independent certification gates are closed.
+
 ## 22 December update — 48-row residual register fully tested, including positional split
 
 The gap-register regression test now also verifies the residual queue's positional composition: 42 first revision-history rows (`revision_index=0`) and six later revisions (four at index 1, one at index 2 and one at index 3). These are structural counts only; all 48 remain unreviewed and unclassified.

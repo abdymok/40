@@ -2,7 +2,7 @@
 
 **Status:** Read-only mapping analysis. No target mappings are approved or executed.  
 **Legacy source pin:** e2b1390884c56db3f3708ede7a8ff8482d1af8f6  
-**Audit/schema proposal pin:** current proposal-branch commit; proposed schemas remain unfrozen.  
+**Audit/schema proposal pin:** 9fda4a911fc28f6ff78c151dfb8ff3fcf32c33b2; proposed schemas remain unfrozen.  
 **Purpose:** Define what can and cannot be mapped from the pinned v1 record structure without inventing evidence, adjudication, identities or historical publication membership.
 
 ## 1. Evidence available at the source pin

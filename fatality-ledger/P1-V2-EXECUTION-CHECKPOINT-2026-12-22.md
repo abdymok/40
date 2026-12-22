@@ -1,11 +1,12 @@
 ## Latest authoritative state — 22 December 2026 (supersedes earlier status summaries in this checkpoint)
 
-- Latest verified code/schema head before this documentation reconciliation: `332d113864f6a2992f63af2baad1bb535d115559`.
-- GitHub Actions full push validation #3312: PASS, 93/93 steps. GitLab backup #8424: PASS. The preceding PR validation #3311 passed 48 executed steps; 43 conditional steps were skipped.
+- Current verified PR #384 head: `4d6176d479ca55f3b0130c3aab25425a2d6c5585`.
+- GitHub Actions full push validation #3314: PASS, 93/93 steps. Pull-request validation #3315: PASS (48 executed steps passed; 43 conditional steps skipped). GitLab backup #8425: PASS.
 - The provisional mapping inventory is complete at 50/50: 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED, zero EXECUTED; all 50 have candidate target families and candidate target fields. Cardinality is fully specified at proposal level: 46 one-to-one, two variable one-to-many, two narrowly registered many-to-one raw-array groupings; zero undetermined.
 - The two many-to-one rules preserve nested legacy source-ID array items in the parent raw array at original source ordinals. They create no evidence references or source relationships. Semantic aggregation remains rejected.
 - Publication-time mapping is reconciled with Decision 128: preserve the exact legacy `published_at` value and presence state in `source.legacy_field_captures`, retaining date-versus-datetime lexical kind. Do not create a `timing_assertion` from a legacy timestamp alone. A normalized publication-time assertion requires a `publication_time` claim, linked timing assertion and exact source-version evidence lineage. No midnight, timezone or precision is inferred.
 - Pinned legacy source snapshot: 291 incidents, 866 embedded source objects, 866 distinct legacy source IDs; 57 URL values are reused by more than one source object. URL-based source deduplication is prohibited.
+- The 291-row incident identity crosswalk is complete as a skeleton: 291 unique legacy identities, 291 pending rows, zero target IDs allocated, and target-ID allocation authorization is false.
 - Candidate source-ID namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc` is a proposal only and is NOT APPROVED. No source or incident target IDs have been generated or allocated.
 - Exact raw-token capture is source-pin-verified across all 375 legacy revision rows: 3,000 presence-aware captures and 2,682 token digests. This is provenance capture, not mapping execution or semantic revision classification.
 - Synthetic evidence: 70/70 migration scenarios and 28/28 report-schema scenarios matched expected outcomes. The ten-report candidate set has 844 rows, 34 verified source pins and zero structural, semantic or cross-report validation issues in its latest generated artifact; all ten reports nevertheless remain BLOCKED as migration candidates and report-specific acceptance remains NOT_RUN.

@@ -151,9 +151,10 @@ def validate_report_set(
             add("RPTSET-003", "error", report_type, "more than one report of this type")
         by_type[report_type] = report
         report_id = report.get("report_id")
-        if report_id in report_ids:
-            add("RPTSET-004", "error", report_type, "report_id is duplicated")
-        report_ids.add(report_id)
+        if isinstance(report_id, str):
+            if report_id in report_ids:
+                add("RPTSET-004", "error", report_type, "report_id is duplicated")
+            report_ids.add(report_id)
         run_id = report.get("migration_run_id")
         if isinstance(run_id, str):
             run_ids.add(run_id)
@@ -224,12 +225,19 @@ def validate_report_set(
 
     # RPT-01 rows must describe pins that are present in the common envelope pin set.
     if "source_pin_report" in by_type:
-        envelope_pins = {
-            (pin.get("repository"), pin.get("commit"), pin.get("path"),
-             pin.get("blob_sha"), pin.get("byte_sha256"))
-            for report in reports if isinstance(report, dict)
-            for pin in report.get("source_pins", [])
-        }
+        envelope_pins = set()
+        for report in reports:
+            if not isinstance(report, dict):
+                continue
+            pins = report.get("source_pins")
+            if not isinstance(pins, list):
+                continue
+            for pin in pins:
+                if isinstance(pin, dict):
+                    envelope_pins.add((
+                        pin.get("repository"), pin.get("commit"), pin.get("path"),
+                        pin.get("blob_sha"), pin.get("byte_sha256"),
+                    ))
         pin_rows = by_type["source_pin_report"].get("rows")
         if not isinstance(pin_rows, list):
             pin_rows = []
@@ -248,13 +256,20 @@ def validate_report_set(
     else:
         validation_state = "PASS"
 
-    all_complete = all(by_type.get(kind, {}).get("status") == "complete" for kind in REPORT_TYPES)
+    all_complete = all(
+        isinstance(by_type.get(kind), dict) and by_type[kind].get("status") == "complete"
+        for kind in REPORT_TYPES
+    )
     all_acceptance_pass = all(
-        by_type.get(kind, {}).get("acceptance", {}).get("result") == "pass"
+        isinstance(by_type.get(kind, {}).get("acceptance"), dict)
+        and by_type[kind]["acceptance"].get("result") == "pass"
         for kind in REPORT_TYPES
     )
     no_blocking_issues = all(
-        not any(issue.get("blocking") is True for issue in by_type.get(kind, {}).get("issues", []))
+        not any(
+            isinstance(issue, dict) and issue.get("blocking") is True
+            for issue in (by_type.get(kind, {}).get("issues") if isinstance(by_type.get(kind, {}).get("issues"), list) else [])
+        )
         for kind in REPORT_TYPES
     )
     pins_verified = source_root is not None and bool(pin_checks) and all(p["result"] == "PASS" for p in pin_checks)

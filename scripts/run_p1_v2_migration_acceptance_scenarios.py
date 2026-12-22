@@ -407,6 +407,7 @@ def release_control_case(scenario_id: str) -> str:
         store.prepare("attempt-1", actual_binding)
         store.commit("attempt-1", gates_pass=True, authorization_valid=True, artifact_durable=True)
         if action == "retract":
+            store.events[-1]["event_type"] = "release_retracted"
             store.events[-1]["reason"] = reason
         return True
 
@@ -421,12 +422,21 @@ def release_control_case(scenario_id: str) -> str:
     if scenario_id == "PRLC-005":
         return _result(not publish(artifact_kind="preview") and not store.events)
     if scenario_id == "PRLC-006":
+        correction_auth = valid_authorization()
+        correction_auth["action"] = "correct"
+        correction_request = {**request, "action": "correct"}
         prior = {"release_id": "release:prior"}
+        if not verify_authorization(correction_auth, correction_request, "2026-12-22T12:00:00Z"):
+            return REJECT
         correction = store.correction(prior, "correction-1")
         return _result(len(store.events) == 1 and correction["supersedes_release_id"] == prior["release_id"])
     if scenario_id == "PRLC-007":
-        ok = publish(action="retract", reason="Authorized correction/retraction")
-        return _result(ok and store.events[-1].get("reason") and store.events[-1]["event_type"] == "release_committed")
+        retraction_auth = valid_authorization()
+        retraction_auth["action"] = "retract"
+        ok = publish(authorization=retraction_auth, action="retract",
+                     reason="Authorized correction/retraction")
+        return _result(ok and store.events[-1].get("reason")
+                       and store.events[-1]["event_type"] == "release_retracted")
     if scenario_id == "PRLC-008":
         return _result(not publish(gates=False) and store.current_release == store.prior_release)
     if scenario_id == "PRLC-009":

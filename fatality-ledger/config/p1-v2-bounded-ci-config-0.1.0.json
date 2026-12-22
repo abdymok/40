@@ -21,7 +21,8 @@
     "tranche_two_ledger_semantic_subset",
     "incident_identity_merge_split_semantic_subset",
     "claim_and_claim_assessment_lineage_semantic_subset",
-    "append_only_snapshot_semantic_subset"
+    "append_only_snapshot_semantic_subset",
+    "legacy_dataset_source_revision_reference_integrity"
   ],
   "checks_required": [
     "input_pin_integrity",
@@ -44,7 +45,8 @@
     "tranche_two_ledger_semantic_subset_execution",
     "incident_identity_merge_split_semantic_subset_execution",
     "claim_and_claim_assessment_lineage_semantic_subset_execution",
-    "append_only_snapshot_semantic_subset_execution"
+    "append_only_snapshot_semantic_subset_execution",
+    "legacy_dataset_source_revision_reference_integrity_execution"
   ],
   "checks_not_run": [
     "full_cross_record_reference_resolution",
@@ -73,6 +75,7 @@
     "fatality-ledger/incidents.json",
     "requirements-v2-validation.txt",
     "scripts/build_p1_v2_bounded_validation_report.py",
+    "scripts/check_legacy_dataset_reference_integrity.py",
     "scripts/check_p1_v2_append_only_snapshot_semantics.py",
     "scripts/check_p1_v2_canonical_json_digest_fixtures.py",
     "scripts/check_p1_v2_claim_lineage_semantics.py",
@@ -87,6 +90,7 @@
     "scripts/p1_v2_digest.py",
     "scripts/run_p1_v2_structural_fixtures.py",
     "scripts/validate_fatality_ledger.py",
+    "tests/test_legacy_dataset_reference_integrity.py",
     "tests/test_p1_v2_append_only_snapshot_semantics.py",
     "tests/test_p1_v2_bounded_validation_report.py",
     "tests/test_p1_v2_canonical_json_digest.py",

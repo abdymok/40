@@ -632,7 +632,8 @@
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic"
         }
-      ]
+      ],
+      "expected_cross_record_state": "BLOCKED"
     },
     {
       "id": "PUBTIME-008",

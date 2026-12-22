@@ -182,11 +182,12 @@ def validate_report_set(
             repository, pin_path = pin.get("repository"), pin.get("path")
             if not isinstance(repository, str) or not isinstance(pin_path, str):
                 continue
-            key = (repository, pin_path)
-            identity = (pin.get("commit", ""), pin.get("blob_sha", ""), pin.get("byte_sha256", ""))
+            commit = pin.get("commit", "")
+            key = (repository, pin_path, commit)
+            identity = (pin.get("blob_sha", ""), pin.get("byte_sha256", ""))
             prior = pin_index.get(key)
             if prior is not None and prior != identity:
-                add("RPTSET-008", "error", report_type, f"conflicting source pin for {key[0]}:{key[1]}")
+                add("RPTSET-008", "error", report_type, f"conflicting source pin for {repository}:{pin_path}@{commit}")
             else:
                 pin_index[key] = identity
             if source_root is not None:

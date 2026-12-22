@@ -95,7 +95,7 @@
         "/quantity"
       ],
       "expected_canonical": "{\"quantity\":9007199254740991,\"ratio\":1.5,\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"zero\":0}",
-      "expected_digest": "cd2f358ac200e31e22eef4e394bfae7beb298bd4eeb5cb36f8f450b42a69e846"
+      "expected_digest": "c7769bc2169dd314edda6f4e89eae0e9176ea4eec53299cfb97568fe3846448c"
     },
     {
       "id": "CJDP-005",

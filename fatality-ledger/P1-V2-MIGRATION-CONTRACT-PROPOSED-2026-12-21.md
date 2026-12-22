@@ -396,3 +396,25 @@ A new unit test pins the ten revision rows, eleven-death cohort total, seven inc
 Report 10 in §8 has been prepared as `p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md`. It pins the six public-site/export blobs unchanged on the proposal branch, records the Method page's CSV link, and inventories the downstream consumers: The Ladder (Dec. 20 source snapshot, D=658/P=608), The Black Square (Dec. 10 snapshot, D=575/P=525; the branch named repin-r3 still carries the Dec. 10 r2 data), and Kyiv, Interrupted (separate alert-duration feed, not a fatality-ledger consumer). The legacy `accepted_incident_contribution` field in The Ladder and Black Square requires an explicit mapping to v2 A; it is not assumed equivalent.
 
 A regression test pins the six public Git blob IDs and checks the Method CSV link and static chronology/archive pages. Status: PREPARED AS PREFLIGHT — FULL COMPATIBILITY CERTIFICATION NOT_RUN. External consumer feeds remain untouched and must be refreshed/tested only after a separately approved migration release.
+
+
+## 22. Before/after arithmetic and non-mutation report status — 22 December 2026
+
+Report 9 in §8 is prepared as `p1-audit/MIGRATION-BEFORE-AFTER-ARITHMETIC-AND-NONMUTATION-REPORT-2026-12-22.md`, with status BLOCKED — AFTER MIGRATION NOT_RUN. It pins current main at 291 incidents/D=666 and P=609 through 20 December; A remains NOT_COMPUTED. No migration has been executed, so no after-state or before/after D/A/P comparison exists. Synthetic fixture checks and unchanged proposal-branch export hashes are recorded only as bounded evidence, not production proof.
+
+## 23. Ten-report status matrix — 22 December 2026
+
+| Report | Current disposition |
+|---|---|
+| 1. Source pin | PREPARED — independent review pending |
+| 2. Incident preservation | PREPARED — independent review pending |
+| 3. Revision map | PREPARED — proposed kinds remain PROPOSED_NOT_APPROVED |
+| 4. Null effective dates | PREPARED — independent review pending |
+| 5. Partial inclusion/P allocation | PREPARED — independent review pending |
+| 6. Historical P inventory | PREPARED — arithmetic regression test added; independent review pending |
+| 7. Exceptions/indeterminacies | PREPARED — two P indeterminacies and separate exceptions remain open |
+| 8. Delayed-death timing | PREPARED — 10 revisions/11 deaths; timestamp exceptions remain open |
+| 9. Before/after arithmetic/non-mutation | BLOCKED — no migration after-state; NOT_RUN |
+| 10. Legacy consumer compatibility | PREPARED AS PREFLIGHT — full compatibility certification NOT_RUN |
+
+Preparing ten reports does not equal completing migration. Reports 1–8 and 10 still require independent review; report 9 cannot be completed until the schema, source pin, production safeguards and migration authorization are approved. The two draft PRs remain unmerged.

@@ -56,7 +56,7 @@
         },
         "incident_id": {
           "type": "string",
-          "minLength": 1
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
         },
         "legacy_revision_id": {
           "type": "string",
@@ -1791,7 +1791,7 @@
               },
               "incident_id": {
                 "type": "string",
-                "minLength": 1
+                "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
               },
               "content_digest": {
                 "type": "string",
@@ -1831,7 +1831,7 @@
               },
               "incident_id": {
                 "type": "string",
-                "minLength": 1
+                "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
               },
               "content_digest": {
                 "type": "string",

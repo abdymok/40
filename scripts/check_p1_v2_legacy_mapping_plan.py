@@ -17,8 +17,8 @@ HEX64 = re.compile(r"^[0-9a-f]{64}$")
 ALLOWED_DISPOSITIONS = {"blocked", "provisional", "unmapped_exception"}
 ALLOWED_CARDINALITIES = {"undetermined", "one_to_one", "one_to_many", "many_to_one", "unmapped"}
 PRESENCE_POLICY = "preserve_present_null_absent"
-PROTECTED_SOURCE_POINTERS = {
-    "/documented_deaths",
+RAW_PRESERVATION_ONLY_TARGETS = {
+    "/documented_deaths": ("incident", "legacy_field_captures"),
 }
 PROTECTED_TARGET_NAMES = {"D", "A", "P", "scope", "scope_classification", "incident_identity"}
 
@@ -182,8 +182,10 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         if row.get("transformation") is not None:
             add("MAP-038", base + "/transformation", "transformation definitions are prohibited until the DSL and target schemas are frozen")
 
-        if pointer in PROTECTED_SOURCE_POINTERS and disposition != "blocked":
-            add("MAP-039", base + "/disposition", "identity, D, scope and evidence-classification fields must remain blocked pending explicit adjudication")
+        if pointer in RAW_PRESERVATION_ONLY_TARGETS:
+            expected_family, expected_field = RAW_PRESERVATION_ONLY_TARGETS[pointer]
+            if disposition != "provisional" or row.get("candidate_target_record_family") != expected_family or candidate_field != expected_field or cardinality != "one_to_one":
+                add("MAP-056", base, "documented_deaths may be proposed only as a one-to-one raw capture on the incident entity; no count-cohort or person-level mapping is allowed in this plan")
         if isinstance(candidate_field, str) and candidate_field in PROTECTED_TARGET_NAMES:
             add("MAP-040", base + "/candidate_target_field", "mapping cannot write directly to protected D/A/P, scope or identity fields")
 

@@ -1,3 +1,13 @@
+## 22 December update — latest branch-head validation and report artifact
+
+The latest branch-head workflow, GitHub Actions push run #2870 (`50991247273`), passed **86/86 steps**. It includes the corrected three-way revision partition test, the pinned Black Square r3 browser/touch suite, report generation, schema validation and source-pin verification. PR run #2871 (`50991256817`) passed; GitLab backup #8165 (`50991247263`) passed.
+
+The branch-head candidate report artifact is `p1-v2-blocked-migration-report-set`, ID `17518268618`; archive SHA-256 `c370ac7303ccf1626eeccc792a04649962f1ec7ae7841d26ee7740288df15aa2`. It is generated from audit commit `41d595af575f2af6d5352ebb584260026adb35ad` and source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+
+Its ten reports contain 834 rows: RPT-01 30 source pins; RPT-02 291 incident rows; RPT-03 69 non-initial map rows; RPT-04 61 null-effective-date rows; RPT-05 nine partial-inclusion rows; RPT-06 233 historical-P rows; RPT-07 12 issue rows; RPT-08 84 timing rows; RPT-09 three separate D/A/P arithmetic rows; RPT-10 42 compatibility rows. Nine target schema pins are recorded. D=666; P=616 through 21 Dec with cumulative history PARTIAL; A=NOT_COMPUTED.
+
+The artifact explicitly reports `GENERATED_BLOCKED_CANDIDATE_REPORT_SET`, `all_reports_blocked=true`, `all_acceptance_not_run=true`, `target_v2_records_generated=false` and `production_data_mutated=false`. Structural validation and source-pin verification are PASS/VERIFIED; migration remains BLOCKED and certification NOT_RUN.
+
 ## 22 December execution update — 70 synthetic acceptance scenarios executed; whole proposal CI green
 
 GitHub Actions validation run #2866 (`50990772122`) completed **86/86 steps successfully** at commit `d0584f642293c706182752a3c5af0c6cf2e63f17`. Pull-request validation #2867 (`50990779424`) passed. GitLab backup #8163 also passed. This run includes the pinned read-only source preflight, report-set generation/validation, the separate 70-scenario synthetic acceptance execution, legacy field-census mapping-plan verification and current Black Square r3 browser/touch compatibility checks.

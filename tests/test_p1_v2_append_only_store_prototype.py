@@ -38,6 +38,99 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
+    def test_write_authorization_is_scoped_revocable_and_audited_atomically(self):
+        from scripts.p1_v2_authorized_store_prototype import (
+            AuthorizedAppendOnlySQLiteStore, AuthorizationError,
+        )
+        with AuthorizedAppendOnlySQLiteStore(self.path) as store:
+            record = claim(101, "Authorized candidate write")
+            with self.assertRaises(AuthorizationError):
+                store.append_batch([record], authorization_id="missing", scope="candidate", now="2026-12-22T12:00:00Z")
+            store.grant("grant-1", "candidate", "2026-12-22T11:00:00Z", "2026-12-22T13:00:00Z")
+            with self.assertRaises(AuthorizationError):
+                store.append_batch([record], authorization_id="grant-1", scope="production", now="2026-12-22T12:00:00Z")
+            appended = store.append_batch([record], authorization_id="grant-1", scope="candidate", now="2026-12-22T12:00:00Z")
+            self.assertEqual(len(appended), 1)
+            self.assertEqual(store.store.event_count(), 1)
+            self.assertTrue(store.store.verify_chain()["valid"])
+            self.assertTrue(store.verify_authorization_chain()["valid"])
+            store.revoke("grant-1", "2026-12-22T12:30:00Z", "Maintainer revoked staging grant")
+            self.assertTrue(store.is_revoked("grant-1", "2026-12-22T12:31:00Z"))
+            with self.assertRaises(AuthorizationError):
+                store.append_batch([claim(102, "Must not append after revocation")],
+                                   authorization_id="grant-1", scope="candidate",
+                                   now="2026-12-22T12:31:00Z")
+            self.assertEqual(store.store.event_count(), 1)
+            event_types = [r[0] for r in store.connection.execute(
+                "SELECT event_type FROM authorization_events ORDER BY sequence"
+            ).fetchall()]
+            self.assertEqual(event_types, ["granted", "batch_appended", "revoked"])
+            self.assertTrue(store.verify_authorization_chain()["valid"])
+
+    def test_authorized_batch_failure_rolls_back_records_and_write_audit(self):
+        from scripts.p1_v2_authorized_store_prototype import (
+            AuthorizedAppendOnlySQLiteStore, AuthorizationError,
+        )
+        with AuthorizedAppendOnlySQLiteStore(self.path) as store:
+            store.grant("grant-2", "candidate", "2026-12-22T11:00:00Z", "2026-12-22T13:00:00Z")
+            invalid = {"record_type": "unsupported_family", "unsupported_family_id": "x"}
+            with self.assertRaises(AppendOnlyStoreError):
+                store.append_batch([claim(103, "Valid prefix"), invalid],
+                                   authorization_id="grant-2", scope="candidate",
+                                   now="2026-12-22T12:00:00Z")
+            self.assertEqual(store.store.event_count(), 0)
+            event_types = [r[0] for r in store.connection.execute(
+                "SELECT event_type FROM authorization_events ORDER BY sequence"
+            ).fetchall()]
+            self.assertEqual(event_types, ["granted"])
+            self.assertTrue(store.verify_authorization_chain()["valid"])
+
+    def test_expired_authorization_and_immutable_authorization_audit_are_rejected(self):
+        import sqlite3
+        from scripts.p1_v2_authorized_store_prototype import (
+            AuthorizedAppendOnlySQLiteStore, AuthorizationError,
+        )
+        with AuthorizedAppendOnlySQLiteStore(self.path) as store:
+            store.grant("grant-3", "candidate", "2026-12-22T10:00:00Z", "2026-12-22T11:00:00Z")
+            with self.assertRaises(AuthorizationError):
+                store.append_batch([claim(104, "Expired")], authorization_id="grant-3",
+                                   scope="candidate", now="2026-12-22T11:00:00Z")
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.connection.execute(
+                    "UPDATE write_authorizations SET scope='production' WHERE authorization_id='grant-3'"
+                )
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.connection.execute(
+                    "DELETE FROM authorization_events WHERE authorization_id='grant-3'"
+                )
+
+    def test_authorized_store_backup_restore_preserves_both_hash_chains_and_revocation(self):
+        import shutil
+        from scripts.p1_v2_authorized_store_prototype import AuthorizedAppendOnlySQLiteStore
+        backup = self.path.with_name("authorized-backup.sqlite")
+        restored = self.path.with_name("authorized-restored.sqlite")
+        with AuthorizedAppendOnlySQLiteStore(self.path) as store:
+            store.grant("grant-4", "candidate", "2026-12-22T11:00:00Z", "2026-12-22T13:00:00Z")
+            store.append_batch([claim(105, "Persist through backup")],
+                               authorization_id="grant-4", scope="candidate",
+                               now="2026-12-22T12:00:00Z")
+            store.revoke("grant-4", "2026-12-22T12:30:00Z", "Recovery fixture revocation")
+            backup_result = store.backup_to(backup)
+            self.assertEqual(backup_result["integrity"], "ok")
+            restore_result = store.restore_backup(backup, restored)
+            self.assertEqual(restore_result["integrity"], "ok")
+            original_snapshot = store.store.replay()["snapshot_sha256"]
+        with AuthorizedAppendOnlySQLiteStore(restored) as recovered:
+            self.assertEqual(recovered.store.event_count(), 1)
+            self.assertEqual(recovered.store.replay()["snapshot_sha256"], original_snapshot)
+            self.assertTrue(recovered.store.verify_chain()["valid"])
+            self.assertTrue(recovered.verify_authorization_chain()["valid"])
+            self.assertTrue(recovered.is_revoked("grant-4", "2026-12-22T12:31:00Z"))
+            with self.assertRaises(Exception):
+                recovered.append_batch([claim(106, "Revocation survives restore")],
+                                       authorization_id="grant-4", scope="candidate",
+                                       now="2026-12-22T12:31:00Z")
+
     def test_append_and_successor_preserve_predecessor_and_replay(self):
         first = claim(1, "Original proposition")
         second = claim(2, "Corrected proposition")

@@ -1,7 +1,9 @@
 import unittest
 from pathlib import Path
 
-from scripts.check_p1_v2_cross_record_references import resolve_scenario, schema_namespaces
+from scripts.check_p1_v2_cross_record_references import (
+    resolve_scenario, schema_fixed_reference_fields, schema_namespaces,
+)
 
 
 NS = {"source": "src_", "source_version": "srcv_", "claim": "clm_"}
@@ -26,6 +28,42 @@ class CrossRecordReferenceTests(unittest.TestCase):
         }
         for family, prefix in expected.items():
             self.assertEqual(namespaces.get(family), prefix)
+
+    def test_fixed_target_fields_are_derived_from_schema_not_value_prefixes(self):
+        fields = schema_fixed_reference_fields(Path("fatality-ledger/schemas"))
+        self.assertEqual(fields.get(("source_version", "source_id")), "source")
+        self.assertEqual(fields.get(("claim_source_link", "claim_id")), "claim")
+        # A multi-family subject_ref must remain a typed object, not a scalar ref.
+        self.assertNotIn(("claim", "subject_ref"), fields)
+
+    def test_fixed_target_scalar_reference_resolves(self):
+        source_id = "src_00000000-0000-4000-8000-000000000001"
+        source = record("source", source_id)
+        version = record(
+            "source_version",
+            "srcv_00000000-0000-4000-8000-000000000001",
+            source_id=source_id,
+        )
+        fields = {("source_version", "source_id"): "source"}
+        result = resolve_scenario(
+            {"id": "XREF-FIXED-001", "records": [source, version]},
+            {"source": "src_", "source_version": "srcv_"},
+            fields,
+        )
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["references_checked"], 1)
+
+    def test_uuid_looking_free_text_is_not_inferred_as_reference(self):
+        source_id = "src_00000000-0000-4000-8000-000000000099"
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            incident_id=source_id,
+            explanatory_note=source_id,
+        )
+        result = resolve_scenario({"id": "XREF-NO-INFERENCE", "records": [claim]}, NS, {})
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["references_checked"], 0)
 
     def test_typed_reference_resolves_within_exact_fixture_dataset(self):
         source = record("source", "src_00000000-0000-4000-8000-000000000001")

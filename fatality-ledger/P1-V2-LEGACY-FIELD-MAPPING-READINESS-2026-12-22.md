@@ -100,3 +100,14 @@ A future mapping engine must enforce the following before it emits any v2 record
 The read-only source preflight has passed against the pinned 291-incident source and separate proposal-branch audit artifacts. It produced a record-preservation manifest and field census. This closes a source-integrity preflight only.
 
 **No target v2 records have been generated. No source-to-target mapping is marked confirmed. No production ledger, public page, D/A/P value or canonical source was changed.** The next safe implementation task is a mapping-plan validator that rejects unapproved, unresolved or lossy mappings; target generation remains gated on the approvals and contracts above.
+
+
+## Approved provisional cardinality and publication-time rules — 22 Dec 2026
+
+The maintainer approved these proposal-only rules:
+- `incident:/revision_history` expands to zero or more revision-annotation candidates in original array order.
+- `incident:/sources` expands to zero or more source candidates in original array order, with no URL-based deduplication.
+- Nested legacy source-ID array items in `incident:/revision_history/*/source_ids/*` and `revision:/source_ids/*` are grouped many-to-one into the parent `legacy_source_ids_raw` array capture at original ordinals. This is raw preservation only; no evidence references or source relationships are created.
+- Publication values branch by exact source type: date to `timing_assertion.date_value`, datetime to `timing_assertion.datetime_value`. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.
+
+The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED. The validator permits only these exact raw-array grouping and publication-time rules; semantic many-to-one aggregation remains rejected. The update is under full CI validation. No target IDs, target records, canonical writes or production migration have been made.

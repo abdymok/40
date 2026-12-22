@@ -142,11 +142,11 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         }
         result = evaluate_fixture(f)
         self.assertEqual(result["actual"], "REJECT")
-        self.assertIn("V2-ISS-005", {x["code"] for x in result["findings"]})
+        self.assertIn("V2-ISS-001", {x["code"] for x in result["findings"]})
 
     def test_checker_emits_only_codes_in_the_approved_catalogue(self):
         catalogue = Path("fatality-ledger/P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md").read_text(encoding="utf-8")
-        approved = set(re.findall(r"V2-[A-Z]+-\\d{3}", catalogue))
+        approved = set(re.findall(r"V2-[A-Z]+-\d{3}", catalogue))
         self.assertTrue(set(ERROR_SEVERITY).issubset(approved))
         self.assertNotIn("V2-ISS-004", ERROR_SEVERITY)
         self.assertNotIn("V2-ISS-005", ERROR_SEVERITY)

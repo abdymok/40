@@ -1,3 +1,15 @@
+## Current authoritative correction — 22 December 2026
+
+This block supersedes any earlier status text in this checkpoint that says Decisions 7–10 are unapproved, or that describes earlier validation runs as the latest.
+
+- Current head at this checkpoint update: `7c4fceb9a152eb019c0b193bcd8b99c080843ca1` (single outstanding-gates register added).
+- Immediately preceding code-and-test head `536eb4b745291a1d5788339c85444c7f3ed8ee7c): GitHub Actions push #3341 PASS, 97/97; PR validation #3342 PASS, 51 executed / 44 skipped; GitLab backup #8442 SUCCESS.
+- The full run included passing tests for the four approved identity/provenance decisions, mapping-plan validation, pinned source preflight, 375-row exact raw-token capture, all 70 synthetic migration scenarios, ten-report generation and pinned validation, and Black Square r3 desktop/mobile/touch compatibility. The 70-scenario, ten-report, preflight, raw-capture and browser/touch artifacts are preserved by that run.
+- Decisions 7–10 are APPROVED as design defaults only. Their precise terms and implementation tests are recorded in the decision log and `P1-V2-OUTSTANDING-GATES-REGISTER-2026-12-22.md`. No production IDs allocated, target records generated, migration executed or canonical data changed.
+- The legacy-field readiness report has been reconciled to these approvals; the deterministic helper and tests are included in the passing run.
+- The single authoritative open-work list is now `P1-V2-OUTSTANDING-GATES-REGISTER-2026-12-22.md`. It closes the four decisions and identifies G1–G7: mapping/schema approval; residual revision formal disposition; production report acceptance; compatibility; production operational safety; bounded post-PASS independent review; and final certification/authority.
+- Current measures remain D=666; P=616 through 21 December with cumulative history PARTIAL; A=NOT_COMPUTED. PR #384 remains draft/open/unmerged; no production migration or release is authorized.
+
 ## Latest authoritative state — 22 December 2026 (supersedes earlier status summaries in this checkpoint)
 
 - Latest fully validated proposal head before this checkpoint refresh: `5205ce5cdea9966254a72e6ca715f7a03ca0eaf6`.

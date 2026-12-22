@@ -67,6 +67,29 @@ class StructuralFixtureRunnerTests(unittest.TestCase):
         self.assertEqual(exit_code, 0)
         self.assertEqual(result["negative_scenarios_with_structural_errors_not_graded"], 1)
 
+    def test_explicit_structural_reject_is_matched(self):
+        self.write_pack([{
+            "fixture_id": "NEG-STRUCT-1",
+            "expected_outcome": "REJECT",
+            "expected_structural_outcome": "REJECT",
+            "records": [{"record_type": "example_record"}],
+        }])
+        result, exit_code = run(self.fixtures, self.schemas)
+        self.assertEqual(exit_code, 0)
+        self.assertEqual(result["negative_structural_expected_outcomes_matched"], 1)
+        self.assertEqual(result["structural_expected_outcome_mismatches"], [])
+
+    def test_explicit_structural_reject_without_schema_error_fails(self):
+        self.write_pack([{
+            "fixture_id": "NEG-STRUCT-2",
+            "expected_outcome": "REJECT",
+            "expected_structural_outcome": "REJECT",
+            "records": [{"record_type": "example_record", "record_id": "one"}],
+        }])
+        result, exit_code = run(self.fixtures, self.schemas)
+        self.assertEqual(exit_code, 1)
+        self.assertEqual(result["structural_expected_outcome_mismatches"][0]["actual"], "PASS")
+
     def test_descriptive_only_scenario_remains_without_payload(self):
         self.write_pack([{
             "fixture_id": "DESC-1",

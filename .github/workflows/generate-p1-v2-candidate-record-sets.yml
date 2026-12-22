@@ -1,0 +1,108 @@
+name: Generate P1 v2 candidate record sets (staging only)
+
+on:
+  push:
+    branches:
+      - p1-v2-schema-reconciled-2026-12-21
+    paths:
+      - fatality-ledger/p1-audit/EXECUTE-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p1-v2-candidate-record-generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the authorized migration branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install pinned schema validation dependency
+        run: python -m pip install jsonschema==4.25.1
+
+      - name: Verify authorization and all four immutable identity manifests
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTOR" = "abdymok"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          control = json.loads(Path("fatality-ledger/p1-audit/EXECUTE-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
+          expected = {
+              "operation": "generate_p1_v2_candidate_record_sets",
+              "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
+              "authorized_at": "2026-12-22T12:01:12Z",
+              "authorized_by": "abdymok",
+              "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+              "source_blob_sha1": "d3d14459599ef778f5c869629a47695444918567",
+              "expected_counts": {
+                  "incidents": 291,
+                  "sources": 866,
+                  "revision_annotations": 375,
+                  "legacy_mappings": 1732
+              }
+          }
+          if control != expected:
+              raise SystemExit("Candidate-generation control does not match the exact maintainer authorization.")
+          paths = [
+              "fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/REVISION-ANNOTATION-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/LEGACY-MAPPING-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json"
+          ]
+          for name in paths:
+              data = json.loads(Path(name).read_text())
+              if data.get("status") != "ALLOCATED":
+                  raise SystemExit(f"{name} is not ALLOCATED")
+          PY
+
+      - name: Capture exact incident and source raw tokens
+        run: |
+          set -euo pipefail
+          python scripts/capture_p1_v2_incident_source_raw_values.py \
+            --json-out "$RUNNER_TEMP/incident-source-raw-capture.json"
+
+      - name: Capture exact revision raw tokens
+        run: |
+          set -euo pipefail
+          python scripts/capture_p1_v2_revision_raw_values.py \
+            --json-out "$RUNNER_TEMP/revision-raw-capture.json"
+
+      - name: Build and schema-validate candidate records (no production writes)
+        run: |
+          set -euo pipefail
+          git show e2b1390884c56db3f3708ede7a8ff8482d1af8f6:fatality-ledger/incidents.json > "$RUNNER_TEMP/incidents.json"
+          python scripts/build_p1_v2_candidate_record_sets.py \
+            --source "$RUNNER_TEMP/incidents.json" \
+            --incident-source-capture "$RUNNER_TEMP/incident-source-raw-capture.json" \
+            --revision-capture "$RUNNER_TEMP/revision-raw-capture.json" \
+            --output-dir "$RUNNER_TEMP/p1-v2-candidate-records" \
+            --recorded-by "$GITHUB_ACTOR"
+
+      - name: Run candidate population and invariant acceptance tests
+        env:
+          P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_record_sets.py'
+
+      - name: Upload candidate records for review (not production)
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-candidate-record-sets-2026-12-22
+          path: ${{ runner.temp }}/p1-v2-candidate-records/
+          if-no-files-found: error
+          retention-days: 30

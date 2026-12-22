@@ -350,7 +350,7 @@ This dated update supersedes the execution-status statements above where they sa
 - Claim/assessment lineage, incident identity merge/split/allocation, and append-only snapshot suites are now executed in bounded CI. The append-only snapshot suite has **13 scenarios**, six PASS and seven REJECT.
 - Legacy dataset source/revision graph: **286 incidents**, **858 unique source IDs**, **370 unique revision IDs** and **744 revision-to-source references**; zero duplicate or dangling references.
 - Synthetic D/A/P non-mutation suite: **10 scenarios**, four PASS, five REJECT and one BLOCKED. Production operation integration remains NOT_RUN.
-- All eight proposed JSON Schemas now pass Draft 2020-12 meta-validation (44 internal references checked, none broken or external). This closes the meta-schema check for the current proposal files, not production schema approval or freeze.
+- All eight proposed JSON Schemas now pass Draft 2020-12 meta-validation (44 internal references checked, none broken or external). The machine-readable registry also maps 27 ledger families, two shared infrastructure families, ten report outputs, two artifact shapes and 43 schema branches. These checks close the current proposal's meta-schema and family-mapping checks, not production schema approval, field completeness or freeze.
 - The validation report remains **BLOCKED** because full v2 production reference resolution, complete production history/lineage, storage-layer immutability proof, production D/A/P operation integration, authorization/release implementation and independent certification remain NOT_RUN.
 - No canonical production records, D/A/P values, public exports or pages were modified. No migration, validator deployment, merge or release is authorized.
 

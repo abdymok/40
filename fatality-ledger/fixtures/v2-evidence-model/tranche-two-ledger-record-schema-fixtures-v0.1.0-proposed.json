@@ -16,6 +16,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "original_url": "https://example.invalid/synthetic-source",
@@ -44,7 +60,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -69,7 +85,7 @@
           "schema_version": "2.0",
           "record_type": "fatality_unit",
           "fatality_unit_id": "funit_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "evidence_refs": [
             {
               "record_type": "claim_source_link",
@@ -84,7 +100,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 1,
           "fatality_unit_refs": [
             "funit_00000000-0000-4000-8000-000000000001"
@@ -114,6 +130,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "original_url": "https://example.invalid/synthetic-source",
@@ -142,7 +174,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -167,7 +199,7 @@
           "schema_version": "2.0",
           "record_type": "fatality_unit",
           "fatality_unit_id": "funit_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "evidence_refs": [
             {
               "record_type": "claim_source_link",
@@ -183,7 +215,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 1,
           "fatality_unit_refs": [
             "funit_00000000-0000-4000-8000-000000000001"
@@ -213,9 +245,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -227,7 +275,7 @@
           "schema_version": "2.0",
           "record_type": "count_cohort",
           "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "quantity": 3,
           "basis": "Three distinct documented deaths in a synthetic cohort.",
           "evidence_refs": [
@@ -245,7 +293,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 3,
           "fatality_unit_refs": [],
           "cohort_refs": [
@@ -275,9 +323,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -289,7 +353,7 @@
           "schema_version": "2.0",
           "record_type": "count_cohort",
           "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "quantity": 0,
           "basis": "Three distinct documented deaths in a synthetic cohort.",
           "evidence_refs": [
@@ -307,7 +371,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 0,
           "fatality_unit_refs": [],
           "cohort_refs": [
@@ -335,6 +399,22 @@
       "expected_outcome": "PASS",
       "acceptance_criterion": "Complete allocation quantities reconcile exactly to the pinned D snapshot, with accepted/excluded/pending kept distinct.",
       "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
         {
           "schema_version": "2.0",
           "record_type": "source",
@@ -365,7 +445,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -390,7 +470,7 @@
           "schema_version": "2.0",
           "record_type": "count_cohort",
           "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "quantity": 3,
           "basis": "Three distinct documented deaths in a synthetic cohort.",
           "evidence_refs": [
@@ -408,7 +488,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 3,
           "fatality_unit_refs": [],
           "cohort_refs": [
@@ -431,7 +511,7 @@
           "schema_version": "2.0",
           "record_type": "scope_decision",
           "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "status": "adjudicated",
           "allocation_coverage": "complete",
           "documented_deaths_at_decision": 3,
@@ -490,6 +570,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "original_url": "https://example.invalid/synthetic-source",
@@ -518,7 +614,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -543,7 +639,7 @@
           "schema_version": "2.0",
           "record_type": "count_cohort",
           "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "quantity": 3,
           "basis": "Three distinct documented deaths in a synthetic cohort.",
           "evidence_refs": [
@@ -561,7 +657,7 @@
           "schema_version": "2.0",
           "record_type": "count_partition",
           "partition_id": "part_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "documented_deaths_snapshot": 5,
           "fatality_unit_refs": [],
           "cohort_refs": [
@@ -584,7 +680,7 @@
           "schema_version": "2.0",
           "record_type": "scope_decision",
           "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "status": "adjudicated",
           "allocation_coverage": "incomplete",
           "documented_deaths_at_decision": 5,
@@ -715,9 +811,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -755,7 +867,7 @@
           "schema_version": "2.0",
           "record_type": "p_contribution",
           "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": null,
           "cumulative_quantity": 3,
@@ -782,9 +894,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -822,7 +950,7 @@
           "schema_version": "2.0",
           "record_type": "p_contribution",
           "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": 2,
           "cumulative_quantity": 2,
@@ -841,7 +969,7 @@
           "schema_version": "2.0",
           "record_type": "p_contribution",
           "contribution_id": "pcon_00000000-0000-4000-8000-000000000002",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": 4,
           "cumulative_quantity": 8,
@@ -868,9 +996,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -934,7 +1078,7 @@
           "schema_version": "2.0",
           "record_type": "p_contribution",
           "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": 5,
           "cumulative_quantity": 5,
@@ -1007,9 +1151,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "Synthetic evidence claim.",
           "subject_ref": null,
@@ -1099,7 +1259,7 @@
           "schema_version": "2.0",
           "record_type": "p_contribution",
           "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
-          "incident_id": "incident_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": 5,
           "cumulative_quantity": 5,

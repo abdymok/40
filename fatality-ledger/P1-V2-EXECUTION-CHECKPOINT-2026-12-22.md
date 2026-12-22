@@ -1,4 +1,15 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### RPT-03 complete-population envelope and clean report-set rerun — 22 December
+
+- Fixed the final report-envelope builder so the complete RPT-03 totals survive the final `totals_by_type` construction; an older duplicate totals definition had been overwriting the expanded 375-ID accounting. The earlier GitHub Actions #2940 failure on this exact assertion is retained as a failed run; no result from it is represented as passing.
+- Clean rerun on branch head `ccac6a9cba8504fc61ff337968196e704249ef6c`: GitHub Actions #2942 (run ID `51000929110`) SUCCESS, 87/87 steps; GitLab backup #8204 (run ID `51000929135`) SUCCESS.
+- RPT-03 now reports 75 non-initial revision rows; 291 initial rows separately accounted (249 review-status + 42 residual-gap); 75 later revisions (69 review-status + six residual-gap); nine event-date corrections separately; 375 source revision IDs total; `coverage_reconciled=true`. All 48 residual source-register rows remain proposed/not applied; no source register disposition changed.
+- Ten-report set: 844 rows total (34 source-pin, 291 incident-preservation, 75 revision-map, 61 null-date, nine partial-inclusion, 233 historical-P, 12 indeterminacy/exception, 84 delayed-death-timing, three before/after arithmetic, 42 compatibility); 34 verified source pins and nine proposed-schema pins.
+- Cross-report validation PASS: 10/10 reports; zero schema errors, zero semantic errors and zero cross-report issues. Report-set SHA-256 `2cd61c7e6972b121c38ed0034199ae8fa35c1b785d015befebfad4bed36a357c`.
+- All 70 synthetic migration acceptance scenarios executed: 37 expected PASS and 33 expected REJECT; all 70 outcomes matched, zero mismatches. Source fixture specifications remain `NOT_RUN`; no target v2 records were generated.
+- The v0.3 migration-report schema fixture runner executed 28 scenarios: 13 PASS, 15 REJECT, all expected outcomes matched, zero mismatches. The fixture pack remains `NOT_RUN` and production report acceptance remains `NOT_RUN`.
+- D=666; P=616 published through 21 Dec with cumulative history PARTIAL; A=NOT_COMPUTED. Migration gate remains BLOCKED; certification NOT_RUN; production_data_mutated=false. PR #384 remains draft and unmerged.
+- Latest report-set artifact ID `17522269239`; synthetic scenario artifact `17522402412`; schema-fixture artifact `17521994983`. Full report-set run summary pins baseline commit `813c45758ad3189427a41ec732064dcecc67ecba` and source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
 ### Residual revision evidence review — 22 December
 ### First-history residual reconciliation — 22 December
 ### Issue error-catalogue reconciliation — 22 December

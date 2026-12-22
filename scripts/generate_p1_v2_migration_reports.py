@@ -826,7 +826,22 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             "incident_count": len(incident_rows),
             "documented_deaths_D": sum(int(i["documented_deaths"]) for i in incidents),
         },
-        "revision_map_report": {"non_initial_revision_count": len(revision_rows), "mapping_status": "provisional_or_blocked"},
+        "revision_map_report": {
+            "initial_rows_accounted": len(reviewed_initial) + len(residual_initial),
+            "initial_rows_in_review_status_register": len(reviewed_initial),
+            "initial_rows_in_residual_gap_register": len(residual_initial),
+            "non_initial_rows_total": len(revision_rows),
+            "non_initial_rows_in_review_status_register": len(reviewed_later),
+            "non_initial_rows_in_residual_gap_register": len(residual_later),
+            "non_initial_rows_by_mapping_status": {
+                status: sum(row["mapping_status"] == status for row in revision_rows)
+                for status in sorted({row["mapping_status"] for row in revision_rows})
+            },
+            "event_date_corrections_separate_total": len(event_dates),
+            "source_revision_history_total": len(source_revision_ids),
+            "coverage_reconciled": True,
+            "mapping_status": "provisional_or_blocked",
+        },
         "null_effective_date_report": {"null_effective_date_count": len(null_rows)},
         "partial_inclusion_report": {"candidate_count": len(partial_rows)},
         "historical_p_inventory_report": {

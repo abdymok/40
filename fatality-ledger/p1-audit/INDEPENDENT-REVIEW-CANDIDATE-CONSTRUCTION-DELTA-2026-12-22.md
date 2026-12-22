@@ -2,7 +2,7 @@
 Date: 22 December 2026
 Repository: `abdymok/40`
 PR: #384 (draft, open, unmerged)
-Code/test head: `8e10bbc93df850f627d1ee9a336291df8d2d576b`
+Code/test head: `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`
 Documentation checkpoint commit: `43b15132157e3ef5e59bceaeeaec2f32870426bb`
 
 ## Delta scope — internal comparison against existing PASS
@@ -106,3 +106,18 @@ This update supersedes the earlier candidate artifact and code/test head in the 
 - Full push validation #3609: SUCCESS (117/117). PR validation #3608: SUCCESS (119/119). GitLab backup #8612: SUCCESS.
 
 The internal delta inventory now includes this staging transaction test and the distinction between its synthetic gates and actual production authorization. No second review is requested; the earlier PASS remains accepted. All production non-mutation boundaries and remaining certification gates in the original package still apply.
+
+
+## Shared infrastructure schema validator delta — 22 December 2026
+
+The earlier Decision 157 semantic fixture runner was not itself a JSON Schema validator. A dedicated executable validator has now been added and wired into the main validation workflow:
+
+- `scripts/validate_p1_v2_shared_infrastructure_schemas.py`, blob SHA `c72fe71b32b0242add87c670970c81d932d66b71`.
+- `tests/test_p1_v2_shared_infrastructure_schema_validation.py`, blob SHA `5f862f3c9b39b4693d66343971a0a383d315a19a`.
+- `.github/workflows/validate-fatality-ledger.yml`, blob SHA `f14d499d0658456faa9273dad67904187b11aca1`.
+
+Result: PASS. Across 21 fixtures, 136 records were checked (42 issue_event, 74 vocabulary_entry, 20 vocabulary_release_manifest). All 44 records in expected-PASS fixtures across all three record families were schema-valid; zero positive-fixture errors. Two schema-invalid records in negative fixtures were rejected as expected. The validator is read-only and does not mutate the registry. Schema status remains `PROPOSED_NOT_FROZEN`.
+
+Latest validation at `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`: full push validation #3636 SUCCESS (119/119); PR validation #3635 SUCCESS (121/121); GitLab backup #8629 SUCCESS.
+
+This closes the missing executable JSON Schema validation for the three shared infrastructure record families. It does not close storage-level append-only proof for issue_event/vocabulary tables; the separate candidate-artifact SQLite staging transaction test is not a substitute for that. No second Credis review is requested; the prior PASS remains accepted.

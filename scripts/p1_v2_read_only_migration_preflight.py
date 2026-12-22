@@ -281,6 +281,82 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
                 raise PreflightError("Disputed Sloviansk row must remain a separate one-death excluded claim")
             disputed_exclusion = True
 
+    review_rows = audit_rows["revision_status_rows"]
+    classification_rows = audit_rows["revision_classification_rows"]
+    event_date_rows = audit_rows["event_date_rows"]
+    gap_rows = audit_rows["revision_gap_rows"]
+    proposal_rows = audit_rows["revision_disposition_proposal_rows"]
+    source_revision_positions = {
+        revision["revision_id"]: position
+        for incident in incidents
+        for position, revision in enumerate(incident.get("revision_history") or [])
+        if isinstance(revision, dict) and isinstance(revision.get("revision_id"), str)
+    }
+    source_revision_id_set = set(source_revision_positions)
+    review_ids = {row.get("revision_id") for row in review_rows}
+    classification_ids = {row.get("revision_id") for row in classification_rows}
+    event_ids = {row.get("revision_id") for row in event_date_rows}
+    gap_ids = {row.get("revision_id") for row in gap_rows}
+    proposal_ids = {row.get("revision_id") for row in proposal_rows}
+    review_initial = {row.get("revision_id") for row in review_rows if row.get("revision_index") == "0"}
+    review_later = review_ids - review_initial
+    gap_initial = {row.get("revision_id") for row in gap_rows if row.get("revision_index") == "0"}
+    gap_later = gap_ids - gap_initial
+    source_initial = {rid for rid, position in source_revision_positions.items() if position == 0}
+    source_later = source_revision_id_set - source_initial
+    revision_sets_disjoint = not (review_ids & event_ids or review_ids & gap_ids or event_ids & gap_ids)
+    revision_sets_exhaustive = (review_ids | event_ids | gap_ids) == source_revision_id_set
+    source_initial_covered = (review_initial | gap_initial) == source_initial
+    source_later_covered = (review_later | gap_later | event_ids) == source_later
+    revision_population_ok = all((
+        len(source_revision_id_set) == 375,
+        len(review_ids) == 318, len(classification_ids) == 318, classification_ids == review_ids,
+        len(review_initial) == 249, len(review_later) == 69,
+        len(gap_ids) == 48, len(gap_initial) == 42, len(gap_later) == 6,
+        len(event_ids) == 9, revision_sets_disjoint, revision_sets_exhaustive,
+        source_initial_covered, source_later_covered,
+    ))
+    proposal_status_ok = (
+        proposal_ids == gap_ids
+        and all(row.get("disposition_state") == "PROPOSED_NOT_APPLIED" for row in proposal_rows)
+        and all(row.get("source_register_status") ==
+                "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION"
+                for row in proposal_rows)
+        and all(row.get("source_evidence_review") ==
+                ("NOT_REVIEWED_IN_THIS_TRANCHE" if row.get("revision_index") == "0"
+                 else "EVIDENCE_REVIEWED_SUPPORTED") for row in proposal_rows)
+    )
+    initial_through_609 = [
+        row for row in proposal_rows if row.get("revision_index") == "0"
+        and row.get("P_membership_disposition") == "ALREADY_REPRESENTED_THROUGH_P609"
+    ]
+    initial_bridge = [
+        row for row in proposal_rows if row.get("revision_index") == "0"
+        and row.get("P_membership_disposition") == "ACCEPTED_IN_P609_TO_P616_BRIDGE"
+    ]
+    later_proposal = [row for row in proposal_rows if row.get("revision_index") != "0"]
+    proposal_bridge_map = {
+        row.get("incident_id"): int(row.get("P_increment_quantity", "")) for row in initial_bridge
+    }
+    accepted_bridge_map = {
+        row.get("incident_id"): int(row.get("component_deaths", ""))
+        for row in p_bridge_rows
+        if str(row.get("public_minimum_included", "")).lower() == "true"
+        and str(row.get("decision", "")).lower().startswith("accepted")
+    }
+    excluded_bridge_ids = {
+        row.get("incident_id") for row in p_bridge_rows
+        if str(row.get("public_minimum_included", "")).lower() == "false"
+        and "excluded_pending_corroboration" in str(row.get("decision", "")).lower()
+    }
+    p_membership_ok = (
+        len(initial_through_609) == 37 and len(initial_bridge) == 5
+        and sum(proposal_bridge_map.values()) == 7 and len(later_proposal) == 6
+        and sum(int(row.get("P_increment_quantity", "")) for row in later_proposal) == 7
+        and (not proposal_rows or proposal_bridge_map == accepted_bridge_map)
+        and not (set(proposal_bridge_map) & excluded_bridge_ids)
+    )
+
     field_families = {
         "incident": [(row["incident_id"], row) for row in incidents],
         "source": [

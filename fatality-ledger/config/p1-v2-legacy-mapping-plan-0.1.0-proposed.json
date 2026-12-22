@@ -243,10 +243,12 @@
       "source_record_family": "incident",
       "source_pointer_template": "/evidence_classification",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact legacy evidence-classification label and presence state on the incident entity; do not reinterpret it as a source assessment or reliability score.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-003",
@@ -277,10 +279,12 @@
       "source_record_family": "incident",
       "source_pointer_template": "/incident_id",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact legacy incident key in the approved first-class incident identity crosswalk; the separate v2 incident_entity_id remains unallocated and unauthorized.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_identity.legacy_incident_id"
     },
     {
       "mapping_id": "LMAP-006",
@@ -491,10 +495,12 @@
       "source_record_family": "incident",
       "source_pointer_template": "/scope_classification",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact legacy scope-classification label and presence state; do not map it to adjudicated scope_decision.status or any public contribution.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-024",

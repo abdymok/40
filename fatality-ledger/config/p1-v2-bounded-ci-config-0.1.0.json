@@ -19,7 +19,8 @@
     "validation_run_report_digest_computation",
     "source_relationship_assessment_semantic_subset",
     "tranche_two_ledger_semantic_subset",
-    "incident_identity_merge_split_semantic_subset"
+    "incident_identity_merge_split_semantic_subset",
+    "claim_and_claim_assessment_lineage_semantic_subset"
   ],
   "checks_required": [
     "input_pin_integrity",
@@ -40,7 +41,8 @@
     "validation_run_report_digest_computation",
     "source_relationship_assessment_semantic_subset_execution",
     "tranche_two_ledger_semantic_subset_execution",
-    "incident_identity_merge_split_semantic_subset_execution"
+    "incident_identity_merge_split_semantic_subset_execution",
+    "claim_and_claim_assessment_lineage_semantic_subset_execution"
   ],
   "checks_not_run": [
     "full_cross_record_reference_resolution",
@@ -70,6 +72,7 @@
     "requirements-v2-validation.txt",
     "scripts/build_p1_v2_bounded_validation_report.py",
     "scripts/check_p1_v2_canonical_json_digest_fixtures.py",
+    "scripts/check_p1_v2_claim_lineage_semantics.py",
     "scripts/check_p1_v2_cross_record_references.py",
     "scripts/check_p1_v2_incident_identity_semantics.py",
     "scripts/check_p1_v2_issue_vocabulary_fixtures.py",
@@ -83,6 +86,7 @@
     "scripts/validate_fatality_ledger.py",
     "tests/test_p1_v2_bounded_validation_report.py",
     "tests/test_p1_v2_canonical_json_digest.py",
+    "tests/test_p1_v2_claim_lineage_semantics.py",
     "tests/test_p1_v2_cross_record_references.py",
     "tests/test_p1_v2_incident_identity_semantics.py",
     "tests/test_p1_v2_issue_vocabulary_fixtures.py",

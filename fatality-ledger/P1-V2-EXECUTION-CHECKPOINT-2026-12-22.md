@@ -1,4 +1,12 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### Raw-token capture and abrupt-exit recovery extensions — 22 December
+
+- Added `scripts/p1_v2_raw_token_capture.py`: read-only RFC 6901 token extraction from exact UTF-8 source bytes, preserving `present`, `explicit_null`, and `absent`; hashes the exact lexical token bytes rather than a reserialized value. Twelve synthetic tests cover empty values, explicit null, absent, escaped strings, empty arrays, pointer traversal/escaping, duplicate keys, invalid pointers/UTF-8, trailing content, and non-JSON numeric constants.
+- GitHub Actions PR #3066 (run ID `51010034544`) SUCCESS, 85/85; GitLab backup #8272 (run ID `51010024745`) SUCCESS. Evidence: `fatality-ledger/p1-audit/RAW-LEGACY-TOKEN-CAPTURE-REPORT-2026-12-22.md`.
+- Added two isolated SQLite append-only prototype tests: committed FULL-WAL event survives abrupt process termination and reopen; uncommitted WAL transaction is rolled back on reopen. Both tests were included in GitHub Actions PR #3058 (run ID `51009445988`) SUCCESS, 85/85; GitLab backup #8266 (run ID `51009434854`) SUCCESS. Focused append-only prototype suite increases from 13 to 15 tests. Evidence added to `fatality-ledger/p1-audit/MIGRATION-APPEND-ONLY-PERSISTENCE-PROTOTYPE-REPORT-2026-12-22.md`.
+- These remain synthetic/prototype checks. Raw-token source pin verification is separate; helper is not wired to production mapping. WAL process termination is not power-loss/backup-restore proof. No production storage, authorization, target generation or D/A/P mutation is certified.
+- Latest fully regenerated report-set evidence remains run #3044 / artifact `17526390499` (844 rows; 34 source pins; nine proposed-schema pins; 10/10; zero schema/semantic/cross-report issues; digest `31a337f539c5a540505eff658914e7d78f38f58d48609191a81982607f487fae`). Newer documentation and helper commits have not yet been reflected in a later complete report-set artifact.
+
 ### Whole-dataset reference graph and fresh full validation — 22 December
 
 - Added `resolve_dataset` to the cross-record reference resolver. It indexes the full supplied record array before resolution, allowing legitimate references across record partitions to resolve in one graph.

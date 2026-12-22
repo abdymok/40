@@ -624,7 +624,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
              refs[AUDIT_CSVS["p_bridge"]], refs[AUDIT_DOCS["compatibility"]]]),
         make_issue("ISSUE-REVISION-COVERAGE", "revision_lineage",
             ["artifact:legacy-revision-history", "artifact:initial-record-crosswalk", "artifact:revision-review-crosswalk"],
-            "The pinned legacy source contains 375 revision-history records. The 249 initial-record rows are separately accounted for in the 318-row review-status register, as required by the report contract; the non-initial map contains 69 rows. The remaining 57 source revisions across 51 incidents are itemized in a separate gap register and remain NOT_REVIEWED, UNASSIGNED and without a P disposition.",
+            "The pinned legacy source contains 375 revision-history records. The 318-row review-status register accounts for 249 initial and 69 non-initial rows; the nine event-date corrections are separately accounted for in their own crosswalk. The remaining 48 source revisions across 43 incidents are itemized in a residual gap register and remain NOT_REVIEWED, UNASSIGNED and without a P disposition.",
             "Complete source review of all 48 residual gap-register rows. The nine event-date corrections are already represented in their separate crosswalk and are not part of this queue. Until each residual row is reviewed, preserve it as NOT_REVIEWED and UNASSIGNED, with no semantic kind or P disposition.",
             [refs[AUDIT_CSVS["initial_records"]], refs[AUDIT_CSVS["revision_map"]], refs[AUDIT_CSVS["revision_gaps"]], refs["current_main_source:fatality-ledger/incidents.json"]]),
         make_issue("ISSUE-TIMING-UNKNOWN", "temporal_evidence",

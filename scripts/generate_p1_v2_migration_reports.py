@@ -40,6 +40,7 @@ AUDIT_DOCS = {
 SCHEMA_PATHS = [
     "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
     "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
+    "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
@@ -47,6 +48,12 @@ SCHEMA_PATHS = [
     "fatality-ledger/schemas/p1-v2-publication-attempt-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json",
+]
+FREEZE_PATH = "fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json"
+FROZEN_CONTRACT_PATHS = [
+    ("frozen_transformation_catalog", "fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json", "0.1.0-proposed"),
+    ("canonical_digest_implementation", "scripts/p1_v2_digest.py", "RFC8785-JCS-SHA256-v1"),
+    ("schema_dsl_freeze_manifest", FREEZE_PATH, "P1-V2-FREEZE-2026-12-22-01"),
 ]
 BASELINE_PATHS = ["fatality-ledger/incidents.json", "fatality-ledger/incident-ledger.csv", "method/index.html"]
 CURRENT_PATHS = ["fatality-ledger/incidents.json", "fatality-ledger/incident-ledger.csv", "method/index.html"]
@@ -273,7 +280,7 @@ def make_report(report_type, report_id, run_id, generated_at, rows, totals,
         "limitations": [
             "Read-only candidate report generated from pinned legacy and audit artifacts.",
             "No production target v2 record was written; target_refs remain empty because staging candidates are not production records.",
-            "Proposed schemas and the full mapping plan remain unfrozen; the 29 canonical field writers have maintainer approval.",
+            "The schema/DSL contract is frozen; the broader 50-row mapping inventory remains proposal-state, while the 29 canonical field writers are approved but not executed.",
             "Report-specific acceptance remains NOT_RUN; this report does not certify migration.",
         ],
         "issues": [{
@@ -332,18 +339,54 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path, candidate_man
             raw[key] = data
             refs[path if role != "baseline_snapshot" and role != "current_main_source" else f"{role}:{path}"] = pin_id(pin)
 
-    schema_pins = []
+    freeze_raw = git_bytes(repo_root, audit_commit, FREEZE_PATH)
+    freeze = json.loads(freeze_raw.decode("utf-8"))
+    if freeze.get("freeze_id") != "P1-V2-FREEZE-2026-12-22-01" or freeze.get("status") != "FROZEN":
+        raise ValueError("The exact approved schema/DSL freeze manifest is absent or not FROZEN")
+
+    target_pins = []
+    schema_snapshot = freeze.get("schema_snapshot", {})
     for path in SCHEMA_PATHS:
-        pin, data = make_pin(repo_root, audit_commit, path, "proposed_target_schema")
+        pin, data = make_pin(repo_root, audit_commit, path, "frozen_target_contract")
         pinned.append(pin)
         raw["schema:" + path] = data
         refs["schema:" + path] = pin_id(pin)
-        schema_pins.append({
-            "artifact_role": "proposed_schema_registry" if "registry" in path else "proposed_record_schema",
+        actual_blob = pin["blob_sha"]
+        if "schemas/" in path and schema_snapshot.get(path) != actual_blob:
+            raise ValueError(f"Schema bytes do not match the approved freeze snapshot: {path}")
+        if path.endswith("p1-v2-record-family-schema-registry-0.1.0.json"):
+            if freeze.get("registry", {}).get("frozen_blob_sha") != actual_blob:
+                raise ValueError("Registry bytes do not match the approved freeze snapshot")
+            if json.loads(data.decode("utf-8")).get("status") != "FROZEN":
+                raise ValueError("Schema registry governance status is not FROZEN")
+        target_pins.append({
+            "artifact_role": "frozen_schema_registry" if "registry" in path else "frozen_record_schema",
             "version": "0.1.0-proposed" if "registry" in path else "1.0-proposed",
             "commit": audit_commit,
             "content_digest": "sha256:" + hashlib.sha256(data).hexdigest(),
         })
+
+    for role, path, version in FROZEN_CONTRACT_PATHS:
+        pin, data = make_pin(repo_root, audit_commit, path, "frozen_target_contract")
+        pinned.append(pin)
+        raw["frozen:" + path] = data
+        refs["frozen:" + path] = pin_id(pin)
+        if role == "frozen_transformation_catalog":
+            if freeze.get("transformation_catalog", {}).get("frozen_blob_sha") != pin["blob_sha"]:
+                raise ValueError("Transformation catalog bytes do not match the approved freeze snapshot")
+            catalog = json.loads(data.decode("utf-8"))
+            if catalog.get("status") != "FROZEN":
+                raise ValueError("Transformation catalog governance status is not FROZEN")
+        elif role == "canonical_digest_implementation":
+            if freeze.get("digest_implementation", {}).get("blob_sha") != pin["blob_sha"]:
+                raise ValueError("Digest implementation bytes do not match the approved freeze snapshot")
+        target_pins.append({
+            "artifact_role": role,
+            "version": version,
+            "commit": audit_commit,
+            "content_digest": "sha256:" + hashlib.sha256(data).hexdigest(),
+        })
+
     pins = sorted(pinned, key=lambda p: (p["path"], p["commit"]))
     incidents = json.loads(raw[f"{SOURCE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
     baseline_incidents = json.loads(raw[f"{BASELINE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
@@ -879,7 +922,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path, candidate_man
         "compatibility_report": compatibility_totals,
     }
     issue_codes = {
-        "source_pin_report": ("SCHEMA_NOT_FROZEN", "Proposed schema and digest profile remain unfrozen."),
+        "source_pin_report": ("SOURCE_PIN_ACCEPTANCE_NOT_RUN", "Pinned source and frozen-contract artifacts are included; report-specific acceptance has not been executed."),
         "incident_preservation_report": ("TARGET_TRANSFORMATION_NOT_RUN", "Staging candidate incident records exist, but no production target records have been generated or accepted."),
         "revision_map_report": ("REVISION_MAPPING_PROVISIONAL", "Raw revision fields are preserved in staging annotations; semantic revision-kind mapping remains provisional."),
         "null_effective_date_report": ("NULL_DATE_SEMANTICS_NOT_FROZEN", "Null effective-date dispositions are preserved but not migrated."),
@@ -926,7 +969,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path, candidate_man
         "row_counts": {r["report_type"]: r["row_count"] for r in reports},
         "total_rows": sum(r["row_count"] for r in reports),
         "source_pin_count": len(pins),
-        "target_schema_pin_count": len(schema_pins),
+        "target_schema_pin_count": len(target_pins),
         "D": 666, "A": "NOT_COMPUTED",
         "P": "616 published through 21 Dec; cumulative history PARTIAL",
         "all_reports_blocked": all(r["status"] == "blocked" for r in reports),

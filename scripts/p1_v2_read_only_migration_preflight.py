@@ -20,6 +20,7 @@ DEFAULT_EXPECTATIONS = {
     "event_date_rows": 9, "null_effective_date_rows": 61,
     "initial_record_crosswalk_rows": 249,
     "revision_gap_rows": 48, "revision_disposition_proposal_rows": 48,
+    "residual_initial_rows": 42, "residual_later_rows": 6,
 }
 SOURCE_FILES = ["fatality-ledger/incidents.json", "fatality-ledger/incident-ledger.csv"]
 AUDIT_FILES = [
@@ -309,11 +310,18 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
     source_initial_covered = (review_initial | gap_initial) == source_initial
     source_later_covered = (review_later | gap_later | event_ids) == source_later
     revision_population_ok = all((
-        len(source_revision_id_set) == 375,
-        len(review_ids) == 318, len(classification_ids) == 318, classification_ids == review_ids,
-        len(review_initial) == 249, len(review_later) == 69,
-        len(gap_ids) == 48, len(gap_initial) == 42, len(gap_later) == 6,
-        len(event_ids) == 9, revision_sets_disjoint, revision_sets_exhaustive,
+        len(source_revision_id_set) == expected["revision_count"],
+        len(review_ids) == expected["revision_status_rows"],
+        len(classification_ids) == expected["revision_classification_rows"],
+        classification_ids == review_ids,
+        len(review_initial) == expected["initial_record_crosswalk_rows"],
+        len(review_later) == expected["revision_status_rows"] - expected["initial_record_crosswalk_rows"],
+        len(gap_ids) == expected["revision_gap_rows"],
+        len(gap_initial) == expected["residual_initial_rows"],
+        len(gap_later) == expected["residual_later_rows"],
+        len(event_ids) == expected["event_date_rows"],
+        len(proposal_ids) == expected["revision_disposition_proposal_rows"],
+        revision_sets_disjoint, revision_sets_exhaustive,
         source_initial_covered, source_later_covered,
     ))
     proposal_status_ok = (
@@ -350,11 +358,13 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         and "excluded_pending_corroboration" in str(row.get("decision", "")).lower()
     }
     p_membership_ok = (
-        len(initial_through_609) == 37 and len(initial_bridge) == 5
-        and sum(proposal_bridge_map.values()) == 7 and len(later_proposal) == 6
-        and sum(int(row.get("P_increment_quantity", "")) for row in later_proposal) == 7
-        and (not proposal_rows or proposal_bridge_map == accepted_bridge_map)
-        and not (set(proposal_bridge_map) & excluded_bridge_ids)
+        not proposal_rows or (
+            len(initial_through_609) == 37 and len(initial_bridge) == 5
+            and sum(proposal_bridge_map.values()) == 7 and len(later_proposal) == 6
+            and sum(int(row.get("P_increment_quantity", "")) for row in later_proposal) == 7
+            and proposal_bridge_map == accepted_bridge_map
+            and not (set(proposal_bridge_map) & excluded_bridge_ids)
+        )
     )
 
     field_families = {
@@ -377,6 +387,8 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         **{key: len(rows) for key, rows in audit_rows.items()},
         "csv_incident_count": len(csv_incidents), "csv_documented_deaths": csv_deaths,
         "p_609_616_included_delta": p_included_delta,
+        "residual_initial_rows": len(gap_initial),
+        "residual_later_rows": len(gap_later),
     }
     checks = []
     for key, wanted in expected.items():

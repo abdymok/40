@@ -84,6 +84,12 @@ class RevisionCoverageGapRegisterTests(unittest.TestCase):
         gaps = load_csv(GAPS)
         self.assertEqual(len(gaps), 48)
         self.assertEqual(len({row["incident_id"] for row in gaps}), 43)
+        self.assertEqual(sum(int(row["revision_index"]) == 0 for row in gaps), 42)
+        self.assertEqual(sum(int(row["revision_index"]) > 0 for row in gaps), 6)
+        self.assertEqual(
+            sorted(int(row["revision_index"]) for row in gaps if int(row["revision_index"]) > 0),
+            [1, 1, 1, 1, 2, 3],
+        )
         ids = {row["revision_id"] for row in gaps}
         self.assertIn("UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001", ids)
         self.assertIn("UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK-REV-001", ids)

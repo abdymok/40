@@ -1,0 +1,769 @@
+{
+  "mapping_plan_version": "0.1.0-proposed",
+  "status": "PROPOSED",
+  "execution_status": "NOT_RUN",
+  "target_generation_authorized": false,
+  "transformation_dsl_status": "NOT_FROZEN",
+  "target_schema_status": "PROPOSED",
+  "source_pin": {
+    "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+    "path": "fatality-ledger/incidents.json",
+    "blob_sha": "d3d14459599ef778f5c869629a47695444918567",
+    "content_sha256": "64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba"
+  },
+  "target_schema_registry_pin": {
+    "commit": "282645b35ab552524dba3e5c16f6c6683c7c6ebf",
+    "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
+    "blob_sha": "ade7e088cf53288f2e9443a05e7477c365bdd6ad",
+    "status": "PROPOSED"
+  },
+  "source_field_inventory": {
+    "artifact_name": "p1-v2-read-only-migration-preflight",
+    "artifact_id": 17513130447,
+    "file_name": "legacy-field-inventory.json",
+    "sha256": "b5ff0eb2002132d4d55db72d7b60283e7a2eb08abdc14ef1c1feb2447ae6d53b",
+    "field_template_count": 50,
+    "note": "Aggregate field-path templates only; the artifact retains record-relative RFC 6901 pointers and explicit-null states."
+  },
+  "source_field_templates": [
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/documented_deaths"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/evidence_classification"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_date"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_description"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_id"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/last_verified_date"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/location"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/country"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/district"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/region"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/settlement"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/ledger_effective_at"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/new_value"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/old_value"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/reason"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/recorded_at"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/revision_id"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/revision_type"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/source_ids"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/source_ids/*"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/scope_classification"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/notes"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/published_at"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/publisher"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/source_id"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/source_type"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/supports"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/supports/*"
+    },
+    {
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/url"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/ledger_effective_at"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/new_value"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/old_value"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/reason"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/recorded_at"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_id"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_type"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/source_ids"
+    },
+    {
+      "source_record_family": "revision",
+      "source_pointer_template": "/source_ids/*"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/notes"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/published_at"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/publisher"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/source_id"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/source_type"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/supports"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/supports/*"
+    },
+    {
+      "source_record_family": "source",
+      "source_pointer_template": "/url"
+    }
+  ],
+  "mappings": [
+    {
+      "mapping_id": "LMAP-001",
+      "source_record_family": "incident",
+      "source_pointer_template": "/documented_deaths",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-002",
+      "source_record_family": "incident",
+      "source_pointer_template": "/evidence_classification",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-003",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_date",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "timing_assertion",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-004",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_description",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-005",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_id",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-006",
+      "source_record_family": "incident",
+      "source_pointer_template": "/last_verified_date",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-007",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-008",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/country",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-009",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/district",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-010",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/region",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-011",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/settlement",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-012",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-013",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-014",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/ledger_effective_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-015",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/new_value",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-016",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/old_value",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-017",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/reason",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-018",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/recorded_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-019",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/revision_id",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-020",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/revision_type",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-021",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/source_ids",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-022",
+      "source_record_family": "incident",
+      "source_pointer_template": "/revision_history/*/source_ids/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-023",
+      "source_record_family": "incident",
+      "source_pointer_template": "/scope_classification",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-024",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-025",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-026",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/notes",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-027",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/published_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-028",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/publisher",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-029",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/source_id",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-030",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/source_type",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-031",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/supports",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-032",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/supports/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-033",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*/url",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-034",
+      "source_record_family": "revision",
+      "source_pointer_template": "/ledger_effective_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-035",
+      "source_record_family": "revision",
+      "source_pointer_template": "/new_value",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-036",
+      "source_record_family": "revision",
+      "source_pointer_template": "/old_value",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-037",
+      "source_record_family": "revision",
+      "source_pointer_template": "/reason",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-038",
+      "source_record_family": "revision",
+      "source_pointer_template": "/recorded_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-039",
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_id",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-040",
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_type",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-041",
+      "source_record_family": "revision",
+      "source_pointer_template": "/source_ids",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-042",
+      "source_record_family": "revision",
+      "source_pointer_template": "/source_ids/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "revision_annotation",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-043",
+      "source_record_family": "source",
+      "source_pointer_template": "/notes",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-044",
+      "source_record_family": "source",
+      "source_pointer_template": "/published_at",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-045",
+      "source_record_family": "source",
+      "source_pointer_template": "/publisher",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-046",
+      "source_record_family": "source",
+      "source_pointer_template": "/source_id",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-047",
+      "source_record_family": "source",
+      "source_pointer_template": "/source_type",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-048",
+      "source_record_family": "source",
+      "source_pointer_template": "/supports",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-049",
+      "source_record_family": "source",
+      "source_pointer_template": "/supports/*",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "blocked",
+      "cardinality": "undetermined",
+      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
+      "mapping_executed": false
+    },
+    {
+      "mapping_id": "LMAP-050",
+      "source_record_family": "source",
+      "source_pointer_template": "/url",
+      "source_presence_policy": "preserve_present_null_absent",
+      "disposition": "provisional",
+      "cardinality": "undetermined",
+      "candidate_target_record_family": "source",
+      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "mapping_executed": false
+    }
+  ]
+}

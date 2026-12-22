@@ -126,3 +126,145 @@ def parse_compatibility_table(markdown, source_ref):
         })
         output.append(row)
     return output
+
+
+def source_ids_for_incident(incident):
+    return [s.get("source_id") for s in incident.get("sources", []) if isinstance(s, dict) and s.get("source_id")]
+
+def build_timing_rows(incidents, delayed_rows, p_inventory, pin_refs):
+    by_id = {i["incident_id"]: i for i in incidents}
+    revision_by_id = {
+        r.get("revision_id"): (i, r)
+        for i in incidents for r in (i.get("revision_history") or [])
+        if isinstance(r, dict) and r.get("revision_id")
+    }
+    p_by_incident = {}
+    for p in p_inventory:
+        for iid in split_refs(p.get("incident_ids")):
+            p_by_incident.setdefault(iid, []).append(p)
+    cases = []
+    for item in delayed_rows:
+        iid, suffix = item["incident_id"], item["revision_id_suffix"]
+        rev = next((r for rid, (parent, r) in revision_by_id.items()
+                    if parent.get("incident_id") == iid and (rid == suffix or rid.endswith(suffix))), {})
+        cases.append({
+            "case_id": f"timing-case:{iid}:{suffix}", "incident_id": iid,
+            "event_date": item.get("event_date") or by_id[iid].get("incident_date"),
+            "death_date": item.get("death_date") or None,
+            "first_report": item.get("first_reported_at_or_best_available") or None,
+            "source_ids": split_refs(item.get("evidence_source_ids")),
+            "revision": rev, "p_treatment": item.get("historical_P_treatment", ""),
+            "p_rows": p_by_incident.get(iid, []),
+        })
+    for iid, label, death_date, death_time in [
+        ("UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR", "Zimin initial record", None, None),
+        ("UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN", "Artur Avagyan initial record", "2026-12-21", "01:45"),
+    ]:
+        incident = by_id[iid]
+        cases.append({
+            "case_id": "timing-case:" + label.lower().replace(" ", "-"),
+            "incident_id": iid, "event_date": incident.get("incident_date"),
+            "death_date": death_date, "death_time": death_time,
+            "first_report": None, "source_ids": source_ids_for_incident(incident),
+            "revision": (incident.get("revision_history") or [{}])[0],
+            "p_treatment": label, "p_rows": p_by_incident.get(iid, []),
+        })
+
+    roles = ["event_occurrence", "death_occurrence", "source_publication",
+             "first_report", "ledger_recording", "A_checkpoint", "P_checkpoint"]
+    output = []
+    for case_no, case in enumerate(cases, 1):
+        incident = by_id[case["incident_id"]]
+        source_map = {s.get("source_id"): s for s in incident.get("sources", []) if isinstance(s, dict)}
+        sources = [source_map[sid] for sid in case["source_ids"] if sid in source_map]
+        publications = sorted([s.get("published_at") for s in sources if s.get("published_at")])
+        publication = publications[0] if publications else None
+        first_report = case.get("first_report")
+        if "Zimin" in case["case_id"]:
+            publication = "2026-11-17T10:06:00+02:00"
+            first_report = publication + " (first recovered report)"
+        if "Artur" in case["case_id"]:
+            publication = first_report = "2026-12-21"
+        p_dates = [r.get("as_of_date") for r in case.get("p_rows", []) if r.get("as_of_date")]
+        p_as_of = sorted(p_dates)[-1] if p_dates else (
+            "2026-12-20" if "excluded" in case.get("p_treatment", "").lower()
+            or "through P=609" in case.get("p_treatment", "") else None
+        )
+        values = {
+            "event_occurrence": parse_temporal(case.get("event_date")),
+            "death_occurrence": parse_temporal(case.get("death_date")),
+            "source_publication": parse_temporal(
+                publication,
+                force_unknown=bool(publication and ("2026-10-23T" in publication or "2026-10-25T" in publication)),
+                precision_hint="stored source expression; offset not normalized"),
+            "first_report": parse_temporal(
+                first_report,
+                force_unknown=bool(first_report and any(x in first_report.lower()
+                    for x in ("offset needs verification", "time not recovered", "by "))),
+                precision_hint="best available first-report expression"),
+            "ledger_recording": parse_temporal(
+                "legacy recorded_at=" + str(case["revision"].get("recorded_at", "")) +
+                "; mapping to v2 ledger_recording not approved",
+                force_unknown=True, precision_hint="legacy field mapping not approved"),
+            "A_checkpoint": parse_temporal(
+                "A is NOT_COMPUTED at the pinned source snapshot",
+                force_unknown=True, precision_hint="not computed"),
+            "P_checkpoint": parse_temporal(
+                p_as_of or case.get("p_treatment"),
+                force_unknown=not bool(p_as_of),
+                precision_hint="checkpoint as-of date" if p_as_of else "historical P treatment; date unknown"),
+        }
+        for role in roles:
+            row_id = f"TIMING-{case_no:02d}-{role}"
+            row = row_base("timing", row_id, [
+                pin_refs["delayed_timing"], pin_refs["timing_audit"],
+                *[f"source:{sid}" for sid in case["source_ids"]],
+            ])
+            row.update({
+                "case_ref": case["case_id"],
+                "incident_ref": "legacy-incident:" + case["incident_id"],
+                "timing_assertion_ref": row_id,
+                "temporal_role": role,
+                **values[role],
+                "supersedes_ref": None,
+            })
+            if role == "death_occurrence" and case.get("death_time") and case.get("death_date"):
+                row.update({
+                    "value_kind": "datetime", "date_value": None,
+                    "datetime_value": case["death_date"] + "T" + case["death_time"] + ":00+02:00",
+                    "original_expression": case["death_date"] + " " + case["death_time"] + " Kyiv local time",
+                    "precision": "minute", "timezone_status": "source-reported Kyiv local time; offset preserved",
+                })
+            output.append(row)
+    return output
+
+def make_report(report_type, report_id, run_id, generated_at, rows, totals,
+                source_pins, target_pins, issue_code, issue_description):
+    report = build_report(report_type, report_id, rows, totals)
+    report.update({
+        "report_schema_version": "1.0-proposed", "report_id": report_id,
+        "migration_run_id": run_id, "generated_at": generated_at, "status": "blocked",
+        "source_pins": [{k:p[k] for k in ("repository","commit","path","blob_sha","byte_sha256")} for p in source_pins],
+        "target_pins": target_pins, "methodology_ref": REPORT_CONTRACT,
+        "row_count": len(rows), "rows": rows, "totals": totals,
+        "limitations": [
+            "Read-only candidate report generated from pinned legacy and audit artifacts.",
+            "No target v2 record was generated; target_refs remain empty.",
+            "Proposed schemas and mapping plan are not frozen or approved.",
+            "Report-specific acceptance remains NOT_RUN; this report does not certify migration.",
+        ],
+        "issues": [{
+            "issue_code": issue_code, "severity": "fatal", "row_refs": [],
+            "description": issue_description, "blocking": True,
+        }],
+        "acceptance": {
+            "criteria_version": "1.0-proposed",
+            "checks": [{
+                "check_id": report_id + "-ACCEPTANCE",
+                "expected": "All report-specific acceptance criteria executed and independently reviewed.",
+                "actual": None, "result": "not_run", "evidence_refs": [],
+            }],
+            "result": "not_run",
+        },
+    })
+    return report

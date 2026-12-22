@@ -41,7 +41,17 @@ class IncidentSourceRawCaptureTests(unittest.TestCase):
             "content_sha256": hashlib.sha256(raw).hexdigest(),
         }
         incident_manifest = {
+            "status": "PROPOSED_NOT_ALLOCATED",
+            "execution_status": "NOT_RUN",
             "target_id_allocation_authorized": False,
+            "source_record_count": 1,
+            "unique_legacy_identity_count": 1,
+            "target_incident_ids_allocated": 0,
+            "source_pin": {
+                "repository": "abdymok/40", "commit": pin["commit"],
+                "path": pin["path"], "blob_sha": pin["blob_sha"],
+                "identity_field_path": "/incident_id",
+            },
             "rows": [{
                 "source_record_ordinal": 0,
                 "source_record_id": "INC-1",
@@ -50,7 +60,19 @@ class IncidentSourceRawCaptureTests(unittest.TestCase):
             }],
         }
         source_manifest = {
+            "status": "PROPOSED_NOT_ALLOCATED",
+            "execution_status": "NOT_RUN",
             "target_id_allocation_authorized": False,
+            "source_incident_count": 1,
+            "source_record_count": 1,
+            "unique_legacy_source_id_count": 1,
+            "target_source_ids_allocated": 0,
+            "source_pin": {
+                "repository": "abdymok/40", "commit": pin["commit"],
+                "path": pin["path"], "blob_sha": pin["blob_sha"],
+                "byte_sha256": pin["content_sha256"],
+                "identity_field_path": "/sources/*/source_id",
+            },
             "rows": [{
                 "source_record_ordinal": 0,
                 "incident_record_ordinal": 0,

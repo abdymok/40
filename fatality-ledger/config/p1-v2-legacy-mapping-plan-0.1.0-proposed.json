@@ -254,10 +254,11 @@
       "source_pointer_template": "/incident_date",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "timing_assertion",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Legacy incident date is a date-only event-time candidate; no time or timezone is inferred.",
+      "mapping_executed": false,
+      "candidate_target_field": "date_value"
     },
     {
       "mapping_id": "LMAP-004",
@@ -361,8 +362,9 @@
       "disposition": "provisional",
       "cardinality": "undetermined",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Revision-history collection expands to annotations; variable per-incident cardinality and allocation policy remain open.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_id"
     },
     {
       "mapping_id": "LMAP-013",
@@ -370,10 +372,11 @@
       "source_pointer_template": "/revision_history/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Each legacy revision object is a candidate for one annotation, retaining its own legacy revision identity.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_id"
     },
     {
       "mapping_id": "LMAP-014",
@@ -381,10 +384,11 @@
       "source_pointer_template": "/revision_history/*/ledger_effective_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the legacy effective-time value as raw provenance, not as event or publication time.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_effective_at_raw"
     },
     {
       "mapping_id": "LMAP-015",
@@ -392,10 +396,11 @@
       "source_pointer_template": "/revision_history/*/new_value",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the exact new-value token and presence state.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_new_value_raw"
     },
     {
       "mapping_id": "LMAP-016",
@@ -403,10 +408,11 @@
       "source_pointer_template": "/revision_history/*/old_value",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the exact old-value token and presence state.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_old_value_raw"
     },
     {
       "mapping_id": "LMAP-017",
@@ -414,10 +420,11 @@
       "source_pointer_template": "/revision_history/*/reason",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve legacy reason without converting it to a v2 rationale.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_reason_raw"
     },
     {
       "mapping_id": "LMAP-018",
@@ -425,10 +432,11 @@
       "source_pointer_template": "/revision_history/*/recorded_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the legacy timestamp separately from v2 annotation recorded_at.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_recorded_at_raw"
     },
     {
       "mapping_id": "LMAP-019",
@@ -436,10 +444,11 @@
       "source_pointer_template": "/revision_history/*/revision_id",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the exact legacy revision identifier; no new ID is derived here.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_id"
     },
     {
       "mapping_id": "LMAP-020",
@@ -447,10 +456,11 @@
       "source_pointer_template": "/revision_history/*/revision_type",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve legacy revision type verbatim; do not infer proposed_revision_kind.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_type_raw"
     },
     {
       "mapping_id": "LMAP-021",
@@ -458,10 +468,11 @@
       "source_pointer_template": "/revision_history/*/source_ids",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the complete legacy source-ID array; do not reinterpret it as v2 evidence references.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_source_ids_raw"
     },
     {
       "mapping_id": "LMAP-022",
@@ -471,8 +482,9 @@
       "disposition": "provisional",
       "cardinality": "undetermined",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Nested source-ID items remain represented by the parent raw array; no independent evidence-link mapping is proposed.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_source_ids_raw"
     },
     {
       "mapping_id": "LMAP-023",
@@ -492,8 +504,9 @@
       "disposition": "provisional",
       "cardinality": "undetermined",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Embedded source collection expands to source records; exact collection cardinality and ID crosswalk remain separate gates.",
+      "mapping_executed": false,
+      "candidate_target_field": "source_id"
     },
     {
       "mapping_id": "LMAP-025",
@@ -501,10 +514,11 @@
       "source_pointer_template": "/sources/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Each embedded legacy source object is a candidate for one v2 source record; no URL-based deduplication.",
+      "mapping_executed": false,
+      "candidate_target_field": "source_id"
     },
     {
       "mapping_id": "LMAP-026",
@@ -512,10 +526,11 @@
       "source_pointer_template": "/sources/*/notes",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "legacy_mapping",
+      "justification": "Preserve source notes as raw legacy field data; no title, wording or rationale reinterpretation.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_value_raw"
     },
     {
       "mapping_id": "LMAP-027",
@@ -524,8 +539,8 @@
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
       "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "candidate_target_record_family": "timing_assertion",
+      "justification": "Source publication value is date or datetime by its exact source type; explicit null remains raw and creates no invented time.",
       "mapping_executed": false
     },
     {
@@ -534,10 +549,11 @@
       "source_pointer_template": "/sources/*/publisher",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve publisher attribution wording exactly; no publisher entity normalization.",
+      "mapping_executed": false,
+      "candidate_target_field": "publisher"
     },
     {
       "mapping_id": "LMAP-029",
@@ -545,10 +561,11 @@
       "source_pointer_template": "/sources/*/source_id",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "legacy_mapping",
+      "justification": "Preserve the descriptive legacy source ID in a source-pinned crosswalk; target src_UUID allocation is not authorized.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_value_raw"
     },
     {
       "mapping_id": "LMAP-030",
@@ -556,10 +573,11 @@
       "source_pointer_template": "/sources/*/source_type",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Candidate direct source-type field; exact vocabulary compatibility remains to be validated.",
+      "mapping_executed": false,
+      "candidate_target_field": "source_type"
     },
     {
       "mapping_id": "LMAP-031",
@@ -591,10 +609,11 @@
       "source_pointer_template": "/sources/*/url",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the exact URL; no normalization or URL-based identity merge.",
+      "mapping_executed": false,
+      "candidate_target_field": "original_url"
     },
     {
       "mapping_id": "LMAP-034",
@@ -602,10 +621,11 @@
       "source_pointer_template": "/ledger_effective_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve legacy effective-time value as raw provenance.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_effective_at_raw"
     },
     {
       "mapping_id": "LMAP-035",
@@ -613,10 +633,11 @@
       "source_pointer_template": "/new_value",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve exact legacy new-value token and presence state.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_new_value_raw"
     },
     {
       "mapping_id": "LMAP-036",
@@ -624,10 +645,11 @@
       "source_pointer_template": "/old_value",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve exact legacy old-value token and presence state.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_old_value_raw"
     },
     {
       "mapping_id": "LMAP-037",
@@ -635,10 +657,11 @@
       "source_pointer_template": "/reason",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve legacy reason; do not promote it to v2 rationale.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_reason_raw"
     },
     {
       "mapping_id": "LMAP-038",
@@ -646,10 +669,11 @@
       "source_pointer_template": "/recorded_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve legacy recorded_at separately from v2 annotation recording time.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_recorded_at_raw"
     },
     {
       "mapping_id": "LMAP-039",
@@ -657,10 +681,11 @@
       "source_pointer_template": "/revision_id",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve exact legacy revision ID as distinct provenance identity.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_id"
     },
     {
       "mapping_id": "LMAP-040",
@@ -680,10 +705,11 @@
       "source_pointer_template": "/source_ids",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve the source-ID array verbatim; do not create evidence references.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_source_ids_raw"
     },
     {
       "mapping_id": "LMAP-042",
@@ -693,8 +719,9 @@
       "disposition": "provisional",
       "cardinality": "undetermined",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Nested source-ID items remain covered by the parent raw-array capture; no independent evidence-link mapping.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_source_ids_raw"
     },
     {
       "mapping_id": "LMAP-043",
@@ -702,10 +729,11 @@
       "source_pointer_template": "/notes",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "legacy_mapping",
+      "justification": "Preserve source notes as raw data because the source record has no equivalent notes field.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_value_raw"
     },
     {
       "mapping_id": "LMAP-044",
@@ -714,8 +742,8 @@
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
       "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
+      "candidate_target_record_family": "timing_assertion",
+      "justification": "Publication time requires date-versus-datetime branching and null preservation; no midnight or timezone is invented.",
       "mapping_executed": false
     },
     {
@@ -724,10 +752,11 @@
       "source_pointer_template": "/publisher",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve publisher attribution exactly.",
+      "mapping_executed": false,
+      "candidate_target_field": "publisher"
     },
     {
       "mapping_id": "LMAP-046",
@@ -735,10 +764,11 @@
       "source_pointer_template": "/source_id",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "legacy_mapping",
+      "justification": "Preserve exact legacy source ID in the crosswalk; no target source ID is allocated.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_value_raw"
     },
     {
       "mapping_id": "LMAP-047",
@@ -746,10 +776,11 @@
       "source_pointer_template": "/source_type",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Candidate direct source-type field; vocabulary compatibility remains to be checked.",
+      "mapping_executed": false,
+      "candidate_target_field": "source_type"
     },
     {
       "mapping_id": "LMAP-048",
@@ -777,10 +808,11 @@
       "source_pointer_template": "/url",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Candidate preservation path only; exact destination field, cardinality and transformation remain unresolved pending schema freeze and source-level review.",
-      "mapping_executed": false
+      "justification": "Preserve exact source URL without canonicalization or deduplication.",
+      "mapping_executed": false,
+      "candidate_target_field": "original_url"
     }
   ],
   "target_schema_file_pins": [

@@ -6,6 +6,14 @@
 ### Compatibility-count correction and clean rerun — 22 December
 ### v0.3 timing and D/A/P arithmetic semantic coverage — 22 December
 ### 48-row residual revision disposition proposal and CI integration — 22 December
+### Append-only operation prototype: D/A/P isolation guard — 22 December
+
+- Extended the isolated SQLite append-only prototype with a recursive payload guard for identity, claim, source, assessment, revision-annotation and issue operation records. Such operation records cannot directly carry D/A/P values or delta fields, including nested payloads.
+- Added integration-style prototype tests that append synthetic protected D, A and P records, append identity/claim operations, and verify the protected predecessor payloads remain byte-for-byte equivalent in replay. Separate negative tests reject direct `D` and nested `p_delta` injection while leaving the existing snapshot intact.
+- These are tests of the isolated append-only prototype only. They do not execute production identity/claim/source services, production storage or live D/A/P operations; production operation integration remains NOT_RUN.
+- Full GitHub Actions run #2930 (ID `50999188656`) passed 87/87 steps; GitLab backup #8198 (ID `50999188807`) passed.
+- Latest v0.3 fixture artifact ID `17522436126`: 28/28 expected outcomes matched (13 PASS / 15 REJECT; zero mismatches). Latest report-set artifact ID `17521821909`: 10/10 reports, zero schema errors, zero semantic errors, zero cross-report issues; SHA-256 `42fa1fcdf3e2a4e811bc126931a00ab01bc0df7ca9da68df5503820123d52d7a`. Migration gate remains BLOCKED; certification NOT_RUN; production_data_mutated=false.
+
 
 - Created `fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv` and its explanatory note. The proposal covers all 48 residual rows exactly once: 42 initial-history rows and six later revisions.
 - The 42 initial rows are proposed as initial records, not count revisions. P crosswalk: 37 identities already represented through P609 (no new P increment assigned from their raw initial values); five identities in the P609→P616 bridge contribute +7 (1+2+1+2+1).

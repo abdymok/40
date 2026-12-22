@@ -84,7 +84,7 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
             if path.endswith("p1-v2-record-family-schema-registry-0.1.0.json"):
                 target.write_text(json.dumps({
                     "registry_version": "test-proposed",
-                    "status": "PROPOSED",
+                    "status": "FROZEN",
                 }), encoding="utf-8")
             elif path.endswith("P-609-616-CROSSWALK-2026-12-22.csv"):
                 write_csv(target, [
@@ -211,6 +211,20 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         self.assertFalse(result["review_register_approved_only"])
         self.assertTrue(result["source_register_states_unchanged"])
         self.assertFalse(all(result.values()))
+
+    def test_preflight_rejects_registry_reverted_to_proposed_after_freeze(self):
+        path = self.root / "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["status"] = "PROPOSED"
+        path.write_text(json.dumps(data), encoding="utf-8")
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-m", "registry reverted to proposed")
+        bad_commit = git(self.root, "rev-parse", "HEAD")
+        with self.assertRaises(PreflightError):
+            run_preflight(
+                self.root, bad_commit, bad_commit,
+                self.out, self.expectations()
+            )
 
     def test_refuses_output_inside_repository(self):
         with self.assertRaises(PreflightError):

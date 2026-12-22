@@ -338,3 +338,10 @@ This approval does not approve the P1 decision record/addendum, freeze the exact
 Report 1 in §8 has been prepared as `p1-audit/MIGRATION-SOURCE-PIN-REPORT-2026-12-22.md`. It pins the historical D=658/P=608 export, the migration-contract D=659/P=609-through-Dec.20 snapshot, and the later current-main D=666 snapshot, with exact commit and Git blob IDs for JSON/CSV exports and the P/revision/date crosswalk evidence.
 
 Status: PREPARED — INDEPENDENT REVIEW PENDING. This report is read-only. A remains NOT_COMPUTED; P after 20 December is not inferred from the later D total. The source pin must be refreshed again before any future migration dry-run. The report does not close the other nine reports or authorize migration.
+
+
+## 14. Incident-preservation report status — 22 December 2026
+
+Report 2 in §8 has been prepared as `p1-audit/MIGRATION-INCIDENT-PRESERVATION-REPORT-2026-12-22.md`. It compares the 286-incident migration-contract snapshot (D=659) with current main (291 incidents, D=666): all 286 baseline IDs are preserved, no baseline JSON/CSV row changed, five new incident IDs are additive, and source/revision lineage has zero duplicate or dangling references. D is independently reconciled between JSON and CSV. P remains separately pinned at 609 through 20 December; no P inclusion is inferred for the later additions. A remains NOT_COMPUTED.
+
+Status: PREPARED — INDEPENDENT REVIEW PENDING. This report is read-only and does not complete the other eight reports or authorize migration.

@@ -786,9 +786,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
+      "commit": "47b906cf5400bbe30a901e8423793ac18c831ad6",
       "path": "fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
-      "blob_sha": "af0d960ad283b83fe6c04568aa43890e410313d9",
+      "blob_sha": "98f67a60cc0847c73e82b042e9a40ee7aa395391",
       "status": "PROPOSED"
     },
     {

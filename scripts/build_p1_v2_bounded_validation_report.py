@@ -31,6 +31,7 @@ from scripts.check_p1_v2_typed_reference_fixtures import run as run_typed_refere
 from scripts.check_p1_v2_cross_record_references import run as run_cross_record_references
 from scripts.check_p1_v2_canonical_json_digest_fixtures import run as run_canonical_json_digest
 from scripts.p1_v2_digest import compute_record_digest
+from scripts.check_p1_v2_source_relationship_assessment_semantics import run as run_source_semantics
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -95,6 +96,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         Path("fatality-ledger/schemas"),
     )
     canonical_digest, canonical_digest_code = run_canonical_json_digest(CANONICAL_DIGEST_FIXTURE_PATH)
+    source_semantics, source_semantics_code = run_source_semantics(Path("fatality-ledger/fixtures/v2-evidence-model"))
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -102,6 +104,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "typed_references": references,
         "cross_record_references": cross_record,
         "canonical_json_digest": canonical_digest,
+        "source_relationship_assessment_semantics": source_semantics,
     }
     codes = {
         "structural": structural_code,
@@ -110,13 +113,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "typed_references": references_code,
         "cross_record_references": cross_record_code,
         "canonical_json_digest": canonical_digest_code,
+        "source_relationship_assessment_semantics": source_semantics_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -195,6 +199,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     references = checker_results["typed_references"]
     cross_record = checker_results["cross_record_references"]
     canonical_digest = checker_results["canonical_json_digest"]
+    source_semantics = checker_results["source_relationship_assessment_semantics"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((
@@ -245,6 +250,8 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{pointer['fixtures_evaluated']} JSON Pointer cases; "
         f"{references['fixtures_evaluated']} typed-reference cases; "
         f"{canonical_digest['fixtures_evaluated']} canonical JSON digest-profile cases; "
+        f"{source_semantics['fixtures_evaluated']} source relationship/assessment semantic cases; "
+        f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
@@ -355,6 +362,11 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "fixtures": canonical_digest["fixtures_evaluated"],
             "matched": canonical_digest["expected_outcomes_matched"],
             "outcome_counts": canonical_digest["outcome_counts"],
+        },
+        "source_relationship_assessment_semantics": {
+            "fixtures": source_semantics["fixtures_evaluated"],
+            "matched": source_semantics["expected_outcomes_matched"],
+            "outcome_counts": source_semantics["outcome_counts"],
         },
         "checks_not_run": report["checks_not_run"],
         "result_digest": report["result_digest"],

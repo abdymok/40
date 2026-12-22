@@ -8,17 +8,21 @@ The prototype is synthetic and isolated. It does not read or write the canonical
 
 ## Contract behaviors exercised
 
-1. Append a new claim and a successor claim while retaining the predecessor byte-for-byte; replay the same state after closing and reopening the database.
-2. Reject direct SQL UPDATE and DELETE against the event log through database triggers.
-3. Roll back a multi-record batch completely when a duplicate global record ID is encountered.
-4. Roll back when an invalid/unsupported record follows a valid record in the proposed batch.
-5. Reject records whose declared family lacks its required primary ID field.
-6. Detect payload tampering after a deliberate trigger bypass by recomputing the event hash chain; refuse replay when the chain is invalid.
-7. Assert the store's primary-ID map exactly matches all 28 record families in the proposed machine-readable schema registry (26 ledger families and two shared infrastructure families).
-8. Exercise the non-default `vocab_entry_id` primary-ID alias for the `vocabulary_entry` shared family.
-9. Enforce global record-ID uniqueness across record families.
+1. Append a new claim and successor claim while retaining the predecessor byte-for-byte; replay the same state after closing and reopening the database.
+2. Reject direct SQL UPDATE and DELETE through database triggers.
+3. Roll back a multi-record batch when a duplicate global record ID is encountered.
+4. Return the original event for an identical retry without creating a second event.
+5. Reject changed content bound to an existing record ID.
+6. Roll back newly appended records when a later item in the same batch conflicts with an existing idempotency binding.
+7. Allow a mixed batch of identical retries and new records while appending only the new records.
+8. Roll back when an invalid/unsupported record follows a valid record in the proposed batch.
+9. Reject records whose declared family lacks its required primary ID field.
+10. Detect payload tampering after a deliberate trigger bypass and refuse replay when the hash chain is invalid.
+11. Assert the primary-ID map matches all 28 record families in the proposed registry (26 ledger families and two shared infrastructure families).
+12. Exercise the non-default `vocab_entry_id` alias for the `vocabulary_entry` family.
+13. Enforce global record-ID uniqueness across record families.
 
-The event log uses transactional inserts, unique event/record identities, update/delete rejection triggers, a deterministic SHA-256 hash chain and deterministic replay. Failed batches are rolled back as a unit.
+The event log uses transactional inserts, unique event/record identities, update/delete rejection triggers, a deterministic SHA-256 hash chain and deterministic replay. Identical retries return the original event without creating a duplicate; reuse of an existing record ID with changed content is rejected, and a mixed batch rolls back atomically on an idempotency conflict. Failed batches are rolled back as a unit.
 
 ## Limits and unresolved gates
 

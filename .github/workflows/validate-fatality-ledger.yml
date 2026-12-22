@@ -57,6 +57,9 @@ on:
       - 'scripts/p1_v2_identity_derivation.py'
       - 'scripts/allocate_p1_v2_source_revision_ids.py'
       - 'tests/test_p1_v2_source_revision_identity_allocation.py'
+      - 'scripts/allocate_p1_v2_legacy_mapping_ids.py'
+      - 'tests/test_p1_v2_legacy_mapping_id_allocation.py'
+      - 'fatality-ledger/p1-audit/LEGACY-MAPPING-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
       - 'fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
       - 'fatality-ledger/p1-audit/REVISION-ANNOTATION-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
       - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
@@ -296,6 +299,9 @@ jobs:
       - name: Test allocated source and revision identity manifests against exact pinned source
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_source_revision_identity_allocation.py'
+      - name: Test allocated legacy mapping occurrence identity manifest
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_id_allocation.py'
       - name: Test fail-closed legacy mapping plan validator
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_plan.py'

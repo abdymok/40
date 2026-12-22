@@ -87,10 +87,12 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
                 }), encoding="utf-8")
             elif path.endswith("P-609-616-CROSSWALK-2026-12-22.csv"):
                 write_csv(target, [
-                    {"public_minimum_included": "true", "component_deaths": "7",
-                     "decision": "accepted", "notes": ""},
-                    {"public_minimum_included": "false", "component_deaths": "1",
-                     "decision": "excluded_pending_corroboration", "notes": "third disputed excluded"},
+                    {"incident_id": "TEST-INCIDENT-001", "public_minimum_included": "true",
+                     "component_deaths": "7", "decision": "accepted_two",
+                     "notes": "same incident also has a separately excluded third claim"},
+                    {"incident_id": "TEST-INCIDENT-001", "public_minimum_included": "false",
+                     "component_deaths": "1", "decision": "excluded_pending_corroboration",
+                     "notes": "third disputed excluded"},
                 ])
             elif path.endswith("IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv"):
                 write_csv(target, [{
@@ -146,6 +148,7 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         self.assertEqual(result["A"], {"status": "NOT_COMPUTED", "value": None})
         self.assertEqual(result["P"]["itemized_609_to_616_delta"], 7)
         self.assertEqual(result["P"]["cumulative_historical_reconciliation"], "PARTIAL")
+        self.assertFalse(result["P"]["disputed_third_sloviansk_worker_included"])
         self.assertEqual(result["revision_population"], {
             "source_total": 1, "initial": 1, "later_non_date": 0, "event_date": 0,
             "review_status_register": 1, "residual_gap_register": 0,

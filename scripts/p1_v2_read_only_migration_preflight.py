@@ -93,6 +93,67 @@ def _canonical_digest(value: Any) -> str:
     raw = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return hashlib.sha256(raw).hexdigest()
 
+def _pointer_escape(token: str) -> str:
+    return token.replace("~", "~0").replace("/", "~1")
+
+def _walk_fields(value: Any, pointer: str = ""):
+    if isinstance(value, dict):
+        if pointer:
+            yield pointer, "object", False
+        for key in sorted(value):
+            yield from _walk_fields(value[key], pointer + "/" + _pointer_escape(str(key)))
+    elif isinstance(value, list):
+        if pointer:
+            yield pointer, "array", False
+        for index, item in enumerate(value):
+            yield from _walk_fields(item, pointer + "/" + str(index))
+    else:
+        value_type = "null" if value is None else (
+            "boolean" if isinstance(value, bool) else
+            "integer" if isinstance(value, int) else
+            "number" if isinstance(value, float) else
+            "string" if isinstance(value, str) else type(value).__name__
+        )
+        yield pointer, value_type, value is None
+
+def _field_inventory(families: dict[str, list[tuple[str, dict[str, Any]]]]):
+    result = {"families": {}, "field_occurrences": []}
+    for family, records in sorted(families.items()):
+        stats, occurrences = {}, []
+        for record_id, record in records:
+            seen_patterns = set()
+            for pointer, value_type, explicit_null in _walk_fields(record):
+                pattern = re.sub(r"/[0-9]+(?=/|$)", "/*", pointer)
+                row = stats.setdefault(pattern, {
+                    "field_path_pattern": pattern,
+                    "records_with_field": 0,
+                    "occurrences": 0,
+                    "explicit_null_occurrences": 0,
+                    "value_types": {},
+                })
+                row["occurrences"] += 1
+                row["explicit_null_occurrences"] += int(explicit_null)
+                row["value_types"][value_type] = row["value_types"].get(value_type, 0) + 1
+                seen_patterns.add(pattern)
+                occurrences.append({
+                    "record_type": family,
+                    "record_id": record_id,
+                    "field_pointer": pointer,
+                    "value_type": value_type,
+                    "explicit_null": explicit_null,
+                })
+            for pattern in seen_patterns:
+                stats[pattern]["records_with_field"] += 1
+        result["families"][family] = {
+            "record_count": len(records),
+            "fields": [stats[key] for key in sorted(stats)],
+        }
+        result["field_occurrences"].extend(occurrences)
+    result["field_occurrences"].sort(
+        key=lambda row: (row["record_type"], row["record_id"], row["field_pointer"])
+    )
+    return result
+
 def _int_value(value: Any, label: str) -> int:
     if isinstance(value, bool) or not isinstance(value, int) or value < 0:
         raise PreflightError(f"{label} must be a non-negative integer; got {value!r}")
@@ -204,6 +265,19 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
                 raise PreflightError("Disputed Sloviansk row must remain a separate one-death excluded claim")
             disputed_exclusion = True
 
+    field_families = {
+        "incident": [(row["incident_id"], row) for row in incidents],
+        "source": [
+            (source["source_id"], source)
+            for incident in incidents for source in (incident.get("sources") or [])
+        ],
+        "revision": [
+            (revision["revision_id"], revision)
+            for incident in incidents for revision in (incident.get("revision_history") or [])
+        ],
+    }
+    field_inventory = _field_inventory(field_families)
+
     actual = {
         "incident_count": len(incidents), "documented_deaths": documented_deaths,
         "source_count": len(source_to_incident), "revision_count": len(revision_ids),
@@ -275,6 +349,15 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         json.dumps(summary, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
     (out / "record-preservation-manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    field_inventory["source_commit"] = source_commit
+    field_inventory["source_file"] = SOURCE_FILES[0]
+    field_inventory["inventory_note"] = (
+        "Field census only: values are not copied. Exact source bytes remain pinned by the source file digest. "
+        "field_path_pattern is an aggregate pattern, not a resolvable JSON Pointer. "
+        "field_occurrences contains record-relative RFC 6901 pointers."
+    )
+    (out / "legacy-field-inventory.json").write_text(
+        json.dumps(field_inventory, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
     md = [
         "# P1 v2 read-only source preflight", "",
         f"- Status: **{summary['status']}**",

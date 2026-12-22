@@ -4,7 +4,7 @@
 
 **Source pin:** `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, `fatality-ledger/incidents.json`.
 
-**Target schema pin:** the five exact proposed schema-file blob pins in `config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json`.
+**Target schema pin:** the six exact proposed schema-file blob pins in `config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json`.
 
 ## 1. Pinned source census
 

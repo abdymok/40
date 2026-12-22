@@ -17,12 +17,12 @@ The 50-template proposed plan was checked read-only against its own inventory:
 
 - Zero `blocked`; 50 `provisional`; zero confirmed; zero explicit unmapped exceptions.
 - All 50 provisional rows name a candidate target record family; 48 name a candidate target field.
-- Four cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
+- No cardinalities remain `undetermined`: 48 are proposed `one_to_one`, and two use explicit variable `one_to_many_variable` expansion rules.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the four undetermined cardinalities and obtain mapping approvals, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to review the two variable collection-expansion rules and obtain mapping approvals, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 
@@ -44,7 +44,7 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | embedded `sources/*/notes` | `legacy_mapping.legacy_value_raw` raw-preservation candidate | PROVISIONAL | Do not force notes into title, preserved wording or assessment rationale. |
 | embedded `sources/*/supports` and nested labels | `incident.legacy_field_captures`, raw-preservation only | PROVISIONAL | Do not reinterpret labels as source IDs, claim links or evidence references. |
 | source-family `/supports` and `/supports/*` | `source.legacy_field_captures`, raw-preservation only | PROVISIONAL | Preserve the exact array and each label; do not convert support labels into v2 evidence references or claim/source links. |
-| revision_history collection | Candidate expansion to one `revision_annotation` per legacy revision object | PROVISIONAL | Variable collection cardinality and deterministic annotation ID policy remain open. |
+| revision_history collection | Candidate expansion to one `revision_annotation` per legacy revision object | PROVISIONAL | Variable collection expansion is proposed as one-to-many in source order; deterministic annotation ID policy remains open. |
 | revision_history raw fields | Dedicated raw fields on `revision_annotation`: old/new values, effective time, recorded time, reason, revision type, source IDs and legacy revision ID | PROVISIONAL | Preserve present/null/absent and exact token provenance; do not infer `proposed_revision_kind` or evidence references. |
 | Proposed revision kind / review status | Separate adjudication and mapping decision, not inferred from legacy type | BLOCKED | Raw legacy `revision_type` remains provenance only; no numeric-direction or text-based semantic classification. |
 | Nine event-date corrections | Separate timing crosswalk; preserve event-date role and source evidence | PROVISIONAL | Do not fold the nine corrections into the 69 non-initial count-revision rows. |

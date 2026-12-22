@@ -92,7 +92,7 @@
           "cohort_refs": [],
           "coverage": "complete",
           "partition_status": "confirmed",
-          "partition_basis": "Synthetic partition basis.",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
           "evidence_refs": [
             {
               "record_type": "claim",
@@ -253,7 +253,7 @@
           ],
           "coverage": "complete",
           "partition_status": "confirmed",
-          "partition_basis": "Synthetic partition basis.",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
           "evidence_refs": [
             {
               "record_type": "claim",
@@ -416,7 +416,7 @@
           ],
           "coverage": "complete",
           "partition_status": "confirmed",
-          "partition_basis": "Synthetic partition basis.",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
           "evidence_refs": [
             {
               "record_type": "claim",
@@ -435,7 +435,7 @@
           "status": "adjudicated",
           "allocation_coverage": "complete",
           "documented_deaths_at_decision": 3,
-          "documented_deaths_evidence_ref": "csl_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_evidence_ref": "ledger_revision_synthetic_001",
           "decided_at": "2026-01-01T00:00:00Z",
           "rationale": "Synthetic scope decision with explicit allocations.",
           "evidence_refs": [
@@ -569,7 +569,7 @@
           ],
           "coverage": "complete",
           "partition_status": "confirmed",
-          "partition_basis": "Synthetic partition basis.",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
           "evidence_refs": [
             {
               "record_type": "claim",
@@ -588,7 +588,7 @@
           "status": "adjudicated",
           "allocation_coverage": "complete",
           "documented_deaths_at_decision": 5,
-          "documented_deaths_evidence_ref": "csl_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_evidence_ref": "ledger_revision_synthetic_001",
           "decided_at": "2026-01-01T00:00:00Z",
           "rationale": "Synthetic scope decision with explicit allocations.",
           "evidence_refs": [
@@ -601,26 +601,8 @@
             {
               "allocation_id": "alloc_00000000-0000-4000-8000-000000000001",
               "disposition": "accepted",
-              "quantity": 4,
-              "basis": "Evidence-backed allocation.",
-              "evidence_refs": [
-                {
-                  "record_type": "claim",
-                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
-                }
-              ],
-              "component_refs": [
-                {
-                  "component_type": "count_cohort",
-                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
-                }
-              ]
-            },
-            {
-              "allocation_id": "alloc_00000000-0000-4000-8000-000000000002",
-              "disposition": "accepted",
-              "quantity": 1,
-              "basis": "Remainder inferred from documented deaths snapshot.",
+              "quantity": 5,
+              "basis": "Remainder inferred from documented deaths snapshot rather than independently evidenced allocation.",
               "evidence_refs": [
                 {
                   "record_type": "claim",
@@ -992,7 +974,22 @@
             }
           ],
           "composition_status": "complete",
-          "publication_evidence_refs": [],
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
           "rationale": "Synthetic withdrawal transition.",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic",
@@ -1142,7 +1139,22 @@
             }
           ],
           "composition_status": "complete",
-          "publication_evidence_refs": [],
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
           "rationale": "Synthetic withdrawal transition.",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic",
@@ -1173,7 +1185,22 @@
             }
           ],
           "composition_status": "complete",
-          "publication_evidence_refs": [],
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
           "rationale": "Synthetic withdrawal transition.",
           "created_at": "2026-01-01T00:00:00Z",
           "created_by": "actor_synthetic",

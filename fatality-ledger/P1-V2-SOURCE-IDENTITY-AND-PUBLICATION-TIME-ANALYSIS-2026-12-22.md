@@ -32,6 +32,24 @@ Candidate policy for review:
 
 This is a policy proposal, not an approved algorithm. No namespace UUID is selected here and no target IDs have been generated. A stable namespace must be approved before implementation. The exact-snapshot uniqueness finding supports the candidate one-object-to-one-source expansion, but does not itself establish global identity policy.
 
+## 2A. Legacy-ID crosswalk record shape available in the proposed schema
+
+The tranche-three `legacy_mapping` record family provides a candidate place to preserve the exact legacy source ID without adding a non-schema field to the v2 `source` record.
+
+Candidate one-to-one mapping record:
+
+- `source_record_type = source`
+- `source_record_id = <exact legacy source_id>`
+- `source_field_path = /source_id`
+- `legacy_value_raw` captures the original string and its pinned source location/presence state
+- `proposed_targets` contains one target: `target_record_type = source`, `target_field_path = /source_id`
+- the target transformation is the proposed deterministic UUIDv5 derivation described above
+- `mapping_cardinality = one_to_one`
+
+This is a schema-supported crosswalk shape, not an approved or populated mapping. The transformation specification, test references, evidence reference, approval reference, mapping-record ID policy, and approved namespace UUID remain prerequisites. The mapping must stay provisional/blocked until those prerequisites are met.
+
+During this review, the `legacy_mapping` schema was found to require three undeclared legacy properties, which made conforming records impossible. Those stale requirements were removed; a regression test now checks that required properties are declared. The mapping plan's tranche-three schema pin was updated to the corrected schema blob `8f1d1bb01ecfbe75129be21e99dbec75996b7714`, introduced at commit `2e71230f85c11c6d7e0416500647e81af063c227`.
+
 ## 3. Legacy publication-time census
 
 Across the 866 source objects, `published_at` is:
@@ -78,4 +96,4 @@ Do not use `last_verified_date` as event time. It is a verification/update date 
 - No evidence references inferred from URLs or legacy `supports` labels.
 - No source or timing records generated, no transformation executed, and no production data mutated.
 
-Open decisions for a later approval package: namespace UUID ownership/versioning; legacy-ID crosswalk record shape; handling of IDs introduced in later snapshots; evidence-linking semantics; record-creation timestamp policy; and incident-date correction/supersession mapping.
+Open decisions for a later approval package: namespace UUID ownership/versioning; handling of IDs introduced in later snapshots; evidence-linking semantics; record-creation timestamp policy; and incident-date correction/supersession mapping.

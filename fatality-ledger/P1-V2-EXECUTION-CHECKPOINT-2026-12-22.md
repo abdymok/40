@@ -833,3 +833,8 @@ The maintainer approved these proposal-only rules:
 - Publication values branch by exact source type: date to `timing_assertion.date_value`, datetime to `timing_assertion.datetime_value`. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.
 
 The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED. The validator permits only these exact raw-array grouping and publication-time rules; semantic many-to-one aggregation remains rejected. The update is under full CI validation. No target IDs, target records, canonical writes or production migration have been made.
+
+
+## Publication-time reconciliation — Decision 128 (22 Dec 2026)
+
+The maintainer-approved date-versus-datetime preservation rule is implemented at the legacy-capture layer, not as direct creation of a `timing_assertion`. The legacy `published_at` values are preserved with exact presence state and raw token provenance in `source.legacy_field_captures`, with date-versus-datetime kind retained from the exact source value. This is required by the earlier approved Decision 128: normalized publication time is claim-only and requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping row.

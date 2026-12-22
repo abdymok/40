@@ -83,7 +83,6 @@ A checkpoint is an immutable historical statement of what was published, not a c
 
 Do not collapse:
 - event/incident date;
-- injury date, if known;
 - death date;
 - first-reported date/time;
 - ledger-recorded date/time;
@@ -229,7 +228,7 @@ No canonical migration may begin until the following read-only reports are compl
 5. **Partial-inclusion report:** all nine candidate IDs, D=53, eight partial/one full, P=39/14 remainder, checkpoint boundaries and source lineage.
 6. **Historical P inventory:** every recoverable checkpoint, actual published total, contribution evidence, carry-forward, reconciliation status and unresolved composition.
 7. **Indeterminacy/exception report:** both P-membership indeterminacies, the Kyiv Sviatoshynsky attribution exception, Izium pending scope and any other unresolved items.
-8. **Delayed-death timing report:** event/injury/death/report/ledger/A/P timing kept distinct, including the Zimin example.
+8. **Delayed-death timing report:** event/death/report/ledger/A/P timing kept distinct, including the Zimin example.
 9. **Before/after arithmetic report:** D, A and P computed independently, with every difference explained without balancing adjustments.
 10. **Compatibility report:** existing public paths, v1 consumers, CSV/JSON exports, Ladder inputs and validators remain compatible until a separately approved release.
 

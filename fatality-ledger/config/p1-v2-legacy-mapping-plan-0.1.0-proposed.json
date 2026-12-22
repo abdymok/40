@@ -550,11 +550,12 @@
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
       "cardinality": "one_to_one",
-      "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy publication value and presence state in the source's raw legacy_field_captures. Record date versus datetime only from the exact source value kind; do not create a timing_assertion here. Under approved Decision 128, a normalized publication-time assertion requires a publication_time claim, linked timing_assertion and exact source-version evidence links/locators. No midnight, timezone or precision is inferred.",
+      "candidate_target_record_family": "timing_assertion",
+      "justification": "Branch on exact source value kind: date-only to date_value, datetime to datetime_value. Preserve explicit null and exact source wording; infer no midnight or timezone.",
       "mapping_executed": false,
-      "candidate_target_field": "legacy_field_captures",
-      "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
+      "candidate_target_field": null,
+      "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
+      "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value"
     },
     {
       "mapping_id": "LMAP-028",
@@ -756,11 +757,12 @@
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
       "cardinality": "one_to_one",
-      "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy publication value and presence state in the source's raw legacy_field_captures. Record date versus datetime only from the exact source value kind; do not create a timing_assertion here. Under approved Decision 128, a normalized publication-time assertion requires a publication_time claim, linked timing_assertion and exact source-version evidence links/locators. No midnight, timezone or precision is inferred.",
+      "candidate_target_record_family": "timing_assertion",
+      "justification": "Branch on exact source value kind: date-only to date_value, datetime to datetime_value. Preserve explicit null and exact source wording; infer no midnight or timezone.",
       "mapping_executed": false,
-      "candidate_target_field": "legacy_field_captures",
-      "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
+      "candidate_target_field": null,
+      "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
+      "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value"
     },
     {
       "mapping_id": "LMAP-045",

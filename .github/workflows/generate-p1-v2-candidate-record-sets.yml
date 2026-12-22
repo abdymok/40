@@ -132,6 +132,11 @@ jobs:
           P1_V2_CANDIDATE_BUNDLE_DIR: ${{ runner.temp }}/p1-v2-candidate-bundle
         run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_artifact_staging_transaction.py'
 
+      - name: Append all candidate records to isolated append-only staging store
+        env:
+          P1_V2_CANDIDATE_BUNDLE_DIR: ${{ runner.temp }}/p1-v2-candidate-bundle
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_records_append_only_staging.py'
+
       - name: Upload candidate records and blocked migration reports (not production)
         uses: actions/upload-artifact@v4
         with:

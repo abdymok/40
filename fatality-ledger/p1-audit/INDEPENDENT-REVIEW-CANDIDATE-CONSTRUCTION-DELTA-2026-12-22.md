@@ -1,0 +1,93 @@
+# Independent review — candidate construction and report integration delta
+Date: 22 December 2026
+Repository: `abdymok/40`
+PR: #384 (draft, open, unmerged)
+Code/test head: `31b082e6ed157c2df707b0df452302cd003c07e5`
+Documentation checkpoint commit: `6410d5eca7cbcae9dc52303f1a9bdd9699096afa`
+
+## Review scope
+
+This is a bounded review of material created after the previous PASS reviews. It does not request a repeat of the original A–D review, the five-item delta review, the post-PASS identity architecture review, or the accepted semantic review of the 29 canonical field mappings.
+
+Please assess only:
+1. Correct use of the four immutable identity manifests and cross-record joins.
+2. Presence-aware raw-token capture and preservation in the four candidate record families.
+3. Conformance of candidate records to the proposed incident, source, revision_annotation and legacy_mapping schemas.
+4. The distinction between staging candidates and production records.
+5. The ten-report integration: 10 reports / 844 rows, structural validation PASS, while report acceptance remains NOT_RUN and the migration gate remains BLOCKED.
+6. Preservation of migration invariants: no source versions or claim-source links without preserved source content; no timing assertion from LMAP-003; no D/A/P or canonical/public mutation.
+
+Requested verdict: PASS, PASS WITH CONDITIONS, or FAIL / NEEDS CLARIFICATION, with any blocking finding tied to a file, function or report.
+
+## Immutable identity allocations
+
+All four identity manifests are allocated and committed. They must be reused exactly; no ID may be regenerated.
+
+| Identity family | Count | Rule | Manifest blob SHA |
+|---|---:|---|---|
+| Incident entities | 291 | unique `inc_` UUIDv4 | `5dbff22ab2ebdb806b6215b75b697052b4dc3ee0` |
+| Sources | 866 | UUIDv5 from exact legacy `source_id` string | `fcfa21ed407265efaa8d8d87399fa494ffd965da` |
+| Revision annotations | 375 | UUIDv5 from compact ordered pair `[legacy_incident_id, legacy_revision_id]` | `07caf64b3be30c4ad961408d1773f89e37e8c776` |
+| Legacy mappings | 1,732 | UUIDv4 keyed by `(canonical_mapping_plan_id, legacy_source_id, source_field_path)` for LMAP-043 and LMAP-046 | `eba686764e4c60a659946b98e9c9997b1a0db71e` |
+
+Allocation workflow runs: incident IDs #51052462057; source + revision IDs #51053882698; legacy_mapping IDs #51054844714. All completed successfully. Source/revision joins preserve the 57 repeated URL values without deduplication.
+
+## Candidate construction implementation
+
+- Builder: `scripts/build_p1_v2_candidate_record_sets.py`
+  - Blob SHA: `6db09ef1884cf9be7b6d26014a3985d76ef5d369`
+- Candidate acceptance tests: `tests/test_p1_v2_candidate_record_sets.py`
+  - Blob SHA: `100df4119db93955053267eb361a7cd7e464017c`
+- Candidate workflow: `.github/workflows/generate-p1-v2-candidate-record-sets.yml`
+  - Blob SHA: `a999a4aa1f49c44d7b85d8f1a036379163c715b2`
+
+Candidate population:
+- 291 incident records
+- 866 source records
+- 375 revision_annotation records
+- 1,732 legacy_mapping records
+- 3,264 records total
+
+Proposed-schema validation PASS; cross-record identity validation PASS; candidate acceptance tests 8/8 PASS.
+
+## Ten-report integration
+
+- Generator: `scripts/generate_p1_v2_migration_reports.py`
+  - Blob SHA: `1a957e7b807999476c0b8190f922953203c16fb1`
+- Integration test: `tests/test_p1_v2_candidate_migration_report_integration.py`
+  - Blob SHA: `df4a11816cd51367bc236e02a0060b3146681184`
+
+Ten reports / 844 rows were generated and passed the report-set validator. All ten remain BLOCKED; every report-specific acceptance result remains NOT_RUN; production target_refs remain empty. The reports explicitly distinguish the staging candidate set from production output.
+
+## Candidate artifact
+
+Workflow run: [51057381389](https://github.com/abdymok/40/actions/runs/51057381389)
+
+Artifact ID: `17546641175`
+Artifact name: `p1-v2-candidate-records-and-reports-2026-12-22`
+SHA-256: `0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8`
+Retention expiry: 21 January 2027.
+
+The artifact contains the four candidate record arrays, candidate-generation manifest, ten reports and report summary.
+
+## Safety and non-mutation boundaries
+
+- All 866 source `current_version_id` values are null.
+- Source-version records created: 0.
+- Claim-source links created: 0.
+- Timing assertions created: 0. LMAP-003 is a date-only raw capture; no time or timezone is inferred.
+- Production target records written: 0.
+- Production store, canonical ledger and public export mutations: 0.
+- D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+## Validation
+
+At code/test head `31b082e6ed157c2df707b0df452302cd003c07e5`:
+- Full push validation #3598: SUCCESS (117 workflow steps; no failures).
+- PR validation #3597: SUCCESS (119/119 steps).
+- GitLab backup #8605: SUCCESS.
+- Candidate generation + ten-report integration #5: SUCCESS.
+
+## Explicit non-claims
+
+This delta does not claim schema or transformation DSL freeze, production migration completion, report-specific acceptance, Ladder or Black Square v2 compatibility, production persistence/authorization/revocation/rollback/replay/restore/recovery acceptance, or final migration certification. PR #384 remains draft and unmerged.

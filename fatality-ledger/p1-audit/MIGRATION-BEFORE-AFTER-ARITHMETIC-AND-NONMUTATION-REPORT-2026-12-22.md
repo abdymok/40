@@ -32,7 +32,7 @@ D arithmetic across these source snapshots is +1, then +7, for +8 overall. Both 
 
 At current main, D−P=50 is a raw arithmetic difference only. It is not A, a list of missing deaths, or a case allocation. A remains NOT_COMPUTED. These historical source comparisons do not fill the migration after-state fields below.
 
-Pinned incremental bridge artifacts: `P-609-616-CROSSWALK-2026-12-22.csv` blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`; `P-CHECKPOINT-INVENTORY-2026-12-22.csv` blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`; bridge note blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee].
+Pinned incremental bridge artifacts: `P-609-616-CROSSWALK-2026-12-22.csv` blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`; `P-CHECKPOINT-INVENTORY-2026-12-22.csv` blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`; bridge note blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee`.
 
 ## 2. After-state
 

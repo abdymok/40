@@ -238,6 +238,49 @@ jobs:
       - name: Test dated current README compatibility status
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_compatibility_readme_status.py'
+      - name: Check out pinned Black Square production r3
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/checkout@v4
+        with:
+          repository: abdymok/the_black_square
+          ref: 0530001f8d730aebd1adfd81a145ce6c6d82f729
+          path: black-square-r3
+          persist-credentials: false
+      - name: Set up Node for Black Square browser compatibility
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install pinned Black Square browser test dependency
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: npm install --no-save --package-lock=false playwright
+      - name: Install Chromium for Black Square compatibility checks
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: npx --prefix black-square-r3 playwright install --with-deps chromium
+      - name: Start pinned Black Square static server
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/black-square-r3-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/index.html >/dev/null 2>&1; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/black-square-r3-http.log
+          exit 1
+      - name: Run Black Square r3 desktop mobile and touch compatibility tests
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: node scripts/test_browser.mjs
+      - name: Upload Black Square r3 browser and touch screenshots
+        if: always() && github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-black-square-r3-browser-touch-compatibility
+          path: black-square-r3/artifacts/black-square-*.png
+          if-no-files-found: warn
+          retention-days: 30
       - name: Run read-only migration source preflight
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-

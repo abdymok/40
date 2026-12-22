@@ -105,6 +105,16 @@ def evaluate(fixture):
     if has_cycle(assessment_parent):
         issues.append("assessment supersession lineage contains a cycle")
 
+    for predecessor_id in claim_children:
+        predecessor_assessments = [
+            item for item in assessments.values()
+            if item.get("claim_id") == predecessor_id
+        ]
+        if predecessor_assessments and not any(
+            item.get("status") == "superseded" for item in predecessor_assessments
+        ):
+            issues.append(f"predecessor claim {predecessor_id} has no superseded assessment")
+
     for rid, link in links.items():
         if link.get("claim_id") not in claims:
             issues.append(f"claim-source link {rid} references a missing claim")

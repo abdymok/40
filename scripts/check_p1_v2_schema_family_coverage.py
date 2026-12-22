@@ -44,7 +44,7 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
         ("common_report_definitions", "common report definition"),
         ("embedded_objects", "embedded object"),
     )
-    all_names: dict[str, str] = {}
+    all_names: dict[tuple[str, str], str] = {}
     checked = 0
     missing = []
 
@@ -62,10 +62,11 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
             if not isinstance(name, str) or not name:
                 issues.append(f"{key} contains an entry without a name")
                 continue
-            if name in all_names:
-                issues.append(f"name {name} is duplicated across {all_names[name]} and {label}")
+            name_key = (key, name)
+            if name_key in all_names:
+                issues.append(f"name {name} is duplicated within {key}")
             else:
-                all_names[name] = label
+                all_names[name_key] = label
             if not isinstance(filename, str) or not filename:
                 issues.append(f"{label} {name} has no schema_file")
                 continue

@@ -29,6 +29,12 @@ def plan(mappings=None):
             "blob_sha": "a" * 40,
             "content_sha256": "b" * 64,
         },
+        "target_schema_file_pins": [{
+            "commit": "e" * 40,
+            "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
+            "blob_sha": "f" * 40,
+            "status": "PROPOSED",
+        }],
         "target_schema_registry_pin": {
             "commit": "c" * 40,
             "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
@@ -52,6 +58,24 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertEqual(result["mapping_execution"], "NOT_RUN")
         self.assertTrue(result["read_only"])
         self.assertFalse(result["production_data_mutated"])
+
+    def test_missing_target_schema_file_pins_are_rejected(self):
+        value = plan()
+        value.pop("target_schema_file_pins")
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-052", {x["code"] for x in result["issues"]})
+
+    def test_malformed_target_schema_file_pin_is_rejected(self):
+        value = plan()
+        value["target_schema_file_pins"][0]["blob_sha"] = "not-a-blob"
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-053", {x["code"] for x in result["issues"]})
+
+    def test_duplicate_target_schema_file_pin_is_rejected(self):
+        value = plan()
+        value["target_schema_file_pins"].append(dict(value["target_schema_file_pins"][0]))
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-054", {x["code"] for x in result["issues"]})
 
     def test_missing_vs_null_presence_policy_is_rejected(self):
         value = plan()

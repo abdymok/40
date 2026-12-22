@@ -72,6 +72,10 @@ def _check_crosswalks(incidents: list[dict[str, Any]], incident_manifest: dict[s
         raise CaptureError("incident crosswalk must contain zero allocated target IDs")
     if source_manifest.get("source_incident_count") != len(incidents):
         raise CaptureError("source crosswalk incident count does not match pinned source")
+    if source_manifest.get("source_record_count") != sum(len(row.get("sources", [])) for row in incidents):
+        raise CaptureError("source crosswalk declared source count does not match embedded source population")
+    if source_manifest.get("unique_legacy_source_id_count") != source_manifest.get("source_record_count"):
+        raise CaptureError("source crosswalk declared unique source-ID count is incorrect")
     if source_manifest.get("target_source_ids_allocated") != 0:
         raise CaptureError("source crosswalk must contain zero allocated target IDs")
     if source_manifest.get("source_pin", {}).get("byte_sha256") != pin.get("content_sha256"):

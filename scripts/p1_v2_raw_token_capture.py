@@ -126,33 +126,17 @@ def _parse_with_spans(text: str) -> tuple[Any, dict[str, tuple[Any, bytes]]]:
     return value, spans
 
 
-def capture_json_pointer(
-    raw_source_bytes: bytes,
+def _capture_from_parsed(
+    root: Any,
+    spans: dict[str, tuple[Any, bytes]],
     pointer: str,
     *,
     source_commit: str,
     source_file_path: str,
     source_record_id: str,
 ) -> dict[str, Any]:
-    """Capture one source field while preserving present/null/absent distinctions."""
-    if not isinstance(raw_source_bytes, bytes):
-        raise RawTokenCaptureError("source snapshot must be supplied as exact bytes")
-    for label, value in (
-        ("source_commit", source_commit),
-        ("source_file_path", source_file_path),
-        ("source_record_id", source_record_id),
-    ):
-        if not isinstance(value, str) or not value.strip():
-            raise RawTokenCaptureError(f"{label} must be a non-empty string")
-    _pointer_tokens(pointer)
-    try:
-        text = raw_source_bytes.decode("utf-8", errors="strict")
-    except UnicodeDecodeError as exc:
-        raise RawTokenCaptureError(f"source snapshot is not valid UTF-8: {exc}") from exc
-
-    current, spans = _parse_with_spans(text)
     tokens = _pointer_tokens(pointer)
-    traversed = ""
+    current = root
     present = True
     for token in tokens:
         if isinstance(current, dict):
@@ -171,7 +155,6 @@ def capture_json_pointer(
         else:
             present = False
             break
-        traversed += "/" + token.replace("~", "~0").replace("/", "~1")
 
     base = {
         "source_commit": source_commit,
@@ -180,26 +163,71 @@ def capture_json_pointer(
         "source_field_path": pointer,
     }
     if not present:
-        return {
-            **base,
-            "presence_state": "absent",
-            "raw_token_sha256": None,
-        }
-
+        return {**base, "presence_state": "absent", "raw_token_sha256": None}
     if pointer not in spans:
         raise RawTokenCaptureError(f"exact raw token span was not captured for {pointer!r}")
     parsed_value, token_bytes = spans[pointer]
     digest = hashlib.sha256(token_bytes).hexdigest()
     if parsed_value is None:
         return {
-            **base,
-            "presence_state": "explicit_null",
-            "parsed_value": None,
-            "raw_token_sha256": digest,
+            **base, "presence_state": "explicit_null",
+            "parsed_value": None, "raw_token_sha256": digest,
         }
     return {
-        **base,
-        "presence_state": "present",
-        "parsed_value": parsed_value,
-        "raw_token_sha256": digest,
+        **base, "presence_state": "present",
+        "parsed_value": parsed_value, "raw_token_sha256": digest,
     }
+
+
+def capture_json_pointers(
+    raw_source_bytes: bytes,
+    requests: list[dict[str, str]],
+    *,
+    source_commit: str,
+    source_file_path: str,
+) -> list[dict[str, Any]]:
+    """Capture many pointers from one exact source snapshot with one parse."""
+    if not isinstance(raw_source_bytes, bytes):
+        raise RawTokenCaptureError("source snapshot must be supplied as exact bytes")
+    for label, value in (("source_commit", source_commit), ("source_file_path", source_file_path)):
+        if not isinstance(value, str) or not value.strip():
+            raise RawTokenCaptureError(f"{label} must be a non-empty string")
+    try:
+        text = raw_source_bytes.decode("utf-8", errors="strict")
+    except UnicodeDecodeError as exc:
+        raise RawTokenCaptureError(f"source snapshot is not valid UTF-8: {exc}") from exc
+    root, spans = _parse_with_spans(text)
+
+    results = []
+    for i, request in enumerate(requests):
+        if not isinstance(request, dict):
+            raise RawTokenCaptureError(f"request {i} must be an object")
+        pointer = request.get("pointer")
+        source_record_id = request.get("source_record_id")
+        if not isinstance(source_record_id, str) or not source_record_id.strip():
+            raise RawTokenCaptureError(f"request {i} source_record_id must be a non-empty string")
+        _pointer_tokens(pointer)
+        results.append(_capture_from_parsed(
+            root, spans, pointer,
+            source_commit=source_commit,
+            source_file_path=source_file_path,
+            source_record_id=source_record_id,
+        ))
+    return results
+
+
+def capture_json_pointer(
+    raw_source_bytes: bytes,
+    pointer: str,
+    *,
+    source_commit: str,
+    source_file_path: str,
+    source_record_id: str,
+) -> dict[str, Any]:
+    """Capture one source field while preserving present/null/absent distinctions."""
+    return capture_json_pointers(
+        raw_source_bytes,
+        [{"pointer": pointer, "source_record_id": source_record_id}],
+        source_commit=source_commit,
+        source_file_path=source_file_path,
+    )[0]

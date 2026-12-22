@@ -22,6 +22,96 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         self.assertEqual(result["missing_or_unmapped_branches"], [])
         self.assertEqual(result["production_schema_approval"], "NOT_RUN")
 
+    def test_incident_entity_requires_v2_identity_and_preserves_legacy_key(self):
+        from jsonschema import Draft202012Validator
+
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        validator = Draft202012Validator(schema)
+        record = {
+            "schema_version": "2.0",
+            "record_type": "incident",
+            "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+            "legacy_identity": {
+                "legacy_incident_id": "LEGACY-001",
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-001",
+                "source_field_path": "/incident_id",
+                "raw_token_sha256": None,
+            },
+            "legacy_field_captures": [],
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": "fixture",
+        }
+        self.assertEqual(list(validator.iter_errors(record)), [])
+
+        invalid = json.loads(json.dumps(record))
+        invalid["incident_entity_id"] = "LEGACY-001"
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
+        invalid = json.loads(json.dumps(record))
+        invalid["legacy_identity"]["legacy_incident_id"] = ""
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
+    def test_incident_entity_preserves_explicit_null_and_absent_states_distinctly(self):
+        from jsonschema import Draft202012Validator
+
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        validator = Draft202012Validator(schema)
+        base = {
+            "schema_version": "2.0",
+            "record_type": "incident",
+            "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+            "legacy_identity": {
+                "legacy_incident_id": "LEGACY-001",
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-001",
+                "source_field_path": "/incident_id",
+                "raw_token_sha256": None,
+            },
+            "legacy_field_captures": [
+                {
+                    "field_path": "/location/district",
+                    "capture": {
+                        "presence_state": "explicit_null",
+                        "parsed_value": None,
+                        "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                        "source_file_path": "fatality-ledger/incidents.json",
+                        "source_record_id": "LEGACY-001",
+                        "source_field_path": "/location/district",
+                        "raw_token_sha256": "a" * 64,
+                    },
+                },
+                {
+                    "field_path": "/location/settlement",
+                    "capture": {
+                        "presence_state": "absent",
+                        "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                        "source_file_path": "fatality-ledger/incidents.json",
+                        "source_record_id": "LEGACY-001",
+                        "source_field_path": "/location/settlement",
+                        "raw_token_sha256": None,
+                    },
+                },
+            ],
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": "fixture",
+        }
+        self.assertEqual(list(validator.iter_errors(base)), [])
+
+        invalid = json.loads(json.dumps(base))
+        invalid["legacy_field_captures"][0]["capture"].pop("parsed_value")
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
+        invalid = json.loads(json.dumps(base))
+        invalid["legacy_field_captures"][1]["capture"]["parsed_value"] = None
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
     def test_revision_annotation_preserves_raw_legacy_revision_metadata(self):
         root = Path(__file__).resolve().parents[1]
         schema_path = root / "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json"

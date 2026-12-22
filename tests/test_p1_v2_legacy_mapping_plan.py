@@ -233,7 +233,7 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(value)
         self.assertIn("MAP-044", {x["code"] for x in result["issues"]})
 
-    def test_publication_time_requires_date_datetime_branch(self):
+    def test_publication_time_is_raw_preserved_until_decision_128_lineage(self):
         value = plan()
         row = value["mappings"][0]
         row.update({
@@ -241,13 +241,31 @@ class LegacyMappingPlanTests(unittest.TestCase):
             "source_pointer_template": "/published_at",
             "candidate_target_record_family": "source",
             "candidate_target_field": "legacy_field_captures",
+            "cardinality": "one_to_one",
             "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
-            "justification": "Preserve raw date/datetime and presence state only; Decision 128 requires a claim and evidence-linked timing assertion for normalized publication time.",
+            "justification": "Preserve exact value and date/datetime kind without creating a timing assertion.",
         })
         value["source_field_templates"][0]["source_record_family"] = "source"
         value["source_field_templates"][0]["source_pointer_template"] = "/published_at"
         result = validate_mapping_plan(value)
         self.assertEqual(result["state"], "PASS", result["issues"])
+
+    def test_publication_time_timing_assertion_is_rejected_without_decision_128_lineage(self):
+        value = plan()
+        row = value["mappings"][0]
+        row.update({
+            "source_record_family": "source",
+            "source_pointer_template": "/published_at",
+            "candidate_target_record_family": "timing_assertion",
+            "candidate_target_field": None,
+            "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value",
+            "justification": "Premature timing assertion mapping.",
+        })
+        value["source_field_templates"][0]["source_record_family"] = "source"
+        value["source_field_templates"][0]["source_pointer_template"] = "/published_at"
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-058", {x["code"] for x in result["issues"]})
+
 
     def test_one_to_many_requires_every_destination_as_separate_row(self):
         rows = []

@@ -19,6 +19,15 @@ class TargetTransformationCatalogTests(unittest.TestCase):
   self.catalog["mappings"][0]["execution_status"]="EXECUTED";self.assertIn("TSC-013",self.codes())
  def test_test_and_evidence_references_are_required(self):
   self.catalog["mappings"][0]["test_refs"]=[];self.assertIn("TSC-010",self.codes())
+ def test_test_reference_requires_full_commit_and_path(self):
+  self.catalog["mappings"][0]["test_refs"][0]["locator_value"]="short"
+  self.assertIn("TSC-016",self.codes())
+ def test_url_alone_is_not_evidence(self):
+  self.catalog["mappings"][0]["evidence_refs"][0]={"locator_type":"url","locator_value":"https://example.test/source"}
+  self.assertIn("TSC-017",self.codes())
+ def test_artifact_evidence_requires_sha256(self):
+  self.catalog["mappings"][0]["evidence_refs"][1]["content_digest"]="not-a-digest"
+  self.assertIn("TSC-017",self.codes())
  def test_no_write_rows_cannot_be_added_as_writers(self):
   row=next(x for x in self.plan["mappings"] if x["mapping_id"]=="LMAP-014")
   self.catalog["mappings"].append({"mapping_id":"LMAP-014","source_record_family":row["source_record_family"],"source_pointer_template":row["source_pointer_template"],"target_record_family":"revision_annotation","target_field_path":"/legacy_effective_at_raw","mapping_role":"source_projection_assertion","cardinality":"one_to_one","operation":"bad","version":"0.1","specification":"bad","deterministic":True,"pure":True,"presence_policy":"preserve_present_explicit_null_absent","test_refs":[{"locator_type":"git_commit","locator_value":"x"}],"evidence_refs":[{"locator_type":"git_commit","locator_value":"x"}],"approval_status":"NOT_APPROVED","execution_status":"NOT_RUN","target_record_generated":False})

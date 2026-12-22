@@ -78,6 +78,8 @@ on:
       - 'scripts/p1_v2_digest.py'
       - 'scripts/p1_v2_raw_token_capture.py'
       - 'scripts/capture_p1_v2_revision_raw_values.py'
+      - 'scripts/capture_p1_v2_incident_source_raw_values.py'
+      - 'tests/test_p1_v2_incident_source_raw_capture.py'
       - 'tests/test_p1_v2_raw_token_capture.py'
       - 'tests/test_p1_v2_revision_raw_capture_run.py'
       - 'scripts/check_p1_v2_canonical_json_digest_fixtures.py'
@@ -252,6 +254,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_raw_token_capture.py'
       - name: Test pinned revision raw capture report builder
         run: python -m unittest discover -s tests -p 'test_p1_v2_revision_raw_capture_run.py'
+      - name: Test pinned incident and source raw capture report builder
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_source_raw_capture.py'
       - name: Test approved v2 identity derivation policy
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_approved_identity_derivation.py'
@@ -293,6 +297,17 @@ jobs:
         with:
           name: p1-v2-revision-raw-token-capture
           path: artifacts/p1-v2-revision-raw-token-capture.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Capture exact raw tokens for all pinned incident and source fields
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/capture_p1_v2_incident_source_raw_values.py --json-out artifacts/p1-v2-incident-source-raw-token-capture.json
+      - name: Upload pinned incident and source raw token capture
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-incident-source-raw-token-capture
+          path: artifacts/p1-v2-incident-source-raw-token-capture.json
           if-no-files-found: error
           retention-days: 30
       - name: Fetch pinned baseline snapshot commit

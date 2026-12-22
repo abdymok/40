@@ -103,7 +103,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     tranche_two = run_tranche_two()
     tranche_two_code = 0 if not tranche_two.get("unexpected_outcomes") else 1
     incident_identity = run_incident_identity()
-    incident_identity_code = 0 if incident_identity.get("expected_outcomes_matched") == incident_identity.get("fixtures_evaluated") and all(x.get("valid") for x in incident_identity.get("structural_results", [])) else 1
+    incident_identity_code = 0 if incident_identity.get("expected_outcomes_matched") == incident_identity.get("fixtures_evaluated") and all(x.get("valid") for x in incident_identity.get("structural_results", [])) and incident_identity.get("decision_lineage", {}).get("state") == "PASS" else 1
     claim_lineage, claim_lineage_code = run_claim_lineage(Path("fatality-ledger/fixtures/v2-evidence-model"))
     results = {
         "structural": structural,
@@ -271,6 +271,9 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} ({source_semantics['outcome_counts']}); "
         f"tranche-two semantic cases {tranche_two['expected_outcomes_matched']}/{tranche_two['fixtures_evaluated']} ({tranche_two['outcome_counts']}); "
         f"incident identity merge/split cases {incident_identity['expected_outcomes_matched']}/{incident_identity['fixtures_evaluated']} ({incident_identity['outcome_counts']}); "
+        f"identity decision lineage {incident_identity['decision_lineage']['state']} "
+        f"({incident_identity['decision_lineage']['record_count']} records; "
+        f"{incident_identity['decision_lineage']['supersession_edges']} supersession edges); "
         f"claim/assessment lineage cases {claim_lineage['expected_outcomes_matched']}/{claim_lineage['fixtures_evaluated']} ({claim_lineage['outcome_counts']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
@@ -383,7 +386,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "matched": canonical_digest["expected_outcomes_matched"],
             "outcome_counts": canonical_digest["outcome_counts"],
         },
-        "incident_identity_semantics": {"fixtures": incident_identity["fixtures_evaluated"], "matched": incident_identity["expected_outcomes_matched"], "outcome_counts": incident_identity["outcome_counts"], "structural_records_valid": incident_identity["structural_records_valid"]},
+        "incident_identity_semantics": {"fixtures": incident_identity["fixtures_evaluated"], "matched": incident_identity["expected_outcomes_matched"], "outcome_counts": incident_identity["outcome_counts"], "structural_records_valid": incident_identity["structural_records_valid"], "decision_lineage": incident_identity["decision_lineage"]},
         "claim_lineage_semantics": {"fixtures": claim_lineage["fixtures_evaluated"], "matched": claim_lineage["expected_outcomes_matched"], "outcome_counts": claim_lineage["outcome_counts"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],

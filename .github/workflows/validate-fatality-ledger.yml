@@ -67,6 +67,10 @@ on:
       - 'tests/test_p1_v2_tranche_two_semantics.py'
       - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'
+      - 'scripts/p1_v2_raw_token_capture.py'
+      - 'scripts/capture_p1_v2_revision_raw_values.py'
+      - 'tests/test_p1_v2_raw_token_capture.py'
+      - 'tests/test_p1_v2_revision_raw_capture_run.py'
       - 'scripts/check_p1_v2_canonical_json_digest_fixtures.py'
       - 'tests/test_p1_v2_canonical_json_digest.py'
       - 'tests/test_p1_v2_cross_record_references.py'
@@ -221,6 +225,10 @@ jobs:
       - name: Test isolated publication transaction and recovery prototype
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_publication_transaction_prototype.py'
+      - name: Test exact raw JSON token capture
+        run: python -m unittest discover -s tests -p 'test_p1_v2_raw_token_capture.py'
+      - name: Test pinned revision raw capture report builder
+        run: python -m unittest discover -s tests -p 'test_p1_v2_revision_raw_capture_run.py'
       - name: Test fail-closed legacy mapping plan validator
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_plan.py'
@@ -232,6 +240,17 @@ jobs:
         run: |
           git fetch --no-tags --unshallow origin main
           git cat-file -e 'e2b1390884c56db3f3708ede7a8ff8482d1af8f6^{commit}'
+      - name: Capture exact raw tokens for all pinned revision rows
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/capture_p1_v2_revision_raw_values.py --json-out artifacts/p1-v2-revision-raw-token-capture.json
+      - name: Upload pinned revision raw token capture
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-revision-raw-token-capture
+          path: artifacts/p1-v2-revision-raw-token-capture.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Fetch pinned baseline snapshot commit
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: |

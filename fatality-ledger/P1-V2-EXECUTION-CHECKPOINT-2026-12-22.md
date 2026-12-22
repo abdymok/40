@@ -2,6 +2,17 @@
 ### Residual revision evidence review — 22 December
 ### First-history residual reconciliation — 22 December
 ### Issue error-catalogue reconciliation — 22 December
+### Full report generation and synthetic acceptance run — 22 December
+
+- GitHub Actions run #2897 (run ID `50995194793`) completed SUCCESS, 86/86 steps; GitLab backup run #8179 (run ID `50995194788`) completed SUCCESS.
+- The read-only runner generated all ten blocked report candidates from pinned inputs: 834 rows total (30 source-pin, 291 incident-preservation, 69 revision-map, 61 null-date, 9 partial-inclusion, 233 historical-P, 12 indeterminacy/exception, 84 delayed-death-timing, 3 before/after arithmetic, 42 compatibility).
+- Cross-report validator: PASS; 10/10 reports present; zero schema errors; zero semantic errors; zero source-pin errors; one shared migration run ID; report-set SHA-256 `b38e55f2e16f22a0d845498f296b225f88ffa4f2179c00bce4691bef147ed81f`.
+- All ten report candidates correctly remain `status=blocked` and `acceptance.result=not_run`, each with its explicit blocking issue. The validator explicitly returned `migration_gate=BLOCKED` and `migration_certification=NOT_RUN`.
+- The 70 synthetic acceptance scenarios were executed: 37 expected PASS and 33 expected REJECT; all 70 observed outcomes matched expectations, with zero mismatches. The source fixture specifications remain `NOT_RUN` (the execution results are in the CI artifact), no target v2 records were generated, and no production data was mutated.
+- The workflow also passed the mapping-field inventory verifier, pinned legacy field-census comparison, and read-only migration source preflight. These are structural/preflight results, not production migration certification.
+- Artifacts are retained in GitHub Actions run #2897: `p1-v2-read-only-migration-preflight`, `p1-v2-blocked-migration-report-set`, `p1-v2-70-scenario-acceptance-results`, `p1-v2-migration-report-schema-fixture-results`, `p1-v2-bounded-validation-run-report`, and Black Square r3 compatibility results.
+- No canonical data, public output, target store, migration state, or production publication was changed. PR #384 remains draft and unmerged.
+
 
 - The proposed v1.0.0 catalogue intentionally contains `V2-ISS-001` through `V2-ISS-003` only. The pinned checker uses approved issue/vocabulary/reference codes for the relevant conditions, and its tests explicitly assert that `V2-ISS-004` and `V2-ISS-005` are absent from the emitted-code map. This is a deliberate catalogue boundary, not a missing code to invent.
 - The bounded finding and resolution are documented in `fatality-ledger/p1-audit/V2-ISSUE-ERROR-CATALOGUE-RECONCILIATION-2026-12-22.md`. No schema, catalogue, fixture, runner or production state was changed. The full semantic and production validation gates remain open.

@@ -65,7 +65,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertEqual(exceptions["row_count"], 12)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
             self.assertIn("remaining 48 source revisions across 43 incidents", revision_issue["unknown_or_conflict"])
-            self.assertIn("249 initial-record rows are separately accounted for", revision_issue["unknown_or_conflict"])
+            self.assertIn("318-row review-status register accounts for 249 initial and 69 non-initial rows", revision_issue["unknown_or_conflict"])
             self.assertTrue(any("REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv" in ref
                                 for ref in revision_issue["evidence_refs"]))
             source_pins = next(r for r in reports if r["report_type"] == "source_pin_report")

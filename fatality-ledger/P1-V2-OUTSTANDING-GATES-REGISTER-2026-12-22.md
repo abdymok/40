@@ -9,7 +9,7 @@ This is the authoritative current status; older historical sections below are re
 | G3 — ten reports | 10/10 structurally validated; 844 rows. BLOCKED / report-specific acceptance NOT_RUN. | Execute report-specific acceptance only against an authorized, complete dry-run output; production target_refs remain empty. |
 | G4 — consumers | Legacy compatibility preflight exists; v2 certification NOT_RUN. | Build and test versioned Ladder and Black Square v2 feed adapters against exact candidate output. Keep legacy paths and live releases unchanged. Kyiv, Interrupted remains out of scope. |
 | G5 — operational safety | Synthetic SQLite/publication prototypes only. Production acceptance NOT_RUN. | Establish a production-like isolated adapter/environment and prove append-only, whole-graph resolution, D/A/P non-mutation, authorization/revocation, rollback/replay and backup/restore/recovery. |
-| G6 — independent delta review | REQUESTED; awaiting Credis. | Review limited to candidate generation/report integration. Do not repeat prior accepted reviews. |
+| G6 — independent review | CLOSED for accepted review scope. | Prior post-PASS PASS remains accepted; no second Credis review is requested. Candidate-generation and staging additions are retained as internal implementation/audit breadcrumbs, not a request for another verdict. |
 | G7 — certification/release | OPEN; PR #384 draft/unmerged. | Independent migration certification and separate release decision after all technical gates. |
 
 ## Verified latest execution

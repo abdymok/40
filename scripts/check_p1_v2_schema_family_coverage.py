@@ -129,8 +129,8 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
         if counts.get(key) != actual:
             issues.append(f"registry count {key}={counts.get(key)!r} does not match entries={actual}")
 
-    if actual_counts["ledger_record_families"] != 27:
-        issues.append("ledger record family registry must contain exactly 27 named families")
+    if actual_counts["ledger_record_families"] != 28:
+        issues.append("ledger record family registry must contain exactly 28 named families")
     if actual_counts["shared_infrastructure_record_families"] != 2:
         issues.append("shared infrastructure registry must contain exactly two named families")
     if actual_counts["migration_report_outputs"] != 10:

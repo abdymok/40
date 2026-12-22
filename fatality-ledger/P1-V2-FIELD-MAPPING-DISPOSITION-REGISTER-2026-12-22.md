@@ -184,3 +184,8 @@ Recommended policy: keep incident nested arrays as the expansion and byte-proven
 The maintainer approved the canonical-writer recommendation. The plan now has 16 projection groups, 16 canonical writers and 19 no-write assertion members. LMAP-013/014–021 and LMAP-026–033 are source-projection assertions; LMAP-022/042 are parent-array ordinal assertions against LMAP-041. LMAP-012/024 are expansion-only. Embedded support labels are written only on the expanded source record (LMAP-048/049); LMAP-031/032 retain incident-nested provenance without target writes. Nested publication-time LMAP-027 asserts against canonical LMAP-044.
 
 The new projection contract validator checks exact group membership, canonical references, no-write roles and support-label ownership. The path verifier resolves 29 actual target-field writes; 21 rows have no target-field write. All 50 source templates remain accounted for. No row is approved or executed: all 50 remain PROVISIONAL.
+
+
+## Target transformation specification coverage — 22 December 2026
+
+Candidate transformation specs and pinned test/evidence references for all 29 canonical field writers are indexed in `config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json`. The catalog deliberately excludes the 21 no-write assertion/expansion/grouping rows. The catalog is PROPOSED_NOT_APPROVED; every row remains NOT_APPROVED / NOT_RUN. This does not convert any mapping into a confirmed mapping.

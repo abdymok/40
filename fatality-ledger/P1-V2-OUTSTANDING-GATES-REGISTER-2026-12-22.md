@@ -126,3 +126,10 @@ Closed: the policy decision that metadata-only legacy source objects do not crea
 Implemented proposal-only: the core evidence schema now requires a non-null preserved-copy reference with digest and capture timestamp for every source version; `scripts/check_p1_v2_source_version_evidence_policy.py` and its focused tests enforce schema and mapping boundaries.
 
 Still open: actual source-version/claim-link lineage only for content that can be independently captured and verified; target-specific mapping evidence/test/approval package; independent review; incident/source/annotation ID allocation; target generation; production migration; release certification. No records were generated and no production data changed.
+
+
+## 22 December 2026 — candidate transformation catalog prepared
+
+The 29 canonical field-writing rows now have a proposal-only target transformation specification and pinned test/evidence reference index at `fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json`. The catalog validator checks exact 29-row coverage, excludes 21 no-write rows, verifies plan-pointer alignment and requires test/evidence refs while rejecting approval or execution claims.
+
+Next: independent semantic delta review of this catalog and explicit per-field approval. All 50 mappings remain PROVISIONAL. No IDs or target records generated.

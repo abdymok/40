@@ -1013,3 +1013,10 @@ The fixture-wide source-version evidence validator identified additional pre-exi
 
 
 The fixture-wide validator now checks all 95 synthetic source-version instances across the evidence-model packs. Its negative test uses an isolated temporary fixture directory so it actually feeds a deliberately missing copy reference to the validator rather than mutating an in-memory object that the file-based scanner does not read.
+
+
+## Target-specific transformation catalog prepared — 22 December 2026
+
+Created `fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json` with one bounded candidate specification for each of the 29 canonical field writers. Each row carries the exact source/target pointer, operation, deterministic/pure declaration, three-state presence policy, pinned test references and pinned source/raw-capture evidence references. The 21 assertion/expansion/grouping rows are deliberately excluded from field writers. The catalog validator rejects missing/extra rows, pointer drift, missing tests/evidence, any approval claim or execution/target generation claim.
+
+The catalog is a proposal and evidence index, not an executed migration or approval. All 50 mapping rows remain PROVISIONAL. LMAP-003 remains a date-only candidate with no time/timezone inference; LMAP-025 identity derivation remains separately gated from allocation; no incident/source/annotation IDs or target records were generated.

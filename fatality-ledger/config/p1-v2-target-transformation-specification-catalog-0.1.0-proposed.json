@@ -1,0 +1,1473 @@
+{
+  "catalog_id": "p1-v2-target-transformation-specification-catalog",
+  "catalog_version": "0.1.0-proposed",
+  "status": "PROPOSED_NOT_APPROVED",
+  "source_pin": {
+    "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+    "file_path": "fatality-ledger/incidents.json",
+    "git_blob_sha1": "d3d14459599ef778f5c869629a47695444918567",
+    "sha256": "64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba"
+  },
+  "writer_count": 29,
+  "no_write_rows_excluded": 21,
+  "mappings": [
+    {
+      "mapping_id": "LMAP-001",
+      "source_record_family": "incident",
+      "source_pointer_template": "/documented_deaths",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-002",
+      "source_record_family": "incident",
+      "source_pointer_template": "/evidence_classification",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-003",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_date",
+      "target_record_family": "timing_assertion",
+      "target_field_path": "/date_value",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "preserve_date_only_candidate_without_time_or_timezone",
+      "version": "0.1.0-proposed",
+      "specification": "Retain the exact date token and presence state. Do not create a timing assertion, add a time, or infer a timezone; semantic assertion remains blocked pending evidence review.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_event_date_correction_assertion_plan.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_mapping_field_inventory.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-004",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_description",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-005",
+      "source_record_family": "incident",
+      "source_pointer_template": "/incident_id",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_identity/legacy_incident_id",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "preserve_legacy_incident_key_without_allocating_v2_id",
+      "version": "0.1.0-proposed",
+      "specification": "Copy the exact legacy key into the governed legacy identity crosswalk. Do not allocate or derive the v2 incident entity ID in this mapping.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_identity_crosswalk.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_approved_identity_derivation.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-006",
+      "source_record_family": "incident",
+      "source_pointer_template": "/last_verified_date",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-007",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-008",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/country",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-009",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/district",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-010",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/region",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-011",
+      "source_record_family": "incident",
+      "source_pointer_template": "/location/settlement",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-023",
+      "source_record_family": "incident",
+      "source_pointer_template": "/scope_classification",
+      "target_record_family": "incident",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-025",
+      "source_record_family": "incident",
+      "source_pointer_template": "/sources/*",
+      "target_record_family": "source",
+      "target_field_path": "/source_id",
+      "mapping_role": "expanded_record_field_capture",
+      "cardinality": "one_to_one",
+      "operation": "derive_source_uuidv5_from_exact_legacy_source_id",
+      "version": "0.1.0-proposed",
+      "specification": "Candidate deterministic source identity: UUIDv5 using the approved source namespace and exact legacy source_id UTF-8 bytes, with no trimming, normalization, case-folding or URL deduplication. Allocation remains separately gated.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_approved_identity_derivation.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-034",
+      "source_record_family": "revision",
+      "source_pointer_template": "/ledger_effective_at",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_effective_at_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-035",
+      "source_record_family": "revision",
+      "source_pointer_template": "/new_value",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_new_value_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-036",
+      "source_record_family": "revision",
+      "source_pointer_template": "/old_value",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_old_value_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-037",
+      "source_record_family": "revision",
+      "source_pointer_template": "/reason",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_reason_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-038",
+      "source_record_family": "revision",
+      "source_pointer_template": "/recorded_at",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_recorded_at_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-039",
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_id",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_revision_id",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_exact_legacy_revision_id",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve exact legacy revision_id as provenance; derive the annotation identity separately from the approved ordered incident/revision ID pair; no target ID is allocated here.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_approved_identity_derivation.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-040",
+      "source_record_family": "revision",
+      "source_pointer_template": "/revision_type",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_revision_type_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-041",
+      "source_record_family": "revision",
+      "source_pointer_template": "/source_ids",
+      "target_record_family": "revision_annotation",
+      "target_field_path": "/legacy_source_ids_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_array_verbatim_with_order_and_duplicates",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the complete array as a presence-aware raw value; retain original item order and duplicates; do not convert items into evidence references.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_revision_raw_capture_run.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538403845:p1-v2-revision-raw-token-capture.json",
+          "content_digest": "77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-043",
+      "source_record_family": "source",
+      "source_pointer_template": "/notes",
+      "target_record_family": "legacy_mapping",
+      "target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_exact_legacy_value_raw",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve exact value, token digest and present/explicit-null/absent state in the legacy_mapping crosswalk. No semantic reinterpretation.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_legacy_mapping_schema_contract.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_mapping_field_inventory.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-044",
+      "source_record_family": "source",
+      "source_pointer_template": "/published_at",
+      "target_record_family": "source",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_presence_aware_raw_value",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the exact raw JSON token/value and present/explicit-null/absent state with source commit, file path, record ID, JSON Pointer and token digest. Do not coerce, normalize or semantically promote the value.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-045",
+      "source_record_family": "source",
+      "source_pointer_template": "/publisher",
+      "target_record_family": "source",
+      "target_field_path": "/publisher",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "copy_exact_scalar_without_normalization",
+      "version": "0.1.0-proposed",
+      "specification": "Copy the exact scalar value while preserving null/absent state. Do not normalize publisher/source type/URL, map vocabularies, canonicalize URLs or deduplicate.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-046",
+      "source_record_family": "source",
+      "source_pointer_template": "/source_id",
+      "target_record_family": "legacy_mapping",
+      "target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_exact_legacy_value_raw",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve exact value, token digest and present/explicit-null/absent state in the legacy_mapping crosswalk. No semantic reinterpretation.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_legacy_mapping_schema_contract.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_mapping_field_inventory.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-047",
+      "source_record_family": "source",
+      "source_pointer_template": "/source_type",
+      "target_record_family": "source",
+      "target_field_path": "/source_type",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "copy_exact_scalar_without_normalization",
+      "version": "0.1.0-proposed",
+      "specification": "Copy the exact scalar value while preserving null/absent state. Do not normalize publisher/source type/URL, map vocabularies, canonicalize URLs or deduplicate.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-048",
+      "source_record_family": "source",
+      "source_pointer_template": "/supports",
+      "target_record_family": "source",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_array_verbatim_with_order_and_duplicates",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve the complete array as a presence-aware raw value; retain original item order and duplicates; do not convert items into evidence references.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-049",
+      "source_record_family": "source",
+      "source_pointer_template": "/supports/*",
+      "target_record_family": "source",
+      "target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "capture_array_item_with_original_ordinal",
+      "version": "0.1.0-proposed",
+      "specification": "Preserve each exact support-label item and original array ordinal on the source record; do not create claim or evidence links.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    },
+    {
+      "mapping_id": "LMAP-050",
+      "source_record_family": "source",
+      "source_pointer_template": "/url",
+      "target_record_family": "source",
+      "target_field_path": "/original_url",
+      "mapping_role": "field_capture",
+      "cardinality": "one_to_one",
+      "operation": "copy_exact_scalar_without_normalization",
+      "version": "0.1.0-proposed",
+      "specification": "Copy the exact scalar value while preserving null/absent state. Do not normalize publisher/source type/URL, map vocabularies, canonicalize URLs or deduplicate.",
+      "deterministic": true,
+      "pure": true,
+      "presence_policy": "preserve_present_explicit_null_absent",
+      "test_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_raw_token_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "git_commit",
+          "locator_value": "5fe53d8b1dcb062f2c9da331408922ac6d855bf6:tests/test_p1_v2_incident_source_raw_capture.py",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "evidence_refs": [
+        {
+          "locator_type": "git_commit",
+          "locator_value": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+          "content_digest": null,
+          "captured_at": null,
+          "source_version_id": null
+        },
+        {
+          "locator_type": "artifact",
+          "locator_value": "github-actions-artifact:17538939881:p1-v2-incident-source-raw-token-capture.json",
+          "content_digest": "923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638",
+          "captured_at": null,
+          "source_version_id": null
+        }
+      ],
+      "approval_status": "NOT_APPROVED",
+      "execution_status": "NOT_RUN",
+      "target_record_generated": false
+    }
+  ],
+  "approval_boundary": {
+    "all_mappings_provisional": true,
+    "field_approval": "NOT_GRANTED",
+    "mapping_execution": "NOT_RUN",
+    "target_ids_allocated": false,
+    "target_v2_records_generated": false,
+    "production_data_mutated": false
+  }
+}

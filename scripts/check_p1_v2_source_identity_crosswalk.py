@@ -103,8 +103,15 @@ def run(path: Path = DEFAULT_MANIFEST) -> tuple[dict[str, Any], int]:
     result = evaluate(manifest)
     if result["state"] == "PASS":
         pin = manifest["source_pin"]
-        shown = subprocess.run(["git","show",f"{pin['commit']}:{pin['path']}"],check=True,capture_output=True).stdout
-        blob = subprocess.run(["git","rev-parse",f"{pin['commit']}:{pin['path']}"],check=True,capture_output=True,text=True).stdout.strip()
+        try:
+            shown = subprocess.run(["git","show",f"{pin['commit']}:{pin['path']}"],check=True,capture_output=True).stdout
+            blob = subprocess.run(["git","rev-parse",f"{pin['commit']}:{pin['path']}"],check=True,capture_output=True,text=True).stdout.strip()
+        except subprocess.CalledProcessError:
+            result["issues"].append("pinned source commit/blob is not available in this checkout; fetch the exact pinned commit before validation")
+            result["source_snapshot_reconciliation"] = "FAIL"
+            result["state"] = "FAIL"
+            result["manifest_path"] = str(path)
+            return result, 1
         digest = hashlib.sha256(shown).hexdigest()
         if blob != EXPECTED_BLOB:
             result["issues"].append("pinned Git blob SHA does not match the expected source blob")

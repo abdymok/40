@@ -162,6 +162,8 @@ jobs:
         run: python scripts/check_p1_v2_incident_identity_crosswalk.py
       - name: Test source identity crosswalk skeleton integrity
         run: python -m unittest discover -s tests -p 'test_p1_v2_source_identity_crosswalk.py'
+      - name: Fetch exact legacy source commit for source crosswalk
+        run: git fetch --no-tags --depth=1 origin e2b1390884c56db3f3708ede7a8ff8482d1af8f6
       - name: Check source identity crosswalk against pinned source snapshot
         run: python scripts/check_p1_v2_source_identity_crosswalk.py
       - name: Test claim and assessment lineage semantic subset

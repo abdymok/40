@@ -70,6 +70,7 @@ on:
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'scripts/check_p1_v2_schema_meta_validation.py'
       - 'tests/test_p1_v2_schema_meta_validation.py'
+      - 'tests/test_p1_v2_legacy_mapping_schema_contract.py'
       - 'scripts/check_p1_v2_schema_family_coverage.py'
       - 'tests/test_p1_v2_schema_family_coverage.py'
       - 'fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json'
@@ -119,6 +120,8 @@ jobs:
         run: python scripts/check_legacy_dataset_reference_integrity.py
       - name: Test Draft 2020-12 schema meta-validation
         run: python -m unittest discover -s tests -p 'test_p1_v2_schema_meta_validation.py'
+      - name: Test provisional legacy mapping schema contract
+        run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_schema_contract.py'
       - name: Run Draft 2020-12 schema meta-validation
         run: python scripts/check_p1_v2_schema_meta_validation.py
       - name: Test 28-family schema coverage registry

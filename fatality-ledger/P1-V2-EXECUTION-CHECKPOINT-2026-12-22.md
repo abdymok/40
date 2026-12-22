@@ -1,4 +1,10 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### Residual revision evidence review — 22 December
+
+- Six of the 48 residual rows with `revision_index > 0` have now received a bounded source-level evidence review. Findings are recorded in `fatality-ledger/p1-audit/RESIDUAL-REVISION-EVIDENCE-REVIEW-2026-12-22.md`.
+- All six are evidence-supported at the incident-level boundaries documented there: Krasnopillia +2 confirmed same-incident update; Richky +1 delayed death; Kharkiv enterprise +1 second recovery; Kharkiv enterprise +1 third recovered body with site attribution; Kharkiv enterprise +1 delayed hospital death; Kropyvnytskyi +1 child confirmed as third death.
+- No register status, P value, incident record, canonical data, or report output was changed. The six rows remain `NOT_REVIEWED` / `UNASSIGNED` pending formal disposition. The 42 first-history rows remain unreviewed.
+
 
 This is the authoritative current position as of proposal-branch head `86ae8d4aa30e62e79463427e47583c309c641ce3`. Earlier dated entries below are retained as historical breadcrumbs; where they conflict with this section, this section controls.
 

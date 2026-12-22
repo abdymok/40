@@ -26,7 +26,7 @@ CREATE TABLE IF NOT EXISTS event_log (
     payload_json TEXT NOT NULL,
     previous_event_hash TEXT NOT NULL,
     event_hash TEXT NOT NULL UNIQUE,
-    UNIQUE(record_type, record_id)
+    UNIQUE(record_id)
 );
 CREATE TRIGGER IF NOT EXISTS event_log_no_update
 BEFORE UPDATE ON event_log

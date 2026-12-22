@@ -6,6 +6,7 @@ on:
   push:
     branches:
       - main
+      - p1-v2-schema-reconciled-2026-12-21
     paths:
       - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'

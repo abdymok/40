@@ -90,6 +90,30 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         if registry_pin.get("status") != "PROPOSED":
             add("MAP-017", "/target_schema_registry_pin/status", "registry pin must explicitly identify a PROPOSED registry")
 
+    schema_pins = plan.get("target_schema_file_pins")
+    if not isinstance(schema_pins, list) or not schema_pins:
+        add("MAP-052", "/target_schema_file_pins", "exact proposed target schema-file pins are required")
+        schema_pins = []
+    schema_paths: set[str] = set()
+    for i, pin in enumerate(schema_pins):
+        base = f"/target_schema_file_pins/{i}"
+        if not isinstance(pin, dict):
+            add("MAP-053", base, "schema-file pin must be an object")
+            continue
+        path = pin.get("path")
+        if not _is_nonempty_string(path) or not path.startswith("fatality-ledger/schemas/"):
+            add("MAP-053", base + "/path", "schema-file pin requires a repository-relative schema path")
+        elif path in schema_paths:
+            add("MAP-054", base + "/path", "schema-file paths must be unique")
+        else:
+            schema_paths.add(path)
+        if not HEX40.fullmatch(str(pin.get("commit", ""))):
+            add("MAP-053", base + "/commit", "schema-file pin commit must be a full lowercase 40-character SHA")
+        if not HEX40.fullmatch(str(pin.get("blob_sha", ""))):
+            add("MAP-053", base + "/blob_sha", "schema-file pin blob SHA must be a full lowercase 40-character SHA")
+        if pin.get("status") != "PROPOSED":
+            add("MAP-053", base + "/status", "schema-file pin must remain PROPOSED")
+
     mappings = plan.get("mappings")
     if not isinstance(mappings, list) or not mappings:
         add("MAP-018", "/mappings", "at least one mapping or explicit unmapped-exception row is required")

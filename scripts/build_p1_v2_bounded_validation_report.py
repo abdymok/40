@@ -34,6 +34,7 @@ from scripts.p1_v2_digest import compute_record_digest
 from scripts.check_p1_v2_source_relationship_assessment_semantics import run as run_source_semantics
 from scripts.check_p1_v2_tranche_two_semantics import run as run_tranche_two
 from scripts.check_p1_v2_incident_identity_semantics import run as run_incident_identity
+from scripts.check_p1_v2_claim_lineage_semantics import run as run_claim_lineage
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -103,6 +104,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     tranche_two_code = 0 if not tranche_two.get("unexpected_outcomes") else 1
     incident_identity = run_incident_identity()
     incident_identity_code = 0 if incident_identity.get("expected_outcomes_matched") == incident_identity.get("fixtures_evaluated") and all(x.get("valid") for x in incident_identity.get("structural_results", [])) else 1
+    claim_lineage, claim_lineage_code = run_claim_lineage(Path("fatality-ledger/fixtures/v2-evidence-model"))
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -113,6 +115,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "source_relationship_assessment_semantics": source_semantics,
         "tranche_two_semantics": tranche_two,
         "incident_identity_semantics": incident_identity,
+        "claim_lineage_semantics": claim_lineage,
     }
     codes = {
         "structural": structural_code,
@@ -124,13 +127,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "source_relationship_assessment_semantics": source_semantics_code,
         "tranche_two_semantics": tranche_two_code,
         "incident_identity_semantics": incident_identity_code,
+        "claim_lineage_semantics": claim_lineage_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -212,6 +216,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     source_semantics = checker_results["source_relationship_assessment_semantics"]
     tranche_two = checker_results["tranche_two_semantics"]
     incident_identity = checker_results["incident_identity_semantics"]
+    claim_lineage = checker_results["claim_lineage_semantics"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((
@@ -266,6 +271,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} ({source_semantics['outcome_counts']}); "
         f"tranche-two semantic cases {tranche_two['expected_outcomes_matched']}/{tranche_two['fixtures_evaluated']} ({tranche_two['outcome_counts']}); "
         f"incident identity merge/split cases {incident_identity['expected_outcomes_matched']}/{incident_identity['fixtures_evaluated']} ({incident_identity['outcome_counts']}); "
+        f"claim/assessment lineage cases {claim_lineage['expected_outcomes_matched']}/{claim_lineage['fixtures_evaluated']} ({claim_lineage['outcome_counts']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
@@ -378,6 +384,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "outcome_counts": canonical_digest["outcome_counts"],
         },
         "incident_identity_semantics": {"fixtures": incident_identity["fixtures_evaluated"], "matched": incident_identity["expected_outcomes_matched"], "outcome_counts": incident_identity["outcome_counts"], "structural_records_valid": incident_identity["structural_records_valid"]},
+        "claim_lineage_semantics": {"fixtures": claim_lineage["fixtures_evaluated"], "matched": claim_lineage["expected_outcomes_matched"], "outcome_counts": claim_lineage["outcome_counts"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],
             "matched": source_semantics["expected_outcomes_matched"],

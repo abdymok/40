@@ -13,8 +13,14 @@ class TargetTransformationCatalogTests(unittest.TestCase):
   self.catalog["mappings"].pop();self.assertIn("TSC-002",self.codes())
  def test_target_pointer_drift_is_rejected(self):
   self.catalog["mappings"][0]["target_field_path"]="/wrong";self.assertIn("TSC-005",self.codes())
- def test_catalog_cannot_approve_a_field(self):
-  self.catalog["mappings"][0]["approval_status"]="APPROVED";self.assertIn("TSC-012",self.codes())
+ def test_all_29_rows_carry_maintainer_approval(self):
+  self.assertTrue(all(x["approval_status"]=="MAINTAINER_APPROVED" and x["approval_ref"]=="PR-384-comment-7949913111" for x in self.catalog["mappings"]))
+ def test_approval_cannot_be_fabricated_without_approval_record(self):
+  self.catalog["approval_record"]["evidence"]["comment_id"]=1
+  self.assertIn("TSC-018",self.codes())
+ def test_row_approval_reference_is_required(self):
+  self.catalog["mappings"][0]["approval_ref"]="missing"
+  self.assertIn("TSC-012",self.codes())
  def test_catalog_cannot_claim_execution(self):
   self.catalog["mappings"][0]["execution_status"]="EXECUTED";self.assertIn("TSC-013",self.codes())
  def test_test_and_evidence_references_are_required(self):

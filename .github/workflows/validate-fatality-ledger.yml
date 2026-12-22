@@ -32,6 +32,8 @@ on:
       - 'tests/test_legacy_dataset_reference_integrity.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
+      - 'scripts/check_p1_v2_schema_meta_validation.py'
+      - 'tests/test_p1_v2_schema_meta_validation.py'
       - 'tests/test_p1_v2_tranche_two_semantics.py'
       - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'
@@ -70,6 +72,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_legacy_dataset_reference_integrity.py'
       - name: Check legacy dataset source and revision reference integrity
         run: python scripts/check_legacy_dataset_reference_integrity.py
+      - name: Test Draft 2020-12 schema meta-validation
+        run: python -m unittest discover -s tests -p 'test_p1_v2_schema_meta_validation.py'
+      - name: Run Draft 2020-12 schema meta-validation
+        run: python scripts/check_p1_v2_schema_meta_validation.py
       - name: Test v2 structural fixture runner
         run: python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
       - name: Run bounded v2 structural fixture checks

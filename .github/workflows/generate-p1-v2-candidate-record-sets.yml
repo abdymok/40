@@ -7,6 +7,7 @@ on:
     paths:
       - fatality-ledger/p1-audit/EXECUTE-CANDIDATE-RECORD-GENERATION-2026-12-22.json
       - fatality-ledger/p1-audit/RETRY-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json
 
 permissions:
   contents: read
@@ -43,7 +44,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          control = json.loads(Path("fatality-ledger/p1-audit/RETRY-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
+          control = json.loads(Path("fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
           expected = {
               "operation": "generate_p1_v2_candidate_record_sets",
               "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",

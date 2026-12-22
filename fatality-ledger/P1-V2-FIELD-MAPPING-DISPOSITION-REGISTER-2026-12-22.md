@@ -96,3 +96,40 @@ The proposed incident schema permits original nested capture paths `/sources/*/s
 ## 6. Explicit non-actions
 
 No schema freeze, mapping approval, production ID allocation, source-version creation, timing assertion creation, target-record generation, canonical data mutation, D/A/P change, PR merge or release is performed by this register.
+
+
+## 7. Exact incident/source token capture — PASS, 22 December 2026
+
+The new read-only runner `scripts/capture_p1_v2_incident_source_raw_values.py` captured the remaining incident and source field values from the exact pinned source bytes and checked both identity crosswalk skeletons.
+
+- GitHub Actions full push #3442: PASS, 108 completed steps, zero failures, at `d02e757c79f264b4c0cde59517cc6135e62b4684`.
+- PR validation #3443: PASS. GitLab backup #8508: SUCCESS.
+- Artifact: `p1-v2-incident-source-raw-token-capture`, artifact ID `17536424999`.
+- Artifact JSON SHA-256: `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`.
+- Source pin: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, blob `d3d14459599ef778f5c869629a47695444918567`, byte SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`; both source digests verified.
+- Captures: 291 incidents, 866 source objects, 7,472 incident-context captures and 8,885 source-context captures; 16,357 total exact token digests.
+- Presence checks: district 145 present / 146 explicit null; settlement 264 present / 27 explicit null; published_at 858 present / 8 explicit null. All other inventoried fields matched the pinned expected counts; zero absent fields were collapsed into null.
+- Both crosswalks remained PROPOSED_NOT_ALLOCATED / NOT_RUN, with zero target IDs. No v2 records or canonical data were changed.
+
+The capture artifact is preservation evidence, not field-level mapping approval, evidence that external source content was archived, or authorization to construct target records.
+
+## 8. Source-family projection overlap — semantic gate, not yet resolved
+
+The pinned field inventory contains both incident-relative nested source fields (for example `incident:/sources/*/publisher`) and a flattened logical source-family view (for example `source:/publisher`). The source-family rows are projections of the same 866 embedded source objects in the same pinned JSON file; they are not a separate source file. Their exact values are captured from the same underlying JSON tokens.
+
+The following plan pairs therefore refer to the same physical value for each source object:
+
+| Incident-nested mapping | Source-family mapping | Shared field |
+|---|---|---|
+| LMAP-026 | LMAP-043 | notes |
+| LMAP-027 | LMAP-044 | published_at |
+| LMAP-028 | LMAP-045 | publisher |
+| LMAP-029 | LMAP-046 | source_id |
+| LMAP-030 | LMAP-047 | source_type |
+| LMAP-033 | LMAP-050 | url |
+
+This does not mean the two source record contexts are identical: the nested form is located within an incident, while the source-family form has the legacy source ID as its record identity. It does mean the transformation contract must state whether the pair is (a) one canonical mapping with two provenance paths, or (b) two separately retained mapping records with explicit non-duplicating target-write semantics. Do not execute both as duplicate writes to the same v2 source field without that rule. The 50 mappings remain PROVISIONAL.
+
+The supports pairs are separately treated: LMAP-031/032 preserve the original nested path on the incident raw-capture collection; LMAP-048/049 preserve source-relative support labels on the expanded source record. Both are raw only, with no evidence-link interpretation. Whether both capture contexts are required remains open; no semantic ownership is inferred from schema permissiveness alone.
+
+This source-family overlap and support ownership question is now a named G1 decision. Do not repeat the census or token extraction; use artifact `17536424999` and the exact source pin above unless a source pin or mapping plan changes.

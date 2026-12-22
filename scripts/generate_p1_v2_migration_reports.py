@@ -542,7 +542,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             "ISSUE-SCOPE-UNRESOLVED", "scope", ["legacy-incident:" + item["incident_id"]],
             "Initial-record scope classification remains unresolved at the pinned cutoff.",
             "Resolve scope through source review; do not infer civilian/non-combatant status.",
-            [refs[AUDIT_CSVS["initial_records"]],
+            [refs[AUDIT_CSVS["initial_records"]]],
         ))
     issue_rows.extend([
         make_issue("ISSUE-SLOVIANSK-THIRD", "conflicting_fatality_claim",

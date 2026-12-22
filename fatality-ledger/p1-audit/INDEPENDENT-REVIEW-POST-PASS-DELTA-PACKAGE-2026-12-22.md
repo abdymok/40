@@ -4,7 +4,7 @@
 **Prior review outcome:** Credis PASS received 22 December 2026 at 08:47:32 Kyiv time (06:47:32 UTC).  
 **Prior review record:** `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-CREDIS-2026-12-22.md`.  
 **Prior scope:** the five bounded items in the earlier delta package (318-row status/note-only map update; schema/report/digest completeness; 48 residual-row preservation; P609→P616 bridge; ten blocked reports and synthetic results). Do not repeat that review.  
-**Current PR branch head:** `ef7fb6b97ad132c4ed52530f23587e3af7c774a5`.  
+**Proposal implementation head under review:** `6e453d9a6627cd502c8ef7b1cc950324f75503d4`.  
 **Pre-response branch head:** `ba5f9180569866bff3c8c36a85d3d7c19555e597` (the commit immediately preceding the commit that records Credis's PASS).  
 **Scope:** material design, schema, mapping, preservation and validation changes made after the PASS. This package is not an authorization request.
 
@@ -66,6 +66,14 @@ Review question: Does this raw-only preservation correctly reconcile the approve
 - The proposal forbids normalization of legacy IDs and requires stable repeat-run behavior, collision checks and an exact legacy-ID crosswalk. No v2 source IDs have been generated.
 - Review question: Is the candidate namespace and UUIDv5 policy suitable for approval, or should the namespace or identity policy be changed before implementation?
 
+### 2.11 Pinned 866-row source identity crosswalk and validator
+
+- A proposal-only crosswalk contains one row for each of the 866 embedded source objects, preserving global source ordinal, incident ordinal, source-array ordinal, exact legacy incident ID, exact legacy source ID and original `/sources/{ordinal}/source_id` path.
+- All 866 `target_source_id` values remain null; every row is `PENDING_SEPARATE_AUTHORIZATION`; the manifest is `PROPOSED_NOT_ALLOCATED`, execution is `NOT_RUN`, and target-ID allocation authorization is explicitly false.
+- The validator now fetches the exact legacy source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, verifies Git blob `d3d14459599ef778f5c869629a47695444918567` and byte SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`, and compares every row with the source's exact array order and values. URL-based deduplication remains prohibited.
+- Seven focused tests cover the 866-ID/no-allocation baseline and rejection of duplicate IDs, target allocation, ordinal gaps, URL deduplication, wrong source pins and mismatched source-array pointers.
+- Review question: Is the source crosswalk sufficiently lossless and reproducible, and do its source-pin checks and fail-closed rules prevent accidental ID allocation or URL-based merging?
+
 ### 2.7 Report and synthetic acceptance extensions
 
 - The ten-report schema fixture pack is now v0.3.0 with 28 scenarios; all 28 expected outcomes matched (13 PASS / 15 REJECT).
@@ -107,18 +115,18 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 
 ### Branch and CI
 
-- PR #384 current head: `c31ddba4dcd483e46b1d18ff13173ff4e2667330`.
-- Full push validation #3310 (run ID `51023462867`): PASS, 93/93.
-- Pull-request validation #3311 (run ID `51023475271`): PASS, 48 executed steps passed; 43 conditional steps skipped.
-- GitLab backup #8423 (run ID `51023462809`): PASS.
-- Latest full-run artifacts:
-  - blocked ten-report set: `17531808291`;
-  - report schema fixtures: `17531913087`;
-  - 70-scenario acceptance results: `17532242709`;
-  - bounded validation report: `17532736389`;
-  - exact revision raw-token capture: `17532052853`;
-  - Black Square r3 compatibility: `17531474345`;
-  - read-only migration preflight: `17533455598`.
+- PR #384 proposal implementation head: `6e453d9a6627cd502c8ef7b1cc950324f75503d4`.
+- Full push validation #3324 (run ID `51026792258`): PASS, 96/96.
+- Pull-request validation #3325 (run ID `51026804272`): PASS, 51 executed steps passed; 43 conditional steps skipped.
+- GitLab backup #8430 (run ID `51026792268`): PASS.
+- Latest full-run artifacts from #3324:
+  - blocked ten-report set: `17533342097`;
+  - report schema fixtures: `17532313791`;
+  - 70-scenario acceptance results: `17533168841`;
+  - bounded validation report: `17533438235`;
+  - exact revision raw-token capture: `17533841134`;
+  - Black Square r3 compatibility: `17532508593`;
+  - read-only migration preflight: `17533836145`.
 
 ### Exact source and proposal blobs
 
@@ -141,10 +149,13 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 | 42-row first-history P reconciliation | `e3debcbdb1a53c49c0a2f56bb0db69e7bd43409b` |
 | Six-row residual evidence review | `d7959353fe1d71dfc0c392ec16e395c621287df3` |
 | Issue error-catalogue reconciliation | `64d829d44eada9c49f3610802ff3583e4d99c153` |
-| Source identity/publication-time analysis | `ba8afb0262e050e806ea681b91550e7d885c1ea6` |
-| Revision mapping candidates and proposed annotation-ID policy | `c79d1e2bd5c0ccdd9b5221b0919975767eba4b4e` |
+| Source identity/publication-time analysis | `51a4d8743622ad928be3b42d89e78f53d9c114be` |
+| Revision mapping candidates and proposed annotation-ID policy | `a88b106b78b34d3b44b969871539ebb506aae092` |
 | Tranche-three revision-annotation schema | `be331e6f5cb1bd8bd98cc6973345ff3d8c39f0cc` |
 | Source mapping candidates | `b70ba342d62afc37bf903c5c8f1d42bb61145d71` |
+| 866-row source identity crosswalk skeleton | `585257bcdc16814749a10b9aff569d968350ce59` |
+| Source identity crosswalk validator | `9f95c42edea1db312dd33d4f8f0297ba8cb2f6c0` |
+| Source identity crosswalk tests | `ae78460e00e1e53ba5a4f3912a11ad6af9e0a855` |
 | Legacy field mapping readiness | `c171fbfbe22ea0f20370066f5c113f20bd9abb52` |
 
 ## 4. Remaining blockers and explicit non-claims

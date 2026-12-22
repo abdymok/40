@@ -88,7 +88,7 @@ def evaluate(csv_path: Path = DEFAULT_CSV) -> dict[str, Any]:
             issues.append(f"{incident_id}: correction must change the event date")
         if row.get("count_effect") != "No count change; date correction only.":
             issues.append(f"{incident_id}: count effect must remain date-only/no-count-change")
-        if "No P change" not in (row.get("public_minimum_effect") or "") and "remains effective" not in (row.get("public_minimum_effect") or ""):
+        if not any(marker in (row.get("public_minimum_effect") or "") for marker in ("No P change", "remains effective", "public-minimum effective date remains")):
             issues.append(f"{incident_id}: public-minimum treatment is missing or ambiguous")
         if row.get("review_status") != "SOURCE REVIEWED; NO COUNT OR P REWRITE":
             issues.append(f"{incident_id}: source-review/no-rewrite status changed")

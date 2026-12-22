@@ -215,3 +215,10 @@ The following ID crosswalks are now allocated and committed under the maintainer
 - 1,732 legacy-mapping IDs (`lmap_` UUIDv4) for the 866 LMAP-043 notes and LMAP-046 source_id occurrences.
 
 The approved 29 canonical field writers remain approved but unexecuted; the 21 no-write rows remain no-write. No target records, source versions or claim-source links have been generated. No timing_assertion is generated from LMAP-003. All identity manifests must be reused exactly and never regenerated. Technical construction, evidence-lineage, schema/DSL, report, compatibility, production persistence and operational-safety gates remain open.
+
+
+## Candidate generation status — 22 December 2026
+
+All 29 approved canonical field mappings have been applied to a staging-only candidate record set where evidence and mapping rules permit. Candidate set counts: 291 incidents, 866 sources, 375 revision annotations and 1,732 legacy_mapping records (3,264 total). Proposed-schema validation PASS and 8/8 candidate acceptance tests PASS. Artifact ID 17546091536, SHA-256 `d8f3d09eb57cd1f13d64709d124ae478a4e55215115af1c7b44408108144021b`.
+
+No timing_assertion was generated from LMAP-003. No source versions or claim-source links were generated; all source current_version_id values remain null. Candidate records are not production writes. The 29 field mappings are approved and candidate-generated, but production mapping execution, schema/DSL freeze, report acceptance, consumer compatibility and operational safety remain open.

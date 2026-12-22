@@ -1101,3 +1101,14 @@ The source/revision identity workflow verified all 866 source rows against the p
 Identity allocation is complete. Record construction is not. No incident, source, revision_annotation or legacy_mapping records have yet been generated; no source_version records or claim_source_links have been created; no target records have been written to a production store; no canonical ledger, public export or D/A/P value has changed. LMAP-003 remains a date-only candidate capture: do not create a timing_assertion, infer a time, or infer a timezone. No source-version or claim-source link may be created without exact preserved content, locator, digest and capture timestamp.
 
 The remaining blockers are target-specific construction/lineage acceptance, schema and transformation DSL freeze, ten-report acceptance against generated candidate output, v2 consumer compatibility, production persistence and operational-safety acceptance, and independent final certification. D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+
+## Candidate record generation PASS — 22 December 2026
+
+- Staging-only workflow run 51056445864 completed SUCCESS. Exact pinned raw-token capture and all four committed identity manifests were used.
+- Candidate artifact: `p1-v2-candidate-record-sets-2026-12-22`, artifact ID `17546091536`, SHA-256 `d8f3d09eb57cd1f13d64709d124ae478a4e55215115af1c7b44408108144021b`, retained until 21 January 2027.
+- Proposed-schema validation PASS; cross-record identity validation PASS; candidate acceptance tests 8/8 PASS.
+- Candidate population: 291 incident records, 866 source records, 375 revision_annotation records, 1,732 legacy_mapping records; 3,264 total.
+- All 866 source.current_version_id values are null. Zero source_version records, zero claim_source_links, zero timing_assertions. LMAP-003 is preserved as a date-only raw capture; no time or timezone is inferred.
+- State remains `CANDIDATE_ONLY_NOT_PRODUCTION`. No production store, canonical ledger or public export was changed. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED.
+- This passes candidate construction and proposed-schema validation only. It does not freeze schemas/DSL or satisfy ten-report acceptance, consumer compatibility, production persistence/authorization/revocation/rollback/replay/restore, or independent certification.

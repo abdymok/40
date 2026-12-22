@@ -115,6 +115,69 @@ def _row_errors(report: dict[str, Any]) -> list[str]:
     return errors
 
 
+def _revision_population_errors(report: dict[str, Any]) -> list[str]:
+    rows = report.get("rows") if isinstance(report.get("rows"), list) else []
+    totals = report.get("totals") if isinstance(report.get("totals"), dict) else {}
+    fields = (
+        "initial_rows_accounted",
+        "initial_rows_in_review_status_register",
+        "initial_rows_in_residual_gap_register",
+        "review_status_register_total",
+        "residual_gap_register_total",
+        "non_initial_rows_total",
+        "non_initial_rows_in_review_status_register",
+        "non_initial_rows_in_residual_gap_register",
+        "event_date_corrections_separate_total",
+        "source_revision_history_total",
+    )
+    errors = []
+    if any(type(totals.get(field)) is not int or totals[field] < 0 for field in fields):
+        return ["RPT-03 population totals must be present as non-negative integers"]
+    initial_review = totals["initial_rows_in_review_status_register"]
+    initial_gap = totals["initial_rows_in_residual_gap_register"]
+    later_review = totals["non_initial_rows_in_review_status_register"]
+    later_gap = totals["non_initial_rows_in_residual_gap_register"]
+    initial_total = totals["initial_rows_accounted"]
+    later_total = totals["non_initial_rows_total"]
+    event_total = totals["event_date_corrections_separate_total"]
+    review_total = totals["review_status_register_total"]
+    gap_total = totals["residual_gap_register_total"]
+    source_total = totals["source_revision_history_total"]
+
+    if initial_total != initial_review + initial_gap:
+        errors.append("RPT-03 initial-row total does not equal reviewed-status plus residual initial rows")
+    if later_total != later_review + later_gap or later_total != len(rows):
+        errors.append("RPT-03 later-revision total does not equal reviewed-status plus residual rows and report rows")
+    if review_total != initial_review + later_review:
+        errors.append("RPT-03 review-status register total does not reconcile to its initial and later populations")
+    if gap_total != initial_gap + later_gap:
+        errors.append("RPT-03 residual gap register total does not reconcile to its initial and later populations")
+    if source_total != review_total + gap_total + event_total:
+        errors.append("RPT-03 source revision total does not equal review register plus residual gap plus separate date corrections")
+    if source_total != initial_total + later_total + event_total:
+        errors.append("RPT-03 source revision total does not equal initial plus later plus separate date corrections")
+    if totals.get("coverage_reconciled") is not True:
+        errors.append("RPT-03 must explicitly state that source revision coverage is reconciled")
+
+    actual_status_counts = {}
+    for row in rows:
+        status = row.get("mapping_status") if isinstance(row, dict) else None
+        actual_status_counts[status] = actual_status_counts.get(status, 0) + 1
+    declared_status_counts = totals.get("non_initial_rows_by_mapping_status")
+    if not isinstance(declared_status_counts, dict) or declared_status_counts != actual_status_counts:
+        errors.append("RPT-03 mapping-status totals do not match its revision rows")
+
+    residual_later_rows = [
+        row for row in rows
+        if isinstance(row, dict) and str(row.get("row_id", "")).startswith("REV-GAP-")
+    ]
+    if len(residual_later_rows) != later_gap:
+        errors.append("RPT-03 residual later-row count does not match the residual gap population")
+    if any(row.get("mapping_status") != "blocked" for row in residual_later_rows):
+        errors.append("RPT-03 residual later revisions must remain blocked until formal disposition")
+    return errors
+
+
 def validate_report_set(
     reports: list[dict[str, Any]],
     schema: dict[str, Any],
@@ -216,6 +279,12 @@ def validate_report_set(
         add("RPTSET-012", "error", report_type, "required report type is missing")
     if len(run_ids) > 1:
         add("RPTSET-013", "error", None, "reports do not share one migration_run_id")
+
+    if "revision_map_report" in by_type:
+        revision_errors = _revision_population_errors(by_type["revision_map_report"])
+        for message in revision_errors:
+            semantic_error_count += 1
+            add("RPTSET-016", "error", "revision_map_report", message)
 
     if "before_after_arithmetic_report" in by_type:
         arithmetic = by_type["before_after_arithmetic_report"].get("rows", [])

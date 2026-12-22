@@ -1,82 +1,210 @@
 {
   "fixture_pack": "P1-V2-CANONICAL-JSON-DIGEST-PROFILE",
-  "fixture_pack_version": "0.1.0-proposed",
+  "fixture_pack_version": "0.2.0-proposed",
   "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
   "schema_version_target": "2.0-proposed",
-  "validator_version": null,
+  "validator_version": "p1-v2-canonical-json-digest-fixture-check-0.1.0",
   "canonicalization": "RFC8785-JCS-SHA256-v1",
   "execution_status": "NOT_RUN",
-  "warning": "Synthetic scenarios only. These fixtures specify the canonical JSON digest profile and are not executed tests. RFC 8785 applies to structured JSON artifacts, not exact source-file byte hashes. Digest-field exclusion and domain separation are profile rules. Strict duplicate-key parsing, RFC 8785 conformance, safe-integer enforcement, cryptographic verification and integration with event, vocabulary, publication and validation-run records remain to be implemented and tested.",
+  "warning": "These synthetic vectors exercise the approved Decision 158 profile in a bounded checker. Their execution does not verify production vocabulary manifests, persisted issue-event histories, signatures, authorization, or exact source-file provenance. Fixture-pack execution_status remains authoring metadata and is not rewritten by CI.",
   "fixtures": [
     {
       "id": "CJDP-001",
       "expected": "PASS",
       "category": "canonicalization",
+      "operation": "canonicalize_equal",
       "description": "Object member ordering produces identical canonical bytes and digest.",
-      "records": []
+      "records": [
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "z": 1,
+          "a": 2
+        },
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "a": 2,
+          "z": 1
+        }
+      ],
+      "expected_canonical": "{\"a\":2,\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"z\":1}",
+      "expected_digest": "0acdb984938000bfb772e97c3ce46ee5e14a1ba5204cb3fac236062a8953b0cd"
     },
     {
       "id": "CJDP-002",
       "expected": "PASS",
       "category": "canonicalization",
+      "operation": "unicode_distinct",
       "description": "UTF-8 strings are preserved without implicit Unicode normalization.",
-      "records": []
+      "records": [
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "value": "é"
+        },
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "value": "é"
+        }
+      ],
+      "expected_canonical": [
+        "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"value\":\"é\"}",
+        "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"value\":\"é\"}"
+      ],
+      "expected_digests": [
+        "c59c6722221c6254099c2c0494d2fadae354e9d2c79afe179ee81fd81aa9e3b6",
+        "d4be3e1b7e647a80cefe415fc6c0de58980bf4db194f921f245ce5e85fa3837b"
+      ]
     },
     {
       "id": "CJDP-003",
       "expected": "PASS",
       "category": "canonicalization",
+      "operation": "canonical_expected",
       "description": "Escaped characters are canonicalized according to RFC 8785.",
-      "records": []
+      "record": {
+        "record_type": "validation_run_report",
+        "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+        "result_digest": null,
+        "text": "line\nquote\"slash/\\tab\t"
+      },
+      "expected_canonical": "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"text\":\"line\\nquote\\\"slash/\\\\tab\\t\"}",
+      "expected_digest": "87e270942dc81b4fea4650013f61dae1d58444a347acbd50e8f79dd662a13fe7"
     },
     {
       "id": "CJDP-004",
       "expected": "PASS",
       "category": "canonicalization",
+      "operation": "canonical_expected",
       "description": "I-JSON-compatible numeric values serialize deterministically.",
-      "records": []
+      "record": {
+        "record_type": "validation_run_report",
+        "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+        "result_digest": null,
+        "quantity": 9007199254740991,
+        "ratio": 1.5,
+        "zero": 0
+      },
+      "integer_semantic_paths": [
+        "/quantity"
+      ],
+      "expected_canonical": "{\"quantity\":9007199254740991,\"ratio\":1.5,\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"zero\":0}",
+      "expected_digest": "cd2f358ac200e31e22eef4e394bfae7beb298bd4eeb5cb36f8f450b42a69e846"
     },
     {
       "id": "CJDP-005",
       "expected": "REJECT",
-      "category": "canonicalization",
+      "category": "strict_parsing",
+      "operation": "strict_parse_rejects_duplicate",
       "description": "Duplicate object member names are rejected during strict parsing.",
-      "records": []
+      "raw_json": "{\"outer\":{\"member\":1,\"member\":2}}"
     },
     {
       "id": "CJDP-006",
       "expected": "PASS",
       "category": "canonicalization",
+      "operation": "canonical_distinct",
       "description": "Explicit null and absent properties remain distinct inputs and produce distinct canonical objects.",
-      "records": []
+      "records": [
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "value": null
+        },
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null
+        }
+      ],
+      "expected_canonical": [
+        "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"value\":null}",
+        "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\"}"
+      ],
+      "expected_digests": [
+        "38937941dead02ed904b6294b004b726400dc237e9e9a7ce218da17607b11aec",
+        "29a934a27a4164c0894e923ebc6b90694325cc1228ab6aece9d6981d675b9474"
+      ]
     },
     {
       "id": "CJDP-007",
       "expected": "PASS",
-      "category": "canonicalization",
+      "category": "digest_preimage",
+      "operation": "digest_exclusion_equal",
       "description": "A record's own digest field is excluded from its digest preimage.",
-      "records": []
+      "records": [
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": null,
+          "summary": "ok"
+        },
+        {
+          "record_type": "validation_run_report",
+          "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+          "result_digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+          "summary": "ok"
+        }
+      ],
+      "expected_digest": "1dda9669308b2ba967457874818f5769e80ea2667f23ecb1455e4eb7783e2302"
     },
     {
       "id": "CJDP-008",
       "expected": "PASS",
-      "category": "canonicalization",
-      "description": "Domain separation prevents identical payload bytes in different record domains from sharing the same domain digest.",
-      "records": []
+      "category": "domain_separation",
+      "operation": "domain_separation",
+      "description": "Domain separation prevents identical canonical payload bytes in different record domains from sharing the same digest.",
+      "canonical_payload": "{\"payload\":\"same\"}",
+      "record_types": [
+        "issue_event",
+        "validation_run_report"
+      ],
+      "expected_digests": [
+        "82c3ddc8d23f379c650e34deff462acd56f963bbeaf001fe1d11b8da678b0339",
+        "fddb2df5bf59161807c20856fa72bf539a07dccca0a1c1ee5a5017fd23ab909a"
+      ]
     },
     {
       "id": "CJDP-009",
       "expected": "REJECT",
-      "category": "canonicalization",
-      "description": "Numbers outside the permitted interoperable IEEE-754 safe-integer range are rejected where integer semantics are required.",
-      "records": []
+      "category": "safe_integer",
+      "operation": "safe_integer_reject",
+      "description": "Integer-semantic values outside the interoperable IEEE-754 safe-integer range are rejected rather than rounded.",
+      "value": {
+        "quantity": 9007199254740992
+      },
+      "integer_semantic_paths": [
+        "/quantity"
+      ]
     },
     {
       "id": "CJDP-010",
-      "expected": "BLOCK",
-      "category": "canonicalization",
+      "expected": "PASS",
+      "category": "source_bytes_separate",
+      "operation": "source_bytes_separate",
       "description": "A source-file byte digest is not substituted for a canonical structured-record digest; source-byte verification remains a separate gate.",
-      "records": []
+      "source_bytes": [
+        "{ \"record_type\": \"validation_run_report\", \"result_digest_profile\": \"RFC8785-JCS-SHA256-v1\", \"summary\": \"ok\" }\n",
+        "{\"record_type\":\"validation_run_report\",\"result_digest_profile\":\"RFC8785-JCS-SHA256-v1\",\"summary\":\"ok\"}"
+      ],
+      "expected_source_digests": [
+        "695e778b2f13b99d821cb46559470a0b98d4ed9d78bccc52e62c68118c6a9632",
+        "256d73aff034270e67b41b5209007a4947f009ff22152f6eb37c26acf4a73f3c"
+      ],
+      "record": {
+        "record_type": "validation_run_report",
+        "result_digest_profile": "RFC8785-JCS-SHA256-v1",
+        "result_digest": null,
+        "summary": "ok"
+      },
+      "expected_record_digest": "1dda9669308b2ba967457874818f5769e80ea2667f23ecb1455e4eb7783e2302"
     }
   ]
 }

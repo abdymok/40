@@ -1054,3 +1054,13 @@ No-repeat instruction: the semantic review is now closed for the exact catalog s
 - Added one further negative test proving that a source-evidence commit different from the pinned legacy source commit is rejected (`TSC-017`).
 - Latest code/test head: `7e91edb0dd959a60060a3c3e5f205e01c8f3f878`.
 - The workflow lookup has not yet returned a run for this latest head. Validation status remains PENDING; no PASS is claimed.
+
+
+## Maintainer approval of all 29 canonical writers — 22 December 2026
+
+- Explicit maintainer approval received for all 29 canonical field-writing mappings.
+- Durable approval evidence: PR #384 comment `7949913111`.
+- Catalog row-by-row approval recorded with `MAINTAINER_APPROVED` and `PR-384-comment-7949913111` on every writer. The 21 no-write assertion/expansion/grouping rows remain excluded from field writes.
+- Catalog validator and tests updated to require the exact PR approval evidence, all 29 row-level approval references, and continued non-execution. Missing/fabricated approval refs fail validation.
+- Commits: catalog approval `739f9ba8800da09df6559756801c0941db76665f`; validator `4b6c25d235e2030ef5fb96741a2654fc809316c8`; tests `482bfe514becc9ed642c07e9ea0f769df924205d`.
+- G1 field-approval subgate is CLOSED. Overall G1 remains OPEN for target construction/evidence lineage and schema/DSL gates. ID allocation, source-version/claim-link creation and target generation remain separately unauthorized. No production data, IDs or D/A/P values changed.

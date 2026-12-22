@@ -12,10 +12,25 @@ The exact current-main source snapshot is:
 - `fatality-ledger/incident-ledger.csv` blob: `6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9`
 - Incident rows: 291 in both exports
 - D: 666 documented deaths, independently summed from JSON and CSV
-- P: 609 through 20 December 2026, supported by the separate 608→609 bridge
+- P: current Method/Chronology pages publish 616 through 21 December; the structured P inventory remains crosswalked through 609 as of 20 December. P=616 is published but partially reconciled; the 608→609 bridge remains the last fully crosswalked checkpoint.
 - A: NOT_COMPUTED in the P1 v2 migration baseline; no A value is inferred from D or legacy consumer fields
 
-The migration-contract branch still carries the earlier 813c source snapshot (286 incidents, D=659, P=609 through 20 December). It is not the current migration source. A final dry-run must refresh the source pin to the exact then-current main commit and separately pin any later P checkpoint.
+The migration-contract branch still carries the earlier 813c source snapshot (286 incidents, D=659, P=609 through 20 December). It is not the current migration source. Current main is 291 incidents/D=666; its Method page and chronology dashboard publish P=616 through 21 December, while the structured P inventory still ends at P=609. A final dry-run must refresh the source pin to the exact then-current main commit and reconcile the 609→610 and 610→616 P contributions with a row-level crosswalk before treating P=616 as fully reconciled.
+
+
+## 1A. Historical source-snapshot arithmetic (not a migration after-state)
+
+These are three distinct legacy source snapshots, not a before/after migration comparison:
+
+| Snapshot | Incident rows | D | P | A |
+|---|---:|---:|---:|---|
+| Historical export baseline, commit `54171041605f9c8273268714664a86a89139b30e` | 285 | 658 | 608 | NOT_COMPUTED |
+| Migration-contract source, commit `813c45758ad3189427a41ec732064dcecc67ecba` | 286 | 659 | 609 through 20 Dec | NOT_COMPUTED |
+| Current-main source, commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | 616 published through 21 Dec; structured inventory still 609 | NOT_COMPUTED |
+
+D arithmetic across these source snapshots is +1, then +7, for +8 overall. Both JSON and CSV independently sum to D=666 at current main. P arithmetic is +1 from 608→609 (fully crosswalked), then +7 from 609→616 (published but only partially reconciled to the structured inventory). The later +7 comprises Artur Avagyan (+1; incident dated 20 Dec, hospital death reported 21 Dec) and six deaths in four incidents on 21 Dec. The disputed third Sloviansk utility-worker death is excluded. The current 223-row P inventory has no 609→610 or 610→616 transition rows.
+
+At current main, D−P=50 is a raw arithmetic difference only. It is not A, a list of missing deaths, or a case allocation. A remains NOT_COMPUTED. These historical source comparisons do not fill the migration after-state fields below.
 
 ## 2. After-state
 

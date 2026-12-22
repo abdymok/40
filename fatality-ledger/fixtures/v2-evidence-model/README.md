@@ -82,7 +82,7 @@ Decision 131 approved the `source_relationship` design. See tranche-1 successor 
 ## Ten migration report contracts and schema
 
 - `../schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json` defines the proposed structural JSON Schema for the ten report output types.
-- `ten-migration-report-schema-fixtures-v0.1.0-proposed.json` contains 20 synthetic acceptance scenarios (one positive and one negative case per report). All are `NOT_RUN`; scenario descriptions are not test results.
+- `ten-migration-report-schema-fixtures-v0.2.0-proposed.json` contains 24 synthetic acceptance scenarios: 20 baseline cases plus four historical-P boundary cases. All remain `NOT_RUN`; scenario descriptions are not test results.
 - The companion report contract is `../P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md` and defines row-level and cross-report acceptance criteria.
 
 

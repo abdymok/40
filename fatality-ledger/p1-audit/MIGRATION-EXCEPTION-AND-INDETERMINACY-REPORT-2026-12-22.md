@@ -58,7 +58,7 @@ The checkpoint inventory also preserves the withdrawn Dec. 4 P=500 (+4 unsupport
 
 ## 7. Bounded unresolved composition
 
-The refreshed P checkpoint inventory has 22 `partially_reconciled` rows, two formal P-membership indeterminacies, one unmatched public addition, and the separate Sviatoshynsky incident-attribution exception. Historical aggregate/rounded anchors are not converted into a fabricated incident roster. The P=609 checkpoint is supported through 20 December; no later P inclusion is inferred from the current D total.
+The refreshed P checkpoint inventory has 22 `partially_reconciled` rows, two formal P-membership indeterminacies, one unmatched public addition, and the separate Sviatoshynsky incident-attribution exception. Historical aggregate/rounded anchors are not converted into a fabricated incident roster. P=609 through 20 December remains the last fully crosswalked structured checkpoint. The current-main Method page and chronology dashboard subsequently publish P=610 through 20 December and P=616 through 21 December; the +7 consists of Artur Avagyan and six deaths in four incidents, with the disputed third Sloviansk utility worker excluded. The current P inventory has no 609→610 or 610→616 rows, so the published P=616 claim is partially reconciled pending a row-level crosswalk. It is not inferred from D alone.
 
 ## 8. Decision boundary
 
@@ -86,7 +86,7 @@ The following index consolidates the mandatory cases in sections 2–3, the unma
 | P1-EX-005 | `UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE` | Partial P attribution | D=2; one death is matched at 207→211. Later P inclusion of the second death is unresolved. Preserve the first contribution; do not assume the second entered P or claim a permanent exclusion through 609 from aggregate-only carry-forward. |
 | P1-EX-006 | `UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE` | Historical count discrepancy | Historical P=33; current D=30. Preserve both values; the three-person discrepancy is not reassigned to Bilenke or another incident and no unsupported −3 P correction is made. |
 | P1-EX-007 | Kharkiv city weekly aggregate, 19–25 Oct | Unallocated source aggregate | One death is matched to the 24 Oct Novobavarsky strike; two others remain unallocated. Do not create placeholder incidents, add them to D/P or attribute them to the Epicenter attack. |
-| P1-EX-008 | Sloviansk 517→518 public addition | Unmatched public component | Preserve the +1 public component as unattributed/unallocated. No canonical incident ID, exact strike/site or original official Telegram URL is established; do not invent an incident ID. |
+| P1-EX-008 | Sloviansk 517→518 public addition | Unmatched public component | Preserve the +1 public component as unattributed/unallocated. No canonical incident ID, exact strike/site or original official Telegram URL is established; do not invent an incident ID. This historical 517→518 addition is distinct from the two newly published Sloviansk utility-worker deaths included in the later P=616 page claim. |
 | P1-EX-009 | `UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE` | Historical P/D divergence | Preliminary three-death toll entered P; current D=2; no −1 dashboard subtraction is evidenced. Preserve P=3 and D=2 separately. |
 | P1-EX-010 | Lozova market REV-002 and REV-004 | Source timestamp timezone | Stored +02 (23 Oct) and +03 (25 Oct) offsets appear inconsistent with Kyiv's 2026 daylight-saving transition. Preserve raw source strings and stored values; do not normalize until source timezone is established. |
 | P1-EX-011 | Chornomorsk market REV-002 | Ledger/source timestamp conflict | Ledger recorded_at 14:06; Suspilne page published 14:12 and chronology shows the three-death state by 14:29. Earlier official post not recovered. Preserve all three values; do not move recorded_at. |
@@ -113,3 +113,8 @@ Every issue above has an explicit preservation rule. The issue is not silently r
 The 318-row review register has 249 initial-record rows and 69 non-initial revision rows. Its 249 initial rows have source-content review recorded; one Sviatoshynsky attribution flag remains unresolved. This does not mean all underlying source documents have been exhaustively re-authenticated, and it does not certify A. The ten delayed-death revision rows and the Zimin initial-record example are handled separately in RPT-08. The nine pre-existing typed event-date revisions remain a separate crosswalk, not part of the 318 implicit-revision population.
 
 No canonical incident, revision, source, effective date, scope decision, public checkpoint, D/A/P value, validator, export, dashboard, chronology, Ladder or Black Square was changed by this report.
+
+
+## 12. Current-main P publication boundary
+
+The current Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) and chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) publish P=616 through 21 Dec. The structured P inventory at current main (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) still ends at 608→609 through 20 Dec. Keep P=609 as the last fully crosswalked checkpoint and P=616 as the later published claim awaiting row-level reconciliation. The six Dec. 21 deaths and Artur Avagyan are separate from the historical unmatched Sloviansk 517→518 component and do not resolve the older P-membership indeterminacies or the Dnipro second-death question.

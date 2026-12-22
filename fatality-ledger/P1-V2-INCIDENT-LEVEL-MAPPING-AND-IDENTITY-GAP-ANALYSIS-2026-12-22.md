@@ -1,6 +1,6 @@
 # P1 v2 Incident-Level Mapping and Identity Gap Analysis — 2026-12-22
 
-Status: READ-ONLY ANALYSIS / NO MAPPING APPROVAL  
+Status: ARCHITECTURE DECIDED / FIELD MAPPINGS STILL NOT APPROVED  
 Legacy source commit: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`  
 Legacy file blob: `d3d14459599ef778f5c869629a47695444918567`  
 Schema registry: `fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json`  
@@ -23,7 +23,7 @@ This is a design decision, not a reason to silently treat the legacy incident ID
 1. **Self-contained incident entity:** add a proposed `incident` record schema and registry entry, define its primary ID and preserved attributes, and include those records in the whole-dataset graph. Update the resolver and fixtures to validate incident references against actual incident records.
 2. **External incident identity anchor:** explicitly define incidents as non-ledger identity anchors, replace or clarify typed `record_type: incident` references so they do not falsely imply a ledger record, and provide a versioned, pinned identity manifest with its own validation and completeness rules.
 
-Until one option is approved, incident identity mappings and typed incident references remain blocked. The existing legacy `incident_id` string must be preserved exactly; do not derive a new UUID for it or merge/split identities by inference.
+Maintainer decision on 2026-12-22: approve the self-contained incident entity architecture. The proposal branch now defines a first-class `incident` schema and registry entry, constrains typed incident references to the `inc_` UUID namespace, and teaches the whole-dataset resolver the `incident_entity_id` primary field. The schema and resolver integration still require executable fixture/CI validation. The legacy `incident_id` string must be preserved exactly in a pinned crosswalk; it is not the v2 primary ID. Do not derive a target ID from the legacy string or merge/split identities by inference.
 
 ## 2. Exact-snapshot incident census
 
@@ -106,8 +106,8 @@ This analysis clarifies why those fields are blocked; it does not change their d
 ## 5. Next decision package
 
 Before any of the blocked incident mappings can be confirmed:
-1. Approve one incident identity architecture (self-contained incident entity or external identity anchor).
-2. Pin its schema/manifest and update the record-family registry and cross-record resolver accordingly.
+1. Complete schema/registry/resolver integration and validate it with positive and negative whole-dataset fixtures.
+2. Pin the incident schema and registry, then define and validate a complete 291/291 legacy-to-v2 identity crosswalk.
 3. Define exact lossless preservation of incident description and structured location components, including explicit-null states.
 4. Approve the distinction between aggregate documented-death cohorts and individually evidenced fatality units.
 5. Define the scope-classification and evidence-classification semantics without conflating them with workflow assessment status.

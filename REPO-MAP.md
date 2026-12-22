@@ -1,6 +1,6 @@
 # Repository map and data handover
 
-**Last verified:** 21 December 2026.
+**Last verified:** 22 December 2026.
 
 This map records the current roles of the principal repositories. It is not authorization to move, rename, delete or archive anything.
 
@@ -20,7 +20,7 @@ For the canonical-versus-generated data rules and publication snapshot boundarie
 
 ## Snapshot boundary
 
-The Ladder's current r3 publication uses source inventory v1.6 (676 entries), captured 20 December and pinned to chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The chronology's `main` head has since advanced to `539167e22044876df0197a4833f2f1d899df6488`. The Ladder is therefore a dated, pinned publication snapshot, not a live mirror of every later chronology change.
+The Ladder's current r3 publication uses source inventory v1.6 (676 entries), captured 20 December and pinned to chronology commit `2a8a1b427df3280851151e0baef2b522c933884c`. The chronology's `main` head has since advanced to `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` (22 December verification). Current main contains 291 fatality incidents, D=666 and published P=616 through 21 December. The Ladder and Black Square r3 publications remain pinned to the earlier 285-incident, D=658, P=608 snapshot; neither is a live mirror of later chronology or fatality-ledger changes.
 
 The private register's current branch head may include operational updates beyond the source commit used to generate a publication. Use the manifest's exact source pins, not the branch head alone, to identify a dataset's provenance.
 

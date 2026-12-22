@@ -2,7 +2,7 @@
 
 # Data contract: ukraine@war chronology, observations and publications
 
-**Verified:** 21 December 2026  
+**Verified:** 22 December 2026  
 **Publication covered:** The Ladder release `2026-12-21-r3`, generated from the pinned 20 December source snapshot.
 
 This document defines which records are authoritative, which are derived, and what a published count means. It does not authorize repository moves, record rewrites or changes to the project's evidence rules.
@@ -43,9 +43,9 @@ The 50-death arithmetic difference is not an identified list of deaths and must 
 
 ## 3. Snapshot boundary and freshness
 
-The Ladder release's inventory v1.6 was captured on 20 December 2026 and pins chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The Ladder release manifest records the corresponding observation JSONL blob hashes and the fatality-ledger source blob.
+The Ladder release's inventory v1.6 was captured on 20 December 2026 and pins chronology commit `2a8a1b427df3280851151e0baef2b522c933884c`. The Ladder release manifest records the corresponding observation JSONL blob hashes and the fatality-ledger source blob.
 
-The chronology in `40/main` has since changed; its 21 December head at the time of this verification is `539167e22044876df0197a4833f2f1d899df6488`. The 20 December inventory and Ladder release must therefore be treated as a dated snapshot, not as a live mirror of every later change to `40/main`. Do not quote the v1.6 entry count as the current chronology count.
+The chronology in `40/main` has since changed; its 22 December head at the time of this verification is `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`. The 20 December inventory and Ladder release must therefore be treated as a dated snapshot, not as a live mirror of every later change to `40/main`. Current main contains 291 fatality incident records and 666 documented deaths; its Method page publishes P610 through 20 December and P616 through 21 December. The Ladder r3 snapshot remains 285 incidents, D=658 and P=608. Its legacy `accepted_incident_contribution` field is not a certified v2 A value. Do not quote the v1.6 entry count as the current chronology count.
 
 Before a later publication, refresh and validate the source inventory against the current chronology, reconcile eligible new observation rows, regenerate the exports and update the publication pointer and manifest together. A newer chronology commit alone does not silently update an older publication.
 

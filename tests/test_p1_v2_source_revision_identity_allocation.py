@@ -16,6 +16,8 @@ from scripts.p1_v2_identity_derivation import derive_revision_annotation_id, der
 
 SOURCE_SKELETON = Path("fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-SKELETON-2026-12-22.json")
 INCIDENT_MANIFEST = Path("fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json")
+SOURCE_ALLOCATED = Path("fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json")
+REVISION_ALLOCATED = Path("fatality-ledger/p1-audit/REVISION-ANNOTATION-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json")
 
 
 def fixtures():
@@ -40,6 +42,20 @@ class SourceRevisionIdentityAllocationTests(unittest.TestCase):
         self.assertEqual(len({r["target_source_id"] for r in self.source["rows"]}), 866)
         self.assertEqual(len(self.revisions["rows"]), 375)
         self.assertEqual(len({r["target_revision_annotation_id"] for r in self.revisions["rows"]}), 375)
+
+    def test_committed_manifests_match_rederived_identity_rows(self):
+        source = json.loads(SOURCE_ALLOCATED.read_text(encoding="utf-8"))
+        revisions = json.loads(REVISION_ALLOCATED.read_text(encoding="utf-8"))
+        self.assertEqual(source["status"], "ALLOCATED")
+        self.assertEqual(source["execution_status"], "IDENTITY_ALLOCATED_ONLY")
+        self.assertEqual(source["rows"], self.source["rows"])
+        self.assertEqual(revisions["status"], "ALLOCATED")
+        self.assertEqual(revisions["execution_status"], "IDENTITY_ALLOCATED_ONLY")
+        self.assertEqual(revisions["rows"], self.revisions["rows"])
+        for manifest in (source, revisions):
+            self.assertEqual(manifest["allocation_metadata"]["authorization_ref"], AUTH_REF)
+            self.assertEqual(manifest["allocation_metadata"]["authorized_by"], AUTHORIZED_BY)
+            self.assertEqual(manifest["allocation_metadata"]["authorized_at"], AUTHORIZED_AT)
 
     def test_source_ids_follow_exact_legacy_source_id_policy(self):
         row = self.source["rows"][0]

@@ -160,6 +160,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_crosswalk.py'
       - name: Check incident identity crosswalk skeleton
         run: python scripts/check_p1_v2_incident_identity_crosswalk.py
+      - name: Test source identity crosswalk skeleton integrity
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_identity_crosswalk.py'
+      - name: Check source identity crosswalk against pinned source snapshot
+        run: python scripts/check_p1_v2_source_identity_crosswalk.py
       - name: Test claim and assessment lineage semantic subset
         run: python -m unittest discover -s tests -p 'test_p1_v2_claim_lineage_semantics.py'
       - name: Run claim and assessment lineage semantic subset

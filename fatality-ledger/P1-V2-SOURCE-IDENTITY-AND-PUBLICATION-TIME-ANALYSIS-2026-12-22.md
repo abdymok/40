@@ -94,3 +94,13 @@ Do not use `last_verified_date` as event time. It is a verification/update date 
 - No source or timing records generated, no transformation executed, and no production data mutated.
 
 Open decisions for a later approval package: namespace UUID ownership/versioning; handling of IDs introduced in later snapshots; evidence-linking semantics; record-creation timestamp policy; and incident-date correction/supersession mapping.
+
+
+## 5. Source identity crosswalk skeleton — 22 December 2026
+
+A proposal-only source identity crosswalk skeleton now enumerates all 866 embedded source objects in exact source order. It contains 866 unique legacy source IDs, one row per source object, with every `target_source_id` null and allocation status `PENDING_SEPARATE_AUTHORIZATION`. The skeleton preserves both the global source-object ordinal and the original per-incident source-array ordinal.
+
+The pinned source contains 57 URL values reused by multiple source objects. URL-based deduplication is explicitly unauthorized; these source objects remain distinct by their exact legacy source IDs. The candidate UUIDv5 namespace described in §2 remains NOT APPROVED. No target source IDs have been generated.
+
+The skeleton is at `fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-SKELETON-2026-12-22.json`; the new validator `scripts/check_p1_v2_source_identity_crosswalk.py` verifies all 866 rows against the exact pinned Git blob and byte SHA-256, source-array order, exact IDs, and the zero-target-allocation boundary. Synthetic tests cover duplicate IDs, attempted target allocation, ordinal gaps, URL deduplication, bad pins and pointer/ordinal mismatch. The validator is read-only and creates no v2 records.
+

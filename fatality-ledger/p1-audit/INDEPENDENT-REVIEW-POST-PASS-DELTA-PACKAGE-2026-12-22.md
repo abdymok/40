@@ -96,6 +96,13 @@ The approved v1.0.0 issue catalogue remains unchanged. The checker does not emit
 
 Review question: Is retaining the approved catalogue and rejecting unapproved codes the correct fail-closed treatment?
 
+### 2.11 Source identity crosswalk skeleton
+
+- A pinned 866-row source identity crosswalk skeleton now enumerates one row per embedded source object in exact source order. All 866 legacy source IDs are unique; every target source ID remains null and pending separate authorization.
+- The exact pinned source is commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, blob `d3d14459599ef778f5c869629a47695444918567`, byte SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`. The validator re-reads the pinned Git object and checks exact source rows and ordinals.
+- Fifty-seven URL values are reused across multiple source objects. URL deduplication is explicitly unauthorized.
+- Review question: Does the source crosswalk preserve one source identity candidate per legacy source object without accidental URL-based merging or target-ID allocation?
+
 ## 3. Current verification pins
 
 ### Branch and CI

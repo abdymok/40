@@ -115,7 +115,23 @@ class PublicationTransactionPrototype:
         self.connection = sqlite3.connect(self.path, isolation_level=None)
         self.connection.execute("PRAGMA foreign_keys = ON")
         self.connection.execute("PRAGMA journal_mode = WAL")
+        self.connection.execute("PRAGMA synchronous = FULL")
+        self.connection.execute("PRAGMA busy_timeout = 5000")
         self.connection.executescript(SCHEMA_SQL)
+
+    def integrity_check(self) -> str:
+        result = self.connection.execute("PRAGMA integrity_check").fetchone()
+        return str(result[0]) if result else "missing"
+
+    def checkpoint(self) -> dict[str, int]:
+        busy, log_frames, checkpointed_frames = self.connection.execute(
+            "PRAGMA wal_checkpoint(FULL)"
+        ).fetchone()
+        return {
+            "busy": int(busy),
+            "log_frames": int(log_frames),
+            "checkpointed_frames": int(checkpointed_frames),
+        }
 
     def close(self) -> None:
         self.connection.close()

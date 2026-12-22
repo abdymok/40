@@ -461,3 +461,14 @@ Latest bounded inventory: 38 packs, 374 scenarios, 541 embedded records; three p
 A consistency review found stale wording in the shared-infrastructure proposal that still described publication-time authority as undecided and proposed source-level publication_time_claim_id / publication_time_status fields. That wording contradicted the approved Decision 128 claim-only model. The proposal now explicitly withdraws the source-level fields and records the approved rule: publication time is represented by a publication_time claim plus timing_assertion; exact source-version evidence is linked through claim_source_link; display dates are read-only projections only when unambiguous.
 
 This is a documentation/specification reconciliation only. It does not authorize removal or mutation of legacy production fields, migration, or public-output changes. Verified specification snapshot: c86ced115b8318a8fe98dbae186ab5312e4619f0; GitHub Actions #2405 and GitLab backup #7900 passed. Artifact ID 17506669263, SHA-256 2be8fe31aaada77ab7c944b0071f42719a8dacbf48ee1b50a7c1d05ea4f17cfd.
+
+
+## Update — migration contract approval recorded (21 December 2026)
+
+The user's prior explicit approvals have now been carried into PR #383's migration contract. Approved: lossless preservation of evidence/provenance and historical P; D/A/P separation and explicit accepted/excluded/pending allocation model; the reviewed P1 inputs (nine candidates, D=53, eight partial/one full, P=39/14, two P indeterminacies and the separate Kyiv attribution exception); all prohibited-inference rules; all ten mandatory migration reports and minimum dry-run fixtures; and separate audit/schema/migration/validator/reconciliation/release gates.
+
+The contract approval does not approve the P1 decision record/addendum, freeze the exact v2 schema, authorize production migration or canonical record changes, authorize D/A/P changes, merge either PR or release outputs. PR #383 remains open/draft/unmerged. Its approved contract was synchronized into PR #384 without merging either PR into the production/default branch.
+
+Latest synchronized proposal commit: a35fd0f21351116f62b5fa2b1189abde6bc5389a. GitHub Actions #2416 and PR validation #2417 passed; GitLab backup #7906 passed. Artifact ID 17506533702, SHA-256 114fc58c57ee1de278a72318d1fcfbb7f5ab1f4fdd4e0287cc919578127c1e16.
+
+The remaining closure gates are execution and independent assurance: full production v2 history/reference replay, durable append-only storage and predecessor preservation, production D/A/P operation non-mutation, completed read-only migration reports/dry-run/rollback, separate exact schema and P1 addendum approvals, and independent review/certification. Decision 32 remains FAIL / NOT YET COMPLETE.

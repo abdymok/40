@@ -119,11 +119,11 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable branch snapshot: commit `46c04555591bb58fd95f2e76bfceb1de58a207a8`.
-- GitHub Actions validation run #2411 for that exact commit: passed (all 42 workflow steps).
-- GitHub pull-request validation run #2412: passed.
-- GitLab backup run #7903 for that exact commit: passed.
-- Validation artifact ID `17505709707`; SHA-256 `48457647767751c9a78859af1efd1545acd9b6e5a319de8f11b193b4634221e0`.
+- Latest reviewable branch snapshot: commit `a35fd0f21351116f62b5fa2b1189abde6bc5389a`.
+- GitHub Actions validation run #2416 for that exact commit: passed (all 42 workflow steps).
+- GitHub pull-request validation run #2417: passed (all 42 workflow steps).
+- GitLab backup run #7906 for that exact commit: passed.
+- Validation artifact ID `17506533702`; SHA-256 `114fc58c57ee1de278a72318d1fcfbb7f5ab1f4fdd4e0287cc919578127c1e16`.
 
 ### Requested independent delta review
 
@@ -172,3 +172,8 @@ The shared infrastructure proposal and closure assessment now consistently state
 ## 22. Latest traceability and schema-coverage snapshot — 22 December 2026
 
 The current review target is branch head 46c04555591bb58fd95f2e76bfceb1de58a207a8. The traceability cross-check and JSON Schema coverage matrix now reflect Decisions 128 and 156–159 and the bounded outcomes: 19/19 issue/vocabulary scenarios, 12/12 digest vectors, eight schema meta-validations, 374 structural scenarios and 96 cross-record scenarios (94 PASS, two BLOCKED). GitHub Actions #2411 and PR validation #2412 passed; GitLab backup #7903 passed. Artifact ID 17505709707; SHA-256 48457647767751c9a78859af1efd1545acd9b6e5a319de8f11b193b4634221e0.
+
+
+## 23. Approved migration contract incorporated into review target — 22 December 2026
+
+PR #383 now records the user's prior approval of all six migration-contract decisions. PR #384 has been synchronized to that approved contract by a branch merge commit; neither PR has been merged into the production/default branch. The approval does not authorize the P1 decision-record addendum, exact v2 schema freeze, production migration, canonical edits, D/A/P changes or release. The focused review should treat the contract approval as settled and concentrate on the remaining execution, schema, migration and production-safety gates.

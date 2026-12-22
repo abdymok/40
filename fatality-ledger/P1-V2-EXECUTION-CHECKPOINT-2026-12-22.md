@@ -3,17 +3,17 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Latest verified branch checkpoint:** `46c04555591bb58fd95f2e76bfceb1de58a207a8` (traceability cross-check and schema coverage matrix refreshed with current bounded outcomes).  
+**Latest verified branch checkpoint:** `a35fd0f21351116f62b5fa2b1189abde6bc5389a` (approved migration contract incorporated and schema proposal branch synchronized to it).  
 **Implementation/schema checkpoint:** `0fca36570b5c3c59c4c34824174ae4309c9861b4`  
 
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2411**: passed; all 42 workflow steps completed successfully.
-- GitHub pull-request validation run **#2412**: passed.
-- GitLab backup run **#7903**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17505709707`.
-- Artifact SHA-256: `48457647767751c9a78859af1efd1545acd9b6e5a319de8f11b193b4634221e0`.
+- GitHub Actions validation run **#2416**: passed; all 42 workflow steps completed successfully.
+- GitHub pull-request validation run **#2417**: passed; all 42 workflow steps completed successfully.
+- GitLab backup run **#7906**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17506533702`.
+- Artifact SHA-256: `114fc58c57ee1de278a72318d1fcfbb7f5ab1f4fdd4e0287cc919578127c1e16`.
 - The branch synchronization merged the latest migration-contract base into the proposal branch; it did not merge either PR into the production/default branch.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 

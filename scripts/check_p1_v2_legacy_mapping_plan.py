@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""Fail-closed validator for proposed legacy-to-v2 mapping plans.
+
+This validates mapping-plan metadata only. It does not resolve target fields
+against unfrozen schemas, execute transformations, or generate v2 records.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+HEX40 = re.compile(r"^[0-9a-f]{40}$")
+HEX64 = re.compile(r"^[0-9a-f]{64}$")
+ALLOWED_DISPOSITIONS = {"blocked", "provisional", "unmapped_exception"}
+ALLOWED_CARDINALITIES = {"one_to_one", "one_to_many", "many_to_one", "unmapped"}
+PRESENCE_POLICY = "preserve_present_null_absent"
+PROTECTED_SOURCE_POINTERS = {
+    "/incident_id",
+    "/documented_deaths",
+    "/scope_classification",
+    "/evidence_classification",
+}
+PROTECTED_TARGET_NAMES = {"D", "A", "P", "scope", "scope_classification", "incident_identity"}
+
+
+def _is_nonempty_string(value: Any) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _valid_pointer_template(value: Any) -> bool:
+    if not isinstance(value, str) or not value.startswith("/") or value == "/":
+        return False
+    for segment in value[1:].split("/"):
+        if not segment:
+            return False
+        if re.search(r"~(?![01])", segment):
+            return False
+    return True
+
+
+def validate_mapping_plan(plan: Any) -> dict[str, Any]:
+    issues: list[dict[str, str]] = []
+
+    def add(code: str, path: str, message: str) -> None:
+        issues.append({"code": code, "path": path, "message": message})
+
+    if not isinstance(plan, dict):
+        return {"state": "REJECT", "mapping_count": 0,
+                "issue_count": 1, "issues": [{"code": "MAP-001", "path": "/", "message": "plan must be an object"}]}
+
+    if plan.get("mapping_plan_version") != "0.1.0-proposed":
+        add("MAP-002", "/mapping_plan_version", "mapping plan version must be 0.1.0-proposed")
+    if plan.get("status") != "PROPOSED":
+        add("MAP-003", "/status", "mapping plan must remain PROPOSED")
+    if plan.get("execution_status") != "NOT_RUN":
+        add("MAP-004", "/execution_status", "mapping plan execution status must remain NOT_RUN")
+    if plan.get("target_generation_authorized") is not False:
+        add("MAP-005", "/target_generation_authorized", "target generation must remain explicitly unauthorized")
+    if plan.get("transformation_dsl_status") != "NOT_FROZEN":
+        add("MAP-006", "/transformation_dsl_status", "transformation DSL must remain NOT_FROZEN")
+    if plan.get("target_schema_status") != "PROPOSED":
+        add("MAP-007", "/target_schema_status", "target schema registry must remain PROPOSED")
+
+    source_pin = plan.get("source_pin")
+    if not isinstance(source_pin, dict):
+        add("MAP-008", "/source_pin", "exact source pin is required")
+    else:
+        if not HEX40.fullmatch(str(source_pin.get("commit", ""))):
+            add("MAP-009", "/source_pin/commit", "source commit must be a full lowercase 40-character SHA")
+        if not _is_nonempty_string(source_pin.get("path")):
+            add("MAP-010", "/source_pin/path", "source path is required")
+        if not HEX40.fullmatch(str(source_pin.get("blob_sha", ""))):
+            add("MAP-011", "/source_pin/blob_sha", "Git blob SHA-1 must be a full 40-character digest")
+        if not HEX64.fullmatch(str(source_pin.get("content_sha256", ""))):
+            add("MAP-012", "/source_pin/content_sha256", "source byte SHA-256 must be a full 64-character digest")
+
+    registry_pin = plan.get("target_schema_registry_pin")
+    if not isinstance(registry_pin, dict):
+        add("MAP-013", "/target_schema_registry_pin", "exact proposed schema-registry pin is required")
+    else:
+        if not HEX40.fullmatch(str(registry_pin.get("commit", ""))):
+            add("MAP-014", "/target_schema_registry_pin/commit", "registry commit must be a full lowercase 40-character SHA")
+        if not _is_nonempty_string(registry_pin.get("path")):
+            add("MAP-015", "/target_schema_registry_pin/path", "registry path is required")
+        if not HEX40.fullmatch(str(registry_pin.get("blob_sha", ""))):
+            add("MAP-016", "/target_schema_registry_pin/blob_sha", "registry Git blob SHA-1 must be a full 40-character digest")
+        if registry_pin.get("status") != "PROPOSED":
+            add("MAP-017", "/target_schema_registry_pin/status", "registry pin must explicitly identify a PROPOSED registry")
+
+    mappings = plan.get("mappings")
+    if not isinstance(mappings, list) or not mappings:
+        add("MAP-018", "/mappings", "at least one mapping or explicit unmapped-exception row is required")
+        mappings = []
+
+    ids: set[str] = set()
+    source_keys: set[tuple[str, str]] = set()
+    groups: dict[str, list[dict[str, Any]]] = {}
+
+    for i, row in enumerate(mappings):
+        base = f"/mappings/{i}"
+        if not isinstance(row, dict):
+            add("MAP-019", base, "mapping row must be an object")
+            continue
+        mid = row.get("mapping_id")
+        if not _is_nonempty_string(mid):
+            add("MAP-020", base + "/mapping_id", "stable mapping_id is required")
+        elif mid in ids:
+            add("MAP-021", base + "/mapping_id", "mapping_id must be unique")
+        else:
+            ids.add(mid)
+
+        family = row.get("source_record_family")
+        if family not in {"incident", "source", "revision"}:
+            add("MAP-022", base + "/source_record_family", "source record family must be incident, source or revision")
+        pointer = row.get("source_pointer_template")
+        if not _valid_pointer_template(pointer):
+            add("MAP-023", base + "/source_pointer_template", "source pointer template must be an RFC 6901-style absolute pointer; array wildcard '*' is allowed")
+        elif isinstance(family, str):
+            key = (family, pointer)
+            if key in source_keys:
+                add("MAP-024", base + "/source_pointer_template", "source field template is covered more than once")
+            source_keys.add(key)
+
+        if row.get("source_presence_policy") != PRESENCE_POLICY:
+            add("MAP-025", base + "/source_presence_policy", "present, explicit null and absent must remain distinct")
+        disposition = row.get("disposition")
+        if disposition not in ALLOWED_DISPOSITIONS:
+            add("MAP-026", base + "/disposition", "only blocked, provisional or unmapped_exception is permitted before schema freeze")
+        cardinality = row.get("cardinality")
+        if cardinality not in ALLOWED_CARDINALITIES:
+            add("MAP-027", base + "/cardinality", "mapping cardinality must be explicit")
+        if row.get("mapping_executed") is not False:
+            add("MAP-028", base + "/mapping_executed", "mapping execution must remain false")
+
+        candidate_family = row.get("candidate_target_record_family")
+        candidate_field = row.get("candidate_target_field")
+        if disposition == "unmapped_exception":
+            if cardinality != "unmapped":
+                add("MAP-029", base + "/cardinality", "unmapped exception must use unmapped cardinality")
+            if candidate_family is not None or candidate_field is not None:
+                add("MAP-030", base, "unmapped exception cannot claim a target family or field")
+            if not _is_nonempty_string(row.get("exception_reason")):
+                add("MAP-031", base + "/exception_reason", "unmapped exception requires an explicit reason")
+            if not _is_nonempty_string(row.get("issue_ref")):
+                add("MAP-032", base + "/issue_ref", "unmapped exception requires a traceable issue reference")
+        else:
+            if cardinality == "unmapped":
+                add("MAP-033", base + "/cardinality", "non-exception mapping cannot use unmapped cardinality")
+            if candidate_family is not None and not _is_nonempty_string(candidate_family):
+                add("MAP-034", base + "/candidate_target_record_family", "candidate target family must be non-empty when supplied")
+            if candidate_field is not None and not _is_nonempty_string(candidate_field):
+                add("MAP-035", base + "/candidate_target_field", "candidate target field must be non-empty when supplied")
+            if not _is_nonempty_string(row.get("justification")):
+                add("MAP-036", base + "/justification", "every proposed mapping requires a written justification")
+
+        if row.get("approval_ref") is not None:
+            add("MAP-037", base + "/approval_ref", "no mapping approval can be claimed while schemas and P1 decisions remain unfrozen")
+        if row.get("transformation") is not None:
+            add("MAP-038", base + "/transformation", "transformation definitions are prohibited until the DSL and target schemas are frozen")
+
+        if pointer in PROTECTED_SOURCE_POINTERS and disposition != "blocked":
+            add("MAP-039", base + "/disposition", "identity, D, scope and evidence-classification fields must remain blocked pending explicit adjudication")
+        if candidate_field in PROTECTED_TARGET_NAMES:
+            add("MAP-040", base + "/candidate_target_field", "mapping cannot write directly to protected D/A/P, scope or identity fields")
+
+        if cardinality == "one_to_many":
+            group = row.get("destination_group_id")
+            count = row.get("destination_count")
+            index = row.get("destination_index")
+            if not _is_nonempty_string(group):
+                add("MAP-041", base + "/destination_group_id", "one-to-many mapping requires a destination group")
+            if type(count) is not int or count < 2 or type(index) is not int or not 1 <= index <= count:
+                add("MAP-042", base, "one-to-many requires a valid destination_index and destination_count")
+            if _is_nonempty_string(group):
+                groups.setdefault(group, []).append(row)
+        elif any(k in row for k in ("destination_group_id", "destination_count", "destination_index")):
+            add("MAP-043", base, "destination group metadata is only valid for one-to-many mappings")
+
+        if cardinality == "many_to_one":
+            add("MAP-044", base + "/cardinality", "many-to-one is blocked until independent reconciliation, schema freeze and explicit approval exist")
+
+    for group, rows in groups.items():
+        counts = {r.get("destination_count") for r in rows}
+        indexes = [r.get("destination_index") for r in rows]
+        if len(counts) != 1 or len(rows) != next(iter(counts), None) or sorted(indexes) != list(range(1, len(rows) + 1)):
+            add("MAP-045", f"/mappings/{group}", "every one-to-many destination must be a separate, complete, uniquely indexed mapping row")
+
+    state = "PASS" if not issues else "REJECT"
+    return {
+        "runner": "p1-v2-legacy-mapping-plan-validator",
+        "runner_version": "0.1.0-proposed",
+        "state": state,
+        "mapping_count": len(mappings),
+        "unique_mapping_count": len(ids),
+        "source_field_template_count": len(source_keys),
+        "issue_count": len(issues),
+        "issues": issues,
+        "target_generation_authorized": False,
+        "mapping_execution": "NOT_RUN",
+        "read_only": True,
+        "production_data_mutated": False,
+    }
+
+
+def main() -> int:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--plan", type=Path, required=True)
+    args = parser.parse_args()
+    plan = json.loads(args.plan.read_text(encoding="utf-8"))
+    result = validate_mapping_plan(plan)
+    json.dump(result, sys.stdout, indent=2, sort_keys=True)
+    sys.stdout.write("\n")
+    return 0 if result["state"] == "PASS" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

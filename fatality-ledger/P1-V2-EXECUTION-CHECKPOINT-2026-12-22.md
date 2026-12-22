@@ -3,6 +3,16 @@
 ### First-history residual reconciliation — 22 December
 ### Issue error-catalogue reconciliation — 22 December
 ### Full report generation and synthetic acceptance run — 22 December
+### Compatibility-count correction and clean rerun — 22 December
+
+- The first generated report set exposed stale text in the compatibility preflight: the COMP-042 row still stated 831 rows / 28 source pins, and the generated blocker said four untested items although the 42-row inventory contained three. The underlying 42-row classifications were 20 compatible, 19 not applicable and three not tested.
+- Corrected the source compatibility preflight and the report generator's blocker description. The three genuinely untested items are the Ladder v2 feed, Black Square v2 feed, and production acceptance of the proposed v2 output/schema/runner. The pinned Black Square r3 browser/touch behavior is tested for the existing r3 snapshot; it is not v2-feed certification.
+- Full rerun: GitHub Actions #2902 (run ID `50995673815`) SUCCESS, 86/86 steps; GitLab backup #8182 (run ID `50995673876`) SUCCESS.
+- Regenerated report set: 10 reports, 834 rows, 30 verified source pins and nine proposed-schema pins. Compatibility report now states 20 compatible / 19 not applicable / 3 not tested, and its blocking issue says three.
+- Cross-report validation: PASS, 10/10 reports, zero schema errors, zero semantic errors, zero issues. Report-set SHA-256 `ad7daaea0465b5b521cf09c65762110e6e5667f5c04e028b712de63610fe8b39`.
+- All ten remain blocked and acceptance `not_run`; migration gate remains BLOCKED and migration certification NOT_RUN. D=666, P=616 through 21 Dec with cumulative history PARTIAL, A=NOT_COMPUTED. No target v2 records generated and no production data mutated.
+- Latest report-set artifact: `p1-v2-blocked-migration-report-set`, artifact ID `17520373418`. The run also retained fresh preflight, synthetic scenario, schema-fixture, bounded-validation and Black Square r3 compatibility artifacts.
+
 
 - GitHub Actions run #2897 (run ID `50995194793`) completed SUCCESS, 86/86 steps; GitLab backup run #8179 (run ID `50995194788`) completed SUCCESS.
 - The read-only runner generated all ten blocked report candidates from pinned inputs: 834 rows total (30 source-pin, 291 incident-preservation, 69 revision-map, 61 null-date, 9 partial-inclusion, 233 historical-P, 12 indeterminacy/exception, 84 delayed-death-timing, 3 before/after arithmetic, 42 compatibility).

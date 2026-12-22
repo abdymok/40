@@ -18,7 +18,7 @@ def verify(schema,plan):
   props=copy.get("properties",{})
   for field in ("content_digest","captured_at","source_version_id"):
    if field not in copy.get("required",[]):add("SVP-002",f"/$defs/source_version/properties/preserved_copy_ref/required","verified-copy reference must require "+field)
-  if props.get("content_digest")!={"type":"string","minLength":1}:add("SVP-003","/$defs/source_version/properties/preserved_copy_ref/content_digest","content digest must be a non-empty string")
+  if props.get("content_digest")!={"type":"string","pattern":"^[a-f0-9]{64}$"}:add("SVP-003","/$defs/source_version/properties/preserved_copy_ref/content_digest","content digest must be a 64-character lowercase SHA-256 hex string")
   if props.get("captured_at")!={"type":"string","format":"date-time"}:add("SVP-004","/$defs/source_version/properties/preserved_copy_ref/captured_at","capture time must be an RFC3339 date-time")
   if props.get("source_version_id",{}).get("type")!="string":add("SVP-005","/$defs/source_version/properties/preserved_copy_ref/source_version_id","copy locator must identify the source version")
  if "current_version_id" not in source.get("required",[]):add("SVP-006","/$defs/source/required","source.current_version_id must be explicit, including null")

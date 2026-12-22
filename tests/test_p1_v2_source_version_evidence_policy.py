@@ -11,7 +11,10 @@ class SourceVersionEvidencePolicyTests(unittest.TestCase):
   self.schema["$defs"]["source_version"]["properties"]["preserved_copy_ref"]["oneOf"].append({"type":"null"})
   self.assertIn("SVP-001",{x["code"] for x in verify(self.schema,self.plan)["issues"]})
  def test_source_version_requires_digest(self):
-  self.schema["$defs"]["source_version"]["properties"]["preserved_copy_ref"]["oneOf"][0]["properties"]["content_digest"]={"type":["string","null"]}
+  self.schema["$defs"]["source_version"]["properties"]["preserved_copy_ref"]["oneOf"][0]["properties"]["content_digest"]={"type":"string","minLength":1}
+  self.assertIn("SVP-003",{x["code"] for x in verify(self.schema,self.plan)["issues"]})
+ def test_source_version_requires_sha256_digest_shape(self):
+  self.schema["$defs"]["source_version"]["properties"]["preserved_copy_ref"]["oneOf"][0]["properties"]["content_digest"]={"type":"string","minLength":1}
   self.assertIn("SVP-003",{x["code"] for x in verify(self.schema,self.plan)["issues"]})
  def test_source_version_requires_capture_time(self):
   self.schema["$defs"]["source_version"]["properties"]["preserved_copy_ref"]["oneOf"][0]["properties"]["captured_at"]={"type":["string","null"]}

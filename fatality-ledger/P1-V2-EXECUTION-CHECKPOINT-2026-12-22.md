@@ -986,3 +986,6 @@ This closes the projection collision decision and proposal-only implementation g
 Maintainer approved: metadata-only legacy source objects retain `current_version_id=null`; no `source_version` is created until an exact archived copy/verified content snapshot is available with a verifiable locator, content digest and capture timestamp. A URL alone is insufficient. `claim_source_link` requires a real `source_version_id`; URLs and legacy `supports` labels never create evidence links. Legacy `published_at` remains raw metadata only.
 
 The core schema now requires every proposed `source_version` to carry a non-null preserved-copy reference, non-empty digest and capture timestamp. The policy validator and focused regression tests enforce the rule. No source versions, claim links or target records were generated; all mappings remain PROVISIONAL.
+
+
+The first run of the strengthened source-version schema correctly rejected legacy synthetic fixture payloads that had represented source versions with null preserved-copy references. Those fixtures were updated with explicitly synthetic, internally consistent artifact locators, 64-character digest placeholders and capture timestamps. These are test fixtures only, not evidence about real sources. The semantic outcomes remain unchanged; the corrected suite must pass before the policy gate is considered validated.

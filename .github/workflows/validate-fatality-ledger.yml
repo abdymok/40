@@ -45,6 +45,8 @@ on:
       - 'scripts/verify_p1_v2_mapping_field_inventory.py'
       - 'tests/test_p1_v2_mapping_field_inventory.py'
       - 'scripts/check_p1_v2_migration_acceptance_inventory.py'
+      - 'scripts/run_p1_v2_migration_acceptance_scenarios.py'
+      - 'tests/test_p1_v2_migration_acceptance_scenarios.py'
       - 'tests/test_p1_v2_migration_acceptance_inventory.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
@@ -229,6 +231,23 @@ jobs:
       - name: Inventory 70 migration acceptance scenarios without execution
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python scripts/check_p1_v2_migration_acceptance_inventory.py --repo-root .
+      - name: Test executable 70-scenario migration acceptance suite
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_acceptance_scenarios.py'
+      - name: Execute 70 synthetic migration acceptance scenarios
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/run_p1_v2_migration_acceptance_scenarios.py
+          --repo-root .
+          --json-out "$RUNNER_TEMP/p1-v2-70-scenario-acceptance.json"
+      - name: Upload 70-scenario acceptance execution report
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-70-scenario-acceptance-results
+          path: ${{ runner.temp }}/p1-v2-70-scenario-acceptance.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Test mapping field inventory verifier
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_field_inventory.py'

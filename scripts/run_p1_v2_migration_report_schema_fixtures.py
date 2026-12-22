@@ -18,7 +18,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SCHEMA = ROOT / "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json"
-DEFAULT_FIXTURES = ROOT / "fatality-ledger/fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.1.0-proposed.json"
+DEFAULT_FIXTURES = ROOT / "fatality-ledger/fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.2.0-proposed.json"
 
 SCENARIO_TYPES = {
     "source_pin_report_": "source_pin_report",
@@ -468,6 +468,16 @@ def run(schema_path: Path = DEFAULT_SCHEMA, fixtures_path: Path = DEFAULT_FIXTUR
     fixture_bytes = fixtures_path.read_bytes()
     schema = json.loads(schema_bytes)
     pack = json.loads(fixture_bytes)
+    if pack.get("fixture_pack_version") != "0.2.0-proposed":
+        raise ValueError("Expected ten-report fixture pack version 0.2.0-proposed")
+    if pack.get("execution_status") != "NOT_RUN":
+        raise ValueError("Fixture authoring status must remain NOT_RUN")
+    fixtures = pack.get("fixtures")
+    if not isinstance(fixtures, list) or len(fixtures) != 24:
+        raise ValueError("Expected exactly 24 ten-report schema scenarios")
+    fixture_ids = [item.get("fixture_id") for item in fixtures]
+    if fixture_ids != [f"MRPT-{number:03d}" for number in range(1, 25)]:
+        raise ValueError("Fixture IDs must be unique and contiguous MRPT-001 through MRPT-024")
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
 

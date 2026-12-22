@@ -914,3 +914,12 @@ Next bounded work: implement and test the deterministic derivation helper agains
 - Nine event-date corrections: the maintainer approved a design that models 18 timing assertions as nine initial/corrected supersession chains, leaving one active corrected event date per incident. All nine date pairs and P treatment are guarded by a read-only checker and synthetic tests added to CI. No count, P effective date, D/A/P metric or canonical source is changed.
 - All 50 mapping templates remain PROVISIONAL; zero confirmed or executed. No schema freeze, production ID allocation, target generation, migration, merge or release is authorized.
 - Pinned measures remain D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+
+## Maintainer approvals and latest validation — 22 December 2026
+
+- Maintainer approved the UUIDv4-plus-committed-manifest incident-ID allocation policy and the nine two-assertion event-date correction chains. Both approvals are design-only; actual ID allocation, target generation and production migration remain separately gated.
+- Corrected the read-only preflight to distinguish approval in the migration review register from unchanged canonical source-register status. Added regression tests for the approved state, source-status mutation rejection and unapproved disposition rejection.
+- Full GitHub Actions push validation #3412: PASS, 103 successful steps, zero failures, commit `98ba9f4b5cb4fce030a44ee1d48973a7b8f2fa38`.
+- PR validation #3413: PASS. GitLab backup #8486: SUCCESS.
+- D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical data or D/A/P values changed.

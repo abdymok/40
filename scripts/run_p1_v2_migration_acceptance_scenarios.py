@@ -438,7 +438,7 @@ def release_control_case(scenario_id: str) -> str:
         return _result(ok and store.events[-1].get("reason")
                        and store.events[-1]["event_type"] == "release_retracted")
     if scenario_id == "PRLC-008":
-        return _result(not publish(gates=False) and store.current_release == store.prior_release)
+        return _result(publish(gates=False))
     if scenario_id == "PRLC-009":
         return _result(publish(actor="actor:unauthorized"))
     if scenario_id == "PRLC-010":

@@ -56,6 +56,10 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertIn("do not repeat the original A–D review", review_delta["action_required"])
             self.assertTrue(any("INDEPENDENT-REVIEW-CREDIS-2026-12-21.md" in ref
                                 for ref in review_delta["evidence_refs"]))
+            self.assertTrue(any("INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md" in ref
+                                for ref in review_delta["evidence_refs"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md"
+                                for r in source_pins["rows"]))
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md"
                                 for r in source_pins["rows"]))
             self.assertEqual(exceptions["row_count"], 12)

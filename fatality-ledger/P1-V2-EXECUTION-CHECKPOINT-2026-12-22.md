@@ -2,7 +2,7 @@
 
 This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.
 
-Validated code/test head: `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. PR #384 remains draft, open and unmerged; the checkpoint and gate-register edits that follow are documentation-only.
+Validated code/test head: `57593f7b958e759613c7b5ba1ec8267f19c8fb4f`. PR #384 remains draft, open and unmerged; subsequent checkpoint/register edits are documentation-only.
 
 ### Candidate bundle and consumer previews
 - Candidate workflow #25: SUCCESS; artifact ID `17554466205`, bundle `p1-v2-candidate-records-and-reports-2026-12-22` (expires 21 January 2027). Run: https://github.com/abdymok/40/actions/runs/51076072242.
@@ -14,11 +14,11 @@ Validated code/test head: `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. PR #384 re
 - Consumer PRs remain drafts. Production r3 sites/feeds remain unchanged.
 
 ### CI at the validated code/test head
-- Full push validation #3757: SUCCESS, 122/122 steps, zero failures.
-- PR validation #3758: SUCCESS, 65 executed steps passed, 55 conditional skips, zero failures.
-- GitLab backup #8714: SUCCESS.
-- The 22 December inventory regression tests and read-only endpoint-matrix checks are in code/test head `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. They pin 227-row structure, 203 transition arithmetic checks, withdrawn/approximate anchors, non-additive/withdrawn rows, the unmatched +1, the Stage 336 correction and the endpoint matrix's row coverage. They validate audit inputs only; they do not allocate IDs or execute migration.
-- Full push #3755 exposed one incorrect test expectation: the matrix contains all numeric matches, so the 192→192 row has a later matching endpoint even though it has no earlier predecessor. The test and README were corrected to distinguish no numeric match (80→81) from no earlier predecessor (192→192). The corrected full push #3757 passed; validation was not weakened.
+- Full push validation #3761: SUCCESS, 122/122 steps, zero failures.
+- PR validation #3762: SUCCESS, 65 executed steps passed, 55 conditional skips, zero failures.
+- GitLab backup #8716: SUCCESS.
+- The 22 December inventory regression tests, endpoint-matrix checks and 227-row proposed disposition-register checks are in code/test head `57593f7b958e759613c7b5ba1ec8267f19c8fb4f`. They validate audit inputs only; they do not allocate IDs or execute migration.
+- The earlier #3755 failure was one incorrect expectation about a later numeric match for 192→192. The matrix, README and test were corrected to distinguish no numeric match (80→81) from no earlier predecessor (192→192). The corrected full push #3757 passed; validation was not weakened.
 
 ### Supplemental P-family transformation proposal — 22 December
 - Proposed specification committed at `5aae5ab9ebb97ad4177c6d4e52b5426ebe49e0be`: `fatality-ledger/p1-audit/P1-V2-P-FAMILY-TRANSFORMATION-SPECIFICATION-0.1.0-PROPOSED-2026-12-22.md`.
@@ -26,7 +26,7 @@ Validated code/test head: `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. PR #384 re
 - No IDs allocated; no candidate P records generated. `p_contribution` remains blocked.
 - Four maintainer decisions are requested in the proposal: publication-series ID, separate UUIDv4 allocation manifests, pinned source-row identity rule, and row-disposition/semantic rules.
 - Known non-candidates: two withdrawn anchors (500/502), approximate `≈80` anchor, non-additive 525→557 summary, withdrawn 495→499 row. The 80→81 and 192→192 transitions remain blocked pending endpoint/semantic resolution.
-- The P-family proposal remains read-only and unapproved. The numeric endpoint candidate matrix and README are committed under `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-ENDPOINT-CANDIDATES-2026-12-22.csv` and its companion README. It covers all 203 transitions and lists numeric matches only; no graph edges or identities are selected. Full push #3757, PR validation #3758 and backup #8714 all passed at code/test head `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. No P-family IDs or candidate records were generated.
+- The P-family proposal remains read-only and unapproved. The numeric endpoint candidate matrix covers all 203 transitions and lists numeric matches only; no graph edges or identities are selected. The 227-row proposed disposition register assigns 20 exact anchors to checkpoint-candidate review, 198 transitions to pending graph review, and explicit conservative dispositions to all withdrawn, approximate, non-additive, unmatched, zero-delta and correction rows. Full push #3761, PR validation #3762 and backup #8716 passed at code/test head `57593f7b958e759613c7b5ba1ec8267f19c8fb4f`. No P-family IDs or candidate records were generated.
 
 ### Gate state
 - G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for 866 URL-only metadata references; do not fabricate preserved source versions or links.

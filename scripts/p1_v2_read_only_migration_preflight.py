@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_SOURCE_COMMIT = "e2b1390884c56db3f3708ede7a8ff8482d1af8f6"
-DEFAULT_AUDIT_COMMIT = "fe63258516df82266e558f68fa962d3da192318c"
 DEFAULT_EXPECTATIONS = {
     "incident_count": 291, "documented_deaths": 666, "source_count": 866,
     "revision_count": 375, "revision_source_links": 752,
@@ -20,6 +19,7 @@ DEFAULT_EXPECTATIONS = {
     "revision_status_rows": 318, "revision_classification_rows": 318,
     "event_date_rows": 9, "null_effective_date_rows": 61,
     "initial_record_crosswalk_rows": 249,
+    "revision_gap_rows": 48, "revision_disposition_proposal_rows": 48,
 }
 SOURCE_FILES = ["fatality-ledger/incidents.json", "fatality-ledger/incident-ledger.csv"]
 AUDIT_FILES = [
@@ -42,6 +42,11 @@ AUDIT_FILES = [
     "fatality-ledger/schemas/p1-v2-publication-attempt-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json",
     "fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json",
+    "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv",
+    "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv",
+    "fatality-ledger/p1-audit/RESIDUAL-REVISION-EVIDENCE-REVIEW-2026-12-22.md",
+    "fatality-ledger/p1-audit/FIRST-HISTORY-42-ROW-P-RECONCILIATION-2026-12-22.md",
+    "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.md",
 ]
 ENGINE_FILES = [
     "scripts/p1_v2_read_only_migration_preflight.py",
@@ -58,6 +63,8 @@ CSV_EXPECTATION_PATHS = {
     "event_date_rows": AUDIT_FILES[7],
     "null_effective_date_rows": AUDIT_FILES[8],
     "initial_record_crosswalk_rows": AUDIT_FILES[9],
+    "revision_gap_rows": AUDIT_FILES[19],
+    "revision_disposition_proposal_rows": AUDIT_FILES[20],
 }
 
 class PreflightError(RuntimeError):
@@ -393,7 +400,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-root", default=".")
     parser.add_argument("--source-commit", default=DEFAULT_SOURCE_COMMIT)
-    parser.add_argument("--audit-commit", default=DEFAULT_AUDIT_COMMIT)
+    parser.add_argument("--audit-commit", required=True)
     parser.add_argument("--output-dir", required=True)
     args = parser.parse_args()
     try:

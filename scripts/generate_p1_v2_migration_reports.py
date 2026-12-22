@@ -30,6 +30,7 @@ AUDIT_CSVS = {
 AUDIT_DOCS = {
     "timing_audit": "fatality-ledger/p1-audit/DELAYED-DEATH-TIMING-AUDIT-2026-12-21.md",
     "compatibility": "fatality-ledger/p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md",
+    "independent_review": "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md",
 }
 SCHEMA_PATHS = [
     "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
@@ -611,6 +612,15 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             "Three compatibility items remain not tested: Ladder v2 feed, Black Square v2 feed, and proposed v2 outputs. The dated README status note and pinned Black Square r3 browser/touch behavior have compatibility tests.",
             "Complete the three remaining compatibility checks before any public refresh.",
             [refs[AUDIT_DOCS["compatibility"]]]),
+        make_issue("ISSUE-INDEPENDENT-REVIEW-DELTA", "independent_review_scope",
+            ["artifact:reviewed-318-row-proposal", "artifact:changed-revision-map",
+             "artifact:changed-schema-completeness-review", "artifact:revision-coverage-gap",
+             "artifact:P609-P616-bridge", "artifact:ten-report-candidate-set"],
+            "Credis returned PASS on 21 Dec 2026 for the exact pinned A–D review package. Since that review, the proposed revision-kind map and schema-completeness review have changed, and the 57-row revision gap register, P609→P616 bridge and ten-report candidate set were added. These deltas were not in the reviewed package.",
+            "Obtain independent review of only the post-review deltas and retain the original PASS for its exact pins; do not repeat the original A–D review.",
+            [refs[AUDIT_DOCS["independent_review"]], refs[AUDIT_CSVS["revision_map"]],
+             refs[AUDIT_CSVS["revision_gaps"]], refs[AUDIT_CSVS["p_bridge"]],
+             refs[AUDIT_DOCS["compatibility"]]]),
         make_issue("ISSUE-REVISION-COVERAGE", "revision_lineage",
             ["artifact:legacy-revision-history", "artifact:initial-record-crosswalk", "artifact:revision-review-crosswalk"],
             "The pinned legacy source contains 375 revision-history records. The 249 initial-record rows are separately accounted for in the 318-row review-status register, as required by the report contract; the non-initial map contains 69 rows. The remaining 57 source revisions across 51 incidents are itemized in a separate gap register and remain NOT_REVIEWED, UNASSIGNED and without a P disposition.",

@@ -9,7 +9,8 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-        cls.validator = Draft202012Validator(schema["$defs"]["legacy_mapping"])
+        # Validate against the full schema so local #/$defs references resolve at the document root.
+        cls.validator = Draft202012Validator(schema)
 
     def target(self, approval_ref=None):
         return {

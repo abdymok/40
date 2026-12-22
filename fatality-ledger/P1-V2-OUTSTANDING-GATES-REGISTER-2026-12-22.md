@@ -1,27 +1,26 @@
-# Latest authoritative gate state — 22 December 2026, branch head c254d864
+# Latest authoritative gate state — 22 December 2026, candidate consumer preview generated
 
 | Gate | Current state | Evidence / next action |
 |---|---|---|
-| G1 — schema/DSL and construction | **Freeze CLOSED.** Exact nine-schema, registry, 29-writer catalog and RFC8785-JCS-SHA256-v1 contract frozen. Source-version/claim-source evidence lineage remains open. | Preserve URL-only source references as metadata-only until exact content, immutable locator, digest and capture provenance exist. |
-| G2 — field mapping | **29 canonical writers approved; execution NOT_RUN.** | Keep the 50-row inventory proposal-only; execute only through the approved catalog and technical gates. |
-| G3 — ten reports | **Structural validation PASS:** 10 reports / 848 rows; 38 source pins and 13 frozen target-contract pins. Report-specific acceptance NOT_RUN; reports remain BLOCKED. | Run report acceptance against an authorized complete target output; no production output exists yet. |
-| G4 — consumers | **NOT_RUN.** Exact anti-join found six current incidents absent from Ladder r3, totaling D=8. Black Square production shares the r3 fatality snapshot. | Build versioned D/A/P-aware adapters and browser/data-contract tests. Do not map legacy accepted contribution 658 to A; do not modify live r3 releases. |
-| G5 — operational safety | **Synthetic prototypes PASS.** Includes append-only store, candidate-bundle staging, issue/vocabulary staging, scoped authorization/revocation, atomic rollback, backup/restore and hash-chain recovery. | Production adapter/environment, real authorization/revocation, full-graph resolution and production rollback/recovery remain NOT_RUN. |
-| G6 — independent review | **CLOSED** for accepted review scope. | Prior post-PASS PASS remains accepted; no second Credis review. |
-| G7 — certification/release | **OPEN.** PR #384 remains draft/unmerged. | Final certification and separate release decision only after remaining technical gates. |
+| G1 — schema/DSL and construction | **Freeze CLOSED.** Nine schemas, registry, 29-writer catalog and digest contract frozen. Source-version/claim-source lineage remains open. | Keep URL-only sources metadata-only until exact content, immutable locator, digest and defensible capture provenance exist. |
+| G2 — field mapping | **29 canonical writers approved; execution NOT_RUN.** | Execute only through the frozen catalog and after remaining technical gates. |
+| G3 — ten reports | **Structural validation PASS:** 10 reports / 848 rows; 38 source pins and 13 frozen target-contract pins. Report-specific acceptance NOT_RUN; reports BLOCKED. | Acceptance against an authorized complete target output remains outstanding. |
+| G4 — consumers | **Shared candidate feed-contract preview PASS; actual consumer integration NOT_RUN.** 291 incidents / 866 metadata-only source refs; D=666, A=NOT_COMPUTED, P=616 through 21 Dec (history PARTIAL). | Integrate in versioned Ladder and Black Square branches; keep A separate; run desktop/mobile/touch tests. Preserve production r3 until separate release approval. |
+| G5 — operational safety | **Synthetic prototypes PASS:** append-only, scoped authorization, revocation, atomic rollback, backup/restore and hash-chain recovery. | Production adapter, real authorization/revocation, full-graph resolution and production recovery remain NOT_RUN. |
+| G6 — independent review | **CLOSED** for accepted review scope. | No second Credis review. |
+| G7 — certification/release | **OPEN.** PR #384 remains draft/unmerged. | Final certification and separate release decision only after remaining gates. |
 
-## Current evidence and validation
+## Consumer preview and latest evidence
 
-- Freeze manifest: `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json`; freeze ID `P1-V2-FREEZE-2026-12-22-01`.
-- Candidate workflow #14 SUCCESS; artifact ID `17550331494`: https://github.com/abdymok/40/actions/runs/51066582220 (expires 21 Jan 2027).
-- Candidate records: 291 incidents / 866 sources / 375 revision annotations / 1,732 legacy mappings = 3,264. Reports: 10 / 848 rows. Source pins: 38. Frozen target-contract pins: 13.
-- Candidate remains staging-only; source versions 0; claim-source links 0; production data and public exports unchanged.
-- Exact consumer delta: 40/main 291 incidents / D=666 versus Ladder r3 285 / D=658; six absent incidents total D=8. Exact IDs are listed in the compatibility report.
-- Measures: D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
-- Current head `c254d86408111112927f2c678ccf751ec1bde53a`: push validation #3704 SUCCESS; PR validation #3705 SUCCESS; GitLab backup #8678 SUCCESS. Black Square r3 desktop/mobile/touch browser tests and read-only source preflight passed.
-- No production storage adapter, real authorization service, consumer v2 feed, report acceptance, merge or release has been certified.
+- Candidate workflow #18 SUCCESS; artifact #17552036679: https://github.com/abdymok/40/actions/runs/51069425034.
+- Feed: `consumer-preview/p1-v2-shared-consumer-preview-0.1.0-proposed.json`; status `PROPOSED_NOT_FROZEN`, candidate-only.
+- Five feed-contract tests PASS. The feed preserves D=666, A=NOT_COMPUTED, P=616 through 21 Dec (history PARTIAL), 291 incident entities and 866 source metadata references. It has no source versions, claim-source links, legacy accepted-contribution value, timing assertions or per-incident P allocations.
+- COMP-036/039 remain `not_tested` until actual Ladder/Black Square integration and browser/touch checks pass. Six incidents absent from r3 total D=8; exact IDs remain in the compatibility audit.
+- Candidate reports remain 10 / 848 rows, 38 source pins, 13 frozen target pins; report acceptance NOT_RUN.
+- Current head `6d258a2ccb53fff80655f718b7909e331bbd3b07`: push #3712 PASS, PR #3713 PASS, GitLab backup #8686 PASS.
+- No production writes, canonical ledger mutation, D/A/P change, public export change, downstream release, merge or certification.
 
-Historical gate notes below are retained for audit context and are superseded where they conflict with this latest state.
+Historical gate notes below remain for audit context and are superseded where inconsistent with this update.
 
 ---
 

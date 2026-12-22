@@ -230,6 +230,26 @@ os._exit(0)
         }
         self.assertEqual(RECORD_ID_FIELDS, declared)
 
+    def test_incident_records_cannot_set_protected_dap_fields(self):
+        bad_records = [
+            {
+                "record_type": "incident",
+                "incident_entity_id": "inc_bad_direct",
+                "D": 667,
+            },
+            {
+                "record_type": "incident",
+                "incident_entity_id": "inc_bad_nested",
+                "legacy_field_captures": [{"capture": {"parsed_value": {"documented_deaths": 2}}}],
+            },
+        ]
+        with AppendOnlySQLiteStore(self.path) as store:
+            for bad in bad_records:
+                with self.assertRaises(AppendOnlyStoreError):
+                    store.append(bad)
+            self.assertEqual(store.event_count(), 0)
+            self.assertTrue(store.verify_chain()["valid"])
+
     def test_identity_claim_source_operations_cannot_mutate_protected_dap_snapshot(self):
         baseline = [
             {"record_type": "fatality_unit", "fatality_unit_id": "fu_1", "status": "documented"},

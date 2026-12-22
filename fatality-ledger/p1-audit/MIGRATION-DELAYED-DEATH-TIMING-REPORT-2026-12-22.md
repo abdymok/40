@@ -9,14 +9,16 @@ Status: prepared, read-only, independent review pending. This report preserves e
 - `fatality-ledger/p1-audit/DELAYED-DEATH-TIMING-CROSSWALK-2026-12-21.csv`: blob `36c0a35f382205b564c7f2f143b551ce68e8f7b7`.
 - `fatality-ledger/p1-audit/DELAYED-DEATH-TIMING-AUDIT-2026-12-21.md`: blob `908ece976e0cbd6ce0f48f9188ea7e7a02c5fcd0`.
 - `fatality-ledger/p1-audit/PROPOSED-REVISION-KIND-MAP-318-2026-12-21.csv`: blob `9f8a948780c80b1a0ad7c553f395e0db6c9ff14b`.
+- Current-main extension: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, `fatality-ledger/incidents.json` blob `d3d14459599ef778f5c869629a47695444918567`; Artur Avagyan record and revision.
 
 ## 2. Reconciled case and death counts
 
 The crosswalk contains **10 non-initial delayed-death revision rows** across seven incidents. Their `death_cohort_quantity` values sum to **11 deaths**, because Chornomorsk REV-002 is a +2 cohort. The proposed revision-kind map contains ten `delayed_death` rows. The contract-required Zimin worked example is an additional delayed-death case represented by an initial ledger record, not a non-initial delayed-death revision.
 
-This report therefore covers **11 cases and 12 deaths**:
+This report therefore covers **12 cases and 13 deaths**:
 - ten non-initial delayed-death revisions representing eleven deaths;
-- one initial-record delayed-death case (Zimin), representing one death.
+- one initial-record delayed-death case (Zimin), representing one death;
+- one later current-main initial-record delayed-death case (Artur Avagyan), representing one death.
 
 The older delayed-death audit heading says “nine candidate delayed-death revisions (ten deaths)” and its narrative says “all seven candidates”. Those counts/coverage statements are stale against the ten-row crosswalk and ten-row proposed revision map. The crosswalk's cohort quantities sum to eleven, not ten. This report follows the row-level crosswalk and proposed map, retains the discrepancy, and does not alter canonical revisions or tolls. The stale audit wording and any dependent expected totals must be reconciled before report-contract freeze.
 
@@ -35,6 +37,7 @@ The older delayed-death audit heading says “nine candidate delayed-death revis
 | TD-09 | `UA-KYI-DYMER-2026-11-22-RESIDENTIAL` / `DYMER-REV-009` | 1 | 2026-11-22 | 2026-11-24 | 2026-11-24T08:23:00+02:00 | 2026-11-24T08:23:00+02:00 | P=1 included on 24 Nov; this is the twelfth death after the woman rescued alive on 23 Nov died in hospital. |
 | TD-10 | `UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP` / `UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP-REV-002` | 1 | 2026-10-17 | 2026-10-18 | 2026-10-18 20:12 (MOST report; Shanko Telegram update) | 2026-10-18 (date only) | P=0 for this +1 delayed death; excluded from P=148 and P=421, with no named allocation in the additive 421→609 inventory; outside P through 609. |
 | TD-11 | `UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR` / `UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001 (initial record; not a non-initial delayed-death revision)` | 1 | 2026-10-06 | 2026-11-16 | 2026-11-17 (Most 10:06 +02; Suspilne date-only corroboration) | 2026-11-17 (date only) | P=1 entered the running minimum on 18 Nov at the 345→350 update. This death was not part of the Oct. 28 historical subtotal. |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` / `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension)` | 1 | 2026-12-20 | 2026-12-21 01:45 (source local time; no offset) | 2026-12-21 (date only) | 2026-12-22T04:30:00+02:00 | P=1 published as part of P=610 through 20 Dec; structured P inventory still ends at 609, so row-level mapping pending. |
 
 The table is a navigation summary only. The assertion register below is authoritative for temporal roles and precision.
 
@@ -121,6 +124,13 @@ One row is recorded for each temporal role per case: 77 assertions in total. `un
 | TD-11 | `UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR` | UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001 (initial record; not a non-initial delayed-death revision) | `ledger_recording` | date | 2026-11-17 (date only) | Revision/initial-entry recorded_at; distinct from legacy ledger_effective_at. | UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001 (initial record; not a non-initial delayed-death revision) |
 | TD-11 | `UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR` | UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001 (initial record; not a non-initial delayed-death revision) | `A_checkpoint` | unknown | NOT_COMPUTED | No A checkpoint is certified; do not infer A from D, P or a legacy export label. |  |
 | TD-11 | `UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR` | UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR-REV-001 (initial record; not a non-initial delayed-death revision) | `P_checkpoint` | date | 2026-11-18 | P=1 entered the running minimum on 18 Nov at the 345→350 update. This death was not part of the Oct. 28 historical subtotal. | KHERSON-ZIMIN-SUSPILNE-2026-11-17; ZIMIN-MOST-2026-11-17-1006; P transition 345→350 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `event_occurrence` | date | 2026-12-20 | Attack date; incident remains dated 20 Dec despite the later hospital death. | PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21; PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `death_occurrence` | datetime | 2026-12-21 01:45 (local source time; no timezone offset supplied) | Death time stated by the two reports; preserve without manufacturing a UTC offset. | PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21; PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `source_publication` | date | 2026-12-21 | Both source records carry publication date 21 Dec; source objects do not supply a publication time. | PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21; PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `first_report` | date | 2026-12-21 | Earliest supported report date; exact publication time is not supplied in the canonical source objects. | PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21; PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `ledger_recording` | datetime | 2026-12-22T04:30:00+02:00 | Initial record revision recorded at this time; distinct from ledger_effective_at=2026-12-20. | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 |
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001 (initial record; current-main extension) | `A_checkpoint` | unknown | NOT_COMPUTED | No A checkpoint is certified; do not infer A from D, P or a legacy export label. | 
+| TD-12 | `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-AVAGAN-REV-001 (initial record; current-main extension) | `P_checkpoint` | date | 2026-12-20 | P=1 published as part of P=610 through 20 Dec. The migration P inventory has no 609→610 row; mark this published contribution partially reconciled pending a row-level P crosswalk. | Method page current-main blob aaac4a8a8269c93cb730f60e3a2184deff1b7ed4; P inventory main blob be635bd113f33b4ae7e4afb531ae60e9b518e506 |
 
 ## 5. Material timing qualifications
 
@@ -132,14 +142,16 @@ One row is recorded for each temporal role per case: 77 assertions in total. `un
 6. **Dymer:** the 79-year-old woman was rescued alive on 23 Nov and died in hospital on 24 Nov. The actual death date is established. The delayed death entered P on 24 Nov.
 7. **Korabelny:** the 58-year-old man died on 18 Oct after the 17 Oct incident. The report was available by 20:12, but the canonical source publication field records date only. Preserve the distinction; the delayed death is not supported as a P addition through P=609.
 8. **Zimin:** event 6 Oct, death 16 Nov, report 17 Nov, ledger record 17 Nov and P entry 18 Nov. This demonstrates why death date, report date, recorded_at and P-effective date cannot be collapsed.
+9. **Artur Avagyan (current-main extension):** event 20 Dec, death at 01:45 on 21 Dec, source publication 21 Dec, ledger recorded 22 Dec at 04:30+02, and P effective 20 Dec. The Method page publishes P=610 through 20 Dec; the structured P inventory still ends at 609. Preserve the discrepancy and do not collapse the dates.
 
 ## 6. P and A interpretation
 
 - D includes each delayed-death increment in the final documented toll for its original incident; no delayed death creates a new incident.
 - A is NOT_COMPUTED. No A-effective date or A contribution is inferred here.
-- P is checkpoint-specific. Dnipro, Chernihiv, Nova Vodolaha, Dymer and Zimin have supported P inclusion dates shown above. Lozova, Chornomorsk and Korabelny delayed-death cohorts remain outside P through the last separately evidenced P=609 checkpoint.
+- P is checkpoint-specific. Dnipro, Chernihiv, Nova Vodolaha, Dymer and Zimin have supported P inclusion dates shown above. Artur's P=1 contribution is published in the current Method page as P=610 through 20 Dec, but the structured P inventory remains at 609; this is a published claim with a row-level crosswalk pending. Lozova, Chornomorsk and Korabelny remain outside the fully crosswalked P=609 inventory; the later P=616 page claim concerns Artur and six 21 Dec deaths, not these historical delayed-death cohorts, but a full 609→616 P crosswalk remains pending.
 - A blank legacy `ledger_effective_at` does not mean the revision was not recorded. It is not the same field as `recorded_at`, and neither is automatically an A-effective or P-effective date.
 - No event date, report date or ledger date is substituted for an unknown death date.
+- The current Method page publishes P=616 through 21 Dec (Artur + six 21 Dec deaths); the P inventory remains at P=609 through 20 Dec. This report records the Artur delayed-death timing but does not certify the missing 609→616 P crosswalk.
 - Injury dates and injury tracking are deliberately omitted; they are outside the approved migration contract and the project's reporting scope.
 
 ## 7. Read-only checks and limits
@@ -147,7 +159,7 @@ One row is recorded for each temporal role per case: 77 assertions in total. `un
 - Ten non-initial delayed-death rows are present in the crosswalk and ten in the proposed revision-kind map.
 - Crosswalk cohort quantities sum to 11 deaths; the +2 Chornomorsk REV-002 cohort is counted once as a revision containing two deaths.
 - Zimin is included as the contract-required initial-record example and is not counted among the ten non-initial delayed-death revisions.
-- The temporal assertion register contains 77 rows (seven roles for each of eleven cases).
+- The temporal assertion register contains 84 rows (seven roles for each of twelve cases).
 - Unknown death dates remain explicit; no death date is inferred from first-report or ledger-recording time.
 - P treatment is taken from the historical checkpoint audit, not calculated from current D or A.
 - Independent review remains pending. The proposed RPT-08 machine-readable acceptance contract is NOT_RUN; this narrative report does not claim an acceptance PASS.

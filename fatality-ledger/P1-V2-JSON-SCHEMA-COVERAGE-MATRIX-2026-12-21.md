@@ -58,7 +58,7 @@ This matrix prevents structural-schema work from being mistaken for completion o
 - All 27 listed ledger record families and both shared infrastructure families (`issue_event`, `vocabulary_entry`) now have proposed structural schema branches. The `vocabulary_release_manifest` is also represented as an artifact-shape branch. None of these proposals is frozen or production-approved.
 - The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
-- All authored fixtures remain `NOT_RUN`. Expected outcomes are not test passes.
+- At the time of this 21 December matrix snapshot, authored fixtures were `NOT_RUN`. See the 22 December execution update below for bounded tests that have since run. Expected outcomes alone are never test passes.
 - Proposed structural coverage is not semantic completeness: cross-record invariants, canonicalization, append-only storage, validator execution, error-code freeze and fault-injection evidence remain open.
 
 ## Closure rule
@@ -156,3 +156,19 @@ Legacy mapping source/target paths now use RFC 6901 JSON Pointer, with structura
 ## Decision 157 — shared infrastructure schema contract frozen at design level
 
 The existing shared infrastructure schema now structurally constrains `issue_event` to five controlled event kinds and five strict payload variants, and defines the `vocabulary_entry` and `vocabulary_release_manifest` shapes. The 12 fixture cases have been aligned, including explicit entries for all five issue event kinds and a structurally valid missing-code negative case. Structural schema does not prove append-only behavior, replay, active-code membership, uniqueness, release immutability or hash validity. Those remain semantic/runtime gates; all fixtures remain NOT_RUN.
+
+
+## Execution update — 22 December 2026
+
+The 21 December matrix lists **27 ledger record families** with proposed structural branches, plus shared infrastructure branches for `issue_event`, `vocabulary_entry` and the vocabulary release-manifest artifact shape. The ten migration-report variants and validation-run report are separate output contracts.
+
+Bounded execution is now present, but it is not a Decision 32 pass:
+
+- Structural inventory: 37 fixture packs, 367 scenarios discovered and 469 embedded record instances structurally checked; 23 scenarios excluded from structural grading and 14 negative structural cases are not graded.
+- Cross-record resolver: 91 fixture scenarios (89 PASS, two expected BLOCKED); this remains per-fixture, not full production-dataset resolution.
+- Source relationship/assessment/lineage: 30 scenarios (11 PASS, 19 REJECT).
+- Claim/assessment lineage, identity merge/split/allocation, append-only snapshot and D/A/P non-mutation each have bounded executable subsets.
+- Legacy dataset source/revision references: 286 incidents, 858 unique sources, 370 unique revisions and 744 local revision-to-source references; zero duplicate or dangling references.
+- Production v2 graph resolution, complete incident-history registry, storage-layer append-only proof, production D/A/P operation integration, full authorization/release implementation and independent certification remain `NOT_RUN`.
+
+Latest verified CI run #2321 passed all 35 workflow stages; GitLab backup #7819 passed. The validation report remains overall BLOCKED. Decision 32 remains FAIL / NOT YET COMPLETE; no production migration, canonical-data edit, D/A/P change, merge or release is authorized.

@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "note": "Synthetic source relationship, assessment and identity records. Structural validation and bounded semantic validation are separate. Identity allocation semantics are checked by the incident-identity contract runner; external incident-history resolution remains a separate cross-record dependency.",
+  "note": "Source relationship and assessment records are exercised in this pack. Incident identity merge/split records are maintained in the separate incident-identity-contract fixture pack so unresolved external incident-history references are not misrepresented as locally resolved.",
   "fixtures": [
     {
       "fixture_id": "SRAI-001",
@@ -281,144 +281,14 @@
       "scenario": "incident_identity_merge_with_lineage",
       "expected_outcome": "PASS",
       "acceptance_criterion": "An accepted merge preserves at least two predecessor incident identities and one successor with explicit evidence allocation.",
-      "record_payload_status": "AUTHORED_SYNTHETIC_IDENTITY_DECISION",
-      "records": [
-        {
-          "schema_version": "2.0",
-          "record_type": "incident_identity_decision",
-          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000001",
-          "operation": "merge",
-          "predecessor_incident_refs": [
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_001"
-            },
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_002"
-            }
-          ],
-          "successor_incident_refs": [
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_003"
-            }
-          ],
-          "decision_status": "accepted",
-          "qualitative_confidence": "high",
-          "evidence_refs": [
-            {
-              "record_type": "claim",
-              "record_id": "clm_00000000-0000-4000-8000-000000000001"
-            },
-            {
-              "record_type": "source_version",
-              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
-            }
-          ],
-          "rationale": "Synthetic identity decision; preserves every predecessor and makes no D/A/P change.",
-          "claim_evidence_allocation": [
-            {
-              "item_ref": {
-                "record_type": "claim",
-                "record_id": "clm_00000000-0000-4000-8000-000000000001"
-              },
-              "allocation_status": "allocated",
-              "successor_incident_ref": {
-                "record_type": "incident",
-                "record_id": "incident_synthetic_003"
-              },
-              "unallocated_reason": null,
-              "shared_application_rationale": null,
-              "rationale": "The proposition is evidenced as applying to this successor."
-            },
-            {
-              "item_ref": {
-                "record_type": "source_version",
-                "record_id": "srcv_00000000-0000-4000-8000-000000000001"
-              },
-              "allocation_status": "allocated",
-              "successor_incident_ref": {
-                "record_type": "incident",
-                "record_id": "incident_synthetic_003"
-              },
-              "unallocated_reason": null,
-              "shared_application_rationale": null,
-              "rationale": "The proposition is evidenced as applying to this successor."
-            }
-          ],
-          "decided_at": "2026-01-01T00:00:00Z",
-          "decided_by": "actor_synthetic",
-          "supersedes_decision_id": null
-        }
-      ],
-      "expected_structural_outcome": "PASS",
-      "expected_semantic_outcome": "PASS"
+      "record_payload_status": "BLOCKED_PENDING_EXPLICIT_CLAIM_EVIDENCE_ALLOCATION_CONTRACT"
     },
     {
       "fixture_id": "SRAI-006",
       "scenario": "incident_identity_split_without_allocation",
       "expected_outcome": "REJECT",
       "acceptance_criterion": "A split without claim/evidence allocation or explicit unallocated reasons is rejected.",
-      "record_payload_status": "AUTHORED_SYNTHETIC_IDENTITY_DECISION",
-      "records": [
-        {
-          "schema_version": "2.0",
-          "record_type": "incident_identity_decision",
-          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000002",
-          "operation": "split",
-          "predecessor_incident_refs": [
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_010"
-            }
-          ],
-          "successor_incident_refs": [
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_011"
-            },
-            {
-              "record_type": "incident",
-              "record_id": "incident_synthetic_012"
-            }
-          ],
-          "decision_status": "accepted",
-          "qualitative_confidence": "high",
-          "evidence_refs": [
-            {
-              "record_type": "claim",
-              "record_id": "clm_00000000-0000-4000-8000-000000000002"
-            },
-            {
-              "record_type": "source_version",
-              "record_id": "srcv_00000000-0000-4000-8000-000000000002"
-            }
-          ],
-          "rationale": "Synthetic identity decision; preserves every predecessor and makes no D/A/P change.",
-          "claim_evidence_allocation": [
-            {
-              "item_ref": {
-                "record_type": "claim",
-                "record_id": "clm_00000000-0000-4000-8000-000000000002"
-              },
-              "allocation_status": "allocated",
-              "successor_incident_ref": {
-                "record_type": "incident",
-                "record_id": "incident_synthetic_011"
-              },
-              "unallocated_reason": null,
-              "shared_application_rationale": null,
-              "rationale": "The proposition is evidenced as applying to this successor."
-            }
-          ],
-          "decided_at": "2026-01-01T00:00:00Z",
-          "decided_by": "actor_synthetic",
-          "supersedes_decision_id": null
-        }
-      ],
-      "expected_structural_outcome": "PASS",
-      "expected_semantic_outcome": "REJECT"
+      "record_payload_status": "BLOCKED_PENDING_EXPLICIT_CLAIM_EVIDENCE_ALLOCATION_CONTRACT"
     }
   ]
 }

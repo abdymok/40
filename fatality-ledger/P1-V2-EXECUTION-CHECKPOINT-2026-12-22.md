@@ -532,15 +532,28 @@ RPT-10 inventories 42 compatibility items: 18 compatible, 0 incompatible, 19 not
 - GitLab backup run #7978 (`50970796763`) completed successfully. It mirrors main/tags, not this draft branch.
 - The current-main v1 validator, chronology validator, Pages build and Ladder r3 data-contract/browser smoke checks were previously successful at their pinned main commits. They do not execute the v2 report acceptance suite.
 
-### Remaining gates — do not mark complete
+### Remaining gates — current state, do not mark complete
 
-1. Freeze the ten-report JSON envelope and each RPT row schema, required/optional fields, canonical serialization and digest profile.
-2. Implement the deterministic report acceptance runner; the ten narrative reports are prepared, but machine-readable RPT-01 through RPT-10 outputs/acceptance remain NOT_RUN.
-3. Implement and run the deterministic ten-report acceptance runner against all 24 v0.2.0 fixtures; their expected outcomes remain specifications, not test results.
-4. Execute the separate 70 synthetic migration acceptance scenarios; they remain NOT_RUN.
-5. Obtain independent review of the itemized P609→P616 bridge and retain the unresolved cumulative historical P cases.
-6. Complete the four RPT-10 untested compatibility items, including current Black Square r3 browser/touch validation.
-7. Continue whole-dataset lineage, append-only persistence, D/A/P non-mutation and production-operation tests; obtain independent certification before any migration/release.
+Completed bounded evidence (not production certification):
+
+- All ten machine-readable report candidates are generated: 10/10 reports, 844 rows, 34 verified source pins, zero schema/semantic/cross-report errors. Every report remains `status=blocked`; report-specific acceptance remains `not_run`; no target v2 records were generated.
+- The v0.3.0 report-schema fixture runner executed 28 scenarios: 13 PASS / 15 REJECT, all expected outcomes matched, zero mismatches. The authored fixture pack itself remains `execution_status=NOT_RUN`.
+- The 70 synthetic migration acceptance scenarios executed: 37 PASS / 33 REJECT, all expected outcomes matched. The authored source scenario specifications remain `NOT_RUN`.
+- Full pinned-current-main source lineage preflight passed 25/25 checks across 30 pins: D=666, 291 incidents, 866 unique sources, 375 revisions and 752 revision-to-source links. All 375 revision IDs reconcile disjointly and exhaustively.
+- The 48-row residual disposition proposal is fully crosswalked and tested, but remains `PROPOSED_NOT_APPLIED`; all 48 source-register rows remain `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION`.
+- Credis returned PASS on the original package and bounded evidence delta. That is independent review of the pinned evidence package, not migration certification or production authorization.
+- The isolated append-only SQLite prototype now tests FULL synchronous WAL durability, integrity/checkpoint, reopen/replay, and prototype-level D/A/P isolation for identity/claim/source operations. This is prototype evidence only.
+- Proposed structural schemas cover all 27 record families and 43 schema branches. The target mapping plan remains 16 BLOCKED / 34 PROVISIONAL / 0 CONFIRMED; cardinality is undetermined and mapping execution is NOT_RUN.
+
+Remaining gates:
+
+1. Obtain formal disposition of the 48 residual revision rows. Keep the current source register unchanged until the proposal is reviewed and explicitly approved.
+2. Resolve exact target field pointers and cardinalities for the 50-row legacy mapping plan; freeze the proposed schema and mapping contract only after those resolutions.
+3. Generate a complete, read-only v2 target candidate graph only after mapping dispositions are approved, then run full report-specific acceptance against those actual target outputs. Current reports are validated candidates, not accepted migration outputs.
+4. Implement and verify production append-only storage/history for claims, assessments, source versions, relationships and identity decisions. The SQLite prototype is not production storage.
+5. Execute production operation-level D/A/P non-mutation, authorization/revocation, audit, atomic publication, rollback/replay and recovery tests at the real service/storage boundary.
+6. Complete the three compatibility items still untested: Ladder v2 feed, Black Square v2 feed, and production acceptance of the proposed v2 outputs/schema/runner.
+7. Obtain independent migration certification and explicit maintainer authorization before either PR is merged or any production write/publication is attempted.
 
 No canonical incident, source, revision, scope decision, D/A/P value, public page, dashboard, Ladder release or Black Square production page was changed by this report tranche.
 

@@ -1,3 +1,13 @@
+## 22 December update — ten-report cross-report validator
+
+A read-only, fail-closed RPT-01..RPT-10 report-set validator is now implemented and tested. GitHub Actions run #2715 (`50981231270`) passed **69/69 workflow steps**, no failures or skips; the new validator suite passed **9/9 tests**.
+
+It checks the ten report types, shared run ID, unique report/row IDs, Draft 2020-12 schema conformance, row counts, cross-report source-pin consistency and local Git verification of source commit/blob/byte digests. It checks report-specific arithmetic and semantics, including separate D/A/P rows, null uncertified A, partial-inclusion partitions, P transition arithmetic and compatibility evidence. It keeps structural validity separate from migration readiness: an incomplete or unaccepted report set remains BLOCKED even when structurally valid.
+
+Detailed report: `fatality-ledger/p1-audit/MIGRATION-REPORT-SET-VALIDATOR-REPORT-2026-12-22.md`.
+
+The validator is tested only against synthetic report sets. The actual ten production report JSON outputs have not yet been generated or accepted; report schemas remain PROPOSED and report acceptance remains NOT_RUN. No production records or D/A/P values were changed.
+
 ## 22 December update — all 70 synthetic acceptance scenarios executed
 
 GitHub Actions run #2700 (`50980473251`) passed **68/68 workflow steps**, no failures or skips. PR run #2705 (`50980709115`) passed with no failures; GitLab backup #8070 (`50980702541`) passed. The seven-pack synthetic migration acceptance runner executed **70/70 scenarios** and matched all expected outcomes: **37 PASS, 33 REJECT, zero mismatches**.

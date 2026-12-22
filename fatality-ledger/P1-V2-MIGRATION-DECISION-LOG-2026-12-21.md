@@ -104,3 +104,27 @@ Approval of one stage does not imply approval of the next. In particular, approv
 ## All six maintainer decisions recorded
 
 Decisions 1–6 are approved within the boundaries stated above. The proposal remains subject to the separate P1 addendum, exact schema, migration-plan, implementation, reconciliation and release approvals.
+
+
+## Decisions 7–10 — deterministic identities, revision preservation and creation provenance
+
+**Status: APPROVED by maintainer, 22 December 2026. Design approvals only.**
+
+### Decision 7 — source identity derivation
+
+Approve namespace UUID `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`. Derive each source identifier as `src_` followed by the lowercase canonical UUIDv5 of the exact legacy `source_id` UTF-8 string. Do not trim, normalize, case-fold, canonicalize URLs or deduplicate by URL. Distinct legacy source IDs remain distinct even when URL values repeat.
+
+### Decision 8 — revision annotation identity derivation
+
+Approve namespace UUID `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb`. Derive each annotation identifier as `rann_` followed by the lowercase canonical UUIDv5 of the exact pair `(legacy incident_id, legacy revision_id)`. Encode the pair as a compact two-element JSON array, in that order, with UTF-8 output, no whitespace and no Unicode normalization. The array ordinal is not part of the identity key.
+
+### Decision 9 — complete raw revision-history preservation
+
+Approve one raw-preservation annotation candidate for each of the 375 source `revision_history` elements, including initial rows and the nine separately crosswalked event-date corrections. Preserve the original source-array position as zero-based `legacy_revision_index`. This is a preservation boundary only: it does not classify revision semantics, change P, or authorize annotation-ID allocation or record generation.
+
+### Decision 10 — v2 creation provenance
+
+Approve setting v2 record creation time from the actual UTC migration-transaction commit time and creator from the authenticated migration principal. Never copy the legacy revision timestamp into v2 creation time. Preserve the legacy timestamp only in its raw legacy capture. If the authenticated principal is unavailable, fail closed rather than inventing an actor.
+
+**Boundary for Decisions 7–10:** These approvals settle design defaults only. They do not authorize production ID allocation, target-record generation, migration execution, canonical-ledger changes, PR merge, schema freeze, release or publication.
+

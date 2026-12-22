@@ -524,7 +524,7 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
             "No canonical source, production ledger, public page, or D/A/P value was changed.",
             "No A value was inferred or calculated.",
             "No unresolved P membership or attribution was changed.",
-            "Proposed schemas were pinned as proposals and were not treated as frozen contracts.",
+            "The approved schema registry was verified as FROZEN; this preflight does not authorize schema changes or target transformations.",
         ],
     }
     out.mkdir(parents=True, exist_ok=True)

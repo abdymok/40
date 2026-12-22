@@ -1495,7 +1495,7 @@
     "all_mappings_provisional": false,
     "field_approval": "ALL_29_APPROVED",
     "mapping_execution": "NOT_RUN",
-    "target_ids_allocated": false,
+    "target_ids_allocated": true,
     "target_v2_records_generated": false,
     "production_data_mutated": false
   },

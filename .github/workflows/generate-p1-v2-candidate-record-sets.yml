@@ -16,6 +16,8 @@ on:
       - .github/workflows/generate-p1-v2-candidate-record-sets.yml
       - tests/test_p1_v2_candidate_artifact_staging_transaction.py
       - scripts/generate_p1_v2_migration_reports.py
+      - scripts/build_p1_v2_visualization_consumer_preview.py
+      - tests/test_p1_v2_visualization_consumer_preview.py
       - tests/test_p1_v2_migration_report_generation.py
       - tests/test_p1_v2_candidate_migration_report_integration.py
       - fatality-ledger/p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md
@@ -162,12 +164,28 @@ jobs:
           P1_V2_CANDIDATE_MANIFEST: ${{ runner.temp }}/p1-v2-candidate-records/candidate-generation-manifest.json
         run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_migration_report_integration.py'
 
-      - name: Bundle candidate records and ten reports for review
+      - name: Build D/A/P-aware candidate consumer preview
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/p1-v2-candidate-bundle/records" "$RUNNER_TEMP/p1-v2-candidate-bundle/reports"
+          python scripts/build_p1_v2_visualization_consumer_preview.py \
+            --candidate-dir "$RUNNER_TEMP/p1-v2-candidate-records" \
+            --reports-dir "$RUNNER_TEMP/p1-v2-candidate-reports" \
+            --source-crosswalk "fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json" \
+            --output "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/p1-v2-shared-consumer-preview-0.1.0-proposed.json"
+
+      - name: Test D/A/P-aware candidate consumer preview
+        env:
+          P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
+          P1_V2_REPORTS_DIR: ${{ runner.temp }}/p1-v2-candidate-reports
+        run: python -m unittest discover -s tests -p 'test_p1_v2_visualization_consumer_preview.py'
+
+      - name: Bundle candidate records, reports and consumer preview for review
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/p1-v2-candidate-bundle/records" "$RUNNER_TEMP/p1-v2-candidate-bundle/reports" "$RUNNER_TEMP/p1-v2-candidate-bundle/consumer-preview"
           cp -a "$RUNNER_TEMP/p1-v2-candidate-records/." "$RUNNER_TEMP/p1-v2-candidate-bundle/records/"
           cp -a "$RUNNER_TEMP/p1-v2-candidate-reports/." "$RUNNER_TEMP/p1-v2-candidate-bundle/reports/"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/." "$RUNNER_TEMP/p1-v2-candidate-bundle/consumer-preview/"
 
       - name: Exercise candidate bundle in isolated append-only SQLite staging prototype
         env:

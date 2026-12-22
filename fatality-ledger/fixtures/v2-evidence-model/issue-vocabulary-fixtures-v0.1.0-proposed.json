@@ -1017,7 +1017,8 @@
           "created_by": "actor_synthetic",
           "updated_by_event_id": null
         }
-      ]
+      ],
+      "expected_cross_record_state": "BLOCKED"
     },
     {
       "id": "IVOC-005",

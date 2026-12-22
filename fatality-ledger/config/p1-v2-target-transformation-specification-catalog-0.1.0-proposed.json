@@ -1,7 +1,7 @@
 {
   "catalog_id": "p1-v2-target-transformation-specification-catalog",
   "catalog_version": "0.1.0-proposed",
-  "status": "PROPOSED_NOT_APPROVED",
+  "status": "MAINTAINER_APPROVED_NOT_EXECUTED",
   "source_pin": {
     "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
     "file_path": "fatality-ledger/incidents.json",
@@ -57,9 +57,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-002",
@@ -107,9 +108,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-003",
@@ -157,9 +159,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-004",
@@ -207,9 +210,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-005",
@@ -257,9 +261,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-006",
@@ -307,9 +312,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-007",
@@ -357,9 +363,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-008",
@@ -407,9 +414,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-009",
@@ -457,9 +465,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-010",
@@ -507,9 +516,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-011",
@@ -557,9 +567,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-023",
@@ -607,9 +618,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-025",
@@ -657,9 +669,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-034",
@@ -707,9 +720,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-035",
@@ -757,9 +771,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-036",
@@ -807,9 +822,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-037",
@@ -857,9 +873,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-038",
@@ -907,9 +924,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-039",
@@ -957,9 +975,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-040",
@@ -1007,9 +1026,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-041",
@@ -1057,9 +1077,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-043",
@@ -1107,9 +1128,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-044",
@@ -1157,9 +1179,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-045",
@@ -1207,9 +1230,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-046",
@@ -1257,9 +1281,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-047",
@@ -1307,9 +1332,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-048",
@@ -1357,9 +1383,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-049",
@@ -1407,9 +1434,10 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     },
     {
       "mapping_id": "LMAP-050",
@@ -1457,17 +1485,38 @@
           "source_version_id": null
         }
       ],
-      "approval_status": "NOT_APPROVED",
+      "approval_status": "MAINTAINER_APPROVED",
       "execution_status": "NOT_RUN",
-      "target_record_generated": false
+      "target_record_generated": false,
+      "approval_ref": "PR-384-comment-7949913111"
     }
   ],
   "approval_boundary": {
-    "all_mappings_provisional": true,
-    "field_approval": "NOT_GRANTED",
+    "all_mappings_provisional": false,
+    "field_approval": "ALL_29_APPROVED",
     "mapping_execution": "NOT_RUN",
     "target_ids_allocated": false,
     "target_v2_records_generated": false,
     "production_data_mutated": false
+  },
+  "approval_record": {
+    "decision": "APPROVE_ALL_29_CANONICAL_FIELD_WRITERS",
+    "scope": "All 29 canonical field-writing mappings in this catalog; no-write assertion/expansion/grouping rows excluded.",
+    "approved_by": "repository maintainer (explicit approval in ChatGPT conversation)",
+    "approved_on": "2026-12-22",
+    "evidence": {
+      "type": "pull_request_comment",
+      "repository": "abdymok/40",
+      "pull_request": 384,
+      "comment_id": 7949913111
+    },
+    "catalog_reviewed_snapshot": "56dd21cdd7d42fdbd4ae31bd346e8a68f264b1d4",
+    "limitations": [
+      "No ID allocation",
+      "No source-version or claim-source-link creation",
+      "No target-record generation",
+      "No production persistence or canonical-ledger mutation",
+      "No schema freeze, migration execution, merge or release"
+    ]
   }
 }

@@ -110,7 +110,7 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
             with self.assertRaises(AppendOnlyStoreError):
                 store.replay()
 
-    def test_distinct_record_families_can_share_no_global_id(self):
+    def test_record_ids_are_globally_unique_across_families(self):
         shared = "same-id"
         first = {"record_type": "claim", "claim_id": shared, "proposition": "A"}
         second = {
@@ -121,8 +121,9 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
         }
         with AppendOnlySQLiteStore(self.path) as store:
             store.append(first)
-            store.append(second)
-            self.assertEqual(store.event_count(), 2)
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.append(second)
+            self.assertEqual(store.event_count(), 1)
             self.assertTrue(store.verify_chain()["valid"])
 
 

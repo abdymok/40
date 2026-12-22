@@ -10,6 +10,8 @@ on:
       - fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json
       - fatality-ledger/p1-audit/RETRY3-CANDIDATE-RECORD-GENERATION-2026-12-22.json
       - fatality-ledger/p1-audit/RETRY4-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY5-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - tests/test_p1_v2_candidate_artifact_staging_transaction.py
 
 permissions:
   contents: read
@@ -46,7 +48,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          control = json.loads(Path("fatality-ledger/p1-audit/RETRY4-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
+          control = json.loads(Path("fatality-ledger/p1-audit/RETRY5-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
           expected = {
               "operation": "generate_p1_v2_candidate_record_sets",
               "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
@@ -124,6 +126,11 @@ jobs:
           mkdir -p "$RUNNER_TEMP/p1-v2-candidate-bundle/records" "$RUNNER_TEMP/p1-v2-candidate-bundle/reports"
           cp -a "$RUNNER_TEMP/p1-v2-candidate-records/." "$RUNNER_TEMP/p1-v2-candidate-bundle/records/"
           cp -a "$RUNNER_TEMP/p1-v2-candidate-reports/." "$RUNNER_TEMP/p1-v2-candidate-bundle/reports/"
+
+      - name: Exercise candidate bundle in isolated append-only SQLite staging prototype
+        env:
+          P1_V2_CANDIDATE_BUNDLE_DIR: ${{ runner.temp }}/p1-v2-candidate-bundle
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_artifact_staging_transaction.py'
 
       - name: Upload candidate records and blocked migration reports (not production)
         uses: actions/upload-artifact@v4

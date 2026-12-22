@@ -119,7 +119,8 @@
           "record_type": "source_relationship"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SREL-002",
@@ -188,7 +189,8 @@
           "record_type": "source_relationship"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SREL-003",
@@ -311,7 +313,8 @@
           "record_type": "source_relationship"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "SREL-004",

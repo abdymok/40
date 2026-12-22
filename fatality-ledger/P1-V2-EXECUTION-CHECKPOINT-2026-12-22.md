@@ -838,3 +838,22 @@ The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero E
 ## Publication-time reconciliation — Decision 128 (22 Dec 2026)
 
 The maintainer-approved date-versus-datetime preservation rule is implemented at the legacy-capture layer, not as direct creation of a `timing_assertion`. The legacy `published_at` values are preserved with exact presence state and raw token provenance in `source.legacy_field_captures`, with date-versus-datetime kind retained from the exact source value. This is required by the earlier approved Decision 128: normalized publication time is claim-only and requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping row.
+
+
+## Final design-candidate validation checkpoint — 22 Dec 2026
+
+The complete proposal state at head `90c4b89090abbaa61f1daf7e5faff0cefd205bcc` passed:
+- GitHub Actions push validation #3306: 93/93 steps.
+- GitHub Actions PR validation #3307: 91/91 steps.
+- GitLab backup #8421: success.
+- The mapping-plan validator, mapping-field inventory verifier and pinned legacy-field census verifier all passed. The 28-family schema registry, source/incident raw-capture schemas, typed-reference resolver and synthetic acceptance checks passed.
+
+Mapping proposal inventory:
+- 50/50 templates have provisional target families and target fields.
+- Zero blocked; zero confirmed; zero executed.
+- 48 one-to-one mappings; two explicit variable one-to-many collection expansions; zero undetermined cardinalities.
+- `documented_deaths` is raw-preserved only; the validator rejects count-cohort or person-level mapping within this plan.
+- `published_at` is raw-preserved only pending Decision 128 claim/evidence lineage; no timing assertion is created.
+- Source support labels are raw-preserved only; no evidence links are inferred.
+
+This is the design-candidate inventory, not a confirmed migration map. All target IDs remain unallocated; no v2 target records or production store have been generated. All ten report candidates remain blocked, report acceptance NOT_RUN, migration gate BLOCKED and certification NOT_RUN. Production persistence, operation-level D/A/P non-mutation, authorization/revocation, rollback/replay/recovery, compatibility and independent migration certification remain open. The earlier Credis PASS does not cover all subsequent architecture and mapping changes; no new review request has been sent.

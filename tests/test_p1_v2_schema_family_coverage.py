@@ -77,6 +77,59 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         for subject_type, prefix in expected_subject_prefixes.items():
             self.assertTrue(conditions[subject_type].startswith("^" + prefix))
 
+    def test_source_support_labels_have_raw_capture_only_destination(self):
+        from jsonschema import Draft202012Validator
+
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        source_schema = {"$schema": schema["$schema"], "$ref": "#/$defs/source", "$defs": schema["$defs"]}
+        validator = Draft202012Validator(source_schema)
+        record = {
+            "schema_version": "2.0",
+            "record_type": "source",
+            "source_id": "src_00000000-0000-4000-8000-000000000001",
+            "original_url": None,
+            "publisher": None,
+            "title": None,
+            "source_type": "official",
+            "language": "uk",
+            "current_version_id": None,
+            "created_at": "2026-12-22T00:00:00Z",
+            "created_by": "fixture",
+            "legacy_field_captures": [
+                {
+                    "field_path": "/supports",
+                    "capture": {
+                        "presence_state": "present",
+                        "parsed_value": ["event_date"],
+                        "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                        "source_file_path": "fatality-ledger/incidents.json",
+                        "source_record_id": "LEGACY-SOURCE-001",
+                        "source_field_path": "/supports",
+                        "raw_token_sha256": "a" * 64,
+                    },
+                },
+                {
+                    "field_path": "/supports/*",
+                    "capture": {
+                        "presence_state": "present",
+                        "parsed_value": "event_date",
+                        "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                        "source_file_path": "fatality-ledger/incidents.json",
+                        "source_record_id": "LEGACY-SOURCE-001",
+                        "source_field_path": "/supports/0",
+                        "raw_token_sha256": "b" * 64,
+                    },
+                },
+            ],
+        }
+        self.assertEqual(list(validator.iter_errors(record)), [])
+
+        invalid = json.loads(json.dumps(record))
+        invalid["supports"] = ["event_date"]
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
     def test_incident_entity_requires_v2_identity_and_preserves_legacy_key(self):
         from jsonschema import Draft202012Validator
 

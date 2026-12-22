@@ -11,6 +11,8 @@ on:
       - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
+      - 'scripts/export_daily_totals.py'
+      - 'tests/test_export_daily_totals.py'
       - 'scripts/run_p1_v2_structural_fixtures.py'
       - 'tests/test_p1_v2_structural_fixtures.py'
       - 'scripts/check_p1_v2_issue_vocabulary_fixtures.py'
@@ -133,6 +135,10 @@ jobs:
         run: python scripts/check_p1_v2_append_only_snapshot_semantics.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
+      - name: Test daily totals export
+        run: python -m unittest discover -s tests -p 'test_export_daily_totals.py'
+      - name: Check daily totals matches canonical ledger
+        run: python scripts/export_daily_totals.py --check
       - name: Test bounded validation-run report builder
         run: python -m unittest discover -s tests -p 'test_p1_v2_bounded_validation_report.py'
       - name: Build and schema-validate bounded validation-run report

@@ -822,3 +822,14 @@ The four remaining undetermined cardinalities have been resolved at the proposal
 - The mapping-plan validator requires exact registered `cardinality_rule` tokens for variable expansions and rejects missing/wrong rules. The legacy-mapping schema now recognizes `one_to_many_variable`.
 
 The plan now has 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED mappings; 50 candidate families, 48 candidate fields, 48 one-to-one mappings and two variable one-to-many expansions. The four prior cardinality unknowns are zero. Target-ID allocation, transformation DSL, field approvals, and production generation remain separate and unauthorized.
+
+
+## Approved provisional cardinality and publication-time rules — 22 Dec 2026
+
+The maintainer approved these proposal-only rules:
+- `incident:/revision_history` expands to zero or more revision-annotation candidates in original array order.
+- `incident:/sources` expands to zero or more source candidates in original array order, with no URL-based deduplication.
+- Nested legacy source-ID array items in `incident:/revision_history/*/source_ids/*` and `revision:/source_ids/*` are grouped many-to-one into the parent `legacy_source_ids_raw` array capture at original ordinals. This is raw preservation only; no evidence references or source relationships are created.
+- Publication values branch by exact source type: date to `timing_assertion.date_value`, datetime to `timing_assertion.datetime_value`. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.
+
+The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED. The validator permits only these exact raw-array grouping and publication-time rules; semantic many-to-one aggregation remains rejected. The update is under full CI validation. No target IDs, target records, canonical writes or production migration have been made.

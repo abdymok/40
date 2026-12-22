@@ -101,7 +101,7 @@ class IssueVocabularyAppendOnlyStore:
         if record.get("record_type") != "vocabulary_release_manifest":
             raise ValueError("expected vocabulary_release_manifest")
         digest = record.get("content_hash")
-        if require_digest and not verify_record_digest(record):
+        if require_digest and not verify_record_digest(record, ("/sequence",)):
             raise ValueError("frozen vocabulary release requires a valid content digest")
         if digest is not None and not verify_record_digest(record):
             raise ValueError("vocabulary release content digest mismatch")

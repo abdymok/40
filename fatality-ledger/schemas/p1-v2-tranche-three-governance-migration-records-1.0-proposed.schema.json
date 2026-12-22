@@ -1232,6 +1232,25 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_status": {
+                "const": "unmapped"
+              }
+            },
+            "required": [
+              "mapping_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "mapping_cardinality": {
+                "const": "unmapped"
+              }
+            }
+          }
         }
       ]
     },

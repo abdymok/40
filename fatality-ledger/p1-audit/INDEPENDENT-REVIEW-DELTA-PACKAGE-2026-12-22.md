@@ -42,6 +42,7 @@ Pinned current-main source: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
 - 318 rows in the reviewed-status register (249 initial + 69 non-initial).
 - 9 event-date corrections are separately preserved in their dedicated crosswalk. The residual 48 revisions across 43 incidents are preserved in a separate gap register.
 - The 318 review-status IDs, nine event-date correction IDs and 48 gap IDs are pairwise disjoint and their union equals all 375 source revision IDs (318 + 9 + 48 = 375).
+- The 48 residual rows comprise 42 first revision-history rows (`revision_index=0`) and six later revisions (four at index 1, one at index 2 and one at index 3); this is positional accounting only, not a semantic classification.
 - All 48 residual gap rows remain `NOT_REVIEWED`, `UNASSIGNED`, `P_review_status=NOT_REVIEWED`, `PRESERVE_WITHOUT_CLASSIFICATION`.
 - The register preserves raw old/new values, source IDs, reason text, recorded time and effective-date presence/value. It makes no semantic or P-membership decision.
 

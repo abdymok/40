@@ -139,7 +139,8 @@ The 21 December inventory remains the design catalogue. Its proposed family coun
 - The canonical legacy dataset graph is checked read-only: 286 incidents, 858 unique source IDs, 370 unique revision IDs and 744 revision-to-source references, with no duplicate or dangling references.
 - D/A/P non-mutation has a ten-scenario synthetic contract subset (four PASS, five REJECT, one BLOCKED); production operation integration remains NOT_RUN.
 - The bounded cross-record resolver covers 91 fixture scenarios (89 PASS, two expected BLOCKED). Full v2 production graph resolution and the complete incident-history registry remain NOT_RUN.
-- Decision 32 remains FAIL / NOT YET COMPLETE. The full 24-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.
+- All eight proposed JSON Schemas pass Draft 2020-12 meta-validation (44 internal references checked, no broken or external references). The schemas remain proposed and are not production-frozen.
+- Decision 32 remains FAIL / NOT YET COMPLETE. The full 27-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.
 
 
 ## Execution update — 22 December 2026

@@ -25,14 +25,14 @@ class BoundedValidationReportTests(unittest.TestCase):
     def test_cross_record_expected_negative_outcomes_are_explicitly_matched(self):
         results = run_bounded_checkers()
         cross_record = results["cross_record_references"]
-        self.assertEqual(cross_record["fixtures_evaluated"], 80)
-        self.assertEqual(cross_record["expected_outcomes_matched"], 80)
+        self.assertEqual(cross_record["fixtures_evaluated"], 91)
+        self.assertEqual(cross_record["expected_outcomes_matched"], 91)
         self.assertEqual(cross_record["unexpected_outcomes"], [])
-        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 78})
+        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 89})
         semantic = results["source_relationship_assessment_semantics"]
-        self.assertEqual(semantic["fixtures_evaluated"], 19)
-        self.assertEqual(semantic["expected_outcomes_matched"], 19)
-        self.assertEqual(semantic["outcome_counts"], {"PASS": 9, "REJECT": 10})
+        self.assertEqual(semantic["fixtures_evaluated"], 30)
+        self.assertEqual(semantic["expected_outcomes_matched"], 30)
+        self.assertEqual(semantic["outcome_counts"], {"PASS": 11, "REJECT": 19})
         tranche_two = results["tranche_two_semantics"]
         self.assertEqual(tranche_two["fixtures_evaluated"], 14)
         self.assertEqual(tranche_two["expected_outcomes_matched"], 14)

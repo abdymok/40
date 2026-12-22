@@ -1,7 +1,7 @@
 {
-  "configuration_version": "0.1.0",
+  "configuration_version": "0.2.0",
   "scope": "bounded_ci_fixture_validation",
-  "validator_version": "p1-v2-bounded-ci-0.1.0",
+  "validator_version": "p1-v2-bounded-ci-0.2.0",
   "schema_bundle_version": "p1-v2-proposed-schema-bundle-2026-12-21",
   "error_catalogue_version": "1.0.0",
   "read_only": true,
@@ -14,7 +14,9 @@
     "json_pointer_semantic_subset",
     "json_schema_draft_2020_12_meta_validation",
     "legacy_incident_ledger_validation",
-    "typed_reference_resolution_subset"
+    "typed_reference_resolution_subset",
+    "canonical_json_digest_profile_fixture_checks",
+    "validation_run_report_digest_computation"
   ],
   "checks_required": [
     "input_pin_integrity",
@@ -30,7 +32,9 @@
     "append_only_storage_integrity",
     "canonical_vocabulary_manifest_digest_verification",
     "complete_acceptance_fixture_execution",
-    "deterministic_full_validation_result_digest"
+    "deterministic_full_validation_result_digest",
+    "canonical_json_digest_profile_fixture_execution",
+    "validation_run_report_digest_computation"
   ],
   "checks_not_run": [
     "full_cross_record_reference_resolution",
@@ -43,7 +47,7 @@
     "complete_acceptance_fixture_execution_for_scenarios_without_record_payload",
     "source_observation_transitional_fixtures_10_excluded_pending_reconciliation",
     "production_source_target_pin_verification",
-    "deterministic_full_validation_result_digest_canonicalization"
+    "deterministic_full_validation_result_digest"
   ],
   "source_pin_globs": [
     "fatality-ledger/fixtures/v2-evidence-model/*.json",
@@ -68,6 +72,9 @@
     "tests/test_p1_v2_issue_vocabulary_fixtures.py",
     "tests/test_p1_v2_json_pointer_fixtures.py",
     "tests/test_p1_v2_structural_fixtures.py",
-    "tests/test_p1_v2_typed_reference_fixtures.py"
+    "tests/test_p1_v2_typed_reference_fixtures.py",
+    "scripts/p1_v2_digest.py",
+    "scripts/check_p1_v2_canonical_json_digest_fixtures.py",
+    "tests/test_p1_v2_canonical_json_digest.py"
   ]
 }

@@ -22,7 +22,10 @@ class MigrationReportGenerationTests(unittest.TestCase):
             summary = generate(ROOT, audit_commit, output)
             self.assertEqual(summary["report_count"], 10)
             self.assertEqual(summary["row_counts"]["incident_preservation_report"], 291)
-            self.assertEqual(summary["row_counts"]["revision_map_report"], 69)
+            self.assertEqual(summary["row_counts"]["source_pin_report"], 34)
+            self.assertEqual(summary["source_pin_count"], 34)
+            self.assertEqual(summary["total_rows"], 844)
+            self.assertEqual(summary["row_counts"]["revision_map_report"], 75)
             self.assertEqual(summary["row_counts"]["null_effective_date_report"], 61)
             self.assertEqual(summary["row_counts"]["partial_inclusion_report"], 9)
             self.assertEqual(summary["row_counts"]["historical_p_inventory_report"], 233)
@@ -36,6 +39,22 @@ class MigrationReportGenerationTests(unittest.TestCase):
 
             reports = load_report_set(output)
             result = validate_report_set(reports, schema, ROOT)
+            revision_report = next(r for r in reports if r["report_type"] == "revision_map_report")
+            self.assertEqual(revision_report["row_count"], 75)
+            self.assertEqual(revision_report["totals"]["initial_rows_accounted"], 291)
+            self.assertEqual(revision_report["totals"]["initial_rows_in_review_status_register"], 249)
+            self.assertEqual(revision_report["totals"]["initial_rows_in_residual_gap_register"], 42)
+            self.assertEqual(revision_report["totals"]["non_initial_rows_total"], 75)
+            self.assertEqual(revision_report["totals"]["non_initial_rows_in_review_status_register"], 69)
+            self.assertEqual(revision_report["totals"]["non_initial_rows_in_residual_gap_register"], 6)
+            self.assertEqual(revision_report["totals"]["event_date_corrections_separate_total"], 9)
+            self.assertEqual(revision_report["totals"]["source_revision_history_total"], 375)
+            self.assertTrue(revision_report["totals"]["coverage_reconciled"])
+            residual_later = [row for row in revision_report["rows"] if row["row_id"].startswith("REV-GAP-")]
+            self.assertEqual(len(residual_later), 6)
+            self.assertTrue(all(row["mapping_status"] == "blocked" for row in residual_later))
+            self.assertTrue(all(row["proposed_revision_kind"] for row in residual_later))
+            self.assertTrue(all("UNASSIGNED and NOT_APPLIED" in row["rationale"] for row in residual_later))
             compatibility = next(r for r in reports if r["report_type"] == "compatibility_report")
             self.assertEqual(compatibility["totals"], {
                 "compatible": 20, "incompatible": 0, "not_applicable": 19, "not_tested": 3
@@ -64,12 +83,20 @@ class MigrationReportGenerationTests(unittest.TestCase):
                                 for r in source_pins["rows"]))
             self.assertEqual(exceptions["row_count"], 12)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
-            self.assertIn("remaining 48 source revisions across 43 incidents", revision_issue["unknown_or_conflict"])
-            self.assertIn("318-row review-status register accounts for 249 initial and 69 non-initial rows", revision_issue["unknown_or_conflict"])
+            self.assertIn("375 revision-history records: 291 initial rows, 75 later revisions and nine separately crosswalked event-date corrections", revision_issue["unknown_or_conflict"])
+            self.assertIn("remaining 42 initial and six later rows across 43 incidents", revision_issue["unknown_or_conflict"])
             self.assertTrue(any("REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv" in ref
                                 for ref in revision_issue["evidence_refs"]))
             source_pins = next(r for r in reports if r["report_type"] == "source_pin_report")
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"
+                                for r in source_pins["rows"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv"
+                                for r in source_pins["rows"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/RESIDUAL-REVISION-EVIDENCE-REVIEW-2026-12-22.md"
+                                for r in source_pins["rows"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/FIRST-HISTORY-42-ROW-P-RECONCILIATION-2026-12-22.md"
+                                for r in source_pins["rows"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.md"
                                 for r in source_pins["rows"]))
             self.assertEqual(result["validation_state"], "PASS", result["issues"])
             self.assertEqual(result["migration_gate"], "BLOCKED")

@@ -660,3 +660,122 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         },
         "compatibility_report": compatibility_totals,
     }
+
+    ordered_types = [
+        "source_pin_report", "incident_preservation_report", "revision_map_report",
+        "null_effective_date_report", "partial_inclusion_report", "historical_p_inventory_report",
+        "indeterminacy_exception_report", "delayed_death_timing_report",
+        "before_after_arithmetic_report", "compatibility_report",
+    ]
+    rows_by_type = {
+        "source_pin_report": pin_rows,
+        "incident_preservation_report": incident_rows,
+        "revision_map_report": revision_rows,
+        "null_effective_date_report": null_rows,
+        "partial_inclusion_report": partial_rows,
+        "historical_p_inventory_report": p_checkpoints + p_components,
+        "indeterminacy_exception_report": issue_rows,
+        "delayed_death_timing_report": timing_rows,
+        "before_after_arithmetic_report": arithmetic_rows,
+        "compatibility_report": compatibility,
+    }
+    compatibility_totals = {
+        "compatible": sum(r["compatibility_result"] == "compatible" for r in compatibility),
+        "incompatible": sum(r["compatibility_result"] == "incompatible" for r in compatibility),
+        "not_applicable": sum(r["compatibility_result"] == "not_applicable" for r in compatibility),
+        "not_tested": sum(r["compatibility_result"] == "not_tested" for r in compatibility),
+    }
+    totals_by_type = {
+        "source_pin_report": {"pinned_artifact_count": len(pin_rows)},
+        "incident_preservation_report": {
+            "incident_count": len(incident_rows),
+            "documented_deaths_D": sum(int(i["documented_deaths"]) for i in incidents),
+        },
+        "revision_map_report": {"non_initial_revision_count": len(revision_rows), "mapping_status": "provisional_or_blocked"},
+        "null_effective_date_report": {"null_effective_date_count": len(null_rows)},
+        "partial_inclusion_report": {"candidate_count": len(partial_rows)},
+        "historical_p_inventory_report": {
+            "checkpoint_count": len(p_checkpoints),
+            "component_summary_count": len(p_components) - len(p_bridge),
+            "itemized_bridge_component_count": len(p_bridge),
+            "p609_to_p616_itemized_delta": 7,
+            "cumulative_history": "partially_reconciled",
+        },
+        "indeterminacy_exception_report": {"unresolved_count": len(issue_rows)},
+        "delayed_death_timing_report": {
+            "case_count": 12, "death_count": 13, "temporal_assertion_count": len(timing_rows),
+        },
+        "before_after_arithmetic_report": {
+            "D": {"before": 659, "after": 666, "delta": 7},
+            "A": {"before": None, "after": None, "delta": None},
+            "P": {"before": 609, "after": 616, "delta": 7},
+        },
+        "compatibility_report": compatibility_totals,
+    }
+    issue_codes = {
+        "source_pin_report": ("SCHEMA_NOT_FROZEN", "Proposed schema and digest profile remain unfrozen."),
+        "incident_preservation_report": ("TARGET_TRANSFORMATION_NOT_RUN", "No target incident records have been generated."),
+        "revision_map_report": ("REVISION_MAPPING_PROVISIONAL", "Revision mapping remains provisional; raw values are preserved."),
+        "null_effective_date_report": ("NULL_DATE_SEMANTICS_NOT_FROZEN", "Null effective-date dispositions are preserved but not migrated."),
+        "partial_inclusion_report": ("PARTIAL_INCLUSION_NOT_APPROVED", "P membership allocations remain a separate review gate."),
+        "historical_p_inventory_report": ("CUMULATIVE_P_HISTORY_PARTIAL", "The P609→P616 increment is itemized; cumulative historical P remains partial."),
+        "indeterminacy_exception_report": ("UNRESOLVED_EXCEPTIONS_REMAIN", "Named unresolved issues continue to block migration."),
+        "delayed_death_timing_report": ("TIMING_MAPPING_NOT_APPROVED", "Unknown dates and legacy recorded_at semantics remain unmapped."),
+        "before_after_arithmetic_report": ("A_NOT_COMPUTED", "A remains null and the after-state migration has not run."),
+        "compatibility_report": ("COMPATIBILITY_CERTIFICATION_NOT_RUN", "Four compatibility items remain not tested."),
+    }
+    reports = []
+    for index, report_type in enumerate(ordered_types, 1):
+        code, description = issue_codes[report_type]
+        reports.append(make_report(
+            report_type, f"RPT-{index:02d}-{run_id}", run_id, generated_at,
+            rows_by_type[report_type], totals_by_type[report_type],
+            pins, schema_pins, code, description,
+        ))
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for old in output_dir.glob("*.json"):
+        old.unlink()
+    for report in reports:
+        (output_dir / (report["report_type"] + ".json")).write_text(
+            json.dumps(report, ensure_ascii=False, sort_keys=True, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    return {
+        "status": "GENERATED_BLOCKED_CANDIDATE_REPORT_SET",
+        "migration_run_id": run_id,
+        "source_commit": SOURCE_COMMIT,
+        "baseline_commit": BASELINE_COMMIT,
+        "audit_commit": audit_commit,
+        "report_count": len(reports),
+        "row_counts": {r["report_type"]: r["row_count"] for r in reports},
+        "total_rows": sum(r["row_count"] for r in reports),
+        "source_pin_count": len(pins),
+        "target_schema_pin_count": len(schema_pins),
+        "D": 666, "A": "NOT_COMPUTED",
+        "P": "616 published through 21 Dec; cumulative history PARTIAL",
+        "all_reports_blocked": all(r["status"] == "blocked" for r in reports),
+        "all_acceptance_not_run": all(r["acceptance"]["result"] == "not_run" for r in reports),
+        "target_v2_records_generated": False,
+        "production_data_mutated": False,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--audit-commit", required=True)
+    parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--summary-out", type=Path)
+    args = parser.parse_args()
+    summary = generate(args.repo_root.resolve(), args.audit_commit, args.output_dir.resolve())
+    rendered = json.dumps(summary, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
+    if args.summary_out:
+        args.summary_out.parent.mkdir(parents=True, exist_ok=True)
+        args.summary_out.write_text(rendered, encoding="utf-8")
+    print(rendered, end="")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

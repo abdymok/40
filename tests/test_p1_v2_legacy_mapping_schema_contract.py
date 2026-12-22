@@ -122,6 +122,9 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
         record["exception_issue_id"] = "iss_00000000-0000-4000-8000-000000000001"
         record["proposed_targets"] = []
         self.assertEqual(self.errors(record), [])
+        record["mapping_cardinality"] = "one_to_one"
+        self.assertTrue(self.errors(record))
+        record["mapping_cardinality"] = "unmapped"
         record["proposed_targets"] = [self.target()]
         self.assertTrue(self.errors(record))
 

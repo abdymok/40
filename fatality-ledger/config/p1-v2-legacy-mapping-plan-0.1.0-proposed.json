@@ -961,9 +961,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "6b0f07afb949b0b6822d5734628656c727a846ee",
+      "commit": "a150822c4cf949c3b3cba072bce58e039132fa38",
       "path": "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
-      "blob_sha": "09735ce4d52f38c403c86f86901e305b6a800238",
+      "blob_sha": "2b5d26feef8df7ccc399ed40d152b9d5a116f016",
       "status": "PROPOSED"
     },
     {

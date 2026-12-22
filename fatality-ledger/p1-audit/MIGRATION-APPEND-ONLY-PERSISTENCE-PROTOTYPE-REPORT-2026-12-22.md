@@ -2,7 +2,7 @@
 
 ## Result
 
-The isolated SQLite append-only store prototype passed its nine focused unit tests in GitHub Actions run #2649 (`50978172215`). The complete proposal-branch ledger workflow passed **62/62 steps**, with no failures or skips.
+The isolated SQLite append-only store prototype passed its **13 focused unit tests** in GitHub Actions run #2663 (`50978855688`). The complete proposal-branch ledger workflow passed **62/62 steps**, with no failures or skips. Pull-request run #2664 (`50978862460`) also passed; GitLab backup run #8045 (`50978855854`) passed.
 
 The prototype is synthetic and isolated. It does not read or write the canonical fatality ledger, public outputs, or any production service.
 
@@ -18,7 +18,7 @@ The prototype is synthetic and isolated. It does not read or write the canonical
 8. Roll back when an invalid/unsupported record follows a valid record in the proposed batch.
 9. Reject records whose declared family lacks its required primary ID field.
 10. Detect payload tampering after a deliberate trigger bypass and refuse replay when the hash chain is invalid.
-11. Assert the primary-ID map matches all 28 record families in the proposed registry (26 ledger families and two shared infrastructure families).
+11. Assert the primary-ID map matches all 29 record families in the proposed registry (27 ledger families and two shared infrastructure families).
 12. Exercise the non-default `vocab_entry_id` alias for the `vocabulary_entry` family.
 13. Enforce global record-ID uniqueness across record families.
 

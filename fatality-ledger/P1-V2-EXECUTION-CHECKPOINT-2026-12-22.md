@@ -1,3 +1,37 @@
+## Latest authoritative checkpoint — 22 December 2026, full validation restored
+
+This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.
+
+Validated code/test/PR head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384 remains draft, open and unmerged.
+
+### Candidate bundle and consumer previews
+- Candidate workflow #25: SUCCESS; artifact ID `17554466205`, bundle `p1-v2-candidate-records-and-reports-2026-12-22` (expires 21 January 2027). Run: https://github.com/abdymok/40/actions/runs/51076072242.
+- Candidate set: 3,264 records across four families (291 incidents, 866 sources, 375 revision annotations, 1,732 legacy mappings).
+- Ten reports: 848 rows, 38 source pins, 13 frozen target-contract pins.
+- Compatibility tally: 22 compatible, 19 not applicable, one not tested. The remaining item is full-output acceptance; this tally does not constitute report-specific acceptance.
+- Ladder v2 preview: data-contract and browser checks PASS.
+- Black Square v2 preview: data/build and browser/touch checks PASS.
+- Consumer PRs remain drafts. Production r3 sites/feeds remain unchanged.
+
+### CI at the validated code/test head
+- Full push validation #3737: SUCCESS, 122/122 steps, zero failures.
+- PR validation #3738: SUCCESS, 120 steps; 65 executed successfully, 55 conditional skips, zero failures.
+- GitLab backup #8703: SUCCESS.
+- The earlier full push #3729 failed one test because its assertion expected obsolete consumer-preview wording. The test now asserts the actual browser/touch pass, draft-only status and COMP-042 NOT_TESTED boundary. The report wording and validator were not weakened.
+
+### Gate state
+- G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for 866 URL-only metadata references; do not fabricate preserved source versions or links.
+- G2: 29 canonical writers approved; candidate construction currently covers four field-capture families. Remaining target-family construction and mapping execution/acceptance remain incomplete.
+- G3: 10 reports structurally validated (848 rows). Report-specific full-output acceptance remains NOT_RUN; reports remain BLOCKED and migration gate remains BLOCKED.
+- G4: Ladder and Black Square v2 preview checks PASS. Draft PRs only; no production release.
+- G5: synthetic append-only, scoped authorization/revocation, rollback and backup/restore prototypes PASS. Production adapter, real authorization/revocation, whole-graph resolution and production recovery remain NOT_RUN.
+- G6: CLOSED for accepted review scope. No second Credis review.
+- G7: OPEN. No certification, merge, production migration or release.
+
+D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical ledger mutation, D/A/P change, public export change or production write occurred.
+
+---
+
 ## Latest authoritative checkpoint — 22 December 2026, consumer previews and candidate bundle verified
 
 This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.

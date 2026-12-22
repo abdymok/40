@@ -3,6 +3,8 @@
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 
+The latest checkpoint commit `272ca85` passed GitHub Actions run #2583 (53/53 steps) and GitLab backup #8000. This includes the bounded 24-case report-schema runner, all five migration-audit suites, the fixture inventory/version test and the updated RPT-10 consumer inventory.
+
 ## 22 December update — Black Square r3 static data-contract check
 
 The live publication source is the `production` branch of `abdymok/the_black_square`, not its default `main` branch. At production commit `0530001f8d730aebd1adfd81a145ce6c6d82f729`, the published `index.html` blob is `00bae2c66591216ab19ed2f60beb6d1b84a6ad89`; `data-source-manifest.json` blob is `b937a24841291b25729e14cffda8c9fc47568bbb`.
@@ -38,7 +40,7 @@ This closes a fresh read-only check of the legacy incident/source/revision graph
 
 The 24-scenario ten-report fixture pack is now named `ten-migration-report-schema-fixtures-v0.2.0-proposed.json`, matching its `fixture_pack_version=0.2.0-proposed` metadata. The four added scenarios cover historical-P approximate/withdrawn checkpoints, positive-quantity removals, missing qualifiers and negative-quantity rejection. The old v0.1.0 filename was removed after byte-for-byte verification of the renamed copy.
 
-A proposal-branch inventory test now checks the 24 unique contiguous IDs, baseline 20-case structure, four v0.2.0 historical-P additions, version metadata and unchanged `execution_status=NOT_RUN`. GitHub Actions run #2561 (`50971628902`) passed all 50 steps, including this new inventory test and all five existing migration-audit suites. This test validates fixture inventory only; it does not execute the 24 report acceptance scenarios, generate RPT JSON outputs or authorize migration.
+A proposal-branch inventory test now checks the 24 unique contiguous IDs, baseline 20-case structure, four v0.2.0 historical-P additions, version metadata and unchanged `execution_status=NOT_RUN`. GitHub Actions run #2561 (`50971628902`) passed all 50 steps, including this new inventory test and all five existing migration-audit suites. The separate bounded generated-payload runner is recorded above; neither test generates production RPT JSON outputs or authorizes migration.
 
 
 This is the current breadcrumb for the report tranche. Do not repeat the completed report work or treat narrative preparation as a machine acceptance PASS.
@@ -74,7 +76,7 @@ RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not
 ### Current branch and review boundary
 - Proposal-branch P609→P616 regression suite: workflow #25 / run `50970419724` passed; the integrated full ledger workflow #2541 also passed all 49 steps, including all five migration-audit test suites.
 - Proposal-branch P inventory: 227 rows in the 22 Dec extension; the 21 Dec main-branch 223-row inventory remains preserved as the predecessor through P609.
-- Report-schema fixture pack: 24 fixtures (`MRPT-001`–`MRPT-024`), correctly versioned as v0.2.0. The inventory/version regression test passed in workflow #2561 (50/50 steps). All 24 acceptance scenarios remain `NOT_RUN`; the inventory test does not execute them.
+- Report-schema fixture pack: 24 fixtures (`MRPT-001`–`MRPT-024`), correctly versioned as v0.2.0. The pack's declared `execution_status` remains `NOT_RUN`. Separately, the bounded generated-payload schema/semantic runner executed all 24 cases in workflow #2571 (12 PASS, 12 REJECT; 24/24 expected outcomes matched); this does not validate production RPT payloads.
 
 - PR #383 remains open, draft and unmerged; it carries the migration-contract branch.
 - PR #384 remains open, draft and unmerged; its base is the PR #383 head branch. Do not merge either PR or publish v2 outputs without the remaining gates and explicit authorization.

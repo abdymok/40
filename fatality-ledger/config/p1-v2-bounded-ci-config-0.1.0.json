@@ -62,6 +62,7 @@
   ],
   "fixed_source_paths": [
     ".github/workflows/validate-fatality-ledger.yml",
+    "fatality-ledger/P1-V2-FIELD-LEVEL-SPECIFICATION-TRANCHE-1-REVISION-0.2.0-PROPOSED-2026-12-21.md",
     "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json",
     "fatality-ledger/fixtures/incident-identity-contract/identity-merge-split-record-fixtures-v0.1.0-proposed.json",
     "fatality-ledger/incident-ledger.csv",

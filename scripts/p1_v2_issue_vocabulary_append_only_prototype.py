@@ -165,6 +165,28 @@ class IssueVocabularyAppendOnlyStore:
              record["vocabulary_release_id"], record.get("prior_event_id"), event_hash, self._payload(record)),
         )
 
+    def append_release_bundle(
+        self,
+        entries: list[dict[str, Any]],
+        manifest: dict[str, Any],
+        events: list[dict[str, Any]],
+        *,
+        require_digest: bool = True,
+    ) -> None:
+        """Atomically append one vocabulary release and its issue-event batch."""
+        self.connection.execute("BEGIN IMMEDIATE")
+        try:
+            for entry in entries:
+                self.insert_vocabulary_entry(entry)
+            self.insert_vocabulary_release_manifest(manifest, require_digest=require_digest)
+            for event in events:
+                self.insert_issue_event(event)
+            self.connection.execute("COMMIT")
+        except Exception:
+            if self.connection.in_transaction:
+                self.connection.execute("ROLLBACK")
+            raise
+
     def verify_release(self, release_id: str) -> bool:
         row = self.connection.execute(
             "SELECT payload_json FROM vocabulary_release_manifests WHERE release_id=?",

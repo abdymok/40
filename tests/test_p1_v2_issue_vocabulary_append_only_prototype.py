@@ -26,16 +26,28 @@ def fixture_records():
 
 
 class IssueVocabularyAppendOnlyPrototypeTests(unittest.TestCase):
+    def test_release_bundle_rolls_back_all_records_when_event_chain_is_invalid(self):
+        entries, manifest, events = fixture_records()
+        events[0]["sequence"] = 2
+        events[0]["event_hash"] = compute_record_digest(events[0], ("/sequence",))
+        with tempfile.TemporaryDirectory() as temp:
+            database = Path(temp) / "issue-vocabulary-rollback.sqlite"
+            with IssueVocabularyAppendOnlyStore(database) as store:
+                with self.assertRaisesRegex(ValueError, "contiguous predecessor chain"):
+                    store.append_release_bundle(entries, manifest, events, require_digest=True)
+                self.assertEqual(store.counts(), {
+                    "issue_events": 0,
+                    "vocabulary_entries": 0,
+                    "vocabulary_release_manifests": 0,
+                })
+                self.assertEqual(store.integrity_check(), "ok")
+
     def test_actual_issue_vocabulary_records_are_append_only_and_recoverable(self):
         entries, manifest, events = fixture_records()
         with tempfile.TemporaryDirectory() as temp:
             database = Path(temp) / "issue-vocabulary.sqlite"
             with IssueVocabularyAppendOnlyStore(database) as store:
-                for entry in entries:
-                    store.insert_vocabulary_entry(entry)
-                store.insert_vocabulary_release_manifest(manifest, require_digest=True)
-                for event in events:
-                    store.insert_issue_event(event)
+                store.append_release_bundle(entries, manifest, events, require_digest=True)
 
                 self.assertTrue(store.verify_release(manifest["release_id"]))
                 self.assertTrue(store.verify_issue_chain(events[0]["issue_id"]))

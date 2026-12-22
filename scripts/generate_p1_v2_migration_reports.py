@@ -278,6 +278,14 @@ def make_report(report_type, report_id, run_id, generated_at, rows, totals,
             "result": "not_run",
         },
     })
+    if report_type == "indeterminacy_exception_report":
+        report["limitations"].append(
+            "The ten listed issues are the currently enumerated migration gates; completeness against every unresolved historical case has not been independently certified."
+        )
+    if report_type == "delayed_death_timing_report":
+        report["limitations"].append(
+            "Unknown temporal roles are explicit unknowns, not assertions of a date or time; first-report and source-publication values are not substituted for death occurrence."
+        )
     return report
 
 

@@ -55,6 +55,15 @@ def validate_skeleton(manifest: dict[str, Any]) -> dict[str, Any]:
         issues.append("every crosswalk row must contain a non-empty legacy incident ID")
     if len(set(legacy_ids)) != len(legacy_ids):
         issues.append("legacy incident IDs must be unique")
+    for ordinal, row in enumerate(rows):
+        if not isinstance(row, dict):
+            continue
+        if row.get("source_record_ordinal") != ordinal:
+            issues.append(f"source_record_ordinal must be contiguous and equal to row position {ordinal}")
+        if row.get("source_record_id") != row.get("legacy_incident_id"):
+            issues.append(f"source_record_id must exactly equal legacy_incident_id at row {ordinal}")
+        if row.get("legacy_field_path") != "/incident_id":
+            issues.append(f"legacy_field_path must be /incident_id at row {ordinal}")
     if manifest.get("source_record_count") != EXPECTED_COUNT:
         issues.append("source_record_count must equal the pinned 291-row census")
     if manifest.get("unique_legacy_identity_count") != EXPECTED_COUNT:
@@ -81,8 +90,26 @@ def validate_skeleton(manifest: dict[str, Any]) -> dict[str, Any]:
             issues.append("allocated incident IDs must be unique")
         if any(row.get("allocation_status") != "ALLOCATED" for row in rows):
             issues.append("every allocated row must have ALLOCATED status")
-        if not isinstance(manifest.get("allocation_metadata"), dict):
+        metadata = manifest.get("allocation_metadata")
+        if not isinstance(metadata, dict):
             issues.append("allocated manifest must include allocation transaction metadata")
+        else:
+            transaction_id = metadata.get("allocation_transaction_id")
+            if not isinstance(transaction_id, str) or not re.fullmatch(
+                r"^alloc_[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+                transaction_id,
+            ):
+                issues.append("allocation metadata must include a valid allocation_transaction_id")
+            try:
+                _parse_authorized_at(metadata.get("allocated_at", ""))
+            except AllocationError:
+                issues.append("allocation metadata must include timezone-aware allocated_at")
+            if not isinstance(metadata.get("authorization_ref"), str) or not metadata["authorization_ref"].strip():
+                issues.append("allocation metadata must retain authorization_ref")
+            if not isinstance(metadata.get("authorized_by"), str) or not metadata["authorized_by"].strip():
+                issues.append("allocation metadata must retain authorized_by")
+            if not isinstance(metadata.get("authorized_at"), str) or not metadata["authorized_at"].strip():
+                issues.append("allocation metadata must retain authorized_at")
     else:
         issues.append("partial allocation is forbidden; manifest must be all-null or all-allocated")
     if issues:
@@ -150,6 +177,8 @@ def allocate_manifest(
         "policy_id": POLICY_ID,
         "allocator": "Python uuid.uuid4",
         "allocator_version": "0.1.0",
+        "allocation_transaction_id": "alloc_" + str(uuid.uuid4()),
+        "allocated_at": datetime.now().astimezone().isoformat(),
         "allocation_count": EXPECTED_COUNT,
         "authorization_ref": authorization_ref,
         "authorized_by": authorized_by,

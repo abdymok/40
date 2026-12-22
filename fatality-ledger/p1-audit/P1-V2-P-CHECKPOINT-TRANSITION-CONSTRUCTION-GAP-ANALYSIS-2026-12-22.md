@@ -49,6 +49,8 @@ The CSV is an audit compilation, not a globally chronological event stream. Late
 
 The full read-only numeric endpoint matrix is committed at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-ENDPOINT-CANDIDATES-2026-12-22.csv` with an explanatory README. It lists all numeric matches for all 203 transitions, without selecting identity edges. Across all rows, one transition has no numeric from-total match anywhere; 21 have multiple numeric from-total candidates; 18 have at least one anchor match; and 17 have both anchor and transition-destination matches. The matrix's 192→192 row has a matching destination only at later source row 222, not before it.
 
+A temporal companion matrix is also committed at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-TEMPORAL-ENDPOINT-CANDIDATES-2026-12-22.csv`. It compares candidate as-of dates without selecting identities. Three transitions have only later-as-of candidates (530→532, 559→562, 509→510). Source row 67 (98→105) has literal `net` in both date fields and notes describing a net summary; this is blocked from transition construction pending classification.
+
 The predecessor candidate audit also found overlapping totals that require explicit disambiguation. Examples include 557 (the non-additive 525→557 summary and the component 537→557 transition), 105 (two prior transition rows), 421/435/446/453/484/493/500 (historical anchor and transition references), and 148 (a prior transition and a historical anchor). The corrected P=500 anchor is distinct from the withdrawn P=500 anchor; the same displayed total does not collapse them.
 
 ## Frozen-schema constraints

@@ -111,7 +111,7 @@ Every one of the 227 rows must be assigned exactly one disposition before record
 - `WITHDRAWN_SOURCE_ROW`: explicitly withdrawn claim/checkpoint; preserve in audit disposition, do not create a valid checkpoint or transition from it.
 - `BLOCKED_APPROXIMATE_VALUE`: source value cannot be represented without loss in the frozen integer field.
 - `BLOCKED_ENDPOINT_IDENTITY`: predecessor/successor checkpoint cannot be uniquely resolved.
-- `BLOCKED_SEMANTIC_CLASSIFICATION`: transition type or net effect is not supported by the source evidence.
+- `BLOCKED_SEMANTIC_CLASSIFICATION`: transition type or net effect is not supported by the source evidence, including an undated net-summary row.
 - `UNALLOCATED_AGGREGATE_TRANSITION`: accepted total change is known but incident-level composition is not; candidate only with aggregate/unallocated component and explicit rationale.
 - `HISTORICAL_CONTEXT_ONLY`: source row documents a historical state or note but is not a separate transition.
 - `PENDING_GRAPH_REVIEW`: source row is retained for review, but no unique predecessor/successor identity or accepted transition semantics have been established.
@@ -177,6 +177,11 @@ No `p_contribution` records are in scope for this tranche. The frozen schema req
 8. **Contribution tranche:** remain blocked pending verified claims and claim-source lineage.
 
 ## 8. Read-only disposition register
+
+### Temporal endpoint review
+
+The temporal endpoint candidate matrix is committed at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-TEMPORAL-ENDPOINT-CANDIDATES-2026-12-22.csv`, with a companion README. It adds candidate row dates, as-of dates, source order and withdrawn/summary status to the numeric matches, without selecting any identity edge. Three transitions have only later-as-of numeric candidates (530→532, 559→562 and 509→510). The 98→105 row has invalid `net` date fields and summary-like net semantics; it is blocked. These cases remain read-only review items.
+
 
 The first-pass source-row disposition register is committed at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-DISPOSITION-REGISTER-2026-12-22.csv`, with a companion README. It covers all 227 pinned source rows exactly once. The register proposes 20 exact checkpoint anchors as candidates; 198 transition rows remain pending graph review; and the explicitly withdrawn, approximate, non-additive, unmatched, zero-delta and correction rows receive conservative special dispositions. These are proposed read-only dispositions only. They do not assign IDs, accept graph edges or create candidate target records.
 

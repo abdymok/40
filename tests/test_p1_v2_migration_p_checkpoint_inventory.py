@@ -243,6 +243,18 @@ class TestPCheckpointSourceRowDispositionRegister(unittest.TestCase):
             "PENDING_GRAPH_REVIEW": 198,
         })
 
+
+    def test_temporal_review_dispositions_are_blocked(self):
+        by_edge = {
+            (row["from_total"], row["to_total"]): row
+            for row in self.rows
+            if row["row_type"] == "transition"
+        }
+        for edge in [("530", "532"), ("559", "562"), ("499", "500"), ("509", "510")]:
+            self.assertEqual(by_edge[edge]["proposed_disposition"], "BLOCKED_ENDPOINT_IDENTITY")
+        self.assertEqual(by_edge[("98", "105")]["proposed_disposition"], "BLOCKED_SEMANTIC_CLASSIFICATION")
+        self.assertEqual(by_edge[("98", "105")]["date"], "net")
+
     def test_special_rows_are_not_promoted_to_incident_contributions(self):
         unmatched = [row for row in self.rows if row["proposed_disposition"] == "UNALLOCATED_AGGREGATE_TRANSITION"]
         self.assertEqual(len(unmatched), 1)
@@ -251,6 +263,36 @@ class TestPCheckpointSourceRowDispositionRegister(unittest.TestCase):
         correction = [row for row in self.rows if row["proposed_disposition"] == "BLOCKED_ENDPOINT_IDENTITY"]
         self.assertEqual(len(correction), 1)
         self.assertEqual((correction[0]["from_total"], correction[0]["to_total"]), ("502", "498"))
+
+
+
+class TestPCheckpointTemporalEndpointCandidateMatrix(unittest.TestCase):
+    """Date comparisons are hints only and invalid date strings remain unknown."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = read_csv("P-CHECKPOINT-TRANSITION-TEMPORAL-ENDPOINT-CANDIDATES-2026-12-22.csv")
+
+    def test_temporal_matrix_covers_all_transitions_and_marks_no_match(self):
+        transition_keys = {row["transition_source_row_key"] for row in self.rows}
+        self.assertEqual(len(transition_keys), 203)
+        no_match = [row for row in self.rows if row["candidate_temporal_relation"] == "NO_NUMERIC_CANDIDATE"]
+        self.assertEqual(len(no_match), 1)
+        self.assertEqual((no_match[0]["from_total"], no_match[0]["to_total"]), ("80", "81"))
+
+    def test_later_as_of_candidates_are_not_treated_as_predecessors(self):
+        rows = [row for row in self.rows if row["candidate_temporal_relation"] == "LATER_AS_OF"]
+        self.assertEqual(
+            {(row["from_total"], row["to_total"]) for row in rows},
+            {("530", "532"), ("559", "562"), ("509", "510")},
+        )
+
+    def test_invalid_net_date_is_not_coerced(self):
+        rows = [row for row in self.rows if row["transition_source_data_row"] == "67"]
+        self.assertTrue(rows)
+        self.assertTrue(all(row["transition_date"] == "net" for row in rows))
+        self.assertTrue(all(row["candidate_temporal_relation"] == "UNKNOWN_DATE" for row in rows))
+
 
 
 

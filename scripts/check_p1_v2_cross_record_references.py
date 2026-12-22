@@ -48,6 +48,10 @@ def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str
             for field, spec in props.items():
                 if field in {primary_key, "record_type"} or not isinstance(spec, dict):
                     continue
+                # timing_assertion.subject_id is a conditional typed reference:
+                # its target family is selected by subject_type, not by one fixed namespace.
+                if family == "timing_assertion" and field == "subject_id":
+                    continue
                 patterns: set[str] = set()
                 def collect(node: Any) -> None:
                     if isinstance(node, dict):
@@ -267,6 +271,8 @@ def resolve_scenario(
             # Never infer reference meaning from a UUID-like value or prefix alone.
             for key, value in node.items():
                 target_type = fixed_reference_fields.get((source_family, key))
+                if source_family == "timing_assertion" and key == "subject_id":
+                    target_type = node.get("subject_type")
                 if target_type is None or not isinstance(value, str) or not value:
                     continue
                 checked += 1

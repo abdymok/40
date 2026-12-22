@@ -1,3 +1,45 @@
+## Authoritative state — 22 December 2026, after freeze, consumer reconciliation and safety prototype
+
+Branch head at this checkpoint: `c254d86408111112927f2c678ccf751ec1bde53a`. PR #384 remains draft/open/unmerged.
+
+### Frozen contract and candidate evidence
+- Maintainer-approved freeze: `P1-V2-FREEZE-2026-12-22-01`; manifest `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json`.
+- Nine schemas, frozen registry, 29-writer transformation catalog and RFC8785-JCS-SHA256-v1 digest implementation are pinned. The registry, catalog and freeze manifest all verify FROZEN.
+- Candidate workflow #14 SUCCESS; artifact ID `17550331494`, run https://github.com/abdymok/40/actions/runs/51066582220 (expires 21 Jan 2027).
+- Candidate counts: 291 incidents, 866 sources, 375 revision annotations, 1,732 legacy mappings (3,264 total). Ten reports: 848 rows; 38 source pins and 13 frozen target-contract pins.
+- Candidate status remains `CANDIDATE_ONLY_NOT_PRODUCTION`; all ten reports are structurally generated/validated, but report-specific acceptance remains NOT_RUN and all reports remain BLOCKED.
+- Source versions=0 and claim-source links=0: external URLs remain metadata-only absent preserved content, immutable locator, digest and defensible capture provenance.
+
+### Consumer reconciliation
+- Exact anti-join: current `40/main` has 291 incidents / D=666; Ladder r3 has 285 / D=658. Six current incidents absent from r3 total D=8; exact IDs and quantities are recorded in the compatibility report.
+- Ladder r3 `accepted_incident_contribution=658` is a legacy consumer assessment, not v2 A. A remains NOT_COMPUTED; do not carry over or infer that value.
+- Black Square production remains pinned to r3 (2,046 marks); its D-based v2 candidate would require 2,054 marks before any separate publication decision. No downstream production repository/page/feed was modified.
+
+### Operational safety evidence
+- Synthetic append-only SQLite tests now cover scoped write authorization, authorization audit-chain integrity, revocation, wrong-scope/expired-grant rejection, atomic rollback, and SQLite backup/restore preserving both event chains and revocation state.
+- These tests pass in the full validation run. This remains a synthetic prototype, not a production storage/authentication adapter or production recovery certification.
+- Existing candidate staging transaction, 3,264-record append/replay/reopen and issue/vocabulary append-only prototypes also pass.
+
+### Current validation at this head
+- Push validation #3704: SUCCESS.
+- PR validation #3705: SUCCESS.
+- GitLab backup #8678: SUCCESS.
+- Black Square r3 desktop/mobile/touch browser checks: SUCCESS.
+- Read-only source preflight: SUCCESS; frozen registry status check now expects FROZEN.
+
+### Gate state
+- G1: schema/DSL freeze CLOSED; source-version/claim-source evidence lineage remains open.
+- G2: 29 canonical field writers approved; mapping execution remains NOT_RUN.
+- G3: 10 reports / 848 rows structurally validated; report-specific acceptance NOT_RUN; BLOCKED pending authorized target-output acceptance.
+- G4: NOT_RUN; Ladder and Black Square v2 adapters/browser tests remain open.
+- G5: synthetic safety prototypes PASS; production adapter, real authorization/revocation, full-graph resolution and production rollback/restore remain NOT_RUN.
+- G6: CLOSED for accepted review scope; no further Credis review.
+- G7: OPEN; no certification, merge or release.
+
+D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical/production data mutation, D/A/P change, public export change, PR merge or release.
+
+---
+
 ## Authoritative current state — freeze approved; compatibility pin corrected — 22 December 2026
 
 Maintainer approved freeze `P1-V2-FREEZE-2026-12-22-01`. The exact nine-schema, registry, 29-writer transformation catalog and RFC8785-JCS-SHA256-v1 digest contract are frozen. Manifest: `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json`. Registry and transformation catalog governance statuses are FROZEN. No schema bytes, paths or semantics changed.

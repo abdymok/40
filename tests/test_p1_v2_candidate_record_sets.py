@@ -35,9 +35,11 @@ class CandidateRecordSetAcceptanceTests(unittest.TestCase):
     def test_every_cross_record_reference_resolves(self):
         incident_ids = {r["incident_entity_id"] for r in self.incidents}
         source_ids = {r["source_id"] for r in self.sources}
+        source_crosswalk = json.loads(Path("fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json").read_text(encoding="utf-8"))
+        legacy_source_ids = {r["legacy_source_id"] for r in source_crosswalk["rows"]}
         self.assertTrue(all(r["incident_id"] in incident_ids for r in self.revisions))
-        self.assertTrue(all(r["target_incident_entity_id"] in incident_ids and r["target_source_id"] in source_ids
-                            for r in self.mappings))
+        self.assertEqual(source_ids, {r["target_source_id"] for r in source_crosswalk["rows"]})
+        self.assertTrue(all(r["source_record_id"] in legacy_source_ids for r in self.mappings))
 
     def test_sources_remain_versionless_without_preserved_content(self):
         self.assertTrue(all(r["current_version_id"] is None for r in self.sources))

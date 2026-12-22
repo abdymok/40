@@ -487,11 +487,12 @@
       "source_pointer_template": "/revision_history/*/source_ids/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "one_to_one",
+      "cardinality": "many_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Nested source-ID items remain represented by the parent raw array; no independent evidence-link mapping is proposed. Each source array item is preserved at the corresponding ordinal within the single presence-aware raw source-ID array capture; no evidence reference is created.",
+      "justification": "Nested legacy source-ID items are grouped into the single parent legacy_source_ids_raw array capture at their original ordinals. Raw preservation only; no typed evidence reference or source relationship is created.",
       "mapping_executed": false,
-      "candidate_target_field": "legacy_source_ids_raw"
+      "candidate_target_field": "legacy_source_ids_raw",
+      "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal"
     },
     {
       "mapping_id": "LMAP-023",
@@ -550,8 +551,10 @@
       "disposition": "provisional",
       "cardinality": "one_to_one",
       "candidate_target_record_family": "timing_assertion",
-      "justification": "Source publication value is date or datetime by its exact source type; explicit null remains raw and creates no invented time. One non-null source publication value yields at most one timing assertion; date versus datetime selects the corresponding value slot, while explicit null is preserved without an assertion.",
-      "mapping_executed": false
+      "justification": "Non-null publication values branch by exact source type: date to date_value, datetime to datetime_value. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.",
+      "mapping_executed": false,
+      "candidate_target_field": null,
+      "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value"
     },
     {
       "mapping_id": "LMAP-028",
@@ -727,11 +730,12 @@
       "source_pointer_template": "/source_ids/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "one_to_one",
+      "cardinality": "many_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Nested source-ID items remain covered by the parent raw-array capture; no independent evidence-link mapping. Each source array item is preserved at the corresponding ordinal within the single presence-aware raw source-ID array capture; no evidence reference is created.",
+      "justification": "Nested legacy source-ID items are grouped into the single parent legacy_source_ids_raw array capture at their original ordinals. Raw preservation only; no typed evidence reference or source relationship is created.",
       "mapping_executed": false,
-      "candidate_target_field": "legacy_source_ids_raw"
+      "candidate_target_field": "legacy_source_ids_raw",
+      "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal"
     },
     {
       "mapping_id": "LMAP-043",
@@ -753,8 +757,10 @@
       "disposition": "provisional",
       "cardinality": "one_to_one",
       "candidate_target_record_family": "timing_assertion",
-      "justification": "Publication time requires date-versus-datetime branching and null preservation; no midnight or timezone is invented. One non-null source publication value yields at most one timing assertion; date versus datetime selects the corresponding value slot, while explicit null is preserved without an assertion.",
-      "mapping_executed": false
+      "justification": "Non-null publication values branch by exact source type: date to date_value, datetime to datetime_value. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.",
+      "mapping_executed": false,
+      "candidate_target_field": null,
+      "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value"
     },
     {
       "mapping_id": "LMAP-045",

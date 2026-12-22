@@ -847,9 +847,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "05a7bff203718ee5a2a903e8a9819a43d4d30dbf",
+      "commit": "f15852a7ae829752572f2a938b28ccbdee083eb4",
       "path": "fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
-      "blob_sha": "d5fd1a2d69e9ea6056700655b661c21d9ab9da24",
+      "blob_sha": "edd462f7d6b070d4a4a5effa26f3748227782ec0",
       "status": "PROPOSED"
     }
   ]

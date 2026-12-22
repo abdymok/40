@@ -3,6 +3,13 @@
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 
+## 22 December update — fixture inventory reconciled and CI verified
+
+The 24-scenario ten-report fixture pack is now named `ten-migration-report-schema-fixtures-v0.2.0-proposed.json`, matching its `fixture_pack_version=0.2.0-proposed` metadata. The four added scenarios cover historical-P approximate/withdrawn checkpoints, positive-quantity removals, missing qualifiers and negative-quantity rejection. The old v0.1.0 filename was removed after byte-for-byte verification of the renamed copy.
+
+A proposal-branch inventory test now checks the 24 unique contiguous IDs, baseline 20-case structure, four v0.2.0 historical-P additions, version metadata and unchanged `execution_status=NOT_RUN`. GitHub Actions run #2561 (`50971628902`) passed all 50 steps, including this new inventory test and all five existing migration-audit suites. This test validates fixture inventory only; it does not execute the 24 report acceptance scenarios, generate RPT JSON outputs or authorize migration.
+
+
 This is the current breadcrumb for the report tranche. Do not repeat the completed report work or treat narrative preparation as a machine acceptance PASS.
 
 ### Current source-state distinctions
@@ -36,7 +43,7 @@ RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not
 ### Current branch and review boundary
 - Proposal-branch P609→P616 regression suite: workflow #25 / run `50970419724` passed; the integrated full ledger workflow #2541 also passed all 49 steps, including all five migration-audit test suites.
 - Proposal-branch P inventory: 227 rows in the 22 Dec extension; the 21 Dec main-branch 223-row inventory remains preserved as the predecessor through P609.
-- Report-schema fixture pack: 24 fixtures (`MRPT-001`–`MRPT-024)); contract text previously said 20, and JSON metadata version 0.2.0 conflicts with the v0.1.0 filename. This is an open freeze dependency.
+- Report-schema fixture pack: 24 fixtures (`MRPT-001`–`MRPT-024`), correctly versioned as v0.2.0. The inventory/version regression test passed in workflow #2561 (50/50 steps). All 24 acceptance scenarios remain `NOT_RUN`; the inventory test does not execute them.
 
 - PR #383 remains open, draft and unmerged; it carries the migration-contract branch.
 - PR #384 remains open, draft and unmerged; its base is the PR #383 head branch. Do not merge either PR or publish v2 outputs without the remaining gates and explicit authorization.
@@ -49,7 +56,7 @@ RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not
 
 1. Freeze the ten-report JSON envelope and each RPT row schema, required/optional fields, canonical serialization and digest profile.
 2. Implement the deterministic report acceptance runner; the ten narrative reports are prepared, but machine-readable RPT-01 through RPT-10 outputs/acceptance remain NOT_RUN.
-3. Resolve the report-schema fixture mismatch: the proposed fixture file contains 24 cases, not the 20 stated in the contract, and its JSON metadata says 0.2.0 while its filename says v0.1.0.
+3. Implement and run the deterministic ten-report acceptance runner against all 24 v0.2.0 fixtures; their expected outcomes remain specifications, not test results.
 4. Execute the separate 70 synthetic migration acceptance scenarios; they remain NOT_RUN.
 5. Obtain independent review of the itemized P609→P616 bridge and retain the unresolved cumulative historical P cases.
 6. Complete the four RPT-10 untested compatibility items, including current Black Square r3 browser/touch validation.

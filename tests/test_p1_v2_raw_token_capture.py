@@ -3,7 +3,7 @@ import unittest
 
 from scripts.p1_v2_raw_token_capture import (
     RawTokenCaptureError,
-    capture_json_pointer,
+    capture_json_pointer, capture_json_pointers,
 )
 
 
@@ -16,6 +16,25 @@ class RawTokenCaptureTests(unittest.TestCase):
             source_file_path="fatality-ledger/incidents.json",
             source_record_id="INC-001",
         )
+
+    def test_multi_pointer_capture_matches_single_pointer_results(self):
+        raw = b'{"revision_history":[{"reason":"x","revision_type":null,"source_ids":[]}]}' 
+        requests = [
+            {"pointer": "/revision_history/0/reason", "source_record_id": "INC-001"},
+            {"pointer": "/revision_history/0/revision_type", "source_record_id": "INC-001"},
+            {"pointer": "/revision_history/0/source_ids", "source_record_id": "INC-001"},
+            {"pointer": "/revision_history/0/recorded_at", "source_record_id": "INC-001"},
+        ]
+        batch = capture_json_pointers(
+            raw, requests,
+            source_commit="e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            source_file_path="fatality-ledger/incidents.json",
+        )
+        single = [
+            self.capture(raw, item["pointer"])
+            for item in requests
+        ]
+        self.assertEqual(batch, single)
 
     def test_present_empty_string_preserves_exact_token_and_empty_value(self):
         raw = b'{ "revision_history": [{"reason": ""}] }'

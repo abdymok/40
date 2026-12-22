@@ -89,6 +89,19 @@ CREATE TABLE IF NOT EXISTS current_release (
 );
 INSERT OR IGNORE INTO current_release(singleton, release_id, event_id)
 VALUES (1, NULL, NULL);
+CREATE TRIGGER IF NOT EXISTS current_release_requires_durable_release
+BEFORE UPDATE OF release_id, event_id ON current_release
+WHEN NEW.release_id IS NOT NULL AND NOT EXISTS (
+    SELECT 1 FROM releases r
+    JOIN artifact_blobs a ON a.artifact_sha256 = r.artifact_sha256
+    JOIN publication_events e ON e.event_id = r.committed_event_id
+    WHERE r.release_id = NEW.release_id
+      AND e.event_id = NEW.event_id
+)
+BEGIN SELECT RAISE(ABORT, 'public release pointer requires durable artifact, release record and commit event'); END;
+CREATE TRIGGER IF NOT EXISTS current_release_no_delete
+BEFORE DELETE ON current_release
+BEGIN SELECT RAISE(ABORT, 'current release singleton cannot be deleted'); END;
 """
 
 

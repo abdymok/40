@@ -108,3 +108,12 @@ The 50-row disposition register now links `P1-V2-MAPPING-TARGET-WRITE-COLLISION-
 Before G1 can close, choose one canonical writer per target field and encode flattened/nested alternate views as no-write provenance assertions. The recommendation in the audit is to use flattened child-family views as canonical target writers, with original nested arrays retained for expansion and byte provenance. This recommendation is not approved. Current plan/schema lacks an explicit projection-assertion role and canonical mapping reference; add these and a collision validator before confirming mappings.
 
 The proposed `legacy_mapping` schema now permits provisional target records without fabricated approval, requires a non-empty approval reference for confirmed targets, and enforces cardinality/group/rule conditions including `one_to_many_variable` and unmapped consistency. A synthetic test validates all 50 mapping rows as provisional record shapes; this creates no production records.
+
+
+## 22 December 2026 — target-write collision gate closed
+
+The maintainer approved and the branch implements the canonical-writer policy. The 16 nested/flattened projection groups now have exactly one canonical writer; alternate views are no-write assertions. LMAP-012/024 are expansion-only; LMAP-022/042 are parent-array grouping assertions; embedded supports labels are written only on source records. Nested publication-time LMAP-027 is ASSERT_ONLY against canonical LMAP-044. The proposed governance schema and projection validator enforce these rules.
+
+Closed: projection-policy decision and proposal-only implementation; duplicate-write prevention across the 16 projection groups.
+
+Still open: per-field semantic approval; complete target-specific transformation specifications and pinned test/evidence references; source-version and claim/source-link lineage; actual incident/source/annotation ID allocation (policy approved, execution separately gated); target-record construction; production migration; release/report acceptance. All 50 mappings remain PROVISIONAL. Do not repeat source capture or the 70 synthetic scenario suite unless an input or acceptance contract changes.

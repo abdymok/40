@@ -968,3 +968,14 @@ Next bounded work: implement and test the deterministic derivation helper agains
 - The mapping schema correction (nullable approval for provisional targets, confirmed requires approval, cardinality/group/rule constraints, unmapped status/cardinality consistency) is implemented proposal-only. The 50-row synthetic provisional record-shape test is in CI.
 - Latest completed full push #3466: PASS, 109 steps; PR #3467: PASS; GitLab backup #8521: SUCCESS at `2b1696f7c8c24f1225794777f6b01a4486295b61`.
 - No mapping records or target records generated; no IDs allocated; no schema freeze, canonical change, D/A/P change, merge or migration.
+
+
+## Canonical-writer decision implemented — 22 December 2026
+
+Maintainer approval received for the projection policy. The proposal-only mapping plan now contains 16 projection groups with exactly one canonical writer each. Seventeen nested scalar/object rows are no-write source-projection assertions; LMAP-022/042 are no-write ordinal assertions against LMAP-041. LMAP-012/024 are expansion-only. Support labels are written only on expanded source records. Nested publication-time LMAP-027 is assertion-only against LMAP-044.
+
+New validator: `scripts/check_p1_v2_mapping_projection_contract.py`; tests: `tests/test_p1_v2_mapping_projection_contract.py`. It checks 50-row coverage, 16 canonical writers, 19 assertion members, 2 expansions, 21 total no-field-write rows, 29 field writers, and rejects duplicate canonical writes or target pointers on assertion rows. Target-path verification resolves 29 actual writer paths; no-write rows are counted separately. Governance schema and 50-row synthetic schema tests were extended for these roles.
+
+The first full push after implementation exposed one interaction with the existing publication-time guard: nested LMAP-027 still needed to be recognised as ASSERT_ONLY against LMAP-044. That guard was corrected and a focused regression test added. The corrected full validation is pending at this checkpoint.
+
+This closes the projection collision decision and proposal-only implementation gate only. It does not approve any mapping row. All 50 remain PROVISIONAL. Remaining work: per-field semantic/evidence/test/approval package and source-version/claim lineage. No IDs allocated, no target records generated, no production migration, no canonical mutation, no D/A/P change, no PR merge.

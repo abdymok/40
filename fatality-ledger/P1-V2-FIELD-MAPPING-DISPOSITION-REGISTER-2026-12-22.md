@@ -177,3 +177,10 @@ The raw-token task is closed. The remaining G1 work is semantic and governance-r
 The complete 17-pair audit and recommended canonical writer policy are recorded in `P1-V2-MAPPING-TARGET-WRITE-COLLISION-AUDIT-2026-12-22.md`. The key finding: the `revision` and `source` families are flattened views of the same pinned `incidents.json` nested arrays, not independent source files. Fifteen same-value pairs currently propose the same target field; two support-label pairs propose separate incident/source capture collections. The identity anchors LMAP-012/013/019/039 and LMAP-024/025 also need a single-writer contract.
 
 Recommended policy: keep incident nested arrays as the expansion and byte-provenance source; use flattened `revision` and `source` child families as the canonical target writers; convert the paired nested child mappings into no-write provenance assertions. Preserve support labels only on expanded source records. This is a recommendation, not an approval. The current plan/schema cannot express no-write projection assertions; add an explicit assertion role, canonical mapping reference and zero-target-write validation before confirming any of the 17 pairs. All 50 remain PROVISIONAL.
+
+
+## 11. Approved projection policy applied — 22 December 2026
+
+The maintainer approved the canonical-writer recommendation. The plan now has 16 projection groups, 16 canonical writers and 19 no-write assertion members. LMAP-013/014–021 and LMAP-026–033 are source-projection assertions; LMAP-022/042 are parent-array ordinal assertions against LMAP-041. LMAP-012/024 are expansion-only. Embedded support labels are written only on the expanded source record (LMAP-048/049); LMAP-031/032 retain incident-nested provenance without target writes. Nested publication-time LMAP-027 asserts against canonical LMAP-044.
+
+The new projection contract validator checks exact group membership, canonical references, no-write roles and support-label ownership. The path verifier resolves 29 actual target-field writes; 21 rows have no target-field write. All 50 source templates remain accounted for. No row is approved or executed: all 50 remain PROVISIONAL.

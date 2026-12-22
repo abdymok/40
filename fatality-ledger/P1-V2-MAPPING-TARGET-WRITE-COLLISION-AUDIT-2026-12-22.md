@@ -87,3 +87,24 @@ This should be tested against all 17 pairs and the two identity-anchor groups. I
 ## 7. Next bounded action
 
 Obtain one maintainer decision on the canonical writer policy in §4. Then implement the no-write projection role, its cross-row collision validator and 17-pair tests as a proposal-only change. Do not reopen source extraction, pointer resolution, identity derivation or the 70 synthetic acceptance suite unless inputs or contracts change.
+
+
+## 8. Maintainer decision and implemented proposal-only policy — 22 December 2026
+
+The maintainer approved the canonical-writer recommendation. The plan applies it consistently:
+
+- Flattened `revision` and `source` child-family mappings are the sole canonical target writers for 16 overlapping projection groups.
+- Incident-nested duplicate views are `source_projection_assertion` rows with `ASSERT_ONLY`, an explicit projection-group ID and a reference to the canonical mapping-plan row. They retain their original source family and JSON Pointer.
+- LMAP-013 is an identity projection assertion against canonical LMAP-039; it no longer writes a second `legacy_revision_id`.
+- LMAP-022 and LMAP-042 remain parent-array ordinal assertions against the single LMAP-041 parent-array capture. They create no target fields or evidence links.
+- LMAP-012 and LMAP-024 are `EXPANSION_ONLY`: they describe child-record expansion, not target-field writes.
+- Embedded `supports` labels are written only by source-family LMAP-048/049 to source `legacy_field_captures`; incident-nested LMAP-031/032 are no-write assertions.
+- The nested `published_at` projection LMAP-027 is ASSERT_ONLY against canonical LMAP-044; it does not independently write a source field or create a timing assertion.
+
+The proposal contains 16 explicit projection groups, 16 canonical writers, 19 assertion members, 2 collection expansions and 2 parent-array grouping assertions. Across all 50 mapping rows this yields 29 field-writing rows and 21 no-field-write rows. All 50 source templates remain covered. Only 29 rows declare candidate target-field pointers because assertion and expansion rows do not write individual fields.
+
+The read-only projection validator enforces exact group membership, one canonical writer per group, zero target fields on assertions/expansions, source-only support-label ownership, and the approved parent-array relationship. It fails closed on a second writer, a broken canonical reference or an assertion carrying a target pointer. The target-path verifier resolves the 29 actual writer paths and separately accounts for 21 no-field-write rows.
+
+The governance schema represents `source_projection_assertion`, `parent_array_grouping_assertion` and `collection_expansion` records with zero proposed target writes, explicit policy and canonical-plan references. The 50-row synthetic schema test exercises all roles. All 50 mappings remain PROVISIONAL; this is not field-level approval or production migration authorization.
+
+No extraction, raw-token capture, identity derivation, target generation or D/A/P work was repeated. The pinned evidence and prior 70-scenario suite remain unchanged.

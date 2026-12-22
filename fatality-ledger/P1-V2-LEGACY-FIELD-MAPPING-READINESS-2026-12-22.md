@@ -202,3 +202,12 @@ The 50-row working disposition is consolidated in `P1-V2-FIELD-MAPPING-DISPOSITI
 The embedded support-label ownership check is recorded in §7: LMAP-031/032 remain incident-level raw captures for now because the original nested pointers are explicitly permitted by the incident schema. The source schema's separate `/supports` captures apply to source-family records. No dual-write is proposed; the semantic owner remains open pending a bounded decision.
 
 Latest code-level checks: allocator hardening push #3422 PASS; PR #3423 PASS; GitLab backup #8493 SUCCESS. Support-ownership regression tests and the complete PR validation #3430 PASS at `934a0419e4199d9e8694d38a4d7f2039e1fd3720`; GitLab backup #8499 SUCCESS. The disposition register added afterward is documentation only. No target IDs or records were generated.
+
+
+## Projection ownership decision — approved and implemented, 22 December 2026
+
+Maintainer approved one canonical writer per overlapping nested/flattened source-value group. Flattened revision/source child-family rows are canonical writers; nested incident views are `ASSERT_ONLY` source-projection assertions. LMAP-013 is an identity projection assertion against LMAP-039. LMAP-022/042 are ordinal grouping assertions against parent capture LMAP-041. LMAP-012/024 are expansion-only and do not write a field. Embedded support labels are written only to source legacy captures, never incident captures. Nested publication-time LMAP-027 is ASSERT_ONLY against LMAP-044 and creates no timing assertion.
+
+The proposal-only implementation defines 16 projection groups, 16 canonical writers, 19 assertion members, 2 expansions, 21 no-field-write rows and 29 field-writing rows. The projection validator rejects a second writer or a target pointer on any no-write row. The governance schema can represent these records with zero proposed target writes. The target-path verifier checks the 29 actual target-field writes; the remaining 21 rows are explicitly non-field-write operations.
+
+This closes the projection collision decision and implementation gate only. The 50 mappings remain PROVISIONAL. Per-field approvals, target-specific transformation specs/test/evidence references, and source-version/claim lineage remain open. No IDs or target records were generated.

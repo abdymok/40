@@ -173,6 +173,28 @@ def _int_value(value: Any, label: str) -> int:
         raise PreflightError(f"{label} must be a non-negative integer; got {value!r}")
     return value
 
+def _residual_revision_proposal_status(proposal_rows, gap_ids):
+    """Check approved review-register state without treating it as a source-ledger write."""
+    proposal_ids = {row.get("revision_id") for row in proposal_rows}
+    return {
+        "all_ids_match_gap_register": proposal_ids == gap_ids,
+        "review_register_approved_only": all(
+            row.get("disposition_state") == "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY"
+            for row in proposal_rows
+        ),
+        "source_register_states_unchanged": all(
+            row.get("source_register_status") ==
+            "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION"
+            for row in proposal_rows
+        ),
+        "evidence_review_status_consistent": all(
+            row.get("source_evidence_review") ==
+            ("NOT_REVIEWED_IN_THIS_TRANCHE" if row.get("revision_index") == "0"
+             else "EVIDENCE_REVIEWED_SUPPORTED") for row in proposal_rows
+        ),
+    }
+
+
 def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectations=None):
     root, out = Path(repo_root).resolve(), Path(output_dir).resolve()
     expected = dict(DEFAULT_EXPECTATIONS if expectations is None else expectations)
@@ -324,27 +346,12 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         revision_sets_disjoint, revision_sets_exhaustive,
         source_initial_covered, source_later_covered,
     ))
-    proposal_ids_match_gap_register = proposal_ids == gap_ids
-    proposal_review_register_approved = all(
-        row.get("disposition_state") == "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY"
-        for row in proposal_rows
-    )
-    source_register_states_unchanged = all(
-        row.get("source_register_status") ==
-        "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION"
-        for row in proposal_rows
-    )
-    proposal_evidence_review_consistent = all(
-        row.get("source_evidence_review") ==
-        ("NOT_REVIEWED_IN_THIS_TRANCHE" if row.get("revision_index") == "0"
-         else "EVIDENCE_REVIEWED_SUPPORTED") for row in proposal_rows
-    )
-    proposal_status_ok = all((
-        proposal_ids_match_gap_register,
-        proposal_review_register_approved,
-        source_register_states_unchanged,
-        proposal_evidence_review_consistent,
-    ))
+    proposal_status = _residual_revision_proposal_status(proposal_rows, gap_ids)
+    proposal_ids_match_gap_register = proposal_status["all_ids_match_gap_register"]
+    proposal_review_register_approved = proposal_status["review_register_approved_only"]
+    source_register_states_unchanged = proposal_status["source_register_states_unchanged"]
+    proposal_evidence_review_consistent = proposal_status["evidence_review_status_consistent"]
+    proposal_status_ok = all(proposal_status.values())
     initial_through_609 = [
         row for row in proposal_rows if row.get("revision_index") == "0"
         and row.get("P_membership_disposition") == "ALREADY_REPRESENTED_THROUGH_P609"

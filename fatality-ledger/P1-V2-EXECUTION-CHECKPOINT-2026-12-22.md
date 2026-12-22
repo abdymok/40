@@ -1,4 +1,13 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### Revision-annotation raw metadata preservation and full validation — 22 December
+
+- Proposed `revision_annotation` now has four distinct required presence-aware raw captures: `legacy_recorded_at_raw`, `legacy_reason_raw`, `legacy_revision_type_raw`, and `legacy_source_ids_raw`. They use the shared `raw_value_capture` shape and remain distinct from v2 `recorded_at`, `proposed_revision_kind`, and typed `evidence_refs`.
+- Schema-family coverage test asserts the four required fields and semantic separation. A follow-on schema validation test constructs a revision annotation with present, explicit-null, absent and present-empty-array states, and negative controls for invalid state/value combinations.
+- GitHub Actions PR #3039 (run ID `51008190886`) SUCCESS, 85/85; GitHub Actions push #3038 (run ID `51008179052`) SUCCESS, 87/87; GitLab backup #8256 (run ID `51008179128`) SUCCESS.
+- Latest full report set regenerated and validated: 10/10 reports, 844 rows, 34 verified source pins and nine proposed-schema pins; zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `afa258f600a5dd19a7b162b302e9b1782cdd0973719e799621cf29a00ef2b922`; artifact `17524738108`.
+- D=666; P=616 published through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten report candidates remain blocked and acceptance not run; migration gate BLOCKED; certification NOT_RUN. No v2 target records generated; no production data mutated.
+- The raw metadata omission is closed at the proposed-schema level only. Target schema approval/freeze, source-to-target field pointers and cardinalities, mapping approval, transformation DSL and target generation remain open. No mapping is confirmed or executed.
+
 ### Residual proposal exact-identity tests and full validation — 22 December
 
 - Added exact tests for all five accepted P609→P616 bridge incident identities and quantities (1, 2, 1, 2, 1 = +7), with the 37 identities already in P through P609 left without a new increment.

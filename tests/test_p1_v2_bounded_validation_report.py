@@ -30,6 +30,10 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertIn("full_history_and_lineage_validation", config["checks_not_run"])
         self.assertIn("migration_certification_and_rollback", config["checks_not_run"])
         self.assertIn("canonical_vocabulary_manifest_digest_verification", config["checks_not_run"])
+        self.assertIn("deterministic_full_validation_result_digest", config["checks_not_run"])
+        self.assertIn("canonical_json_digest_profile_fixture_execution", config["checks_required"])
+        self.assertIn("validation_run_report_digest_computation", config["executed_checks"])
+        self.assertIn("scripts/p1_v2_digest.py", config["fixed_source_paths"])
 
 
 if __name__ == "__main__":

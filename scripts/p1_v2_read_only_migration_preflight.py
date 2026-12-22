@@ -324,16 +324,27 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         revision_sets_disjoint, revision_sets_exhaustive,
         source_initial_covered, source_later_covered,
     ))
-    proposal_status_ok = (
-        proposal_ids == gap_ids
-        and all(row.get("disposition_state") == "PROPOSED_NOT_APPLIED" for row in proposal_rows)
-        and all(row.get("source_register_status") ==
-                "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION"
-                for row in proposal_rows)
-        and all(row.get("source_evidence_review") ==
-                ("NOT_REVIEWED_IN_THIS_TRANCHE" if row.get("revision_index") == "0"
-                 else "EVIDENCE_REVIEWED_SUPPORTED") for row in proposal_rows)
+    proposal_ids_match_gap_register = proposal_ids == gap_ids
+    proposal_review_register_approved = all(
+        row.get("disposition_state") == "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY"
+        for row in proposal_rows
     )
+    source_register_states_unchanged = all(
+        row.get("source_register_status") ==
+        "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION"
+        for row in proposal_rows
+    )
+    proposal_evidence_review_consistent = all(
+        row.get("source_evidence_review") ==
+        ("NOT_REVIEWED_IN_THIS_TRANCHE" if row.get("revision_index") == "0"
+         else "EVIDENCE_REVIEWED_SUPPORTED") for row in proposal_rows
+    )
+    proposal_status_ok = all((
+        proposal_ids_match_gap_register,
+        proposal_review_register_approved,
+        source_register_states_unchanged,
+        proposal_evidence_review_consistent,
+    ))
     initial_through_609 = [
         row for row in proposal_rows if row.get("revision_index") == "0"
         and row.get("P_membership_disposition") == "ALREADY_REPRESENTED_THROUGH_P609"
@@ -421,12 +432,17 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
     checks.append({"check_id": "PINNED_SOURCE_REVISION_POPULATION_RECONCILIATION",
         "expected": revision_population_expected, "actual": revision_population_actual,
         "result": "PASS" if revision_population_ok else "FAIL"})
-    checks.append({"check_id": "RESIDUAL_REVISION_PROPOSAL_PRESERVES_SOURCE_STATUS",
+    checks.append({"check_id": "RESIDUAL_REVISION_APPROVAL_PRESERVES_CANONICAL_SOURCE_STATUS",
         "expected": {"proposal_rows": expected["revision_disposition_proposal_rows"],
-                     "all_ids_match_gap_register": True, "all_rows_proposed_not_applied": True},
+                     "all_ids_match_gap_register": True,
+                     "review_register_approved_only": True,
+                     "source_register_states_unchanged": True,
+                     "evidence_review_status_consistent": True},
         "actual": {"proposal_rows": len(proposal_rows),
-                   "all_ids_match_gap_register": proposal_ids == gap_ids,
-                   "all_rows_proposed_not_applied": proposal_status_ok},
+                   "all_ids_match_gap_register": proposal_ids_match_gap_register,
+                   "review_register_approved_only": proposal_review_register_approved,
+                   "source_register_states_unchanged": source_register_states_unchanged,
+                   "evidence_review_status_consistent": proposal_evidence_review_consistent},
         "result": "PASS" if proposal_status_ok else "FAIL"})
     checks.append({"check_id": "FIRST_HISTORY_P_MEMBERSHIP_CROSSWALK",
         "expected": {"through_P609": 37 if proposal_rows else 0,
@@ -482,8 +498,10 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         },
         "residual_revision_proposal": {
             "proposal_rows": len(proposal_rows),
-            "all_ids_match_gap_register": proposal_ids == gap_ids,
-            "source_register_states_unchanged": proposal_status_ok,
+            "all_ids_match_gap_register": proposal_ids_match_gap_register,
+            "review_register_approved_only": proposal_review_register_approved,
+            "source_register_states_unchanged": source_register_states_unchanged,
+            "evidence_review_status_consistent": proposal_evidence_review_consistent,
             "initial_through_P609": len(initial_through_609),
             "initial_in_P609_to_P616_bridge": len(initial_bridge),
             "P609_to_P616_bridge_delta": sum(proposal_bridge_map.values()),

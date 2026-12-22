@@ -268,3 +268,232 @@ def make_report(report_type, report_id, run_id, generated_at, rows, totals,
         },
     })
     return report
+
+
+def generate(repo_root: Path, audit_commit: str, output_dir: Path):
+    generated_at = subprocess.run(
+        ["git", "-C", str(repo_root), "show", "-s", "--format=%cI", audit_commit],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True, text=True,
+    ).stdout.strip()
+    run_id = f"P1V2-{SOURCE_COMMIT[:12]}-{audit_commit[:12]}"
+    pinned, raw, refs = [], {}, {}
+    for commit, paths, role in [
+        (BASELINE_COMMIT, BASELINE_PATHS, "baseline_snapshot"),
+        (SOURCE_COMMIT, CURRENT_PATHS, "current_main_source"),
+        (audit_commit, list(AUDIT_CSVS.values()) + list(AUDIT_DOCS.values()) + [REPORT_CONTRACT], "migration_audit_evidence"),
+    ]:
+        for path in paths:
+            pin, data = make_pin(repo_root, commit, path, role)
+            pinned.append(pin)
+            key = f"{commit[:12]}:{path}"
+            raw[key] = data
+            refs[path if role != "baseline_snapshot" and role != "current_main_source" else f"{role}:{path}"] = pin_id(pin)
+
+    schema_pins = []
+    for path in SCHEMA_PATHS:
+        pin, data = make_pin(repo_root, audit_commit, path, "proposed_target_schema")
+        pinned.append(pin)
+        raw["schema:" + path] = data
+        refs["schema:" + path] = pin_id(pin)
+        schema_pins.append({
+            "artifact_role": "proposed_schema_registry" if "registry" in path else "proposed_record_schema",
+            "version": "0.1.0-proposed" if "registry" in path else "1.0-proposed",
+            "commit": audit_commit,
+            "content_digest": "sha256:" + hashlib.sha256(data).hexdigest(),
+        })
+    pins = sorted(pinned, key=lambda p: (p["path"], p["commit"]))
+    incidents = json.loads(raw[f"{SOURCE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
+    baseline_incidents = json.loads(raw[f"{BASELINE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
+    by_id = {i["incident_id"]: i for i in incidents}
+    revision_map = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_map']}"])
+    null_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['null_dates']}"])
+    partial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['partial']}"])
+    p_inventory = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_inventory']}"])
+    p_bridge = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_bridge']}"])
+    event_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['event_dates']}"])
+    initial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['initial_records']}"])
+    delayed = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['delayed_timing']}"])
+    compatibility = parse_compatibility_table(
+        raw[f"{audit_commit[:12]}:{AUDIT_DOCS['compatibility']}"].decode("utf-8"),
+        refs[AUDIT_DOCS["compatibility"]],
+    )
+
+    # RPT-01: exact Git blob and byte pins for before/after sources and audit inputs.
+    pin_rows = []
+    for index, pin in enumerate(pins, 1):
+        row = row_base("pin", f"PIN-{index:03d}", [pin_id(pin)])
+        row.update({
+            "row_status": "preserved", "artifact_role": pin["artifact_role"],
+            "repository": pin["repository"], "commit": pin["commit"], "path": pin["path"],
+            "blob_sha": pin["blob_sha"], "byte_sha256": pin["byte_sha256"],
+            "byte_length": pin["byte_length"], "retrieved_at": generated_at,
+            "retrieval_status": "retrieved",
+            "recorded_source_scope": pin["artifact_role"],
+            "notes": "Pinned immutable Git object; no source content was modified.",
+        })
+        pin_rows.append(row)
+
+    # RPT-02: preserve all current-main incidents; no target identity is invented.
+    incident_rows = []
+    for incident in incidents:
+        iid = incident["incident_id"]
+        source_ids = source_ids_for_incident(incident)
+        row = row_base("incident", "INC-" + iid, [
+            refs["current_main_source:fatality-ledger/incidents.json"],
+            *[f"source:{sid}" for sid in source_ids],
+        ])
+        row.update({
+            "row_status": "preserved", "legacy_incident_id": iid,
+            "target_incident_id": None, "identity_disposition": "not_migrated",
+            "legacy_record_digest": "sha256:" + hashlib.sha256(canonical_json_bytes(incident)).hexdigest(),
+            "target_record_digest": None,
+            "related_source_refs": [f"source:{sid}" for sid in source_ids],
+            "related_claim_refs": [], "related_issue_refs": [],
+            "reason": "Legacy incident and source/revision lineage preserved in the pinned source manifest; v2 transformation has not run.",
+        })
+        incident_rows.append(row)
+
+    # RPT-03: exactly the 69 non-initial revisions in the 318-row review population.
+    revision_rows = []
+    event_revision_ids = {r["revision_id"] for r in event_dates}
+    for index, crosswalk in enumerate(revision_map, 1):
+        if crosswalk.get("revision_index") == "0":
+            continue
+        iid, rid = crosswalk["incident_id"], crosswalk["revision_id"]
+        incident = by_id[iid]
+        revision = next((r for r in incident.get("revision_history", []) if r.get("revision_id") == rid), {})
+        source_ids = split_refs(crosswalk.get("source_ids"))
+        row = row_base("revision", f"REV-{index:03d}-{rid}", [
+            refs[AUDIT_CSVS["revision_map"]],
+            refs["current_main_source:fatality-ledger/incidents.json"],
+            *[f"source:{sid}" for sid in source_ids],
+        ])
+        kind = crosswalk.get("candidate_revision_kind") or None
+        row.update({
+            "row_status": "preserved", "legacy_revision_id": rid, "legacy_incident_id": iid,
+            "source_row_pin": refs[AUDIT_CSVS["revision_map"]],
+            "raw_old_value": revision.get("old_value"), "raw_new_value": revision.get("new_value"),
+            "raw_effective_value": revision.get("ledger_effective_at"),
+            "proposed_revision_kind": kind,
+            "mapping_status": "blocked" if kind == "manual_type_review" else "provisional",
+            "evidence_refs": [f"source:{sid}" for sid in source_ids],
+            "rationale": crosswalk.get("reason") or "Candidate classification retained without final v2 mapping approval.",
+            "review_ref": refs[AUDIT_CSVS["revision_status"]],
+            "event_date_crosswalk_ref": f"event-date:{rid}" if rid in event_revision_ids else None,
+        })
+        revision_rows.append(row)
+
+    # RPT-04: all 61 null effective-date records, with null preserved as null.
+    null_rows = []
+    disposition_map = {
+        "established_historical_exclusion": "established_exclusion",
+        "interim_or_superseded_toll": "interim_or_superseded",
+        "downward_correction": "downward_correction",
+        "historical_membership_indeterminate": "p_membership_indeterminate",
+        "event_date_correction": "event_date_correction",
+        "provisional_zero_placeholder": "zero_count_placeholder",
+    }
+    for index, item in enumerate(null_dates, 1):
+        classification = item.get("reviewed_classification", "")
+        iid, rid = item["incident_id"], item["revision_id"]
+        sources = split_refs(item.get("source_ids"))
+        row = row_base("nullDate", f"NULL-EFFECTIVE-{index:03d}-{rid}", [
+            refs[AUDIT_CSVS["null_dates"]], refs["current_main_source:fatality-ledger/incidents.json"],
+            *[f"source:{sid}" for sid in sources],
+        ])
+        row.update({
+            "row_status": "preserved", "legacy_row_id": rid, "legacy_incident_id": iid,
+            "raw_effective_value": None, "evidence_refs": [f"source:{sid}" for sid in sources],
+            "disposition": disposition_map.get(classification, "unresolved"),
+            "mapping_status": "confirmed" if "RECONCILED" in item.get("review_status", "") else "provisional",
+            "rationale": (classification + ": " + (item.get("review_basis") or "") + " " +
+                          (item.get("original_reason") or "")).strip(),
+            "issue_ref": f"issue:P-membership:{iid}" if classification == "historical_membership_indeterminate" else None,
+            "event_date_crosswalk_ref": f"event-date:{rid}" if classification == "event_date_correction" else None,
+        })
+        null_rows.append(row)
+
+    # RPT-05: preserve the nine partial-inclusion candidates without forcing indeterminate membership.
+    partial_rows = []
+    for index, item in enumerate(partial, 1):
+        documented = int(item.get("D_documented") or 0)
+        included = int(item.get("checkpoint_review_P_included") or 0)
+        excluded = int(item.get("checkpoint_review_excluded") or 0)
+        indeterminate = int(item.get("checkpoint_review_indeterminate") or 0)
+        unreconciled = int(item.get("checkpoint_review_unreconciled") or 0)
+        is_indeterminate = indeterminate > 0 or "indeterminate" in item.get("checkpoint_review_status", "")
+        membership = "indeterminate" if is_indeterminate else (
+            "partial" if included > 0 and excluded > 0 else
+            "full" if included + excluded == documented else "pending"
+        )
+        row = row_base("partial", f"PARTIAL-{index:03d}-{item['incident_id']}", [
+            refs[AUDIT_CSVS["partial"]], refs[AUDIT_CSVS["p_inventory"]],
+            *[f"revision:{rid}" for rid in split_refs(item.get("revision_ids"))],
+        ])
+        row.update({
+            "row_status": "preserved", "candidate_id": f"partial-candidate:{item['incident_id']}",
+            "incident_ref": "legacy-incident:" + item["incident_id"],
+            "d_snapshot_ref": "D-snapshot:" + SOURCE_COMMIT,
+            "documented_deaths_quantity": documented,
+            "included_public_minimum_quantity": None if is_indeterminate else included,
+            "outside_public_minimum_quantity": None if is_indeterminate else excluded + unreconciled,
+            "membership_status": membership, "evidence_boundary_ref": "P-checkpoint:P609",
+            "rationale": (item.get("checkpoint_review_basis") or "") + " " + (item.get("export_notes") or ""),
+        })
+        partial_rows.append(row)
+
+    # RPT-06: historical checkpoint anchors and transitions plus six component-level bridge rows.
+    p_checkpoints, p_components = [], []
+    for index, item in enumerate(p_inventory, 1):
+        if item.get("row_type") == "checkpoint_anchor":
+            total = int(item["to_total"])
+            match = re.search(r"(?:≥|≈|~)\s*\d+", item.get("notes", ""))
+            raw_total = match.group(0) if match else str(total)
+            qualifier = "at_least" if raw_total.startswith("≥") else "approximate" if raw_total.startswith(("≈", "~")) else "exact"
+            rec = item.get("reconciliation_status", "")
+            composition = "partial" if "partial" in rec else "unreconciled" if "unreconciled" in rec else "complete"
+            row = row_base("pCheckpoint", f"P-ANCHOR-{index:03d}-{item.get('as_of_date')}-{total}", [
+                refs[AUDIT_CSVS["p_inventory"]], refs["current_main_source:method/index.html"],
+            ])
+            row.update({
+                "row_status": "preserved", "checkpoint_id": f"P{total}-{item.get('as_of_date')}",
+                "publication_series_id": "public-minimum-series",
+                "published_at": item.get("date") or "unknown", "as_of_date": item.get("as_of_date") or "unknown",
+                "published_total": total,
+                "publication_evidence_refs": [{
+                    "locator_type": "text", "locator_value": item.get("evidence_reference") or item.get("source_status") or "Pinned P inventory row",
+                    "content_digest": None, "captured_at": generated_at, "source_version_id": refs[AUDIT_CSVS["p_inventory"]],
+                }],
+                "methodology_ref": "method:public-minimum", "composition_status": composition,
+                "predecessor_checkpoint_ref": f"checkpoint:P{item['from_total']}" if item.get("from_total") else None,
+                "transition_ref": f"transition:P{item['from_total']}-P{item['to_total']}" if item.get("from_total") else None,
+                "published_at_precision": "date" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", item.get("date", "")) else "unknown",
+                "published_at_original_expression": item.get("date") or None,
+                "as_of_date_precision": "date" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", item.get("as_of_date", "")) else "unknown",
+                "published_total_raw": raw_total, "published_total_qualifier": qualifier,
+                "publication_status": "published",
+            })
+            p_checkpoints.append(row)
+        else:
+            before = int(item["from_total"]) if item.get("from_total") else None
+            after = int(item["to_total"]) if item.get("to_total") else None
+            delta = after - before if before is not None and after is not None else None
+            incident_ids = split_refs(item.get("incident_ids"))
+            kind = "incident_contribution" if len(incident_ids) == 1 else "aggregate" if len(incident_ids) > 1 else "unallocated"
+            direction = "addition" if delta is not None and delta > 0 else "removal" if delta is not None and delta < 0 else "neutral" if delta == 0 else "unknown"
+            event_kind = "correction" if item.get("row_type") == "correction" else "incident_contribution" if len(incident_ids) == 1 else "aggregate_summary" if incident_ids else "unknown"
+            row = row_base("pComponent", f"P-COMP-{index:03d}", [refs[AUDIT_CSVS["p_inventory"]], *["legacy-incident:"+x for x in incident_ids]])
+            row.update({
+                "row_status": "preserved", "component_id": f"p-component:{index:03d}",
+                "component_kind": kind, "incident_ref": "legacy-incident:"+incident_ids[0] if len(incident_ids)==1 else None,
+                "quantity": abs(delta) if delta is not None else None,
+                "quantity_status": "known" if delta is not None else "unknown",
+                "evidence_refs": [refs[AUDIT_CSVS["p_inventory"]]] + ([item["evidence_reference"]] if item.get("evidence_reference") else []),
+                "lineage_refs": [f"checkpoint:P{before}" if before is not None else "checkpoint:unknown",
+                                 f"checkpoint:P{after}" if after is not None else "checkpoint:unknown"],
+                "transition_id": f"transition:P{before}-P{after}:{item.get('as_of_date') or index}",
+                "from_total": before, "to_total": after, "signed_delta": delta,
+                "direction": direction, "raw_increment": item.get("increment") or None,
+                "component_event_kind": event_kind,
+            })
+            p_components.append(row)

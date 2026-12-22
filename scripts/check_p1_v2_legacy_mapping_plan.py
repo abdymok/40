@@ -222,7 +222,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             expected_group = MANY_TO_ONE_RAW_GROUP_RULES.get((family, pointer))
             if not expected_group or candidate_family != expected_group[0] or candidate_field != expected_group[1] or row.get("cardinality_rule") != expected_group[2]:
                 add("MAP-044", base + "/cardinality", "many-to-one is permitted only for the exact registered raw-array grouping rule; semantic aggregation remains blocked")
-        elif cardinality != "one_to_many_variable" and row.get("cardinality_rule") is not None:
+        elif cardinality not in {"one_to_many_variable", "many_to_one"} and row.get("cardinality_rule") is not None:
             add("MAP-043", base + "/cardinality_rule", "cardinality_rule is valid only for a registered variable one-to-many or raw-array many-to-one rule")
 
         if (family, pointer) in PUBLICATION_TIME_RULES:

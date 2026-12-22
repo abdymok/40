@@ -40,6 +40,6 @@ Use the conservative event-date allocation. Add one delayed death confirmation t
 - `articles/critical-infrastructure-damage.html`: five fatality entries added; Berislav entry moved to Dec. 20; dashboard minimum updated to ≥616 through Dec. 21.
 - `method/index.html`: latest event-date reconciliation and source trail added.
 - `fatality-ledger/incidents.json`: five incident records added, with the disputed Sloviansk third-death report retained as a source discrepancy rather than an accepted death.
-- `fatality-ledger/README.md`, `DAILY-TOTALS.md`, and `daily-totals.csv`: inventory and daily totals brought into line.
+- `fatality-ledger/README.md`, `DAILY-TOTALS.md`, `daily-totals.csv` and `incident-ledger.csv`: inventory, daily totals and deterministic incident export brought into line.
 
 No injury counts were added. No prior chronology entries were removed.

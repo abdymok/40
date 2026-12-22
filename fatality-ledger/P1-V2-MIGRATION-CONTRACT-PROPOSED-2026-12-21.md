@@ -375,3 +375,10 @@ Status: PREPARED — INDEPENDENT REVIEW PENDING. The 14 remain documented in D a
 Report 6 in §8 has been prepared as `p1-audit/MIGRATION-HISTORICAL-P-INVENTORY-REPORT-2026-12-22.md`. It inventories 21 checkpoint anchors, 201 transition rows and one correction row, including the P=609 through-Dec.20 endpoint. A data-quality correction reclassifies the 525→537 (+12) component subtotal and 525→557 (+32) aggregate summary as `itemized_increment`, not additive `reconciled_increment`. The 421→609 bridge then reconciles 91 transition rows into 88 additive rows summing exactly +188, plus the three non-additive/invalid rows (withdrawn 495→499, and the two itemized summaries).
 
 A new unit test pins the 421→609 arithmetic, non-additive row treatment, unmatched 517→518 entry, and exclusion of all nine partial-inclusion candidate IDs. Status: PREPARED — INDEPENDENT REVIEW PENDING. The two P-membership indeterminacies and other partially reconciled historical composition remain open.
+
+
+## 19. Exception and indeterminacy report status — 22 December 2026
+
+Report 7 in §8 has been prepared as `p1-audit/MIGRATION-EXCEPTION-AND-INDETERMINACY-REPORT-2026-12-22.md`. It distinguishes the two P-membership indeterminacies (Oct. 8 Kyiv morning death and Nov. 12 Bilenke death), the separate Dec. 2 Sviatoshynsky incident-attribution exception, the unmatched 517→518 Sloviansk public addition, the Krasnopillia zero-count placeholder, and the Oct. 14/16 historical P subtotal anomalies and withdrawn checkpoints. All remain separately classified; no D/A/P balancing or forced attribution is applied.
+
+A new unit test pins the exact two P indeterminacies, one attribution exception, one zero placeholder, one unmatched public addition and the withdrawn checkpoint set. Status: PREPARED — INDEPENDENT REVIEW PENDING.

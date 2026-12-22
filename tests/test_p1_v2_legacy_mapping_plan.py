@@ -60,19 +60,19 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertTrue(result["read_only"])
         self.assertFalse(result["production_data_mutated"])
 
-    def test_current_plan_has_only_six_protected_blockers_and_no_confirmed_mappings(self):
+    def test_current_plan_has_only_three_protected_blockers_and_no_confirmed_mappings(self):
         from pathlib import Path
         current = json.loads(Path(
             "fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json"
         ).read_text(encoding="utf-8"))
         result = validate_mapping_plan(current)
         self.assertEqual(result["state"], "PASS", result["issues"])
-        self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 6)
-        self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 44)
+        self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 3)
+        self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 47)
         self.assertEqual(sum(x["disposition"] == "confirmed" for x in current["mappings"]), 0)
-        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 10)
-        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 44)
-        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 42)
+        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 7)
+        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 47)
+        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 45)
         self.assertFalse(current["target_generation_authorized"])
         self.assertEqual(current["execution_status"], "NOT_RUN")
 
@@ -115,23 +115,45 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(value)
         self.assertIn("MAP-005", {x["code"] for x in result["issues"]})
 
-    def test_protected_identity_and_death_count_fields_remain_blocked(self):
+    def test_aggregate_death_count_remains_blocked(self):
+        row = {
+            "mapping_id": "MAP-001",
+            "source_record_family": "incident",
+            "source_pointer_template": "/documented_deaths",
+            "source_presence_policy": "preserve_present_null_absent",
+            "disposition": "provisional",
+            "cardinality": "undetermined",
+            "candidate_target_record_family": "count_cohort",
+            "candidate_target_field": "quantity",
+            "justification": "Candidate only; aggregate count semantics remain blocked.",
+            "mapping_executed": False,
+        }
+        result = validate_mapping_plan(plan([row]))
+        self.assertEqual(sum(x["code"] == "MAP-039" for x in result["issues"]), 1)
+
+    def test_incident_identity_and_classification_fields_allow_raw_only_provisional_candidates(self):
         rows = []
-        for i, pointer in enumerate(("/incident_id", "/documented_deaths", "/scope_classification")):
+        for i, (pointer, field) in enumerate((
+            ("/incident_id", "legacy_identity.legacy_incident_id"),
+            ("/scope_classification", "legacy_field_captures"),
+            ("/evidence_classification", "legacy_field_captures"),
+        )):
             rows.append({
                 "mapping_id": f"MAP-{i+1:03d}",
                 "source_record_family": "incident",
                 "source_pointer_template": pointer,
                 "source_presence_policy": "preserve_present_null_absent",
                 "disposition": "provisional",
-                "cardinality": "undetermined",
-                "candidate_target_record_family": "claim",
-                "candidate_target_field": "proposition",
-                "justification": "Candidate only.",
+                "cardinality": "one_to_one",
+                "candidate_target_record_family": "incident",
+                "candidate_target_field": field,
+                "justification": "Raw preservation only; no semantic classification or target ID allocation.",
                 "mapping_executed": False,
             })
         result = validate_mapping_plan(plan(rows))
-        self.assertEqual(sum(x["code"] == "MAP-039" for x in result["issues"]), 3)
+        self.assertEqual(result["state"], "PASS", result["issues"])
+        self.assertFalse(result["target_generation_authorized"])
+
 
     def test_many_to_one_is_fail_closed(self):
         value = plan()

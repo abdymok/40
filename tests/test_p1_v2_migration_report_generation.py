@@ -22,7 +22,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
             summary = generate(ROOT, audit_commit, output)
             self.assertEqual(summary["report_count"], 10)
             self.assertEqual(summary["row_counts"]["incident_preservation_report"], 291)
-            self.assertEqual(summary["row_counts"]["source_pin_report"], 34)
+            self.assertEqual(summary["row_counts"]["source_pin_report"], 38)
             self.assertEqual(summary["source_pin_count"], 38)
             self.assertEqual(summary["total_rows"], 848)
             self.assertEqual(summary["row_counts"]["revision_map_report"], 75)

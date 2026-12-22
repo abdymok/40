@@ -1,6 +1,6 @@
 ## 22 December update — all 70 synthetic acceptance scenarios executed
 
-GitHub Actions run #2700 (`50980473251`) passed **68/68 workflow steps**, no failures or skips. The seven-pack synthetic migration acceptance runner executed **70/70 scenarios** and matched all expected outcomes: **37 PASS, 33 REJECT, zero mismatches**.
+GitHub Actions run #2700 (`50980473251`) passed **68/68 workflow steps**, no failures or skips. PR run #2705 (`50980709115`) passed with no failures; GitLab backup #8070 (`50980702541`) passed. The seven-pack synthetic migration acceptance runner executed **70/70 scenarios** and matched all expected outcomes: **37 PASS, 33 REJECT, zero mismatches**.
 
 The scenario domains are legacy mapping cardinality/transformation, authorization/revocation/audit, atomic publication/recovery, publication release controls, incident attribution, P-transition identity/ordering/idempotency, and reassessment/A certification.
 
@@ -13,6 +13,17 @@ The seven authored fixture packs remain byte-identical and retain `execution_sta
 
 Detailed evidence and limits: `fatality-ledger/p1-audit/MIGRATION-70-SCENARIO-SYNTHETIC-EXECUTION-REPORT-2026-12-22.md`.
 
+## 22 December update — 24 migration-report schema fixtures executed
+
+The separate synthetic ten-report schema/semantic fixture runner evaluated **24/24 fixtures**, matching all expected outcomes: **12 PASS, 12 REJECT, zero mismatches**.
+
+- Artifact: \`p1-v2-migration-report-schema-fixture-results\`, ID \`17515125387\`.
+- Uncompressed JSON payload SHA-256: \`39ccf8fed420c8fd777b9dc0885da259e741df65128edd4c0df1eda1322625b8\`.
+- Pack version and filename are aligned at \`0.2.0-proposed\` (\`ten-migration-report-schema-fixtures-v0.2.0-proposed.json\`).
+- Fixture-pack authoring status remained \`NOT_RUN\` before and after execution; no production report payloads were created and production migration certification remains NOT_RUN.
+
+This closes the earlier fixture count/version inventory discrepancy and validates only the synthetic report-schema cases. It does not execute the ten production migration reports or the report acceptance runner against real migration outputs.
+
 ## 22 December update — isolated append-only persistence prototype
 
 An isolated SQLite event-store prototype and thirteen adversarial tests have been added on the proposal branch. GitHub Actions run #2663 (`50978855688`) passed **62/62 workflow steps**, no failures or skips; the prototype's thirteen tests all passed.
@@ -23,22 +34,9 @@ Detailed scope and limits are recorded in `fatality-ledger/p1-audit/MIGRATION-AP
 
 This is a synthetic prototype only. It is not a production storage adapter. SQLite triggers can be bypassed by an administrator; the hash chain detects the tested tampering but is not a signed/external audit anchor. Production authorization, revocation, backup/restore, crash recovery, concurrency/load behavior, actor identity, and D/A/P non-mutation at the actual operation/service boundary remain NOT_RUN. No production data was imported or changed.
 
-## 22 December update — 70 migration acceptance specifications inventoried
+## 22 December update — 70-scenario inventory guard (historical checkpoint)
 
-A new inventory-only guard covers the seven acceptance packs authored for the migration:
-- MAPC: legacy mapping/cardinality/transformation (10)
-- AVRA: authorization validity/revocation/audit (10)
-- PATR: atomic publication/transaction/recovery (10)
-- PRLC: checkpoint publication/release controls (10)
-- IATR: incident attribution/claim contract (10)
-- PTIO: public-minimum transition identity/ordering/idempotency (10)
-- REAS/ACER: reassessment and A-certification (10)
-
-The guard verified **70 unique scenario IDs**, with 37 expected PASS and 33 expected REJECT specifications. It also verifies all seven packs remain explicitly \`NOT_RUN\`, rejects any claimed actual result, and rejects record payloads being added to these scenario-only specifications.
-
-GitHub Actions push run #2678 (\`50979369745\`) passed **64/64 steps**; PR run #2679 (\`50979380392\`) passed with no failures; GitLab backup run #8053 (\`50979370016\`) passed.
-
-This is an inventory-integrity check only. **Zero of the 70 scenarios were executed.** The expected PASS/REJECT labels are specifications, not test results. The 70 remain NOT_RUN pending the target schemas, mapping/transformation contract, authorization model, publication/recovery protocol and operation-level implementations. No fixture was relabelled as passed.
+The inventory-only guard was the first stage: it verified seven packs, 70 unique IDs, 37 expected PASS and 33 expected REJECT specifications, while preserving each pack's \`execution_status=NOT_RUN\`. It remains in CI as a provenance/inventory guard. The subsequent run #2700 separately executed all 70 synthetic scenarios and matched 70/70 outcomes, as recorded at the top of this checkpoint. The authored source packs still remain NOT_RUN; only the separate synthetic runner's results were executed.
 
 ## 22 December update — mapping plan independently matched to pinned field census
 

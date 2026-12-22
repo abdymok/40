@@ -38,7 +38,7 @@ class ClaimLineageSemanticTests(unittest.TestCase):
         records = [
             claim(1), claim(2, prior=1),
             link(1, 1), link(2, 2),
-            assessment(1, 1, "superseded", evidence=[1]),
+            assessment(1, 1, "supported", evidence=[1]),
             assessment(2, 2, prior_claim=1, evidence=[2]),
         ]
         result = evaluate({"id": "valid-correction", "expected_semantic_outcome": "PASS", "records": records})
@@ -65,14 +65,25 @@ class ClaimLineageSemanticTests(unittest.TestCase):
         result = evaluate({"id": "cross-claim-assessment", "expected_semantic_outcome": "REJECT", "records": records})
         self.assertTrue(any("different claim" in x for x in result["issues"]))
 
-    def test_replaced_claim_requires_superseded_assessment(self):
+    def test_claim_supersession_preserves_predecessor_assessment_status(self):
         records = [
             claim(1), claim(2, prior=1),
             assessment(1, 1, "supported"),
             assessment(2, 2, prior_claim=1),
         ]
-        result = evaluate({"id": "missing-superseded-assessment", "expected_semantic_outcome": "REJECT", "records": records})
-        self.assertTrue(any("no superseded assessment" in x for x in result["issues"]))
+        result = evaluate({"id": "preserved-predecessor-assessment", "expected_semantic_outcome": "PASS", "records": records})
+        self.assertEqual(result["actual"], "PASS")
+        self.assertEqual(result["issues"], [])
+
+    def test_assessment_record_supersession_preserves_prior_status(self):
+        records = [
+            claim(1), link(1, 1), link(2, 1),
+            assessment(1, 1, "supported", evidence=[1]),
+            assessment(2, 1, "disputed", prior=1, evidence=[2]),
+        ]
+        result = evaluate({"id": "assessment-history", "expected_semantic_outcome": "PASS", "records": records})
+        self.assertEqual(result["actual"], "PASS")
+        self.assertEqual(result["issues"], [])
 
     def test_assessment_evidence_link_must_belong_to_assessed_claim(self):
         records = [claim(1), claim(2), link(1, 1), assessment(2, 2, evidence=[1])]

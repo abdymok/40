@@ -75,9 +75,43 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
         first = claim(1, "First")
         duplicate = claim(1, "Duplicate identity")
         with AppendOnlySQLiteStore(self.path) as store:
-            with self.assertRaises(sqlite3.IntegrityError):
+            with self.assertRaises(AppendOnlyStoreError):
                 store.append_batch([claim(2, "Would be first"), first, duplicate])
             self.assertEqual(store.event_count(), 0)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_identical_retry_is_idempotent_and_creates_no_second_event(self):
+        record = claim(1, "Stable proposition")
+        with AppendOnlySQLiteStore(self.path) as store:
+            first = store.append(record)
+            retry = store.append(record)
+            self.assertEqual(retry["event_id"], first["event_id"])
+            self.assertEqual(retry["sequence"], first["sequence"])
+            self.assertTrue(retry["idempotent_replay"])
+            self.assertEqual(store.event_count(), 1)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_changed_content_for_existing_record_id_is_rejected(self):
+        first = claim(1, "Original proposition")
+        changed = claim(1, "Changed proposition")
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append(first)
+            with self.assertRaises(AppendOnlyStoreError):
+                store.append(changed)
+            self.assertEqual(store.event_count(), 1)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_mixed_idempotent_retry_and_new_record_batch_is_atomic(self):
+        existing = claim(1, "Existing")
+        new = claim(2, "New")
+        with AppendOnlySQLiteStore(self.path) as store:
+            original = store.append(existing)
+            results = store.append_batch([existing, new])
+            self.assertEqual(results[0]["event_id"], original["event_id"])
+            self.assertTrue(results[0]["idempotent_replay"])
+            self.assertFalse(results[1]["idempotent_replay"])
+            self.assertEqual(results[1]["sequence"], 2)
+            self.assertEqual(store.event_count(), 2)
             self.assertTrue(store.verify_chain()["valid"])
 
     def test_invalid_record_after_valid_record_rolls_back_transaction(self):

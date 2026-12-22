@@ -183,6 +183,147 @@
               "type": "null"
             }
           ]
+        },
+        "legacy_field_captures": {
+          "type": "array",
+          "description": "Presence-aware raw legacy source fields that have no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "field_path": {
+                "enum": [
+                  "/supports",
+                  "/supports/*"
+                ]
+              },
+              "capture": {
+                "type": "object",
+                "properties": {
+                  "presence_state": {
+                    "enum": [
+                      "present",
+                      "explicit_null",
+                      "absent"
+                    ]
+                  },
+                  "parsed_value": {},
+                  "source_commit": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  },
+                  "source_file_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_field_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "raw_token_sha256": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "presence_state",
+                  "source_commit",
+                  "source_file_path",
+                  "source_record_id",
+                  "source_field_path",
+                  "raw_token_sha256"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "present"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "not": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "explicit_null"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "absent"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "not": {
+                        "required": [
+                          "parsed_value"
+                        ]
+                      },
+                      "properties": {
+                        "raw_token_sha256": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "field_path",
+              "capture"
+            ],
+            "additionalProperties": false
+          }
         }
       },
       "required": [

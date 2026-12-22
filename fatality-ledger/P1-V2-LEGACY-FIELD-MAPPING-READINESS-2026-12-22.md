@@ -190,11 +190,15 @@ The exact proposed schema definitions resolve several apparent blockers without 
 The 50 candidate destination pointers resolve structurally, but these schema rules confirm that structural resolution is not record completeness or mapping approval. No target records are generated.
 
 
-## 7. Embedded-source support ownership correction — 22 December 2026
-
-A cross-check of LMAP-031/032 against the pinned proposed evidence schema found that the plan named `incident` as the target record family even though the source objects are expanded into distinct `source` records. The `source` schema's `legacy_field_captures` explicitly permits `/supports` and `/supports/*`, with a description requiring support labels to remain raw and not be interpreted as evidence links. Both mapping rows now target `source:/legacy_field_captures` on the corresponding expanded source record. This is a target-ownership correction only: no labels become claim/source links, no source IDs are allocated, no records are generated, and both mappings remain PROVISIONAL. The 50-row cardinality and structural checks must be rerun because the plan changed.
-
-
 ## 7. Embedded-source support ownership check — 22 December 2026
 
 A deeper schema cross-check found that both the `incident` and `source` schemas permit raw capture of support labels: the incident schema allows the original nested paths `/sources/*/supports` and `/sources/*/supports/*`, while the source schema allows source-relative `/supports` and `/supports/*`. The existing LMAP-031/032 target is therefore structurally valid and preserves the exact incident-level nested source path. The attempted target-family change to `source` was reverted rather than treating structural permission as semantic ownership approval. No dual-write is proposed: duplicate capture of the same labels on both records would add no evidence. The remaining decision is whether these embedded labels are to remain incident-path raw provenance or be re-homed to the expanded source record; this must be resolved with an explicit ownership rationale before either mapping can be confirmed. Current proposal remains incident-level, PROVISIONAL, and unexecuted.
+
+
+## 8. Row-level disposition register and latest checks — 22 December 2026
+
+The 50-row working disposition is consolidated in `P1-V2-FIELD-MAPPING-DISPOSITION-REGISTER-2026-12-22.md`. It records the exact source/target pointers, mapping role/cardinality, transformation family, semantic boundary and remaining acceptance gate for every row. It is a working analysis register, not an approval or execution record.
+
+The embedded support-label ownership check is recorded in §7: LMAP-031/032 remain incident-level raw captures for now because the original nested pointers are explicitly permitted by the incident schema. The source schema's separate `/supports` captures apply to source-family records. No dual-write is proposed; the semantic owner remains open pending a bounded decision.
+
+Latest code-level checks: allocator hardening push #3422 PASS; PR #3423 PASS; GitLab backup #8493 SUCCESS. Support-ownership regression tests and the complete PR validation #3430 PASS at `934a0419e4199d9e8694d38a4d7f2039e1fd3720`; GitLab backup #8499 SUCCESS. The disposition register added afterward is documentation only. No target IDs or records were generated.

@@ -113,7 +113,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             ids.add(mid)
 
         family = row.get("source_record_family")
-        if family not in {"incident", "source", "revision"}:
+        if not isinstance(family, str) or family not in {"incident", "source", "revision"}:
             add("MAP-022", base + "/source_record_family", "source record family must be incident, source or revision")
         pointer = row.get("source_pointer_template")
         if not _valid_pointer_template(pointer):
@@ -127,10 +127,10 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         if row.get("source_presence_policy") != PRESENCE_POLICY:
             add("MAP-025", base + "/source_presence_policy", "present, explicit null and absent must remain distinct")
         disposition = row.get("disposition")
-        if disposition not in ALLOWED_DISPOSITIONS:
+        if not isinstance(disposition, str) or disposition not in ALLOWED_DISPOSITIONS:
             add("MAP-026", base + "/disposition", "only blocked, provisional or unmapped_exception is permitted before schema freeze")
         cardinality = row.get("cardinality")
-        if cardinality not in ALLOWED_CARDINALITIES:
+        if not isinstance(cardinality, str) or cardinality not in ALLOWED_CARDINALITIES:
             add("MAP-027", base + "/cardinality", "mapping cardinality must be explicit")
         if row.get("mapping_executed") is not False:
             add("MAP-028", base + "/mapping_executed", "mapping execution must remain false")
@@ -163,7 +163,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
 
         if pointer in PROTECTED_SOURCE_POINTERS and disposition != "blocked":
             add("MAP-039", base + "/disposition", "identity, D, scope and evidence-classification fields must remain blocked pending explicit adjudication")
-        if candidate_field in PROTECTED_TARGET_NAMES:
+        if isinstance(candidate_field, str) and candidate_field in PROTECTED_TARGET_NAMES:
             add("MAP-040", base + "/candidate_target_field", "mapping cannot write directly to protected D/A/P, scope or identity fields")
 
         if cardinality == "one_to_many":
@@ -183,9 +183,11 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             add("MAP-044", base + "/cardinality", "many-to-one is blocked until independent reconciliation, schema freeze and explicit approval exist")
 
     for group, rows in groups.items():
-        counts = {r.get("destination_count") for r in rows}
+        counts = [r.get("destination_count") for r in rows]
         indexes = [r.get("destination_index") for r in rows]
-        if len(counts) != 1 or len(rows) != next(iter(counts), None) or sorted(indexes) != list(range(1, len(rows) + 1)):
+        valid_counts = all(type(value) is int and value >= 2 for value in counts)
+        same_count = valid_counts and len(set(counts)) == 1
+        if not same_count or len(rows) != counts[0] or any(type(value) is not int for value in indexes) or sorted(indexes) != list(range(1, len(rows) + 1)):
             add("MAP-045", f"/mappings/{group}", "every one-to-many destination must be a separate, complete, uniquely indexed mapping row")
 
     state = "PASS" if not issues else "REJECT"

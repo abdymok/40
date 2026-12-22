@@ -37,7 +37,10 @@ def _pointer_tokens(pointer: str) -> list[str]:
 
 
 def _parse_with_spans(text: str) -> tuple[Any, dict[str, tuple[Any, bytes]]]:
-    decoder = json.JSONDecoder()
+    def reject_constant(value: str):
+        raise RawTokenCaptureError(f"non-JSON numeric constant is forbidden: {value}")
+
+    decoder = json.JSONDecoder(parse_constant=reject_constant)
     spans: dict[str, tuple[Any, bytes]] = {}
 
     def whitespace(pos: int) -> int:
@@ -147,9 +150,8 @@ def capture_json_pointer(
     except UnicodeDecodeError as exc:
         raise RawTokenCaptureError(f"source snapshot is not valid UTF-8: {exc}") from exc
 
-    _, spans = _parse_with_spans(text)
+    current, spans = _parse_with_spans(text)
     tokens = _pointer_tokens(pointer)
-    current: Any = json.loads(text)
     traversed = ""
     present = True
     for token in tokens:
@@ -160,8 +162,7 @@ def capture_json_pointer(
             current = current[token]
         elif isinstance(current, list):
             if not token.isdigit() or (len(token) > 1 and token.startswith("0")):
-                present = False
-                break
+                raise RawTokenCaptureError(f"invalid array index in JSON Pointer: {pointer!r}")
             index = int(token)
             if index >= len(current):
                 present = False

@@ -122,3 +122,18 @@ Add `source_assessment` (`sasm_` / `source_assessment_id`) as a proposed append-
 ## Decision 133 — incident identity decision family inventory update
 
 Add `incident_identity_decision` (`iidc_` / `incident_identity_decision_id`) as the 25th named record family. It records explicit evidence-linked match, merge and split decisions with stable predecessor/successor incident references, rationale, qualitative confidence, status and claim/evidence allocation. It is append-only; predecessor incident records and histories remain resolvable. No automatic D/A/P effects are permitted.
+
+
+## Execution update — 22 December 2026
+
+The 21 December inventory remains the design catalogue. Its proposed family count and unresolved infrastructure dependencies are not replaced by the following bounded execution results:
+
+- PR #384 remains open, draft and unmerged; no production migration is authorized.
+- 37 fixture packs, 367 scenarios and 469 embedded record instances are in the current structural inventory. 23 scenarios are excluded from structural grading and 14 negative structural cases are not graded.
+- Proposed structural/semantic coverage now includes bounded source-version, source-relationship, source-assessment, claim/claim-assessment and incident-identity lineage checks.
+- The source relationship/assessment/lineage subset executes 30 scenarios (11 PASS, 19 REJECT); the claim-lineage subset executes six scenarios; identity merge/split and allocation have dedicated semantic tests.
+- Append-only snapshot comparison covers claims, claim assessments, source versions, source assessments, source relationships and source observations (13 scenarios, six PASS, seven REJECT). This is synthetic snapshot comparison, not proof of storage-layer immutability.
+- The canonical legacy dataset graph is checked read-only: 286 incidents, 858 unique source IDs, 370 unique revision IDs and 744 revision-to-source references, with no duplicate or dangling references.
+- D/A/P non-mutation has a ten-scenario synthetic contract subset (four PASS, five REJECT, one BLOCKED); production operation integration remains NOT_RUN.
+- The bounded cross-record resolver covers 91 fixture scenarios (89 PASS, two expected BLOCKED). Full v2 production graph resolution and the complete incident-history registry remain NOT_RUN.
+- Decision 32 remains FAIL / NOT YET COMPLETE. The full 24-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.

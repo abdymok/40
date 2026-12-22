@@ -773,7 +773,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         "indeterminacy_exception_report": ("UNRESOLVED_EXCEPTIONS_REMAIN", "Named unresolved issues continue to block migration."),
         "delayed_death_timing_report": ("TIMING_MAPPING_NOT_APPROVED", "Unknown dates and legacy recorded_at semantics remain unmapped."),
         "before_after_arithmetic_report": ("A_NOT_COMPUTED", "A remains null and the after-state migration has not run."),
-        "compatibility_report": ("COMPATIBILITY_CERTIFICATION_NOT_RUN", "Four compatibility items remain not tested."),
+        "compatibility_report": ("COMPATIBILITY_CERTIFICATION_NOT_RUN", "Three compatibility items remain not tested."),
     }
     reports = []
     for index, report_type in enumerate(ordered_types, 1):

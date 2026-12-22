@@ -194,6 +194,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     pointer = checker_results["json_pointer"]
     references = checker_results["typed_references"]
     cross_record = checker_results["cross_record_references"]
+    canonical_digest = checker_results["canonical_json_digest"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((

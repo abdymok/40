@@ -33,6 +33,36 @@ def _branch_exists(schema: dict[str, Any], entry: dict[str, Any]) -> bool:
     return False
 
 
+def _family_contract_errors(schema: dict[str, Any], entry: dict[str, Any]) -> list[str]:
+    errors=[]
+    branch=schema if entry.get("location")=="root" else (schema.get("$defs") or {}).get(entry.get("name"))
+    if not isinstance(branch,dict):
+        return [f"{entry.get('name')} has no object schema branch"]
+    properties=branch.get("properties") or {}
+    required=branch.get("required") or []
+    name=entry.get("name")
+    if properties.get("record_type",{}).get("const")!=name:
+        errors.append(f"{name} record_type const does not match family name")
+    if properties.get("schema_version",{}).get("const")!="2.0":
+        errors.append(f"{name} schema_version must be the proposed v2 constant 2.0")
+    primary_id=entry.get("primary_id_field")
+    if not isinstance(primary_id,str) or not primary_id:
+        errors.append(f"{name} has no pinned primary_id_field")
+    elif primary_id not in properties:
+        errors.append(f"{name} primary ID property {primary_id} is absent")
+    else:
+        if primary_id not in required:
+            errors.append(f"{name} primary ID property {primary_id} is not required")
+        if properties[primary_id].get("type")!="string":
+            errors.append(f"{name} primary ID property {primary_id} must be a string")
+    for required_field in ("schema_version","record_type"):
+        if required_field not in required:
+            errors.append(f"{name} required array omits {required_field}")
+    if branch.get("additionalProperties") is not False:
+        errors.append(f"{name} schema branch must set additionalProperties=false")
+    return errors
+
+
 def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEMA_DIR) -> dict[str, Any]:
     issues: list[str] = []
     cache: dict[str, dict[str, Any]] = {}
@@ -46,6 +76,8 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
     )
     all_names: dict[tuple[str, str], str] = {}
     checked = 0
+    family_contracts_checked = 0
+    family_contract_errors = []
     missing = []
 
     for key, label in categories:
@@ -79,6 +111,12 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
             if not _branch_exists(schema, entry):
                 missing.append({"category": label, "name": name, "schema_file": filename})
                 issues.append(f"{label} {name} has no matching schema branch in {filename}")
+            elif key in {"ledger_record_families","shared_infrastructure_record_families"}:
+                family_contracts_checked += 1
+                contract_errors = _family_contract_errors(schema, entry)
+                for error in contract_errors:
+                    family_contract_errors.append({"family": name, "schema_file": filename, "error": error})
+                    issues.append(error)
 
     counts = registry.get("counts") or {}
     actual_counts = {
@@ -106,6 +144,8 @@ def evaluate_registry(registry: dict[str, Any], schema_dir: Path = DEFAULT_SCHEM
         "migration_report_output_count": actual_counts["migration_report_outputs"],
         "artifact_shape_count": actual_counts["artifact_shapes"],
         "schema_branches_checked": checked,
+        "family_contracts_checked": family_contracts_checked,
+        "family_contract_errors": family_contract_errors,
         "unique_registry_names": len(all_names),
         "missing_or_unmapped_branches": missing,
         "issues": issues,

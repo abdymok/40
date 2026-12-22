@@ -19,17 +19,17 @@
           "predecessor_incident_refs": [
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_001"
+              "record_id": "inc_00000000-0000-4000-8000-000000000001"
             },
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_002"
+              "record_id": "inc_00000000-0000-4000-8000-000000000002"
             }
           ],
           "successor_incident_refs": [
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_003"
+              "record_id": "inc_00000000-0000-4000-8000-000000000003"
             }
           ],
           "decision_status": "accepted",
@@ -54,7 +54,7 @@
               "allocation_status": "allocated",
               "successor_incident_ref": {
                 "record_type": "incident",
-                "record_id": "incident_synthetic_003"
+                "record_id": "inc_00000000-0000-4000-8000-000000000003"
               },
               "unallocated_reason": null,
               "shared_application_rationale": null,
@@ -68,7 +68,7 @@
               "allocation_status": "allocated",
               "successor_incident_ref": {
                 "record_type": "incident",
-                "record_id": "incident_synthetic_003"
+                "record_id": "inc_00000000-0000-4000-8000-000000000003"
               },
               "unallocated_reason": null,
               "shared_application_rationale": null,
@@ -94,17 +94,17 @@
           "predecessor_incident_refs": [
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_010"
+              "record_id": "inc_00000000-0000-4000-8000-000000000010"
             }
           ],
           "successor_incident_refs": [
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_011"
+              "record_id": "inc_00000000-0000-4000-8000-000000000011"
             },
             {
               "record_type": "incident",
-              "record_id": "incident_synthetic_012"
+              "record_id": "inc_00000000-0000-4000-8000-000000000012"
             }
           ],
           "decision_status": "accepted",
@@ -129,7 +129,7 @@
               "allocation_status": "allocated",
               "successor_incident_ref": {
                 "record_type": "incident",
-                "record_id": "incident_synthetic_011"
+                "record_id": "inc_00000000-0000-4000-8000-000000000011"
               },
               "unallocated_reason": null,
               "shared_application_rationale": null,

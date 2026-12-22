@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable specification snapshot: commit `13104bacc82b8a47279cc6f2c10173be73037c80`.
-- GitHub Actions validation run #2389 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7892 for that exact commit: passed.
-- Validation artifact ID `17506692138`; SHA-256 `915556dd4bedc07761a1b043c5280a3bbb776c136f3dd4261d80211baebc7458`.
+- Latest reviewable implementation snapshot: commit `47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e`.
+- GitHub Actions validation run #2397 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7896 for that exact commit: passed.
+- Validation artifact ID `17505913070`; SHA-256 `99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646`.
 
 ### Requested independent delta review
 
@@ -146,3 +146,8 @@ The implementation is pinned to commit 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35,
 ## 17. Shared issue-event proposal consistency delta — 22 December 2026
 
 The shared infrastructure prose has been reconciled with Decisions 157–159 and the executable schema: the earlier nine-kind list is superseded by the five approved kinds; issue supersession uses issue identity lineage; post-opening materiality/gate mutation is not defined for this release; persisted event digests require RFC8785-JCS-SHA256-v1 profile identity and verified digest. This corrects a prose/schema contradiction and is included in the focused delta review scope.
+
+
+## 18. Historical nullability and digest-profile delta — 22 December 2026
+
+The issue-event schema now accepts null occurred_at and actor_id values for unknown historical provenance, consistent with the shared contract and no-inference rule. IVOC-018 exercises that case. The canonical digest fixture pack adds issue_event and vocabulary_release_manifest JCS/SHA-256 vectors; all 12 digest cases match. These changes are included in the new review scope. Production event/manifest digest verification, actor authentication and full-history replay remain NOT_RUN/BLOCKED.

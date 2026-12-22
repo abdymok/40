@@ -432,3 +432,14 @@ The proposal has been corrected: only the five approved event kinds remain; issu
 The reconciled proposal snapshot is commit 13104bacc82b8a47279cc6f2c10173be73037c80. GitHub Actions run #2389 and GitLab backup #7892 passed; validation artifact 17506692138, SHA-256 915556dd4bedc07761a1b043c5280a3bbb776c136f3dd4261d80211baebc7458.
 
 This resolves a documentation/specification contradiction only. It does not implement actor authentication, durable append-only storage, full-history replay or manifest/event digest verification against production records.
+
+
+## Update — historical nullability and digest-profile vectors (22 December 2026)
+
+The issue-event schema now permits null for occurred_at and actor_id, consistent with the shared field contract: unknown historical event time and actor identity remain unknown and are not fabricated. IVOC-018 is a positive structural/semantic control for these null values.
+
+The canonical JSON digest fixture pack now includes pinned Decision 158/159 vectors for both issue_event and vocabulary_release_manifest, in addition to the validation-run-report vectors. All 12 digest fixture outcomes matched (ten PASS, two REJECT). This verifies the digest helper against synthetic event/manifest examples; production event/manifest digest verification and vocabulary release pin integrity remain NOT_RUN.
+
+Verified implementation commit: 47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e. GitHub Actions run #2397 and GitLab backup #7896 passed. Artifact ID 17505913070, SHA-256 99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646.
+
+Latest bounded inventory: 38 packs, 373 scenarios, 527 embedded records; three packs / 33 scenarios excluded, 15 negative structural observations not graded, and 14 explicit negative structural outcomes matched. Cross-record resolver: 95 scenarios (93 PASS, two BLOCKED). Issue/vocabulary: 18/18 outcomes matched. Digest profile: 12/12 outcomes matched.

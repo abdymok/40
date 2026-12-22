@@ -261,3 +261,12 @@ The shared infrastructure proposal has been reconciled with Decisions 157–159:
 Verified implementation snapshot: commit 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35; GitHub Actions #2383 and GitLab backup #7889 passed. The subsequent shared-proposal specification snapshot is commit 13104bacc82b8a47279cc6f2c10173be73037c80; GitHub Actions #2389 and GitLab backup #7892 passed.
 
 These bounded passes do not establish durable append-only storage, actor authentication, complete production-history replay or canonical vocabulary/event digest verification. The fixture pack's declared execution_status remains unchanged; execution evidence is recorded in CI and the bounded validation report.
+
+
+## Historical nullability and digest vectors — 22 December 2026
+
+IVOC-018 confirms that unknown historical issue-event occurred_at and actor_id values remain null rather than being inferred. The proposed issue-event schema permits these explicit nulls while retaining required recorded_at and event_hash_profile fields.
+
+The canonical digest fixture pack now contains 12 pinned vectors; all 12 expected outcomes matched in CI (10 PASS, 2 REJECT). Two new vectors cover issue_event and vocabulary_release_manifest using RFC8785-JCS-SHA256-v1. This verifies synthetic digest computation only; production event/manifest verification remains NOT_RUN.
+
+Latest verified implementation: commit 47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e; GitHub Actions #2397 and GitLab backup #7896 passed. Artifact ID 17505913070; SHA-256 99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646.

@@ -3,16 +3,16 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Latest verified specification checkpoint:** `13104bacc82b8a47279cc6f2c10173be73037c80` (Decision 157–159 shared issue-event contract reconciliation and formatting correction).  
+**Latest verified implementation checkpoint:** `47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e` (Decision 157 nullable historical provenance and Decision 158/159 digest vectors for issue events and vocabulary manifests).  
 **Implementation/schema checkpoint:** `0fca36570b5c3c59c4c34824174ae4309c9861b4`  
 
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2389**: passed; all 42 workflow steps completed successfully.
-- GitLab backup run **#7892**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17506692138`.
-- Artifact SHA-256: `915556dd4bedc07761a1b043c5280a3bbb776c136f3dd4261d80211baebc7458`.
+- GitHub Actions validation run **#2397**: passed; all 42 workflow steps completed successfully.
+- GitLab backup run **#7896**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17505913070`.
+- Artifact SHA-256: `99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646`.
 - The branch synchronization merged the latest migration-contract base into the proposal branch; it did not merge either PR into the production/default branch.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 
@@ -48,7 +48,7 @@ Supersession is represented by a new record's explicit predecessor reference. Th
 
 A green bounded CI run means the implemented checks and registered scenarios passed. It does **not** certify the full v2 system or authorize migration, production writes, publication changes, merge or release.
 
-Latest bounded inventories: 38 fixture packs, 370 scenarios discovered and 513 embedded record instances structurally checked; three packs / 33 scenarios are explicitly excluded from structural validation, 15 negative scenarios with structural errors are observed but not graded, and 14 explicit negative structural outcomes are matched. The cross-record resolver evaluated 94 fixture scenarios (92 PASS, two BLOCKED). Source relationship/assessment/lineage semantics evaluated 30 scenarios (11 PASS, 19 REJECT). The append-only snapshot suite evaluated 13 scenarios (six PASS, seven REJECT). The Decision 157 issue/vocabulary semantic subset evaluated 17 scenarios, with 17 expected outcomes matched.
+Latest bounded inventories: 38 fixture packs, 373 scenarios discovered and 527 embedded record instances structurally checked; three packs / 33 scenarios are explicitly excluded from structural validation, 15 negative scenarios with structural errors are observed but not graded, and 14 explicit negative structural outcomes are matched. The cross-record resolver evaluated 95 fixture scenarios (93 PASS, two BLOCKED). Source relationship/assessment/lineage semantics evaluated 30 scenarios (11 PASS, 19 REJECT). The append-only snapshot suite evaluated 13 scenarios (six PASS, seven REJECT). The Decision 157 issue/vocabulary semantic subset evaluated 17 scenarios, with 17 expected outcomes matched.
 
 The D/A/P non-mutation suite compares synthetic before/after measure snapshots only. It does not execute production identity, claim or source operations; production operation integration remains NOT_RUN.
 

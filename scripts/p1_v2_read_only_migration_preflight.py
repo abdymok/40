@@ -352,18 +352,17 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         if str(row.get("public_minimum_included", "")).lower() == "true"
         and str(row.get("decision", "")).lower().startswith("accepted")
     }
-    excluded_bridge_ids = {
-        row.get("incident_id") for row in p_bridge_rows
-        if str(row.get("public_minimum_included", "")).lower() == "false"
-        and "excluded_pending_corroboration" in str(row.get("decision", "")).lower()
-    }
+    # Accepted and excluded components may share one incident_id; for example,
+    # two utility workers are accepted while a disputed third worker is excluded.
+    # Only included rows enter accepted_bridge_map. The separate disputed_exclusion
+    # check above validates the excluded component; incident-level set disjointness
+    # would incorrectly reject this valid mixed-component incident.
     p_membership_ok = (
         not proposal_rows or (
             len(initial_through_609) == 37 and len(initial_bridge) == 5
             and sum(proposal_bridge_map.values()) == 7 and len(later_proposal) == 6
             and sum(int(row.get("P_increment_quantity", "")) for row in later_proposal) == 7
             and proposal_bridge_map == accepted_bridge_map
-            and not (set(proposal_bridge_map) & excluded_bridge_ids)
         )
     )
 

@@ -1,4 +1,14 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### Whole-dataset reference graph and fresh full validation — 22 December
+
+- Added `resolve_dataset` to the cross-record reference resolver. It indexes the full supplied record array before resolution, allowing legitimate references across record partitions to resolve in one graph.
+- Four new synthetic tests cover cross-partition resolution, unlisted dangling targets (V2-REF-003), explicitly declared external targets (V2-REF-005 blocker until loaded), and rejection of an external declaration without a matching pinned source. Existing schema-derived fixed-target and typed-reference rules remain; UUID-looking free text is not inferred.
+- External declarations do not make targets pass. The resolver explicitly reports dataset pin verification and production dataset pin verification as NOT_RUN. No complete production v2 record set exists yet, so no whole-production-graph PASS is claimed.
+- Test report: `fatality-ledger/p1-audit/WHOLE-DATASET-CROSS-RECORD-RESOLVER-REPORT-2026-12-22.md`.
+- GitHub Actions PR #3045 (run ID `51008866554`) SUCCESS, 85/85; push #3044 (run ID `51008858245`) SUCCESS, 87/87; GitLab backup #8259 (run ID `51008858054`) SUCCESS.
+- The same full run regenerated the ten blocked report candidates: 844 rows, 34 source pins, nine proposed-schema pins; 10/10 report-set validation, zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `31a337f539c5a540505eff658914e7d78f38f58d48609191a81982607f487fae`; artifact `17526390499`.
+- D=666; P=616 published through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten report candidates remain blocked, acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN; no target v2 records generated and no production mutation.
+
 ### Revision-annotation raw metadata preservation and full validation — 22 December
 
 - Proposed `revision_annotation` now has four distinct required presence-aware raw captures: `legacy_recorded_at_raw`, `legacy_reason_raw`, `legacy_revision_type_raw`, and `legacy_source_ids_raw`. They use the shared `raw_value_capture` shape and remain distinct from v2 `recorded_at`, `proposed_revision_kind`, and typed `evidence_refs`.

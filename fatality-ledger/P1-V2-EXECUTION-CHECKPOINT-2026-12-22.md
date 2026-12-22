@@ -1075,3 +1075,13 @@ No-repeat instruction: the semantic review is now closed for the exact catalog s
 - First execution stage, once a controlled runner is available: run the approved allocator against the pinned 291-row skeleton, with the PR authorization comment as `authorization_ref`, authenticated maintainer identity and timezone-aware authorization timestamp; verify all 291 unique `inc_` UUIDv4 values; commit the immutable replay manifest as a new artifact without overwriting the skeleton. Do not allocate source/revision IDs or create target records in this step.
 - Stop condition: do not create source versions without an exact preserved copy, locator, digest and capture timestamp; do not create claim-source links without a real source-version ID; do not write target records until target-specific construction fixtures, schema/DSL freeze, whole-dataset validation and production storage/authorization/recovery gates pass.
 - D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED. No IDs allocated, no target records generated, no production ledger write, no canonical data mutation, no D/A/P change.
+
+
+## 291 incident IDs allocated — 22 December 2026
+
+- Guarded allocation workflow run 51052462057 completed SUCCESS. It verified the exact maintainer authorization comment 7950011818 and the pinned 291-row source skeleton before allocation.
+- Committed immutable manifest: `fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json`; manifest blob SHA: `5dbff22ab2ebdb806b6215b75b697052b4dc3ee0`; allocation commit: `9d3c29414ca8fcd6d64bb13a39fd6e0b565b18a3`.
+- Verified 291/291 unique valid `inc_` UUIDv4 values, exact source pin, row order and legacy identity preservation, timezone-aware transaction metadata, explicit authorization reference and immutable replay rule. Original unallocated skeleton remains unchanged. Do not regenerate; reuse this exact manifest.
+- Added CI validation and negative tests for the allocated manifest. Full push validation #3540: PASS, 117/117 steps; PR validation #3541: PASS; GitLab backup #8564: SUCCESS at code/document head `77f1ffd9f07cc6d9ed94ce1bb9f9792ab402d250`.
+- This closes incident entity ID allocation only. No target records, source versions, claim-source links, revision annotations, source IDs, production storage writes, canonical ledger changes, public export changes or D/A/P changes were made.
+- D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.

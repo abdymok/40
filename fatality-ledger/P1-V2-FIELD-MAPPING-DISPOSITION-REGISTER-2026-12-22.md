@@ -1,6 +1,6 @@
 # P1 v2 field-mapping disposition register — 22 December 2026
 
-Status: READ-ONLY WORKING REGISTER. No mapping is confirmed or executed.
+Status: APPROVED MAPPING REGISTER. Incident IDs allocated; no mapping has been executed and no target records generated.
 Branch: `p1-v2-schema-reconciled-2026-12-21`
 Plan: `fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json`
 Source pin: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-ledger/incidents.json`, blob `d3d14459599ef778f5c869629a47695444918567`, SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`.
@@ -11,8 +11,8 @@ Source pin: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-le
 - Roles: 44 field captures, 2 collection expansions, 2 expanded-record field captures, 2 parent-array grouping assertions.
 - Cardinalities: 46 one-to-one, 2 variable one-to-many, 2 many-to-one raw-array groupings.
 - All 50 source templates are accounted for; 29 canonical writer targets are structurally resolved and now explicitly maintainer-approved. The 21 no-write rows remain no-write.
-- The mapping plan remains PROPOSED; target schemas remain PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains unauthorized.
-- No production target IDs, source IDs, timing IDs, annotations or target records have been generated.
+- The mapping plan remains PROPOSED; target schemas remain PROPOSED; transformation DSL remains NOT_FROZEN; target generation is authorized in principle but remains blocked by technical acceptance gates.
+- 291 v2 incident entity IDs have been allocated in the separate immutable crosswalk manifest; no source/revision/annotation IDs or target records have been generated.
 
 ## 2. Row-by-row disposition
 
@@ -154,7 +154,7 @@ The following are proposed transformation families for the future DSL. They are 
 ### Test coverage status
 
 - Exact token capture: now complete for the 375 revision rows and all 291 incident / 866 source objects at the pinned source. The latest run's capture artifact is documented in §7.
-- Source/revision identity derivation: helper and focused tests exist; the UUIDv4 incident allocator is fail-closed and tested in dry-run only.
+- Source/revision identity derivation: helper and focused tests exist; the UUIDv4 incident allocator completed its authorized all-or-nothing run; 291/291 IDs are committed in the immutable allocation manifest.
 - Collection cardinality and raw-array grouping: synthetic tests exist and passed; they do not execute production mapping.
 - Date-correction supersession: nine-pair checker/tests exist; no timing IDs or target assertions were generated.
 - Direct target-record transformations: not yet acceptance-tested end-to-end.
@@ -198,3 +198,8 @@ The maintainer explicitly approved all 29 canonical field-writing mappings indiv
 Approved canonical writers (29): LMAP-001–011, LMAP-023, LMAP-025, LMAP-034–041, LMAP-043–050.
 
 This closes the semantic field-approval decision for the exact reviewed transformation definitions. It does not approve the 21 no-write assertion/expansion/grouping rows as writers. It does not authorize ID allocation, source-version or claim-source-link creation, target-record generation, production persistence, canonical-ledger mutation, schema freeze, migration, merge or release. Those remain separate gates. All 29 rows remain `execution_status=NOT_RUN`; no target record has been generated.
+
+
+## Allocation status update — 22 December 2026
+
+The 291-row incident identity crosswalk has been allocated under explicit maintainer authorization. Workflow run 51052462057 passed. Immutable replay manifest: `fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json` (291 unique valid `inc_` UUIDv4 IDs; source order and legacy IDs preserved; source skeleton unchanged). The separate source identity crosswalk and revision-annotation IDs are not allocated. The 29 approved canonical field mappings remain unexecuted. No source versions, claim-source links, target records or production ledger writes exist. Schema/DSL freeze, target-specific construction/evidence acceptance and production storage/operational gates remain open. See execution checkpoint and PR #384 comments 7950011818 and 7950137081.

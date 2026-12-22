@@ -19,6 +19,14 @@ Validated code/test/PR head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384
 - GitLab backup #8703: SUCCESS.
 - The earlier full push #3729 failed one test because its assertion expected obsolete consumer-preview wording. The test now asserts the actual browser/touch pass, draft-only status and COMP-042 NOT_TESTED boundary. The report wording and validator were not weakened.
 
+### Supplemental P-family transformation proposal — 22 December
+- Proposed specification committed at `5aae5ab9ebb97ad4177c6d4e52b5426ebe49e0be`: `fatality-ledger/p1-audit/P1-V2-P-FAMILY-TRANSFORMATION-SPECIFICATION-0.1.0-PROPOSED-2026-12-22.md`.
+- It defines source-row dispositions, checkpoint/transition identity and idempotency proposals, transition semantics, special-row handling, frozen-schema constraints and acceptance invariants.
+- No IDs allocated; no candidate P records generated. `p_contribution` remains blocked.
+- Four maintainer decisions are requested in the proposal: publication-series ID, separate UUIDv4 allocation manifests, pinned source-row identity rule, and row-disposition/semantic rules.
+- Known non-candidates: two withdrawn anchors (500/502), approximate `≈80` anchor, non-additive 525→557 summary, withdrawn 495→499 row. The 80→81 and 192→192 transitions remain blocked pending endpoint/semantic resolution.
+- Previous code/test validation evidence at code head `1d9de8354e8727baa1bef452c99014edcbe3779c`: full push #3744 SUCCESS (119 steps; inspect final run for exact step total), PR validation #3745 SUCCESS, GitLab backup #8707 SUCCESS. These do not validate execution of the newly proposed P-family construction; the proposal is documentation only.
+
 ### Gate state
 - G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for 866 URL-only metadata references; do not fabricate preserved source versions or links.
 - G2: 29 canonical writers approved; candidate construction currently covers four field-capture families. Remaining target-family construction and mapping execution/acceptance remain incomplete.

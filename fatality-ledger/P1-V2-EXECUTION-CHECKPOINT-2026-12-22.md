@@ -876,3 +876,17 @@ Mapping proposal inventory:
 - Source support labels are raw-preserved only; no evidence links are inferred.
 
 This is the design-candidate inventory, not a confirmed migration map. All target IDs remain unallocated; no v2 target records or production store have been generated. All ten report candidates remain blocked, report acceptance NOT_RUN, migration gate BLOCKED and certification NOT_RUN. Production persistence, operation-level D/A/P non-mutation, authorization/revocation, rollback/replay/recovery, compatibility and independent migration certification remain open. The earlier Credis PASS does not cover all subsequent architecture and mapping changes; no new review request has been sent.
+
+
+## Maintainer design decisions 7–10 — 22 December 2026
+
+The maintainer has now approved the four previously outstanding design defaults, recorded in `P1-V2-MIGRATION-DECISION-LOG-2026-12-21.md`:
+
+1. Source IDs: namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`; `src_` + UUIDv5 of the exact legacy `source_id` UTF-8 string. No trimming, normalization, URL canonicalization or URL deduplication.
+2. Revision annotation IDs: namespace `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb`; `rann_` + UUIDv5 of the compact, ordered, two-element UTF-8 JSON array `[legacy incident_id, legacy revision_id]`. No whitespace or Unicode normalization; index excluded from identity.
+3. Revision preservation: one raw-preservation annotation candidate for each of all 375 source revision-history elements, including initial rows and nine separately crosswalked date corrections; original zero-based array position stored as `legacy_revision_index`. No semantic classification or P change is implied.
+4. Creation provenance: v2 creation timestamp is the actual UTC migration-transaction commit time; creator is the authenticated migration principal. Legacy revision timestamps remain raw captures only.
+
+**Closed:** four design-decision blockers. **Still prohibited:** production ID allocation, target-record generation, migration, canonical-ledger mutation, merge, schema freeze and release. These approvals do not change D=666, P=616 or A=NOT_COMPUTED.
+
+Next bounded work: implement and test the deterministic derivation helper against exact UTF-8/JSON test vectors; then update the single outstanding-gates register and proceed to report acceptance, compatibility and production operational-safety evidence. Do not reopen Decisions 7–10 absent a concrete failing test or source contradiction.

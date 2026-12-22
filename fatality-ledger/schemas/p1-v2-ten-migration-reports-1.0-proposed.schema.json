@@ -681,7 +681,7 @@
           }
         },
         "totals": {
-          "type": "object"
+          "$ref": "#/$defs/revisionTotals"
         },
         "limitations": {
           "type": "array",
@@ -4205,6 +4205,101 @@
         "evidence_refs",
         "impact",
         "required_action"
+      ],
+      "additionalProperties": false
+    },
+    "revisionTotals": {
+      "type": "object",
+      "properties": {
+        "initial_rows_accounted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "initial_rows_in_review_status_register": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "initial_rows_in_residual_gap_register": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "review_status_register_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "residual_gap_register_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "non_initial_rows_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "non_initial_rows_in_review_status_register": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "non_initial_rows_in_residual_gap_register": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "non_initial_rows_by_mapping_status": {
+          "type": "object",
+          "properties": {
+            "confirmed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "provisional": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "blocked": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unmapped": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "confirmed",
+            "provisional",
+            "blocked",
+            "unmapped"
+          ],
+          "additionalProperties": false
+        },
+        "event_date_corrections_separate_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_revision_history_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "coverage_reconciled": {
+          "const": true
+        },
+        "mapping_status": {
+          "const": "provisional_or_blocked"
+        }
+      },
+      "required": [
+        "initial_rows_accounted",
+        "initial_rows_in_review_status_register",
+        "initial_rows_in_residual_gap_register",
+        "review_status_register_total",
+        "residual_gap_register_total",
+        "non_initial_rows_total",
+        "non_initial_rows_in_review_status_register",
+        "non_initial_rows_in_residual_gap_register",
+        "non_initial_rows_by_mapping_status",
+        "event_date_corrections_separate_total",
+        "source_revision_history_total",
+        "coverage_reconciled",
+        "mapping_status"
       ],
       "additionalProperties": false
     }

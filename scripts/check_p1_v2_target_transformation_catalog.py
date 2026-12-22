@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the proposal-only transformation specification catalog against the 50-row plan."""
+"""Validate the approved transformation catalog while keeping target-record execution separate."""
 from __future__ import annotations
 import argparse,json,sys
 from pathlib import Path
@@ -57,7 +57,7 @@ def verify(plan,catalog):
  approval=catalog.get("approval_record",{})
  if approval.get("decision")!="APPROVE_ALL_29_CANONICAL_FIELD_WRITERS" or approval.get("evidence",{}).get("comment_id")!=7949913111 or len([x for x in specs if x.get("approval_status")=="MAINTAINER_APPROVED" and x.get("approval_ref")=="PR-384-comment-7949913111"])!=29:
   add("TSC-018","/approval_record","approval record must evidence the maintainer's exact 29-writer approval")
- for key,value in (("all_mappings_provisional",False),("field_approval","ALL_29_APPROVED"),("mapping_execution","NOT_RUN"),("target_ids_allocated",False),("target_v2_records_generated",False),("production_data_mutated",False)):
+ for key,value in (("all_mappings_provisional",False),("field_approval","ALL_29_APPROVED"),("mapping_execution","NOT_RUN"),("target_ids_allocated",True),("target_v2_records_generated",False),("production_data_mutated",False)):
   if boundary.get(key)!=value:add("TSC-014",f"/approval_boundary/{key}",f"must remain {value!r}")
  pin=catalog.get("source_pin",{})
  pin_commit=pin.get("commit")

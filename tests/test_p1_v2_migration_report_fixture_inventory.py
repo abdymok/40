@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PACK = (
     ROOT
     / "fatality-ledger/fixtures/v2-evidence-model/"
-    "ten-migration-report-schema-fixtures-v0.2.0-proposed.json"
+    "ten-migration-report-schema-fixtures-v0.3.0-proposed.json"
 )
 
 
@@ -24,16 +24,16 @@ class TenMigrationReportFixtureInventoryTests(unittest.TestCase):
 
     def test_pack_version_and_execution_state_are_explicit(self):
         self.assertEqual(self.pack["fixture_pack"], "ten-migration-report-schema-acceptance")
-        self.assertEqual(self.pack["fixture_pack_version"], "0.2.0-proposed")
+        self.assertEqual(self.pack["fixture_pack_version"], "0.3.0-proposed")
         self.assertEqual(self.pack["execution_status"], "NOT_RUN")
         self.assertIsNone(self.pack["validator_version"])
         self.assertIsNone(self.pack["canonicalization"])
 
     def test_fixture_ids_are_unique_and_contiguous(self):
         ids = [item["fixture_id"] for item in self.fixtures]
-        self.assertEqual(len(ids), 24)
-        self.assertEqual(len(set(ids)), 24)
-        self.assertEqual(ids, [f"MRPT-{number:03d}" for number in range(1, 25)])
+        self.assertEqual(len(ids), 28)
+        self.assertEqual(len(set(ids)), 28)
+        self.assertEqual(ids, [f"MRPT-{number:03d}" for number in range(1, 29)])
 
     def test_twenty_baseline_scenarios_cover_all_ten_report_types(self):
         baseline = self.fixtures[:20]
@@ -58,6 +58,22 @@ class TenMigrationReportFixtureInventoryTests(unittest.TestCase):
         self.assertEqual(
             [item["expected_outcome"] for item in extras],
             ["PASS", "PASS", "REJECT", "REJECT"],
+        )
+
+    def test_four_v03_scenarios_cover_timing_and_arithmetic_invariants(self):
+        extras = self.fixtures[24:]
+        self.assertEqual(
+            [item["scenario"] for item in extras],
+            [
+                "delayed_death_timing_report_value_kind_mismatch",
+                "delayed_death_timing_report_interval_valid",
+                "before_after_arithmetic_report_delta_mismatch",
+                "before_after_arithmetic_report_unknown_as_zero",
+            ],
+        )
+        self.assertEqual(
+            [item["expected_outcome"] for item in extras],
+            ["REJECT", "PASS", "REJECT", "REJECT"],
         )
 
     def test_fixture_descriptions_are_not_execution_results(self):

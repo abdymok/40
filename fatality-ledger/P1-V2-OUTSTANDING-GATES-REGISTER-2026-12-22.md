@@ -74,3 +74,18 @@ Proceed through G1 only where the exact field/cardinality decision is supported;
 - G2 remains CLOSED at the migration review-register-only boundary. G3–G7 remain open: production report acceptance, consumer compatibility, production operational safety, independent review of post-PASS changes, and final certification/authority.
 - D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
 - Next work is bounded to G1 field-level mapping disposition and source-version/evidence lineage, then independent review of the resulting delta. Do not rerun already-passing suites absent changed inputs or acceptance contracts.
+
+
+## Breadcrumb and no-repeat register — 22 December 2026
+
+The authoritative row-by-row working index is `fatality-ledger/P1-V2-FIELD-MAPPING-DISPOSITION-REGISTER-2026-12-22.md`. It covers all 50 proposed mappings and must be updated in place; do not recreate the inventory in another document.
+
+- LMAP-031/032 remain incident-level raw captures at the original nested source pointers. Both incident and source schemas allow raw support-label captures in their respective contexts. This is not a target-pointer failure; semantic ownership is still open. Regression tests pin the current incident-level proposal and the distinct source-family mappings LMAP-048/049. No dual-write and no evidence-link interpretation.
+- Exact 375-row revision raw-token capture is complete (3,000 captures, 2,682 digests, 318 absent `revision_type` tokens). Do not repeat without a source-pin/extractor change.
+- 70 synthetic migration acceptance scenarios, 50 structural pointer checks, cardinality checks and Black Square r3 browser/touch baseline have already passed on prior full runs. Do not rerun just to reconfirm; rerun only when the relevant code, inputs or acceptance contract changes.
+- Latest allocator hardening full push #3422 PASS, PR #3423 PASS, GitLab backup #8493 SUCCESS. Later support-ownership regression tests passed PR validation #3430 and backup #8499 at `934a0419e4199d9e8694d38a4d7f2039e1fd3720`. The 50-row disposition register and latest checkpoint notes are documentation-only additions after that validated code head.
+- The approved UUIDv4 incident-ID and UUIDv5 source/revision identity policies remain design approvals only. The 291-incident and 866-source crosswalks contain no target IDs. No allocation or target generation is authorized by these notes.
+- Source-version policy is not frozen: metadata-only legacy source objects do not establish captured external content. The conservative candidate is `current_version_id=null` and no `source_version` until a verified copy/content snapshot exists; do not turn a URL or `published_at` into a source version.
+- D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+Immediate G1 sequence: (1) exact-token capture for remaining incident/source field templates; (2) field-specific synthetic transform tests; (3) resolve the support-label owner and source-version/evidence-link rules; (4) construct the target-specific evidence/test/approval package. Then obtain a bounded independent delta review. G3–G7 remain dependent on actual target output and separate authority.

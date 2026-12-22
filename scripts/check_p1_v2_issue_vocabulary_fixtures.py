@@ -4,8 +4,8 @@
 This is not the complete v2 semantic validator. It evaluates only the
 issue-event sequence/projection/resolution and vocabulary membership,
 uniqueness, immutability and supersession cases represented by IVOC fixtures.
-Storage-level append-only proof and canonical manifest digest verification
-remain explicit BLOCKED/NOT_RUN gates.
+Synthetic frozen-manifest digest verification is executed; production manifest
+verification and storage-level append-only proof remain explicit NOT_RUN gates.
 """
 from __future__ import annotations
 
@@ -14,6 +14,10 @@ import json
 import sys
 from pathlib import Path
 from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.p1_v2_digest import DigestProfileError, PROFILE_ID, verify_record_digest
 
 ERROR_SEVERITY = {
     "V2-ISS-001": "error",
@@ -65,6 +69,7 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
     manifests = [r for r in records if isinstance(r, dict) and r.get("record_type") == "vocabulary_release_manifest"]
     findings: list[dict[str, str]] = []
     checks_not_run: list[str] = []
+    manifest_digest_checked = False
 
     # The fixture pack is a single synthetic dataset. Duplicate IDs are
     # detected before building maps so no record is silently overwritten.
@@ -378,7 +383,20 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
                 "Frozen vocabulary release has no verifiable manifest digest.",
             ))
         else:
-            checks_not_run.append("canonical_manifest_digest_verification")
+            manifest_digest_checked = True
+            try:
+                digest_valid = (
+                    manifest.get("content_hash_profile") == PROFILE_ID
+                    and verify_record_digest(manifest)
+                )
+            except DigestProfileError:
+                digest_valid = False
+            if not digest_valid:
+                findings.append(_finding(
+                    "V2-VOC-004",
+                    fixture_id,
+                    "Frozen vocabulary release manifest digest does not verify under the pinned RFC 8785 JCS/SHA-256 profile.",
+                ))
 
     if fixture.get("history_assertion"):
         checks_not_run.append("append_only_storage_mutation_harness")
@@ -403,6 +421,7 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
         "matched": actual == fixture.get("expected"),
         "findings": findings,
         "checks_not_run": sorted(set(checks_not_run)),
+        "manifest_digest_checked": manifest_digest_checked,
     }
 
 
@@ -424,7 +443,11 @@ def run(fixture_path: Path) -> tuple[dict[str, Any], int]:
         "mismatches": mismatches,
         "results": results,
         "append_only_storage_proof": "NOT_RUN",
-        "canonical_manifest_digest_verification": "NOT_RUN",
+        "synthetic_manifest_digest_checks": sum(1 for r in results if r["manifest_digest_checked"]),
+        "synthetic_manifest_digest_verification": (
+            "EXECUTED" if any(r["manifest_digest_checked"] for r in results) else "NOT_RUN"
+        ),
+        "production_manifest_digest_verification": "NOT_RUN",
         "cross_record_target_existence": "NOT_RUN",
         "production_registry_mutated": False,
         "fixture_pack_execution_status_mutated": False,

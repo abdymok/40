@@ -287,3 +287,10 @@ A focused field-level addendum has now been drafted in tranche 2 (§10) to addre
 Companion contract added: `P1-V2-TEN-MIGRATION-REPORT-CONTRACT-PROPOSED-2026-12-21.md`. It defines a common JSON report envelope, report-specific row fields and acceptance criteria for all ten reports required by the parent migration contract: source pins; incident preservation; revision map; null effective dates; partial inclusion; historical P inventory; indeterminacy/exceptions; delayed-death timing; before/after arithmetic; compatibility.
 
 This closes the prior gap at the **proposed logical/output-contract level**: the ten reports are no longer name-only placeholders. It does not close the machine-schema or execution gate. Exact JSON Schema dialect and files, ID grammar, canonical serialization, error codes, complete source/consumer inventory pins, runner/runtime and actual test results remain open. All acceptance outcomes remain `not_run` until executed. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## 23. Decision 157 digest-verification delta — 22 December 2026
+
+The bounded issue/vocabulary checker now verifies the digest of a frozen vocabulary release manifest using the shared approved `RFC8785-JCS-SHA256-v1` implementation. Two new synthetic cases prove the valid-digest PASS and mismatched-digest BLOCK paths; the fixture pack is 21/21 expected outcomes when the updated CI run passes. Production registry digest verification and persisted issue-event digest verification remain NOT_RUN, as does append-only storage proof.
+
+A catalogue consistency issue remains: the bounded checker emits `V2-ISS-004` and `V2-ISS-005`, but Decision 151's frozen v1.0.0 error catalogue currently defines only `V2-ISS-001` through `V2-ISS-003`. These checker-local codes must not be represented as approved stable catalogue codes. A versioned catalogue amendment or approved remapping is required before the complete validator is frozen.

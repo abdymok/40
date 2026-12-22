@@ -167,6 +167,78 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         self.assertEqual(result["actual"], "BLOCK")
         self.assertIn("V2-VOC-004", {x["code"] for x in result["findings"]})
 
+
+    def test_valid_frozen_release_manifest_digest_passes(self):
+        entry = {
+            "record_type": "vocabulary_entry",
+            "schema_version": "2.0",
+            "vocab_entry_id": "vocab_11111111-1111-4111-8111-111111111111",
+            "vocabulary_name": "issue_event_kind",
+            "code": "opened",
+            "definition": "An issue is opened.",
+            "scope": "Synthetic fixture only.",
+            "inclusion_notes": "The issue begins in open state.",
+            "exclusion_notes": "Does not represent resolution.",
+            "status": "active",
+            "introduced_in": "vocab-release-test-1",
+            "supersedes_entry_id": None,
+            "approval_ref": "DECISION-157",
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": "synthetic-test-authority",
+        }
+        release = {
+            "record_type": "vocabulary_release_manifest",
+            "schema_version": "2.0",
+            "release_id": "vocab-release-test-1",
+            "entries": [{
+                "vocabulary_name": "issue_event_kind",
+                "entry_ids": ["vocab_11111111-1111-4111-8111-111111111111"],
+            }],
+            "content_hash": "970b8ad17e6a437be51bed49d78d99c99bd5dc67c901befcfe3d73dfa58f33a5",
+            "content_hash_profile": "RFC8785-JCS-SHA256-v1",
+        }
+        result = evaluate_fixture({
+            "id": "T11",
+            "expected": "PASS",
+            "release_state": "frozen",
+            "pinned_release": "vocab-release-test-1",
+            "records": [entry, release],
+        })
+        self.assertEqual(result["actual"], "PASS")
+        self.assertTrue(result["manifest_digest_checked"])
+
+    def test_frozen_release_manifest_digest_mismatch_is_blocked(self):
+        entry = {
+            "record_type": "vocabulary_entry",
+            "vocab_entry_id": "vocab_11111111-1111-4111-8111-111111111111",
+            "vocabulary_name": "issue_event_kind",
+            "code": "opened",
+            "status": "active",
+            "introduced_in": "vocab-release-test-1",
+            "supersedes_entry_id": None,
+        }
+        release = {
+            "record_type": "vocabulary_release_manifest",
+            "release_id": "vocab-release-test-1",
+            "entries": [{
+                "vocabulary_name": "issue_event_kind",
+                "entry_ids": ["vocab_11111111-1111-4111-8111-111111111111"],
+            }],
+            "content_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "schema_version": "2.0",
+            "content_hash_profile": "RFC8785-JCS-SHA256-v1",
+        }
+        result = evaluate_fixture({
+            "id": "T12",
+            "expected": "BLOCK",
+            "release_state": "frozen",
+            "pinned_release": "vocab-release-test-1",
+            "records": [entry, release],
+        })
+        self.assertEqual(result["actual"], "BLOCK")
+        self.assertTrue(result["manifest_digest_checked"])
+        self.assertIn("V2-VOC-004", {x["code"] for x in result["findings"]})
+
     def test_in_place_definition_mutation_is_fatal(self):
         before = {"vocab_entry_id": "v1", "definition": "original"}
         after = {"vocab_entry_id": "v1", "definition": "changed"}
@@ -190,8 +262,11 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
             self.skipTest("repository fixture pack is not present in this test environment")
         result, exit_code = run(path)
         self.assertEqual(exit_code, 0, json.dumps(result["mismatches"], indent=2))
-        self.assertEqual(result["fixtures_evaluated"], 19)
-        self.assertEqual(result["expected_outcomes_matched"], 19)
+        self.assertEqual(result["fixtures_evaluated"], 21)
+        self.assertEqual(result["expected_outcomes_matched"], 21)
+        self.assertEqual(result["synthetic_manifest_digest_checks"], 2)
+        self.assertEqual(result["synthetic_manifest_digest_verification"], "EXECUTED")
+        self.assertEqual(result["production_manifest_digest_verification"], "NOT_RUN")
         self.assertFalse(result["fixture_pack_execution_status_mutated"])
 
 

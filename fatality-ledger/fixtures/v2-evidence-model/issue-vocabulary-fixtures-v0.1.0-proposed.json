@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "warning": "All records and identifiers are synthetic. The issue_event schema now constrains five lifecycle payload variants; vocabulary entries and release manifest are structurally defined. The fixtures remain NOT_RUN. Event-chain replay, state-transition rules, code-to-release resolution, immutable registry behavior and canonical hash verification require semantic/runtime validation. The manifest is an unfrozen draft with content_hash=null.",
+  "warning": "All records and identifiers are synthetic. The issue_event schema constrains five lifecycle payload variants; vocabulary entries and release manifests are structurally defined. The bounded runner executes issue-event sequence/projection and vocabulary membership/immutability checks, plus two synthetic frozen-manifest digest checks under the approved RFC 8785 JCS/SHA-256 profile. Production manifest verification, persisted issue-event digest verification, append-only storage proof and full semantic validation remain NOT_RUN.",
   "fixtures": [
     {
       "id": "IVOC-001",
@@ -3782,7 +3782,89 @@
         "resolution_rationale": "Synthetic evidence resolves the issue."
       },
       "note": "Negative control: materialized issue record disagrees with the opening event's materiality."
+    },
+    {
+      "id": "IVOC-020",
+      "description": "Frozen vocabulary release with valid RFC 8785 JCS/SHA-256 manifest digest.",
+      "expected": "PASS",
+      "release_state": "frozen",
+      "pinned_release": "vocab-release-test-1",
+      "records": [
+        {
+          "record_type": "vocabulary_entry",
+          "schema_version": "2.0",
+          "vocab_entry_id": "vocab_11111111-1111-4111-8111-111111111111",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "An issue is opened.",
+          "scope": "Synthetic fixture only.",
+          "inclusion_notes": "The issue begins in open state.",
+          "exclusion_notes": "Does not represent resolution.",
+          "status": "active",
+          "introduced_in": "vocab-release-test-1",
+          "supersedes_entry_id": null,
+          "approval_ref": "DECISION-157",
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "synthetic-test-authority"
+        },
+        {
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-test-1",
+          "entries": [
+            {
+              "vocabulary_name": "issue_event_kind",
+              "entry_ids": [
+                "vocab_11111111-1111-4111-8111-111111111111"
+              ]
+            }
+          ],
+          "content_hash": "970b8ad17e6a437be51bed49d78d99c99bd5dc67c901befcfe3d73dfa58f33a5",
+          "schema_version": "2.0",
+          "content_hash_profile": "RFC8785-JCS-SHA256-v1"
+        }
+      ]
+    },
+    {
+      "id": "IVOC-021",
+      "description": "Frozen vocabulary release with a mismatched manifest digest is blocked.",
+      "expected": "BLOCK",
+      "release_state": "frozen",
+      "pinned_release": "vocab-release-test-1",
+      "records": [
+        {
+          "record_type": "vocabulary_entry",
+          "schema_version": "2.0",
+          "vocab_entry_id": "vocab_11111111-1111-4111-8111-111111111111",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "An issue is opened.",
+          "scope": "Synthetic fixture only.",
+          "inclusion_notes": "The issue begins in open state.",
+          "exclusion_notes": "Does not represent resolution.",
+          "status": "active",
+          "introduced_in": "vocab-release-test-1",
+          "supersedes_entry_id": null,
+          "approval_ref": "DECISION-157",
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "synthetic-test-authority"
+        },
+        {
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-test-1",
+          "entries": [
+            {
+              "vocabulary_name": "issue_event_kind",
+              "entry_ids": [
+                "vocab_11111111-1111-4111-8111-111111111111"
+              ]
+            }
+          ],
+          "content_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "schema_version": "2.0",
+          "content_hash_profile": "RFC8785-JCS-SHA256-v1"
+        }
+      ]
     }
   ],
-  "note": " Added IVOC-015 as a negative control for event-kind/payload mismatch under Decision 157. Added IVOC-016 and IVOC-017 for opening-event and exact-reopening-lineage invariants. Added IVOC-018 to confirm unknown historical occurrence time and actor identity remain null. Added IVOC-019 to reject a materialized issue projection whose materiality differs from event replay."
+  "note": " Added IVOC-015 as a negative control for event-kind/payload mismatch under Decision 157. Added IVOC-016 and IVOC-017 for opening-event and exact-reopening-lineage invariants. Added IVOC-018 to confirm unknown historical occurrence time and actor identity remain null. Added IVOC-019 to reject a materialized issue projection whose materiality differs from event replay. Added IVOC-020 as a valid frozen vocabulary manifest digest positive control and IVOC-021 as a mismatched digest blocker. The fixture pack execution_status remains NOT_RUN; CI execution does not mutate fixture labels."
 }

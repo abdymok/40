@@ -472,3 +472,10 @@ The contract approval does not approve the P1 decision record/addendum, freeze t
 Latest synchronized proposal commit: a35fd0f21351116f62b5fa2b1189abde6bc5389a. GitHub Actions #2416 and PR validation #2417 passed; GitLab backup #7906 passed. Artifact ID 17506533702, SHA-256 114fc58c57ee1de278a72318d1fcfbb7f5ab1f4fdd4e0287cc919578127c1e16.
 
 The remaining closure gates are execution and independent assurance: full production v2 history/reference replay, durable append-only storage and predecessor preservation, production D/A/P operation non-mutation, completed read-only migration reports/dry-run/rollback, separate exact schema and P1 addendum approvals, and independent review/certification. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — synthetic frozen vocabulary manifest digest verification (22 December 2026)
+
+The bounded Decision 157 issue/vocabulary runner now calls the shared RFC 8785 JCS/SHA-256 verifier for frozen vocabulary release manifests. Two new synthetic controls cover a valid frozen manifest (PASS) and a mismatched digest (BLOCK). The fixture pack now contains 21 scenarios; the pack's own `execution_status` remains NOT_RUN. Production vocabulary release verification, persisted issue-event digest verification, append-only storage proof and the complete semantic validator remain NOT_RUN.
+
+The checker uses `V2-ISS-004` and `V2-ISS-005` for payload-shape and reopen-history findings, but those identifiers are absent from the frozen Decision 151 catalogue v1.0.0. Do not treat them as approved stable codes. This discrepancy requires a versioned catalogue amendment or an approved remapping before the full validator can be certified. The synthetic manifest-digest enhancement uses the existing `V2-VOC-004` blocker and does not change the frozen catalogue.

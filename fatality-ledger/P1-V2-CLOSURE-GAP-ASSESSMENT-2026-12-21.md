@@ -369,7 +369,7 @@ The current authoritative family count is 27 ledger record families plus the two
 
 ## Execution reconciliation — 22 December 2026
 
-This update supersedes any earlier statement in this assessment that all fixtures remain unexecuted, that schema meta-validation has not occurred, that the validation contract/error catalogue remain only proposed, or that the injury-wording correction is still outstanding.
+This update supersedes the earlier blocker list in §3 wherever it conflicts with the current dispositions below, and supersedes any earlier statement that all fixtures remain unexecuted, schema meta-validation has not occurred, the validation contract/error catalogue remain only proposed, or the injury-wording correction is still outstanding.
 
 ### Verified bounded execution
 
@@ -395,7 +395,7 @@ A PASS/REJECT result above means the bounded checker matched its expected outcom
 1. **Field-level and schema approval:** the proposed schemas are meta-valid and structurally cover the registered families, but are not frozen/approved production schemas. Required/optional/null semantics, identifier grammar, full domain constraints and any unresolved field-level decisions need a final consolidated review and explicit disposition.
 2. **Whole-dataset semantics:** run global typed-reference resolution, identity/claim/source/assessment lineage, uniqueness, cardinality, partition disjointness and cross-record invariants over the complete pinned production record graph and history. Current resolver/lineage results are bounded fixture subsets.
 3. **Unexecuted semantic and record-bearing cases:** reconcile every authored scenario to an executable, correctly classified test. Keep excluded, BLOCKED and NOT_RUN cases visible; do not promote them by editing expected outcomes. Include boundary, concurrency and recovery tests.
-4. **Partition/allocation approval and arithmetic:** obtain explicit maintainer disposition for the count-partition/allocation addendum, then prove non-overlap, ownership, complete partitioning where required, exact allocation arithmetic and D/A/P separation across the full dataset.
+4. **Partition/allocation execution and arithmetic:** Decision 148 approving the `count_partition` and allocation-component model is recorded in the decision log. The remaining work is to prove evidence-backed non-overlap, current partition ownership, complete/incomplete partition boundaries, exact allocation arithmetic and D/A/P separation across the full pinned dataset. That design approval does not certify existing partitions or authorize allocation changes.
 5. **Production append-only proof:** demonstrate durable append-only storage, immutable predecessor preservation, event-chain replay and atomic transaction/recovery against the actual persistence layer. Synthetic before/after snapshots are not storage proof.
 6. **Operation-level D/A/P non-mutation:** exercise actual identity, claim, source reassessment, correction and publication operations and prove they cannot silently mutate D, A or P. The current D/A/P suite is synthetic only; production operation integration remains NOT_RUN.
 7. **Publication and release runtime:** implement and test authorization/grant identity, policy versioning, revocation, signatures/authenticity, durable transaction consistency, atomic public-pointer changes, idempotency, bounded retries, outage recovery and stable errors.

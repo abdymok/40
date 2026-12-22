@@ -63,15 +63,15 @@ class ResidualRevisionDispositionProposalTests(unittest.TestCase):
             },
         )
 
-    def test_six_later_revisions_are_evidence_reviewed_but_not_applied(self):
+    def test_six_later_revisions_are_evidence_reviewed_and_review_register_approved(self):
         later = [row for row in self.rows if row["revision_index"] != "0"]
         self.assertEqual(len(later), 6)
         self.assertTrue(all(row["source_evidence_review"] == "EVIDENCE_REVIEWED_SUPPORTED" for row in later))
         self.assertEqual(sum(int(row["P_increment_quantity"]) for row in later), 7)
 
-    def test_proposal_does_not_mutate_any_source_register_disposition(self):
+    def test_maintainer_approval_is_limited_to_review_register(self):
         self.assertTrue(all(row["source_register_status"] == "NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION" for row in self.rows))
-        self.assertTrue(all(row["disposition_state"] == "PROPOSED_NOT_APPLIED" for row in self.rows))
+        self.assertTrue(all(row["disposition_state"] == "MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY" for row in self.rows))
         self.assertTrue(all(row["review_evidence_ref"] for row in self.rows))
 
 

@@ -119,3 +119,19 @@ The proposed inclusion boundary is all 375 raw history elements, one candidate a
 For any future authorized annotation creation, set `revision_annotation.recorded_at` to the actual UTC v2 migration transaction commit time and `recorded_by` to the authenticated migration service principal in the run manifest. Preserve legacy `revision_history.recorded_at` only in `legacy_recorded_at_raw`; do not copy or reinterpret it as the v2 annotation creation time. If the actor cannot be identified, keep `recorded_by` null rather than inventing an identity.
 
 This is a proposal for v2 record provenance, not a migration authorization. No annotation records have been created.
+
+
+## 10. Approved revision annotation identity and preservation boundary — 22 December 2026
+
+The maintainer approved the following design defaults (Decisions 8–9):
+
+- Namespace: `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb`.
+- Identifier: `rann_` + lowercase canonical UUIDv5(namespace, name), where name is the exact two-element JSON array `[legacy_incident_id, legacy_revision_id]`, serialized in that order using compact separators, UTF-8, no whitespace and no Unicode normalization.
+- Missing, empty, malformed or duplicate composite identities fail closed. The array index is not part of the ID.
+- Preserve one raw annotation candidate for every one of the 375 source revision-history elements, including initial rows and the nine separately crosswalked date corrections.
+- Preserve the original source-array ordinal as zero-based `legacy_revision_index`.
+- Keep the nine date corrections separately identified in reporting. Raw preservation does not classify a revision, make an initial row a count revision, alter P, or change any source-register review status.
+
+Decision 10 also approves v2 annotation creation provenance: actual UTC migration-transaction commit time and authenticated migration principal. The legacy `recorded_at` remains raw capture only and must never populate the v2 creation timestamp.
+
+These are design approvals only. No annotation IDs have been allocated, no annotation records generated and no migration executed.

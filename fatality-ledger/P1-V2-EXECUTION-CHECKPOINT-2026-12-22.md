@@ -199,7 +199,7 @@ RPT-08 covers ten non-initial delayed-death revisions representing eleven deaths
 
 RPT-09 records D 658→659→666; P 608→609→616, with the +7 increment itemized in the proposal-branch crosswalk and cumulative P history still partially reconciled; A null at every snapshot. The D−P raw difference is not a case allocation or A.
 
-RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not applicable and 4 not tested. The four untested items are the Ladder v2 feed, current Black Square r3 browser/touch validation (static data-contract check completed), Black Square v2 feed, and the proposed v2 output/schema/runner. The P609→P616 structural bridge test has passed; independent review remains pending.
+RPT-10 inventories 42 compatibility items: 18 compatible, 0 incompatible, 19 not applicable and 5 not tested. The five untested items are COMP-022 (the dated fatality-ledger README status note), the Ladder v2 feed, current Black Square r3 browser/touch validation (static data-contract check completed), the Black Square v2 feed, and the proposed v2 output/schema/runner. The source table and machine report both retain all five as not tested; the earlier four-item summary was stale. The P609→P616 structural bridge test has passed; independent review remains pending.
 
 ### Current branch and review boundary
 - Proposal-branch P609→P616 regression suite: workflow #25 / run `50970419724` passed; the integrated full ledger workflow #2541 also passed all 49 steps, including all five migration-audit test suites.

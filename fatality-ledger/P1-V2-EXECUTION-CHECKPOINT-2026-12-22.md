@@ -1,3 +1,11 @@
+## 22 December update — 48-row residual register fully tested, including positional split
+
+The gap-register regression test now also verifies the residual queue's positional composition: 42 first revision-history rows (`revision_index=0`) and six later revisions (four at index 1, one at index 2 and one at index 3). These are structural counts only; all 48 remain unreviewed and unclassified.
+
+The workflow path filter now explicitly includes `tests/test_p1_v2_revision_coverage_gap_register.py`, ensuring changes to this test always trigger the full proposal-branch validation workflow. GitHub Actions push run #2866 (`50990772122`) passed **86/86 steps**; PR run #2867 (`50990779424`) passed; GitLab backup #8163 (`50990772124`) passed.
+
+The refreshed blocked candidate report artifact is `p1-v2-blocked-migration-report-set`, ID `17518009950`; archive SHA-256 `cda9db0bd96781e84347fbfbc9e77224a38a23f243624f37acee91bc6330dfd5`. It contains ten reports and 834 rows, 30 verified source pins and nine proposed-schema pins. RPT-07 retains 12 issue rows and the corrected 318 + 9 + 48 source partition. All reports remain blocked and acceptance remains NOT_RUN.
+
 ## 22 December update — corrected 318 + 9 + 48 partition validated
 
 The corrected three-way revision partition is now enforced in CI. GitHub Actions push run #2857 (`50990069762`) passed **86/86 steps**, including the exact source-coverage test and report-generation test. PR validation #2858 (`50990076530`) passed; GitLab backup #8155 (`50990069756`) passed.

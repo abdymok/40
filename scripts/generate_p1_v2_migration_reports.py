@@ -604,13 +604,13 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     arithmetic_specs = [
         ("D", 659, 666, 7, "D-v1", "documented", "reconciled",
          "Documented-death count across pinned source snapshots; not a civilian-only public minimum.",
-         [refs["baseline:fatality-ledger/incidents.json"], refs["current_main_source:fatality-ledger/incidents.json"]]),
+         [refs["baseline_snapshot:fatality-ledger/incidents.json"], refs["current_main_source:fatality-ledger/incidents.json"]]),
         ("A", None, None, None, "A-v1-proposed", "not_computed", "not_comparable",
          "A remains NOT_COMPUTED. The legacy accepted_incident_contribution field is not substituted.",
          [refs[REPORT_CONTRACT]]),
         ("P", 609, 616, 7, "P-v1", "provisional", "partially_reconciled",
          "The +7 incremental bridge is itemized; cumulative historical P composition remains partial.",
-         [refs["baseline:method/index.html"], refs["current_main_source:method/index.html"], refs[AUDIT_CSVS["p_bridge"]]]),
+         [refs["baseline_snapshot:method/index.html"], refs["current_main_source:method/index.html"], refs[AUDIT_CSVS["p_bridge"]]]),
     ]
     for measure, before, after, delta, definition, cert, reconcile, explanation, evidence in arithmetic_specs:
         row = row_base("arithmetic", f"MEASURE-{measure}", evidence)

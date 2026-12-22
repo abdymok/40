@@ -335,3 +335,22 @@ Expected outcomes: eight semantic PASS and ten semantic REJECT, all 18/18 matche
 PR #384 remains open, draft and unmerged. No production data, D/A/P values, public outputs, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 **Next work:** resolve the two identity-allocation scenarios by freezing the nested allocation object and operation-specific cardinality contract; then continue with tranche-two count-partition and D/A/P semantic fixtures. Keep full source semantic validation, production digest verification and release certification explicitly open.
+
+
+## Execution update — 22 December 2026
+
+This dated update supersedes the execution-status statements above where they said all fixtures remained NOT_RUN or that no bounded execution evidence existed. The design remains proposed and incomplete; the new evidence is bounded and does not pass Decision 32.
+
+- PR #384 remains open, draft and unmerged.
+- GitHub Actions validation run **#2321** passed all **35 workflow stages**; GitLab backup **#7819** passed.
+- The schema-validated report artifact is `p1-v2-bounded-validation-run-report`, artifact ID `17504606081`, SHA-256 `e43bb2e6ae7863b4510c2009c80b0240a58c19eae5ded78d1967c68b713db5ed`.
+- Structural inventory: **37 fixture packs**, **367 scenarios discovered**, **469 embedded record instances structurally checked**; 23 scenarios excluded from structural grading and 14 negative structural cases not graded.
+- Bounded cross-record resolver: **91 fixture scenarios**, 89 PASS and two expected BLOCKED outcomes. This is per-fixture resolution, not full production-dataset graph certification.
+- Source relationship/assessment/lineage semantics: **30 scenarios**, 11 PASS and 19 REJECT, all matching their expected outcomes.
+- Claim/assessment lineage, incident identity merge/split/allocation, and append-only snapshot suites are now executed in bounded CI. The append-only snapshot suite has **13 scenarios**, six PASS and seven REJECT.
+- Legacy dataset source/revision graph: **286 incidents**, **858 unique source IDs**, **370 unique revision IDs** and **744 revision-to-source references**; zero duplicate or dangling references.
+- Synthetic D/A/P non-mutation suite: **10 scenarios**, four PASS, five REJECT and one BLOCKED. Production operation integration remains NOT_RUN.
+- The validation report remains **BLOCKED** because full v2 production reference resolution, complete production history/lineage, storage-layer immutability proof, production D/A/P operation integration, authorization/release implementation and independent certification remain NOT_RUN.
+- No canonical production records, D/A/P values, public exports or pages were modified. No migration, validator deployment, merge or release is authorized.
+
+The bounded tests are real executed evidence for the listed contracts. They must not be generalized into a claim that the entire 24-family model is complete, that the full production graph resolves, or that Decision 32 has passed.

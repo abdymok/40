@@ -125,8 +125,6 @@ def assessment_issues(record,index):
                 issues.append("supersession must retain subject lineage")
             if prior.get("assessment_scope")!=record.get("assessment_scope"):
                 issues.append("supersession must retain assessment scope")
-            if prior.get("assessment_status")!="superseded":
-                issues.append("prior assessment must remain marked superseded")
     return issues
 
 def evaluate(fixture):

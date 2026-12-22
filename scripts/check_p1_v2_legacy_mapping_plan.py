@@ -30,7 +30,7 @@ MANY_TO_ONE_RAW_GROUP_RULES = {
     ("revision", "/source_ids/*"): ("revision_annotation", "legacy_source_ids_raw", "preserve_items_in_parent_raw_array_by_source_ordinal"),
 }
 PUBLICATION_TIME_RULES = {("incident", "/sources/*/published_at"), ("source", "/published_at")}
-PUBLICATION_TARGET_FIELD_RULE = "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value"
+PUBLICATION_RAW_CAPTURE_RULE = "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
 
 
 def _is_nonempty_string(value: Any) -> bool:
@@ -222,14 +222,14 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             expected_group = MANY_TO_ONE_RAW_GROUP_RULES.get((family, pointer))
             if not expected_group or candidate_family != expected_group[0] or candidate_field != expected_group[1] or row.get("cardinality_rule") != expected_group[2]:
                 add("MAP-044", base + "/cardinality", "many-to-one is permitted only for the exact registered raw-array grouping rule; semantic aggregation remains blocked")
-        elif cardinality not in {"one_to_many_variable", "many_to_one"} and row.get("cardinality_rule") is not None:
-            add("MAP-043", base + "/cardinality_rule", "cardinality_rule is valid only for a registered variable one-to-many or raw-array many-to-one rule")
+        elif cardinality not in {"one_to_many_variable", "many_to_one"} and not ((family, pointer) in PUBLICATION_TIME_RULES and row.get("cardinality_rule") == PUBLICATION_RAW_CAPTURE_RULE) and row.get("cardinality_rule") is not None:
+            add("MAP-043", base + "/cardinality_rule", "cardinality_rule is valid only for a registered variable one-to-many, raw-array many-to-one, or publication-time raw-capture rule")
 
         if (family, pointer) in PUBLICATION_TIME_RULES:
-            if candidate_family != "timing_assertion" or candidate_field is not None or row.get("target_field_rule") != PUBLICATION_TARGET_FIELD_RULE:
-                add("MAP-058", base, "publication-time mapping must branch by source type to date_value or datetime_value, with no inferred timestamp")
+            if candidate_family != "source" or candidate_field != "legacy_field_captures" or row.get("cardinality_rule") != PUBLICATION_RAW_CAPTURE_RULE or row.get("target_field_rule") is not None:
+                add("MAP-058", base, "publication-time legacy values must be preserved raw on source records; do not create timing assertions without Decision 128 claim/evidence lineage")
         elif row.get("target_field_rule") is not None:
-            add("MAP-059", base + "/target_field_rule", "conditional target-field rule is only permitted for registered publication-time fields")
+            add("MAP-059", base + "/target_field_rule", "conditional target-field rule is not permitted outside registered publication-time fields")
 
     declared_templates = plan.get("source_field_templates")
     declared_keys: set[tuple[str, str]] = set()

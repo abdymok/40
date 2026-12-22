@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable implementation snapshot: commit `47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e`.
-- GitHub Actions validation run #2397 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7896 for that exact commit: passed.
-- Validation artifact ID `17505913070`; SHA-256 `99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646`.
+- Latest reviewable implementation snapshot: commit `40cb1840aa22e2bb7d4953a9d88afc8c1de3de61`.
+- GitHub Actions validation run #2403 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7899 for that exact commit: passed.
+- Validation artifact ID `17507405813`; SHA-256 `73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d`.
 
 ### Requested independent delta review
 
@@ -151,3 +151,8 @@ The shared infrastructure prose has been reconciled with Decisions 157–159 and
 ## 18. Historical nullability and digest-profile delta — 22 December 2026
 
 The issue-event schema now accepts null occurred_at and actor_id values for unknown historical provenance, consistent with the shared contract and no-inference rule. IVOC-018 exercises that case. The canonical digest fixture pack adds issue_event and vocabulary_release_manifest JCS/SHA-256 vectors; all 12 digest cases match. These changes are included in the new review scope. Production event/manifest digest verification, actor authentication and full-history replay remain NOT_RUN/BLOCKED.
+
+
+## 19. Materialized issue projection replay delta — 22 December 2026
+
+The bounded issue/vocabulary checker now compares the event-replayed state to the materialized issue record, not only to a separate fixture projection. It checks status, materiality, affected gates, unresolved question, next action, accumulated typed evidence references, resolution fields and terminal event ID. IVOC-019 rejects a materiality mismatch; valid fixture projections were reconciled. The pack has 19/19 expected outcomes matched. This is new executable review material; full production-history replay and storage immutability remain NOT_RUN/BLOCKED.

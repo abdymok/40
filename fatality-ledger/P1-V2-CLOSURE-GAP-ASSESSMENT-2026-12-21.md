@@ -443,3 +443,14 @@ The canonical JSON digest fixture pack now includes pinned Decision 158/159 vect
 Verified implementation commit: 47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e. GitHub Actions run #2397 and GitLab backup #7896 passed. Artifact ID 17505913070, SHA-256 99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646.
 
 Latest bounded inventory: 38 packs, 373 scenarios, 527 embedded records; three packs / 33 scenarios excluded, 15 negative structural observations not graded, and 14 explicit negative structural outcomes matched. Cross-record resolver: 95 scenarios (93 PASS, two BLOCKED). Issue/vocabulary: 18/18 outcomes matched. Digest profile: 12/12 outcomes matched.
+
+
+## Update — materialized issue projection replay (22 December 2026)
+
+The bounded Decision 157 checker previously compared only the separate projection fixture's terminal status/event ID. It now replays the event chain into the materialized issue record and compares the current projection fields: status, materiality, affected gates, unresolved question, next action, accumulated typed evidence references, resolution references/rationale and updated_by_event_id. IVOC-019 is a negative control for a materiality mismatch. Valid positive/blocking fixtures were corrected so their materialized issue records match their event histories.
+
+The issue/vocabulary pack now has 19 scenarios, all 19 expected outcomes matched (six PASS, eleven REJECT, two BLOCK). This remains synthetic bounded replay, not whole-history production replay or durable storage proof.
+
+Verified commit 40cb1840aa22e2bb7d4953a9d88afc8c1de3de61; GitHub Actions #2403 and GitLab backup #7899 passed. Artifact ID 17507405813, SHA-256 73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d.
+
+Latest bounded inventory: 38 packs, 374 scenarios, 541 embedded records; three packs / 33 scenarios excluded, 15 negative structural observations not graded, 14 explicit negative structural outcomes matched. Cross-record resolver: 96 scenarios (94 PASS, two BLOCKED). Digest-profile fixtures: 12/12 expected outcomes matched.

@@ -270,3 +270,10 @@ IVOC-018 confirms that unknown historical issue-event occurred_at and actor_id v
 The canonical digest fixture pack now contains 12 pinned vectors; all 12 expected outcomes matched in CI (10 PASS, 2 REJECT). Two new vectors cover issue_event and vocabulary_release_manifest using RFC8785-JCS-SHA256-v1. This verifies synthetic digest computation only; production event/manifest verification remains NOT_RUN.
 
 Latest verified implementation: commit 47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e; GitHub Actions #2397 and GitLab backup #7896 passed. Artifact ID 17505913070; SHA-256 99bc59ad88d74abbd554178ef96c599e64f61f0078f9ffd10383d3f5a34a9646.
+
+
+## Materialized issue projection replay — 22 December 2026
+
+The Decision 157 semantic checker now replays each synthetic issue event chain into the materialized issue record and checks the current projection fields, including status, materiality, affected gates, unresolved question, next action, accumulated evidence references, resolution fields and terminal event ID. IVOC-019 rejects a projection whose materiality conflicts with the opening event. The issue/vocabulary pack now contains 19 scenarios; all 19 expected outcomes matched (6 PASS, 11 REJECT, 2 BLOCK).
+
+Verified implementation commit 40cb1840aa22e2bb7d4953a9d88afc8c1de3de61; GitHub Actions #2403 and GitLab backup #7899 passed. Artifact ID 17507405813; SHA-256 73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d. Production whole-history replay and durable storage proof remain NOT_RUN.

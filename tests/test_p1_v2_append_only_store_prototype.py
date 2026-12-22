@@ -1,3 +1,4 @@
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -6,6 +7,7 @@ from pathlib import Path
 from scripts.p1_v2_append_only_store_prototype import (
     AppendOnlySQLiteStore,
     AppendOnlyStoreError,
+    RECORD_ID_FIELDS,
 )
 
 
@@ -109,6 +111,30 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
             self.assertTrue(any("hash mismatch" in item for item in verification["errors"]))
             with self.assertRaises(AppendOnlyStoreError):
                 store.replay()
+
+    def test_record_id_field_registry_matches_proposed_schema_registry(self):
+        registry = json.loads(Path(
+            "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json"
+        ).read_text(encoding="utf-8"))
+        declared = {
+            item["name"]: item["primary_id_field"]
+            for item in (
+                registry["ledger_record_families"]
+                + registry["shared_infrastructure_record_families"]
+            )
+        }
+        self.assertEqual(RECORD_ID_FIELDS, declared)
+
+    def test_vocabulary_entry_uses_registry_primary_id_alias(self):
+        record = {
+            "record_type": "vocabulary_entry",
+            "vocab_entry_id": "vocab-001",
+            "term": "synthetic",
+        }
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append(record)
+            self.assertEqual(store.event_count(), 1)
+            self.assertTrue(store.verify_chain()["valid"])
 
     def test_record_ids_are_globally_unique_across_families(self):
         shared = "same-id"

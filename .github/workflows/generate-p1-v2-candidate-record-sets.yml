@@ -16,6 +16,8 @@ on:
       - .github/workflows/generate-p1-v2-candidate-record-sets.yml
       - tests/test_p1_v2_candidate_artifact_staging_transaction.py
       - scripts/generate_p1_v2_migration_reports.py
+      - tests/test_p1_v2_migration_report_generation.py
+      - tests/test_p1_v2_candidate_migration_report_integration.py
 
 permissions:
   contents: read

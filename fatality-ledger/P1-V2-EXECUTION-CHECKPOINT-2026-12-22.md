@@ -4,6 +4,16 @@
 ### Issue error-catalogue reconciliation — 22 December
 ### Full report generation and synthetic acceptance run — 22 December
 ### Compatibility-count correction and clean rerun — 22 December
+### v0.3 timing and D/A/P arithmetic semantic coverage — 22 December
+
+- Preserved the v0.2.0 fixture pack unchanged and created a versioned v0.3.0 pack with four additional scenarios (MRPT-025–MRPT-028). The new pack remains `execution_status=NOT_RUN`; execution evidence is separate and the runner does not mutate the pack.
+- Extended the synthetic report-fixture runner to validate RPT-08 temporal value-kind consistency: date-only values, offset-aware datetimes, interval endpoints/order and explicit unknown values. Contradictory typed values are rejected.
+- Extended RPT-09 checks: exactly one row each for D, A and P; definition-version/measure consistency; exact `delta = after_value - before_value`; unknown before/after values must retain null delta (no zero or residual).
+- Full workflow on branch head `42d9037addb77ab9096ce50091636328a2e98e88`: GitHub Actions #2917 (run ID `50997639627`) SUCCESS, 86/86 steps; duplicate validation run #2918 (`50997647543`) SUCCESS; GitLab backup #8190 (`50997639683`) SUCCESS.
+- v0.3 fixture execution artifact `p1-v2-migration-report-schema-fixture-results`, ID `17521940118`: 28/28 expected outcomes matched; 13 PASS / 15 REJECT; zero mismatches. MRPT-025 rejected conflicting date/datetime values; MRPT-026 accepted a valid date interval; MRPT-027 rejected an incorrect arithmetic delta; MRPT-028 rejected numeric zero for uncomputed A. Fixture pack status remained NOT_RUN before and after; production migration certification remains NOT_RUN.
+- Latest regenerated ten-report candidate artifact ID `17520884336`: 10/10 reports, zero schema errors, zero semantic errors, zero cross-report issues; report-set SHA-256 `c552aaaee74710c66413410d0514afefd448cf7cb98ee3749ba10c49347f0954`. All ten reports remain blocked; migration gate BLOCKED; certification NOT_RUN; production_data_mutated=false.
+- No production records or public outputs were changed.
+
 
 - The first generated report set exposed stale text in the compatibility preflight: the COMP-042 row still stated 831 rows / 28 source pins, and the generated blocker said four untested items although the 42-row inventory contained three. The underlying 42-row classifications were 20 compatible, 19 not applicable and three not tested.
 - Corrected the source compatibility preflight and the report generator's blocker description. The three genuinely untested items are the Ladder v2 feed, Black Square v2 feed, and production acceptance of the proposed v2 output/schema/runner. The pinned Black Square r3 browser/touch behavior is tested for the existing r3 snapshot; it is not v2-feed certification.

@@ -10,6 +10,7 @@ on:
     paths:
       - 'fatality-ledger/**'
       - 'tests/test_p1_v2_migration_*.py'
+      - 'tests/test_p1_v2_residual_revision_disposition_proposal.py'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
       - 'scripts/export_daily_totals.py'
@@ -162,7 +163,7 @@ jobs:
       - name: Test ten migration report schema fixture runner
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_schema_fixtures.py'
-      - name: Execute 24 synthetic migration report schema scenarios
+      - name: Execute 28 synthetic migration report schema scenarios
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python scripts/run_p1_v2_migration_report_schema_fixtures.py --json-out artifacts/p1-v2-migration-report-schema-fixture-results.json
       - name: Upload migration report schema fixture results
@@ -208,6 +209,9 @@ jobs:
       - name: Test ten-report fixture inventory and version pin
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_fixture_inventory.py'
+      - name: Test 48-row residual revision disposition proposal
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_residual_revision_disposition_proposal.py'
       - name: Test read-only migration preflight engine
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_read_only_migration_preflight.py'

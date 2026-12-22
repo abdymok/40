@@ -34,6 +34,9 @@ on:
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'scripts/check_p1_v2_schema_meta_validation.py'
       - 'tests/test_p1_v2_schema_meta_validation.py'
+      - 'scripts/check_p1_v2_schema_family_coverage.py'
+      - 'tests/test_p1_v2_schema_family_coverage.py'
+      - 'fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json'
       - 'tests/test_p1_v2_tranche_two_semantics.py'
       - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'
@@ -76,6 +79,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_schema_meta_validation.py'
       - name: Run Draft 2020-12 schema meta-validation
         run: python scripts/check_p1_v2_schema_meta_validation.py
+      - name: Test 27-family schema coverage registry
+        run: python -m unittest discover -s tests -p 'test_p1_v2_schema_family_coverage.py'
+      - name: Run 27-family schema coverage registry
+        run: python scripts/check_p1_v2_schema_family_coverage.py
       - name: Test v2 structural fixture runner
         run: python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
       - name: Run bounded v2 structural fixture checks

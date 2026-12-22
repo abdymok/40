@@ -301,3 +301,19 @@ Structural expectations are explicit: SASM-008 (invalid dimension) and SASM-009 
 No production records, D/A/P values, public exports, production validators, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 **Next tranche:** source-relationship-assessment-identity (SRAI) fixtures. The source relationship and source assessment branches are now structurally exercised separately; SRAI's two incident identity cases still depend on a sufficiently explicit claim/evidence allocation shape. Do not invent that shape or treat the schema's generic object allowance as a complete semantic contract. Proceed with the other SRAI scenarios and keep identity-allocation acceptance blocked until its exact structure is specified.
+
+## Update — SRAI source/relationship/assessment scenarios partially materialized (22 December 2026)
+
+SRAI-001 through SRAI-004 now carry concrete synthetic records: a supported directional derivation with exact source versions; a self-link negative; a scoped qualitative source assessment; and a numeric-score semantic negative. Structural expectations are explicit. SRAI-002 and SRAI-004 are structurally valid but expected semantic REJECT; the semantic checker is still NOT_RUN.
+
+SRAI-005 and SRAI-006 remain without record payloads because the incident-identity schema currently types claim_evidence_allocation only as a generic array of objects. The accepted design requires explicit claim/evidence allocation and explicit unallocated reasons, but the exact item shape is not frozen. Do not invent a payload schema or treat an empty object as meaningful allocation. This is a genuine specification gap to resolve before those two scenarios can become executable.
+
+**Verified run:** [GitHub Actions run 50947471367](https://github.com/abdymok/40/actions/runs/50947471367) completed SUCCESS at head 336020a3ff59d32dc0948fd77eb87ace338d9d4f. All workflow steps passed.
+
+**Latest report artifact:** artifact ID 17500622091; ZIP SHA-256 889b8107d4401e0c168d0411fc056f2d5fb9debfc28cbafb402d8f6d4dac6905; extracted report SHA-256 686a5b3e679612fe3fe31c4b8c540001aa929bdc4f51e114b0b4edfc67c50932; Decision 158 result_digest 0582d0bd4ee63491db61fe6739f8199d5490a14f364b4f2f06465f0aef458d23.
+
+**Updated bounded coverage:** 296 embedded records; 38 positive scenarios structurally valid; nine explicit structural rejection expectations matched; 58 record-bearing cross-record scenarios; 351 references; 58/58 expected outcomes matched (56 PASS, two expected BLOCKED). The two existing V2-REF-003 negative findings remain unchanged; report overall_state remains BLOCKED. The structural runner reports 297 in-scope scenarios without record payloads, plus ten excluded source-observation scenarios.
+
+No production records, D/A/P values, public exports, production validators, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+**Next work:** (1) freeze the claim_evidence_allocation item contract and explicit unallocated-reason semantics for incident identity merge/split; (2) implement the semantic source-relationship and source-assessment checks, including ownership, evidence sufficiency and scope/lineage; (3) move to tranche-two count partitions and D/A/P invariants. Do not conflate structural fixture execution with those semantic gates.

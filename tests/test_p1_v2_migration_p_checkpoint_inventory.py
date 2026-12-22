@@ -180,5 +180,32 @@ class TestPCheckpointInventoryCurrentExtension(unittest.TestCase):
 
 
 
+class TestPCheckpointEndpointCandidateMatrix(unittest.TestCase):
+    """The endpoint matrix is numeric lookup evidence, never identity resolution."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = read_csv("P-CHECKPOINT-TRANSITION-ENDPOINT-CANDIDATES-2026-12-22.csv")
+
+    def test_matrix_covers_each_transition_source_row_once(self):
+        self.assertEqual(len(self.rows), 203)
+        keys = [row["source_row_key"] for row in self.rows]
+        self.assertEqual(len(set(keys)), 203)
+        self.assertTrue(all(key.startswith("P-CHECKPOINT-INVENTORY-2026-12-22.csv#row=") for key in keys))
+
+    def test_matrix_does_not_claim_identity_resolution(self):
+        self.assertTrue(all(row["numeric_candidate_warning"] for row in self.rows))
+        self.assertTrue(all(row["numeric_candidate_warning"] != "IDENTITY_RESOLVED" for row in self.rows))
+
+    def test_unresolved_numeric_predecessors_are_explicit(self):
+        rows = [row for row in self.rows if row["numeric_candidate_warning"] == "NO_EXACT_NUMERIC_PREDECESSOR_MATCH"]
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(
+            {(row["from_total"], row["to_total"]) for row in rows},
+            {("80", "81"), ("192", "192")},
+        )
+
+
+
 if __name__ == "__main__":
     unittest.main()

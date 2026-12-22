@@ -2,8 +2,8 @@
 Date: 22 December 2026
 Repository: `abdymok/40`
 PR: #384 (draft, open, unmerged)
-Code/test head: `31b082e6ed157c2df707b0df452302cd003c07e5`
-Documentation checkpoint commit: `6410d5eca7cbcae9dc52303f1a9bdd9699096afa`
+Code/test head: `8e10bbc93df850f627d1ee9a336291df8d2d576b`
+Documentation checkpoint commit: `43b15132157e3ef5e59bceaeeaec2f32870426bb`
 
 ## Review scope
 

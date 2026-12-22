@@ -80,6 +80,41 @@ jobs:
                   raise SystemExit(f"{name} is not ALLOCATED")
           PY
 
+      - name: Verify exact approved frozen schema and DSL contract
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          freeze = json.loads(Path("fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json").read_text())
+          registry_path = "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json"
+          catalog_path = "fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json"
+          digest_path = "scripts/p1_v2_digest.py"
+          def blob(path):
+              raw = Path(path).read_bytes()
+              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\\0" + raw).hexdigest()
+          if freeze.get("freeze_id") != "P1-V2-FREEZE-2026-12-22-01" or freeze.get("status") != "FROZEN":
+              raise SystemExit("Approved freeze manifest is not FROZEN")
+          registry = json.loads(Path(registry_path).read_text())
+          catalog = json.loads(Path(catalog_path).read_text())
+          if registry.get("status") != "FROZEN" or catalog.get("status") != "FROZEN":
+              raise SystemExit("Registry and transformation catalog must both be FROZEN")
+          if blob(registry_path) != freeze["registry"]["frozen_blob_sha"]:
+              raise SystemExit("Registry blob differs from the approved freeze snapshot")
+          if blob(catalog_path) != freeze["transformation_catalog"]["frozen_blob_sha"]:
+              raise SystemExit("Transformation catalog blob differs from the approved freeze snapshot")
+          if blob(digest_path) != freeze["digest_implementation"]["blob_sha"]:
+              raise SystemExit("Digest implementation differs from the approved freeze snapshot")
+          if len(freeze.get("schema_snapshot", {})) != 9:
+              raise SystemExit("Freeze manifest must pin exactly nine schemas")
+          for path, expected in freeze["schema_snapshot"].items():
+              if blob(path) != expected:
+                  raise SystemExit(f"Frozen schema blob mismatch: {path}")
+          if catalog.get("writer_count") != 29:
+              raise SystemExit("Frozen catalog must retain exactly 29 approved canonical writers")
+          print("Approved frozen contract verified: 9 schemas, registry, 29-writer catalog, digest implementation.")
+          PY
+
       - name: Capture exact incident and source raw tokens
         run: |
           set -euo pipefail

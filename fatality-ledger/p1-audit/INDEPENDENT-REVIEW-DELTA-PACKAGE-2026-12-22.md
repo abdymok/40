@@ -66,9 +66,9 @@ Review questions:
 ### 1.5 Ten blocked report candidates and synthetic test results
 
 The latest candidate report artifact:
-- Artifact ID: `17517237105`
-- Archive SHA-256: `8f820e403e372a92aa9d93c6e04a9bd1bc480d3ab62dece04f015170dd6a1f88`
-- Ten reports, 833 rows, 29 verified source pins, nine proposed-schema pins.
+- Artifact ID: `17518268618`
+- Archive SHA-256: `c370ac7303ccf1626eeccc792a04649962f1ec7ae7841d26ee7740288df15aa2`
+- Ten reports, 834 rows, 30 verified source pins, nine proposed-schema pins.
 - Structural validation PASS; source-pin verification VERIFIED.
 - Every report remains `blocked`; every report-specific acceptance result remains `NOT_RUN`; migration certification remains `NOT_RUN`; no target v2 records were generated.
 

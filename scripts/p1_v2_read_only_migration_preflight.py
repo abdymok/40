@@ -197,9 +197,11 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
             except (TypeError, ValueError) as exc:
                 raise PreflightError("P609→P616 row has invalid component_deaths") from exc
         marker = (row.get("decision", "") + " " + row.get("notes", "")).lower()
-        if "third_disputed_excluded" in marker:
+        if "excluded_pending_corroboration" in marker and "third" in marker:
             if str(row.get("public_minimum_included", "")).lower() != "false":
                 raise PreflightError("Disputed third Sloviansk worker must remain excluded from P")
+            if int(row.get("component_deaths", "0")) != 1:
+                raise PreflightError("Disputed Sloviansk row must remain a separate one-death excluded claim")
             disputed_exclusion = True
 
     actual = {

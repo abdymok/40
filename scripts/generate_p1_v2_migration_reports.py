@@ -137,7 +137,7 @@ def parse_compatibility_table(markdown, source_ref):
 def source_ids_for_incident(incident):
     return [s.get("source_id") for s in incident.get("sources", []) if isinstance(s, dict) and s.get("source_id")]
 
-def build_timing_rows(incidents, delayed_rows, p_inventory, pin_refs):
+def build_timing_rows(incidents, delayed_rows, p_inventory, p_bridge, pin_refs):
     by_id = {i["incident_id"]: i for i in incidents}
     revision_by_id = {
         r.get("revision_id"): (i, r)
@@ -148,6 +148,11 @@ def build_timing_rows(incidents, delayed_rows, p_inventory, pin_refs):
     for p in p_inventory:
         for iid in split_refs(p.get("incident_ids")):
             p_by_incident.setdefault(iid, []).append(p)
+    for p in p_bridge:
+        p_by_incident.setdefault(p.get("incident_id"), []).append({
+            "as_of_date": p.get("checkpoint_as_of_date"),
+            "transition_id": p.get("transition_id"),
+        })
     cases = []
     for item in delayed_rows:
         iid, suffix = item["incident_id"], item["revision_id_suffix"]
@@ -186,10 +191,10 @@ def build_timing_rows(incidents, delayed_rows, p_inventory, pin_refs):
         publications = sorted([s.get("published_at") for s in sources if s.get("published_at")])
         publication = publications[0] if publications else None
         first_report = case.get("first_report")
-        if "Zimin" in case["case_id"]:
+        if "zimin" in case["case_id"].lower():
             publication = "2026-11-17T10:06:00+02:00"
             first_report = publication + " (first recovered report)"
-        if "Artur" in case["case_id"]:
+        if "artur" in case["case_id"].lower():
             publication = first_report = "2026-12-21"
         p_dates = [r.get("as_of_date") for r in case.get("p_rows", []) if r.get("as_of_date")]
         p_as_of = sorted(p_dates)[-1] if p_dates else (
@@ -602,7 +607,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
 
     # RPT-08: 12 cases × seven temporal roles = 84 assertions.
     timing_rows = build_timing_rows(
-        incidents, delayed, p_inventory,
+        incidents, delayed, p_inventory, p_bridge,
         {"delayed_timing": refs[AUDIT_CSVS["delayed_timing"]],
          "timing_audit": refs[AUDIT_DOCS["timing_audit"]]},
     )

@@ -74,7 +74,7 @@ def verify(skeleton: dict[str, Any], allocated: dict[str, Any]) -> dict[str, Any
                 issues.append(f"row {index} legacy incident identity changed")
     if len(ids) != EXPECTED_COUNT or len(set(ids)) != EXPECTED_COUNT:
         issues.append("all 291 target incident IDs must be present and unique")
-    if any(row.get("allocation_status") != "PENDING_SEPARATE_AUTHORIZATION" for row in base_rows if isinstance(row, dict)):
+    if any(row.get("allocation_status") != "PENDING_SEPARATE_AUTHORIZATION" or row.get("target_incident_entity_id") is not None for row in base_rows if isinstance(row, dict)):
         issues.append("source skeleton rows must remain unallocated and unchanged")
 
     metadata = allocated.get("allocation_metadata")

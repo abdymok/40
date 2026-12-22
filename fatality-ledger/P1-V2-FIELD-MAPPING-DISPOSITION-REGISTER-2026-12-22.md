@@ -133,3 +133,31 @@ This does not mean the two source record contexts are identical: the nested form
 The supports pairs are separately treated: LMAP-031/032 preserve the original nested path on the incident raw-capture collection; LMAP-048/049 preserve source-relative support labels on the expanded source record. Both are raw only, with no evidence-link interpretation. Whether both capture contexts are required remains open; no semantic ownership is inferred from schema permissiveness alone.
 
 This source-family overlap and support ownership question is now a named G1 decision. Do not repeat the census or token extraction; use artifact `17536424999` and the exact source pin above unless a source pin or mapping plan changes.
+
+
+## 9. Transformation-family candidates and existing test coverage
+
+The following are proposed transformation families for the future DSL. They are not frozen definitions and are not embedded in the 50-row plan because the current plan validator deliberately rejects transformation definitions before the schema/DSL freeze decision.
+
+| Candidate family | Mapping rows | Proposed deterministic behavior | Existing test/evidence coverage | Remaining gap |
+|---|---|---|---|---|
+| `presence_aware_raw_capture_v1` | LMAP-001/002/004/006–011/014–018/020–021/023/027/031–032/034–038/040–041/044/048–049 | Preserve exact token bytes, parsed value, source pin/path, source record ID and present/null/absent state. | Exact raw-token helper tests; pinned 375-row revision capture; pinned 16,357 incident/source capture. | Per-target capture construction fixtures and approval refs. |
+| `exact_nullable_string_copy_v1` | LMAP-028/030/033/045/047/050 | Copy exact string; preserve explicit null/absence distinctly where allowed; no normalization or vocabulary substitution. | Pinned exact-token capture covers all 866 values. | Target-record construction and schema-aware null/absent policy tests. |
+| `incident_legacy_identity_capture_v1` | LMAP-005 | Preserve exact legacy incident key and source provenance in the incident crosswalk. | 291-row pinned crosswalk and fail-closed allocator tests. | Actual UUIDv4 allocation remains separately unauthorized; target record construction remains gated. |
+| `source_id_uuid5_v1` | LMAP-025 | Derive `src_` UUIDv5 from exact legacy `source_id` UTF-8 bytes; no normalization or URL deduplication. | Approved identity helper tests; 866-row crosswalk and exact-token capture. | Actual source ID allocation/manifest commitment remains separately unauthorized. |
+| `revision_annotation_id_uuid5_v1` | LMAP-012/013/019/039 | Derive `rann_` UUIDv5 from the exact ordered pair [legacy incident ID, legacy revision ID]; preserve source ordinal separately. | Approved identity helper tests; 375-row revision capture and cardinality checks. | Annotation target construction and per-target mapping approvals. |
+| `array_expand_source_order_v1` | LMAP-012/024 | One candidate record per original array element, in source order; empty array yields zero; no URL deduplication. | 70 synthetic migration scenarios and mapping cardinality tests. | Full source-to-target fixture with approved IDs and complete target records. |
+| `parent_array_grouping_v1` | LMAP-022/042 | Child elements reconcile to the parent raw array at original ordinals; no independent evidence links. | Cardinality tests preserve order, duplicates and ordinals. | Per-mapping reconciliation sign-off and target construction fixture. |
+| `legacy_mapping_raw_value_v1` | LMAP-026/029/043/046 | Preserve exact legacy value and source locator in a governance mapping record, not as a semantic source field. | Exact token capture covers underlying source values. | Legacy-mapping ID policy, duplicate source-view resolution, full required record construction, test/evidence/approval refs. |
+| `event_date_assertion_v1` | LMAP-003 | Date-only event_time assertion; no time/timezone inference; correction chains supersede originals. | Nine-correction 18-assertion proposal checker/tests. | Claim/source-version evidence lineage and incident ID allocation. |
+
+### Test coverage status
+
+- Exact token capture: now complete for the 375 revision rows and all 291 incident / 866 source objects at the pinned source. The latest run's capture artifact is documented in §7.
+- Source/revision identity derivation: helper and focused tests exist; the UUIDv4 incident allocator is fail-closed and tested in dry-run only.
+- Collection cardinality and raw-array grouping: synthetic tests exist and passed; they do not execute production mapping.
+- Date-correction supersession: nine-pair checker/tests exist; no timing IDs or target assertions were generated.
+- Direct target-record transformations: not yet acceptance-tested end-to-end.
+- `legacy_mapping` record construction: still incomplete. Each proposed target needs its own deterministic/pure transformation spec, at least one pinned test reference, at least one evidence reference and an explicit approval reference. No such production mapping records exist.
+
+The next implementation should be a proposal-only transformation fixture runner over the pinned capture artifact and synthetic target schemas. It must reject incomplete target construction, duplicate target writes, missing evidence/test refs, absent approval refs, any D/A/P mutation, and any attempt to infer a source version from URL or publication time. No production target generation is implied.

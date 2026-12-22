@@ -166,3 +166,10 @@ This closes identity allocation only. No target records have been generated. No 
 Candidate record construction for the approved field-capture families has now passed in a staging-only workflow: 291 incidents, 866 sources, 375 revision annotations and 1,732 legacy mappings (3,264 total). Proposed JSON Schema validation PASS, cross-record identity PASS, 8/8 acceptance tests PASS. Artifact ID 17546091536; SHA-256 `d8f3d09eb57cd1f13d64709d124ae478a4e55215115af1c7b44408108144021b`.
 
 This closes candidate generation/schema validation for these four record families only. It does not close production target construction or the full G1 gate. Source versions and claim-source links remain zero because no exact preserved source content/lineage is available. LMAP-003 remains raw date-only capture; no timing assertion. Ten report acceptance, Ladder/Black Square v2 compatibility, production persistence and operational safety, and independent certification remain open. Candidate output is not the production ledger; no canonical/public data or D/A/P values changed.
+
+
+## Latest validation checkpoint — 22 December 2026
+
+At `31b082e6ed157c2df707b0df452302cd003c07e5`, push validation #3598 passed (117 steps, no failures), PR validation #3597 passed (119/119), and GitLab backup #8605 succeeded. Staging candidate + ten-report workflow #5 also passed. Candidate artifact 17546641175 (SHA-256 `0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8`) contains 3,264 schema-validated candidate records and ten structurally validated blocked reports (844 rows). Candidate tests 8/8 PASS.
+
+Production report acceptance remains NOT_RUN; migration gate BLOCKED; production target_refs empty. No production ledger/export write, source_version, claim_source_link or timing_assertion was made. Remaining gates: independent delta review of new candidate/report work, schema/DSL freeze, report-specific acceptance, Ladder/Black Square v2 consumer compatibility, production persistence and operational safety, and final certification. PR #384 remains draft/unmerged. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED.

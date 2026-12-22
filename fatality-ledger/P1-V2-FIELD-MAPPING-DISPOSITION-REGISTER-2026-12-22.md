@@ -222,3 +222,10 @@ The approved 29 canonical field writers remain approved but unexecuted; the 21 n
 All 29 approved canonical field mappings have been applied to a staging-only candidate record set where evidence and mapping rules permit. Candidate set counts: 291 incidents, 866 sources, 375 revision annotations and 1,732 legacy_mapping records (3,264 total). Proposed-schema validation PASS and 8/8 candidate acceptance tests PASS. Artifact ID 17546091536, SHA-256 `d8f3d09eb57cd1f13d64709d124ae478a4e55215115af1c7b44408108144021b`.
 
 No timing_assertion was generated from LMAP-003. No source versions or claim-source links were generated; all source current_version_id values remain null. Candidate records are not production writes. The 29 field mappings are approved and candidate-generated, but production mapping execution, schema/DSL freeze, report acceptance, consumer compatibility and operational safety remain open.
+
+
+## Latest execution and validation status — 22 December 2026
+
+The 29 canonical field writers are maintainer-approved and represented in 3,264 staging candidate records (291 incidents, 866 sources, 375 revision annotations, 1,732 legacy_mapping records). Candidate schema and cross-record validation PASS; candidate tests 8/8 PASS. Ten blocked migration reports (844 rows) were generated and structurally validated. Bundle artifact ID 17546641175, SHA-256 `0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8`.
+
+Full push validation #3598, PR validation #3597 and GitLab backup #8605 all PASS at `31b082e6ed157c2df707b0df452302cd003c07e5`. Candidate output remains staging-only; report-specific acceptance is NOT_RUN. No source versions, claim-source links, timing assertions, production records or public exports were created. Schema/DSL freeze, v2 consumer compatibility, production persistence/operational safeguards and final independent certification remain open.

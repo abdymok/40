@@ -1112,3 +1112,19 @@ The remaining blockers are target-specific construction/lineage acceptance, sche
 - All 866 source.current_version_id values are null. Zero source_version records, zero claim_source_links, zero timing_assertions. LMAP-003 is preserved as a date-only raw capture; no time or timezone is inferred.
 - State remains `CANDIDATE_ONLY_NOT_PRODUCTION`. No production store, canonical ledger or public export was changed. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED.
 - This passes candidate construction and proposed-schema validation only. It does not freeze schemas/DSL or satisfy ten-report acceptance, consumer compatibility, production persistence/authorization/revocation/rollback/replay/restore, or independent certification.
+
+
+## Latest full validation and candidate/report checkpoint — 22 December 2026
+
+Code head: `31b082e6ed157c2df707b0df452302cd003c07e5`.
+
+- Full push validation #3598: SUCCESS (117 workflow steps; no failures).
+- PR validation #3597: SUCCESS (119/119 steps).
+- GitLab backup #8605: SUCCESS.
+- Staging candidate + ten-report workflow #5 (run 51057381389): SUCCESS. Proposed-schema validation and cross-record identity validation PASS; candidate acceptance 8/8 PASS; ten-report set structural validator PASS.
+- Candidate/report bundle artifact ID `17546641175`, SHA-256 `0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8`, expires 21 January 2027. It contains the 3,264 candidate records and ten blocked reports (844 rows).
+- All ten report acceptance states remain NOT_RUN, all production target_refs remain empty, and the migration gate remains BLOCKED. Candidate records are not production output.
+
+All four identity classes remain allocated and immutable: 291 incident, 866 source, 375 revision-annotation, and 1,732 legacy-mapping IDs. No source_version records or claim_source_links were created; no timing_assertions were generated. All source current_version_id values are null. No production data, canonical ledger or public export changed. D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+Remaining gates: bounded independent delta review of candidate generation/report integration (do not repeat the accepted 29-mapping review); schema and transformation DSL freeze; report-specific acceptance against the candidate output; Ladder and Black Square v2 feed/data-contract and browser/touch compatibility; production persistence and operational safeguards (append-only, authorization/revocation, rollback/replay, backup/restore/recovery); final independent certification. PR #384 remains draft and unmerged.

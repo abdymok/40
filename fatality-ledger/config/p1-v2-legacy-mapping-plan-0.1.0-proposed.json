@@ -551,7 +551,7 @@
       "disposition": "provisional",
       "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy publication value and presence state in source.legacy_field_captures, retaining date versus datetime from the exact source value. Under approved Decision 128, a normalized publication-time assertion requires a publication_time claim, linked timing_assertion and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping.",
+      "justification": "Preserve exact publication value and presence state on the source record; retain date versus datetime kind in raw provenance. Do not create a timing_assertion until Decision 128 claim/evidence lineage is established; infer no midnight or timezone.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
       "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
@@ -757,7 +757,7 @@
       "disposition": "provisional",
       "cardinality": "one_to_one",
       "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy publication value and presence state in source.legacy_field_captures, retaining date versus datetime from the exact source value. Under approved Decision 128, a normalized publication-time assertion requires a publication_time claim, linked timing_assertion and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping.",
+      "justification": "Preserve exact publication value and presence state on the source record; retain date versus datetime kind in raw provenance. Do not create a timing_assertion until Decision 128 claim/evidence lineage is established; infer no midnight or timezone.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
       "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
@@ -837,9 +837,9 @@
   ],
   "target_schema_file_pins": [
     {
-      "commit": "8620fa14c74ec89645905e201aedce712ac1f510",
+      "commit": "69f913ff3b374fbd1403d81c194d2fa203246e7b",
       "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
-      "blob_sha": "387d86b78b33ebc113aced3d9666d9ec72b96dac",
+      "blob_sha": "e06eca291299826020f91d08c18163f8bdd34d83",
       "status": "PROPOSED"
     },
     {

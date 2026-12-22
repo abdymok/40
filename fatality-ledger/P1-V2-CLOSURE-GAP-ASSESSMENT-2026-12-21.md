@@ -479,3 +479,14 @@ The remaining closure gates are execution and independent assurance: full produc
 The bounded Decision 157 issue/vocabulary runner now calls the shared RFC 8785 JCS/SHA-256 verifier for frozen vocabulary release manifests. Two new synthetic controls cover a valid frozen manifest (PASS) and a mismatched digest (BLOCK). The fixture pack now contains 21 scenarios; the pack's own `execution_status` remains NOT_RUN. Production vocabulary release verification, persisted issue-event digest verification, append-only storage proof and the complete semantic validator remain NOT_RUN.
 
 The checker uses `V2-ISS-004` and `V2-ISS-005` for payload-shape and reopen-history findings, but those identifiers are absent from the frozen Decision 151 catalogue v1.0.0. Do not treat them as approved stable codes. This discrepancy requires a versioned catalogue amendment or an approved remapping before the full validator can be certified. The synthetic manifest-digest enhancement uses the existing `V2-VOC-004` blocker and does not change the frozen catalogue.
+
+
+## Update — 22 December 2026: bounded P-bridge and compatibility regression
+
+The proposal branch now carries a separate 227-row P inventory extension and a six-row P609→P616 crosswalk. The regression workflow validates five accepted components totaling +7 deaths, the explicit excluded disputed Sloviansk third-death claim, both transition rows, cumulative partial anchor statuses and temporal precision. P609→P610 (+1) and P610→P616 (+6) are now itemized and tested. This closes the missing incremental bridge; it does not close full cumulative P-history reconciliation.
+
+The delayed-death audit wording has been corrected to ten non-initial delayed-death revisions representing eleven deaths across seven incidents. The ten-row revision crosswalk, proposed revision-kind map and source audit now agree. No canonical revision or death total was changed.
+
+The compatibility inventory now records 42 items: 19 compatible, zero incompatible, 19 not applicable and four not tested. The P609→P616 bridge regression passed in P1 migration-audit workflow #25. The Ladder and Black Square remain pinned to the older Dec. 20 r3 source snapshot; their v2 consumer compatibility and refresh remain untested.
+
+Latest P-bridge workflow: #25, successful, including seven bridge tests. The latest full fatality-ledger validation run is still in progress at branch head e6baff; do not treat the audit-workflow PASS as full v2 validation. Decision 32 remains FAIL / NOT YET COMPLETE.

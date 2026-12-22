@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable implementation snapshot: commit `50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35`.
-- GitHub Actions validation run #2383 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7889 for that exact commit: passed.
-- Validation artifact ID `17506376502`; SHA-256 `65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4`.
+- Latest reviewable specification snapshot: commit `13104bacc82b8a47279cc6f2c10173be73037c80`.
+- GitHub Actions validation run #2389 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7892 for that exact commit: passed.
+- Validation artifact ID `17506692138`; SHA-256 `915556dd4bedc07761a1b043c5280a3bbb776c136f3dd4261d80211baebc7458`.
 
 ### Requested independent delta review
 
@@ -141,3 +141,8 @@ Do not re-review the original A–D artifacts or ask the reviewer to repeat the 
 The latest reviewable snapshot adds a conditional structural contract binding all five approved issue-event kinds to their required payloads/statuses, plus semantic enforcement of one initial opened event and exact resolution-event linkage on reopening. Three negative controls were added; the complete issue/vocabulary pack now has 17/17 expected outcomes matched. This is new material for the focused delta review and was not part of the original A–D review.
 
 The implementation is pinned to commit 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35, GitHub Actions run #2383 (passed), GitLab backup #7889 (passed), artifact ID 17506376502, SHA-256 65fcaaeb86115a37fd98ad94c8eca16ff834da06851a18a00b9da6f88e76c4c4. Production persistence, full-history issue/vocabulary replay and manifest digest verification remain NOT_RUN/BLOCKED.
+
+
+## 17. Shared issue-event proposal consistency delta — 22 December 2026
+
+The shared infrastructure prose has been reconciled with Decisions 157–159 and the executable schema: the earlier nine-kind list is superseded by the five approved kinds; issue supersession uses issue identity lineage; post-opening materiality/gate mutation is not defined for this release; persisted event digests require RFC8785-JCS-SHA256-v1 profile identity and verified digest. This corrects a prose/schema contradiction and is included in the focused delta review scope.

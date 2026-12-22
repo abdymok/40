@@ -250,3 +250,14 @@ Workflow [2166](https://github.com/abdymok/40/actions/runs/50872121844) passed w
 ## Fixture dependency closure
 
 Workflow [2177](https://github.com/abdymok/40/actions/runs/50873345975) passed after adding the synthetic issue, claim, scope-decision, partition, source, source-version and claim-source-link targets needed by positive/self-contained cases. The structural runner checked 154 embedded records; all 11 positive record-bearing scenarios passed. The cross-record resolver checked 140 references across 22 scenarios: 20 PASS and two BLOCKED. The remaining blockers are intentional negative fixtures: IVOC-004 references a missing prior issue event; PUBTIME-007 references a missing source version. They remain blockers, not passes. [Latest validation-run artifact](https://github.com/abdymok/40/actions/runs/50873345975/artifacts/17468383361).
+
+
+## Latest Decision 157–159 status — 22 December 2026
+
+The issue/vocabulary fixture pack now contains 17 synthetic scenarios. The bounded semantic checker matched all 17 expected outcomes, including controls for event-kind/payload mismatch, a non-opened first event and an incorrect prior-resolution reference. The proposed issue-event schema conditionally binds all five approved kinds to their strict payloads.
+
+The shared infrastructure proposal has been reconciled with Decisions 157–159: the approved event kinds are opened, triaged, evidence_added, resolved and reopened; issue supersession uses issue identity lineage; materiality and affected-gate values are fixed at opening for this release; and persisted event digests require the RFC8785-JCS-SHA256-v1 profile.
+
+Verified implementation snapshot: commit 50bcca9d5a25bbcf015ca4b1f0e2cbf2453dbf35; GitHub Actions #2383 and GitLab backup #7889 passed. The subsequent shared-proposal specification snapshot is commit 13104bacc82b8a47279cc6f2c10173be73037c80; GitHub Actions #2389 and GitLab backup #7892 passed.
+
+These bounded passes do not establish durable append-only storage, actor authentication, complete production-history replay or canonical vocabulary/event digest verification. The fixture pack's declared execution_status remains unchanged; execution evidence is recorded in CI and the bounded validation report.

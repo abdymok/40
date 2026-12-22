@@ -421,3 +421,14 @@ The Decision 157 issue-event structural contract and bounded semantic checks hav
 The latest bounded structural inventory is 38 fixture packs, 370 scenarios discovered and 513 embedded record instances checked. Three packs / 33 scenarios remain explicitly excluded from structural validation; 15 negative scenarios with structural errors are observed but not graded; 14 explicit negative structural outcomes are matched. The cross-record resolver evaluated 94 scenarios (92 PASS, two BLOCKED).
 
 This closes only the identified Decision 157 payload/history subset. It does not prove durable append-only storage, complete issue/vocabulary reference resolution over production history, vocabulary manifest digest verification, authenticated actor identity, full-history semantic validity or production readiness. Earlier statements that all issue/vocabulary fixtures were unexecuted are superseded by this bounded result; NOT_RUN and BLOCKED production gates remain open.
+
+
+## Update — shared issue-event proposal reconciliation (22 December 2026)
+
+A second consistency audit found that the prose shared-infrastructure proposal still listed nine event kinds and permitted a null event hash without identifying the approved digest profile. That wording contradicted Decisions 157–159 and the now-executed schema/checker.
+
+The proposal has been corrected: only the five approved event kinds remain; issue supersession is represented by issue identity lineage rather than a superseded event; materiality and affected gates are fixed by the opened event for this release (no unapproved post-opening mutation payload); and event_hash_profile is required as RFC8785-JCS-SHA256-v1. Persisted events require a verified digest.
+
+The reconciled proposal snapshot is commit 13104bacc82b8a47279cc6f2c10173be73037c80. GitHub Actions run #2389 and GitLab backup #7892 passed; validation artifact 17506692138, SHA-256 915556dd4bedc07761a1b043c5280a3bbb776c136f3dd4261d80211baebc7458.
+
+This resolves a documentation/specification contradiction only. It does not implement actor authentication, durable append-only storage, full-history replay or manifest/event digest verification against production records.

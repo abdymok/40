@@ -958,3 +958,13 @@ Next bounded work: implement and test the deterministic derivation helper agains
 - It records 16,357 exact token digests: 7,472 incident-context and 8,885 source-context captures. The source Git blob SHA-1 and whole-file SHA-256 both match the pinned source.
 - Both identity crosswalk skeletons remain PROPOSED_NOT_ALLOCATED / NOT_RUN, with zero target IDs. No target v2 records, canonical mutation, D/A/P change, schema freeze, merge or production migration occurred.
 - Continue from the 50-row disposition register and the no-repeat register below. The exact-token capture task is closed; do not rerun it absent source-pin, crosswalk or extractor changes.
+
+
+## G1 target-write collision checkpoint — 22 December 2026
+
+- New audit: `fatality-ledger/P1-V2-MAPPING-TARGET-WRITE-COLLISION-AUDIT-2026-12-22.md`. It identifies 17 same-value projection pairs between incident-nested and flattened revision/source families; 15 pairs share a target field, two support-label pairs target separate raw-capture collections.
+- This is a semantic collision not caught by JSON Pointer resolution. No target writer can be confirmed until a canonical-source policy and no-write projection assertion role are defined.
+- Recommendation is to use the flattened `revision` and `source` child-family views as the canonical target writers and convert incident-nested child rows to no-write provenance assertions, while retaining the original nested arrays as expansion/byte provenance. The maintainer has not yet approved this choice.
+- The mapping schema correction (nullable approval for provisional targets, confirmed requires approval, cardinality/group/rule constraints, unmapped status/cardinality consistency) is implemented proposal-only. The 50-row synthetic provisional record-shape test is in CI.
+- Latest completed full push #3466: PASS, 109 steps; PR #3467: PASS; GitLab backup #8521: SUCCESS at `2b1696f7c8c24f1225794777f6b01a4486295b61`.
+- No mapping records or target records generated; no IDs allocated; no schema freeze, canonical change, D/A/P change, merge or migration.

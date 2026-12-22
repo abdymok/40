@@ -99,3 +99,12 @@ Immediate G1 sequence: (1) exact-token capture for remaining incident/source fie
 - The 50-row field mapping disposition register now includes candidate transformation families and existing test coverage. All 50 remain PROVISIONAL; the transformation DSL and schemas remain unfrozen.
 - Open G1 issues now explicitly include: source-family projection overlap (nested incident paths vs flattened source-family paths), embedded support-label ownership, target-specific `legacy_mapping` test/evidence/approval references, source-version/content policy, and the claim/source-version lineage required for event/publication timing assertions.
 - No IDs or target records have been generated. D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+
+## G1 collision finding — 22 December 2026
+
+The 50-row disposition register now links `P1-V2-MAPPING-TARGET-WRITE-COLLISION-AUDIT-2026-12-22.md`. It identifies 17 same-value projection pairs between the nested incident arrays and the flattened `revision`/`source` family views. Fifteen pairs target the same field; two support-label pairs target separate capture collections. The source family views derive from the same pinned `incidents.json` and must not be treated as independent data sources.
+
+Before G1 can close, choose one canonical writer per target field and encode flattened/nested alternate views as no-write provenance assertions. The recommendation in the audit is to use flattened child-family views as canonical target writers, with original nested arrays retained for expansion and byte provenance. This recommendation is not approved. Current plan/schema lacks an explicit projection-assertion role and canonical mapping reference; add these and a collision validator before confirming mappings.
+
+The proposed `legacy_mapping` schema now permits provisional target records without fabricated approval, requires a non-empty approval reference for confirmed targets, and enforces cardinality/group/rule conditions including `one_to_many_variable` and unmapped consistency. A synthetic test validates all 50 mapping rows as provisional record shapes; this creates no production records.

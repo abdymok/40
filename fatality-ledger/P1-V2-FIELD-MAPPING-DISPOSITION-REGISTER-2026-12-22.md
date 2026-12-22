@@ -170,3 +170,10 @@ The incident/source capture runner was rerun after adding crosswalk source-pin a
 Latest artifact `p1-v2-incident-source-raw-token-capture` (ID `17538832295`) has SHA-256 `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`. It confirms 291 incidents, 866 source objects, 16,357 exact raw-token digests, source blob and byte-digest matches, exact crosswalk pins/order/identity, and zero allocated IDs. This supersedes the earlier capture artifact reference in §7; the earlier result remains valid but the latest artifact is the preferred evidence pointer.
 
 The raw-token task is closed. The remaining G1 work is semantic and governance-related, not further source extraction: resolve the paired nested/source-family mappings, finalize transformation fixtures and per-target references, and decide the source-version/claim lineage rules.
+
+
+## 10. Target-write collision audit and projection decision
+
+The complete 17-pair audit and recommended canonical writer policy are recorded in `P1-V2-MAPPING-TARGET-WRITE-COLLISION-AUDIT-2026-12-22.md`. The key finding: the `revision` and `source` families are flattened views of the same pinned `incidents.json` nested arrays, not independent source files. Fifteen same-value pairs currently propose the same target field; two support-label pairs propose separate incident/source capture collections. The identity anchors LMAP-012/013/019/039 and LMAP-024/025 also need a single-writer contract.
+
+Recommended policy: keep incident nested arrays as the expansion and byte-provenance source; use flattened `revision` and `source` child families as the canonical target writers; convert the paired nested child mappings into no-write provenance assertions. Preserve support labels only on expanded source records. This is a recommendation, not an approval. The current plan/schema cannot express no-write projection assertions; add an explicit assertion role, canonical mapping reference and zero-target-write validation before confirming any of the 17 pairs. All 50 remain PROVISIONAL.

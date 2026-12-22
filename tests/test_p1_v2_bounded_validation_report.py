@@ -25,10 +25,10 @@ class BoundedValidationReportTests(unittest.TestCase):
     def test_cross_record_expected_negative_outcomes_are_explicitly_matched(self):
         results = run_bounded_checkers()
         cross_record = results["cross_record_references"]
-        self.assertEqual(cross_record["fixtures_evaluated"], 98)
-        self.assertEqual(cross_record["expected_outcomes_matched"], 98)
+        self.assertEqual(cross_record["fixtures_evaluated"], 100)
+        self.assertEqual(cross_record["expected_outcomes_matched"], 100)
         self.assertEqual(cross_record["unexpected_outcomes"], [])
-        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 96})
+        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 3, "PASS": 97})
         semantic = results["source_relationship_assessment_semantics"]
         self.assertEqual(semantic["fixtures_evaluated"], 30)
         self.assertEqual(semantic["expected_outcomes_matched"], 30)
@@ -67,18 +67,18 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(dap["production_operation_integration_proof"], "NOT_RUN")
         meta = results["schema_meta_validation"]
         self.assertEqual(meta["state"], "PASS")
-        self.assertEqual(meta["schema_count"], 8)
-        self.assertEqual(meta["meta_valid_schema_count"], 8)
+        self.assertEqual(meta["schema_count"], 9)
+        self.assertEqual(meta["meta_valid_schema_count"], 9)
         self.assertGreater(meta["internal_references_checked"], 0)
         self.assertEqual(meta["external_references"], [])
         coverage = results["schema_family_coverage"]
         self.assertEqual(coverage["state"], "PASS")
-        self.assertEqual(coverage["ledger_record_family_count"], 27)
+        self.assertEqual(coverage["ledger_record_family_count"], 28)
         self.assertEqual(coverage["shared_infrastructure_family_count"], 2)
         self.assertEqual(coverage["migration_report_output_count"], 10)
         self.assertEqual(coverage["artifact_shape_count"], 2)
-        self.assertEqual(coverage["schema_branches_checked"], 43)
-        self.assertEqual(coverage["family_contracts_checked"], 29)
+        self.assertEqual(coverage["schema_branches_checked"], 44)
+        self.assertEqual(coverage["family_contracts_checked"], 30)
         self.assertEqual(coverage["family_contract_errors"], [])
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):

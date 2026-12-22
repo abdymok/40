@@ -24,7 +24,7 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
     operation = fixture.get("operation")
     try:
         if operation == "canonicalize_equal":
-            left, right = fixture["records"]
+            left, right = fixture["test_records"]
             left_bytes, right_bytes = canonical_json_bytes(_without_digest(left)), canonical_json_bytes(_without_digest(right))
             left_digest = compute_record_digest(left)
             right_digest = compute_record_digest(right)
@@ -32,7 +32,7 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
             passed = passed and left_bytes.decode("utf-8") == fixture["expected_canonical"]
             passed = passed and left_digest == fixture["expected_digest"]
         elif operation == "unicode_distinct":
-            records = fixture["records"]
+            records = fixture["test_records"]
             canonical = [canonical_json_bytes(_without_digest(item)).decode("utf-8") for item in records]
             digests = [compute_record_digest(item) for item in records]
             passed = canonical == fixture["expected_canonical"] and digests == fixture["expected_digests"]
@@ -50,13 +50,13 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
             else:
                 passed = False
         elif operation == "canonical_distinct":
-            records = fixture["records"]
+            records = fixture["test_records"]
             canonical = [canonical_json_bytes(_without_digest(item)).decode("utf-8") for item in records]
             digests = [compute_record_digest(item) for item in records]
             passed = canonical == fixture["expected_canonical"] and digests == fixture["expected_digests"]
             passed = passed and canonical[0] != canonical[1] and digests[0] != digests[1]
         elif operation == "digest_exclusion_equal":
-            records = fixture["records"]
+            records = fixture["test_records"]
             digests = [compute_record_digest(item) for item in records]
             passed = digests[0] == digests[1] == fixture["expected_digest"]
         elif operation == "domain_separation":

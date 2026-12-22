@@ -73,8 +73,9 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertTrue(any(r["issue_id"] == "ISSUE-REVISION-COVERAGE" for r in exceptions["rows"]))
             self.assertTrue(any("12 listed issues" in limitation for limitation in exceptions["limitations"]))
             compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-CONSUMER-PREVIEW-ONLY")
-            self.assertIn("candidate-only Ladder and Black Square v2 previews", compatibility_issue["unknown_or_conflict"])
+            self.assertIn("pass their data-contract and browser/touch checks on draft PRs", compatibility_issue["unknown_or_conflict"])
             self.assertIn("not production releases", compatibility_issue["unknown_or_conflict"])
+            self.assertIn("COMP-042 report/output acceptance remains NOT_TESTED", compatibility_issue["unknown_or_conflict"])
             self.assertNotIn("consumer:black-square-r3-browser", compatibility_issue["subject_refs"])
             self.assertTrue(any("MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md" in ref
                                 for ref in compatibility_issue["evidence_refs"]))

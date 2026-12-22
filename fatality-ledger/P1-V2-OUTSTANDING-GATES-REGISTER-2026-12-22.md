@@ -1,3 +1,29 @@
+# Current execution snapshot — 22 December 2026, 14:35 Kyiv
+
+This is the authoritative current status; older historical sections below are retained for audit context and are superseded where they conflict.
+
+| Gate | Current state | Evidence / next action |
+|---|---|---|
+| G1 — mappings, schema, construction | 29 canonical field writers approved; all identity classes allocated; staging candidate construction PASS. Overall OPEN. | Freeze schemas/DSL only after final contract review. Source-version/claim-source lineage remains zero unless exact preserved content, locator, digest and capture timestamp exist. Production storage adapter and whole-dataset production graph acceptance remain absent. |
+| G2 — residual revision disposition | CLOSED at review-register-only boundary. | Do not alter canonical source-register classifications without a separate evidence-based decision. |
+| G3 — ten reports | 10/10 structurally validated; 844 rows. BLOCKED / report-specific acceptance NOT_RUN. | Execute report-specific acceptance only against an authorized, complete dry-run output; production target_refs remain empty. |
+| G4 — consumers | Legacy compatibility preflight exists; v2 certification NOT_RUN. | Build and test versioned Ladder and Black Square v2 feed adapters against exact candidate output. Keep legacy paths and live releases unchanged. Kyiv, Interrupted remains out of scope. |
+| G5 — operational safety | Synthetic SQLite/publication prototypes only. Production acceptance NOT_RUN. | Establish a production-like isolated adapter/environment and prove append-only, whole-graph resolution, D/A/P non-mutation, authorization/revocation, rollback/replay and backup/restore/recovery. |
+| G6 — independent delta review | REQUESTED; awaiting Credis. | Review limited to candidate generation/report integration. Do not repeat prior accepted reviews. |
+| G7 — certification/release | OPEN; PR #384 draft/unmerged. | Independent migration certification and separate release decision after all technical gates. |
+
+## Verified latest execution
+
+- Current migration source remains pinned to e2b1390884c56db3f3708ede7a8ff8482d1af8f6; current main is 5e7588083c34ae48831df5aaf4e765cb3e5ee69e, but its incidents.json and incident-ledger.csv blobs are byte-identical to the pinned source (respectively d3d14459599ef778f5c869629a47695444918567 and 6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9).
+- Immutable identity manifests: 291 incident, 866 source, 375 revision annotation, 1,732 legacy mapping IDs. Reuse; never regenerate.
+- Candidate bundle: 3,264 schema-validated records and ten structurally validated reports (844 rows), artifact ID 17546641175, SHA-256 0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8; workflow run https://github.com/abdymok/40/actions/runs/51057381389. Candidate acceptance 8/8 PASS. All report acceptance remains NOT_RUN and target_refs empty.
+- Code head 6410d5eca7cbcae9dc52303f1a9bdd9699096afa: full push validation #3600 PASS (117/117); GitLab backup #8606 SUCCESS. PR validation #3599 was cancelled by a subsequent branch update; prior PR validation #3597 passed at head 31b082e6ed157c2df707b0df452302cd003c07e5.
+- Credis has been emailed a bounded independent delta-review request for candidate generation/report integration; response pending.
+- Production writes have not occurred. The GitHub workflow/connector environment currently has no production storage adapter; SQLite is synthetic prototype only.
+
+Invariants: D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED. No unsupported timing assertions, fabricated source versions or claim links, canonical/public data mutation, PR merge or release.
+
+---
 # P1 v2 migration — single outstanding-gates register
 
 **Updated:** 22 December 2026  

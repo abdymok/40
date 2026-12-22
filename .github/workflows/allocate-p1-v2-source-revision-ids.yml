@@ -6,6 +6,7 @@ on:
       - p1-v2-schema-reconciled-2026-12-21
     paths:
       - fatality-ledger/p1-audit/EXECUTE-SOURCE-REVISION-ID-ALLOCATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY-SOURCE-REVISION-ID-ALLOCATION-2026-12-22.json
 
 permissions:
   contents: write
@@ -40,7 +41,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          control = json.loads(Path("fatality-ledger/p1-audit/EXECUTE-SOURCE-REVISION-ID-ALLOCATION-2026-12-22.json").read_text())
+          control = json.loads(Path("fatality-ledger/p1-audit/RETRY-SOURCE-REVISION-ID-ALLOCATION-2026-12-22.json").read_text())
           expected = {
               "operation": "allocate_p1_v2_source_and_revision_annotation_ids",
               "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950222939",

@@ -1,10 +1,10 @@
 # Delayed-death timing audit — 21 December 2026
 
-**Status:** Read-only, source-by-source review of the nine candidate delayed-death revisions (ten deaths) in the pinned 318-row implicit-revision inventory. This is not a v2 migration file and does not assign final revision kinds.
+**Status:** Read-only, source-by-source review of ten candidate delayed-death revisions (eleven deaths) across seven incidents in the pinned 318-row implicit-revision inventory. This is not a v2 migration file and does not assign final revision kinds.
 
 ## Finding
 
-All seven candidates are supported as later deaths among people injured in the original incident. The source material establishes first-reporting dates/times and the count increments, but does not consistently establish the actual date of death or injury date. Those unknowns remain blank in the crosswalk; the report date is not substituted for the death date.
+All ten revisions are supported as later deaths among people injured in the original incident. The source material establishes first-reporting dates/times and the count increments, but does not consistently establish the actual date of death or injury date. Those unknowns remain blank in the crosswalk; the report date is not substituted for the death date.
 
 | Incident | Revision increment | First report established | Legacy effective date | Historical P treatment |
 |---|---:|---|---|---|
@@ -13,7 +13,7 @@ All seven candidates are supported as later deaths among people injured in the o
 | Chornomorsk market | +2, +1 | By 14:29; then 18:37 official update, Nov. 11 | null for both | All three later deaths excluded from 421 |
 | Chernihiv enterprises | +1 | Nov. 17, 09:11 official post | Nov. 17 | Included in running minimum on Nov. 17 |
 | Nova Vodolaha | +1 | Oct. 26, 17:22 Ukrinform | Exact date not stated | Included Oct. 27 |
-| Dymer | +1 | Nov. 24, 08:23 official post / UP | Nov. 24 | Included Nov. 24 |
+| Dymer | +1 | Nov. 24, 08:23 official post / UP | Nov. 24 | Included Nov. 24 |\n| Kherson Korabelny | +1 | Oct. 18, 20:12 (MOST report citing city administration head) | Oct. 18 death; Oct. 17 injury | Excluded from P=148 and P=421 carry-forward; no allocation through P=609 |
 
 ## Source review notes
 
@@ -22,7 +22,7 @@ All seven candidates are supported as later deaths among people injured in the o
 - **Chornomorsk:** Suspilne's chronology records one death initially, three by 14:29 after two hospital deaths, and four by 18:37. Kiper's 18:37 official update confirms the fourth. The three later hospital deaths are excluded from the historical 421 public subtotal.
 - **Chernihiv:** The City Council's 09:30 Nov. 17 bulletin says two men died at the scene and a third died in hospital; Ukrainska Pravda at 09:40 independently confirms the hospital death. The third death entered the running minimum on Nov. 17.
 - **Nova Vodolaha:** Ukrinform at 17:22 on Oct. 26 reports that 12-year-old Artem Koval died in a Kyiv hospital after injuries from the Oct. 19 park strike; OHCHR's October report independently confirms six civilians killed. The +1 entered P on Oct. 27. The actual death date is not stated in the accessible report and remains null.
-- **Dymer:** Tkachenko's official post and Ukrainska Pravda at 08:23 on Nov. 24 confirm that a 79-year-old woman rescued alive at 03:28 on Nov. 23 died in hospital on Nov. 24. The 11→12 increment entered P on Nov. 24.
+- **Dymer:** Tkachenko's official post and Ukrainska Pravda at 08:23 on Nov. 24 confirm that a 79-year-old woman rescued alive at 03:28 on Nov. 23 died in hospital on Nov. 24. The 11→12 increment entered P on Nov. 24.\n- **Kherson Korabelny:** MOST at 20:12 on Oct. 18, citing city administration head Yaroslav Shanko, confirms that a 58-year-old man injured in the Oct. 17 airstrike died in hospital on Oct. 18. The death date and injury date are established; the death is absent from the 148→421 and 421→609 P bridges, so its P contribution remains zero through P=609.
 
 ## Timestamp integrity warning
 
@@ -44,7 +44,7 @@ The crosswalk records:
 
 The revision's `recorded_at` is not silently relabelled `ledger_recorded_at`. That semantic mapping needs a separate source/history review.
 
-The corrected nine-revision list represents ten deaths: three Lozova, one Dnipro, three Chornomorsk, one Chernihiv, one Nova Vodolaha and one Dymer.
+The current ten-revision list represents eleven deaths across seven incidents: three Lozova, one Dnipro, three Chornomorsk, one Chernihiv, one Nova Vodolaha, one Dymer and one Kherson Korabelny.
 
 ## Source references
 
@@ -58,3 +58,8 @@ The corrected nine-revision list represents ten deaths: three Lozova, one Dnipro
 ## Safety
 
 Read-only audit only. No canonical incident, revision, effective-date, source, schema, public-minimum, dashboard, Ladder or Black Square data changed.
+
+
+## Revision-list reconciliation — 22 December 2026
+
+The pinned crosswalk now contains ten delayed-death revision rows representing eleven deaths across seven incidents. The additional row is Kherson Korabelny REV-002: one man injured on 17 October died on 18 October; the first report is 18 October 20:12; P contribution remains zero through P=609. This row is included in the 318-row proposed revision-kind map as a delayed_death proposal. The proposal remains PROPOSED_NOT_APPROVED.

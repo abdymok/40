@@ -137,7 +137,7 @@ The proposal plan now records `candidate_target_field_path` as an RFC 6901 JSON 
 
 **Current structural result:** 50/50 candidate target paths resolve; zero unresolved paths. The check is read-only and does not approve a mapping, prove source semantics, validate runtime collection expansion, freeze a schema, or authorize target generation.
 
-Cardinality inventory, reconciled from the actual plan:
+Cardinality inventory and explicit mapping roles, reconciled from the actual plan:
 
 | Cardinality | Rows | Treatment |
 |---|---:|---|
@@ -148,4 +148,4 @@ Cardinality inventory, reconciled from the actual plan:
 
 The parent collection rows (`/revision_history`, `/sources`) define record expansion. The child/member rows (`/revision_history/*`, `/sources/*`) describe fields on those same expanded records; they must not independently emit duplicate target records. Likewise, the two nested `source_ids/*` many-to-one rows preserve the items within the parent raw array; they must not emit separate evidence links or duplicate array captures. This execution distinction requires explicit synthetic acceptance tests before any mapping is executable.
 
-The current path check confirms that proposed destinations exist in the pinned proposed schemas. It does not settle whether the mappings are semantically complete or safe, whether every required target field can be populated, whether a source value is represented exactly once, or whether the transformation DSL is adequate. No mapping is approved or executed; no target IDs or records are generated.
+The current path check confirms that proposed destinations exist in the pinned proposed schemas. The plan now labels the two collection rows as `collection_expansion`, the corresponding member rows as `expanded_record_field_capture`, and the two nested source-ID rows as `parent_array_grouping_assertion`. The latter are ordinal-preservation checks against the parent array capture, not independent output records. A read-only cardinality-contract checker and synthetic tests now enforce source order, zero-length expansion, duplicate-URL preservation, parent-array ordinals and the no-duplicate-emission roles. These tests validate the proposal contract only; they are not a production mapping engine. The audit does not settle whether mappings are semantically complete or safe, whether every required target field can be populated, or whether the transformation DSL is adequate. No mapping is approved or executed; no target IDs or records are generated.

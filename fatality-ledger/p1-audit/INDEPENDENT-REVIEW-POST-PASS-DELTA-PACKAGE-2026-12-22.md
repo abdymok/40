@@ -124,7 +124,7 @@ Review question: Is migration-transaction time plus authenticated actor the corr
 
 ### Branch and CI
 
-- PR #384 proposal implementation head: `31d67d87d358c41e08c69e217464d3135e177db3`.
+- PR #384 proposal implementation head: `5205ce5cdea9966254a72e6ca715f7a03ca0eaf6`.
 - Full push validation #3326 (run ID `51027274279`): PASS, 96/96.
 - Pull-request validation #3327 (run ID `51027287020`): PASS, 51 executed steps passed; 43 conditional steps skipped.
 - GitLab backup #8431 (run ID `51027274177`): PASS.
@@ -159,9 +159,9 @@ Review question: Is migration-transaction time plus authenticated actor the corr
 | Six-row residual evidence review | `d7959353fe1d71dfc0c392ec16e395c621287df3` |
 | Issue error-catalogue reconciliation | `64d829d44eada9c49f3610802ff3583e4d99c153` |
 | Source identity/publication-time analysis | `51a4d8743622ad928be3b42d89e78f53d9c114be` |
-| Revision mapping candidates and proposed annotation-ID policy | `a88b106b78b34d3b44b969871539ebb506aae092` |
+| Revision mapping candidates and proposed annotation-ID policy | `197db249400fe2036d64fb07af811c8c3640b212` |
 | Tranche-three revision-annotation schema | `be331e6f5cb1bd8bd98cc6973345ff3d8c39f0cc` |
-| Source mapping candidates | `b70ba342d62afc37bf903c5c8f1d42bb61145d71` |
+| Source mapping candidates | `5d5536f62fb251c2c811e814b69bce0a6dacda14` |
 | 866-row source identity crosswalk skeleton | `585257bcdc16814749a10b9aff569d968350ce59` |
 | Source identity crosswalk validator | `9f95c42edea1db312dd33d4f8f0297ba8cb2f6c0` |
 | Source identity crosswalk tests | `ae78460e00e1e53ba5a4f3912a11ad6af9e0a855` |

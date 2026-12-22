@@ -104,6 +104,18 @@ class CrossRecordReferenceTests(unittest.TestCase):
         self.assertEqual(result["state"], "FAIL")
         self.assertEqual(result["findings"][0]["code"], "V2-REF-002")
 
+    def test_wrong_primary_id_namespace_is_not_reclassified_as_dangling_reference(self):
+        malformed_source = record(
+            "source",
+            "srcv_00000000-0000-4000-8000-000000000002",
+        )
+        result = resolve_scenario({"id": "XREF-007", "records": [malformed_source]}, {
+            "source": "src_",
+            "source_version": "srcv_",
+        })
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["finding_count"], 0)
+
     def test_duplicate_typed_reference_in_one_array_is_error(self):
         source_id = "src_00000000-0000-4000-8000-000000000001"
         source = record("source", source_id)

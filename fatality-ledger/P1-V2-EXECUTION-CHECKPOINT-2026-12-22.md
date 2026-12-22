@@ -1,3 +1,11 @@
+
+### Pinned-source revision field census and latest full report-set rerun — 22 December
+
+- A read-only parse of the exact source pin `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` confirms 291 incident records and 375 revision rows. Across 375 rows: `recorded_at`, `reason`, `source_ids`, `new_value`, `revision_id` present 375/375; `revision_type` present 57 / absent 318; `old_value` present 85 / explicit null 290; `ledger_effective_at` present 314 / explicit null 61. These states remain distinct.
+- Exact token capture helper has 12 synthetic tests. GitHub Actions PR #3082 (run ID `51010390620`) SUCCESS, 85/85; full push #3081 (run ID `51010383653`) SUCCESS, 87/87; GitLab backup #8280 (run ID `51010383671`) SUCCESS.
+- The helper has not yet been run across all 375 source rows; source byte/blob pin verification and production mapping-engine integration remain NOT_RUN. Census counts are parsed presence evidence, not token-digest execution.
+- Latest full ten-report candidate set from #3081: 844 rows, 34 verified source pins, nine proposed-schema pins; 10/10 reports; zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `563a02fcc6b47632b403f4c1996a0e09f2d4c9557f6dba4568c427c67a35c61f`; artifact `17524629962`.
+- D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten reports blocked, acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN; no target v2 records generated and no production mutation.
 ## 22 December current-state correction — supersedes stale summaries below
 ### Raw-token capture and abrupt-exit recovery extensions — 22 December
 

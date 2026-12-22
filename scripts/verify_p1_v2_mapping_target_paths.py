@@ -18,7 +18,7 @@ DEFAULT_PLAN = Path("fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-prop
 
 
 def git_blob_sha1(raw: bytes) -> str:
-    header = f"blob {len(raw)}\\0".encode("ascii")
+    header = f"blob {len(raw)}\0".encode("ascii")
     return hashlib.sha1(header + raw).hexdigest()
 
 
@@ -159,7 +159,7 @@ def main() -> int:
     args = parser.parse_args()
     result, code = run(args.plan)
     json.dump(result, sys.stdout, indent=2, sort_keys=True)
-    sys.stdout.write("\\n")
+    sys.stdout.write("\n")
     return code
 
 

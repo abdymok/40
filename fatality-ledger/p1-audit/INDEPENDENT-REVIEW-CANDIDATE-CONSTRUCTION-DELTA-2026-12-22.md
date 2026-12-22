@@ -2,7 +2,7 @@
 Date: 22 December 2026
 Repository: `abdymok/40`
 PR: #384 (draft, open, unmerged)
-Code/test head: `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`
+Code/test head: `d74ff0daa04ffb7fd8e5757b406e90c1312b641c`
 Documentation checkpoint commit: `43b15132157e3ef5e59bceaeeaec2f32870426bb`
 
 ## Delta scope — internal comparison against existing PASS
@@ -121,3 +121,15 @@ Result: PASS. Across 21 fixtures, 136 records were checked (42 issue_event, 74 v
 Latest validation at `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`: full push validation #3636 SUCCESS (119/119); PR validation #3635 SUCCESS (121/121); GitLab backup #8629 SUCCESS.
 
 This closes the missing executable JSON Schema validation for the three shared infrastructure record families. It does not close storage-level append-only proof for issue_event/vocabulary tables; the separate candidate-artifact SQLite staging transaction test is not a substitute for that. No second Credis review is requested; the prior PASS remains accepted.
+
+
+## Issue-event and vocabulary append-only prototype delta — 22 December 2026
+
+The three shared infrastructure record families now have both executable JSON Schema validation and a type-aware temporary SQLite append-only prototype.
+
+- Prototype: `scripts/p1_v2_issue_vocabulary_append_only_prototype.py`, blob SHA `367c9980d7b0f1d68a6f5ea9c74a65337de65674`.
+- Tests: `tests/test_p1_v2_issue_vocabulary_append_only_prototype.py`, blob SHA `179915d2facc52b16390b01989110292f8bc3fc7`.
+- The prototype inserted five vocabulary entries, one digest-verified release manifest and four hash-verified issue events; then tested a superseding entry as a new immutable row, a second digest-verified release, and a new event. It verified event sequencing, active vocabulary membership, release/event digests, and close/reopen recovery. UPDATE/DELETE attempts against all three tables were rejected; duplicate code, bad manifest digest and unknown release references were rejected.
+- CI: push validation #3657 SUCCESS (122 steps); PR validation #3658 SUCCESS; GitLab backup #8644 SUCCESS at code/test head `d74ff0daa04ffb7fd8e5757b406e90c1312b641c`.
+
+This is an isolated temporary SQLite prototype, not production storage. It closes the prototype-level append-only test gap for issue_event/vocabulary records. Production persistence, real authorization/revocation, rollback/replay and backup/restore acceptance remain open. The JSON Schemas remain PROPOSED_NOT_FROZEN. No second Credis review is requested; the prior PASS remains accepted.

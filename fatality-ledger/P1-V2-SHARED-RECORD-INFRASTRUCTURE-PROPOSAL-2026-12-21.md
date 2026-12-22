@@ -34,7 +34,8 @@ Identifier: `issue_event_id`, prefix `issev_` + canonical lowercase UUID.
 | `change` | object | yes | Event-specific typed payload describing only fields changed; must not be an untyped arbitrary patch. |
 | `evidence_refs` | array[string] | yes | Evidence/decision references supporting the event; empty only for a purely procedural event with rationale in change payload. |
 | `rationale` | string | yes | Reason for the state transition. |
-| `event_hash` | string or null | yes | Digest under `RFC8785-JCS-SHA256-v1`, excluding this digest field from its preimage; null only in pre-persistence draft/synthetic fixtures. Persisted events require a verified digest. |\n| `event_hash_profile` | string | yes | Exact literal `RFC8785-JCS-SHA256-v1`, including when the draft/synthetic event hash is null. |
+| `event_hash` | string or null | yes | Digest under `RFC8785-JCS-SHA256-v1`, excluding this digest field from its preimage; null only in pre-persistence draft/synthetic fixtures. Persisted events require a verified digest. |
+| `event_hash_profile` | string | yes | Exact literal `RFC8785-JCS-SHA256-v1`, including when the draft/synthetic event hash is null. |
 
 ### 1.3 Issue-event invariants
 

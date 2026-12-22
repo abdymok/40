@@ -15,14 +15,14 @@ The v2 registry names 28 ledger record families and two shared infrastructure fa
 
 The 50-template proposed plan was checked read-only against its own inventory:
 
-- Six `blocked`; 44 `provisional`; zero confirmed; zero explicit unmapped exceptions.
-- All 44 provisional rows name a candidate target record family; 42 name a candidate target field.
-- Ten cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
+- Three `blocked`; 47 `provisional`; zero confirmed; zero explicit unmapped exceptions.
+- All 47 provisional rows name a candidate target record family; 45 name a candidate target field.
+- Seven cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the six blocked templates, the ten undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the three blocked templates, the seven undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 
@@ -30,13 +30,13 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 
 | Legacy field / record | Candidate v2 destination or treatment | Status | Prohibited shortcut / reason |
 |---|---|---|---|
-| incident_id | Exact legacy key retained in the first-class incident entity crosswalk; v2 ID is a separate opaque `inc_` UUID | BLOCKED | Do not copy the legacy key into the v2 primary ID or infer merge/split relationships. The 291-row crosswalk skeleton has no target IDs. |
+| incident_id | `incident.legacy_identity.legacy_incident_id` in the pinned crosswalk; v2 ID is a separate opaque `inc_` UUID | PROVISIONAL | Preserve the legacy key exactly; do not copy it into the v2 primary ID or infer merge/split relationships. The 291-row crosswalk skeleton has no target IDs. |
 | incident_date | `timing_assertion.date_value`, temporal role `event_time`, one candidate per incident | PROVISIONAL | Keep date precision; do not invent time, timezone, death time, report time or P-effective time. |
 | location object and components | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | No flattening, normalization, inferred settlement/district or atomic location claims are authorized. |
 | incident_description | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | Do not auto-split narrative into claims or treat each clause as independently verified. |
 | documented_deaths | Aggregate count-cohort candidate only after count-basis, partition and evidence decisions | BLOCKED | Do not create one `fatality_unit` per numeric death or treat D as A. |
-| scope_classification | Preserve raw legacy label; separate scope decision requires its own approved semantics | BLOCKED | Do not map legacy labels directly to adjudicated scope or accepted quantities. |
-| evidence_classification | Preserve raw legacy label; no direct semantic equivalent identified | BLOCKED | Do not treat a legacy classification string as a reviewed source assessment or reliability score. |
+| scope_classification | `incident.legacy_field_captures`, raw label only | PROVISIONAL | Preserve the exact label and presence state; do not map it to adjudicated scope or accepted quantities. |
+| evidence_classification | `incident.legacy_field_captures`, raw label only | PROVISIONAL | Preserve the exact label and presence state; do not treat it as a reviewed source assessment or reliability score. |
 | last_verified_date | `incident.legacy_field_captures`, distinct verification datum | PROVISIONAL | Do not reinterpret as event, publication, retrieval or v2 recording time. |
 | embedded `sources/*/url`, `publisher`, `source_type` | Candidate `source.original_url`, `source.publisher`, `source.source_type` | PROVISIONAL | Preserve exact wording; no URL canonicalization, publisher normalization or silent vocabulary substitution. |
 | embedded `sources/*/source_id` | `legacy_mapping.legacy_value_raw` crosswalk candidate | PROVISIONAL | Legacy IDs are descriptive strings, not `src_<UUID>`; namespace and deterministic allocation policy remain unapproved. |

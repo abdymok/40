@@ -176,6 +176,37 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
                         })
                     continue
 
+            # Tranche-two allocation component references use their own
+            # schema-defined component_type/component_id object shape.
+            if set(node.keys()) == {"component_type", "component_id"}:
+                target_type, target_id = node.get("component_type"), node.get("component_id")
+                if isinstance(target_type, str) and isinstance(target_id, str) and target_id:
+                    checked += 1
+                    if target_type not in {"fatality_unit", "count_cohort"}:
+                        findings.append({
+                            "code": "V2-REF-002", "severity": SEVERITY["V2-REF-002"],
+                            "fixture_id": fixture_id, "source_record_type": source_family,
+                            "source_record_id": own_id or "", "json_path": path,
+                            "description": f"Allocation component type {target_type!r} is not permitted.",
+                        })
+                    else:
+                        expected_prefix = namespaces.get(target_type)
+                        if expected_prefix and not target_id.startswith(expected_prefix):
+                            findings.append({
+                                "code": "V2-REF-002", "severity": SEVERITY["V2-REF-002"],
+                                "fixture_id": fixture_id, "source_record_type": source_family,
+                                "source_record_id": own_id or "", "json_path": path,
+                                "description": f"Allocation component {target_type!r} has an invalid ID namespace.",
+                            })
+                        elif (target_type, target_id) not in index:
+                            findings.append({
+                                "code": "V2-REF-003", "severity": SEVERITY["V2-REF-003"],
+                                "fixture_id": fixture_id, "source_record_type": source_family,
+                                "source_record_id": own_id or "", "json_path": path,
+                                "description": f"Allocation component target {target_type}:{target_id} is absent from this fixture's pinned record set.",
+                            })
+                    continue
+
             # Schema-derived scalar IDs. Their namespace determines the target type.
             for key, value in node.items():
                 # A malformed primary ID is a structural/schema defect, not a

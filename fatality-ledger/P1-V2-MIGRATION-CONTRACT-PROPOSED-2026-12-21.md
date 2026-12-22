@@ -389,3 +389,10 @@ A new unit test pins the exact two P indeterminacies, one attribution exception,
 Report 8 in §8 has been prepared as `p1-audit/MIGRATION-DELAYED-DEATH-TIMING-REPORT-2026-12-22.md`. The crosswalk contains ten delayed-death revisions across seven incidents, representing eleven deaths. The audit has been corrected to include Kherson Korabelny REV-002, with injury date 17 October, death date 18 October and no P contribution through P=609. Only two actual death dates are populated; eight remain blank. The first-report time is not substituted for death/injury time. Legacy ledger_effective_at values remain separate from any future v2 accepted_effective_at.
 
 A new unit test pins the ten revision rows, eleven-death cohort total, seven incidents, two known death dates, one known injury date, four legacy effective dates and Korabelny's P exclusion. Status: PREPARED — INDEPENDENT REVIEW PENDING. Timestamp-source exceptions remain open; no canonical timing fields were changed.
+
+
+## 21. Legacy-consumer compatibility report status — 22 December 2026
+
+Report 10 in §8 has been prepared as `p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md`. It pins the six public-site/export blobs unchanged on the proposal branch, records the Method page's CSV link, and inventories the downstream consumers: The Ladder (Dec. 20 source snapshot, D=658/P=608), The Black Square (Dec. 10 snapshot, D=575/P=525; the branch named repin-r3 still carries the Dec. 10 r2 data), and Kyiv, Interrupted (separate alert-duration feed, not a fatality-ledger consumer). The legacy `accepted_incident_contribution` field in The Ladder and Black Square requires an explicit mapping to v2 A; it is not assumed equivalent.
+
+A regression test pins the six public Git blob IDs and checks the Method CSV link and static chronology/archive pages. Status: PREPARED AS PREFLIGHT — FULL COMPATIBILITY CERTIFICATION NOT_RUN. External consumer feeds remain untouched and must be refreshed/tested only after a separately approved migration release.

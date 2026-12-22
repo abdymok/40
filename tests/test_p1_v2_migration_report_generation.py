@@ -36,6 +36,16 @@ class MigrationReportGenerationTests(unittest.TestCase):
 
             reports = load_report_set(output)
             result = validate_report_set(reports, schema, ROOT)
+            compatibility = next(r for r in reports if r["report_type"] == "compatibility_report")
+            self.assertEqual(compatibility["totals"], {
+                "compatible": 18, "incompatible": 0, "not_applicable": 19, "not_tested": 5
+            })
+            untested = {r["consumer_id"] for r in compatibility["rows"]
+                        if r["compatibility_result"] == "not_tested"}
+            self.assertEqual(untested, {"COMP-022", "COMP-036", "COMP-037", "COMP-039", "COMP-042"})
+            exceptions = next(r for r in reports if r["report_type"] == "indeterminacy_exception_report")
+            compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
+            self.assertIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertEqual(result["validation_state"], "PASS", result["issues"])
             self.assertEqual(result["migration_gate"], "BLOCKED")
             self.assertEqual(result["source_pin_verification"], "VERIFIED")

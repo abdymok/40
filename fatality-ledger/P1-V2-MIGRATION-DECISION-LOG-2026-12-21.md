@@ -148,14 +148,14 @@ The proposal CSV records `MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY` for all 48 r
 
 ### Incident target-ID allocation recommendation
 
-A separate proposal recommends one-time opaque UUIDv4 allocation for the 291 incident entities in a separately authorized all-or-nothing transaction. The exact IDs would be persisted in the committed identity crosswalk; all replays would reuse that manifest. This avoids deriving primary IDs from legacy incident strings, URLs, descriptions or row order. The architecture approval does not approve this specific allocation policy. Status: NOT_APPROVED; zero IDs allocated.
+A separate proposal recommends one-time opaque UUIDv4 allocation for the 291 incident entities in a separately authorized all-or-nothing transaction. The exact IDs would be persisted in the committed identity crosswalk; all replays would reuse that manifest. This avoids deriving primary IDs from legacy incident strings, URLs, descriptions or row order. The architecture approval does not approve this specific allocation policy. Status: DESIGN POLICY APPROVED by maintainer 2026-12-22; zero IDs allocated.
 
 Document: `P1-V2-INCIDENT-TARGET-ID-ALLOCATION-POLICY-2026-12-22.md`.
 
 ### Nine event-date correction representation recommendation
 
-A separate proposal recommends an explicit two-node `event_time` assertion chain for each of the nine source-reviewed corrections: original date assertion, then corrected date assertion superseding it. This yields 18 planned assertions and nine active corrected dates. The public-minimum effective dates remain unchanged and distinct from event dates. The proposal checker and synthetic tests are read-only and create no target records. Status: PROPOSED_NOT_APPROVED.
+A separate proposal recommends an explicit two-node `event_time` assertion chain for each of the nine source-reviewed corrections: original date assertion, then corrected date assertion superseding it. This yields 18 planned assertions and nine active corrected dates. The public-minimum effective dates remain unchanged and distinct from event dates. The proposal checker and synthetic tests are read-only and create no target records. Status: DESIGN POLICY APPROVED by maintainer 2026-12-22; no timing assertion IDs or target records generated.
 
 Document: `P1-V2-EVENT-DATE-CORRECTION-TIMING-ASSERTION-PROPOSAL-2026-12-22.md`.
 
-These recommendations do not alter the four previously approved design decisions, approve any of the 50 field mappings, allocate IDs, freeze schemas, execute migration, or authorize production writes. D=666, P=616 through Dec 21 (cumulative history PARTIAL), and A=NOT_COMPUTED remain separate and unchanged.
+These two design policies are now approved by the maintainer. They do not approve any of the 50 field mappings, authorize actual ID allocation, generate target records, freeze schemas, execute migration, or authorize production writes. D=666, P=616 through Dec 21 (cumulative history PARTIAL), and A=NOT_COMPUTED remain separate and unchanged.

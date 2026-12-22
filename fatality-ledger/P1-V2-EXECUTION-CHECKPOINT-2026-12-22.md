@@ -1,3 +1,26 @@
+## 22 December update — ten blocked candidate reports generated and source-verified
+
+The generator now emits the complete RPT-01..RPT-10 candidate set from pinned source and audit inputs. GitHub Actions run #2760 (50984299516) passed **75/75 workflow steps**; PR run #2761 (50984308150) passed; GitLab backup #8104 (50984299500) passed.
+
+The report-set validator returned:
+- validation_state: PASS
+- migration_gate: BLOCKED
+- migration_certification: NOT_RUN
+- ten required report types present; 27 source pins VERIFIED; nine proposed schema pins.
+- zero schema errors, zero semantic errors, zero missing report types.
+- every report status is blocked; every report acceptance result is not_run.
+- no v2 target records generated; no production data mutated.
+
+Artifact: p1-v2-blocked-migration-report-set, ID 17516081291. Report-set digest: f374fde57732ea2c340fb985eeff32e77704b07c28d126e75af6cb577c5eba77.
+
+The 830 rows are: source pins 27; incident preservation 291; non-initial revision map 69; null effective dates 61; partial inclusion 9; historical P inventory 233; indeterminacy/exception issues 11; delayed-death temporal assertions 84; D/A/P arithmetic 3; compatibility 42.
+
+D remains 666. P remains 616 published through 21 Dec with cumulative historical reconciliation PARTIAL. A remains NOT_COMPUTED. The candidate report set does not certify any measure or authorize migration.
+
+The generator also records an explicit revision-lineage blocker: the source has 375 revision-history records; the initial-record crosswalk has 249 rows and the non-initial revision map has 69; 57 source revisions remain outside those review crosswalks, and the 249 initial rows are not expanded as individual RPT-03 rows. This is retained as ISSUE-REVISION-COVERAGE, not silently treated as complete.
+
+Compatibility is conservatively reported as 18 compatible, zero incompatible, 19 not applicable and five not tested. COMP-022 is not_tested because static inspection without a test reference is not a compatibility test.
+
 ## 22 December update — ten-report cross-report validator
 
 A read-only, fail-closed RPT-01..RPT-10 report-set validator is now implemented and tested. GitHub Actions run #2715 (`50981231270`) passed **69/69 workflow steps**, no failures or skips; the new validator suite passed **9/9 tests**.
@@ -6,7 +29,7 @@ It checks the ten report types, shared run ID, unique report/row IDs, Draft 2020
 
 Detailed report: `fatality-ledger/p1-audit/MIGRATION-REPORT-SET-VALIDATOR-REPORT-2026-12-22.md`.
 
-The validator is tested only against synthetic report sets. The actual ten production report JSON outputs have not yet been generated or accepted; report schemas remain PROPOSED and report acceptance remains NOT_RUN. No production records or D/A/P values were changed.
+At this earlier validator-only checkpoint, the actual JSON report set had not yet been generated. The later run #2760 now provides a pinned, source-verified blocked candidate set as recorded at the top of this checkpoint. Report schemas remain PROPOSED and report acceptance remains NOT_RUN. No production records or D/A/P values were changed.
 
 ## 22 December update — all 70 synthetic acceptance scenarios executed
 

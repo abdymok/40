@@ -29,6 +29,19 @@ Read-only inventory results:
 
 The 609→610 and 610→616 extensions are separately itemized in the six-row crosswalk. The +7 bridge is explicit; the cumulative historical P composition remains PARTIAL. D=666, P=616 through 21 Dec, A=NOT_COMPUTED.
 
+
+## Row-order predecessor audit
+
+A second read-only check compared each transition's `from_total` against earlier transition `to_total` values and the 23 anchor totals, preserving source row order:
+
+- 190/203 transitions match the immediately preceding transition's `to_total`.
+- 198/203 have at least one earlier transition with a matching `to_total`.
+- 18/203 also match one or more anchor totals.
+- Two rows have no exact predecessor among earlier transition endpoints or anchor totals: `80→81` and `192→192`. The former may relate to the approximate `≈80` anchor, but that is not an exact identity match; the latter has no matching anchor.
+- Repeated totals create multiple possible predecessor records in some cases (including 557, 105 and 500).
+
+This supports using source-row order as one input to a graph resolver, not as an implicit identity rule. The resolver must preserve row ordinals and publication/as-of dates, distinguish repeated totals, and explicitly block the two unresolved starts until evidence identifies their opening checkpoints.
+
 ## Frozen-schema constraints
 
 ### `p_checkpoint`

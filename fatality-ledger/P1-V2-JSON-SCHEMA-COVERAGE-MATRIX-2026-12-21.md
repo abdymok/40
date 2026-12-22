@@ -191,3 +191,16 @@ This section supersedes the earlier 37-pack / 367-scenario / 469-record and 91-c
 Latest verified branch snapshot: commit 2526ccd0f9ddfb148f52614cab0a332d0f8cd2a9. GitHub Actions #2410 passed all 42 workflow steps; GitLab backup #7902 passed. Validation artifact ID 17506769134, SHA-256 4a0d5c555d8ba3936a753fa250c049ab9b7b42c53e3837942be4fc57d7356b60.
 
 Production v2 graph resolution, full-history replay, storage-layer append-only proof, production D/A/P operation integration, migration execution/rollback, authorization/release implementation and independent certification remain NOT_RUN/BLOCKED. Decision 32 remains FAIL / NOT YET COMPLETE; no production migration, canonical-data edit, D/A/P change, merge or release is authorized.
+
+
+## 22 December pinned-current-main lineage preflight
+
+The earlier branch-local 286-incident / 858-source / 370-revision integrity snapshot is superseded for migration-source purposes by the pinned-current-main preflight:
+
+- Source commit: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+- D=666 across 291 incidents; 866 unique source IDs; 375 unique revision IDs; 752 revision-to-source links.
+- GitHub Actions #3012 passed 87/87; GitLab backup #8243 passed. Read-only preflight artifact `17525041108` passed 25/25 checks across 30 pinned inputs.
+- No duplicate incident/source/revision IDs and no unresolved incident-local revision-to-source references.
+- Revision IDs reconcile disjointly and exhaustively: 291 initial +75 later non-date +nine separate event-date corrections =375. The corresponding registers are 318 review-status rows +48 residual gap rows +nine event-date corrections.
+- The 48-row disposition proposal exactly matches the gap register and does not alter source-register status. Five accepted P609→P616 identities reconcile to +7; the disputed third Sloviansk worker remains excluded. Six later residual revisions carry +7 in their existing historical P checkpoint transitions.
+- This remains a read-only source-preservation result, not target v2 graph generation or production migration certification.

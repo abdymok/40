@@ -23,8 +23,9 @@ ERROR_SEVERITY = {
     "V2-ISS-001": "error",
     "V2-ISS-002": "error",
     "V2-ISS-003": "error",
-    "V2-ISS-004": "error",
-    "V2-ISS-005": "error",
+    "V2-SCH-003": "error",
+    "V2-REF-001": "error",
+    "V2-ISS-001": "error",
     "V2-VOC-001": "error",
     "V2-VOC-002": "error",
     "V2-VOC-003": "fatal",
@@ -144,10 +145,16 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
         kind = event.get("event_kind")
         change = event.get("change")
         contract = EVENT_CHANGE_CONTRACTS.get(kind)
-        if contract is None or not isinstance(change, dict):
+        if contract is None:
             findings.append(_finding(
-                "V2-ISS-004", fixture_id,
-                f"Issue event {event.get('issue_event_id')!r} has an unknown event kind or non-object change payload.",
+                "V2-VOC-001", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} uses an event kind absent from the pinned vocabulary release.",
+            ))
+            continue
+        if not isinstance(change, dict):
+            findings.append(_finding(
+                "V2-SCH-003", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} has a non-object change payload.",
             ))
             continue
         required_fields, required_status = contract
@@ -161,17 +168,20 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
                 or not refs
                 or any(_typed_ref_key(ref) is None for ref in refs)
             )
-        if missing_fields or wrong_status or bad_evidence:
-            details = []
-            if missing_fields:
-                details.append(f"missing payload fields {missing_fields!r}")
-            if wrong_status:
-                details.append(f"status must be {required_status!r}")
-            if bad_evidence:
-                details.append("evidence_refs_added must contain one or more typed references")
+        if missing_fields:
             findings.append(_finding(
-                "V2-ISS-004", fixture_id,
-                f"Issue event {event.get('issue_event_id')!r} ({kind!r}) violates its Decision 157 payload contract: " + "; ".join(details) + ".",
+                "V2-SCH-003", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} ({kind!r}) is missing required payload fields {missing_fields!r}.",
+            ))
+        if wrong_status:
+            findings.append(_finding(
+                "V2-VOC-001", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} ({kind!r}) uses status {change.get('status')!r}; expected {required_status!r}.",
+            ))
+        if bad_evidence:
+            findings.append(_finding(
+                "V2-REF-001", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} ({kind!r}) must add one or more valid typed evidence references.",
             ))
 
     # Check event sequence and predecessor chain independently per issue.
@@ -187,7 +197,7 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
             opened_events = [e for e in ordered if e.get("event_kind") == "opened"]
             if ordered[0].get("event_kind") != "opened" or len(opened_events) != 1:
                 findings.append(_finding(
-                    "V2-ISS-005", fixture_id,
+                    "V2-ISS-001", fixture_id,
                     f"Issue {issue_id!r} must have exactly one opened event at sequence 1.",
                 ))
         last_resolution_id = None
@@ -199,7 +209,7 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
                 supplied_resolution_id = event.get("change", {}).get("resolution_event_id") if isinstance(event.get("change"), dict) else None
                 if not last_resolution_id or supplied_resolution_id != last_resolution_id:
                     findings.append(_finding(
-                        "V2-ISS-005", fixture_id,
+                        "V2-ISS-001", fixture_id,
                         f"Issue {issue_id!r} reopened event must reference the exact preceding resolution event.",
                     ))
         if sequences != list(range(1, len(ordered) + 1)):

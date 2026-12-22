@@ -1,9 +1,10 @@
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.check_p1_v2_issue_vocabulary_fixtures import evaluate_fixture, run
+from scripts.check_p1_v2_issue_vocabulary_fixtures import ERROR_SEVERITY, evaluate_fixture, run
 
 
 def event(seq, kind, prior, change, evidence=None):
@@ -57,6 +58,7 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         result = evaluate_fixture(f)
         self.assertEqual(result["actual"], "REJECT")
         self.assertIn("V2-ISS-001", {x["code"] for x in result["findings"]})
+        self.assertIn("V2-SCH-003", {x["code"] for x in result["findings"]})
 
     def test_projection_replay_mismatch_uses_approved_code(self):
         f = {
@@ -108,7 +110,7 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         }
         result = evaluate_fixture(f)
         self.assertEqual(result["actual"], "REJECT")
-        self.assertIn("V2-ISS-004", {x["code"] for x in result["findings"]})
+        self.assertIn("V2-VOC-001", {x["code"] for x in result["findings"]})
 
     def test_issue_history_must_begin_with_exactly_one_opened_event(self):
         f = {
@@ -122,7 +124,7 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         }
         result = evaluate_fixture(f)
         self.assertEqual(result["actual"], "REJECT")
-        self.assertIn("V2-ISS-005", {x["code"] for x in result["findings"]})
+        self.assertIn("V2-ISS-001", {x["code"] for x in result["findings"]})
 
     def test_reopened_event_must_reference_exact_prior_resolution(self):
         f = {
@@ -141,6 +143,28 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         result = evaluate_fixture(f)
         self.assertEqual(result["actual"], "REJECT")
         self.assertIn("V2-ISS-005", {x["code"] for x in result["findings"]})
+
+    def test_checker_emits_only_codes_in_the_approved_catalogue(self):
+        catalogue = Path("fatality-ledger/P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md").read_text(encoding="utf-8")
+        approved = set(re.findall(r"V2-[A-Z]+-\\d{3}", catalogue))
+        self.assertTrue(set(ERROR_SEVERITY).issubset(approved))
+        self.assertNotIn("V2-ISS-004", ERROR_SEVERITY)
+        self.assertNotIn("V2-ISS-005", ERROR_SEVERITY)
+
+    def test_invalid_evidence_added_payload_uses_typed_reference_code(self):
+        f = {
+            "id": "T13",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {"status": "open", "materiality": "blocking", "affected_gates": ["validation"], "unknown_or_conflict": "Question"}),
+                event(2, "evidence_added", "event-1", {"status": "open", "evidence_refs_added": ["bare-string"]}),
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "evidence_added"),
+                manifest(["v1", "v2"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertIn("V2-REF-001", {x["code"] for x in result["findings"]})
 
     def test_duplicate_code_is_rejected(self):
         f = {

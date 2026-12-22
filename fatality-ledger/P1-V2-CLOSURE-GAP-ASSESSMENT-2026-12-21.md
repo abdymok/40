@@ -490,3 +490,8 @@ The delayed-death audit wording has been corrected to ten non-initial delayed-de
 The compatibility inventory now records 42 items: 19 compatible, zero incompatible, 19 not applicable and four not tested. The P609→P616 bridge regression passed in P1 migration-audit workflow #25. The Ladder and Black Square remain pinned to the older Dec. 20 r3 source snapshot; their v2 consumer compatibility and refresh remain untested.
 
 Latest P-bridge workflow: #25, successful, including seven bridge tests. The latest full fatality-ledger validation run is still in progress at branch head e6baff; do not treat the audit-workflow PASS as full v2 validation. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — 22 December 2026: approved issue-event error-code alignment
+
+The Decision 157 issue-event checker no longer emits `V2-ISS-004` or `V2-ISS-005`, which are absent from the frozen Decision 151 catalogue v1.0.0. It now uses existing approved codes by failure class: `V2-VOC-001` for unknown event kinds or invalid controlled status values; `V2-SCH-003` for missing/wrong-type payload fields; `V2-REF-001` for malformed evidence references; and `V2-ISS-001` for invalid event ordering, opened-event cardinality and reopened-event predecessor links. Tests assert that every emitted checker code exists in the pinned catalogue. No catalogue amendment or new error code is introduced.

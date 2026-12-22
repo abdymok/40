@@ -10,7 +10,7 @@ Source commit: `813c45758ad3189427a41ec732064dcecc67ecba`.
 - Refreshed P checkpoint inventory after the status correction: Git blob `ac63fdd3c33f2c423ca7ae81443459f2c70b29b9`.
 - Inventory rows: 223 — 21 checkpoint anchors, 201 transition rows and one correction row.
 - The inventory records checkpoint dates, as-of dates, from/to totals, increments, incident IDs, source status, reconciliation status, evidence references and notes.
-- The P=609 endpoint is represented by the 608→609 transition and the separate 608→609 bridge; it is the provisional public minimum through 20 December 2026.
+- The P=609 endpoint is represented by the 608→609 transition and the separate 608→609 bridge; it is the provisional public minimum through 20 December 2026 and the latest checkpoint in this pinned historical inventory.
 
 ## 2. Recoverable checkpoint anchors
 
@@ -38,7 +38,7 @@ Source commit: `813c45758ad3189427a41ec732064dcecc67ecba`.
 | 7 Dec | 517 | Partially reconciled |
 | 8 Dec | 518 | Partially reconciled; opening baseline for the Ladder v1.0.3 review snapshot |
 
-The two P=500 entries are not duplicates: the Dec. 4 provisional checkpoint was withdrawn; the Dec. 5 P=500 checkpoint was re-established after the two Merefa deaths were added to corrected P=498. P=502 is also withdrawn and must not be used as a valid baseline. P=609 is the latest checkpoint, represented by the 608→609 transition rather than a separate checkpoint_anchor row.
+The two P=500 entries are not duplicates: the Dec. 4 provisional checkpoint was withdrawn; the Dec. 5 P=500 checkpoint was re-established after the two Merefa deaths were added to corrected P=498. P=502 is also withdrawn and must not be used as a valid baseline. P=609 is the latest checkpoint in this pinned historical inventory, represented by the 608→609 transition rather than a separate checkpoint_anchor row.
 
 ## 3. Inventory status after arithmetic reconciliation
 
@@ -75,7 +75,7 @@ There are 91 transition rows in the inventory from P=421 through P=609. After cl
 - The sole unmatched row is 517→518 (+1), described as a separate 7 December Sloviansk death. It remains without a canonical incident ID; no ID is inferred.
 - The three non-additive/invalid rows are 495→499 (+4) withdrawn, 525→537 (+12) itemized component subtotal, and 525→557 (+32) itemized aggregate summary.
 
-The 608→609 transition is one additional Berislav death: event/death date 20 December, official report on 21 December at 11:26 Kyiv time. The separate bridge maps it to `UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED`. The public minimum is therefore ≥609 through 20 December.
+The 608→609 transition is one additional Berislav death: event/death date 20 December, official report on 21 December at 11:26 Kyiv time. The separate bridge maps it to `UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED`. The public minimum in this historical inventory is therefore ≥609 through 20 December.
 
 The 598→608 transition is an aggregate +10 across eight incident records through 19 December. The source supports the aggregate total and incident set, but not a reliable sequence within the ten; no intra-checkpoint order is inferred.
 
@@ -100,3 +100,15 @@ A new unit test, `tests/test_p1_v2_migration_p_checkpoint_inventory.py`, asserts
 - the 598→608 and 608→609 late bridges.
 
 No sum is taken across overlapping summaries, withdrawn checkpoints, temporary inclusion/removal or retrospective rows. The inventory is not a complete composition of all historical public-minimum deaths; the partially reconciled rows and two P indeterminacies remain explicit. D and A are not inferred from P. This report does not change any public checkpoint or canonical record, complete the remaining migration reports, execute a migration dry-run or certify production readiness.
+
+
+## 9. Later current-main publication beyond this inventory cutoff
+
+The 223-row P inventory in this report ends at the 608→609 transition through 20 December. It is the last fully crosswalked structured checkpoint in the pinned migration audit; it is not the current published page total.
+
+At current-main commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`:
+- `method/index.html` (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec.
+- `articles/critical-infrastructure-damage.html` (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616.
+- The current-main P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and still ends at 608→609; it contains no 609→610 or 610→616 transition rows.
+
+The later page publication describes seven additions: Artur Avagyan (+1), whose incident is dated 20 Dec and death was reported on 21 Dec, plus six deaths in four separate incidents on 21 Dec. The disputed third Sloviansk utility-worker death is expressly excluded. The page claim is supported by its cited source narrative, but the row-level P checkpoint crosswalk has not yet been added to this inventory. RPT-09 therefore records P=616 as published but PARTIALLY_RECONCILED; P=609 remains the last fully crosswalked checkpoint. Do not discard P=616, and do not claim that this historical inventory itself reconciles it.

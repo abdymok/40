@@ -52,3 +52,17 @@ No mapping is executed, no v2 source record is generated, and no production data
 ## Publication-time reconciliation — Decision 128 (22 Dec 2026)
 
 The maintainer-approved date-versus-datetime preservation rule is implemented at the legacy-capture layer, not as direct creation of a `timing_assertion`. The legacy `published_at` values are preserved with exact presence state and raw token provenance in `source.legacy_field_captures`, with date-versus-datetime kind retained from the exact source value. This is required by the earlier approved Decision 128: normalized publication time is claim-only and requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping row.
+
+
+## 6. V2 record-creation time and source-version boundary — proposal only
+
+The required v2 `source.created_at` is not recoverable from legacy `published_at`. The following conservative operational rule is proposed:
+
+- Set `source.created_at` to the actual UTC commit timestamp of the authorized v2 migration transaction that creates the source record. Record that timestamp in the migration-run manifest. Do not backdate it from publication, retrieval or ledger timestamps.
+- Set `source.created_by` to the authenticated migration service principal recorded in that run manifest. If the runtime cannot identify the actor, preserve null rather than inventing an identity.
+- Set `source.current_version_id = null` for metadata-only legacy source objects. The legacy object contains a URL and attribution metadata, not a verified archived copy or content snapshot.
+- Do not create a `source_version` or `source_observation` solely because a legacy source object exists. Create a source version only after exact content/copy evidence is captured and its locator/digest and capture event are verified; then `source_version.recorded_at` is the actual v2 transaction time, not legacy `published_at`.
+- Do not create a source observation without a separately evidenced observation/retrieval time. Publication time remains raw capture and claim-only under Decision 128.
+
+This proposal preserves the distinction between source publication, source retrieval/observation, source-version recording and v2 source-record creation. It is NOT APPROVED; no source records or source versions have been generated.
+

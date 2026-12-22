@@ -112,3 +112,10 @@ Pinned-source identity census: 375 revision rows, 375 non-empty unique `revision
 
 The proposed inclusion boundary is all 375 raw history elements, one candidate annotation each. Initial rows, later non-initial revisions and the nine separately crosswalked event-date corrections remain distinct in reporting; raw annotation preservation does not turn initial rows into semantic count revisions or fold date corrections into the 75 non-initial non-date rows. All unreviewed semantic kinds remain null.
 
+
+
+## 9. V2 annotation recording-time boundary — proposal only
+
+For any future authorized annotation creation, set `revision_annotation.recorded_at` to the actual UTC v2 migration transaction commit time and `recorded_by` to the authenticated migration service principal in the run manifest. Preserve legacy `revision_history.recorded_at` only in `legacy_recorded_at_raw`; do not copy or reinterpret it as the v2 annotation creation time. If the actor cannot be identified, keep `recorded_by` null rather than inventing an identity.
+
+This is a proposal for v2 record provenance, not a migration authorization. No annotation records have been created.

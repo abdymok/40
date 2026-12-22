@@ -112,6 +112,14 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 - The pinned-source validator passed in full run #3326: 866/866 rows, 866 unique legacy IDs, zero issues, `source_snapshot_reconciliation=PASS`, and zero target IDs allocated.
 - Review question: Does the source crosswalk preserve one source identity candidate per legacy source object without accidental URL-based merging or target-ID allocation?
 
+### 2.12 V2 record-creation and recording-time provenance
+
+A conservative timestamp policy is proposed for required v2 creation fields: use the actual UTC commit timestamp of the authorized v2 migration transaction, with the authenticated migration service principal recorded in the run manifest. Do not backdate `source.created_at` from legacy `published_at`, or `revision_annotation.recorded_at` from legacy revision `recorded_at`.
+
+For metadata-only legacy source objects, leave `source.current_version_id` null and do not create `source_version` or `source_observation` records without captured content/copy evidence and a separately evidenced observation time. A source version is created only after its content locator/digest and capture event are verified. This remains a proposal; no records are generated.
+
+Review question: Is migration-transaction time plus authenticated actor the correct provenance for v2 record creation, while preserving legacy timestamps only as raw source fields?
+
 ## 3. Current verification pins
 
 ### Branch and CI

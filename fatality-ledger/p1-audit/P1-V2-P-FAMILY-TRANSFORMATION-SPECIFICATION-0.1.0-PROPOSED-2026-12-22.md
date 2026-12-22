@@ -50,6 +50,9 @@ Source-row order is useful evidence but not a universal identity rule:
 - repeated totals create competing predecessor candidates.
 A matching total alone never proves two rows describe the same checkpoint.
 
+
+**Critical ordering rule:** the inventory is not globally chronological. Retrospective historical blocks are appended after later current-main rows (for example, the 148→161 transition at row 217 follows the 517→518 row at 216). Source-row ordinal is an immutable source identity key, not a temporal ordering key. Resolve graph edges using date, as-of date, publication evidence, stage lineage and correction/withdrawal status. Do not use nearest preceding row or matching numeric total as an automatic predecessor. Ambiguous endpoints remain blocked.
+
 ## 3. Proposed publication series
 
 Proposed `publication_series_id`: `ukraine_civilian_public_minimum`.

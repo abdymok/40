@@ -42,6 +42,13 @@ A second read-only check compared each transition's `from_total` against earlier
 
 This supports using source-row order as one input to a graph resolver, not as an implicit identity rule. The resolver must preserve row ordinals and publication/as-of dates, distinguish repeated totals, and explicitly block the two unresolved starts until evidence identifies their opening checkpoints.
 
+
+### Important row-order limitation — not a chronological sort
+
+The CSV is an audit compilation, not a globally chronological event stream. Later rows include retrospective historical blocks: for example, row 217 contains 148→161 even though row 216 immediately before it contains 517→518. Therefore the predecessor counts above are diagnostics only. Neither the immediately preceding CSV row nor the nearest earlier matching total can be treated as a temporal predecessor. Endpoint resolution must use the source row's date, as-of date, publication evidence, stage lineage and correction/withdrawal status. When these do not establish one unique checkpoint, leave the edge blocked.
+
+The predecessor candidate audit also found overlapping totals that require explicit disambiguation. Examples include 557 (the non-additive 525→557 summary and the component 537→557 transition), 105 (two prior transition rows), 421/435/446/453/484/493/500 (historical anchor and transition references), and 148 (a prior transition and a historical anchor). The corrected P=500 anchor is distinct from the withdrawn P=500 anchor; the same displayed total does not collapse them.
+
 ## Frozen-schema constraints
 
 ### `p_checkpoint`

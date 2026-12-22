@@ -2,7 +2,7 @@
 
 This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.
 
-Validated code/test/PR head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384 remains draft, open and unmerged.
+Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 remains draft, open and unmerged; the checkpoint and gate-register edits in this commit are documentation-only.
 
 ### Candidate bundle and consumer previews
 - Candidate workflow #25: SUCCESS; artifact ID `17554466205`, bundle `p1-v2-candidate-records-and-reports-2026-12-22` (expires 21 January 2027). Run: https://github.com/abdymok/40/actions/runs/51076072242.
@@ -14,10 +14,11 @@ Validated code/test/PR head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384
 - Consumer PRs remain drafts. Production r3 sites/feeds remain unchanged.
 
 ### CI at the validated code/test head
-- Full push validation #3737: SUCCESS, 122/122 steps, zero failures.
-- PR validation #3738: SUCCESS, 120 steps; 65 executed successfully, 55 conditional skips, zero failures.
-- GitLab backup #8703: SUCCESS.
-- The earlier full push #3729 failed one test because its assertion expected obsolete consumer-preview wording. The test now asserts the actual browser/touch pass, draft-only status and COMP-042 NOT_TESTED boundary. The report wording and validator were not weakened.
+- Full push validation #3751: SUCCESS, 122/122 steps, zero failures.
+- PR validation #3752: SUCCESS, 65 executed steps passed, 55 conditional skips, zero failures.
+- GitLab backup #8711: SUCCESS.
+- Regression tests for the 22 December P checkpoint inventory were added in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. They pin 227-row structure, 203 transition arithmetic checks, approximate/withdrawn anchors, non-additive/withdrawn transitions, the unmatched +1 and the separate Stage 336 correction. They validate the audit input only; they do not allocate IDs or execute migration.
+- The earlier full push #3729 failed one test because its assertion expected obsolete consumer-preview wording. The assertion was corrected without changing the report wording or weakening the validator.
 
 ### Supplemental P-family transformation proposal — 22 December
 - Proposed specification committed at `5aae5ab9ebb97ad4177c6d4e52b5426ebe49e0be`: `fatality-ledger/p1-audit/P1-V2-P-FAMILY-TRANSFORMATION-SPECIFICATION-0.1.0-PROPOSED-2026-12-22.md`.
@@ -25,7 +26,7 @@ Validated code/test/PR head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384
 - No IDs allocated; no candidate P records generated. `p_contribution` remains blocked.
 - Four maintainer decisions are requested in the proposal: publication-series ID, separate UUIDv4 allocation manifests, pinned source-row identity rule, and row-disposition/semantic rules.
 - Known non-candidates: two withdrawn anchors (500/502), approximate `≈80` anchor, non-additive 525→557 summary, withdrawn 495→499 row. The 80→81 and 192→192 transitions remain blocked pending endpoint/semantic resolution.
-- Previous code/test validation evidence at code head `1d9de8354e8727baa1bef452c99014edcbe3779c`: full push #3744 SUCCESS (119 steps; inspect final run for exact step total), PR validation #3745 SUCCESS, GitLab backup #8707 SUCCESS. These do not validate execution of the newly proposed P-family construction; the proposal is documentation only.
+- The P-family proposal remains read-only and unapproved. Full push #3749 validated its documentation-only commit at 122/122; PR validation #3750 passed; backup #8710 succeeded. The subsequent inventory-regression-test commit is validated by full push #3751 (122/122), PR validation #3752 and backup #8711. No P-family IDs or candidate records were generated.
 
 ### Gate state
 - G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for 866 URL-only metadata references; do not fabricate preserved source versions or links.

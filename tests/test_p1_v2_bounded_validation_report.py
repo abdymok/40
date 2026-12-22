@@ -78,6 +78,8 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(coverage["migration_report_output_count"], 10)
         self.assertEqual(coverage["artifact_shape_count"], 2)
         self.assertEqual(coverage["schema_branches_checked"], 43)
+        self.assertEqual(coverage["family_contracts_checked"], 29)
+        self.assertEqual(coverage["family_contract_errors"], [])
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

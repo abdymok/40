@@ -249,6 +249,12 @@ jobs:
       - name: Test fail-closed legacy mapping plan validator
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_plan.py'
+      - name: Test exact proposed mapping target paths
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_target_paths.py'
+      - name: Verify all proposed mapping target paths against pinned schemas
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/verify_p1_v2_mapping_target_paths.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
       - name: Validate complete proposed legacy mapping readiness plan
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python scripts/check_p1_v2_legacy_mapping_plan.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json

@@ -450,9 +450,13 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     p_checkpoints, p_components = [], []
     for index, item in enumerate(p_inventory, 1):
         if item.get("row_type") == "checkpoint_anchor":
-            total = int(item["to_total"])
-            match = re.search(r"(?:≥|≈|~)\s*\d+", item.get("notes", ""))
-            raw_total = match.group(0) if match else str(total)
+            raw_total = str(item.get("to_total") or "").strip()
+            numeric_match = re.search(r"\d[\d,]*", raw_total)
+            if numeric_match is None:
+                raise ValueError(f"checkpoint total has no numeric value: {raw_total!r}")
+            total = int(numeric_match.group(0).replace(",", ""))
+            if not raw_total:
+                raw_total = str(total)
             qualifier = "at_least" if raw_total.startswith("≥") else "approximate" if raw_total.startswith(("≈", "~")) else "exact"
             rec = item.get("reconciliation_status", "")
             composition = "partial" if "partial" in rec else "unreconciled" if "unreconciled" in rec else "complete"

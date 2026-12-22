@@ -694,3 +694,29 @@ Fixtures that lack record-bearing payloads, transitional exclusions and cases re
 - PR #384 remains draft and unmerged.
 - Keep all further proposal implementation on this branch unless the maintainer explicitly authorizes another target.
 - Preserve existing production history and public outputs.
+
+
+## Maintainer-approved incident identity architecture — 22 Dec 2026
+
+The maintainer approved the self-contained incident entity architecture in conversation on 22 Dec. This authorizes proposal-branch design implementation only; it does not authorize field mapping, target-ID allocation, migration, canonical writes, merge or release.
+
+Implemented on PR #384:
+- Added `schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json`: a closed `incident` record with v2 `incident_entity_id` (`inc_` UUID), source-pinned exact legacy incident key, and presence-aware raw captures for the legacy incident fields. No injury field or injury tracking is defined.
+- Added the `incident` family to the registry; registry count is now 28 ledger families.
+- Updated the whole-dataset resolver's primary-ID aliases so `incident_entity_id` is indexed as the `incident` namespace.
+- Constrained typed incident references in claim subject references and identity-decision predecessor/successor references to the `inc_` UUID namespace.
+- Updated the mapping plan's proposed schema and registry pins; all remain PROPOSED.
+- Added synthetic incident entity/reference fixtures: one self-contained resolving case and one intentionally dangling reference that must remain BLOCKED.
+- Updated family-coverage, schema-meta-validation, resolver and bounded-report test expectations; identity merge/split fixture IDs now use the incident entity namespace.
+- Recorded the maintainer decision in the architecture recommendation and updated the incident gap analysis.
+
+Latest known implementation commit at this checkpoint: `a9c71d2318f7ab7544baed0a98ec0ee177fac17b`. PR #384 remains open, draft and unmerged. Automated GitHub Actions runs for these contents-API commits have not been returned; therefore this tranche is NOT YET CI-VERIFIED. Do not report the new schema/fixture tests as passed until a full workflow run validates them.
+
+Remaining incident-identity work:
+1. Run and fix the complete schema meta-validation, registry coverage, structural fixtures, whole-dataset resolver and bounded validation-report tests.
+2. Build a source-pinned 291-row legacy identity crosswalk skeleton with exact legacy IDs and no target IDs allocated; keep each target identity pending a separately authorized deterministic allocation step.
+3. Add crosswalk completeness/uniqueness validation and test duplicate/missing legacy IDs, duplicate target IDs, unresolved references and raw-presence preservation.
+4. Reconcile the 13 blocked incident templates against the approved identity model, without prematurely confirming semantic mappings for aggregate deaths, scope/evidence labels, verification dates, location or source-support labels.
+5. Refresh the single blocker register and obtain any required independent delta review only after the implementation tranche is complete; no new review request is sent without maintainer instruction.
+
+The 16 blocked / 34 provisional mapping dispositions remain unchanged. No target v2 incident IDs or records were generated; no production data, D/A/P measure, canonical register, exports or public output were modified.

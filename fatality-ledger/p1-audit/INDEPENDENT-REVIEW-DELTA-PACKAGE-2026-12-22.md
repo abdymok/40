@@ -40,12 +40,12 @@ Pinned current-main source: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
 
 - 375 unique revision-history records.
 - 318 rows in the reviewed-status register (249 initial + 69 non-initial).
-- 57 additional revisions across 51 incidents are preserved in a separate gap register.
-- The 318 reviewed IDs and 57 gap IDs are disjoint and their union equals all 375 source revision IDs.
-- All 57 remain `NOT_REVIEWED`, `UNASSIGNED`, `P_review_status=NOT_REVIEWED`, `PRESERVE_WITHOUT_CLASSIFICATION`.
+- 9 event-date corrections are separately preserved in their dedicated crosswalk. The residual 48 revisions across 43 incidents are preserved in a separate gap register.
+- The 318 review-status IDs, nine event-date correction IDs and 48 gap IDs are pairwise disjoint and their union equals all 375 source revision IDs (318 + 9 + 48 = 375).
+- All 48 residual gap rows remain `NOT_REVIEWED`, `UNASSIGNED`, `P_review_status=NOT_REVIEWED`, `PRESERVE_WITHOUT_CLASSIFICATION`.
 - The register preserves raw old/new values, source IDs, reason text, recorded time and effective-date presence/value. It makes no semantic or P-membership decision.
 
-Review question: Is this fail-closed treatment sufficient for the 57 unreviewed revisions, and what minimum review or explicit exception record is required before migration?
+Review question: Is this fail-closed treatment sufficient for the 48 residual unreviewed revisions, with the nine event-date corrections kept separate, and what minimum review or explicit exception record is required before migration?
 
 ### 1.4 P609→P616 bridge — incremental arithmetic only
 
@@ -87,7 +87,7 @@ Review questions:
 |---|---|
 | Updated 318-row proposed revision-kind map | `9f8a948780c80b1a0ad7c553f395e0db6c9ff14b` |
 | Updated schema-completeness review | `1a99183c99543edc27bd92c796ef82f43aed677b` |
-| 57-row revision coverage gap register | `4db3578e2458feeb24da4a89da3a7317d34b597f` |
+| 48-row residual revision coverage gap register | `ecb7ef1c4748d940e4a09aa2c9172b8e33b8a28a` |
 | Revision coverage gap report | `6d591c7eca1ef438e39b5f75c6f24deb132dc3e8` |
 | P609→P616 six-row crosswalk | `b169e4ff3077fd411ce8324791512fb5eed7f7f1` |
 | P609→P616 bridge report | `556c5f9bc32b9f6b0206731e64bcf8b480894fee` |

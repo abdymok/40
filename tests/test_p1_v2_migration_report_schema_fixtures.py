@@ -9,7 +9,7 @@ class MigrationReportSchemaFixtureRunnerTests(unittest.TestCase):
         self.assertEqual(exit_code, 0, result["mismatches"])
         self.assertEqual(result["fixtures_evaluated"], 28)
         self.assertEqual(result["expected_outcomes_matched"], 28)
-        self.assertEqual(result["outcome_counts"], {"PASS": 14, "REJECT": 14})
+        self.assertEqual(result["outcome_counts"], {"PASS": 13, "REJECT": 15})
         self.assertEqual(result["runner_execution_status"], "EXECUTED")
         self.assertEqual(result["fixture_pack_execution_status_before"], "NOT_RUN")
         self.assertEqual(result["fixture_pack_execution_status_after"], "NOT_RUN")
@@ -21,7 +21,7 @@ class MigrationReportSchemaFixtureRunnerTests(unittest.TestCase):
         result, exit_code = run()
         self.assertEqual(exit_code, 0)
         rejects = [row for row in result["results"] if row["expected_outcome"] == "REJECT"]
-        self.assertEqual(len(rejects), 14)
+        self.assertEqual(len(rejects), 15)
         self.assertTrue(all(row["schema_errors"] or row["semantic_errors"] for row in rejects))
 
 

@@ -1,3 +1,34 @@
+# Latest authoritative gate state — 22 December 2026, candidate and consumer previews verified
+
+Branch/PR head: `7039ceb2872b54c54c7a4104c8e00386158dabfb` (PR #384 draft/open/unmerged).
+
+| Gate | Current state | Evidence / next action |
+|---|---|---|
+| G1 — schema/DSL and construction | **Freeze CLOSED** under `P1-V2-FREEZE-2026-12-22-01`. Source lineage remains open. | 866 legacy source objects are URL-only metadata. Keep them versionless; no source_version or claim_source_link without preserved content, locator, digest and defensible capture provenance. Finish remaining target-family construction. |
+| G2 — field mapping | **29 canonical writers approved.** Candidate construction exists for four field-capture families only. | Continue target construction through the frozen catalog and existing immutable ID manifests; never regenerate IDs. Do not claim all 29 writers executed. |
+| G3 — ten reports | **Structural validation PASS:** 10 reports / 848 rows; 38 source pins; 13 frozen target-contract pins. Compatibility tally 22 compatible / 19 not applicable / 1 not tested. | Full-output report-specific acceptance remains NOT_RUN; candidate reports remain BLOCKED and migration gate remains BLOCKED. Resolve acceptance only against a complete, authorized output. |
+| G4 — consumers | **Ladder v2 and Black Square v2 preview checks PASS.** | Consumer PRs remain drafts. Preserve production r3; no merge, public feed refresh or release without separate approval. |
+| G5 — operational safety | **Synthetic prototypes PASS** for append-only, scoped authorization/revocation, rollback, backup/restore and hash-chain recovery. | Production adapter, real authorization/revocation, whole-graph resolution and production recovery remain NOT_RUN. |
+| G6 — independent review | **CLOSED** for accepted review scope. | No second Credis review. |
+| G7 — certification/release | **OPEN.** PR #384 remains draft/unmerged. | Complete remaining gates, then final certification and a separate release decision. |
+
+## Latest verified evidence
+
+- Candidate workflow #24 SUCCESS; artifact #17552269165: https://github.com/abdymok/40/actions/runs/51074551699.
+- Candidate bundle: 3,264 records across 4 families; 10 reports / 848 rows; 38 source pins; 13 frozen target-contract pins.
+- Compatibility tally: 22 compatible, 19 not applicable, 1 not tested. The single not-tested item is full-output acceptance; this is not a PASS for report acceptance.
+- Ladder v2 preview: data-contract and browser checks PASS.
+- Black Square v2 preview: data/build and browser/touch checks PASS.
+- PR validation #3730: SUCCESS; GitLab backup #8698: SUCCESS, both at head `7039ceb2872b54c54c7a4104c8e00386158dabfb`.
+- Full push validation #3729 remains IN_PROGRESS (latest observation 99/121 steps successful, zero failures); do not mark it PASS until completed.
+- Source versions=0; claim-source links=0. URL-only sources remain metadata-only.
+- D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
+- No production writes, canonical ledger mutation, D/A/P change, public export change, consumer production release, PR merge or certification.
+
+Historical gate notes below remain for audit context and are superseded where inconsistent with this update.
+
+---
+
 # Latest authoritative gate state — 22 December 2026, candidate consumer preview generated
 
 | Gate | Current state | Evidence / next action |

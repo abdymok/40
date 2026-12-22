@@ -63,27 +63,33 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertTrue(all("UNASSIGNED and NOT_APPLIED" in row["rationale"] for row in residual_later))
             compatibility = next(r for r in reports if r["report_type"] == "compatibility_report")
             self.assertEqual(compatibility["totals"], {
-                "compatible": 20, "incompatible": 0, "not_applicable": 19, "not_tested": 3
+                "compatible": 22, "incompatible": 0, "not_applicable": 19, "not_tested": 1
             })
             untested = {r["consumer_id"] for r in compatibility["rows"]
                         if r["compatibility_result"] == "not_tested"}
-            self.assertEqual(untested, {"COMP-036", "COMP-039", "COMP-042"})
+            self.assertEqual(untested, {"COMP-042"})
             exceptions = next(r for r in reports if r["report_type"] == "indeterminacy_exception_report")
             self.assertEqual(exceptions["row_count"], 12)
             self.assertTrue(any(r["issue_id"] == "ISSUE-REVISION-COVERAGE" for r in exceptions["rows"]))
             self.assertTrue(any("12 listed issues" in limitation for limitation in exceptions["limitations"]))
-            compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
-            self.assertNotIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
+            compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-CONSUMER-PREVIEW-ONLY")
+            self.assertIn("candidate-only Ladder and Black Square v2 previews", compatibility_issue["unknown_or_conflict"])
+            self.assertIn("not production releases", compatibility_issue["unknown_or_conflict"])
             self.assertNotIn("consumer:black-square-r3-browser", compatibility_issue["subject_refs"])
+            self.assertTrue(any("MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md" in ref
+                                for ref in compatibility_issue["evidence_refs"]))
+            self.assertFalse(any(r["issue_id"] == "ISSUE-SCHEMA-PROPOSED" for r in exceptions["rows"]))
+            self.assertFalse(any(r["issue_id"] == "ISSUE-INDEPENDENT-REVIEW-DELTA" for r in exceptions["rows"]))
+            target_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-TARGET-CONSTRUCTION-INCOMPLETE")
+            self.assertIn("29 canonical field-writing mappings are approved", target_issue["unknown_or_conflict"])
+            source_lineage_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-SOURCE-LINEAGE")
+            self.assertIn("866 URL-bearing metadata-only source references", source_lineage_issue["unknown_or_conflict"])
+            self.assertIn("zero source_version records", source_lineage_issue["unknown_or_conflict"])
+            report_acceptance_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REPORT-ACCEPTANCE-NOT-RUN")
+            self.assertIn("every report-specific acceptance result remains NOT_RUN", report_acceptance_issue["unknown_or_conflict"])
             source_pins = next(r for r in reports if r["report_type"] == "source_pin_report")
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json" for r in source_pins["rows"]))
-            review_delta = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-INDEPENDENT-REVIEW-DELTA")
-            self.assertIn("Credis returned PASS on 21 Dec 2026", review_delta["unknown_or_conflict"])
-            self.assertIn("do not repeat the original A–D review", review_delta["action_required"])
-            self.assertTrue(any("INDEPENDENT-REVIEW-CREDIS-2026-12-21.md" in ref
-                                for ref in review_delta["evidence_refs"]))
-            self.assertTrue(any("INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md" in ref
-                                for ref in review_delta["evidence_refs"]))
+            
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md"
                                 for r in source_pins["rows"]))
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md"

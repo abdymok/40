@@ -49,6 +49,8 @@ on:
       - 'scripts/check_p1_v2_migration_acceptance_inventory.py'
       - 'scripts/run_p1_v2_migration_acceptance_scenarios.py'
       - 'scripts/validate_p1_v2_migration_report_set.py'
+      - 'scripts/generate_p1_v2_migration_reports.py'
+      - 'tests/test_p1_v2_migration_report_generation.py'
       - 'tests/test_p1_v2_migration_report_set_validator.py'
       - 'tests/test_p1_v2_migration_acceptance_scenarios.py'
       - 'tests/test_p1_v2_migration_acceptance_inventory.py'
@@ -224,6 +226,11 @@ jobs:
         run: |
           git fetch --no-tags --unshallow origin main
           git cat-file -e 'e2b1390884c56db3f3708ede7a8ff8482d1af8f6^{commit}'
+      - name: Fetch pinned baseline snapshot commit
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          git fetch --no-tags origin 813c45758ad3189427a41ec732064dcecc67ecba
+          git cat-file -e '813c45758ad3189427a41ec732064dcecc67ecba^{commit}'
       - name: Run read-only migration source preflight
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-
@@ -244,6 +251,46 @@ jobs:
       - name: Test ten-report cross-report acceptance validator
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_set_validator.py'
+      - name: Test generation and pinned validation of blocked migration reports
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_generation.py'
+      - name: Generate ten blocked read-only migration reports
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/generate_p1_v2_migration_reports.py
+          --repo-root .
+          --audit-commit "$GITHUB_SHA"
+          --output-dir "$RUNNER_TEMP/p1-v2-report-candidates"
+          --summary-out "$RUNNER_TEMP/p1-v2-report-generation-summary.json"
+      - name: Validate ten-report candidate set against pinned Git objects
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/validate_p1_v2_migration_report_set.py
+          --reports-dir "$RUNNER_TEMP/p1-v2-report-candidates"
+          --source-root .
+          --json-out "$RUNNER_TEMP/p1-v2-report-set-validation.json"
+      - name: Assert report validation does not authorize migration
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          python - <<'PY'
+          import json, os
+          path = os.path.join(os.environ["RUNNER_TEMP"], "p1-v2-report-set-validation.json")
+          report = json.load(open(path, encoding="utf-8"))
+          assert report["validation_state"] == "PASS", report["issues"]
+          assert report["migration_gate"] == "BLOCKED", report
+          assert report["migration_certification"] == "NOT_RUN", report
+          PY
+      - name: Upload blocked migration report candidates and validation
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-blocked-migration-report-set
+          path: |
+            ${{ runner.temp }}/p1-v2-report-candidates/
+            ${{ runner.temp }}/p1-v2-report-generation-summary.json
+            ${{ runner.temp }}/p1-v2-report-set-validation.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Execute 70 synthetic migration acceptance scenarios
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-

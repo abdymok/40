@@ -56,10 +56,10 @@ This matrix prevents structural-schema work from being mistaken for completion o
 ## Status and limits
 
 - All 27 listed ledger record families and both shared infrastructure families (`issue_event`, `vocabulary_entry`) now have proposed structural schema branches. The `vocabulary_release_manifest` is also represented as an artifact-shape branch. None of these proposals is frozen or production-approved.
-- The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema, executed against fixtures, or connected to a semantic validator.
+- The structural schema files are proposed and have been parsed as JSON. They have not been validated against the JSON Schema meta-schema or frozen for production. Bounded structural fixture execution now runs in CI; full semantic coverage and production-dataset resolution remain incomplete.
 - Structural schemas do not by themselves enforce reference existence/type across the dataset, append-only storage, graph acyclicity, same-incident/source ownership, cohort disjointness, D/A/P arithmetic, publication transaction semantics, authorization policy or read-only migration execution.
 - At the time of this 21 December matrix snapshot, authored fixtures were `NOT_RUN`. See the 22 December execution update below for bounded tests that have since run. Expected outcomes alone are never test passes.
-- Proposed structural coverage is not semantic completeness: cross-record invariants, canonicalization, append-only storage, validator execution, error-code freeze and fault-injection evidence remain open.
+- Proposed structural coverage is not semantic completeness: full cross-record invariants, production canonicalization/pinning, append-only storage proof, complete validator execution, fault-injection evidence and production integration remain open.
 
 ## Closure rule
 
@@ -110,7 +110,7 @@ The shared infrastructure schema adds structural branches for `issue_event`, `vo
 
 ## Validation contract and error catalogue
 
-`P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md` defines eight ordered validation phases, deterministic output requirements and 70 proposed stable error codes. Fourteen error-catalogue fixtures are authored. Codes remain proposed; no validator exists or has run. A full pass requires all checks for the declared gate to execute, with no errors, blockers or fatal findings.
+`P1-V2-VALIDATION-CONTRACT-AND-ERROR-CATALOGUE-PROPOSED-2026-12-21.md` defines eight ordered validation phases, deterministic output requirements and 70 proposed stable error codes. Fourteen error-catalogue fixtures are authored. The catalogue is approved as a design catalogue; bounded validators now execute for selected subsets, but no complete eight-phase production validator has been implemented or deployed. A full pass requires all checks for the declared gate to execute, with no errors, blockers or fatal findings.
 
 
 ## Decision 151 — error catalogue freeze
@@ -120,7 +120,7 @@ The 70 proposed validation error codes are approved as design catalogue `1.0.0`.
 
 ## Validation-run artifact schema
 
-`schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation result artifact shape, pinned to error-catalogue version `1.0.0`. Eight synthetic validation-report scenarios are authored. This artifact schema is separate from the ten migration report variants. Its semantic requirements—severity-count accuracy, catalogue membership, deterministic ordering, complete check coverage and read-only proof—remain unimplemented.
+`schemas/p1-v2-validation-run-report-1.0-proposed.schema.json` defines the proposed validation result artifact shape, pinned to error-catalogue version `1.0.0`. Eight synthetic validation-report scenarios are authored. This artifact schema is separate from the ten migration report variants. Its semantic requirements—severity-count accuracy, catalogue membership, deterministic ordering, complete check coverage and read-only proof—are partially exercised by the bounded report builder; full production validation remains open.
 
 
 ## Decision 152 — raw-value presence wrapper

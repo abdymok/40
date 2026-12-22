@@ -9,20 +9,20 @@
 
 The pinned source contains 291 incident records, D=666, 866 source records and 375 revision-history records, with 752 revision-to-source links. JSON and CSV incident identities and D totals reconcile exactly. The preflight field census records record-relative RFC 6901 pointers, types and explicit-null states. Exact original bytes remain available through the source artifact pins.
 
-The v2 registry names 27 ledger record families and two shared infrastructure families. Its eight Draft 2020-12 schemas are structurally meta-valid, but the registry and field specifications remain proposals, not frozen production contracts.
+The v2 registry names 28 ledger record families and two shared infrastructure families. Its nine Draft 2020-12 schemas are structurally meta-valid, but the registry and field specifications remain proposals, not frozen production contracts.
 
 ## 1.1 Machine-counted mapping-plan state
 
 The 50-template proposed plan was checked read-only against its own inventory:
 
-- 16 `blocked`; 34 `provisional`; zero confirmed; zero explicit unmapped exceptions.
-- 37 rows name a candidate target record family; **zero rows name a candidate target field pointer**.
-- All 50 cardinalities remain `undetermined`.
+- Six `blocked`; 44 `provisional`; zero confirmed; zero explicit unmapped exceptions.
+- All 44 provisional rows name a candidate target record family; 42 name a candidate target field.
+- Twelve cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the actual blocker state, not a partial mapping result. The next step is to resolve destination field pointers and cardinalities with evidence and schema review, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the six blocked templates, the twelve undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 
@@ -30,21 +30,23 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 
 | Legacy field / record | Candidate v2 destination or treatment | Status | Prohibited shortcut / reason |
 |---|---|---|---|
-| incident_id | Preserve as immutable legacy identity; use typed incident references only after identity-decision rules are approved | BLOCKED | Do not mint a replacement incident identity or infer merge/split relationships from similar dates/descriptions. |
-| incident_date | Evidence-backed timing_assertion with temporal_role=event_occurrence where source precision supports it | PROVISIONAL | Do not copy the date into death, report, ledger, A-effective or P-effective time. |
-| location | Atomic location claims with source-specific support and typed references | BLOCKED | Do not infer missing settlement/district or combine nearby events into one incident. |
-| incident_description | Preserve exact legacy narrative through source pin and legacy mapping; separately authored atomic claims only after evidence review | BLOCKED | Do not split narrative automatically into factual claims or treat every clause as independently verified. |
-| documented_deaths | D snapshot / evidence-backed count representation; count_cohort only where evidence supports an aggregate cohort | BLOCKED | Do not create one fatality_unit per numeric death, invent victim identities, or treat D as A. |
-| scope_classification | Preserve as legacy provenance; current scope requires explicit, versioned scope_decision and allocation components | BLOCKED | Do not map labels such as civilian or mixed directly to accepted quantities or certified A. |
-| evidence_classification | Preserve as legacy provenance; source authority, reliability and independence require scoped source_assessment records | BLOCKED | Do not treat a legacy classification string as a reviewed assessment or source-weight score. |
-| sources[] metadata | Candidate source identity records, one per stable legacy source identity | PROVISIONAL | Do not assume that source metadata proves a retained content version exists. |
-| sources[].url, publisher, type, publication expression | Preserve raw values; map only to matching source metadata fields after source-schema approval | PROVISIONAL | Do not normalize date-only publication expressions into timestamps or invent missing titles/languages. |
-| Source content/version | Candidate source_version only when an exact retained/evidenced content snapshot, byte digest and hash profile exist | BLOCKED | A URL is not a content snapshot; no content digest or archived page body may be invented. |
-| Source supports[] | Candidate claim/source relationship only after the corresponding atomic claim and exact source-version locator exist | BLOCKED | A support label is not itself a claim, source locator or proof of a specific proposition. |
-| last_verified_date | Preserve as legacy verification metadata; assess separately whether a supported source_observation exists | BLOCKED | Do not reinterpret it as a retrieval timestamp, content-version timestamp or system action. |
-| revision_history[] | Append-only revision_annotation retaining revision ID, order, recorded time, old/new raw values, effective-date raw state and source references | PROVISIONAL | Do not assign proposed revision kinds as approved types or overwrite legacy revision history. |
-| revision_history[].ledger_effective_at | Presence-aware raw capture: present, explicit null or absent | PROVISIONAL | Do not fill nulls, convert absence to null, or reinterpret this field as event/death/A/P time. |
-| Proposed revision kind / review status | Retain in a separate proposed mapping annotation with evidence and status | BLOCKED | All proposed kinds remain PROPOSED_NOT_APPROVED; numeric direction does not determine semantic kind. |
+| incident_id | Exact legacy key retained in the first-class incident entity crosswalk; v2 ID is a separate opaque `inc_` UUID | BLOCKED | Do not copy the legacy key into the v2 primary ID or infer merge/split relationships. The 291-row crosswalk skeleton has no target IDs. |
+| incident_date | `timing_assertion.date_value`, temporal role `event_time`, one candidate per incident | PROVISIONAL | Keep date precision; do not invent time, timezone, death time, report time or P-effective time. |
+| location object and components | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | No flattening, normalization, inferred settlement/district or atomic location claims are authorized. |
+| incident_description | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | Do not auto-split narrative into claims or treat each clause as independently verified. |
+| documented_deaths | Aggregate count-cohort candidate only after count-basis, partition and evidence decisions | BLOCKED | Do not create one `fatality_unit` per numeric death or treat D as A. |
+| scope_classification | Preserve raw legacy label; separate scope decision requires its own approved semantics | BLOCKED | Do not map legacy labels directly to adjudicated scope or accepted quantities. |
+| evidence_classification | Preserve raw legacy label; no direct semantic equivalent identified | BLOCKED | Do not treat a legacy classification string as a reviewed source assessment or reliability score. |
+| last_verified_date | `incident.legacy_field_captures`, distinct verification datum | PROVISIONAL | Do not reinterpret as event, publication, retrieval or v2 recording time. |
+| embedded `sources/*/url`, `publisher`, `source_type` | Candidate `source.original_url`, `source.publisher`, `source.source_type` | PROVISIONAL | Preserve exact wording; no URL canonicalization, publisher normalization or silent vocabulary substitution. |
+| embedded `sources/*/source_id` | `legacy_mapping.legacy_value_raw` crosswalk candidate | PROVISIONAL | Legacy IDs are descriptive strings, not `src_<UUID>`; namespace and deterministic allocation policy remain unapproved. |
+| embedded `sources/*/published_at` | Candidate `timing_assertion` with date/datetime branch by source value kind | PROVISIONAL | Preserve 668 datetime, 190 date-only, eight explicit-null values; do not invent midnight or timezone. |
+| embedded `sources/*/notes` | `legacy_mapping.legacy_value_raw` raw-preservation candidate | PROVISIONAL | Do not force notes into title, preserved wording or assessment rationale. |
+| embedded `sources/*/supports` and nested labels | `incident.legacy_field_captures`, raw-preservation only | PROVISIONAL | Do not reinterpret labels as source IDs, claim links or evidence references. |
+| source-family `/supports` and `/supports/*` | No direct source-record field; raw-preservation destination still unresolved | BLOCKED | Do not convert support labels into v2 evidence references or claim/source links. |
+| revision_history collection | Candidate expansion to one `revision_annotation` per legacy revision object | PROVISIONAL | Variable collection cardinality and deterministic annotation ID policy remain open. |
+| revision_history raw fields | Dedicated raw fields on `revision_annotation`: old/new values, effective time, recorded time, reason, revision type, source IDs and legacy revision ID | PROVISIONAL | Preserve present/null/absent and exact token provenance; do not infer `proposed_revision_kind` or evidence references. |
+| Proposed revision kind / review status | Separate adjudication and mapping decision, not inferred from legacy type | BLOCKED | Raw legacy `revision_type` remains provenance only; no numeric-direction or text-based semantic classification. |
 | Nine event-date corrections | Separate timing crosswalk; preserve event-date role and source evidence | PROVISIONAL | Do not fold the nine corrections into the 69 non-initial count-revision rows. |
 | 61 null-effective-date rows | Separate exception/disposition inventory, preserving the eight date-correction cases and two P indeterminacies | PROVISIONAL | Do not blanket-fill dates or convert indeterminate membership to included/excluded. |
 | Nine partial-inclusion candidates | Preserve the reviewed 39/14 incident-level crosswalk and its distinct checkpoint boundaries | PROVISIONAL | Do not treat 39 as one common checkpoint subtotal, infer A, or use the legacy A=53 label as certified A. |

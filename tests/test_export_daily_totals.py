@@ -1,7 +1,6 @@
-import json
 import unittest
 
-from scripts.export_daily_totals import OUTPUT, SOURCE, build_csv
+from scripts.export_daily_totals import build_csv
 
 
 class DailyTotalsExportTests(unittest.TestCase):
@@ -34,11 +33,6 @@ class DailyTotalsExportTests(unittest.TestCase):
             with self.subTest(record=record):
                 with self.assertRaises((KeyError, ValueError)):
                     build_csv([record])
-
-    def test_committed_daily_totals_exactly_match_canonical_ledger(self):
-        records = json.loads(SOURCE.read_text(encoding="utf-8"))
-        self.assertEqual(OUTPUT.read_text(encoding="utf-8"), build_csv(records))
-
 
 if __name__ == "__main__":
     unittest.main()

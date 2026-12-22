@@ -18,6 +18,8 @@ The sets are pairwise disjoint and reconcile exactly: 318 + 9 + 48 = 375. Every 
 
 The prior 57-row version of this gap register included the nine event-date corrections. Those nine were already represented in the separate crosswalk and are excluded from this corrected residual register. This correction prevents double counting and does not alter any incident value, death count or P membership.
 
+The 48 residual rows comprise 42 first revision-history rows (`revision_index=0`) and six later revisions (four at index 1, one at index 2 and one at index 3). This is a positional inventory only; all 48 remain semantically unclassified.
+
 The 48 residual rows have the following recorded-at date distribution:
 
 | Recorded date | Rows |

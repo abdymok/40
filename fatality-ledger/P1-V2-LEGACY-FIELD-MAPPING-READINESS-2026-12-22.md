@@ -53,20 +53,20 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | Current scope / A | scope_decision, partitions and A certification only after the P1 decision record/addendum and approval authority are resolved | BLOCKED | No numeric A is computed; the legacy export label 658 and partial-candidate label 53 are not v2 A. |
 | D/A/P reconciliation | Separate measure-specific before/after rows with independent definitions and evidence | BLOCKED | Never use D−P, D−A or A−P as a case list, allocation or balancing adjustment. |
 
-## 2.1 Revision-annotation schema preservation gap
+## 2.1 Revision-annotation raw metadata preservation — structural gap closed, mapping remains open
 
-The current proposed `revision_annotation` definition does not yet preserve every raw legacy revision field required by the mapping-readiness rules above.
+The proposed `revision_annotation` definition now includes four distinct, required, presence-aware raw captures, each referencing the shared `raw_value_capture` definition:
 
-| Legacy source field | Current proposed target | Gap |
+| Legacy source field | Proposed target capture | Preserved meaning |
 |---|---|---|
-| `revision_history/*/recorded_at` | `revision_annotation.recorded_at` exists, but means the new v2 record's recording time | No distinct raw capture for the legacy revision's recorded time |
-| `revision_history/*/reason` | None | No legacy raw-reason field |
-| `revision_history/*/revision_type` | `proposed_revision_kind` exists, but it is a proposed v2 classification | No separate raw legacy revision-type field |
-| `revision_history/*/source_ids` and each source ID | `evidence_refs` exists, but contains typed v2 evidence references | No separate raw legacy source-ID array capture |
+| `revision_history/*/recorded_at` | `legacy_recorded_at_raw` | Original legacy recording time; distinct from the new v2 annotation's `recorded_at` |
+| `revision_history/*/reason` | `legacy_reason_raw` | Original legacy reason; not reinterpreted as v2 assessment rationale |
+| `revision_history/*/revision_type` | `legacy_revision_type_raw` | Original legacy type; distinct from `proposed_revision_kind` |
+| `revision_history/*/source_ids` | `legacy_source_ids_raw` | Original source-ID array; not promoted to typed v2 evidence references |
 
-These are not safe semantic substitutions. In particular, the new v2 `recorded_at` must not be populated with a legacy timestamp, `proposed_revision_kind` must not overwrite the legacy revision type, and raw legacy source IDs must not be promoted to source-version evidence references without an explicit mapping.
+The schema change is recorded at commit `a06635e4bbddae55c1e4116ee912ecb28119780`; the required-field and semantic-separation assertions are in `tests/test_p1_v2_schema_family_coverage.py`. GitHub Actions #3034 passed 87/87, including this schema-family coverage test. A follow-on schema-validation test has been added to exercise `present`, `explicit_null`, `absent`, and a present-but-empty source-ID array, plus invalid state/value combinations; its CI run is pending.
 
-Required proposal work before any revision mapping can be confirmed: add presence-aware raw captures for legacy recorded time, reason, revision type and source-ID array (or an equivalently lossless immutable legacy payload); then pin exact target field pointers and cardinality rules. Until that schema gap is resolved, the affected mapping rows remain PROVISIONAL and mapping execution remains NOT_RUN.
+This closes the identified structural omission in the proposed schema. It does not approve a mapping, resolve any target field pointer or cardinality, freeze the schema, or authorize target generation. The corresponding mapping-plan rows remain provisional/blocked and unexecuted until those separate gates are satisfied.
 
 ## 3. Mapping-engine rules
 

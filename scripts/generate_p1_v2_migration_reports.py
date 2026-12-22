@@ -22,6 +22,7 @@ AUDIT_CSVS = {
     "revision_map": "fatality-ledger/p1-audit/IMPLICIT-REVISION-MAP-2026-12-21.csv",
     "revision_status": "fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv",
     "revision_gaps": "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv",
+    "revision_disposition_proposal": "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv",
     "event_dates": "fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv",
     "null_dates": "fatality-ledger/p1-audit/NULL-EFFECTIVE-DATE-CLASSIFICATION-2026-12-21.csv",
     "initial_records": "fatality-ledger/p1-audit/INITIAL-RECORD-CROSSWALK-2026-12-21.csv",

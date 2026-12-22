@@ -1,3 +1,19 @@
+## 22 December update — pinned whole-dataset source preflight (latest run)
+
+GitHub Actions push run #2625 (`50977392036`) passed **all 59 workflow steps**, with no failures or skipped steps. The dedicated read-only migration preflight executed and uploaded artifact `p1-v2-read-only-migration-preflight` (ID `17512769426`, 188,609 bytes). Pull-request run #2626 also completed successfully; its branch-gated steps are intentionally executed in the push run.
+
+Pinned inputs:
+- Legacy source commit: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+- Audit, schema, workflow and preflight-code commit: `06b5fe8fa8b5be129f7faa2d6e4843d3aea03ed7`.
+
+Result: **18/18 preflight checks PASS; zero failures.** The manifest covers all 291 incident records, with per-record canonical SHA-256 digests, and confirms 866 unique source IDs, 375 unique revision IDs and 752 revision-to-source links. JSON and CSV agree on all 291 incident identities and D=666. The preflight rechecked the 227-row P inventory, six-row P609→P616 bridge, +7 itemized increment, nine partial-inclusion rows, 318 revision-status rows, 318 revision-classification rows, nine event-date rows, 61 null-effective-date rows and 249 initial-record crosswalk rows. The disputed third Sloviansk worker remains excluded. A remains NOT_COMPUTED; cumulative historical P remains PARTIAL.
+
+The artifact also contains a value-free legacy field census: 50 aggregate field patterns across incident/source/revision families and 29,953 record-relative RFC 6901 field pointers, with value types and explicit-null flags. This preserves the distinction between absent, explicit null, and populated values; it does not invent effective dates or copy raw field values into the census.
+
+The engine pins its own source files and execution configuration, emits the preservation manifest and summaries outside the repository, and verifies that the working-tree status is unchanged during the run. This establishes a reproducible, pinned source-preservation preflight. It is **not** a v2 transformation, storage proof, production-operation test, or migration certification. The v2 schema registry remains PROPOSED and the transformation remains NOT_RUN.
+
+Next gate: implement an isolated append-only persistence prototype and adversarial tests (insert, attempted update/delete, predecessor preservation, rollback and deterministic replay). This will remain synthetic until a v2 storage/service contract is frozen; it must not be represented as proof about a production service that does not yet exist.
+
 # P1 v2 execution checkpoint — 22 December 2026
 
 ## 22 December update — complete legacy-field mapping readiness plan

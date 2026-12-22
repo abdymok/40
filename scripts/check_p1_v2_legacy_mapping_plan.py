@@ -2,7 +2,7 @@
 """Fail-closed validator for proposed legacy-to-v2 mapping plans.
 
 This validates mapping-plan metadata only. It does not resolve target fields
-against unfrozen schemas, execute transformations, or generate v2 records.
+against frozen schemas, execute transformations, or generate v2 records.
 """
 from __future__ import annotations
 
@@ -68,10 +68,10 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
         add("MAP-004", "/execution_status", "mapping plan execution status must remain NOT_RUN")
     if plan.get("target_generation_authorized") is not False:
         add("MAP-005", "/target_generation_authorized", "target generation must remain explicitly unauthorized")
-    if plan.get("transformation_dsl_status") != "NOT_FROZEN":
-        add("MAP-006", "/transformation_dsl_status", "transformation DSL must remain NOT_FROZEN")
-    if plan.get("target_schema_status") != "PROPOSED":
-        add("MAP-007", "/target_schema_status", "target schema registry must remain PROPOSED")
+    if plan.get("transformation_dsl_status") != "FROZEN":
+        add("MAP-006", "/transformation_dsl_status", "transformation DSL must match the approved FROZEN contract")
+    if plan.get("target_schema_status") != "FROZEN":
+        add("MAP-007", "/target_schema_status", "target schema registry must match the approved FROZEN contract")
 
     source_pin = plan.get("source_pin")
     if not isinstance(source_pin, dict):
@@ -88,7 +88,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
 
     registry_pin = plan.get("target_schema_registry_pin")
     if not isinstance(registry_pin, dict):
-        add("MAP-013", "/target_schema_registry_pin", "exact proposed schema-registry pin is required")
+        add("MAP-013", "/target_schema_registry_pin", "exact frozen schema-registry pin is required")
     else:
         if not HEX40.fullmatch(str(registry_pin.get("commit", ""))):
             add("MAP-014", "/target_schema_registry_pin/commit", "registry commit must be a full lowercase 40-character SHA")
@@ -96,12 +96,12 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             add("MAP-015", "/target_schema_registry_pin/path", "registry path is required")
         if not HEX40.fullmatch(str(registry_pin.get("blob_sha", ""))):
             add("MAP-016", "/target_schema_registry_pin/blob_sha", "registry Git blob SHA-1 must be a full 40-character digest")
-        if registry_pin.get("status") != "PROPOSED":
-            add("MAP-017", "/target_schema_registry_pin/status", "registry pin must explicitly identify a PROPOSED registry")
+        if registry_pin.get("status") != "FROZEN":
+            add("MAP-017", "/target_schema_registry_pin/status", "registry pin must explicitly identify the FROZEN registry")
 
     schema_pins = plan.get("target_schema_file_pins")
     if not isinstance(schema_pins, list) or not schema_pins:
-        add("MAP-052", "/target_schema_file_pins", "exact proposed target schema-file pins are required")
+        add("MAP-052", "/target_schema_file_pins", "exact frozen target schema-file pins are required")
         schema_pins = []
     schema_paths: set[str] = set()
     for i, pin in enumerate(schema_pins):
@@ -120,8 +120,8 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             add("MAP-053", base + "/commit", "schema-file pin commit must be a full lowercase 40-character SHA")
         if not HEX40.fullmatch(str(pin.get("blob_sha", ""))):
             add("MAP-053", base + "/blob_sha", "schema-file pin blob SHA must be a full lowercase 40-character SHA")
-        if pin.get("status") != "PROPOSED":
-            add("MAP-053", base + "/status", "schema-file pin must remain PROPOSED")
+        if pin.get("status") != "FROZEN":
+            add("MAP-053", base + "/status", "schema-file pin must identify the approved FROZEN contract")
 
     mappings = plan.get("mappings")
     if not isinstance(mappings, list) or not mappings:
@@ -161,7 +161,7 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             add("MAP-025", base + "/source_presence_policy", "present, explicit null and absent must remain distinct")
         disposition = row.get("disposition")
         if not isinstance(disposition, str) or disposition not in ALLOWED_DISPOSITIONS:
-            add("MAP-026", base + "/disposition", "only blocked, provisional or unmapped_exception is permitted before schema freeze")
+            add("MAP-026", base + "/disposition", "only blocked, provisional or unmapped_exception is permitted in this non-executed mapping inventory")
         cardinality = row.get("cardinality")
         if not isinstance(cardinality, str) or cardinality not in ALLOWED_CARDINALITIES:
             add("MAP-027", base + "/cardinality", "mapping cardinality must be explicit")
@@ -209,9 +209,9 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
                 add("MAP-036", base + "/justification", "every proposed mapping requires a written justification")
 
         if row.get("approval_ref") is not None:
-            add("MAP-037", base + "/approval_ref", "no mapping approval can be claimed while schemas and P1 decisions remain unfrozen")
+            add("MAP-037", base + "/approval_ref", "approval evidence belongs in the frozen transformation catalog, not inline on this mapping inventory")
         if row.get("transformation") is not None:
-            add("MAP-038", base + "/transformation", "transformation definitions are prohibited until the DSL and target schemas are frozen")
+            add("MAP-038", base + "/transformation", "inline transformation definitions are prohibited; the frozen catalog is the authoritative transformation specification")
 
         if pointer in RAW_PRESERVATION_ONLY_TARGETS:
             expected_family, expected_field = RAW_PRESERVATION_ONLY_TARGETS[pointer]

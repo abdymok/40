@@ -1,4 +1,14 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### FULL-WAL durability and reopen/recovery prototype — 22 December
+
+- Both isolated SQLite prototypes now explicitly set WAL mode, `synchronous=FULL`, and a 5,000 ms busy timeout. Both expose database integrity checks and explicit FULL WAL checkpoints.
+- Append-only store tests assert synchronous mode 2, `integrity_check=ok`, checkpoint `busy=0`, valid hash-chain replay, and successful reopen with the same replay snapshot.
+- Publication transaction prototype test PATR-011 verifies FULL synchronous mode, integrity check, checkpoint completion, durable current-release pointer after reopen, and recovery of the committed attempt as `COMMITTED`.
+- These remain isolated synthetic prototypes. No process-kill/power-loss test, external backup/restore proof, production service adapter, live authorization/revocation, or real publication integration is established.
+- Full GitHub Actions #2988 (run ID `51003047172`) SUCCESS, 87/87; pull-request run #2989 (`51003051701`) SUCCESS; GitLab backup #8230 (`51003047109`) SUCCESS.
+- The same run regenerated the ten blocked report candidates: 844 rows, 34 source pins VERIFIED, nine proposed-schema pins; 10/10 report-set validation, zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `ff9009eac440e4adf7b9ba56a20017b6ca3366a68c5b718794bab1ef98781500`; artifact `17523742383`.
+- D=666; P=616 published through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten reports remain blocked; migration gate BLOCKED; certification NOT_RUN; no target v2 records or production data mutation.
+- Latest synthetic scenario artifact `17523273900`; report schema fixture artifact `17523044621`; read-only preflight artifact `17523976496`.
 ### RPT-03 complete-population envelope and clean report-set rerun — 22 December
 
 - Fixed the final report-envelope builder so the complete RPT-03 totals survive the final `totals_by_type` construction; an older duplicate totals definition had been overwriting the expanded 375-ID accounting. The earlier GitHub Actions #2940 failure on this exact assertion is retained as a failed run; no result from it is represented as passing.

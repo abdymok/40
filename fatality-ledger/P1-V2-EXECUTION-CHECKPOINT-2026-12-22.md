@@ -1,3 +1,18 @@
+## 22 December update — all 70 synthetic acceptance scenarios executed
+
+GitHub Actions run #2700 (`50980473251`) passed **68/68 workflow steps**, no failures or skips. The seven-pack synthetic migration acceptance runner executed **70/70 scenarios** and matched all expected outcomes: **37 PASS, 33 REJECT, zero mismatches**.
+
+The scenario domains are legacy mapping cardinality/transformation, authorization/revocation/audit, atomic publication/recovery, publication release controls, incident attribution, P-transition identity/ordering/idempotency, and reassessment/A certification.
+
+Execution artifact:
+- `p1-v2-70-scenario-acceptance-results`, artifact ID `17513898154`.
+- Archive SHA-256: `e480152d539530cce237c6cf1321e61fe41f70404c7c9e2d01c13b5756e636ee`.
+- Uncompressed payload SHA-256: `3aab61f14d78163f88c3311a5d85da06ab3ed5ce7e28641c808b9743dfc9dbd8`.
+
+The seven authored fixture packs remain byte-identical and retain `execution_status=NOT_RUN`; the separate runner output records the observed 70 outcomes. This is a synthetic contract/state-machine execution, not production service integration. No production records were imported or transformed; no v2 target records were generated; D/A/P was not changed; no production authorization or publication occurred. Production operation integration, production rollback/recovery, storage proof and migration certification remain NOT_RUN.
+
+Detailed evidence and limits: `fatality-ledger/p1-audit/MIGRATION-70-SCENARIO-SYNTHETIC-EXECUTION-REPORT-2026-12-22.md`.
+
 ## 22 December update — isolated append-only persistence prototype
 
 An isolated SQLite event-store prototype and thirteen adversarial tests have been added on the proposal branch. GitHub Actions run #2663 (`50978855688`) passed **62/62 workflow steps**, no failures or skips; the prototype's thirteen tests all passed.

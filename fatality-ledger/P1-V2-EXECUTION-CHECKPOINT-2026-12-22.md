@@ -24,11 +24,13 @@
 7. Source relationship and source assessment semantic subset.
 8. Tranche-two D/A/P and timing semantic subset.
 9. Incident identity merge/split cardinality and allocation checks.
-10. Incident identity decision supersession lineage: missing predecessors, superseded predecessor status, duplicate IDs, branching and cycles.
+10. Incident identity decision supersession lineage: missing predecessors, preserved predecessor status, duplicate IDs, branching and cycles.
 11. Claim and claim-assessment lineage checks, keeping claim supersession distinct from assessment supersession.
 12. Bounded validation-run report generation, schema validation and artifact upload.
 
 The identity-allocation regression tests additionally cover explicit unallocation with a reason, successor membership, shared application rationale and duplicate target allocation.
+
+Supersession is represented by a new record's explicit predecessor reference. The historical predecessor's status, rationale and evidence remain unchanged; a successor link does not authorize retroactive mutation. The claim and identity lineage checkers do not require the prior record's status to be rewritten to `superseded`.
 
 ## Important interpretation
 

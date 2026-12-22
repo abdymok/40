@@ -160,7 +160,7 @@ The existing shared infrastructure schema now structurally constrains `issue_eve
 
 ## Execution update — 22 December 2026
 
-The 21 December matrix lists **27 ledger record families** with proposed structural branches, plus shared infrastructure branches for `issue_event`, `vocabulary_entry` and the vocabulary release-manifest artifact shape. The machine-readable registry at `fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json` maps all 27 ledger families, two shared families, ten report outputs, two artifact shapes and 43 schema branches. The ten migration-report variants and validation-run report are separate output contracts.
+The 21 December matrix lists **27 ledger record families** with proposed structural branches, plus shared infrastructure branches for `issue_event`, `vocabulary_entry` and the vocabulary release-manifest artifact shape. The machine-readable registry at `fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json` maps all 27 ledger families, two shared families, ten report outputs, two artifact shapes and 43 schema branches. Its CI checker also verifies 29 record-family contracts: matching `record_type`, v2 schema version, required primary ID and closed-object semantics. The ten migration-report variants and validation-run report are separate output contracts.
 
 Bounded execution is now present, but it is not a Decision 32 pass:
 

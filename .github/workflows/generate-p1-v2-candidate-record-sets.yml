@@ -18,6 +18,8 @@ on:
       - scripts/generate_p1_v2_migration_reports.py
       - scripts/build_p1_v2_visualization_consumer_preview.py
       - tests/test_p1_v2_visualization_consumer_preview.py
+      - scripts/extract_p1_v2_chronology_entries.py
+      - tests/test_p1_v2_chronology_source_extraction.py
       - scripts/build_p1_v2_consumer_transport_feed.py
       - tests/test_p1_v2_consumer_transport_feed.py
       - fatality-ledger/consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json
@@ -151,6 +153,17 @@ jobs:
         env:
           P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
         run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_record_sets.py'
+
+      - name: Extract and validate chronology source entries for the historical window
+        run: |
+          set -euo pipefail
+          python scripts/extract_p1_v2_chronology_entries.py \
+            --repo-root . \
+            --source-commit "$GITHUB_SHA" \
+            --date-from "2026-10-01" \
+            --date-through "2026-12-20" \
+            --output "$RUNNER_TEMP/p1-v2-candidate-records/chronology_entries.json"
+          python -m unittest discover -s tests -p 'test_p1_v2_chronology_source_extraction.py'
 
       - name: Generate ten blocked migration reports against the candidate set
         run: |

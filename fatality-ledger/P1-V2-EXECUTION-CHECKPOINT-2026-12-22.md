@@ -3,6 +3,17 @@
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 
+## 22 December update — current-main whole-dataset legacy graph recheck
+
+A fresh read-only comparison was performed against the exact pinned current-main commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, with the migration-contract baseline `813c45758ad3189427a41ec732064dcecc67ecba` as the before snapshot.
+
+- Baseline: 286 incident rows, D=659; current main: 291 rows, D=666. JSON and CSV each contain the matching row count at both snapshots.
+- All 286 baseline incident IDs remain present; zero removed; five added incident identities; zero changes to any retained incident JSON record.
+- Current main: 866 source rows / 866 unique source IDs; 375 revision rows / 375 unique revision IDs; 752 revision-to-source references; zero duplicate incident/source/revision IDs and zero dangling revision-to-source references.
+- Current-main v1 ledger validation run #2370 on the pinned commit completed successfully. The proposal-branch ledger validation run #2563 on checkpoint commit `3506c11` also passed all 50 steps.
+
+This closes a fresh read-only check of the legacy incident/source/revision graph at the current-main pin. It does not prove v2 claim/assessment/identity lineage or durable v2 append-only storage: those v2 record families are not yet persisted as a production dataset. Production-operation D/A/P non-mutation, authorization/revocation and rollback remain NOT_RUN/BLOCKED until an executable v2 service/storage layer and operation harness exist.
+
 ## 22 December update — fixture inventory reconciled and CI verified
 
 The 24-scenario ten-report fixture pack is now named `ten-migration-report-schema-fixtures-v0.2.0-proposed.json`, matching its `fixture_pack_version=0.2.0-proposed` metadata. The four added scenarios cover historical-P approximate/withdrawn checkpoints, positive-quantity removals, missing qualifiers and negative-quantity rejection. The old v0.1.0 filename was removed after byte-for-byte verification of the renamed copy.

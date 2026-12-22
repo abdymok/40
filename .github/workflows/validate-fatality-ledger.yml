@@ -19,8 +19,10 @@ on:
       - 'scripts/run_p1_v2_structural_fixtures.py'
       - 'tests/test_p1_v2_structural_fixtures.py'
       - 'scripts/check_p1_v2_issue_vocabulary_fixtures.py'
+      - 'scripts/validate_p1_v2_shared_infrastructure_schemas.py'
       - 'scripts/run_p1_v2_migration_report_schema_fixtures.py'
       - 'tests/test_p1_v2_issue_vocabulary_fixtures.py'
+      - 'tests/test_p1_v2_shared_infrastructure_schema_validation.py'
       - 'tests/test_p1_v2_migration_report_schema_fixtures.py'
       - 'scripts/check_p1_v2_json_pointer_fixtures.py'
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
@@ -170,6 +172,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_issue_vocabulary_fixtures.py'
       - name: Run bounded Decision 157 semantic fixture checks
         run: python scripts/check_p1_v2_issue_vocabulary_fixtures.py
+      - name: Test shared infrastructure JSON Schemas
+        run: python -m unittest discover -s tests -p 'test_p1_v2_shared_infrastructure_schema_validation.py'
+      - name: Run shared infrastructure JSON Schema validator
+        run: python scripts/validate_p1_v2_shared_infrastructure_schemas.py
       - name: Test Decision 156 JSON Pointer fixtures
         run: python -m unittest discover -s tests -p 'test_p1_v2_json_pointer_fixtures.py'
       - name: Run bounded Decision 156 JSON Pointer checks

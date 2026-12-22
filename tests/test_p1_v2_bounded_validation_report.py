@@ -30,9 +30,9 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(cross_record["unexpected_outcomes"], [])
         self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 77})
         semantic = results["source_relationship_assessment_semantics"]
-        self.assertEqual(semantic["fixtures_evaluated"], 18)
-        self.assertEqual(semantic["expected_outcomes_matched"], 18)
-        self.assertEqual(semantic["outcome_counts"], {"PASS": 8, "REJECT": 10})
+        self.assertEqual(semantic["fixtures_evaluated"], 19)
+        self.assertEqual(semantic["expected_outcomes_matched"], 19)
+        self.assertEqual(semantic["outcome_counts"], {"PASS": 9, "REJECT": 10})
         tranche_two = results["tranche_two_semantics"]
         self.assertEqual(tranche_two["fixtures_evaluated"], 14)
         self.assertEqual(tranche_two["expected_outcomes_matched"], 14)

@@ -24,6 +24,52 @@ SEVERITY = {
 }
 
 
+def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str]:
+    """Derive fixed-target scalar/array references from explicit schema ID patterns.
+
+    A UUID-looking value is not a reference merely because its prefix resembles
+    another record family. Only schema properties whose own pattern (or array
+    item pattern) names exactly one target namespace are treated as references.
+    Multi-target object references remain handled by the typed-reference path.
+    """
+    result: dict[tuple[str, str], str] = {}
+    for path in sorted(schema_dir.glob("*.schema.json")):
+        schema = json.loads(path.read_text(encoding="utf-8"))
+        for definition in schema.get("$defs", {}).values():
+            if not isinstance(definition, dict):
+                continue
+            props = definition.get("properties", {})
+            family = props.get("record_type", {}).get("const") if isinstance(props.get("record_type"), dict) else None
+            if not isinstance(family, str):
+                continue
+            primary_key = PRIMARY_ID_FIELDS.get(family, f"{family}_id")
+            for field, spec in props.items():
+                if field in {primary_key, "record_type"} or not isinstance(spec, dict):
+                    continue
+                patterns: set[str] = set()
+                def collect(node: Any) -> None:
+                    if isinstance(node, dict):
+                        pattern = node.get("pattern")
+                        if isinstance(pattern, str):
+                            match = re.match(r"^\\^([A-Za-z][A-Za-z0-9]*)_", pattern)
+                            if match:
+                                patterns.add(match.group(1) + "_")
+                        for child in node.values():
+                            collect(child)
+                    elif isinstance(node, list):
+                        for child in node:
+                            collect(child)
+                # Typed object alternatives can contain several namespaces;
+                # those are intentionally excluded from fixed-target handling.
+                collect(spec)
+                if len(patterns) == 1:
+                    prefix = next(iter(patterns))
+                    target = next((name for name, ns in schema_namespaces(schema_dir).items() if ns == prefix), None)
+                    if target:
+                        result[(family, field)] = target
+    return result
+
+
 def schema_namespaces(schema_dir: Path) -> dict[str, str]:
     """Read each record family's primary-ID namespace from its schema definition."""
     aliases = {
@@ -100,8 +146,13 @@ def walk_values(value: Any, path: str = ""):
             yield from walk_values(child, f"{path}/{index}")
 
 
-def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dict[str, Any]:
+def resolve_scenario(
+    fixture: dict[str, Any],
+    namespaces: dict[str, str],
+    fixed_reference_fields: dict[tuple[str, str], str] | None = None,
+) -> dict[str, Any]:
     fixture_id = str(fixture.get("fixture_id") or fixture.get("id") or "UNIDENTIFIED")
+    fixed_reference_fields = fixed_reference_fields or {}
     records = fixture.get("records")
     if not isinstance(records, list):
         return {"fixture_id": fixture_id, "records": 0, "references_checked": 0, "findings": [], "state": "NOT_APPLICABLE"}
@@ -207,29 +258,28 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
                             })
                     continue
 
-            # Schema-derived scalar IDs. Their namespace determines the target type.
+            # Fixed-target scalar references are recognized only when the
+            # schema explicitly assigns this exact property to one target family.
+            # Never infer reference meaning from a UUID-like value or prefix alone.
             for key, value in node.items():
-                # A malformed primary ID is a structural/schema defect, not a
-                # reference to another record. Do not reinterpret it as one.
-                primary_key = PRIMARY_ID_FIELDS.get(source_family, f"{source_family}_id")
-                if key == primary_key:
+                target_type = fixed_reference_fields.get((source_family, key))
+                if target_type is None or not isinstance(value, str) or not value:
                     continue
-                if not isinstance(value, str) or not UUID_ID.fullmatch(value):
-                    continue
-                if value == own_id:
-                    continue
-                matching = [(family, prefix) for family, prefix in namespaces.items() if value.startswith(prefix)]
-                if len(matching) != 1:
-                    continue
-                target_type, _ = matching[0]
                 checked += 1
-                target_key = (target_type, value)
-                if target_key not in index:
+                expected_prefix = namespaces.get(target_type)
+                if expected_prefix and not value.startswith(expected_prefix):
+                    findings.append({
+                        "code": "V2-REF-002", "severity": SEVERITY["V2-REF-002"],
+                        "fixture_id": fixture_id, "source_record_type": source_family,
+                        "source_record_id": own_id or "", "json_path": f"{path}/{key}",
+                        "description": f"Fixed-target reference field {key} must target {target_type} IDs with prefix {expected_prefix}.",
+                    })
+                elif (target_type, value) not in index:
                     findings.append({
                         "code": "V2-REF-003", "severity": SEVERITY["V2-REF-003"],
                         "fixture_id": fixture_id, "source_record_type": source_family,
                         "source_record_id": own_id or "", "json_path": f"{path}/{key}",
-                        "description": f"Schema-namespaced reference target {target_type}:{value} is absent from this fixture's pinned record set.",
+                        "description": f"Fixed-target reference {target_type}:{value} is absent from this fixture's pinned record set.",
                     })
 
         # Detect repeated explicit typed references in the same array.
@@ -277,6 +327,7 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
 
 def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
     namespaces = schema_namespaces(schemas_dir)
+    fixed_reference_fields = schema_fixed_reference_fields(schemas_dir)
     results = []
     for path in sorted(fixtures_dir.glob("*.json")):
         pack = json.loads(path.read_text(encoding="utf-8"))
@@ -284,7 +335,7 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
             continue
         for fixture in pack.get("fixtures", []):
             if isinstance(fixture, dict) and isinstance(fixture.get("records"), list) and fixture["records"]:
-                result = resolve_scenario(fixture, namespaces)
+                result = resolve_scenario(fixture, namespaces, fixed_reference_fields)
                 result["fixture_pack"] = path.name
                 results.append(result)
     counts = Counter(x["state"] for x in results)

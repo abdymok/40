@@ -14,7 +14,7 @@ class IncidentIdentityContractTests(unittest.TestCase):
 
     def test_valid_identity_decision_supersession_chain(self):
         records = [
-            {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_old", "decision_status": "superseded", "supersedes_decision_id": None},
+            {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_old", "decision_status": "accepted", "supersedes_decision_id": None},
             {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_new", "decision_status": "accepted", "supersedes_decision_id": "iidc_old"},
         ]
         result = evaluate_decision_lineage(records)
@@ -29,13 +29,14 @@ class IncidentIdentityContractTests(unittest.TestCase):
         self.assertEqual(result["state"], "REJECT")
         self.assertTrue(any("missing decision" in x for x in result["issues"]))
 
-    def test_superseded_predecessor_status_is_required(self):
+    def test_supersession_preserves_predecessor_decision_status(self):
         records = [
             {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_old", "decision_status": "accepted", "supersedes_decision_id": None},
             {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_new", "decision_status": "accepted", "supersedes_decision_id": "iidc_old"},
         ]
         result = evaluate_decision_lineage(records)
-        self.assertTrue(any("must be marked superseded" in x for x in result["issues"]))
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["issues"], [])
 
     def test_identity_decision_lineage_cannot_branch(self):
         records = [

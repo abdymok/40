@@ -7,6 +7,16 @@
 ### v0.3 timing and D/A/P arithmetic semantic coverage — 22 December
 ### 48-row residual revision disposition proposal and CI integration — 22 December
 ### Append-only operation prototype: D/A/P isolation guard — 22 December
+### RPT-03 complete revision-population reconciliation — 22 December
+
+- Corrected RPT-03 to represent all 75 later revisions: 69 from the reviewed-status register plus six later rows from the residual gap register. The six residual later rows carry their proposed kinds only as unapproved candidates and remain `mapping_status=blocked`.
+- RPT-03 now separately accounts for all 291 initial rows: 249 in the reviewed-status register and 42 preserved in the residual gap register. Nine event-date corrections remain a separate population.
+- The generator now verifies the 375 source revision IDs as disjoint and exhaustive: 318 review-status rows + nine event-date corrections + 48 residual gap rows = 375; equivalently 291 initial +75 later +9 event-date corrections =375. It also verifies the 48-row non-mutating disposition proposal matches the gap register exactly and checks the two separate +7 P quantities (five P609→P616 bridge identities versus six earlier historical revision increments).
+- Added pins for the residual evidence review, first-history P reconciliation and disposition proposal artifacts. RPT-01 now has 34 verified source pins.
+- Updated the RPT-03 contract and generation tests. Full GitHub Actions #2942 (ID `51000929110`) passed 87/87; GitLab backup #8204 (ID `51000929135`) succeeded.
+- Latest ten-report artifact ID `17522269239`: 10/10 reports, 844 rows total, 34 source pins, zero schema errors, zero semantic errors, zero cross-report issues. RPT-03 has 75 rows and totals 291 initial / 75 later / nine separate date corrections / 375 source revision IDs; six residual later rows remain blocked. Report-set SHA-256 `2cd61c7e6972b121c38ed0034199ae8fa35c1b785d015befebfad4bed36a357c`.
+- Migration gate remains BLOCKED; certification NOT_RUN; no target v2 records or production mutations.
+
 
 - Extended the isolated SQLite append-only prototype with a recursive payload guard for identity, claim, source, assessment, revision-annotation and issue operation records. Such operation records cannot directly carry D/A/P values or delta fields, including nested payloads.
 - Added integration-style prototype tests that append synthetic protected D, A and P records, append identity/claim operations, and verify the protected predecessor payloads remain byte-for-byte equivalent in replay. Separate negative tests reject direct `D` and nested `p_delta` injection while leaving the existing snapshot intact.

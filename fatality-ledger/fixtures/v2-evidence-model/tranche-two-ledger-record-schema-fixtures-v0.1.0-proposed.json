@@ -544,7 +544,7 @@
           "record_type": "count_cohort",
           "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
           "incident_id": "incident_synthetic_001",
-          "quantity": 5,
+          "quantity": 3,
           "basis": "Three distinct documented deaths in a synthetic cohort.",
           "evidence_refs": [
             {
@@ -567,8 +567,8 @@
           "cohort_refs": [
             "coh_00000000-0000-4000-8000-000000000001"
           ],
-          "coverage": "complete",
-          "partition_status": "confirmed",
+          "coverage": "incomplete",
+          "partition_status": "provisional",
           "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
           "evidence_refs": [
             {
@@ -586,7 +586,7 @@
           "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
           "incident_id": "incident_synthetic_001",
           "status": "adjudicated",
-          "allocation_coverage": "complete",
+          "allocation_coverage": "incomplete",
           "documented_deaths_at_decision": 5,
           "documented_deaths_evidence_ref": "ledger_revision_synthetic_001",
           "decided_at": "2026-01-01T00:00:00Z",

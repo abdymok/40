@@ -59,7 +59,7 @@ class ClaimLineageSemanticTests(unittest.TestCase):
     def test_assessment_supersession_must_stay_on_same_claim(self):
         records = [
             claim(1), claim(2, prior=1),
-            assessment(1, 1, "superseded"),
+            assessment(1, 1, "supported"),
             assessment(2, 2, prior=1, prior_claim=1),
         ]
         result = evaluate({"id": "cross-claim-assessment", "expected_semantic_outcome": "REJECT", "records": records})

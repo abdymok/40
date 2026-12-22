@@ -36,6 +36,32 @@
                 "source_field_path": "/location/district",
                 "raw_token_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
               }
+            },
+            {
+              "field_path": "/sources/*/supports",
+              "capture": {
+                "presence_state": "present",
+                "parsed_value": [
+                  "event_date"
+                ],
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-SYNTHETIC-001",
+                "source_field_path": "/sources/0/supports",
+                "raw_token_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+              }
+            },
+            {
+              "field_path": "/sources/*/supports/*",
+              "capture": {
+                "presence_state": "present",
+                "parsed_value": "event_date",
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-SYNTHETIC-001",
+                "source_field_path": "/sources/0/supports/0",
+                "raw_token_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+              }
             }
           ],
           "recorded_at": "2026-12-22T00:00:00Z",

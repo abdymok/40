@@ -47,12 +47,17 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
             self.assertEqual(second_event["sequence"], 2)
             self.assertEqual(second_event["previous_event_hash"], first_event["event_hash"])
             self.assertTrue(store.verify_chain()["valid"])
+            self.assertEqual(store.connection.execute("PRAGMA synchronous").fetchone()[0], 2)
+            self.assertEqual(store.integrity_check(), "ok")
+            self.assertEqual(store.checkpoint()["busy"], 0)
             replay = store.replay()
             self.assertEqual(replay["record_count"], 2)
             records = {row["record_id"]: row["payload"] for row in replay["records"]}
             self.assertEqual(records[first["claim_id"]], first)
             self.assertEqual(records[second["claim_id"]], second)
         with AppendOnlySQLiteStore(self.path) as reopened:
+            self.assertEqual(reopened.connection.execute("PRAGMA synchronous").fetchone()[0], 2)
+            self.assertEqual(reopened.integrity_check(), "ok")
             self.assertTrue(reopened.verify_chain()["valid"])
             self.assertEqual(reopened.replay()["snapshot_sha256"], replay["snapshot_sha256"])
 

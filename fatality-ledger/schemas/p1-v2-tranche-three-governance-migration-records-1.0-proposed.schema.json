@@ -1413,12 +1413,6 @@
               "proposed_targets": {
                 "maxItems": 0
               },
-              "candidate_target_field_path": {
-                "type": "null"
-              },
-              "candidate_target_field": {
-                "type": "null"
-              },
               "projection_write_policy": {
                 "const": "ASSERT_ONLY"
               },
@@ -1433,6 +1427,9 @@
               "asserts_parent_mapping_plan_id": {
                 "type": "string",
                 "pattern": "^LMAP-[0-9]{3}$"
+              },
+              "candidate_target_record_family": {
+                "type": "null"
               }
             }
           }
@@ -1455,12 +1452,6 @@
               },
               "proposed_targets": {
                 "maxItems": 0
-              },
-              "candidate_target_field_path": {
-                "type": "null"
-              },
-              "candidate_target_field": {
-                "type": "null"
               },
               "candidate_target_record_family": {
                 "type": "string",

@@ -138,7 +138,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics", "append_only_snapshot_semantics"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -221,6 +221,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     tranche_two = checker_results["tranche_two_semantics"]
     incident_identity = checker_results["incident_identity_semantics"]
     claim_lineage = checker_results["claim_lineage_semantics"]
+    append_only_snapshot = checker_results["append_only_snapshot_semantics"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((

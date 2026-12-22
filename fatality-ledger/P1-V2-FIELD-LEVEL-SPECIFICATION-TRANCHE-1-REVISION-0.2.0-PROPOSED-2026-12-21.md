@@ -425,6 +425,21 @@ Add `incident_identity_decision` (`iidc_` / `incident_identity_decision_id`) as 
 11. Identity decisions and their supersession are append-only. No predecessor record, prior decision or allocation history may be deleted or overwritten.
 12. The exact nested allocation-object schema, stable error codes, operation-specific cardinality rules and canonicalization remain to be frozen in the executable schema contract.
 
+### 17.3 Proposed executable allocation-object contract (0.1.0-proposed)
+
+The nested `claim_evidence_allocation` item is proposed as:
+
+- `item_ref`: typed reference to exactly one `claim`, `claim_source_link`, `source_version` or `source_observation`.
+- `allocation_status`: `allocated` or `unallocated`.
+- `successor_incident_ref`: one typed `incident` reference when allocated; null when unallocated.
+- `unallocated_reason`: required non-empty text only when unallocated; null when allocated.
+- `shared_application_rationale`: null unless the same item is intentionally applicable to more than one successor, in which case each allocation carries a non-empty rationale.
+- `rationale`: required explanation for the mapping or non-allocation.
+
+Every item in the decision's `evidence_refs` must appear in the allocation list; unlisted items are silent loss and are rejected. An item may not be duplicated across successors unless each allocation explicitly explains the shared application. Every allocated target must be one of the decision's successor incidents. A merge requires at least two distinct predecessor incidents and exactly one successor; a split requires exactly one predecessor and at least two distinct successors. These cardinality rules do not collapse or delete predecessor records. The executable schema enforces local object shape and merge/split cardinality; semantic validation enforces evidence coverage and allocation consistency.
+
+This is a proposed schema-level interpretation of approved Decision 133 and the existing §17.2 rules. It remains `0.1.0-proposed` pending full schema review; it does not establish external incident-history resolution, append-only storage proof, supersession acyclicity or D/A/P non-mutation integration. No production identity record is created or changed.
+
 
 ## 18. Decision 134 — incident facts and event descriptions
 

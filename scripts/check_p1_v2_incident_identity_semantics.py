@@ -11,9 +11,9 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-FIXTURE = Path("fatality-ledger/fixtures/v2-evidence-model/source-relationship-assessment-identity-fixtures-v0.1.0-proposed.json")
+FIXTURE = Path("fatality-ledger/fixtures/incident-identity-contract/identity-merge-split-record-fixtures-v0.1.0-proposed.json")
 SCHEMA = Path("fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json")
-EXPECTED = {"SRAI-005":"PASS","SRAI-006":"REJECT"}
+EXPECTED = {"IIDC-R-001":"PASS","IIDC-R-002":"REJECT"}
 
 def evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
     fid=fixture.get("fixture_id")
@@ -115,7 +115,7 @@ def main()->int:
     p.add_argument("--schema",type=Path,default=SCHEMA)
     args=p.parse_args()
     result=run(args.fixture,args.schema)
-    json.dump(result,sys.stdout,indent=2,sort_keys=True);sys.stdout.write("\\n")
+    json.dump(result,sys.stdout,indent=2,sort_keys=True);sys.stdout.write("\n")
     return 0 if result["expected_outcomes_matched"]==result["fixtures_evaluated"] and all(x["valid"] for x in result["structural_results"]) else 1
 
 if __name__=="__main__": raise SystemExit(main())

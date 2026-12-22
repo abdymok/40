@@ -61,6 +61,9 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
             "mapping_cardinality": "one_to_one", "mapping_group_id": None,
             "cardinality_rule": None, "proposed_targets": [self.target()],
             "many_to_one_reconciliation_ref": None,
+            "mapping_role": "field_capture", "candidate_target_record_family": "incident",
+            "projection_group_id": None, "projection_write_policy": None,
+            "canonical_mapping_plan_id": None, "asserts_parent_mapping_plan_id": None,
         }
 
     def errors(self, record):
@@ -152,6 +155,8 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
             )
             record = self.record()
             synthetic_id = f"SYNTHETIC-{row['mapping_id']}"
+            role = row["mapping_role"]
+            no_write = role in {"source_projection_assertion", "parent_array_grouping_assertion", "collection_expansion"}
             record.update({
                 "legacy_mapping_id": (
                     "lmap_00000000-0000-4000-8000-" + f"{index:012x}"
@@ -165,10 +170,16 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
                 "source_record_id": synthetic_id,
                 "source_field_path": row["source_pointer_template"],
                 "mapping_status": "provisional",
+                "mapping_role": role,
+                "candidate_target_record_family": row.get("candidate_target_record_family"),
+                "projection_group_id": row.get("projection_group_id"),
+                "projection_write_policy": row.get("projection_write_policy"),
+                "canonical_mapping_plan_id": row.get("canonical_mapping_plan_id"),
+                "asserts_parent_mapping_plan_id": row.get("asserts_parent_mapping_plan_id"),
                 "mapping_cardinality": cardinality,
                 "mapping_group_id": mapping_group_id,
                 "cardinality_rule": cardinality_rule,
-                "proposed_targets": [target],
+                "proposed_targets": [] if no_write else [target],
                 "many_to_one_reconciliation_ref": (
                     "review_00000000-0000-4000-8000-000000000001"
                     if cardinality == "many_to_one" else None
@@ -183,6 +194,8 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
             errors = self.errors(record)
             self.assertEqual(errors, [], f"{row['mapping_id']}: {errors}")
             self.assertTrue(all(x["approval_ref"] is None for x in record["proposed_targets"]))
+            if no_write:
+                self.assertEqual(record["proposed_targets"], [])
 
 if __name__ == "__main__":
     unittest.main()

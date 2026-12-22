@@ -198,12 +198,17 @@ class TestPCheckpointEndpointCandidateMatrix(unittest.TestCase):
         self.assertTrue(all(row["numeric_candidate_warning"] != "IDENTITY_RESOLVED" for row in self.rows))
 
     def test_unresolved_numeric_predecessors_are_explicit(self):
-        rows = [row for row in self.rows if row["numeric_candidate_warning"] == "NO_EXACT_NUMERIC_PREDECESSOR_MATCH"]
-        self.assertEqual(len(rows), 2)
-        self.assertEqual(
-            {(row["from_total"], row["to_total"]) for row in rows},
-            {("80", "81"), ("192", "192")},
-        )
+        rows = [row for row in self.rows if row["numeric_candidate_warning"] == "NO_NUMERIC_FROM_TOTAL_MATCH"]
+        self.assertEqual(len(rows), 1)
+        self.assertEqual((rows[0]["from_total"], rows[0]["to_total"]), ("80", "81"))
+        zero_delta = [
+            row for row in self.rows
+            if (row["from_total"], row["to_total"]) == ("192", "192")
+        ]
+        self.assertEqual(len(zero_delta), 1)
+        self.assertEqual(zero_delta[0]["from_total_matching_anchor_rows"], "")
+        self.assertEqual(zero_delta[0]["from_total_matching_transition_destination_rows"], "222")
+        self.assertEqual(zero_delta[0]["numeric_candidate_warning"], "NUMERIC_MATCHES_ONLY_NOT_IDENTITY")
 
 
 

@@ -135,6 +135,10 @@ Never infer transition type from the sign of `increment` alone. Interim toll rev
 - 192→192: `BLOCKED_ENDPOINT_IDENTITY` and `BLOCKED_SEMANTIC_CLASSIFICATION` until the source establishes whether this is a true zero-net reattribution, a repeated snapshot or another historical note.
 - Any row with `partially_reconciled` status may be represented only with an explicit partial/unknown composition; it must not be promoted to fully reconciled by arithmetic.
 
+### 5.3 Numeric endpoint candidate matrix
+
+A read-only matrix is maintained at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-ENDPOINT-CANDIDATES-2026-12-22.csv`, with interpretation notes in its companion README. It enumerates all exact numeric matches for each transition's from/to totals. It does not select predecessor/successor identities. The source inventory is not globally chronological, and future-row numeric matches are not predecessor evidence. The matrix is a review aid only; final edges still require publication/as-of dates, source locators, stage lineage and correction/withdrawal semantics.
+
 ## 6. Frozen-schema field rules
 
 ### `p_checkpoint`

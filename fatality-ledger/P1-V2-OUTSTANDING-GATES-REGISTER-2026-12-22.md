@@ -18,7 +18,7 @@ Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 re
 - No IDs allocated and no P target records generated. `p_contribution` remains blocked.
 - Maintainer approval is required for the proposed series ID, separate UUIDv4 allocation manifests, pinned row-ordinal identity rule and source-row disposition/transition semantics.
 - The approximate `≈80` anchor, two withdrawn anchors, non-additive 525→557 summary and withdrawn 495→499 row are not candidate records. The 80→81 and 192→192 transitions remain blocked.
-- This is a proposal only; the frozen schema and 29 approved writers remain unchanged. The 22 December inventory regression tests are in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`; they validate the audit CSV's structure and arithmetic, not P-record construction or migration.
+- This is a proposal only; the frozen schema and 29 approved writers remain unchanged. The 22 December inventory regression tests are in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`; they validate the audit CSV's structure and arithmetic, not P-record construction or migration. A separate read-only endpoint candidate matrix lists numeric matches for all 203 transitions; it does not resolve identities or choose graph edges.
 
 ## Latest verified evidence
 

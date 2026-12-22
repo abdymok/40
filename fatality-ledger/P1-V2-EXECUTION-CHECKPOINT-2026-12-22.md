@@ -26,7 +26,7 @@ Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 re
 - No IDs allocated; no candidate P records generated. `p_contribution` remains blocked.
 - Four maintainer decisions are requested in the proposal: publication-series ID, separate UUIDv4 allocation manifests, pinned source-row identity rule, and row-disposition/semantic rules.
 - Known non-candidates: two withdrawn anchors (500/502), approximate `≈80` anchor, non-additive 525→557 summary, withdrawn 495→499 row. The 80→81 and 192→192 transitions remain blocked pending endpoint/semantic resolution.
-- The P-family proposal remains read-only and unapproved. Full push #3749 validated its documentation-only commit at 122/122; PR validation #3750 passed; backup #8710 succeeded. The subsequent inventory-regression-test commit is validated by full push #3751 (122/122), PR validation #3752 and backup #8711. No P-family IDs or candidate records were generated.
+- The P-family proposal remains read-only and unapproved. Full push #3749 validated the documentation-only proposal commit at 122/122; PR validation #3750 passed; backup #8710 succeeded. Inventory regression tests were added in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`; full push #3751 passed 122/122, PR validation #3752 passed and backup #8711 succeeded. The read-only endpoint candidate matrix is now committed; its numeric matches are not identity decisions. No P-family IDs or candidate records were generated.
 
 ### Gate state
 - G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for 866 URL-only metadata references; do not fabricate preserved source versions or links.

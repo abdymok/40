@@ -19,7 +19,7 @@ This matrix enumerates every numeric-total match that could be relevant to the `
 - Rows with at least one transition-destination match: 201.
 - Rows with both anchor and transition-destination matches: 17.
 
-The two rows with no exact numeric predecessor match are 80→81 (the source anchor is approximate `≈80`, not exact 80) and 192→192 (no matching anchor or earlier transition destination). Both remain blocked.
+Two rows have no earlier predecessor in source-row order, but their numeric-match profiles differ. The 80→81 row has no exact numeric `from_total` match anywhere in the inventory because the only relevant anchor is approximate `≈80`. The 192→192 row has no earlier anchor or transition destination; the matrix does show a matching destination at later source row 222. That later row cannot be treated as its predecessor. Both remain blocked pending source-evidence resolution.
 
 ## Interpretation limits
 

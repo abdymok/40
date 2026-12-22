@@ -44,10 +44,11 @@ class MappingCardinalityContractTests(unittest.TestCase):
         self.assertEqual(code, 0, result["issues"])
         self.assertEqual(result["mapping_count"], 50)
         self.assertEqual(result["role_counts"], {
-            "field_capture": 44,
+            "field_capture": 28,
             "collection_expansion": 2,
-            "expanded_record_field_capture": 2,
+            "expanded_record_field_capture": 1,
             "parent_array_grouping_assertion": 2,
+            "source_projection_assertion": 17,
         })
         self.assertEqual(result["mapping_execution"], "NOT_RUN")
         self.assertFalse(result["target_generation_authorized"])
@@ -58,13 +59,15 @@ class MappingCardinalityContractTests(unittest.TestCase):
         import json
         plan = json.loads(DEFAULT_PLAN.read_text(encoding="utf-8"))
         rows = {row["mapping_id"]: row for row in plan["mappings"]}
-        self.assertEqual(rows["LMAP-031"]["candidate_target_record_family"], "incident")
-        self.assertEqual(rows["LMAP-032"]["candidate_target_record_family"], "incident")
-        self.assertEqual(rows["LMAP-031"]["candidate_target_field_path"], "/legacy_field_captures")
-        self.assertEqual(rows["LMAP-032"]["candidate_target_field_path"], "/legacy_field_captures")
-        # Source-family /supports mappings are separate and must not cause a dual-write.
+        self.assertEqual(rows["LMAP-031"]["mapping_role"], "source_projection_assertion")
+        self.assertEqual(rows["LMAP-032"]["mapping_role"], "source_projection_assertion")
+        self.assertIsNone(rows["LMAP-031"]["candidate_target_field_path"])
+        self.assertIsNone(rows["LMAP-032"]["candidate_target_field_path"])
+        # Source-family /supports mappings are the sole target writers.
         self.assertEqual(rows["LMAP-048"]["candidate_target_record_family"], "source")
         self.assertEqual(rows["LMAP-049"]["candidate_target_record_family"], "source")
+        self.assertEqual(rows["LMAP-048"]["candidate_target_field_path"], "/legacy_field_captures")
+        self.assertEqual(rows["LMAP-049"]["candidate_target_field_path"], "/legacy_field_captures")
 
     def test_duplicate_emission_role_is_rejected(self):
         from scripts.check_p1_v2_mapping_cardinality_contract import DEFAULT_PLAN

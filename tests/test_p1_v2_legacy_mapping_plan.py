@@ -73,8 +73,8 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 0)
         self.assertEqual(sum(x["cardinality"] == "one_to_many_variable" for x in current["mappings"]), 2)
         self.assertEqual(sum(x["cardinality"] == "many_to_one" for x in current["mappings"]), 2)
-        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 50)
-        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 50)
+        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 31)
+        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 29)
         self.assertFalse(current["target_generation_authorized"])
         self.assertEqual(current["execution_status"], "NOT_RUN")
 
@@ -184,7 +184,9 @@ class LegacyMappingPlanTests(unittest.TestCase):
             "disposition": "provisional",
             "cardinality": "one_to_many_variable",
             "candidate_target_record_family": "revision_annotation",
-            "candidate_target_field": "legacy_revision_id",
+            "candidate_target_field": None,
+            "mapping_role": "collection_expansion",
+            "projection_write_policy": "EXPANSION_ONLY",
             "cardinality_rule": "expand_revision_history_elements_in_source_order",
             "justification": "One annotation per revision array element in original order.",
             "mapping_executed": False,
@@ -201,7 +203,9 @@ class LegacyMappingPlanTests(unittest.TestCase):
             "disposition": "provisional",
             "cardinality": "one_to_many_variable",
             "candidate_target_record_family": "revision_annotation",
-            "candidate_target_field": "legacy_revision_id",
+            "candidate_target_field": None,
+            "mapping_role": "collection_expansion",
+            "projection_write_policy": "EXPANSION_ONLY",
             "cardinality_rule": "sort_revisions_by_date_and_merge",
             "justification": "Invalid transformation rule.",
             "mapping_executed": False,
@@ -215,8 +219,12 @@ class LegacyMappingPlanTests(unittest.TestCase):
         row.update({
             "source_pointer_template": "/revision_history/*/source_ids/*",
             "cardinality": "many_to_one",
-            "candidate_target_record_family": "revision_annotation",
-            "candidate_target_field": "legacy_source_ids_raw",
+            "candidate_target_record_family": None,
+            "candidate_target_field": None,
+            "mapping_role": "parent_array_grouping_assertion",
+            "projection_write_policy": "ASSERT_ONLY",
+            "canonical_mapping_plan_id": "LMAP-021",
+            "asserts_parent_mapping_plan_id": "LMAP-021",
             "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal",
             "justification": "Raw source-ID array elements are grouped in original ordinal order; no typed evidence links are created.",
         })

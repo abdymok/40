@@ -68,7 +68,8 @@ class MappingTargetPathTests(unittest.TestCase):
         result, code = run(plan_path)
         self.assertEqual(code, 0, result["issues"])
         self.assertEqual(result["mapping_count"], 50)
-        self.assertEqual(result["target_paths_resolved"], 50)
+        self.assertEqual(result["target_paths_resolved"], 29)
+        self.assertEqual(result["non_field_write_rows"], 21)
         self.assertEqual(result["mapping_approval_status"], "NOT_APPROVED")
         self.assertFalse(result["target_generation_authorized"])
 

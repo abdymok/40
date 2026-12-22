@@ -13,9 +13,9 @@ DEFAULT_PLAN = Path("fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-prop
 EXPECTED = {
     "LMAP-012": ("collection_expansion", "incident", "/revision_history", "revision_annotation", "one_to_many_variable", "expand_revision_history_elements_in_source_order"),
     "LMAP-024": ("collection_expansion", "incident", "/sources", "source", "one_to_many_variable", "expand_source_objects_in_source_order_without_url_deduplication"),
-    "LMAP-022": ("parent_array_grouping_assertion", "incident", "/revision_history/*/source_ids/*", "revision_annotation", "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
-    "LMAP-042": ("parent_array_grouping_assertion", "revision", "/source_ids/*", "revision_annotation", "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
-    "LMAP-013": ("expanded_record_field_capture", "incident", "/revision_history/*", "revision_annotation", "one_to_one", None),
+    "LMAP-022": ("parent_array_grouping_assertion", "incident", "/revision_history/*/source_ids/*", None, "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
+    "LMAP-042": ("parent_array_grouping_assertion", "revision", "/source_ids/*", None, "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
+    "LMAP-013": ("source_projection_assertion", "incident", "/revision_history/*", None, "one_to_one", None)
     "LMAP-025": ("expanded_record_field_capture", "incident", "/sources/*", "source", "one_to_one", None),
     "LMAP-031": ("field_capture", "incident", "/sources/*/supports", "incident", "one_to_one", None),
     "LMAP-032": ("field_capture", "incident", "/sources/*/supports/*", "incident", "one_to_one", None),
@@ -66,21 +66,21 @@ def verify(plan: dict[str, Any]) -> dict[str, Any]:
         if row.get("mapping_executed") is not False:
             add("CARD-006", f"/mappings/{mapping_id}/mapping_executed", "Mapping must remain unexecuted.")
 
-    for expansion_id, member_id in (("LMAP-012", "LMAP-013"), ("LMAP-024", "LMAP-025")):
+    for expansion_id, member_id in (("LMAP-012", "LMAP-039"), ("LMAP-024", "LMAP-025")):
         expansion, member = by_id.get(expansion_id), by_id.get(member_id)
         if expansion and member:
             if expansion.get("candidate_target_record_family") != member.get("candidate_target_record_family"):
-                add("CARD-007", f"/mappings/{member_id}", "Member field capture must target the collection's expanded record family.")
-            if member.get("mapping_role") != "expanded_record_field_capture":
-                add("CARD-008", f"/mappings/{member_id}/mapping_role", "Member mapping must describe fields on the expanded record, not emit another record.")
+                add("CARD-007", f"/mappings/{member_id}", "Canonical identity writer must target the collection's expanded record family.")
+            if member.get("mapping_role") not in {"field_capture", "expanded_record_field_capture"}:
+                add("CARD-008", f"/mappings/{member_id}/mapping_role", "Expanded child identity must have one canonical field writer.")
 
-    for grouping_id, parent_id in (("LMAP-022", "LMAP-021"), ("LMAP-042", "LMAP-041")):
-        grouping, parent = by_id.get(grouping_id), by_id.get(parent_id)
+    for grouping_id in ("LMAP-022", "LMAP-042"):
+        grouping, parent = by_id.get(grouping_id), by_id.get("LMAP-041")
         if grouping and parent:
-            if grouping.get("candidate_target_field_path") != parent.get("candidate_target_field_path"):
-                add("CARD-009", f"/mappings/{grouping_id}", "Nested item grouping must reconcile to the parent array capture destination.")
-            if grouping.get("mapping_role") != "parent_array_grouping_assertion":
-                add("CARD-010", f"/mappings/{grouping_id}/mapping_role", "Nested items must be an ordinal-preservation assertion, not an independent output.")
+            if grouping.get("candidate_target_field_path") is not None:
+                add("CARD-009", f"/mappings/{grouping_id}", "Nested item grouping must not write a second copy of the parent array.")
+            if grouping.get("mapping_role") != "parent_array_grouping_assertion" or grouping.get("asserts_parent_mapping_plan_id") != "LMAP-041":
+                add("CARD-010", f"/mappings/{grouping_id}/mapping_role", "Nested items must be no-write ordinal assertions against canonical parent capture LMAP-041.")
 
     role_counts: dict[str, int] = {}
     for row in rows:

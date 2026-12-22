@@ -90,13 +90,25 @@ def verify(
 
     mappings = plan.get("mappings", [])
     resolved = 0
+    non_field_write_rows = 0
+    no_field_write_roles = {"collection_expansion", "parent_array_grouping_assertion", "source_projection_assertion"}
     for index, row in enumerate(mappings):
         base = f"/mappings/{index}"
         if not isinstance(row, dict):
             add("TARGET_PATH-008", base, "Mapping row must be an object.")
             continue
+        role = row.get("mapping_role")
         family = row.get("candidate_target_record_family")
         pointer = row.get("candidate_target_field_path")
+        if role in no_field_write_roles:
+            non_field_write_rows += 1
+            if row.get("candidate_target_field") is not None or pointer is not None:
+                add("TARGET_PATH-014", base, "No-write assertion/expansion rows must not carry candidate target field pointers.")
+            if role != "collection_expansion" and family is not None:
+                add("TARGET_PATH-015", base + "/candidate_target_record_family", "Assertion rows must not claim a target record family.")
+            if role == "collection_expansion" and not isinstance(family, str):
+                add("TARGET_PATH-016", base + "/candidate_target_record_family", "Expansion rows must identify the destination record family.")
+            continue
         tokens = decode_pointer(pointer)
         if tokens is None:
             add("TARGET_PATH-009", base + "/candidate_target_field_path", "Candidate target field path must be a non-root RFC 6901 pointer without wildcards or append tokens.")
@@ -125,6 +137,7 @@ def verify(
         "state": "PASS" if not issues else "FAIL",
         "mapping_count": len(mappings) if isinstance(mappings, list) else 0,
         "target_paths_resolved": resolved,
+        "non_field_write_rows": non_field_write_rows,
         "issue_count": len(issues),
         "issues": issues,
         "target_schema_status": "PROPOSED",

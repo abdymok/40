@@ -31,6 +31,8 @@ MANY_TO_ONE_RAW_GROUP_RULES = {
 }
 PUBLICATION_TIME_RULES = {("incident", "/sources/*/published_at"), ("source", "/published_at")}
 PUBLICATION_RAW_CAPTURE_RULE = "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation"
+ALLOWED_MAPPING_ROLES = {"field_capture", "collection_expansion", "expanded_record_field_capture", "parent_array_grouping_assertion", "source_projection_assertion"}
+NO_FIELD_WRITE_ROLES = {"collection_expansion", "parent_array_grouping_assertion", "source_projection_assertion"}
 
 
 def _is_nonempty_string(value: Any) -> bool:
@@ -168,6 +170,25 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
 
         candidate_family = row.get("candidate_target_record_family")
         candidate_field = row.get("candidate_target_field")
+        mapping_role = row.get("mapping_role", "field_capture")
+        if mapping_role not in ALLOWED_MAPPING_ROLES:
+            add("MAP-060", base + "/mapping_role", "mapping_role must be one of the registered proposal-only roles")
+        if mapping_role in NO_FIELD_WRITE_ROLES and (candidate_field is not None or row.get("candidate_target_field_path") is not None):
+            add("MAP-061", base, "assertion and collection-expansion rows must not declare a candidate target field or field path")
+        if mapping_role == "source_projection_assertion":
+            if candidate_family is not None or not _is_nonempty_string(row.get("canonical_mapping_plan_id")) or row.get("projection_write_policy") != "ASSERT_ONLY":
+                add("MAP-062", base, "source projection assertion must have no target family and must reference its canonical mapping with ASSERT_ONLY policy")
+        elif mapping_role == "parent_array_grouping_assertion":
+            if candidate_family is not None or not _is_nonempty_string(row.get("canonical_mapping_plan_id")) or not _is_nonempty_string(row.get("asserts_parent_mapping_plan_id")) or row.get("projection_write_policy") != "ASSERT_ONLY":
+                add("MAP-063", base, "parent-array grouping assertion must be no-write and identify its canonical parent capture")
+        elif mapping_role == "collection_expansion":
+            if not _is_nonempty_string(candidate_family) or row.get("projection_write_policy") != "EXPANSION_ONLY":
+                add("MAP-064", base, "collection expansion must identify its destination record family and use EXPANSION_ONLY")
+        elif mapping_role in {"field_capture", "expanded_record_field_capture"}:
+            if not _is_nonempty_string(candidate_family) or not _is_nonempty_string(candidate_field):
+                add("MAP-065", base, "field-writing mappings require a target record family and target field")
+            if row.get("projection_write_policy") not in (None, "CANONICAL_WRITE"):
+                add("MAP-066", base, "field-writing mappings may only use CANONICAL_WRITE or no projection policy")
         if disposition == "unmapped_exception":
             if cardinality != "unmapped":
                 add("MAP-029", base + "/cardinality", "unmapped exception must use unmapped cardinality")
@@ -211,8 +232,12 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
                 groups.setdefault(group, []).append(row)
         elif cardinality == "one_to_many_variable":
             expected = DYNAMIC_EXPANSION_RULES.get(pointer)
-            if not expected or candidate_family != expected[0] or candidate_field != expected[1] or row.get("cardinality_rule") != expected[2]:
-                add("MAP-057", base, "variable one-to-many requires the exact registered collection expansion rule and target")
+            if mapping_role == "collection_expansion":
+                valid_expansion = bool(expected) and candidate_family == expected[0] and candidate_field is None and row.get("cardinality_rule") == expected[2]
+            else:
+                valid_expansion = bool(expected) and candidate_family == expected[0] and candidate_field == expected[1] and row.get("cardinality_rule") == expected[2]
+            if not valid_expansion:
+                add("MAP-057", base, "variable one-to-many requires the exact registered collection expansion rule and destination family")
             if any(k in row for k in ("destination_group_id", "destination_count", "destination_index")):
                 add("MAP-043", base, "variable one-to-many uses its cardinality_rule, not fixed destination group metadata")
         elif cardinality != "many_to_one" and not ((family, pointer) in PUBLICATION_TIME_RULES and row.get("cardinality_rule") == PUBLICATION_RAW_CAPTURE_RULE) and any(k in row for k in ("destination_group_id", "destination_count", "destination_index", "cardinality_rule")):
@@ -220,8 +245,12 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
 
         if cardinality == "many_to_one":
             expected_group = MANY_TO_ONE_RAW_GROUP_RULES.get((family, pointer))
-            if not expected_group or candidate_family != expected_group[0] or candidate_field != expected_group[1] or row.get("cardinality_rule") != expected_group[2]:
-                add("MAP-044", base + "/cardinality", "many-to-one is permitted only for the exact registered raw-array grouping rule; semantic aggregation remains blocked")
+            if mapping_role == "parent_array_grouping_assertion":
+                valid_group = bool(expected_group) and candidate_family is None and candidate_field is None and row.get("cardinality_rule") == expected_group[2]
+            else:
+                valid_group = bool(expected_group) and candidate_family == expected_group[0] and candidate_field == expected_group[1] and row.get("cardinality_rule") == expected_group[2]
+            if not valid_group:
+                add("MAP-044", base + "/cardinality", "many-to-one is permitted only for the exact registered raw-array grouping assertion; semantic aggregation remains blocked")
         elif cardinality not in {"one_to_many_variable", "many_to_one"} and not ((family, pointer) in PUBLICATION_TIME_RULES and row.get("cardinality_rule") == PUBLICATION_RAW_CAPTURE_RULE) and row.get("cardinality_rule") is not None:
             add("MAP-043", base + "/cardinality_rule", "cardinality_rule is valid only for a registered variable one-to-many, raw-array many-to-one, or publication-time raw-capture rule")
 

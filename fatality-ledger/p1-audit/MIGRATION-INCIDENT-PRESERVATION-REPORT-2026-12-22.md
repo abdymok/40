@@ -50,7 +50,7 @@ All current revision source references resolve to a source ID in the current inc
 ## 4. D/A/P separation
 
 - D: 659 at baseline; 666 at current main, independently summed from both JSON and CSV.
-- P: the last separately pinned public-minimum checkpoint remains 609 through 20 December 2026, supported by the P-608/609 bridge and crosswalk. No later P checkpoint is inferred from the five additions or the D increase.
+- P: the historical export checkpoint is 608 and the migration-contract checkpoint is 609 through 20 December, both separately pinned. Current main's Method page and chronology dashboard subsequently publish P=616 through 21 December. The structured P inventory still ends at 609; the 609→616 page claim is published but its row-level crosswalk is pending. The +7 consists of Artur Avagyan (+1) and six deaths in four incidents on 21 December; the disputed third Sloviansk utility worker is excluded. Do not treat the five incident additions as a fully reconciled P crosswalk until those rows are itemized.
 - A: NOT_COMPUTED. No accepted-contribution total is inferred from D or P.
 
 The five new incidents do not automatically enter P. Their P treatment requires a separate checkpoint/evidence decision. No balancing adjustment or retroactive inference is applied.
@@ -60,3 +60,8 @@ The five new incidents do not automatically enter P. Their P treatment requires 
 The comparison uses exact incident IDs as identity keys and compares every JSON field and every CSV column for each shared ID. Source and revision IDs are collected across the entire embedded graph; duplicates and dangling revision-to-source references are counted explicitly. Both export representations are compared independently.
 
 This is a two-snapshot preservation comparison, not a complete migration dry-run. It does not establish v2 target mapping, every source/revision semantic disposition, the ten-report package, production append-only storage, D/A/P operation non-mutation, rollback or release readiness. Independent review remains pending. The source pin must be refreshed to the exact then-current commit before any migration dry-run.
+
+
+## Subsequent current-main P publication
+
+The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec. The chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616. The current P checkpoint inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and ends at 608→609. This is a publication-to-crosswalk gap, not a reason to erase either figure. D=666 remains verified; A remains NOT_COMPUTED.

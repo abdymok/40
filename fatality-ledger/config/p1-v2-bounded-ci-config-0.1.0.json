@@ -18,7 +18,8 @@
     "canonical_json_digest_profile_fixture_checks",
     "validation_run_report_digest_computation",
     "source_relationship_assessment_semantic_subset",
-    "tranche_two_ledger_semantic_subset"
+    "tranche_two_ledger_semantic_subset",
+    "incident_identity_merge_split_semantic_subset"
   ],
   "checks_required": [
     "input_pin_integrity",
@@ -38,7 +39,8 @@
     "canonical_json_digest_profile_fixture_execution",
     "validation_run_report_digest_computation",
     "source_relationship_assessment_semantic_subset_execution",
-    "tranche_two_ledger_semantic_subset_execution"
+    "tranche_two_ledger_semantic_subset_execution",
+    "incident_identity_merge_split_semantic_subset_execution"
   ],
   "checks_not_run": [
     "full_cross_record_reference_resolution",
@@ -61,12 +63,14 @@
   "fixed_source_paths": [
     ".github/workflows/validate-fatality-ledger.yml",
     "fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json",
+    "fatality-ledger/fixtures/incident-identity-contract/identity-merge-split-record-fixtures-v0.1.0-proposed.json",
     "fatality-ledger/incident-ledger.csv",
     "fatality-ledger/incidents.json",
     "requirements-v2-validation.txt",
     "scripts/build_p1_v2_bounded_validation_report.py",
     "scripts/check_p1_v2_canonical_json_digest_fixtures.py",
     "scripts/check_p1_v2_cross_record_references.py",
+    "scripts/check_p1_v2_incident_identity_semantics.py",
     "scripts/check_p1_v2_issue_vocabulary_fixtures.py",
     "scripts/check_p1_v2_json_pointer_fixtures.py",
     "scripts/check_p1_v2_source_relationship_assessment_semantics.py",
@@ -79,6 +83,7 @@
     "tests/test_p1_v2_bounded_validation_report.py",
     "tests/test_p1_v2_canonical_json_digest.py",
     "tests/test_p1_v2_cross_record_references.py",
+    "tests/test_p1_v2_incident_identity_semantics.py",
     "tests/test_p1_v2_issue_vocabulary_fixtures.py",
     "tests/test_p1_v2_json_pointer_fixtures.py",
     "tests/test_p1_v2_source_relationship_assessment_semantics.py",

@@ -201,5 +201,6 @@
         }
       ]
     }
-  ]
+  ],
+  "exclusion_reason": "These scenarios compare before_records and after_records snapshots; the dedicated append-only semantic checker evaluates them. They are not single-record JSON Schema fixtures."
 }

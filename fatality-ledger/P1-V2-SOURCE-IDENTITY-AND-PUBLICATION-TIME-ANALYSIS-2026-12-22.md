@@ -4,7 +4,7 @@ Status: READ-ONLY ANALYSIS / PROPOSED POLICY OPTIONS ONLY
 Legacy source snapshot commit: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`  
 Legacy file: `fatality-ledger/incidents.json`  
 Legacy file blob: `d3d14459599ef778f5c869629a47695444918567`  
-Target source schema blob: `8ea36a7f6837c558fd78be6063ed700040e898c4`  
+Target source schema blob: `a5c95cc494c17bb01fbb28fd1baedce0deb62350`  
 Target timing schema: `fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json`  
 Target schema pins remain PROPOSED, not approved.
 

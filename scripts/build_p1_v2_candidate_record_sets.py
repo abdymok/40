@@ -96,6 +96,11 @@ def build_candidate_sets(
     }
     if len(incident_map) != 291 or len(source_map) != 866 or len(revision_map) != 375 or len(legacy_mapping_map) != 1732:
         raise CandidateBuildError("one or more committed identity manifests have incomplete populations")
+    incident_target_ids = set(incident_map.values())
+    source_target_ids = {r["target_source_id"] for r in source_ids["rows"]}
+    if any(r["target_incident_entity_id"] not in incident_target_ids or r["target_source_id"] not in source_target_ids
+           for r in legacy_mapping_ids["rows"]):
+        raise CandidateBuildError("legacy mapping identity manifest contains unresolved incident/source target IDs")
 
     raw_incidents = {r["legacy_incident_id"]: r for r in incident_capture["incident_rows"]}
     raw_sources = {r["legacy_source_id"]: r for r in incident_capture["source_rows"]}
@@ -289,9 +294,6 @@ def validate_and_write(
         raise CandidateBuildError("candidate target IDs are missing or duplicated")
     if any(r["incident_id"] not in incident_ids for r in sets["revision_annotations"]):
         raise CandidateBuildError("revision annotation references an unknown incident")
-    if any(r["target_incident_entity_id"] not in incident_ids or r["target_source_id"] not in source_ids
-           for r in sets["legacy_mappings"]):
-        raise CandidateBuildError("unexpected unresolved cross-record identity")
     if any(r["current_version_id"] is not None for r in sets["sources"]):
         raise CandidateBuildError("source current_version_id must remain null without a preserved source version")
     if any(r["record_type"] == "timing_assertion" for family in sets.values() for r in family):

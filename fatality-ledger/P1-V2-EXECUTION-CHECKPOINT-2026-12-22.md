@@ -3,14 +3,14 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Last verified code checkpoint:** `ca147a119d391988ed6ca3d1d99463c2fb2a9d89`
+**Last verified code checkpoint:** `65d0494ed036f08713d16b8d867e706133edae23`
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2294**: passed, all 31 workflow stages.
-- GitLab backup run **#7785**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17501869538`.
-- Artifact SHA-256: `a461e66f3618c6a9ab0fe94b0595d1f72a91be1f3ae0e3888f82941a2000f2e9`.
+- GitHub Actions validation run **#2309**: passed, all 31 workflow stages.
+- GitLab backup run **#7802**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17502969001`.
+- Artifact SHA-256: `7111f2789eba6bfc8e83fbfe57e5fce395111ba2cf712b19f5dd291b54c5af7b`.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 
 ## Executed bounded work
@@ -26,8 +26,11 @@
 9. Incident identity merge/split cardinality and allocation checks.
 10. Incident identity decision supersession lineage: missing predecessors, preserved predecessor status, duplicate IDs, branching and cycles.
 11. Claim and claim-assessment lineage checks, keeping claim supersession distinct from assessment supersession.
-12. Synthetic append-only snapshot comparison: six scenarios, six expected outcomes matched (two PASS, four REJECT).
-13. Bounded validation-run report generation, schema validation and artifact upload.
+12. Synthetic append-only snapshot comparison: 13 scenarios, 13 expected outcomes matched (six PASS, seven REJECT), covering claims, claim assessments, source versions, source assessments, source relationships and source observations.
+13. Source version lineage: same-source predecessor checks, source ownership of current-version pointers, branch and cycle rejection.
+14. Source relationship lineage: source-pair and relationship-proposition continuity, branch and cycle rejection.
+15. Source assessment lineage: dimension, subject and scope continuity, branch and cycle rejection, with predecessor status preserved.
+16. Bounded validation-run report generation, schema validation and artifact upload.
 
 The identity-allocation regression tests additionally cover explicit unallocation with a reason, successor membership, shared application rationale and duplicate target allocation. The append-only snapshot suite rejects deletion, duplicate identity and changes to prior claim/assessment/identity records.
 
@@ -36,6 +39,8 @@ Supersession is represented by a new record's explicit predecessor reference. Th
 ## Important interpretation
 
 A green bounded CI run means the implemented checks and registered scenarios passed. It does **not** certify the full v2 system or authorize migration, production writes, publication changes, merge or release.
+
+Latest bounded inventories: 37 fixture packs, 367 scenarios discovered and 469 embedded record instances structurally checked; 23 scenarios remain excluded from structural grading and 14 negative structural cases are not graded. The cross-record resolver evaluated 91 fixture scenarios (89 PASS, two BLOCKED). Source relationship/assessment/lineage semantics evaluated 30 scenarios (11 PASS, 19 REJECT). The append-only snapshot suite evaluated 13 scenarios (six PASS, seven REJECT).
 
 The validation report remains overall **BLOCKED** while the following gates remain unexecuted:
 
@@ -51,9 +56,9 @@ Fixtures that lack record-bearing payloads, transitional exclusions and cases re
 
 ## Next work — continue in this order
 
-1. Extend the resolver to a pinned whole-dataset graph, with explicit handling of external incident IDs and legitimate cross-scenario references.
-2. Extend synthetic append-only snapshots to more record families, then build production append-only storage/history verification for claims, assessments, source versions and identity decisions.
-3. Add integration-level D/A/P non-mutation tests for identity, claim and reassessment operations.
+1. Extend the resolver from per-fixture graphs to a pinned whole-dataset graph, with explicit handling of external incident IDs and legitimate cross-scenario references.
+2. Build production append-only storage/history verification for claims, assessments, source versions, relationships and identity decisions; synthetic snapshot checks are not storage proof.
+3. Add integration-level D/A/P non-mutation tests for identity, claim, source reassessment and correction operations.
 4. Convert the remaining record-bearing gaps into executable fixtures; retain NOT_RUN for unimplemented contracts.
 5. Reconcile the closure-gap assessment and traceability matrix against actual test evidence.
 6. Obtain independent review and complete migration/release gates before any reconsideration of Decision 32.

@@ -25,6 +25,9 @@ class TargetTransformationCatalogTests(unittest.TestCase):
  def test_url_alone_is_not_evidence(self):
   self.catalog["mappings"][0]["evidence_refs"][0]={"locator_type":"url","locator_value":"https://example.test/source"}
   self.assertIn("TSC-017",self.codes())
+ def test_source_evidence_commit_must_match_pinned_snapshot(self):
+  self.catalog["mappings"][0]["evidence_refs"][0]["locator_value"]="0"*40
+  self.assertIn("TSC-017",self.codes())
  def test_artifact_evidence_requires_sha256(self):
   self.catalog["mappings"][0]["evidence_refs"][1]["content_digest"]="not-a-digest"
   self.assertIn("TSC-017",self.codes())

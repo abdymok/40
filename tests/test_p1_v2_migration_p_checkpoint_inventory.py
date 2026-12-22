@@ -97,5 +97,88 @@ class TestPCheckpointInventory(unittest.TestCase):
         self.assertEqual(aggregate[0]["increment"], "10")
 
 
+class TestPCheckpointInventoryCurrentExtension(unittest.TestCase):
+    """Pin structural facts for the 22 December extension; no migration is executed."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.inventory = read_csv("P-CHECKPOINT-INVENTORY-2026-12-22.csv")
+        cls.anchors = [row for row in cls.inventory if row["row_type"] == "checkpoint_anchor"]
+        cls.transitions = [row for row in cls.inventory if row["row_type"] == "transition"]
+        cls.corrections = [row for row in cls.inventory if row["row_type"] == "correction"]
+
+    def test_extension_row_shape_and_cardinality(self):
+        self.assertEqual(len(self.inventory), 227)
+        self.assertEqual(
+            {
+                "checkpoint_anchor": len(self.anchors),
+                "transition": len(self.transitions),
+                "correction": len(self.corrections),
+            },
+            {"checkpoint_anchor": 23, "transition": 203, "correction": 1},
+        )
+        expected_fields = {
+            "row_type", "date", "as_of_date", "from_total", "to_total", "increment",
+            "incident_ids", "source_status", "reconciliation_status", "evidence_reference", "notes",
+        }
+        self.assertTrue(all(set(row) == expected_fields for row in self.inventory))
+
+    def test_all_numeric_transition_arithmetic_reconciles(self):
+        self.assertEqual(len(self.transitions), 203)
+        for row in self.transitions:
+            self.assertTrue(row["from_total"].isdigit(), row)
+            self.assertTrue(row["to_total"].isdigit(), row)
+            self.assertTrue(row["increment"].lstrip("-").isdigit(), row)
+            self.assertEqual(
+                int(row["to_total"]) - int(row["from_total"]),
+                int(row["increment"]),
+                row,
+            )
+
+    def test_approximate_and_withdrawn_anchors_are_preserved_as_such(self):
+        approximate = [row for row in self.anchors if "≈" in row["to_total"]]
+        self.assertEqual(len(approximate), 1)
+        self.assertEqual(approximate[0]["to_total"], "≈80")
+        withdrawn = [row for row in self.anchors if row["reconciliation_status"] == "withdrawn"]
+        self.assertEqual({row["to_total"] for row in withdrawn}, {"500", "502"})
+
+    def test_non_additive_and_withdrawn_transition_rows_are_not_conflated(self):
+        summaries = [row for row in self.transitions if row["source_status"] == "aggregate_checkpoint_summary"]
+        self.assertEqual(len(summaries), 1)
+        self.assertEqual(
+            (summaries[0]["from_total"], summaries[0]["to_total"], summaries[0]["increment"]),
+            ("525", "557", "32"),
+        )
+        withdrawn = [row for row in self.transitions if row["reconciliation_status"] == "withdrawn"]
+        self.assertEqual(len(withdrawn), 1)
+        self.assertEqual(
+            (withdrawn[0]["from_total"], withdrawn[0]["to_total"], withdrawn[0]["increment"]),
+            ("495", "499", "4"),
+        )
+
+    def test_unmatched_public_addition_remains_explicit(self):
+        rows = [
+            row for row in self.transitions
+            if row["reconciliation_status"] == "unmatched_public_addition"
+        ]
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(
+            (rows[0]["from_total"], rows[0]["to_total"], rows[0]["increment"]),
+            ("517", "518", "1"),
+        )
+        self.assertFalse(rows[0]["incident_ids"].strip())
+
+    def test_separate_stage_336_correction_is_preserved(self):
+        self.assertEqual(len(self.corrections), 1)
+        row = self.corrections[0]
+        self.assertEqual(
+            (row["from_total"], row["to_total"], row["increment"]),
+            ("502", "498", "-4"),
+        )
+        self.assertIn("Stage 336", row["source_status"])
+
+
+
+
 if __name__ == "__main__":
     unittest.main()

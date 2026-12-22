@@ -101,7 +101,7 @@ class IssueVocabularyAppendOnlyStore:
         if record.get("record_type") != "vocabulary_release_manifest":
             raise ValueError("expected vocabulary_release_manifest")
         digest = record.get("content_hash")
-        if require_digest and not verify_record_digest(record, ("/sequence",)):
+        if require_digest and not verify_record_digest(record):
             raise ValueError("frozen vocabulary release requires a valid content digest")
         if digest is not None and not verify_record_digest(record):
             raise ValueError("vocabulary release content digest mismatch")
@@ -157,7 +157,7 @@ class IssueVocabularyAppendOnlyStore:
         if record["sequence"] != expected_sequence or record.get("prior_event_id") != expected_prior:
             raise ValueError("issue event must append to the exact contiguous predecessor chain")
         event_hash = record.get("event_hash")
-        if event_hash is not None and not verify_record_digest(record):
+        if event_hash is not None and not verify_record_digest(record, ("/sequence",)):
             raise ValueError("issue event digest mismatch")
         self.connection.execute(
             "INSERT INTO issue_events(issue_event_id,issue_id,sequence,event_kind,vocabulary_release_id,prior_event_id,event_hash,payload_json) VALUES(?,?,?,?,?,?,?,?)",
@@ -218,7 +218,7 @@ class IssueVocabularyAppendOnlyStore:
             if row["sequence"] != expected_sequence or row["prior_event_id"] != expected_prior:
                 return False
             record = json.loads(row["payload_json"])
-            if record.get("event_hash") is not None and not verify_record_digest(record):
+            if record.get("event_hash") is not None and not verify_record_digest(record, ("/sequence",)):
                 return False
         return bool(rows)
 

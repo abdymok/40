@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable specification snapshot: commit `c86ced115b8318a8fe98dbae186ab5312e4619f0`.
-- GitHub Actions validation run #2405 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7900 for that exact commit: passed.
-- Validation artifact ID `17506669263`; SHA-256 `2be8fe31aaada77ab7c944b0071f42719a8dacbf48ee1b50a7c1d05ea4f17cfd`.
+- Latest reviewable specification snapshot: commit `c3e6a072fdb66087d0d5e4b721a8f37a3ef29af4`.
+- GitHub Actions validation run #2407 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7901 for that exact commit: passed.
+- Validation artifact ID `17505804922`; SHA-256 `341ca9ab7238cea87dbf13983adb974ed9ff7372c5e6d11d61447f4a73f5f10e`.
 
 ### Requested independent delta review
 
@@ -161,3 +161,8 @@ The bounded issue/vocabulary checker now compares the event-replayed state to th
 ## 20. Decision 128 publication-time authority reconciliation — 22 December 2026
 
 The shared-infrastructure proposal had retained stale language that publication-time authority remained undecided and suggested source-level publication_time_claim_id / publication_time_status fields. The latest snapshot withdraws those source-level fields and records the approved claim-only model: publication_time claim plus timing_assertion, exact claim-source links to source versions/locators, and read-only display projection only when unambiguous. This is a documentation/specification correction; no production fields or public outputs were changed.
+
+
+## 21. Decision 128 claim-only authority documentation reconciliation — 22 December 2026
+
+The shared infrastructure proposal and closure assessment now consistently state that publication time is claim-only under Decision 128. Source-level publication_time_claim_id / publication_time_status additions are withdrawn; canonical v2 source records do not carry independently writable published_at / published_date. This is a documentation/specification correction only; legacy production fields and public outputs remain unchanged. Exact timing/reference typing and deterministic display-projection implementation remain open.

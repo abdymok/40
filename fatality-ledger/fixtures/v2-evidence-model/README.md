@@ -277,3 +277,8 @@ Latest verified implementation: commit 47e2062aa9fdc0fda49cb2f052a0cf2361b41a2e;
 The Decision 157 semantic checker now replays each synthetic issue event chain into the materialized issue record and checks the current projection fields, including status, materiality, affected gates, unresolved question, next action, accumulated evidence references, resolution fields and terminal event ID. IVOC-019 rejects a projection whose materiality conflicts with the opening event. The issue/vocabulary pack now contains 19 scenarios; all 19 expected outcomes matched (6 PASS, 11 REJECT, 2 BLOCK).
 
 Verified implementation commit 40cb1840aa22e2bb7d4953a9d88afc8c1de3de61; GitHub Actions #2403 and GitLab backup #7899 passed. Artifact ID 17507405813; SHA-256 73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d. Production whole-history replay and durable storage proof remain NOT_RUN.
+
+
+## Decision 128 publication-time authority clarification — 22 December 2026
+
+Decision 128 approved claim-only publication-time authority: no independently writable published_at or published_date fields in canonical v2 source records. Each publication-time assertion is a publication_time claim linked to a timing_assertion, with evidence through exact claim-source links and source versions. A displayed date is a read-only projection only when unambiguous. This approval does not authorize deletion or mutation of legacy production fields or public outputs. Exact reference typing and deterministic projection implementation remain open.

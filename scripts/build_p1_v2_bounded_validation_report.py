@@ -33,6 +33,7 @@ from scripts.check_p1_v2_canonical_json_digest_fixtures import run as run_canoni
 from scripts.p1_v2_digest import compute_record_digest
 from scripts.check_p1_v2_source_relationship_assessment_semantics import run as run_source_semantics
 from scripts.check_p1_v2_tranche_two_semantics import run as run_tranche_two
+from scripts.check_p1_v2_incident_identity_semantics import run as run_incident_identity
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -100,6 +101,8 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     source_semantics, source_semantics_code = run_source_semantics(Path("fatality-ledger/fixtures/v2-evidence-model"))
     tranche_two = run_tranche_two()
     tranche_two_code = 0 if not tranche_two.get("unexpected_outcomes") else 1
+    incident_identity = run_incident_identity()
+    incident_identity_code = 0 if incident_identity.get("expected_outcomes_matched") == incident_identity.get("fixtures_evaluated") and all(x.get("valid") for x in incident_identity.get("structural_results", [])) else 1
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -109,6 +112,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "canonical_json_digest": canonical_digest,
         "source_relationship_assessment_semantics": source_semantics,
         "tranche_two_semantics": tranche_two,
+        "incident_identity_semantics": incident_identity,
     }
     codes = {
         "structural": structural_code,
@@ -119,13 +123,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "canonical_json_digest": canonical_digest_code,
         "source_relationship_assessment_semantics": source_semantics_code,
         "tranche_two_semantics": tranche_two_code,
+        "incident_identity_semantics": incident_identity_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -206,6 +211,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     canonical_digest = checker_results["canonical_json_digest"]
     source_semantics = checker_results["source_relationship_assessment_semantics"]
     tranche_two = checker_results["tranche_two_semantics"]
+    incident_identity = checker_results["incident_identity_semantics"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((
@@ -370,6 +376,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "matched": canonical_digest["expected_outcomes_matched"],
             "outcome_counts": canonical_digest["outcome_counts"],
         },
+        "incident_identity_semantics": {"fixtures": incident_identity["fixtures_evaluated"], "matched": incident_identity["expected_outcomes_matched"], "outcome_counts": incident_identity["outcome_counts"], "structural_records_valid": incident_identity["structural_records_valid"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],
             "matched": source_semantics["expected_outcomes_matched"],

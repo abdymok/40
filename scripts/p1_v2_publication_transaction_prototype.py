@@ -247,7 +247,6 @@ class PublicationTransactionPrototype:
             raise PublicationProtocolError("cannot commit against an invalid publication event chain")
 
         try:
-        try:
             self.connection.execute("BEGIN IMMEDIATE")
             attempt = self.connection.execute(
                 "SELECT binding_json, artifact_sha256 FROM attempts WHERE attempt_id=?",

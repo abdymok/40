@@ -32,13 +32,30 @@ def verify(plan,catalog):
    refs=spec.get(field)
    if not isinstance(refs,list) or not refs:add("TSC-010",f"/mappings/{mid}/{field}","at least one pinned reference is required");continue
    for i,ref in enumerate(refs):
-    if not isinstance(ref,dict) or ref.get("locator_type") not in {"url","git_commit","archive_object","artifact"} or not isinstance(ref.get("locator_value"),str) or not ref["locator_value"]:add("TSC-011",f"/mappings/{mid}/{field}/{i}","reference requires a supported locator type and non-empty locator")
+    refpath=f"/mappings/{mid}/{field}/{i}"
+    if not isinstance(ref,dict) or ref.get("locator_type") not in {"url","git_commit","archive_object","artifact"} or not isinstance(ref.get("locator_value"),str) or not ref["locator_value"]:
+     add("TSC-011",refpath,"reference requires a supported locator type and non-empty locator");continue
+    locator=ref["locator_value"]
+    if field=="test_refs":
+     import re
+     if ref.get("locator_type")!="git_commit" or not re.fullmatch(r"[0-9a-f]{40}:.+",locator):
+      add("TSC-016",refpath,"test reference must pin a full 40-character commit SHA and repository-relative path")
+    else:
+     if ref.get("locator_type")=="url":
+      add("TSC-017",refpath,"a URL alone is not preserved-content evidence")
+     elif ref.get("locator_type")=="git_commit" and locator!=pin_commit:
+      add("TSC-017",refpath,"source evidence commit must equal the catalog's pinned legacy source commit")
+     elif ref.get("locator_type")=="artifact":
+      import re
+      if not re.fullmatch(r"github-actions-artifact:[0-9]+:.+",locator) or not isinstance(ref.get("content_digest"),str) or not re.fullmatch(r"[0-9a-f]{64}",ref["content_digest"]):
+       add("TSC-017",refpath,"artifact evidence requires an immutable artifact ID and 64-character SHA-256 digest")
   if spec.get("approval_status")!="NOT_APPROVED":add("TSC-012",f"/mappings/{mid}/approval_status","catalog cannot grant field approval")
   if spec.get("execution_status")!="NOT_RUN" or spec.get("target_record_generated") is not False:add("TSC-013",f"/mappings/{mid}","catalog cannot claim execution or target generation")
  boundary=catalog.get("approval_boundary",{})
  for key,value in (("all_mappings_provisional",True),("field_approval","NOT_GRANTED"),("mapping_execution","NOT_RUN"),("target_ids_allocated",False),("target_v2_records_generated",False),("production_data_mutated",False)):
   if boundary.get(key)!=value:add("TSC-014",f"/approval_boundary/{key}",f"must remain {value!r}")
  pin=catalog.get("source_pin",{})
+ pin_commit=pin.get("commit")
  if pin.get("commit")!="e2b1390884c56db3f3708ede7a8ff8482d1af8f6" or pin.get("git_blob_sha1")!="d3d14459599ef778f5c869629a47695444918567" or pin.get("sha256")!="64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba":add("TSC-015","/source_pin","source pin must match the approved legacy snapshot")
  return {"runner":"p1-v2-target-transformation-catalog","runner_version":"0.1.0-proposed","state":"PASS" if not issues else "FAIL","mapping_plan_writer_count":len(writers),"catalog_writer_count":len(specs),"no_write_rows_excluded":catalog.get("no_write_rows_excluded"),"issue_count":len(issues),"issues":issues,"field_approval":"NOT_GRANTED","mapping_execution":"NOT_RUN","target_records_generated":False,"production_data_mutated":False,"read_only":True}
 def main():

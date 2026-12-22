@@ -116,6 +116,55 @@ class CrossRecordReferenceTests(unittest.TestCase):
         self.assertEqual(result["state"], "PASS")
         self.assertEqual(result["finding_count"], 0)
 
+    def test_bare_id_reference_arrays_are_resolved(self):
+        unit_id = "funit_00000000-0000-4000-8000-000000000001"
+        cohort_id = "coh_00000000-0000-4000-8000-000000000001"
+        unit = {"record_type": "fatality_unit", "fatality_unit_id": unit_id}
+        cohort = {"record_type": "count_cohort", "cohort_id": cohort_id}
+        partition = {
+            "record_type": "count_partition",
+            "partition_id": "part_00000000-0000-4000-8000-000000000001",
+            "fatality_unit_refs": [unit_id],
+            "cohort_refs": [cohort_id],
+        }
+        result = resolve_scenario({"id": "XREF-008", "records": [unit, cohort, partition]}, {
+            "fatality_unit": "funit_",
+            "count_cohort": "coh_",
+            "count_partition": "part_",
+        })
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["references_checked"], 2)
+
+    def test_dangling_bare_id_reference_array_blocks(self):
+        partition = {
+            "record_type": "count_partition",
+            "partition_id": "part_00000000-0000-4000-8000-000000000001",
+            "fatality_unit_refs": ["funit_00000000-0000-4000-8000-000000000099"],
+            "cohort_refs": [],
+        }
+        result = resolve_scenario({"id": "XREF-009", "records": [partition]}, {
+            "fatality_unit": "funit_",
+            "count_cohort": "coh_",
+            "count_partition": "part_",
+        })
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-003")
+
+    def test_evidence_link_id_array_resolves(self):
+        link_id = "csl_00000000-0000-4000-8000-000000000001"
+        link = {"record_type": "claim_source_link", "claim_source_link_id": link_id}
+        assessment = {
+            "record_type": "claim_assessment",
+            "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+            "evidence_link_ids": [link_id],
+        }
+        result = resolve_scenario({"id": "XREF-010", "records": [link, assessment]}, {
+            "claim_source_link": "csl_",
+            "claim_assessment": "cas_",
+        })
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["references_checked"], 1)
+
     def test_duplicate_typed_reference_in_one_array_is_error(self):
         source_id = "src_00000000-0000-4000-8000-000000000001"
         source = record("source", source_id)

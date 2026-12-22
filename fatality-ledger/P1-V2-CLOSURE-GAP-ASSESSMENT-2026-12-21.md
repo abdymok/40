@@ -354,3 +354,10 @@ This dated update supersedes the execution-status statements above where they sa
 - No canonical production records, D/A/P values, public exports or pages were modified. No migration, validator deployment, merge or release is authorized.
 
 The bounded tests are real executed evidence for the listed contracts. They must not be generalized into a claim that the entire 24-family model is complete, that the full production graph resolves, or that Decision 32 has passed.
+
+
+## Family-count reconciliation — 22 December 2026
+
+The current authoritative coverage matrix and reconciled record-family inventory identify **27 ledger record families**, plus two shared infrastructure record families (`issue_event` and `vocabulary_entry`). The vocabulary release manifest is a separate artifact-shape contract. Ten migration-report variants and the validation-run report are output artifacts, not ledger record families.
+
+Earlier dated notes in this assessment refer to interim counts (24, 25 or 26) and are historical snapshots. They are superseded by the 27-family inventory and coverage matrix. The 27-family count does not imply that Decision 32 is complete: production reference resolution, complete lineage, semantic execution, storage proof and release gates remain open.

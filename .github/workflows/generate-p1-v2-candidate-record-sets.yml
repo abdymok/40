@@ -8,6 +8,7 @@ on:
       - fatality-ledger/p1-audit/EXECUTE-CANDIDATE-RECORD-GENERATION-2026-12-22.json
       - fatality-ledger/p1-audit/RETRY-CANDIDATE-RECORD-GENERATION-2026-12-22.json
       - fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY3-CANDIDATE-RECORD-GENERATION-2026-12-22.json
 
 permissions:
   contents: read
@@ -44,7 +45,7 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          control = json.loads(Path("fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
+          control = json.loads(Path("fatality-ledger/p1-audit/RETRY3-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
           expected = {
               "operation": "generate_p1_v2_candidate_record_sets",
               "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
@@ -101,10 +102,32 @@ jobs:
           P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
         run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_record_sets.py'
 
-      - name: Upload candidate records for review (not production)
+      - name: Generate ten blocked migration reports against the candidate set
+        run: |
+          set -euo pipefail
+          python scripts/generate_p1_v2_migration_reports.py \
+            --repo-root . \
+            --audit-commit "$GITHUB_SHA" \
+            --output-dir "$RUNNER_TEMP/p1-v2-candidate-reports" \
+            --summary-out "$RUNNER_TEMP/p1-v2-candidate-reports/summary.json" \
+            --candidate-manifest "$RUNNER_TEMP/p1-v2-candidate-records/candidate-generation-manifest.json"
+
+      - name: Validate ten-report set with candidate-state annotation
+        env:
+          P1_V2_CANDIDATE_MANIFEST: ${{ runner.temp }}/p1-v2-candidate-records/candidate-generation-manifest.json
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_migration_report_integration.py'
+
+      - name: Bundle candidate records and ten reports for review
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/p1-v2-candidate-bundle/records" "$RUNNER_TEMP/p1-v2-candidate-bundle/reports"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-records/." "$RUNNER_TEMP/p1-v2-candidate-bundle/records/"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-reports/." "$RUNNER_TEMP/p1-v2-candidate-bundle/reports/"
+
+      - name: Upload candidate records and blocked migration reports (not production)
         uses: actions/upload-artifact@v4
         with:
-          name: p1-v2-candidate-record-sets-2026-12-22
-          path: ${{ runner.temp }}/p1-v2-candidate-records/
+          name: p1-v2-candidate-records-and-reports-2026-12-22
+          path: ${{ runner.temp }}/p1-v2-candidate-bundle/
           if-no-files-found: error
           retention-days: 30

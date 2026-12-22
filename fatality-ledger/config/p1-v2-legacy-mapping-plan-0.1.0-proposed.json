@@ -233,10 +233,12 @@
       "source_record_family": "incident",
       "source_pointer_template": "/documented_deaths",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact documented_deaths aggregate and presence state on the incident entity as raw data only. This does not create count_cohort records, allocate deaths to partitions, compute A, or generate fatality_unit records.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-002",

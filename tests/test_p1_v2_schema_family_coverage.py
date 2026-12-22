@@ -218,7 +218,7 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
             "revision_annotation_id": "rann_00000000-0000-4000-8000-000000000001",
             "legacy_source_pin": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
             "legacy_file_path": "fatality-ledger/incidents.json",
-            "incident_id": "INC-001",
+            "incident_id": "inc_00000000-0000-4000-8000-000000000001",
             "legacy_revision_id": "REV-001",
             "legacy_revision_index": 0,
             "legacy_old_value_raw": capture("present", "/revision_history/0/old_value", 1),

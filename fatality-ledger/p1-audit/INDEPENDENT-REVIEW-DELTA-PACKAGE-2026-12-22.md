@@ -65,9 +65,8 @@ Review questions:
 
 ### 1.5 Ten blocked report candidates and synthetic test results
 
-The latest candidate report artifact:
-- Artifact ID: `17518268618`
-- Archive SHA-256: `c370ac7303ccf1626eeccc792a04649962f1ec7ae7841d26ee7740288df15aa2`
+The ten-report candidate set is generated deterministically from the proposal branch. Its current run and artifact ID are recorded in PR #384 and the execution checkpoint; the artifact itself contains the complete ten-report JSON set and its validation output. The report-set source-pin report identifies all pinned inputs.
+
 - Ten reports, 834 rows, 30 verified source pins, nine proposed-schema pins.
 - Structural validation PASS; source-pin verification VERIFIED.
 - Every report remains `blocked`; every report-specific acceptance result remains `NOT_RUN`; migration certification remains `NOT_RUN`; no target v2 records were generated.

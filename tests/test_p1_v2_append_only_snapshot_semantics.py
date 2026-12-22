@@ -7,10 +7,21 @@ class AppendOnlySnapshotSemanticTests(unittest.TestCase):
     def test_all_registered_snapshot_scenarios_match(self):
         result, code = run()
         self.assertEqual(code, 0)
-        self.assertEqual(result["fixtures_evaluated"], 6)
-        self.assertEqual(result["expected_outcomes_matched"], 6)
-        self.assertEqual(result["outcome_counts"], {"PASS": 2, "REJECT": 4})
+        self.assertEqual(result["fixtures_evaluated"], 13)
+        self.assertEqual(result["expected_outcomes_matched"], 13)
+        self.assertEqual(result["outcome_counts"], {"PASS": 6, "REJECT": 7})
         self.assertEqual(result["production_storage_mutation_proof"], "NOT_RUN")
+
+    def test_source_version_assessment_relationship_and_observation_histories(self):
+        result, code = run()
+        self.assertEqual(code, 0)
+        by_id = {item["fixture_id"]: item for item in result["results"]}
+        for fixture_id in ("APHS-007", "APHS-009", "APHS-011", "APHS-013"):
+            self.assertEqual(by_id[fixture_id]["actual"], "PASS")
+            self.assertEqual(by_id[fixture_id]["appended_record_count"], 1)
+        for fixture_id in ("APHS-008", "APHS-010", "APHS-012"):
+            self.assertEqual(by_id[fixture_id]["actual"], "REJECT")
+            self.assertEqual(len(by_id[fixture_id]["mutated_records"]), 1)
 
     def test_append_only_successor_preserves_predecessor(self):
         old = {

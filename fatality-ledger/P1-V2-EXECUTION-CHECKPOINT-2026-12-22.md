@@ -1,6 +1,11 @@
 ## 22 December current-state correction — supersedes stale summaries below
 ### Residual revision evidence review — 22 December
 ### First-history residual reconciliation — 22 December
+### Issue error-catalogue reconciliation — 22 December
+
+- The proposed v1.0.0 catalogue intentionally contains `V2-ISS-001` through `V2-ISS-003` only. The pinned checker uses approved issue/vocabulary/reference codes for the relevant conditions, and its tests explicitly assert that `V2-ISS-004` and `V2-ISS-005` are absent from the emitted-code map. This is a deliberate catalogue boundary, not a missing code to invent.
+- The bounded finding and resolution are documented in `fatality-ledger/p1-audit/V2-ISSUE-ERROR-CATALOGUE-RECONCILIATION-2026-12-22.md`. No schema, catalogue, fixture, runner or production state was changed. The full semantic and production validation gates remain open.
+
 
 - All 42 `revision_index=0` residual rows have been compared with the pinned P checkpoint inventory and the P609→P616 bridge. The detailed read-only crosswalk is `fatality-ledger/p1-audit/FIRST-HISTORY-42-ROW-P-RECONCILIATION-2026-12-22.md`.
 - 37 rows match incident identities already represented in P through P609. Five rows match the five accepted incident identities in P609→P616 and account for +7. The disputed third Sloviansk utility worker remains excluded at zero.

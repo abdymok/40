@@ -235,14 +235,13 @@ class LegacyMappingPlanTests(unittest.TestCase):
     def test_publication_time_requires_date_datetime_branch(self):
         value = plan()
         row = value["mappings"][0]
-        row.pop("cardinality_rule", None)
         row.update({
             "source_record_family": "source",
             "source_pointer_template": "/published_at",
-            "candidate_target_record_family": "timing_assertion",
-            "candidate_target_field": None,
-            "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value",
-            "justification": "Branch by exact source type; preserve null; infer no midnight or timezone.",
+            "candidate_target_record_family": "source",
+            "candidate_target_field": "legacy_field_captures",
+            "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
+            "justification": "Preserve raw date/datetime and presence state only; Decision 128 requires a claim and evidence-linked timing assertion for normalized publication time.",
         })
         value["source_field_templates"][0]["source_record_family"] = "source"
         value["source_field_templates"][0]["source_pointer_template"] = "/published_at"

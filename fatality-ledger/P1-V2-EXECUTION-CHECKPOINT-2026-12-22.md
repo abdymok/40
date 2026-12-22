@@ -1,5 +1,11 @@
 ## 22 December current-state correction — supersedes stale summaries below
 ### Residual revision evidence review — 22 December
+### First-history residual reconciliation — 22 December
+
+- All 42 `revision_index=0` residual rows have been compared with the pinned P checkpoint inventory and the P609→P616 bridge. The detailed read-only crosswalk is `fatality-ledger/p1-audit/FIRST-HISTORY-42-ROW-P-RECONCILIATION-2026-12-22.md`.
+- 37 rows match incident identities already represented in P through P609. Five rows match the five accepted incident identities in P609→P616 and account for +7. The disputed third Sloviansk utility worker remains excluded at zero.
+- No P increment beyond P616 is indicated by this comparison. No canonical data, public-minimum figure, or residual-register status was changed. All 42 remain `NOT_REVIEWED` / `UNASSIGNED` pending formal disposition; this is a P-membership evidence crosswalk, not a disposition mutation.
+
 
 - Six of the 48 residual rows with `revision_index > 0` have now received a bounded source-level evidence review. Findings are recorded in `fatality-ledger/p1-audit/RESIDUAL-REVISION-EVIDENCE-REVIEW-2026-12-22.md`.
 - All six are evidence-supported at the incident-level boundaries documented there: Krasnopillia +2 confirmed same-incident update; Richky +1 delayed death; Kharkiv enterprise +1 second recovery; Kharkiv enterprise +1 third recovered body with site attribution; Kharkiv enterprise +1 delayed hospital death; Kropyvnytskyi +1 child confirmed as third death.

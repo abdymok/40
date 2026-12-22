@@ -3,8 +3,8 @@
   "status": "PROPOSED",
   "execution_status": "NOT_RUN",
   "target_generation_authorized": false,
-  "transformation_dsl_status": "NOT_FROZEN",
-  "target_schema_status": "PROPOSED",
+  "transformation_dsl_status": "FROZEN",
+  "target_schema_status": "FROZEN",
   "source_pin": {
     "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
     "path": "fatality-ledger/incidents.json",
@@ -12,10 +12,10 @@
     "content_sha256": "64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba"
   },
   "target_schema_registry_pin": {
-    "commit": "d5e2c84147590c0be1350645b6842b503da892a8",
+    "commit": "11a164bfee4f28673c4d4719de37e2a3d9de6c99",
     "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
-    "blob_sha": "7ca164f30f80cd3b0d8f582ef8dfa7999869453c",
-    "status": "PROPOSED"
+    "blob_sha": "55dab26b3bf4d52fe062ac7a3b6cd973eaf9997c",
+    "status": "FROZEN"
   },
   "source_field_inventory": {
     "artifact_name": "p1-v2-read-only-migration-preflight",
@@ -1140,37 +1140,37 @@
       "commit": "c42fe83fc417b989e7ff91fc4f14891aa3f41335",
       "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
       "blob_sha": "c50d234529bbbd1c1a6094a2e7056870a02655fd",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     },
     {
       "commit": "696de929899e055f48024ec19ee15e07312296b9",
       "path": "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json",
       "blob_sha": "29546ad8d49063c112377e3543fe3e7f129e5027",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     },
     {
       "commit": "ab4a90112765ee1e77f0cfc020602f0922c2f248",
       "path": "fatality-ledger/schemas/p1-v2-publication-attempt-1.0-proposed.schema.json",
       "blob_sha": "be484c31f1a8b415b0c3b506893edf8a11b677fd",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     },
     {
       "commit": "47b906cf5400bbe30a901e8423793ac18c831ad6",
       "path": "fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
       "blob_sha": "98f67a60cc0847c73e82b042e9a40ee7aa395391",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     },
     {
       "commit": "50a0eec4bc89360c8fbbdc1d0355d3ed3b2a7f3a",
       "path": "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
       "blob_sha": "49ab3a1850bb94f7296dc7c8ef044963f2ee99ca",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     },
     {
       "commit": "f15852a7ae829752572f2a938b28ccbdee083eb4",
       "path": "fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
       "blob_sha": "edd462f7d6b070d4a4a5effa26f3748227782ec0",
-      "status": "PROPOSED"
+      "status": "FROZEN"
     }
   ]
 }

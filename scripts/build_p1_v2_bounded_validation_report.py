@@ -98,7 +98,8 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     )
     canonical_digest, canonical_digest_code = run_canonical_json_digest(CANONICAL_DIGEST_FIXTURE_PATH)
     source_semantics, source_semantics_code = run_source_semantics(Path("fatality-ledger/fixtures/v2-evidence-model"))
-    tranche_two, tranche_two_code = run_tranche_two()
+    tranche_two = run_tranche_two()
+    tranche_two_code = 0 if not tranche_two.get("unexpected_outcomes") else 1
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -257,6 +258,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{canonical_digest['fixtures_evaluated']} canonical JSON digest-profile cases; "
         f"{source_semantics['fixtures_evaluated']} source relationship/assessment semantic cases; "
         f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} ({source_semantics['outcome_counts']}); "
+        f"tranche-two semantic cases {tranche_two['expected_outcomes_matched']}/{tranche_two['fixtures_evaluated']} ({tranche_two['outcome_counts']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Execute the authored 24-scenario migration-report schema fixture pack.
+"""Execute the authored 28-scenario migration-report schema fixture pack.
 
 This runner validates synthetic candidate report payloads. It does not create or
 certify the ten production migration reports and does not mutate fixture status.
@@ -11,6 +11,7 @@ import copy
 import hashlib
 import json
 import sys
+from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
@@ -18,7 +19,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SCHEMA = ROOT / "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json"
-DEFAULT_FIXTURES = ROOT / "fatality-ledger/fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.2.0-proposed.json"
+DEFAULT_FIXTURES = ROOT / "fatality-ledger/fixtures/v2-evidence-model/ten-migration-report-schema-fixtures-v0.3.0-proposed.json"
 
 SCENARIO_TYPES = {
     "source_pin_report_": "source_pin_report",
@@ -291,6 +292,22 @@ def build_fixture_report(fixture: dict[str, Any]) -> dict[str, Any]:
         rows = [build_row("timing")]
     elif report_type == "before_after_arithmetic_report":
         rows = [build_row("arithmetic")]
+        a_row = copy.deepcopy(rows[0])
+        a_row.update({
+            "row_id": "row-A", "measure": "A",
+            "before_value": None, "after_value": None, "delta": None,
+            "definition_version": "A-v1", "certification_status": "NOT_COMPUTED",
+            "explanation": "A is not computed; unknown values remain null.",
+            "reconciliation_status": "not_comparable",
+        })
+        p_row = copy.deepcopy(rows[0])
+        p_row.update({
+            "row_id": "row-P", "measure": "P",
+            "before_value": 609, "after_value": 616, "delta": 7,
+            "definition_version": "P-v1",
+            "explanation": "Synthetic P-only arithmetic.",
+        })
+        rows.extend([a_row, p_row])
     elif report_type == "compatibility_report":
         rows = [build_row("compatibility")]
     else:
@@ -334,6 +351,23 @@ def build_fixture_report(fixture: dict[str, Any]) -> dict[str, Any]:
         rows[0]["injury_count"] = 1
     elif scenario == "before_after_arithmetic_report_measure_substitution":
         rows[0]["definition_version"] = "P-v1"
+    elif scenario == "delayed_death_timing_report_value_kind_mismatch":
+        rows[0].update({
+            "value_kind": "date", "date_value": "2026-12-21",
+            "datetime_value": "2026-12-21T12:00:00+02:00",
+            "precision": "date", "timezone_status": "not_applicable",
+        })
+    elif scenario == "delayed_death_timing_report_interval_valid":
+        rows[0].update({
+            "value_kind": "interval", "date_value": None, "datetime_value": None,
+            "interval_start": "2026-12-20", "interval_end": "2026-12-21",
+            "original_expression": "between 20 and 21 December 2026",
+            "precision": "date_interval", "timezone_status": "not_applicable",
+        })
+    elif scenario == "before_after_arithmetic_report_delta_mismatch":
+        rows[0]["delta"] = 6
+    elif scenario == "before_after_arithmetic_report_unknown_as_zero":
+        rows[1]["delta"] = 0
     elif scenario == "compatibility_report_untested_marked_compatible":
         rows[0]["compatibility_result"] = "compatible"
         rows[0]["test_ref"] = None
@@ -382,6 +416,18 @@ def build_fixture_report(fixture: dict[str, Any]) -> dict[str, Any]:
         report["totals"] = {"checkpoint_count": 1, "component_count": 1}
     report["row_count"] = len(report["rows"])
     return report
+
+
+def _temporal_value(value: Any):
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        if len(value) == 10:
+            return date.fromisoformat(value)
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return parsed if parsed.tzinfo is not None else None
+    except ValueError:
+        return None
 
 
 def semantic_errors(report: dict[str, Any]) -> list[str]:
@@ -447,12 +493,54 @@ def semantic_errors(report: dict[str, Any]) -> list[str]:
             if actual != expected:
                 errors.append("unresolved exception total silently omits or invents issue rows")
 
+    elif report_type == "delayed_death_timing_report":
+        for row in rows:
+            kind = row.get("value_kind")
+            date_value, datetime_value = row.get("date_value"), row.get("datetime_value")
+            start, end = row.get("interval_start"), row.get("interval_end")
+            if kind == "date":
+                parsed = _temporal_value(date_value)
+                if not isinstance(parsed, date) or isinstance(parsed, datetime) or datetime_value is not None or start is not None or end is not None:
+                    errors.append("date timing assertion must contain only a valid date_value")
+                    break
+                if row.get("precision") != "date" or row.get("timezone_status") != "not_applicable":
+                    errors.append("date timing precision/timezone status is inconsistent")
+                    break
+            elif kind == "datetime":
+                parsed = _temporal_value(datetime_value)
+                if not isinstance(parsed, datetime) or date_value is not None or start is not None or end is not None:
+                    errors.append("datetime timing assertion must contain only an offset-aware datetime_value")
+                    break
+            elif kind == "interval":
+                parsed_start, parsed_end = _temporal_value(start), _temporal_value(end)
+                if parsed_start is None or parsed_end is None or date_value is not None or datetime_value is not None:
+                    errors.append("interval timing assertion requires valid interval_start and interval_end only")
+                    break
+                if type(parsed_start) is not type(parsed_end) or parsed_start > parsed_end:
+                    errors.append("timing interval endpoints are incompatible or reversed")
+                    break
+            elif kind == "unknown":
+                if any(value is not None for value in (date_value, datetime_value, start, end)) or not row.get("original_expression"):
+                    errors.append("unknown timing assertion must retain an explanation and no invented temporal value")
+                    break
+
     elif report_type == "before_after_arithmetic_report":
+        measures = [row.get("measure") for row in rows]
+        if sorted(measures) != ["A", "D", "P"]:
+            errors.append("RPT-09 must contain exactly one separate row for each of D, A and P")
         for row in rows:
             measure = row.get("measure")
             definition = str(row.get("definition_version") or "").split("-", 1)[0].upper()
             if measure in {"D", "A", "P"} and definition in {"D", "A", "P"} and measure != definition:
                 errors.append("arithmetic measure was substituted across D/A/P definitions")
+                break
+            before, after, delta = row.get("before_value"), row.get("after_value"), row.get("delta")
+            if before is None or after is None:
+                if delta is not None:
+                    errors.append("unknown before/after arithmetic must retain a null delta, not zero or a residual")
+                    break
+            elif delta != after - before:
+                errors.append("arithmetic delta does not equal after_value minus before_value")
                 break
 
     elif report_type == "compatibility_report":
@@ -469,16 +557,16 @@ def run(schema_path: Path = DEFAULT_SCHEMA, fixtures_path: Path = DEFAULT_FIXTUR
     fixture_bytes = fixtures_path.read_bytes()
     schema = json.loads(schema_bytes)
     pack = json.loads(fixture_bytes)
-    if pack.get("fixture_pack_version") != "0.2.0-proposed":
-        raise ValueError("Expected ten-report fixture pack version 0.2.0-proposed")
+    if pack.get("fixture_pack_version") != "0.3.0-proposed":
+        raise ValueError("Expected ten-report fixture pack version 0.3.0-proposed")
     if pack.get("execution_status") != "NOT_RUN":
         raise ValueError("Fixture authoring status must remain NOT_RUN")
     fixtures = pack.get("fixtures")
-    if not isinstance(fixtures, list) or len(fixtures) != 24:
-        raise ValueError("Expected exactly 24 ten-report schema scenarios")
+    if not isinstance(fixtures, list) or len(fixtures) != 28:
+        raise ValueError("Expected exactly 28 ten-report schema scenarios")
     fixture_ids = [item.get("fixture_id") for item in fixtures]
-    if fixture_ids != [f"MRPT-{number:03d}" for number in range(1, 25)]:
-        raise ValueError("Fixture IDs must be unique and contiguous MRPT-001 through MRPT-024")
+    if fixture_ids != [f"MRPT-{number:03d}" for number in range(1, 29)]:
+        raise ValueError("Fixture IDs must be unique and contiguous MRPT-001 through MRPT-028")
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
 

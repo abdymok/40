@@ -1,6 +1,6 @@
 # P1 v2 Incident Identity Architecture — Decision Recommendation — 2026-12-22
 
-Status: RECOMMENDATION ONLY / NOT APPROVED / NO IMPLEMENTATION
+Status: MAINTAINER APPROVED ARCHITECTURE / PROPOSAL IMPLEMENTATION IN PROGRESS / NOT PRODUCTION AUTHORIZATION
 Applies to: PR #384 proposal branch
 Source identity pin: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`
 Current registry pin: `282645b35ab552524dba3e5c16f6c6683c7c6ebf`
@@ -41,8 +41,8 @@ If approved, the design work is bounded but non-trivial: define the incident sch
 
 This recommendation does **not** confirm any of the 13 blocked incident mappings, execute mapping, generate IDs or target records, freeze a schema, approve the migration plan, or authorize production writes. All 50 mapping templates remain proposal-only until their exact target fields, cardinalities and transformations are approved.
 
-## Decision requested
+## Maintainer decision — 2026-12-22
 
-Maintainer decision: `APPROVE_SELF_CONTAINED_INCIDENT_ENTITY`, `APPROVE_EXTERNAL_IDENTITY_ANCHOR`, or `RETURN_FOR_REVISION`.
+The maintainer approved `APPROVE_SELF_CONTAINED_INCIDENT_ENTITY` in the conversation on 2026-12-22. Proposal-branch implementation is authorized: add the incident schema and registry entry, constrain typed incident references, integrate the whole-dataset resolver, and add synthetic positive/negative coverage.
 
-Until an explicit decision is recorded, the architecture and affected mappings remain BLOCKED. No implementation is authorized by this recommendation.
+This approval is limited to design implementation on PR #384. It does not approve individual legacy field mappings, target-ID allocation, schema freeze, migration execution, production record creation, canonical data mutation, merge, publication or release. Those remain separate gates requiring explicit approval.

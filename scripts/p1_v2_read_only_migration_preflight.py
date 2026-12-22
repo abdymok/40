@@ -465,9 +465,9 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         "result": "PASS" if p_membership_ok else "FAIL"})
     registry = json.loads(payloads[AUDIT_FILES[10]].decode("utf-8"))
     schema_status = registry.get("status", "UNKNOWN")
-    checks.append({"check_id": "V2_SCHEMA_REGISTRY_REMAINS_PROPOSED",
-        "expected": "PROPOSED", "actual": schema_status,
-        "result": "PASS" if schema_status == "PROPOSED" else "FAIL"})
+    checks.append({"check_id": "V2_SCHEMA_REGISTRY_IS_FROZEN",
+        "expected": "FROZEN", "actual": schema_status,
+        "result": "PASS" if schema_status == "FROZEN" else "FAIL"})
     after_status = _git(root, "status", "--porcelain").decode("utf-8")
     checks.append({"check_id": "WORKING_TREE_NONMUTATION",
         "expected": before_status, "actual": after_status,

@@ -811,3 +811,14 @@ This source-schema/mapping-plan extension and its tests follow the last verified
 The last previously blocked template, `incident:/documented_deaths`, is now PROVISIONAL with a strictly raw-preservation destination: `incident.legacy_field_captures`. The mapping-plan validator enforces this boundary: it rejects any proposal that maps this source field to `count_cohort.quantity` or to a person-level record within this plan. This preserves the exact D input and presence state without authorizing count-cohort creation, partition allocation, A calculation or fatality-unit generation.
 
 The 50-template plan now has zero BLOCKED, 50 PROVISIONAL, zero CONFIRMED and zero EXECUTED mappings. All 50 have candidate target families; 48 have candidate target fields; four cardinalities remain undetermined. This is a complete provisional candidate inventory, not an approved or executed migration map. Count-cohort semantics for D remain a separate approval gate.
+
+
+## Variable collection cardinality contract — 22 Dec 2026
+
+The four remaining undetermined cardinalities have been resolved at the proposal level:
+- `/revision_history` → `revision_annotation`: `one_to_many_variable`, one annotation per source array element in original source order; empty arrays produce zero targets.
+- `/sources` → `source`: `one_to_many_variable`, one source record per embedded source object in original source order; no URL-based deduplication.
+- The two nested `source_ids/*` templates are `one_to_one` element-preservation checks within the parent presence-aware raw array capture; they do not create evidence references.
+- The mapping-plan validator requires exact registered `cardinality_rule` tokens for variable expansions and rejects missing/wrong rules. The legacy-mapping schema now recognizes `one_to_many_variable`.
+
+The plan now has 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED mappings; 50 candidate families, 48 candidate fields, 48 one-to-one mappings and two variable one-to-many expansions. The four prior cardinality unknowns are zero. Target-ID allocation, transformation DSL, field approvals, and production generation remain separate and unauthorized.

@@ -17,7 +17,9 @@ on:
       - 'scripts/run_p1_v2_structural_fixtures.py'
       - 'tests/test_p1_v2_structural_fixtures.py'
       - 'scripts/check_p1_v2_issue_vocabulary_fixtures.py'
+      - 'scripts/run_p1_v2_migration_report_schema_fixtures.py'
       - 'tests/test_p1_v2_issue_vocabulary_fixtures.py'
+      - 'tests/test_p1_v2_migration_report_schema_fixtures.py'
       - 'scripts/check_p1_v2_json_pointer_fixtures.py'
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
       - 'scripts/check_p1_v2_typed_reference_fixtures.py'
@@ -136,6 +138,20 @@ jobs:
         run: python scripts/check_p1_v2_append_only_snapshot_semantics.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
+      - name: Test ten migration report schema fixture runner
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_schema_fixtures.py'
+      - name: Execute 24 synthetic migration report schema scenarios
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/run_p1_v2_migration_report_schema_fixtures.py --json-out artifacts/p1-v2-migration-report-schema-fixture-results.json
+      - name: Upload migration report schema fixture results
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-migration-report-schema-fixture-results
+          path: artifacts/p1-v2-migration-report-schema-fixture-results.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Test daily totals export
         run: python -m unittest discover -s tests -p 'test_export_daily_totals.py'
       - name: Check daily totals matches canonical ledger

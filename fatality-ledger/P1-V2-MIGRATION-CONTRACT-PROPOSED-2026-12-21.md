@@ -382,3 +382,10 @@ A new unit test pins the 421→609 arithmetic, non-additive row treatment, unmat
 Report 7 in §8 has been prepared as `p1-audit/MIGRATION-EXCEPTION-AND-INDETERMINACY-REPORT-2026-12-22.md`. It distinguishes the two P-membership indeterminacies (Oct. 8 Kyiv morning death and Nov. 12 Bilenke death), the separate Dec. 2 Sviatoshynsky incident-attribution exception, the unmatched 517→518 Sloviansk public addition, the Krasnopillia zero-count placeholder, and the Oct. 14/16 historical P subtotal anomalies and withdrawn checkpoints. All remain separately classified; no D/A/P balancing or forced attribution is applied.
 
 A new unit test pins the exact two P indeterminacies, one attribution exception, one zero placeholder, one unmatched public addition and the withdrawn checkpoint set. Status: PREPARED — INDEPENDENT REVIEW PENDING.
+
+
+## 20. Delayed-death timing report status — 22 December 2026
+
+Report 8 in §8 has been prepared as `p1-audit/MIGRATION-DELAYED-DEATH-TIMING-REPORT-2026-12-22.md`. The crosswalk contains ten delayed-death revisions across seven incidents, representing eleven deaths. The audit has been corrected to include Kherson Korabelny REV-002, with injury date 17 October, death date 18 October and no P contribution through P=609. Only two actual death dates are populated; eight remain blank. The first-report time is not substituted for death/injury time. Legacy ledger_effective_at values remain separate from any future v2 accepted_effective_at.
+
+A new unit test pins the ten revision rows, eleven-death cohort total, seven incidents, two known death dates, one known injury date, four legacy effective dates and Korabelny's P exclusion. Status: PREPARED — INDEPENDENT REVIEW PENDING. Timestamp-source exceptions remain open; no canonical timing fields were changed.

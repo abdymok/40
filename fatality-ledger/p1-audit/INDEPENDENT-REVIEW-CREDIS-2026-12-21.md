@@ -47,7 +47,7 @@ Two supporting files have changed since the review package was sent:
 - The schema completeness review now has blob `1a99183c99543edc27bd92c796ef82f43aed677b`, not the reviewed `6e2015...` blob.
 
 The following later work was not part of the reviewed package and must not be represented as covered by the PASS:
-- The 57-row revision-coverage gap register and its source-level reconciliation.
+- The 48-row residual revision-coverage gap register, after the nine event-date corrections were kept in their separate crosswalk.
 - The proposal-branch P609→P616 bridge and its cumulative-history limitations.
 - The ten machine-readable migration-report candidates, their schemas, pins and report-set validator.
 - The 24 report-schema fixture execution and 70 synthetic migration-acceptance scenarios.
@@ -58,6 +58,6 @@ The following later work was not part of the reviewed package and must not be re
 
 Credis's PASS is recorded for the exact bounded A–D review requested on 21 December 2026. It is not repeated or reopened here. It supports the original 318-row revision-migration proposal package and the six listed supporting artifacts at their reviewed blob versions.
 
-It does not independently certify later changes to the two changed supporting files, the 57 residual revision rows, the P609→P616 extension, the ten-report output set, the production v2 service or any migration execution. Those are distinct deltas and remain subject to their own evidence and review gates.
+It does not independently certify later changes to the two changed supporting files, the 48 residual revision rows, the P609→P616 extension, the ten-report output set, the production v2 service or any migration execution. Those are distinct deltas and remain subject to their own evidence and review gates.
 
 No canonical incident record, source, revision, D/A/P measure, public page, export or release was changed by recording this review.

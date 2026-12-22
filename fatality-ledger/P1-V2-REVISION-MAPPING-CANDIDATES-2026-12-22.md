@@ -50,3 +50,11 @@ This describes the observed source shape and proposed record-family relationship
 5. Independently review these post-Credis-PASS changes before any mapping is confirmed.
 
 No transformation is defined, no mapping is executed, no v2 target record is generated, and no production data is changed.
+
+## 5. Exact raw-token capture implementation — bounded synthetic evidence
+
+A read-only helper now exists at `scripts/p1_v2_raw_token_capture.py`. It resolves an RFC 6901 pointer against exact supplied UTF-8 bytes and records the distinct `present`, `explicit_null` and `absent` states. For present values it hashes the exact lexical JSON token bytes, not a reserialized parsed value. This preserves differences such as an escaped source string token `"\\u0061"` versus the normalized serialization `"a"`.
+
+Twelve synthetic tests cover empty strings, explicit null, absent values, escaped strings, empty arrays, array traversal, pointer escaping, duplicate object keys, malformed pointers, invalid UTF-8, trailing content and non-JSON numeric constants. GitHub Actions PR run #3066 passed 85/85; GitLab backup #8272 passed. The evidence and limits are recorded in `p1-audit/RAW-LEGACY-TOKEN-CAPTURE-REPORT-2026-12-22.md`.
+
+This closes a bounded implementation/test gap only. Source commit/blob/whole-file pin verification remains separate; the helper is not wired into a production mapping engine; no target annotation has been generated; mapping approval, ID generation and cardinality decisions remain open.

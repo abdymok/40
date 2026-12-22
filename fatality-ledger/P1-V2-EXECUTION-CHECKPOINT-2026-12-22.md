@@ -1,3 +1,21 @@
+## 22 December update — post-review delta package pinned and validated
+
+Prepared `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`. It requests review of only the post-Credis changes and explicitly preserves the original 21 Dec A–D PASS without repeating it.
+
+The delta package records:
+- The 318-row proposed revision-kind map changed only in `approval_status` and `review_note` across all 318 rows; the current status is `APPROVED_FOR_REPORT_PREPARATION_ONLY`, not migration approval.
+- The schema-completeness review now has three later sections: proposed partition/allocation-cardinality closure; proposed ten-report contracts; and Decision 157 digest verification. The latter has two new synthetic cases and 21/21 expected fixture outcomes, but the V2-ISS-004/005 error-catalogue mismatch and production digest/append-only proof remain open.
+- The 57-row unreviewed revision gap and the six-row P609→P616 bridge, including +7 accepted increments and the separate excluded third Sloviansk claim.
+- The ten-report candidate set and its synthetic-only validation limits.
+
+The package is pinned in RPT-01 as PIN-013 and cited by `ISSUE-INDEPENDENT-REVIEW-DELTA` in RPT-07. It does not claim the later deltas have been independently reviewed.
+
+GitHub Actions #2832 (`50988816077`) passed **86/86 steps**; PR validation #2833 (`50988823766`) passed; GitLab backup #8142 (`50988816042`) passed.
+
+Latest ten-report candidate artifact: `p1-v2-blocked-migration-report-set`, ID `17518260819`; archive SHA-256 `9f4b960d2659a6d4e6510c30277f950e91497c5fc7cc96c17aeadbe826c686ed`. It contains ten reports and 834 rows, 30 verified source pins and nine proposed-schema pins. RPT-07 has 12 issue rows; RPT-01 includes both the original Credis review record and the narrow delta-review package. Compatibility remains 20 compatible, 0 incompatible, 19 not applicable and 3 not tested.
+
+Structural validation is PASS and source-pin verification is VERIFIED. Every report remains blocked; every report acceptance result remains NOT_RUN; migration gate remains BLOCKED; certification remains NOT_RUN. No target v2 records or production/public data were changed.
+
 ## 22 December update — independent review scope recovered and pinned
 
 The Gmail review correspondence has been retrieved. Credis replied on 21 December 2026 at 15:59:55 UTC:

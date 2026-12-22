@@ -497,3 +497,166 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
                 "component_event_kind": event_kind,
             })
             p_components.append(row)
+
+
+    # Itemize the 609→616 bridge. The disputed third Sloviansk claim is retained with zero P contribution.
+    for index, item in enumerate(p_bridge, 1):
+        included = item.get("public_minimum_included", "").lower() == "true"
+        quantity = int(item.get("component_deaths") or 0)
+        incident_id = item["incident_id"]
+        source_refs = [refs[AUDIT_CSVS["p_bridge"]]] + [f"source:{sid}" for sid in split_refs(item.get("source_ids"))]
+        row = row_base("pComponent", f"P-BRIDGE-COMP-{index:02d}", source_refs)
+        row.update({
+            "row_status": "mapped" if included else "exception",
+            "component_id": "p-bridge-component:" + item["transition_id"] + ":" + str(index),
+            "component_kind": "incident_contribution" if included else "unknown",
+            "incident_ref": "legacy-incident:" + incident_id,
+            "quantity": quantity, "quantity_status": "known",
+            "evidence_refs": source_refs,
+            "lineage_refs": [item["transition_id"], "checkpoint:P" + item.get("from_total", ""),
+                             "checkpoint:P" + item.get("to_total", "")],
+            "transition_id": item["transition_id"],
+            "from_total": None, "to_total": None,
+            "signed_delta": quantity if included else 0,
+            "direction": "addition" if included else "neutral",
+            "raw_increment": "+" + str(quantity) if included else "0 (excluded disputed claim)",
+            "component_event_kind": "incident_contribution" if included else "unknown",
+        })
+        p_components.append(row)
+
+    # RPT-07: explicitly retain material unresolved and qualified issues.
+    partial_indeterminate = [x for x in partial if int(x.get("checkpoint_review_indeterminate") or 0) > 0]
+    unresolved_scope = [x for x in initial if x.get("scope_classification") == "unresolved"]
+    issue_rows = []
+    for index, item in enumerate(partial_indeterminate, 1):
+        issue_rows.append(make_issue(
+            f"ISSUE-P-MEMBERSHIP-{index}", "public_minimum_membership",
+            ["legacy-incident:" + item["incident_id"]],
+            "Historical P membership remains indeterminate; no inclusion quantity is assigned.",
+            "Retain indeterminate status until source-level checkpoint evidence resolves membership.",
+            [refs[AUDIT_CSVS["partial"]], refs[AUDIT_CSVS["null_dates"]]],
+        ))
+    if unresolved_scope:
+        item = unresolved_scope[0]
+        issue_rows.append(make_issue(
+            "ISSUE-SCOPE-UNRESOLVED", "scope", ["legacy-incident:" + item["incident_id"]],
+            "Initial-record scope classification remains unresolved at the pinned cutoff.",
+            "Resolve scope through source review; do not infer civilian/non-combatant status.",
+            [refs[AUDIT_CSVS["initial_records"]],
+        ))
+    issue_rows.extend([
+        make_issue("ISSUE-SLOVIANSK-THIRD", "conflicting_fatality_claim",
+            ["legacy-incident:UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK"],
+            "A later three-death claim conflicts with the prosecutor spokeswoman account supporting two; the disputed third worker is excluded from P616.",
+            "Retain the discrepancy and exclude the third claim unless independently corroborated.",
+            [refs[AUDIT_CSVS["p_bridge"]]]),
+        make_issue("ISSUE-CUMULATIVE-P-HISTORY", "public_minimum_reconciliation", ["measure:P"],
+            "P609→P616 is itemized, but cumulative historical P610/P616 composition remains partially reconciled.",
+            "Complete independent review of the cumulative historical checkpoint chain.",
+            [refs[AUDIT_CSVS["p_inventory"]], refs[AUDIT_CSVS["p_bridge"]]]),
+        make_issue("ISSUE-A-NOT-COMPUTED", "measure_definition", ["measure:A"],
+            "A remains NOT_COMPUTED; no legacy accepted_incident_contribution field is treated as A.",
+            "Freeze A definition and allocation basis, then independently certify it.",
+            [refs[REPORT_CONTRACT]]),
+        make_issue("ISSUE-SCHEMA-PROPOSED", "schema_freeze", ["artifact:v2-schemas"],
+            "The v2 record-family registry and report schemas remain PROPOSED.",
+            "Freeze schema versions, required fields, serialization and digest profile.",
+            [refs[REPORT_CONTRACT], *[refs[p] for p in SCHEMA_PATHS]]),
+        make_issue("ISSUE-LEGACY-MAPPING", "legacy_mapping", ["artifact:legacy-mapping-plan"],
+            "The legacy mapping plan contains provisional and blocked field mappings; no target generation is authorized.",
+            "Resolve every source field disposition, target pointer and transformation with independent review.",
+            [refs[REPORT_CONTRACT]]),
+        make_issue("ISSUE-PRODUCTION-OPERATIONS", "production_integration",
+            ["service:authorization", "service:publication", "service:rollback"],
+            "Production authorization, revocation, publication, rollback and D/A/P non-mutation have not been executed against a production v2 service.",
+            "Implement and test the production service/storage boundary before migration.",
+            [refs[REPORT_CONTRACT]]),
+        make_issue("ISSUE-COMPATIBILITY-UNTESTED", "legacy_consumer_compatibility",
+            ["consumer:ladder-v2", "consumer:black-square-v2", "consumer:black-square-r3-browser", "artifact:v2-report-set"],
+            "Four compatibility items remain not tested: Ladder v2 feed, Black Square v2 feed, current Black Square r3 browser/touch validation, and proposed v2 outputs.",
+            "Complete all four compatibility checks before any public refresh.",
+            [refs[AUDIT_DOCS["compatibility"]]]),
+        make_issue("ISSUE-TIMING-UNKNOWN", "temporal_evidence",
+            ["artifact:delayed-death-timing"],
+            "Several actual death dates and source timestamp offsets remain unknown or unverified; first-report dates are not substituted for death dates.",
+            "Preserve unknowns and recover source-specific timing evidence before any semantic mapping.",
+            [refs[AUDIT_DOCS["timing_audit"]]]),
+        make_issue("ISSUE-ATTRIBUTION-BOUNDARY", "attribution",
+            ["artifact:incident-attribution"],
+            "Source attribution, eyewitness allegations, official statements and project assessment must remain distinct; no actor inference is promoted to fact.",
+            "Retain separate claim/evidence records and require assessment before any attribution decision.",
+            [refs[REPORT_CONTRACT]], "medium"),
+    ])
+
+    # RPT-08: 12 cases × seven temporal roles = 84 assertions.
+    timing_rows = build_timing_rows(
+        incidents, delayed, p_inventory,
+        {"delayed_timing": refs[AUDIT_CSVS["delayed_timing"]],
+         "timing_audit": refs[AUDIT_DOCS["timing_audit"]]},
+    )
+
+    # RPT-09: D, A and P are separate; A remains null.
+    arithmetic_rows = []
+    arithmetic_specs = [
+        ("D", 659, 666, 7, "D-v1", "documented", "reconciled",
+         "Documented-death count across pinned source snapshots; not a civilian-only public minimum.",
+         [refs["baseline:fatality-ledger/incidents.json"], refs["current_main_source:fatality-ledger/incidents.json"]]),
+        ("A", None, None, None, "A-v1-proposed", "not_computed", "not_comparable",
+         "A remains NOT_COMPUTED. The legacy accepted_incident_contribution field is not substituted.",
+         [refs[REPORT_CONTRACT]]),
+        ("P", 609, 616, 7, "P-v1", "provisional", "partially_reconciled",
+         "The +7 incremental bridge is itemized; cumulative historical P composition remains partial.",
+         [refs["baseline:method/index.html"], refs["current_main_source:method/index.html"], refs[AUDIT_CSVS["p_bridge"]]]),
+    ]
+    for measure, before, after, delta, definition, cert, reconcile, explanation, evidence in arithmetic_specs:
+        row = row_base("arithmetic", f"MEASURE-{measure}", evidence)
+        row.update({
+            "row_status": "preserved", "measure": measure,
+            "before_snapshot_ref": "snapshot:" + BASELINE_COMMIT,
+            "after_snapshot_ref": "snapshot:" + SOURCE_COMMIT,
+            "before_value": before, "after_value": after, "delta": delta,
+            "definition_version": definition,
+            "scope_ref": "scope:documented-deaths" if measure == "D" else "scope:public-minimum" if measure == "P" else "scope:A-uncomputed",
+            "certification_status": cert, "evidence_refs": evidence,
+            "explanation": explanation, "reconciliation_status": reconcile,
+        })
+        arithmetic_rows.append(row)
+
+    compatibility_totals = {
+        "compatible": sum(r["compatibility_result"] == "compatible" for r in compatibility),
+        "incompatible": sum(r["compatibility_result"] == "incompatible" for r in compatibility),
+        "not_applicable": sum(r["compatibility_result"] == "not_applicable" for r in compatibility),
+        "not_tested": sum(r["compatibility_result"] == "not_tested" for r in compatibility),
+    }
+    rows_by_type = {
+        "source_pin_report": pin_rows,
+        "incident_preservation_report": incident_rows,
+        "revision_map_report": revision_rows,
+        "null_effective_date_report": null_rows,
+        "partial_inclusion_report": partial_rows,
+        "historical_p_inventory_report": p_checkpoints + p_components,
+        "indeterminacy_exception_report": issue_rows,
+        "delayed_death_timing_report": timing_rows,
+        "before_after_arithmetic_report": arithmetic_rows,
+        "compatibility_report": compatibility,
+    }
+    totals_by_type = {
+        "source_pin_report": {"pinned_artifact_count": len(pin_rows)},
+        "incident_preservation_report": {"incident_count": len(incident_rows), "documented_deaths_D": sum(int(i["documented_deaths"]) for i in incidents)},
+        "revision_map_report": {"non_initial_revision_count": len(revision_rows), "mapping_status": "provisional_or_blocked"},
+        "null_effective_date_report": {"null_effective_date_count": len(null_rows)},
+        "partial_inclusion_report": {"candidate_count": len(partial_rows)},
+        "historical_p_inventory_report": {
+            "checkpoint_count": len(p_checkpoints), "component_summary_count": len(p_components)-len(p_bridge),
+            "itemized_bridge_component_count": len(p_bridge), "p609_to_p616_itemized_delta": 7,
+            "cumulative_history": "partially_reconciled",
+        },
+        "indeterminacy_exception_report": {"unresolved_count": len(issue_rows)},
+        "delayed_death_timing_report": {"case_count": 12, "death_count": 13, "temporal_assertion_count": len(timing_rows)},
+        "before_after_arithmetic_report": {
+            "D": {"before":659,"after":666,"delta":7},
+            "A": {"before":None,"after":None,"delta":None},
+            "P": {"before":609,"after":616,"delta":7},
+        },
+        "compatibility_report": compatibility_totals,
+    }

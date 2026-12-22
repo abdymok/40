@@ -8,6 +8,7 @@ CATALOG=Path("fatality-ledger/config/p1-v2-target-transformation-specification-c
 REQUIRED={"mapping_id","source_record_family","source_pointer_template","target_record_family","target_field_path","mapping_role","cardinality","operation","version","specification","deterministic","pure","presence_policy","test_refs","evidence_refs","approval_status","execution_status","target_record_generated"}
 def verify(plan,catalog):
  issues=[]
+ pin_commit=catalog.get("source_pin",{}).get("commit")
  def add(code,path,message):issues.append({"code":code,"path":path,"message":message})
  rows=plan.get("mappings",[])
  writers={r.get("mapping_id"):r for r in rows if isinstance(r,dict) and r.get("candidate_target_field_path") and r.get("mapping_role") in {"field_capture","expanded_record_field_capture"} and r.get("projection_write_policy")!="ASSERT_ONLY"}

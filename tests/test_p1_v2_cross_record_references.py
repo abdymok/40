@@ -165,6 +165,18 @@ class CrossRecordReferenceTests(unittest.TestCase):
         self.assertEqual(result["state"], "PASS")
         self.assertEqual(result["references_checked"], 1)
 
+    def test_allocation_component_reference_shape_resolves(self):
+        cohort_id = "coh_00000000-0000-4000-8000-000000000001"
+        cohort = {"record_type": "count_cohort", "cohort_id": cohort_id}
+        allocation = {"component_type": "count_cohort", "component_id": cohort_id}
+        decision = {"record_type": "scope_decision", "decision_id": "sdec_00000000-0000-4000-8000-000000000001", "component_refs": [allocation]}
+        result = resolve_scenario({"id": "XREF-011", "records": [cohort, decision]}, {
+            "count_cohort": "coh_",
+            "scope_decision": "sdec_",
+        })
+        self.assertEqual(result["state"], "PASS")
+        self.assertEqual(result["references_checked"], 1)
+
     def test_duplicate_typed_reference_in_one_array_is_error(self):
         source_id = "src_00000000-0000-4000-8000-000000000001"
         source = record("source", source_id)

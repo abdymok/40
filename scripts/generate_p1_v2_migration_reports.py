@@ -331,7 +331,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     by_id = {i["incident_id"]: i for i in incidents}
     revision_map = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_map']}"])
     revision_gaps = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_gaps']}"])
-    if len(revision_gaps) != 57 or any(
+    if len(revision_gaps) != 48 or any(
         row.get("review_status") != "NOT_REVIEWED"
         or row.get("candidate_kind") != "UNASSIGNED"
         or row.get("P_review_status") != "NOT_REVIEWED"
@@ -625,7 +625,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         make_issue("ISSUE-REVISION-COVERAGE", "revision_lineage",
             ["artifact:legacy-revision-history", "artifact:initial-record-crosswalk", "artifact:revision-review-crosswalk"],
             "The pinned legacy source contains 375 revision-history records. The 249 initial-record rows are separately accounted for in the 318-row review-status register, as required by the report contract; the non-initial map contains 69 rows. The remaining 57 source revisions across 51 incidents are itemized in a separate gap register and remain NOT_REVIEWED, UNASSIGNED and without a P disposition.",
-            "Complete source review of all 57 gap-register rows. Until each is reviewed, preserve it as NOT_REVIEWED and UNASSIGNED, with no semantic kind or P disposition.",
+            "Complete source review of all 48 residual gap-register rows. The nine event-date corrections are already represented in their separate crosswalk and are not part of this queue. Until each residual row is reviewed, preserve it as NOT_REVIEWED and UNASSIGNED, with no semantic kind or P disposition.",
             [refs[AUDIT_CSVS["initial_records"]], refs[AUDIT_CSVS["revision_map"]], refs[AUDIT_CSVS["revision_gaps"]], refs["current_main_source:fatality-ledger/incidents.json"]]),
         make_issue("ISSUE-TIMING-UNKNOWN", "temporal_evidence",
             ["artifact:delayed-death-timing"],

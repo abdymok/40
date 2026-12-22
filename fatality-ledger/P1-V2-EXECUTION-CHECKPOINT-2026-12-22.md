@@ -1085,3 +1085,19 @@ No-repeat instruction: the semantic review is now closed for the exact catalog s
 - Added CI validation and negative tests for the allocated manifest. Full push validation #3540: PASS, 117/117 steps; PR validation #3541: PASS; GitLab backup #8564: SUCCESS at code/document head `77f1ffd9f07cc6d9ed94ce1bb9f9792ab402d250`.
 - This closes incident entity ID allocation only. No target records, source versions, claim-source links, revision annotations, source IDs, production storage writes, canonical ledger changes, public export changes or D/A/P changes were made.
 - D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+
+## All v2 identity classes allocated — 22 December 2026
+
+The maintainer's explicit authorization now covers all v2 identity classes needed by the approved 29 field writers. The following immutable manifests are committed and must be reused exactly; no IDs may be regenerated:
+
+- Incident entity IDs: 291/291 unique `inc_` UUIDv4; manifest blob `5dbff22ab2ebdb806b6215b75b697052b4dc3ee0`; allocation workflow run 51052462057.
+- Source IDs: 866/866 unique deterministic `src_` UUIDv5 from exact legacy source_id strings; manifest blob `fcfa21ed407265efaa8d8d87399fa494ffd965da`; allocation workflow run 51053882698.
+- Revision-annotation IDs: 375/375 unique deterministic `rann_` UUIDv5 from compact ordered UTF-8 JSON identity pairs; manifest blob `07caf64b3be30c4ad961408d1773f89e37e8c776`; same atomic workflow run 51053882698.
+- Legacy-mapping IDs: 1,732/1,732 unique `lmap_` UUIDv4, comprising 866 LMAP-043 `/notes` occurrences and 866 LMAP-046 `/source_id` occurrences; manifest blob `eba686764e4c60a659946b98e9c9997b1a0db71e`; allocation workflow run 51054844714.
+
+The source/revision identity workflow verified all 866 source rows against the pinned source snapshot, all 375 revision identity pairs, the 57 repeated URL values without deduplication, and joins to incident IDs. The legacy-mapping ID manifest is keyed by the exact tuple `(canonical_mapping_plan_id, legacy_source_id, source_field_path)`. Each allocation is all-or-nothing with a committed replay rule.
+
+Identity allocation is complete. Record construction is not. No incident, source, revision_annotation or legacy_mapping records have yet been generated; no source_version records or claim_source_links have been created; no target records have been written to a production store; no canonical ledger, public export or D/A/P value has changed. LMAP-003 remains a date-only candidate capture: do not create a timing_assertion, infer a time, or infer a timezone. No source-version or claim-source link may be created without exact preserved content, locator, digest and capture timestamp.
+
+The remaining blockers are target-specific construction/lineage acceptance, schema and transformation DSL freeze, ten-report acceptance against generated candidate output, v2 consumer compatibility, production persistence and operational-safety acceptance, and independent final certification. D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.

@@ -203,3 +203,15 @@ This closes the semantic field-approval decision for the exact reviewed transfor
 ## Allocation status update — 22 December 2026
 
 The 291-row incident identity crosswalk has been allocated under explicit maintainer authorization. Workflow run 51052462057 passed. Immutable replay manifest: `fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json` (291 unique valid `inc_` UUIDv4 IDs; source order and legacy IDs preserved; source skeleton unchanged). The separate source identity crosswalk and revision-annotation IDs are not allocated. The 29 approved canonical field mappings remain unexecuted. No source versions, claim-source links, target records or production ledger writes exist. Schema/DSL freeze, target-specific construction/evidence acceptance and production storage/operational gates remain open. See execution checkpoint and PR #384 comments 7950011818 and 7950137081.
+
+
+## Identity allocation update — 22 December 2026
+
+The following ID crosswalks are now allocated and committed under the maintainer's explicit execution authorization:
+
+- 291 incident entity IDs (`inc_` UUIDv4).
+- 866 source IDs (`src_` UUIDv5 from exact legacy source_id strings).
+- 375 revision-annotation IDs (`rann_` UUIDv5 from exact ordered incident/revision identity pairs).
+- 1,732 legacy-mapping IDs (`lmap_` UUIDv4) for the 866 LMAP-043 notes and LMAP-046 source_id occurrences.
+
+The approved 29 canonical field writers remain approved but unexecuted; the 21 no-write rows remain no-write. No target records, source versions or claim-source links have been generated. No timing_assertion is generated from LMAP-003. All identity manifests must be reused exactly and never regenerated. Technical construction, evidence-lineage, schema/DSL, report, compatibility, production persistence and operational-safety gates remain open.

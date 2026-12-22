@@ -220,11 +220,14 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         git(self.root, "add", ".")
         git(self.root, "commit", "-m", "registry reverted to proposed")
         bad_commit = git(self.root, "rev-parse", "HEAD")
-        with self.assertRaises(PreflightError):
-            run_preflight(
-                self.root, bad_commit, bad_commit,
-                self.out, self.expectations()
-            )
+        result = run_preflight(
+            self.root, bad_commit, bad_commit,
+            self.out, self.expectations()
+        )
+        self.assertEqual(result["status"], "FAIL")
+        self.assertIn("V2_SCHEMA_REGISTRY_IS_FROZEN", {
+            item["check_id"] for item in result["failed_checks"]
+        })
 
     def test_refuses_output_inside_repository(self):
         with self.assertRaises(PreflightError):

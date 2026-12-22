@@ -1,3 +1,20 @@
+## Authoritative current state — freeze approved; compatibility pin corrected — 22 December 2026
+
+Maintainer approved freeze `P1-V2-FREEZE-2026-12-22-01`. The exact nine-schema, registry, 29-writer transformation catalog and RFC8785-JCS-SHA256-v1 digest contract are frozen. Manifest: `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json`. Registry and transformation catalog governance statuses are FROZEN. No schema bytes, paths or semantics changed.
+
+The freeze exposed a stale PROPOSED registry pin in the older 50-row target-path verifier. The mapping plan now pins the frozen registry blob `55dab26b3bf4d52fe062ac7a3b6cd973eaf9997c` and marks its registry/schema pins FROZEN; the verifier and unit fixtures now assert the frozen state. This is a compatibility alignment only. The 50 mapping inventory remains proposal structure; 29 canonical writers retain their explicit maintainer approval; execution status remains NOT_RUN.
+
+Validation at code/test head `7e68a3507b6bf811b64b409302c821037c70b291`:
+- PR validation #3672: SUCCESS, 120 steps, zero failures.
+- GitLab backup #8654: SUCCESS.
+- Intermediate push validation #3671 failed because it ran after the registry pin update but before the verifier/test update. The subsequent PR run validates the complete corrected state. Do not treat the intermediate failure as a current-head failure.
+
+Gate state: G1 schema/DSL freeze CLOSED; target construction/evidence lineage remains open within G1. G2 CLOSED. G3 ten reports remain structurally valid (10 reports / 844 rows) but report-specific acceptance is NOT_RUN and migration gate BLOCKED because accepted target-output evidence does not yet exist. G4 Ladder and Black Square v2 feed certification NOT_RUN. G5 production adapter, authorization/revocation, rollback/replay and backup/restore remain NOT_RUN. G6 remains CLOSED for accepted review scope; no further Credis review. G7 certification/release remains OPEN.
+
+Candidate-only records remain 3,264; source versions and claim-source links remain zero because preserved content evidence is absent. No production or canonical ledger mutation, D/A/P change, public export change, PR merge or release. D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
+
+---
+
 ## Current consolidated status — 22 December 2026
 
 This status supersedes earlier provisional G1 notes below. The branch head is `c57779cd28f3a0727f93f70f453771babb7ff6cf`.

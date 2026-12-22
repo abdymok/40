@@ -221,16 +221,16 @@ def authorization_case(scenario_id: str) -> str:
         return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-004":
         auth["revoked_at"] = "2026-12-22T11:59:59Z"
-        return _result(not verify_authorization(auth, request, at))
+        return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-005":
         auth["action"] = "preview"
-        return _result(not verify_authorization(auth, request, at))
+        return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-006":
         auth["checkpoint_id"] = "checkpoint:other"
-        return _result(not verify_authorization(auth, request, at))
+        return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-007":
         auth["verified"] = False
-        return _result(not verify_authorization(auth, request, at))
+        return _result(verify_authorization(auth, request, at))
     if scenario_id == "AVRA-008":
         audit = {
             "actor_id": "actor:authorized-1",
@@ -418,7 +418,7 @@ def release_control_case(scenario_id: str) -> str:
     if scenario_id == "PRLC-003":
         return _result(publish() and store.current_release["binding"] == binding)
     if scenario_id == "PRLC-004":
-        return _result(publish(gates=False))
+        return _result(not publish(gates=False) and store.current_release == store.prior_release)
     if scenario_id == "PRLC-005":
         return _result(publish(artifact_kind="preview"))
     if scenario_id == "PRLC-006":

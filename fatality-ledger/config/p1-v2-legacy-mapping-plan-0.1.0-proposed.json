@@ -817,9 +817,9 @@
   ],
   "target_schema_file_pins": [
     {
-      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
+      "commit": "ddb67ec940ac7d29e3a5b25bd055fe67d1cc24fd",
       "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
-      "blob_sha": "a5c95cc494c17bb01fbb28fd1baedce0deb62350",
+      "blob_sha": "428b4a5fbcfb56d5625cac24c50fd5ea8d38b9d3",
       "status": "PROPOSED"
     },
     {
@@ -841,15 +841,15 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "2e71230f85c11c6d7e0416500647e81af063c227",
+      "commit": "d889a73e832e9189921893930cdd884a4cff1518",
       "path": "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
-      "blob_sha": "8f1d1bb01ecfbe75129be21e99dbec75996b7714",
+      "blob_sha": "f504fd894fe71a67194ae77ca2e795c5ac7cdba8",
       "status": "PROPOSED"
     },
     {
-      "commit": "ab4a90112765ee1e77f0cfc020602f0922c2f248",
+      "commit": "05a7bff203718ee5a2a903e8a9819a43d4d30dbf",
       "path": "fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
-      "blob_sha": "acb36739dbec7c6e97053991b3b9fbf10653445b",
+      "blob_sha": "d5fd1a2d69e9ea6056700655b661c21d9ab9da24",
       "status": "PROPOSED"
     }
   ]

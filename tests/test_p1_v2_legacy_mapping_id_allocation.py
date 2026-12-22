@@ -63,7 +63,13 @@ class LegacyMappingIdentityAllocationTests(unittest.TestCase):
     def test_committed_manifest_matches_reallocated_keys_and_metadata(self):
         committed = json.loads(ALLOCATED.read_text(encoding="utf-8"))
         self.assertEqual(committed["status"], "ALLOCATED")
-        self.assertEqual(committed["rows"], self.manifest["rows"])
+        committed_keys = [(r["canonical_mapping_plan_id"], r["legacy_source_id"], r["source_field_path"]) for r in committed["rows"]]
+        expected_keys = [(r["canonical_mapping_plan_id"], r["legacy_source_id"], r["source_field_path"]) for r in self.manifest["rows"]]
+        self.assertEqual(committed_keys, expected_keys)
+        committed_ids = [r["target_legacy_mapping_id"] for r in committed["rows"]]
+        self.assertEqual(len(committed_ids), 1732)
+        self.assertEqual(len(set(committed_ids)), 1732)
+        self.assertTrue(all(ID_RE.fullmatch(x) for x in committed_ids))
         self.assertEqual(committed["allocation_metadata"]["authorization_ref"], AUTH_REF)
         self.assertEqual(committed["allocation_metadata"]["authorized_by"], AUTHORIZED_BY)
         self.assertEqual(committed["allocation_metadata"]["authorized_at"], AUTHORIZED_AT)

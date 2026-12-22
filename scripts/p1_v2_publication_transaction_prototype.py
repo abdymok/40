@@ -163,7 +163,15 @@ class PublicationTransactionPrototype:
         for key in ("series_id", "checkpoint_id", "authorization_id"):
             if not isinstance(binding.get(key), str) or not binding[key].strip():
                 raise PublicationProtocolError(f"binding requires non-empty {key}")
+        if "expected_previous_release_id" not in binding:
+            raise PublicationProtocolError("binding must explicitly pin expected_previous_release_id (null is valid)")
+        expected_previous = binding.get("expected_previous_release_id")
+        if expected_previous is not None and (not isinstance(expected_previous, str) or not expected_previous):
+            raise PublicationProtocolError("expected_previous_release_id must be a non-empty string or null")
         correction_of = binding.get("correction_of_release_id")
+        integrity = self.verify_chain()
+        if not integrity["valid"]:
+            raise PublicationProtocolError("cannot prepare against an invalid publication event chain")
         binding_json = canonical_json_bytes(binding).decode("utf-8")
 
         try:
@@ -234,7 +242,11 @@ class PublicationTransactionPrototype:
         missing = [key for key in REQUIRED_GATES if not isinstance(gates, dict) or gates.get(key) is not True]
         if missing:
             raise PublicationProtocolError("required publication gates not all true: " + ", ".join(missing))
+        integrity = self.verify_chain()
+        if not integrity["valid"]:
+            raise PublicationProtocolError("cannot commit against an invalid publication event chain")
 
+        try:
         try:
             self.connection.execute("BEGIN IMMEDIATE")
             attempt = self.connection.execute(
@@ -266,6 +278,10 @@ class PublicationTransactionPrototype:
                 "SELECT release_id FROM current_release WHERE singleton=1"
             ).fetchone()
             previous_release_id = pointer[0] if pointer else None
+            if previous_release_id != binding.get("expected_previous_release_id"):
+                raise PublicationProtocolError(
+                    "current release changed after preparation; expected_previous_release_id does not match"
+                )
             correction_of = binding.get("correction_of_release_id")
             release_seed = {
                 "attempt_id": attempt_id,
@@ -323,6 +339,9 @@ class PublicationTransactionPrototype:
         ).fetchone()
         if blob is None:
             raise PublicationProtocolError(f"release artifact missing: {release_id}")
+        artifact_bytes = bytes(blob[0])
+        if self.artifact_digest(artifact_bytes) != row[3]:
+            raise PublicationProtocolError(f"release artifact digest mismatch: {release_id}")
         return {
             "status": "COMMITTED",
             "release_id": row[0],
@@ -332,7 +351,7 @@ class PublicationTransactionPrototype:
             "previous_release_id": row[4],
             "correction_of_release_id": row[5],
             "committed_event_id": row[6],
-            "artifact_bytes": bytes(blob[0]),
+            "artifact_bytes": artifact_bytes,
         }
 
     def read_current_release(self) -> dict[str, Any] | None:
@@ -416,6 +435,16 @@ class PublicationTransactionPrototype:
             if current_id != release_id and not self._is_ancestor(release_id, current_id):
                 return {"status": "QUARANTINED", "attempt_id": attempt_id, "reason": "committed release is not on current release history"}
             return {"status": "COMMITTED", "attempt_id": attempt_id, "release_id": release_id}
+        binding_row = self.connection.execute(
+            "SELECT binding_json FROM attempts WHERE attempt_id=?", (attempt_id,)
+        ).fetchone()
+        expected_previous = json.loads(binding_row[0]).get("expected_previous_release_id")
+        if current_id != expected_previous:
+            return {
+                "status": "QUARANTINED",
+                "attempt_id": attempt_id,
+                "reason": "current release differs from the attempt's pinned predecessor",
+            }
         return {
             "status": "PREPARED_NOT_COMMITTED",
             "attempt_id": attempt_id,

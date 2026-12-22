@@ -172,6 +172,58 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
         }
         self.assertEqual(RECORD_ID_FIELDS, declared)
 
+    def test_identity_claim_source_operations_cannot_mutate_protected_dap_snapshot(self):
+        baseline = [
+            {"record_type": "fatality_unit", "fatality_unit_id": "fu_1", "status": "documented"},
+            {"record_type": "count_cohort", "cohort_id": "cohort_A", "measure": "A", "status": "NOT_COMPUTED"},
+            {"record_type": "p_checkpoint", "checkpoint_id": "P616", "published_total": 616},
+        ]
+        identity = {
+            "record_type": "incident_identity_decision",
+            "incident_identity_decision_id": "iid_1",
+            "decision": "same_identity",
+            "predecessor_refs": ["incident:legacy-1"],
+        }
+        claim_record = claim(1, "Identity evidence supports same incident")
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append_batch(baseline)
+            before = store.replay()
+            store.append_batch([identity, claim_record])
+            after = store.replay()
+            before_records = {row["record_id"]: row["payload"] for row in before["records"]}
+            after_records = {row["record_id"]: row["payload"] for row in after["records"]}
+            for protected in baseline:
+                key = protected[RECORD_ID_FIELDS[protected["record_type"]]]
+                self.assertEqual(after_records[key], before_records[key])
+            self.assertEqual(store.event_count(), 5)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_identity_claim_source_operation_rejects_direct_or_nested_dap_fields(self):
+        safe_baseline = {"record_type": "p_checkpoint", "checkpoint_id": "P616", "published_total": 616}
+        bad_records = [
+            {
+                "record_type": "incident_identity_decision",
+                "incident_identity_decision_id": "iid_bad_1",
+                "decision": "merge",
+                "D": 667,
+            },
+            {
+                "record_type": "claim_assessment",
+                "claim_assessment_id": "cas_bad_1",
+                "claim_id": "clm_1",
+                "assessment": {"p_delta": 1},
+            },
+        ]
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append(safe_baseline)
+            for bad in bad_records:
+                with self.assertRaises(AppendOnlyStoreError):
+                    store.append(bad)
+            self.assertEqual(store.event_count(), 1)
+            replay = store.replay()
+            self.assertEqual(replay["records"][0]["payload"], safe_baseline)
+            self.assertTrue(store.verify_chain()["valid"])
+
     def test_vocabulary_entry_uses_registry_primary_id_alias(self):
         record = {
             "record_type": "vocabulary_entry",

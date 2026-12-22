@@ -205,6 +205,47 @@
         "summary": "ok"
       },
       "expected_record_digest": "1dda9669308b2ba967457874818f5769e80ea2667f23ecb1455e4eb7783e2302"
+    },
+    {
+      "id": "CJDP-011",
+      "operation": "canonical_expected",
+      "expected": "PASS",
+      "record": {
+        "record_type": "issue_event",
+        "event_hash_profile": "RFC8785-JCS-SHA256-v1",
+        "event_hash": null,
+        "issue_event_id": "issev_00000000-0000-4000-8000-000000000001",
+        "event_kind": "opened",
+        "sequence": 1,
+        "change": {
+          "status": "open",
+          "materiality": "blocking"
+        }
+      },
+      "expected_canonical": "{\"change\":{\"materiality\":\"blocking\",\"status\":\"open\"},\"event_hash_profile\":\"RFC8785-JCS-SHA256-v1\",\"event_kind\":\"opened\",\"issue_event_id\":\"issev_00000000-0000-4000-8000-000000000001\",\"record_type\":\"issue_event\",\"sequence\":1}",
+      "expected_digest": "83c5c242801ac3bc3a19b617feae1ff68c8b24750a88b825f526cc08c2acfac2"
+    },
+    {
+      "id": "CJDP-012",
+      "operation": "canonical_expected",
+      "expected": "PASS",
+      "record": {
+        "record_type": "vocabulary_release_manifest",
+        "content_hash_profile": "RFC8785-JCS-SHA256-v1",
+        "content_hash": null,
+        "release_id": "vocab-release-1",
+        "entries": [
+          {
+            "vocabulary_name": "issue_event_kind",
+            "entry_ids": [
+              "vocab_00000000-0000-4000-8000-000000000001"
+            ]
+          }
+        ]
+      },
+      "expected_canonical": "{\"content_hash_profile\":\"RFC8785-JCS-SHA256-v1\",\"entries\":[{\"entry_ids\":[\"vocab_00000000-0000-4000-8000-000000000001\"],\"vocabulary_name\":\"issue_event_kind\"}],\"record_type\":\"vocabulary_release_manifest\",\"release_id\":\"vocab-release-1\"}",
+      "expected_digest": "b8987796c47ce96ca059d3a90f6cf184c8cc44fecd5121aaa56cfe2b1650f407"
     }
-  ]
+  ],
+  "note": " Added pinned JCS digest vectors for issue_event and vocabulary_release_manifest under Decision 159."
 }

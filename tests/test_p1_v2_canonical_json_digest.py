@@ -21,9 +21,9 @@ class CanonicalJsonDigestTests(unittest.TestCase):
     def test_all_pinned_decision_158_fixture_outcomes_match(self):
         summary, code = run(FIXTURE)
         self.assertEqual(code, 0, summary["mismatches"])
-        self.assertEqual(summary["fixtures_evaluated"], 10)
-        self.assertEqual(summary["expected_outcomes_matched"], 10)
-        self.assertEqual(summary["outcome_counts"], {"PASS": 8, "REJECT": 2, "FAIL": 0})
+        self.assertEqual(summary["fixtures_evaluated"], 12)
+        self.assertEqual(summary["expected_outcomes_matched"], 12)
+        self.assertEqual(summary["outcome_counts"], {"PASS": 10, "REJECT": 2, "FAIL": 0})
 
     def test_duplicate_members_are_rejected_at_nested_depth(self):
         with self.assertRaises(DigestProfileError):

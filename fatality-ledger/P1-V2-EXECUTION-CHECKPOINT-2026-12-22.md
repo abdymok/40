@@ -1,3 +1,25 @@
+## 22 December update — complete revision-history coverage accounting and refreshed blocked report set
+
+A source-level comparison identified 57 revision-history records in the pinned current-main dataset that were not present in the 318-row review-status register. They are now explicitly inventoried rather than silently omitted:
+
+- Source: 375 unique revision-history records across the pinned 291-incident dataset.
+- Reviewed status register: 318 unique rows, comprising 249 initial-record rows and 69 non-initial rows.
+- Separate gap register: 57 remaining unique revisions across 51 incidents.
+- The three populations are disjoint and reconcile exactly: 318 + 57 = 375; the 249 initial rows remain separately accounted for as required by RPT-03.
+- All 57 gap rows preserve incident/revision IDs, revision index, recorded time, old/new values, source IDs, reason text, and effective-date presence/value. All remain `NOT_REVIEWED`, `UNASSIGNED`, and `P_review_status=NOT_REVIEWED`; no semantic kind or P disposition was inferred.
+
+Artifacts:
+- `fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv`
+- `fatality-ledger/p1-audit/MIGRATION-REVISION-COVERAGE-GAP-REPORT-2026-12-22.md`
+- `tests/test_p1_v2_revision_coverage_gap_register.py` — three tests verify exact partitioning, lossless field preservation and explicit unreviewed status.
+- The report generator now pins the gap register as a source artifact and cites it in `ISSUE-REVISION-COVERAGE`. The issue wording now correctly reflects that the 249 initial rows are separately accounted for in the 318-row register, as the contract requires.
+
+GitHub Actions push run #2787 (`50985479392`) passed **76/76 steps**. The gap-register test passed 3/3; report-generation and pinned validation passed; all existing suites passed. PR validation run #2788 (`50985488364`) passed. GitLab backup run #8119 (`50985479590`) passed.
+
+The refreshed ten-report candidate artifact is `p1-v2-blocked-migration-report-set`, ID `17514979667`; archive SHA-256 `4becd3a501884ae55fd611301e11b7f3c6048f952249984375ba4fdf9589077b`. It contains 10 reports and 831 rows, including 28 verified source pins (the new gap register is PIN-018). Structural validation is PASS, source pins VERIFIED, but every report remains blocked and every acceptance result remains NOT_RUN. The migration gate remains BLOCKED and certification NOT_RUN.
+
+This closes the arithmetic/accounting gap in the revision inventory, not the 57 reviews themselves. Those rows remain a migration blocker until source-level review is completed. No target v2 records, canonical edits, D/A/P changes or public output changes were made.
+
 ## 22 December update — ten blocked candidate reports generated and source-verified
 
 The generator now emits the complete RPT-01..RPT-10 candidate set from pinned source and audit inputs. GitHub Actions run #2760 (50984299516) passed **75/75 workflow steps**; PR run #2761 (50984308150) passed; GitLab backup #8104 (50984299500) passed.

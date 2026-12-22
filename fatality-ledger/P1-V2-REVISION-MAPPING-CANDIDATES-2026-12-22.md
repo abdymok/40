@@ -1,0 +1,52 @@
+# P1 v2 revision mapping candidates — 22 December 2026
+
+**Status:** READ-ONLY CANDIDATE ANALYSIS. No target mapping, cardinality, transformation, schema freeze or migration is approved by this document.
+
+**Source pin:** `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, `fatality-ledger/incidents.json`.
+
+**Target schema pin:** proposed schema files recorded in `config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json` under `target_schema_file_pins`. The relevant current schema is `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json`, blob `94c2f5dc318db88643d42e7a61bad35ced56b90e`.
+
+## 1. Direct preservation candidates
+
+The proposed `revision_annotation` contract now has distinct presence-aware raw capture fields. The following source-to-target paths are direct semantic preservation candidates, not approvals:
+
+| Legacy source pointer template | Candidate target pointer | Important distinction |
+|---|---|---|
+| `/revision_history/*/old_value` | `/legacy_old_value_raw` | Raw legacy value; preserve present/null/absent and token digest. |
+| `/revision_history/*/new_value` | `/legacy_new_value_raw` | Raw legacy value; do not infer a normalized value. |
+| `/revision_history/*/ledger_effective_at` | `/legacy_effective_at_raw` | Preserve as legacy effective-date field; do not reinterpret as event, death, report or P-checkpoint time. |
+| `/revision_history/*/recorded_at` | `/legacy_recorded_at_raw` | Preserve source timestamp separately from v2 annotation `recorded_at`. |
+| `/revision_history/*/reason` | `/legacy_reason_raw` | Preserve legacy reason; do not convert it into v2 rationale. |
+| `/revision_history/*/revision_type` | `/legacy_revision_type_raw` | Preserve legacy type; do not infer `proposed_revision_kind`. |
+| `/revision_history/*/source_ids` | `/legacy_source_ids_raw` | Preserve the original array; do not reinterpret it as v2 source-version evidence references. |
+| `/revision_history/*/revision_id` | `/legacy_revision_id` | Preserve the legacy revision identifier as a distinct identity field. |
+
+The raw capture contract requires a presence state, source commit, source file path, source record ID, source field path and raw-token SHA-256. `parsed_value` is supplementary; it does not replace the original token digest or presence state.
+
+## 2. Collection cardinality
+
+The source `revision_history` is a collection nested within an incident. The natural record-expansion candidate is:
+
+- one incident may contain zero or more legacy revision objects;
+- each legacy revision object is a candidate for one `revision_annotation`;
+- each listed field is captured within that corresponding annotation.
+
+This describes the observed source shape and proposed record-family relationship. It does **not** settle the mapping-plan cardinality vocabulary for wildcard templates, destination-group identifiers, stable v2 annotation ID generation, or whether any legacy revision row should be excluded from annotation creation. Those require an explicit mapping decision and deterministic identity policy.
+
+## 3. Fields deliberately not inferred
+
+- `incident_id`: protected identity. Preserve and link only under the separately approved identity policy; do not regenerate or merge incident identities here.
+- `legacy_revision_index`: likely derivable from source array position, but the exact zero/one-based convention and stability policy must be specified before use.
+- `proposed_revision_kind`: leave null unless a separately evidenced classification is approved. Legacy `revision_type` remains raw provenance.
+- `evidence_refs`: do not manufacture evidence links from legacy `source_ids`; preserve those IDs in `legacy_source_ids_raw` pending a separately reviewed source-identity resolution.
+- v2 `recorded_at` and `recorded_by`: migration annotation provenance, not copied from the legacy revision's `recorded_at` or inferred author.
+
+## 4. Required next decisions
+
+1. Approve the exact `revision_annotation` record-expansion and cardinality convention.
+2. Specify deterministic, collision-resistant `revision_annotation_id` generation without changing legacy revision identity.
+3. Specify array-index origin and stability for `legacy_revision_index`.
+4. Specify the raw-token capture implementation and test vectors for present, explicit null and absent values.
+5. Independently review these post-Credis-PASS changes before any mapping is confirmed.
+
+No transformation is defined, no mapping is executed, no v2 target record is generated, and no production data is changed.

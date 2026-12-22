@@ -6,6 +6,17 @@
 - The helper has not yet been run across all 375 source rows; source byte/blob pin verification and production mapping-engine integration remain NOT_RUN. Census counts are parsed presence evidence, not token-digest execution.
 - Latest full ten-report candidate set from #3081: 844 rows, 34 verified source pins, nine proposed-schema pins; 10/10 reports; zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `563a02fcc6b47632b403f4c1996a0e09f2d4c9557f6dba4568c427c67a35c61f`; artifact `17524629962`.
 - D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten reports blocked, acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN; no target v2 records generated and no production mutation.
+
+### Full pinned-source raw revision token capture — PASS — 22 December
+
+- Added a CI runner that retrieves the exact source with `git show <commit>:<path>`, verifies the Git blob SHA-1 and exact byte SHA-256, then captures eight raw revision fields across all 375 revision rows.
+- GitHub Actions full push #3097 (run ID `51011135188`) SUCCESS, 91/91; GitLab backup #8290 (run ID `51011135149`) SUCCESS. The run includes the exact-token capture step and artifact upload.
+- Source pin verified: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-ledger/incidents.json`, blob SHA-1 `d3d14459599ef778f5c869629a47695444918567`, byte SHA-256 `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`.
+- Captured 291 incidents, 375 revision rows, eight fields per row = 3,000 presence-aware captures. 2,682 exact token digests were generated; 318 absent `revision_type` values correctly have no token digest. Field presence matches the prior source census exactly.
+- Artifact `p1-v2-revision-raw-token-capture`, ID `17525014724`, JSON size 1,693,615 bytes, SHA-256 `77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef`.
+- This closes source-token capture and source pin verification for legacy revision history. It does not approve revision kinds, target mappings, annotation IDs, cardinality or transformations. Mapping execution NOT_RUN; no v2 target records generated; no production data mutated.
+- Latest full report set from the same run: 844 rows, 34 source pins, nine proposed-schema pins; 10/10 reports; zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `ea15383d18594caeabe409ec943f3e19b721499a50cc55c9a6b10fbad07c3676`; artifact `17525884120`.
+- D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten reports blocked and acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN.
 ## 22 December current-state correction — supersedes stale summaries below
 ### Raw-token capture and abrupt-exit recovery extensions — 22 December
 

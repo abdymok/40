@@ -57,7 +57,7 @@ class VisualizationConsumerPreviewTests(unittest.TestCase):
         serialized = json.dumps(self.feed)
         self.assertNotIn("accepted_incident_contribution", serialized)
         self.assertNotIn("public_minimum_contribution", serialized)
-        self.assertFalse(self.feed["lineage_limits"]["legacy_accepted_incident_contribution_imported"])
+        self.assertFalse(self.feed["lineage_limits"]["legacy_assessment_imported"])
         self.assertEqual(self.feed["lineage_limits"]["timing_assertions_created"], 0)
 
 

@@ -75,6 +75,7 @@ def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str
 def schema_namespaces(schema_dir: Path) -> dict[str, str]:
     """Read each record family's primary-ID namespace from its schema definition."""
     aliases = {
+        "incident": "incident_entity_id",
         "count_cohort": "cohort_id",
         "scope_decision": "decision_id",
         "p_checkpoint": "checkpoint_id",
@@ -114,6 +115,7 @@ SCALAR_ID_ARRAY_REFERENCE_FIELDS = {
 }
 
 PRIMARY_ID_FIELDS = {
+    "incident": "incident_entity_id",
     "count_cohort": "cohort_id",
     "scope_decision": "decision_id",
     "p_checkpoint": "checkpoint_id",

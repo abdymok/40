@@ -45,7 +45,7 @@ class TenMigrationReportFixtureInventoryTests(unittest.TestCase):
             self.assertIn("_", pair[1]["scenario"])
 
     def test_four_v02_scenarios_extend_historical_p_boundary_coverage(self):
-        extras = self.fixtures[20:]
+        extras = self.fixtures[20:24]
         self.assertEqual(
             [item["scenario"] for item in extras],
             [

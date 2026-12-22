@@ -8,6 +8,23 @@ Detailed scope and limits are recorded in `fatality-ledger/p1-audit/MIGRATION-AP
 
 This is a synthetic prototype only. It is not a production storage adapter. SQLite triggers can be bypassed by an administrator; the hash chain detects the tested tampering but is not a signed/external audit anchor. Production authorization, revocation, backup/restore, crash recovery, concurrency/load behavior, actor identity, and D/A/P non-mutation at the actual operation/service boundary remain NOT_RUN. No production data was imported or changed.
 
+## 22 December update — 70 migration acceptance specifications inventoried
+
+A new inventory-only guard covers the seven acceptance packs authored for the migration:
+- MAPC: legacy mapping/cardinality/transformation (10)
+- AVRA: authorization validity/revocation/audit (10)
+- PATR: atomic publication/transaction/recovery (10)
+- PRLC: checkpoint publication/release controls (10)
+- IATR: incident attribution/claim contract (10)
+- PTIO: public-minimum transition identity/ordering/idempotency (10)
+- REAS/ACER: reassessment and A-certification (10)
+
+The guard verified **70 unique scenario IDs**, with 37 expected PASS and 33 expected REJECT specifications. It also verifies all seven packs remain explicitly \`NOT_RUN\`, rejects any claimed actual result, and rejects record payloads being added to these scenario-only specifications.
+
+GitHub Actions push run #2678 (\`50979369745\`) passed **64/64 steps**; PR run #2679 (\`50979380392\`) passed with no failures; GitLab backup run #8053 (\`50979370016\`) passed.
+
+This is an inventory-integrity check only. **Zero of the 70 scenarios were executed.** The expected PASS/REJECT labels are specifications, not test results. The 70 remain NOT_RUN pending the target schemas, mapping/transformation contract, authorization model, publication/recovery protocol and operation-level implementations. No fixture was relabelled as passed.
+
 ## 22 December update — mapping plan independently matched to pinned field census
 
 In GitHub Actions run #2649 (\`50978172215\`), the mapping field-inventory verifier passed **9/9 checks** against the exact field census emitted by the same pinned preflight run:

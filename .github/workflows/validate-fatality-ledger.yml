@@ -9,6 +9,7 @@ on:
       - p1-v2-schema-reconciled-2026-12-21
     paths:
       - 'fatality-ledger/**'
+      - 'tests/test_p1_v2_migration_*.py'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
       - 'scripts/export_daily_totals.py'
@@ -150,3 +151,20 @@ jobs:
           path: artifacts/p1-v2-validation-run-report.json
           if-no-files-found: error
           retention-days: 30
+
+      # Read-only migration audit regression checks are proposal-branch-only.
+      - name: Test historical P checkpoint inventory
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_p_checkpoint_inventory.py'
+      - name: Test P609 to P616 bridge and disputed exclusion
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_p609_616_bridge.py'
+      - name: Test delayed-death timing crosswalk
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_delayed_death_timing.py'
+      - name: Test exception and indeterminacy register
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_exceptions.py'
+      - name: Test legacy consumer compatibility pins
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_legacy_consumer_compatibility.py'

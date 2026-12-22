@@ -345,3 +345,12 @@ Status: PREPARED — INDEPENDENT REVIEW PENDING. This report is read-only. A rem
 Report 2 in §8 has been prepared as `p1-audit/MIGRATION-INCIDENT-PRESERVATION-REPORT-2026-12-22.md`. It compares the 286-incident migration-contract snapshot (D=659) with current main (291 incidents, D=666): all 286 baseline IDs are preserved, no baseline JSON/CSV row changed, five new incident IDs are additive, and source/revision lineage has zero duplicate or dangling references. D is independently reconciled between JSON and CSV. P remains separately pinned at 609 through 20 December; no P inclusion is inferred for the later additions. A remains NOT_COMPUTED.
 
 Status: PREPARED — INDEPENDENT REVIEW PENDING. This report is read-only and does not complete the other eight reports or authorize migration.
+
+
+## 15. Revision-map report status — 22 December 2026
+
+Report 3 in §8 has been prepared as `p1-audit/MIGRATION-REVISION-MAP-REPORT-2026-12-22.md`. It reconciles 318 unique revision IDs across the candidate map, status register and proposed semantic map; partitions 249 initial rows and 69 non-initial rows; records the 55/10/3/1 proposed-kind distribution; and preserves all row-level P/source-review statuses. A consistency check found 24 stale source-review cells and one stale P-review cell in the proposed kind map; those 25 fields have been synchronized from the authoritative status register. All 318 proposed kinds remain PROPOSED_NOT_APPROVED.
+
+The 61-row null-effective-date classification is separately reconciled (53 numeric rows plus eight event_date rows); the nine-row event-date crosswalk also contains the Kamianske REV-002 correction with a non-null effective date. No null effective date was backfilled, no P disposition changed and no canonical revision type was assigned.
+
+Status: PREPARED — INDEPENDENT REVIEW PENDING. This report does not approve the semantic kind map, resolve the two P indeterminacies, authorize migration or close the remaining reports.

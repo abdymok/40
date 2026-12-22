@@ -538,9 +538,9 @@
       "source_pointer_template": "/sources/*/published_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "timing_assertion",
-      "justification": "Source publication value is date or datetime by its exact source type; explicit null remains raw and creates no invented time.",
+      "justification": "Source publication value is date or datetime by its exact source type; explicit null remains raw and creates no invented time. One non-null source publication value yields at most one timing assertion; date versus datetime selects the corresponding value slot, while explicit null is preserved without an assertion.",
       "mapping_executed": false
     },
     {
@@ -741,9 +741,9 @@
       "source_pointer_template": "/published_at",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "timing_assertion",
-      "justification": "Publication time requires date-versus-datetime branching and null preservation; no midnight or timezone is invented.",
+      "justification": "Publication time requires date-versus-datetime branching and null preservation; no midnight or timezone is invented. One non-null source publication value yields at most one timing assertion; date versus datetime selects the corresponding value slot, while explicit null is preserved without an assertion.",
       "mapping_executed": false
     },
     {

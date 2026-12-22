@@ -226,7 +226,7 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         )
         self.assertEqual(result["status"], "FAIL")
         self.assertIn("V2_SCHEMA_REGISTRY_IS_FROZEN", {
-            item["check_id"] for item in result["failed_checks"]
+            item["check_id"] for item in result["blocking_failures"]
         })
 
     def test_refuses_output_inside_repository(self):

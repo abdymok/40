@@ -66,3 +66,10 @@ PARTIAL-INCLUSION-CARRYFORWARD-421-609-2026-12-21.csv records all nine candidate
 
 
 **A-measure qualification:** The `legacy_export_A_label` field in the companion CSV reproduces the legacy export value for provenance only. This P carry-forward review does not independently adjudicate A for the nine candidate incidents; A remains uncertified under the P1 decision record.
+
+
+## Inventory classification correction — 22 December 2026
+
+The machine-readable P checkpoint inventory now marks the 525→537 (+12) component subtotal and 525→557 (+32) aggregate summary as `itemized_increment`, not additive `reconciled_increment`. This matches the arithmetic rule already stated above: both rows are non-additive summaries and must not be counted on top of their component transitions. The 495→499 (+4) row remains `withdrawn`.
+
+The 91-row 421→609 transition set therefore contains 88 additive rows summing exactly +188 (=609−421): 86 ordinary reconciled increments, one retrospective increment and the one unmatched 517→518 public addition. The unmatched +1 is described as a separate Dec. 7 Sloviansk death but remains without a canonical incident ID. The other 87 additive rows have incident IDs. No one of the nine candidate incident IDs appears in the 88 additive transitions.

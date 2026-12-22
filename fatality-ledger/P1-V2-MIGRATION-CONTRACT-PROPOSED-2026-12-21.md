@@ -368,3 +368,10 @@ No null effective date was backfilled. The 8 October Kyiv morning death and 12 N
 Report 5 in §8 has been prepared as `p1-audit/MIGRATION-PARTIAL-INCLUSION-REPORT-2026-12-22.md`. It reconciles nine candidate incidents with D=53: eight partial inclusions and one full inclusion (Nova Vodolaha), P=39 included and 14 remaining outside P through P=609. The 421→609 bridge contains 88 additive transitions summing exactly +188; no candidate ID appears in any additive transition. The older Nova Vodolaha export allocation (one included, five indeterminate) is corrected by checkpoint evidence to six included.
 
 Status: PREPARED — INDEPENDENT REVIEW PENDING. The 14 remain documented in D and outside P; A is not inferred; no P checkpoint or canonical record was changed.
+
+
+## 18. Historical P inventory report status — 22 December 2026
+
+Report 6 in §8 has been prepared as `p1-audit/MIGRATION-HISTORICAL-P-INVENTORY-REPORT-2026-12-22.md`. It inventories 21 checkpoint anchors, 201 transition rows and one correction row, including the P=609 through-Dec.20 endpoint. A data-quality correction reclassifies the 525→537 (+12) component subtotal and 525→557 (+32) aggregate summary as `itemized_increment`, not additive `reconciled_increment`. The 421→609 bridge then reconciles 91 transition rows into 88 additive rows summing exactly +188, plus the three non-additive/invalid rows (withdrawn 495→499, and the two itemized summaries).
+
+A new unit test pins the 421→609 arithmetic, non-additive row treatment, unmatched 517→518 entry, and exclusion of all nine partial-inclusion candidate IDs. Status: PREPARED — INDEPENDENT REVIEW PENDING. The two P-membership indeterminacies and other partially reconciled historical composition remain open.

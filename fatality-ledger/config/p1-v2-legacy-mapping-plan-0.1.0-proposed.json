@@ -264,10 +264,12 @@
       "source_record_family": "incident",
       "source_pointer_template": "/incident_description",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve exact incident description as a presence-aware raw capture on the first-class incident entity; no claim wording or semantic interpretation is approved.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-005",
@@ -284,60 +286,72 @@
       "source_record_family": "incident",
       "source_pointer_template": "/last_verified_date",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve last_verified_date as a distinct raw verification datum; do not relabel it as event, publication, retrieval or recording time.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-007",
       "source_record_family": "incident",
       "source_pointer_template": "/location",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the complete legacy location object as a presence-aware raw capture without flattening or normalizing components.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-008",
       "source_record_family": "incident",
       "source_pointer_template": "/location/country",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact country component and source presence state in the incident raw-capture collection.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-009",
       "source_record_family": "incident",
       "source_pointer_template": "/location/district",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the district component, including explicit null, in the incident raw-capture collection.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-010",
       "source_record_family": "incident",
       "source_pointer_template": "/location/region",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the exact region component and source presence state in the incident raw-capture collection.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-011",
       "source_record_family": "incident",
       "source_pointer_template": "/location/settlement",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "justification": "Preserve the settlement component, including explicit null, in the incident raw-capture collection.",
+      "mapping_executed": false,
+      "candidate_target_record_family": "incident",
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-012",
@@ -552,22 +566,24 @@
       "source_record_family": "incident",
       "source_pointer_template": "/sources/*/supports",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "incident",
+      "justification": "Preserve the complete supports label array for each embedded source object as raw data; do not reinterpret labels as source IDs or evidence links.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-032",
       "source_record_family": "incident",
       "source_pointer_template": "/sources/*/supports/*",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
-      "candidate_target_record_family": "source",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
+      "candidate_target_record_family": "incident",
+      "justification": "Preserve each nested supports label verbatim as raw data; do not reinterpret it as a v2 reference.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_field_captures"
     },
     {
       "mapping_id": "LMAP-033",
@@ -651,11 +667,12 @@
       "source_record_family": "revision",
       "source_pointer_template": "/revision_type",
       "source_presence_policy": "preserve_present_null_absent",
-      "disposition": "blocked",
-      "cardinality": "undetermined",
+      "disposition": "provisional",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Preserve the exact legacy field and its presence state; target semantics require explicit P1/schema approval or source-level evidence review.",
-      "mapping_executed": false
+      "justification": "Preserve the legacy revision_type in the dedicated presence-aware raw field; do not infer proposed_revision_kind.",
+      "mapping_executed": false,
+      "candidate_target_field": "legacy_revision_type_raw"
     },
     {
       "mapping_id": "LMAP-041",
@@ -774,9 +791,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
+      "commit": "696de929899e055f48024ec19ee15e07312296b9",
       "path": "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json",
-      "blob_sha": "82116b60bfcf8d0bbaa5b6c31ec8bb4c993421e8",
+      "blob_sha": "29546ad8d49063c112377e3543fe3e7f129e5027",
       "status": "PROPOSED"
     },
     {

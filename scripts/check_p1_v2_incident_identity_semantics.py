@@ -15,6 +15,62 @@ FIXTURE = Path("fatality-ledger/fixtures/incident-identity-contract/identity-mer
 SCHEMA = Path("fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json")
 EXPECTED = {"IIDC-R-001":"PASS","IIDC-R-002":"REJECT"}
 
+def evaluate_decision_lineage(records: list[dict[str, Any]]) -> dict[str, Any]:
+    """Check identity-decision supersession references within one pinned record set."""
+    index: dict[str, dict[str, Any]] = {}
+    issues: list[str] = []
+    for record in records:
+        if record.get("record_type") != "incident_identity_decision":
+            continue
+        rid = record.get("incident_identity_decision_id")
+        if not isinstance(rid, str) or not rid:
+            issues.append("identity decision has no stable ID")
+            continue
+        if rid in index:
+            issues.append(f"duplicate identity decision ID {rid}")
+        else:
+            index[rid] = record
+
+    parent_by_child: dict[str, str] = {}
+    children = Counter()
+    for rid, record in index.items():
+        prior_id = record.get("supersedes_decision_id")
+        if prior_id is None:
+            continue
+        if prior_id == rid:
+            issues.append(f"identity decision {rid} cannot supersede itself")
+            continue
+        prior = index.get(prior_id)
+        if prior is None:
+            issues.append(f"identity decision {rid} supersedes missing decision {prior_id}")
+            continue
+        if prior.get("decision_status") != "superseded":
+            issues.append(f"prior identity decision {prior_id} must be marked superseded")
+        parent_by_child[rid] = prior_id
+        children[prior_id] += 1
+    for prior_id, count in children.items():
+        if count > 1:
+            issues.append(f"identity decision lineage branches from {prior_id} to {count} successors")
+
+    for start in parent_by_child:
+        seen: set[str] = set()
+        current = start
+        while current in parent_by_child:
+            if current in seen:
+                issues.append("identity decision supersession lineage contains a cycle")
+                break
+            seen.add(current)
+            current = parent_by_child[current]
+
+    return {
+        "record_count": len(index),
+        "supersession_edges": len(parent_by_child),
+        "state": "REJECT" if issues else "PASS",
+        "issues": sorted(set(issues)),
+        "read_only": True,
+    }
+
+
 def evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
     fid=fixture.get("fixture_id")
     expected=EXPECTED.get(fid)
@@ -94,6 +150,12 @@ def run(fixture_path:Path=FIXTURE, schema_path:Path=SCHEMA)->dict[str,Any]:
                 errors=sorted(validator.iter_errors(record),key=lambda e:list(e.absolute_path))
                 structural.append({"fixture_id":fixture["fixture_id"],"valid":not errors,"errors":[e.message for e in errors]})
     semantic=[evaluate(x) for x in pack.get("fixtures",[]) if x.get("fixture_id") in EXPECTED]
+    all_identity_records = [
+        record for fixture in pack.get("fixtures", [])
+        for record in fixture.get("records", [])
+        if record.get("record_type") == "incident_identity_decision"
+    ]
+    decision_lineage = evaluate_decision_lineage(all_identity_records)
     counts=dict(sorted(Counter(x["actual"] for x in semantic).items()))
     return {
       "runner":"p1-v2-incident-identity-merge-split-semantic-subset",
@@ -105,7 +167,8 @@ def run(fixture_path:Path=FIXTURE, schema_path:Path=SCHEMA)->dict[str,Any]:
       "outcome_counts":counts,
       "structural_results":structural,
       "results":semantic,
-      "unresolved_boundaries":["production incident-history resolution","append-only persistence proof","complete identity-decision supersession acyclicity","D/A/P non-mutation integration proof"],
+      "decision_lineage":decision_lineage,
+      "unresolved_boundaries":["production incident-history resolution","append-only persistence proof","production-wide identity-decision supersession acyclicity","D/A/P non-mutation integration proof"],
       "read_only":True,"production_data_mutated":False
     }
 
@@ -116,6 +179,6 @@ def main()->int:
     args=p.parse_args()
     result=run(args.fixture,args.schema)
     json.dump(result,sys.stdout,indent=2,sort_keys=True);sys.stdout.write("\n")
-    return 0 if result["expected_outcomes_matched"]==result["fixtures_evaluated"] and all(x["valid"] for x in result["structural_results"]) else 1
+    return 0 if result["expected_outcomes_matched"]==result["fixtures_evaluated"] and all(x["valid"] for x in result["structural_results"]) and result["decision_lineage"]["state"]=="PASS" else 1
 
 if __name__=="__main__": raise SystemExit(main())

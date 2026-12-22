@@ -1,4 +1,5 @@
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -8,7 +9,7 @@ from scripts.generate_p1_v2_migration_reports import generate
 from scripts.validate_p1_v2_migration_report_set import DEFAULT_SCHEMA, load_report_set, validate_report_set
 
 ROOT = Path(__file__).resolve().parents[1]
-CANDIDATE_MANIFEST = Path("fatality-ledger/p1-audit/CANDIDATE-RECORD-GENERATION-MANIFEST-2026-12-22.json")
+CANDIDATE_MANIFEST = Path(os.environ.get("P1_V2_CANDIDATE_MANIFEST", "build/candidate-generation-manifest.json"))
 
 
 class CandidateMigrationReportIntegrationTests(unittest.TestCase):

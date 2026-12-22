@@ -821,7 +821,7 @@ The four remaining undetermined cardinalities have been resolved at the proposal
 - The two nested `source_ids/*` templates are `one_to_one` element-preservation checks within the parent presence-aware raw array capture; they do not create evidence references.
 - The mapping-plan validator requires exact registered `cardinality_rule` tokens for variable expansions and rejects missing/wrong rules. The legacy-mapping schema now recognizes `one_to_many_variable`.
 
-The plan now has 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED mappings; 50 candidate families, 48 candidate fields, 48 one-to-one mappings and two variable one-to-many expansions. The four prior cardinality unknowns are zero. Target-ID allocation, transformation DSL, field approvals, and production generation remain separate and unauthorized.
+The plan now has 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED mappings; 50 candidate families, 50 candidate fields, 48 one-to-one mappings and two variable one-to-many expansions. The four prior cardinality unknowns are zero. Target-ID allocation, transformation DSL, field approvals, and production generation remain separate and unauthorized.
 
 
 ## Approved provisional cardinality and publication-time rules — 22 Dec 2026

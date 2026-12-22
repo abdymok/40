@@ -1,10 +1,11 @@
 import csv
 import json
+import subprocess
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "fatality-ledger/incidents.json"
+SOURCE_COMMIT = "e2b1390884c56db3f3708ede7a8ff8482d1af8f6"
 REVIEWED = ROOT / "fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv"
 GAPS = ROOT / "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"
 
@@ -19,7 +20,11 @@ def load_csv(path):
 
 
 def source_revision_index():
-    incidents = json.loads(SOURCE.read_text(encoding="utf-8"))
+    raw = subprocess.check_output([
+        "git", "-C", str(ROOT), "show",
+        f"{SOURCE_COMMIT}:fatality-ledger/incidents.json",
+    ])
+    incidents = json.loads(raw.decode("utf-8"))
     result = {}
     for incident in incidents:
         for index, revision in enumerate(incident.get("revision_history") or []):

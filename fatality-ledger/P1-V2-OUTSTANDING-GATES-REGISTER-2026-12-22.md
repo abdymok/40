@@ -1,6 +1,6 @@
 # Latest authoritative gate state — 22 December 2026, candidate and consumer previews verified
 
-Branch/PR head: `7039ceb2872b54c54c7a4104c8e00386158dabfb` (PR #384 draft/open/unmerged).
+Latest branch head: documentation-only updates follow code/test evidence head `7039ceb2872b54c54c7a4104c8e00386158dabfb`; PR #384 remains draft/open/unmerged. The checkpoint/register commits contain no code changes.
 
 | Gate | Current state | Evidence / next action |
 |---|---|---|

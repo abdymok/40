@@ -129,6 +129,18 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
                         "raw_token_sha256": "b" * 64,
                     },
                 },
+                {
+                    "field_path": "/published_at",
+                    "capture": {
+                        "presence_state": "present",
+                        "parsed_value": "2026-12-21T14:35:00+02:00",
+                        "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                        "source_file_path": "fatality-ledger/incidents.json",
+                        "source_record_id": "LEGACY-SOURCE-001",
+                        "source_field_path": "/published_at",
+                        "raw_token_sha256": "c" * 64,
+                    },
+                },
             ],
         }
         self.assertEqual(list(validator.iter_errors(record)), [])

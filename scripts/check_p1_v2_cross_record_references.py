@@ -198,10 +198,13 @@ def resolve_scenario(fixture: dict[str, Any], namespaces: dict[str, str]) -> dic
         state = "BLOCKED"
     else:
         state = "PASS"
+    expected_state = fixture.get("expected_cross_record_state", "PASS")
     return {
         "fixture_id": fixture_id, "records": len(records),
         "references_checked": checked, "finding_count": len(findings),
-        "state": state, "findings": findings,
+        "state": state, "expected_state": expected_state,
+        "expected_outcome_matched": state == expected_state,
+        "findings": findings,
     }
 
 
@@ -230,6 +233,14 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         "record_instances_indexed": sum(x["records"] for x in results),
         "references_checked": sum(x["references_checked"] for x in results),
         "scenario_states": dict(sorted(counts.items())),
+        "expected_outcomes_matched": sum(1 for item in results if item["expected_outcome_matched"]),
+        "expected_outcome_count": len(results),
+        "outcome_counts": dict(sorted(Counter(item["state"] for item in results).items())),
+        "unexpected_outcomes": [
+            {"fixture_pack": item["fixture_pack"], "fixture_id": item["fixture_id"],
+             "expected": item["expected_state"], "actual": item["state"]}
+            for item in results if not item["expected_outcome_matched"]
+        ],
         "finding_counts": dict(sorted(Counter(x["code"] for x in findings).items())),
         "findings": findings,
         "schema_id_namespaces": namespaces,
@@ -241,7 +252,7 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
     }
     # Findings are reported as FAIL/BLOCKED. The bounded resolver exits non-zero
     # only for execution/schema errors, not for legitimate unresolved targets.
-    return summary, 0
+    return summary, 0 if not summary["unexpected_outcomes"] else 1
 
 
 def main() -> int:

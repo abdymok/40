@@ -60,13 +60,13 @@ Required row fields: `legacy_incident_id`, `target_incident_id` or null, `identi
 
 ### RPT-03 — revision map (`revision_map_report`)
 
-**Rows:** one per non-initial legacy revision row, with the initial-record population reported separately.
+**Rows:** one per non-initial legacy revision row. The complete source population is 291 initial rows, 75 later revisions and nine separately crosswalked event-date corrections. The 75 later-revision rows comprise 69 rows in the 318-row review-status register plus six later rows in the 48-row residual gap register. The 42 remaining residual rows are initial-history rows and are accounted for in totals, not represented as later-revision rows.
 
 Required row fields: `legacy_revision_id`, `legacy_incident_id`, `source_row_pin`, `raw_old_value`, `raw_new_value`, `raw_effective_value`, `proposed_revision_kind` or null, `mapping_status` (`confirmed`, `provisional`, `blocked`, `unmapped`), `evidence_refs`, `rationale`, `review_ref` or null, `event_date_crosswalk_ref` or null.
 
-`totals`: `initial_rows_accounted`, `non_initial_rows_total`, `non_initial_rows_by_mapping_status`, `event_date_corrections_separate_total`. The nine event-date corrections remain a separate crosswalk population and must not be folded into the 69 non-initial rows.
+`totals`: `initial_rows_accounted`, `initial_rows_in_review_status_register`, `initial_rows_in_residual_gap_register`, `non_initial_rows_total`, `non_initial_rows_in_review_status_register`, `non_initial_rows_in_residual_gap_register`, `non_initial_rows_by_mapping_status`, `event_date_corrections_separate_total`, `source_revision_history_total`, `coverage_reconciled`. Expected population accounting is 291 initial (249 + 42), 75 later (69 + 6), and nine event-date corrections, totaling 375 source revision IDs. The six residual later rows may carry an explicitly unapproved proposed kind, but their `mapping_status` remains `blocked`; the 42 residual initial rows remain unreviewed and are counted separately. The nine event-date corrections must not be folded into the 75 later revisions.
 
-**Acceptance:** all 69 non-initial rows are accounted for and raw values remain exactly recoverable; 249 initial rows are separately accounted for in the 318-row status register; nine date corrections are separately cross-referenced. Numeric direction alone never determines revision kind. Proposed kinds do not become migration mappings without the required approval.
+**Acceptance:** all 75 non-initial rows are represented exactly once and raw values remain exactly recoverable; all 291 initial rows are separately accounted for, with the 42 residual initial rows visibly unreviewed; nine date corrections are separately cross-referenced. The 318 review-status rows plus nine event-date corrections plus 48 residual rows are disjoint and cover all 375 source revision IDs. Numeric direction alone never determines revision kind. Proposed kinds do not become migration mappings without the required approval.
 
 ### RPT-04 — null effective-date report (`null_effective_date_report`)
 

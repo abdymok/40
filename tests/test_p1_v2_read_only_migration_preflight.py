@@ -92,6 +92,23 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
                     {"public_minimum_included": "false", "component_deaths": "1",
                      "decision": "excluded_pending_corroboration", "notes": "third disputed excluded"},
                 ])
+            elif path.endswith("IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv"):
+                write_csv(target, [{
+                    "incident_id": "TEST-INCIDENT-001", "revision_id": "TEST-REVISION-001",
+                    "revision_index": "0", "source_review_status": "UNREVIEWED",
+                    "P_review_status": "UNREVIEWED",
+                }])
+            elif path.endswith("IMPLICIT-REVISION-CLASSIFICATION-2026-12-21.csv"):
+                write_csv(target, [{
+                    "incident_id": "TEST-INCIDENT-001", "revision_id": "TEST-REVISION-001",
+                    "revision_index": "0", "candidate_revision_kind": "initial_record_candidate",
+                }])
+            elif path.endswith("EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv"):
+                write_csv(target, [])
+            elif path.endswith("REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"):
+                write_csv(target, [])
+            elif path.endswith("RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv"):
+                write_csv(target, [])
             elif path.endswith(".csv"):
                 write_csv(target, [{"id": "TEST-ROW-001"}])
             else:
@@ -110,9 +127,13 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
             "partial_inclusion_rows": 1,
             "revision_status_rows": 1,
             "revision_classification_rows": 1,
-            "event_date_rows": 1,
+            "event_date_rows": 0,
             "null_effective_date_rows": 1,
             "initial_record_crosswalk_rows": 1,
+            "revision_gap_rows": 0,
+            "revision_disposition_proposal_rows": 0,
+            "residual_initial_rows": 0,
+            "residual_later_rows": 0,
         }
 
     def test_pinned_preflight_emits_record_manifest_outside_repo(self):
@@ -125,6 +146,13 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         self.assertEqual(result["A"], {"status": "NOT_COMPUTED", "value": None})
         self.assertEqual(result["P"]["itemized_609_to_616_delta"], 7)
         self.assertEqual(result["P"]["cumulative_historical_reconciliation"], "PARTIAL")
+        self.assertEqual(result["revision_population"], {
+            "source_total": 1, "initial": 1, "later_non_date": 0, "event_date": 0,
+            "review_status_register": 1, "residual_gap_register": 0,
+            "review_status_register_disjoint": True, "residual_gap_register_disjoint": True,
+            "all_source_revision_ids_reconciled": True,
+        })
+        self.assertTrue(result["residual_revision_proposal"]["all_ids_match_gap_register"])
         manifest = json.loads((self.out / "record-preservation-manifest.json").read_text())
         self.assertEqual(manifest["record_count"], 1)
         self.assertEqual(manifest["records"][0]["legacy_incident_id"], "TEST-INCIDENT-001")

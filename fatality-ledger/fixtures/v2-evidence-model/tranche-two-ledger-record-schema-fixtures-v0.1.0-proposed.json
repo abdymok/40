@@ -862,7 +862,7 @@
           "incident_id": "incident_synthetic_001",
           "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
           "incremental_quantity": 4,
-          "cumulative_quantity": 6,
+          "cumulative_quantity": 8,
           "membership_status": "included",
           "evidence_refs": [
             {

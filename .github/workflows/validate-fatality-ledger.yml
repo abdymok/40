@@ -24,6 +24,8 @@ on:
       - 'scripts/check_p1_v2_tranche_two_semantics.py'
       - 'scripts/check_p1_v2_incident_identity_semantics.py'
       - 'tests/test_p1_v2_incident_identity_semantics.py'
+      - 'scripts/check_p1_v2_claim_lineage_semantics.py'
+      - 'tests/test_p1_v2_claim_lineage_semantics.py'
       - 'tests/test_p1_v2_tranche_two_semantics.py'
       - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'

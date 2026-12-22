@@ -32,7 +32,7 @@
     "append_only_storage_integrity",
     "canonical_vocabulary_manifest_digest_verification",
     "complete_acceptance_fixture_execution",
-    "deterministic_full_validation_result_digest",
+    "full_validation_result_reproducibility",
     "canonical_json_digest_profile_fixture_execution",
     "validation_run_report_digest_computation"
   ],
@@ -47,7 +47,7 @@
     "complete_acceptance_fixture_execution_for_scenarios_without_record_payload",
     "source_observation_transitional_fixtures_10_excluded_pending_reconciliation",
     "production_source_target_pin_verification",
-    "deterministic_full_validation_result_digest"
+    "full_validation_result_reproducibility"
   ],
   "source_pin_globs": [
     "fatality-ledger/fixtures/v2-evidence-model/*.json",

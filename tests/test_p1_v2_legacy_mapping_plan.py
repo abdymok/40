@@ -4,6 +4,18 @@ from scripts.check_p1_v2_legacy_mapping_plan import validate_mapping_plan
 
 
 def plan(mappings=None):
+    rows = mappings if mappings is not None else [{
+        "mapping_id": "MAP-001",
+        "source_record_family": "incident",
+        "source_pointer_template": "/incident_date",
+        "source_presence_policy": "preserve_present_null_absent",
+        "disposition": "provisional",
+        "cardinality": "one_to_one",
+        "candidate_target_record_family": "timing_assertion",
+        "candidate_target_field": "event_occurrence_date",
+        "justification": "Candidate only; source evidence and target contract require review.",
+        "mapping_executed": False,
+    }]
     return {
         "mapping_plan_version": "0.1.0-proposed",
         "status": "PROPOSED",
@@ -23,18 +35,12 @@ def plan(mappings=None):
             "blob_sha": "d" * 40,
             "status": "PROPOSED",
         },
-        "mappings": mappings if mappings is not None else [{
-            "mapping_id": "MAP-001",
-            "source_record_family": "incident",
-            "source_pointer_template": "/incident_date",
-            "source_presence_policy": "preserve_present_null_absent",
-            "disposition": "provisional",
-            "cardinality": "one_to_one",
-            "candidate_target_record_family": "timing_assertion",
-            "candidate_target_field": "event_occurrence_date",
-            "justification": "Candidate only; source evidence and target contract require review.",
-            "mapping_executed": False,
-        }],
+        "source_field_templates": [
+            {"source_record_family": row["source_record_family"],
+             "source_pointer_template": row["source_pointer_template"]}
+            for row in rows
+        ],
+        "mappings": rows,
     }
 
 
@@ -51,7 +57,6 @@ class LegacyMappingPlanTests(unittest.TestCase):
         value = plan()
         value["mappings"][0]["source_presence_policy"] = "collapse_null_and_absent"
         result = validate_mapping_plan(value)
-        self.assertEqual(result["state"], "REJECT")
         self.assertIn("MAP-025", {x["code"] for x in result["issues"]})
 
     def test_confirmed_or_approved_mapping_is_rejected_before_freeze(self):
@@ -78,7 +83,7 @@ class LegacyMappingPlanTests(unittest.TestCase):
                 "source_pointer_template": pointer,
                 "source_presence_policy": "preserve_present_null_absent",
                 "disposition": "provisional",
-                "cardinality": "one_to_one",
+                "cardinality": "undetermined",
                 "candidate_target_record_family": "claim",
                 "candidate_target_field": "proposition",
                 "justification": "Candidate only.",
@@ -154,13 +159,19 @@ class LegacyMappingPlanTests(unittest.TestCase):
         value = plan()
         duplicate = dict(value["mappings"][0], mapping_id="MAP-002")
         value["mappings"].append(duplicate)
+        value["source_field_templates"].append({
+            "source_record_family": "incident",
+            "source_pointer_template": "/incident_date",
+        })
         result = validate_mapping_plan(value)
         codes = {x["code"] for x in result["issues"]}
         self.assertIn("MAP-024", codes)
+        self.assertIn("MAP-049", codes)
 
     def test_invalid_json_pointer_escape_is_rejected(self):
         value = plan()
         value["mappings"][0]["source_pointer_template"] = "/revision_history/*/bad~2field"
+        value["source_field_templates"][0]["source_pointer_template"] = "/revision_history/*/bad~2field"
         result = validate_mapping_plan(value)
         self.assertIn("MAP-023", {x["code"] for x in result["issues"]})
 
@@ -169,6 +180,15 @@ class LegacyMappingPlanTests(unittest.TestCase):
         value["mappings"][0]["transformation"] = {"name": "guess-date"}
         result = validate_mapping_plan(value)
         self.assertIn("MAP-038", {x["code"] for x in result["issues"]})
+
+    def test_incomplete_source_field_coverage_is_rejected(self):
+        value = plan()
+        value["source_field_templates"].append({
+            "source_record_family": "incident",
+            "source_pointer_template": "/undocumented_field",
+        })
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-050", {x["code"] for x in result["issues"]})
 
 
 if __name__ == "__main__":

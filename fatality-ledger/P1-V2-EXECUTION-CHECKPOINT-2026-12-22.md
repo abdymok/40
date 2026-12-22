@@ -861,7 +861,7 @@ The maintainer approved these proposal-only rules:
 - `incident:/revision_history` expands to zero or more revision-annotation candidates in original array order.
 - `incident:/sources` expands to zero or more source candidates in original array order, with no URL-based deduplication.
 - Nested legacy source-ID array items in `incident:/revision_history/*/source_ids/*` and `revision:/source_ids/*` are grouped many-to-one into the parent `legacy_source_ids_raw` array capture at original ordinals. This is raw preservation only; no evidence references or source relationships are created.
-- Publication values branch by exact source type: date to `timing_assertion.date_value`, datetime to `timing_assertion.datetime_value`. Explicit null remains null and creates no timing assertion. No midnight, timezone or precision is inferred.
+- Publication values (`published_at`) remain presence-aware raw captures on the expanded `source` record, retaining exact date-versus-datetime lexical kind and raw token provenance. No `timing_assertion` is created from this field alone; Decision 128 requires a `publication_time` claim, linked timing assertion and exact source-version evidence lineage. Explicit null remains explicit null; no midnight, timezone or precision is inferred.
 
 The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED. The validator permits only these exact raw-array grouping and publication-time rules; semantic many-to-one aggregation remains rejected. The update is under full CI validation. No target IDs, target records, canonical writes or production migration have been made.
 
@@ -923,3 +923,13 @@ Next bounded work: implement and test the deterministic derivation helper agains
 - Full GitHub Actions push validation #3412: PASS, 103 successful steps, zero failures, commit `98ba9f4b5cb4fce030a44ee1d48973a7b8f2fa38`.
 - PR validation #3413: PASS. GitLab backup #8486: SUCCESS.
 - D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical data or D/A/P values changed.
+
+
+## Latest full validation — 22 December 2026
+
+- GitHub Actions full push validation #3416 (run ID `51034678319`): **PASS, 100 successful steps, zero failures**, at head `b6d8c9f208dbd27a656a06804e5d3f688c7bbf98`.
+- GitHub Actions PR validation #3417: **PASS**. GitLab backup #8489: **SUCCESS**.
+- The full run includes the fail-closed incident-ID allocator tests and read-only dry run, source/identity crosswalk checks, 50 mapping pointer and cardinality checks, all nine event-date correction checks, 70 synthetic migration acceptance scenarios, ten blocked-report generation and validation, pinned source preflight and Black Square r3 browser/touch checks.
+- The allocator dry run generated no IDs. The 291-row incident crosswalk still has zero target IDs. No target v2 records, production store, canonical mutation, D/A/P change, schema freeze, merge or migration execution occurred.
+- All 50 mappings remain PROVISIONAL; zero CONFIRMED and zero EXECUTED. The schema registry and mapping DSL remain PROPOSED / NOT_FROZEN. G1–G7 remain open as recorded in the single outstanding-gates register; G2 is closed at the review-register-only boundary.
+- D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.

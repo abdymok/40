@@ -97,6 +97,7 @@ class _ArticleContentParser(HTMLParser):
         self.location_parts: list[str] = []
         self.evidence_parts: list[str] = []
         self.time_parts: list[str] = []
+        self.tracker_parts: list[str] = []
         self.paragraphs: list[dict[str, Any]] = []
         self.current_paragraph: dict[str, Any] | None = None
         self.current_anchor: dict[str, Any] | None = None
@@ -138,6 +139,8 @@ class _ArticleContentParser(HTMLParser):
             self.evidence_parts.append(data)
         if "entry-time" in classes:
             self.time_parts.append(data)
+        if "tracker-row" in classes:
+            self.tracker_parts.append(data)
         if self.current_paragraph is not None:
             self.current_paragraph["parts"].append(data)
         if self.current_anchor is not None:
@@ -186,8 +189,13 @@ def _parse_article(raw_html: str) -> dict[str, Any]:
         row["text"] for row in parser.paragraphs
         if "entry-source" in row["classes"]
     ]
+    title = _clean(parser.title_parts)
+    heading_source = "h3" if title else "tracker_row"
+    if not title:
+        title = _clean(parser.tracker_parts)
     return {
-        "title": _clean(parser.title_parts),
+        "title": title,
+        "title_source": heading_source,
         "location": _clean(parser.location_parts) or None,
         "evidence_label": _clean(parser.evidence_parts) or None,
         "displayed_time": _clean(parser.time_parts) or None,
@@ -269,6 +277,7 @@ def extract_dataset(
                 "date_relation": date_relation,
                 "scope_candidate_status": scope_status,
                 "national_scope": attrs.get("data-national-scope", "").lower() == "true",
+                "article_classes": attrs.get("class", "").split(),
                 "raw_html": raw_html,
                 "raw_html_sha256": hashlib.sha256(raw_html.encode("utf-8")).hexdigest(),
                 **parsed,

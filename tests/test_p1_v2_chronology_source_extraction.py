@@ -53,6 +53,14 @@ class ChronologySourceExtractionTests(unittest.TestCase):
             "OUTSIDE_SCOPE_DATE_CANDIDATE",
         )
 
+    def test_tracker_entries_without_h3_titles_are_preserved(self):
+        by_id = {row["chronology_entry_id"]: row for row in self.dataset["entries"]}
+        row = by_id["2026-10-27-kyiv-air-alert-1257"]
+        self.assertEqual(row["title_source"], "tracker_row")
+        self.assertIn("ended 13:20", row["title"])
+        self.assertIn("is-tracker", row["article_classes"])
+        self.assertTrue(row["source_links"])
+
     def test_source_text_and_primary_urls_are_preserved(self):
         by_id = {row["chronology_entry_id"]: row for row in self.dataset["entries"]}
         row = by_id["2026-12-20-zaporizhia-substation-outage"]

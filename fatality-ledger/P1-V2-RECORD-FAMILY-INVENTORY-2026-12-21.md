@@ -140,7 +140,7 @@ The 21 December inventory remains the design catalogue. Its proposed family coun
 - D/A/P non-mutation has a ten-scenario synthetic contract subset (four PASS, five REJECT, one BLOCKED); production operation integration remains NOT_RUN.
 - The bounded cross-record resolver covers 91 fixture scenarios (89 PASS, two expected BLOCKED). Full v2 production graph resolution and the complete incident-history registry remain NOT_RUN.
 - All eight proposed JSON Schemas pass Draft 2020-12 meta-validation (44 internal references checked, no broken or external references). The schemas remain proposed and are not production-frozen.
-- The machine-readable family registry maps 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches; field-level completeness and semantic completeness remain separate gates.
+- The machine-readable family registry maps 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches. CI verifies 29 family contracts for matching record type, schema version 2.0, required primary ID and `additionalProperties=false`; field-level completeness and semantic completeness remain separate gates.
 - Decision 32 remains FAIL / NOT YET COMPLETE. The full 27-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.
 
 

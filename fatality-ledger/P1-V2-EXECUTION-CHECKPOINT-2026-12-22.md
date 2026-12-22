@@ -729,3 +729,19 @@ A read-only census of the exact legacy source pin `e2b1390884c56db3f3708ede7a8ff
 Added `scripts/check_p1_v2_incident_identity_crosswalk.py` and five unit tests. The validator checks row count, unique legacy IDs, contiguous source order, exact legacy-key preservation, source-pin syntax, and the hard prohibition on target ID allocation. It explicitly reports source snapshot reconciliation as `NOT_RUN` and target ID allocation as `NOT_AUTHORIZED`; it does not claim to have re-read the historical source commit during test execution.
 
 The new manifest, validator and tests are included in the bounded CI source pin list. No target IDs were generated. The 291-row skeleton is not a completed migration mapping or authorization to allocate IDs.
+
+
+## CI verification and conservative mapping-plan refinement — 22 Dec 2026
+
+Architecture and identity tranche verification:
+- GitHub Actions push run #3157 passed; GitLab backup #8325 succeeded at code head `6823091722596f9e5bc0cf44fca5c1699bd28572`.
+- The full validation run passed the 9-schema Draft 2020-12 meta-check, 28-family registry coverage, structural fixture runner, cross-record resolver, incident identity merge/split semantics, append-only store registry consistency, the 291-row crosswalk skeleton validator, and the existing broader ledger/report/preflight/browser checks.
+- The earlier run #3154 failure was the expected stale append-only prototype ID registry; it was corrected by adding `incident_entity_id` and superseded by #3157.
+
+After that verified checkpoint, the mapping proposal was conservatively refined:
+- Nine incident field templates that can be preserved losslessly in `incident.legacy_field_captures` are now PROVISIONAL: incident description, verification date, complete location object/components, and embedded-source support labels.
+- Legacy revision `revision_type` is now PROVISIONAL against `revision_annotation.legacy_revision_type_raw`; it remains raw provenance and is not converted to `proposed_revision_kind`.
+- The mapping plan now has 44 PROVISIONAL, six BLOCKED, zero CONFIRMED and zero EXECUTED mappings. The six blockers are the four protected incident fields (`incident_id`, `documented_deaths`, `scope_classification`, `evidence_classification`) plus source-family `/supports` and `/supports/*`.
+- All new candidates remain raw-preservation-only where specified. No transformations, target IDs, target records or canonical writes are authorized. Mapping-plan execution remains `NOT_RUN`; target generation remains false.
+
+The raw-preservation mapping refinement and its updated tests are newer than run #3157 and therefore await the next full CI result. Do not treat the 44 provisional rows as confirmed or executed.

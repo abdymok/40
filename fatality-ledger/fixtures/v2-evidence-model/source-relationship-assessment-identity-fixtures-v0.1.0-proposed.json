@@ -90,7 +90,8 @@
           "recorded_by": "actor_synthetic"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "fixture_id": "SRAI-002",
@@ -210,7 +211,8 @@
           "supersedes_assessment_id": null
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "fixture_id": "SRAI-004",

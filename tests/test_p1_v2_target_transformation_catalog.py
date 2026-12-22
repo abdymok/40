@@ -21,6 +21,10 @@ class TargetTransformationCatalogTests(unittest.TestCase):
  def test_row_approval_reference_is_required(self):
   self.catalog["mappings"][0]["approval_ref"]="missing"
   self.assertIn("TSC-012",self.codes())
+ def test_allocation_boundary_records_ids_but_not_target_records(self):
+  self.assertTrue(self.catalog["approval_boundary"]["target_ids_allocated"])
+  self.assertFalse(self.catalog["approval_boundary"]["target_v2_records_generated"])
+  self.assertFalse(self.catalog["approval_boundary"]["production_data_mutated"])
  def test_catalog_cannot_claim_execution(self):
   self.catalog["mappings"][0]["execution_status"]="EXECUTED";self.assertIn("TSC-013",self.codes())
  def test_test_and_evidence_references_are_required(self):

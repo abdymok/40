@@ -38,6 +38,7 @@ from scripts.check_p1_v2_claim_lineage_semantics import run as run_claim_lineage
 from scripts.check_p1_v2_append_only_snapshot_semantics import run as run_append_only_snapshots
 from scripts.check_legacy_dataset_reference_integrity import run as run_legacy_dataset_reference_integrity
 from scripts.check_p1_v2_dap_nonmutation_semantics import run as run_dap_nonmutation
+from scripts.check_p1_v2_schema_meta_validation import run as run_schema_meta_validation
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -111,6 +112,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     append_only_snapshot, append_only_snapshot_code = run_append_only_snapshots()
     legacy_dataset_references, legacy_dataset_references_code = run_legacy_dataset_reference_integrity()
     dap_nonmutation, dap_nonmutation_code = run_dap_nonmutation()
+    schema_meta_validation, schema_meta_validation_code = run_schema_meta_validation()
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -125,6 +127,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "append_only_snapshot_semantics": append_only_snapshot,
         "legacy_dataset_source_revision_references": legacy_dataset_references,
         "dap_nonmutation_semantics": dap_nonmutation,
+        "schema_meta_validation": schema_meta_validation,
     }
     codes = {
         "structural": structural_code,
@@ -140,13 +143,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "append_only_snapshot_semantics": append_only_snapshot_code,
         "legacy_dataset_source_revision_references": legacy_dataset_references_code,
         "dap_nonmutation_semantics": dap_nonmutation_code,
+        "schema_meta_validation": schema_meta_validation_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics", "append_only_snapshot_semantics", "legacy_dataset_source_revision_references", "dap_nonmutation_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics", "append_only_snapshot_semantics", "legacy_dataset_source_revision_references", "dap_nonmutation_semantics", "schema_meta_validation"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -232,6 +236,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     append_only_snapshot = checker_results["append_only_snapshot_semantics"]
     legacy_dataset_references = checker_results["legacy_dataset_source_revision_references"]
     dap_nonmutation = checker_results["dap_nonmutation_semantics"]
+    schema_meta_validation = checker_results["schema_meta_validation"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((
@@ -300,6 +305,10 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"D/A/P non-mutation scenarios {dap_nonmutation['expected_outcomes_matched']}/"
         f"{dap_nonmutation['fixtures_evaluated']} ({dap_nonmutation['outcome_counts']}); "
         f"production D/A/P integration {dap_nonmutation['production_operation_integration_proof']}; "
+        f"Draft 2020-12 meta-validation {schema_meta_validation['meta_valid_schema_count']}/"
+        f"{schema_meta_validation['schema_count']} schemas; "
+        f"internal refs {schema_meta_validation['internal_references_checked']}; "
+        f"state {schema_meta_validation['state']}; "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
@@ -416,6 +425,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "append_only_snapshot_semantics": {"fixtures": append_only_snapshot["fixtures_evaluated"], "matched": append_only_snapshot["expected_outcomes_matched"], "outcome_counts": append_only_snapshot["outcome_counts"], "production_storage_mutation_proof": append_only_snapshot["production_storage_mutation_proof"]},
         "legacy_dataset_source_revision_references": {"state": legacy_dataset_references["state"], "incidents": legacy_dataset_references["incident_count"], "sources": legacy_dataset_references["source_count"], "revisions": legacy_dataset_references["revision_count"], "revision_source_references": legacy_dataset_references["revision_source_reference_count"], "dataset_file_sha256": legacy_dataset_references["dataset_file_sha256"]},
         "dap_nonmutation_semantics": {"fixtures": dap_nonmutation["fixtures_evaluated"], "matched": dap_nonmutation["expected_outcomes_matched"], "outcome_counts": dap_nonmutation["outcome_counts"], "production_operation_integration_proof": dap_nonmutation["production_operation_integration_proof"]},
+        "schema_meta_validation": {"state": schema_meta_validation["state"], "schemas": schema_meta_validation["schema_count"], "meta_valid": schema_meta_validation["meta_valid_schema_count"], "internal_references_checked": schema_meta_validation["internal_references_checked"], "external_references": len(schema_meta_validation["external_references"]), "production_schema_approval": schema_meta_validation["production_schema_approval"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],
             "matched": source_semantics["expected_outcomes_matched"],

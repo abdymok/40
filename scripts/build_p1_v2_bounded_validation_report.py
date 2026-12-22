@@ -32,6 +32,7 @@ from scripts.check_p1_v2_cross_record_references import run as run_cross_record_
 from scripts.check_p1_v2_canonical_json_digest_fixtures import run as run_canonical_json_digest
 from scripts.p1_v2_digest import compute_record_digest
 from scripts.check_p1_v2_source_relationship_assessment_semantics import run as run_source_semantics
+from scripts.check_p1_v2_tranche_two_semantics import run as run_tranche_two
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -97,6 +98,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     )
     canonical_digest, canonical_digest_code = run_canonical_json_digest(CANONICAL_DIGEST_FIXTURE_PATH)
     source_semantics, source_semantics_code = run_source_semantics(Path("fatality-ledger/fixtures/v2-evidence-model"))
+    tranche_two, tranche_two_code = run_tranche_two()
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -105,6 +107,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "cross_record_references": cross_record,
         "canonical_json_digest": canonical_digest,
         "source_relationship_assessment_semantics": source_semantics,
+        "tranche_two_semantics": tranche_two,
     }
     codes = {
         "structural": structural_code,
@@ -114,13 +117,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "cross_record_references": cross_record_code,
         "canonical_json_digest": canonical_digest_code,
         "source_relationship_assessment_semantics": source_semantics_code,
+        "tranche_two_semantics": tranche_two_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -200,6 +204,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     cross_record = checker_results["cross_record_references"]
     canonical_digest = checker_results["canonical_json_digest"]
     source_semantics = checker_results["source_relationship_assessment_semantics"]
+    tranche_two = checker_results["tranche_two_semantics"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((

@@ -8,7 +8,7 @@ Status: prepared, read-only, independent review pending. D, A and P are reported
 |---|---|---:|---:|---|---|
 | Historical export baseline | `54171041605f9c8273268714664a86a89139b30e` | 285 | 658 | P=608 through 20 Dec 2026 | NOT_COMPUTED |
 | Migration-contract source snapshot | `813c45758ad3189427a41ec732064dcecc67ecba` | 286 | 659 | P=609 through 20 Dec 2026 | NOT_COMPUTED |
-| Later current-main snapshot | `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | Last separately evidenced P remains 609 through 20 Dec; no later P checkpoint is pinned | NOT_COMPUTED |
+| Later current-main snapshot | `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | Current Method page and chronology dashboard publish P=616 through 21 Dec; the pinned structured P inventory still ends at 609 through 20 Dec | NOT_COMPUTED |
 
 Canonical export pins:
 
@@ -31,10 +31,10 @@ Each row below is one measure for one snapshot pair. The same pair is not used t
 | AR-03 | P | Historical P checkpoint | Migration-contract P checkpoint | 608 | 609 | +1 | published public-minimum checkpoint method | P checkpoint inventory and 608→609 bridge | separately evidenced | reconciled |
 | AR-04 | D | Migration-contract source | Current main | 659 | 666 | +7 | legacy documented_deaths field | 286→291 canonical incident rows; both JSON/CSV sums | dual-export-sum-verified | reconciled |
 | AR-05 | A | Migration-contract source | Current main | null | null | null | P1 accepted_contribution definition | P1 scope decisions and death-level adjudication | NOT_COMPUTED / not certified | not_comparable |
-| AR-06 | P | Migration-contract P checkpoint | Current-main comparison boundary | 609 | null | null | published public-minimum checkpoint method | Last P checkpoint is as of 20 Dec; current main includes later incident records but no later P checkpoint | 609 separately evidenced; no current-main P checkpoint | not_comparable |
+| AR-06 | P | Migration-contract P checkpoint | Current-main published page | 609 | 616 | +7 | published public-minimum checkpoint method | Method page and chronology dashboard at current main; structured P inventory has no 610→616 rows | P=616 published; row-level crosswalk pending | partially_reconciled |
 | AR-07 | D | Historical export baseline | Current main | 658 | 666 | +8 | legacy documented_deaths field | 285→291 canonical incident rows; both JSON/CSV sums | dual-export-sum-verified | reconciled |
 | AR-08 | A | Historical export baseline | Current main | null | null | null | P1 accepted_contribution definition | P1 scope decisions and death-level adjudication | NOT_COMPUTED / not certified | not_comparable |
-| AR-09 | P | Historical P checkpoint | Current-main comparison boundary | 608 | null | null | published public-minimum checkpoint method | P=608 historical checkpoint; no later current-main P checkpoint beyond 609 through 20 Dec is pinned | 609 remains last separately evidenced, but no comparable after snapshot | not_comparable |
+| AR-09 | P | Historical P checkpoint | Current-main published page | 608 | 616 | +8 | published public-minimum checkpoint method | Method page and chronology dashboard at current main; structured P inventory has no 610→616 rows | P=616 published; row-level crosswalk pending | partially_reconciled |
 
 ## 3. Measure-specific totals
 
@@ -80,21 +80,23 @@ The nine partial-inclusion candidates illustrate the distinction: D=53, legacy e
 | Pair | Before | After | Delta | Result |
 |---|---:|---:|---:|---|
 | Historical P checkpoint → migration-contract P checkpoint | 608 | 609 | +1 | Reconciled |
-| Migration-contract P checkpoint → current-main comparison boundary | 609 | null | null | Not comparable; no later P checkpoint pinned |
-| Historical P checkpoint → current-main comparison boundary | 608 | null | null | Not comparable; no later P checkpoint pinned |
+| Migration-contract P checkpoint → current-main published page | 609 | 616 | +7 | Partially reconciled; published through 21 Dec, detailed P crosswalk pending |
+| Historical P checkpoint → current-main published page | 608 | 616 | +8 | Partially reconciled; published through 21 Dec, detailed P crosswalk pending |
 
-The supported +1 is the Berislav death: event/death date 20 December, first reported by Kherson Regional Military Administration head Oleksandr Prokudin on 21 December at 11:26 Kyiv time. It is the 608→609 bridge. The P=609 checkpoint is through 20 December.
+The supported +1 from P=608 to P=609 is the Berislav death: event/death date 20 December, first reported by Kherson Regional Military Administration head Oleksandr Prokudin on 21 December at 11:26 Kyiv time. P=609 is the last fully crosswalked checkpoint through 20 December.
 
-The five later current-main incident additions do not automatically enter P. No public-minimum checkpoint after 609 is asserted here. In particular, the +7 D increase after the migration-contract source snapshot is not a +7 P increase.
+The current main Method page and chronology dashboard subsequently publish P=610 through 20 December and P=616 through 21 December. The published +7 from P=609 to P=616 comprises: +1 Artur Avagyan, whose incident is dated 20 December and whose hospital death was reported on 21 December; and six deaths in four separate incidents on 21 December. The Method page explicitly excludes the disputed third Sloviansk utility-worker death. These seven published additions correspond to the five new incident identities and +7 D documented in the preservation comparison.
+
+However, the pinned 223-row P checkpoint inventory still ends at the 608→609 transition. It contains no 609→610 or 610→616 rows and no dedicated crosswalk for these seven additions. Accordingly, P=616 is a real published page claim and is included as the current-main P value in this arithmetic report, but its migration reconciliation status is PARTIALLY_RECONCILED until a row-level P crosswalk and refreshed inventory are prepared. Do not call P=609 the current published total; retain it as the last fully crosswalked checkpoint. Do not infer P=616 solely from D: its basis is the separately published Method-page source narrative, with the missing structured crosswalk explicitly flagged.
 
 ## 4. Raw differences are not case allocations
 
 For orientation only, the raw arithmetic differences are:
 - Historical export snapshot: D−P = 50.
 - Migration-contract snapshot: D−P = 50.
-- Current-main D compared with last separately evidenced P: 666−609 = 57.
+- Current-main published D/P comparison: 666−616 = 50. The P=616 publication is only partially reconciled to the migration inventory.
 
-These are non-operative reconciliation signals only. They are not counts of identifiable missing, excluded, unresolved or accepted deaths; they are not A; and they cannot be allocated to incidents, people or cohorts. The current-main comparison is additionally not contemporaneous on the P axis because the last P checkpoint is as of 20 December.
+These are non-operative reconciliation signals only. They are not counts of identifiable missing, excluded, unresolved or accepted deaths; they are not A; and they cannot be allocated to incidents, people or cohorts. The current-main D/P difference of 50 uses the Method page's published P=616, while the migration P inventory remains crosswalked only through P=609. That distinction must remain visible until the 609→616 evidence is reconciled.
 
 No balancing adjustment is permitted. The two P-membership indeterminacies, the Sviatoshynsky attribution exception, Izium pending scope, partial-inclusion remainders and unmatched public components remain represented separately.
 
@@ -105,7 +107,7 @@ Primary report inputs:
 - `MIGRATION-INCIDENT-PRESERVATION-REPORT-2026-12-22.md`.
 - `MIGRATION-HISTORICAL-P-INVENTORY-REPORT-2026-12-22.md`.
 - `MIGRATION-PARTIAL-INCLUSION-REPORT-2026-12-22.md).
-- `MIGRATION-INDETERMINACY-EXCEPTION-REPORT-2026-12-22.md).
+- `MIGRATION-EXCEPTION-AND-INDETERMINACY-REPORT-2026-12-22.md).
 - `MIGRATION-DELAYED-DEATH-TIMING-REPORT-2026-12-22.md).
 - `P-608-609-BRIDGE-2026-12-21.md) and its incident crosswalk.
 
@@ -114,7 +116,8 @@ Read-only checks:
 - Incident preservation comparison confirms 286/286 baseline IDs retained and zero shared-record field changes.
 - Five new current-main incident IDs account for +7 D.
 - P=608→609 is supported by a separately pinned bridge and one incident crosswalk.
-- No current-main P checkpoint is inferred from the five later incident additions.
+- Current main's Method page and chronology dashboard publish P=616 through 21 Dec, citing the seven later deaths.
+- The current P inventory still ends at 609; no structured 609→616 crosswalk is present. P=616 is therefore published but partially reconciled for migration.
 - A remains null in every comparison row.
 
 ## 6. Acceptance status and non-change
@@ -126,4 +129,4 @@ Read-only checks:
 - Independent review: pending.
 - Machine-readable RPT-09 acceptance: NOT_RUN; proposed schema/runner remains a separate gate.
 
-No canonical incident, source, revision, scope decision, public checkpoint, D/A/P value, validator, export, dashboard, chronology, Ladder or Black Square was changed.
+No canonical incident, source, revision, scope decision, public checkpoint, D/A/P value, validator, export, dashboard, chronology, Ladder or Black Square was changed by preparing this report. The report records the P=616 publication already present in current main; it does not create that publication or certify its missing row-level crosswalk.

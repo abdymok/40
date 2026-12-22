@@ -39,12 +39,12 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | evidence_classification | `incident.legacy_field_captures`, raw label only | PROVISIONAL | Preserve the exact label and presence state; do not treat it as a reviewed source assessment or reliability score. |
 | last_verified_date | `incident.legacy_field_captures`, distinct verification datum | PROVISIONAL | Do not reinterpret as event, publication, retrieval or v2 recording time. |
 | embedded `sources/*/url`, `publisher`, `source_type` | Candidate `source.original_url`, `source.publisher`, `source.source_type` | PROVISIONAL | Preserve exact wording; no URL canonicalization, publisher normalization or silent vocabulary substitution. |
-| embedded `sources/*/source_id` | `legacy_mapping.legacy_value_raw` crosswalk candidate | PROVISIONAL | Legacy IDs are descriptive strings, not `src_<UUID>`; candidate UUIDv5 namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc` is NOT APPROVED; no IDs generated. |
+| embedded `sources/*/source_id` | `legacy_mapping.legacy_value_raw` crosswalk candidate | PROVISIONAL | Legacy IDs are descriptive strings, not `src_<UUID>`; UUIDv5 namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc` is APPROVED as a deterministic design rule (Decision 7); exact legacy `source_id` UTF-8 input, with no trimming, normalization or URL deduplication; no IDs generated. |
 | embedded `sources/*/published_at` | `source.legacy_field_captures`, raw publication value and date/datetime kind only | PROVISIONAL | Preserve 668 datetime, 190 date-only, eight explicit-null values; do not create timing assertions until Decision 128 claim/evidence lineage is established; do not invent midnight or timezone. |
 | embedded `sources/*/notes` | `legacy_mapping.legacy_value_raw` raw-preservation candidate | PROVISIONAL | Do not force notes into title, preserved wording or assessment rationale. |
 | embedded `sources/*/supports` and nested labels | `incident.legacy_field_captures`, raw-preservation only | PROVISIONAL | Do not reinterpret labels as source IDs, claim links or evidence references. |
 | source-family `/supports` and `/supports/*` | `source.legacy_field_captures`, raw-preservation only | PROVISIONAL | Preserve the exact array and each label; do not convert support labels into v2 evidence references or claim/source links. |
-| revision_history collection | Candidate expansion to one `revision_annotation` per legacy revision object | PROVISIONAL | Variable collection expansion is proposed as one-to-many in source order; deterministic annotation ID policy remains open. |
+| revision_history collection | Candidate expansion to one `revision_annotation` per legacy revision object | PROVISIONAL | Variable collection expansion is proposed as one-to-many in source order; deterministic annotation ID policy is APPROVED as a design rule (Decision 8): `rann_` plus UUIDv5 over the compact ordered UTF-8 JSON pair `[legacy incident_id, legacy revision_id]`; no IDs generated. |
 | revision_history raw fields | Dedicated raw fields on `revision_annotation`: old/new values, effective time, recorded time, reason, revision type, source IDs and legacy revision ID | PROVISIONAL | Preserve present/null/absent and exact token provenance; do not infer `proposed_revision_kind` or evidence references. |
 | Proposed revision kind / review status | Separate adjudication and mapping decision, not inferred from legacy type | BLOCKED | Raw legacy `revision_type` remains provenance only; no numeric-direction or text-based semantic classification. |
 | Nine event-date corrections | Separate timing crosswalk; preserve event-date role and source evidence | PROVISIONAL | Do not fold the nine corrections into the 69 non-initial count-revision rows. |
@@ -54,6 +54,18 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | Historical P contributions/transitions | p_contribution / p_transition only for evidenced components; preserve aggregate/unallocated/unknown components | BLOCKED | Do not invent incident attribution to balance a checkpoint. |
 | Current scope / A | scope_decision, partitions and A certification only after the P1 decision record/addendum and approval authority are resolved | BLOCKED | No numeric A is computed; the legacy export label 658 and partial-candidate label 53 are not v2 A. |
 | D/A/P reconciliation | Separate measure-specific before/after rows with independent definitions and evidence | BLOCKED | Never use D−P, D−A or A−P as a case list, allocation or balancing adjustment. |
+
+
+## 2.2 Maintainer-approved identity and provenance defaults — 22 Dec 2026
+
+The four design decisions below are approved and recorded as Decisions 7–10 in the migration decision log. They close the design questions only; individual field mappings, transformations, schema freeze and execution remain separate gates.
+
+- **Source identity:** namespace `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`; `src_` + UUIDv5 of the exact legacy `source_id` UTF-8 string. No trimming, Unicode normalization, case folding, URL canonicalization or URL-based deduplication.
+- **Revision annotation identity:** namespace `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb`; `rann_` + UUIDv5 of the exact ordered pair `[legacy incident_id, legacy revision_id]`, serialized as compact UTF-8 JSON with no whitespace or Unicode normalization. The array index is not part of the identity.
+- **Revision preservation:** one raw-preservation annotation candidate for each of the 375 source revision-history elements, including initial rows and nine separately crosswalked event-date corrections. Preserve original zero-based array position as `legacy_revision_index`. This does not classify revisions or alter P.
+- **Creation provenance:** v2 creation time is the actual UTC migration-transaction commit time; creator is the authenticated migration principal. Legacy revision timestamps remain raw captures only and are never copied into v2 creation timestamps.
+
+The approved helper and focused tests are `scripts/p1_v2_identity_derivation.py` and `tests/test_p1_v2_approved_identity_derivation.py`. CI includes the focused test. No IDs have been allocated, no target records generated and no production or canonical data changed.
 
 ## 2.1 Revision-annotation raw metadata preservation — structural gap closed, mapping remains open
 

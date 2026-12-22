@@ -317,7 +317,8 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"schema family registry {schema_family_coverage['ledger_record_family_count']} ledger + "
         f"{schema_family_coverage['shared_infrastructure_family_count']} shared + "
         f"{schema_family_coverage['migration_report_output_count']} report outputs "
-        f"({schema_family_coverage['schema_branches_checked']} branches; {schema_family_coverage['state']}); "
+        f"({schema_family_coverage['schema_branches_checked']} branches; "
+        f"{schema_family_coverage['family_contracts_checked']} family contracts; {schema_family_coverage['state']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
@@ -435,7 +436,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "legacy_dataset_source_revision_references": {"state": legacy_dataset_references["state"], "incidents": legacy_dataset_references["incident_count"], "sources": legacy_dataset_references["source_count"], "revisions": legacy_dataset_references["revision_count"], "revision_source_references": legacy_dataset_references["revision_source_reference_count"], "dataset_file_sha256": legacy_dataset_references["dataset_file_sha256"]},
         "dap_nonmutation_semantics": {"fixtures": dap_nonmutation["fixtures_evaluated"], "matched": dap_nonmutation["expected_outcomes_matched"], "outcome_counts": dap_nonmutation["outcome_counts"], "production_operation_integration_proof": dap_nonmutation["production_operation_integration_proof"]},
         "schema_meta_validation": {"state": schema_meta_validation["state"], "schemas": schema_meta_validation["schema_count"], "meta_valid": schema_meta_validation["meta_valid_schema_count"], "internal_references_checked": schema_meta_validation["internal_references_checked"], "external_references": len(schema_meta_validation["external_references"]), "production_schema_approval": schema_meta_validation["production_schema_approval"]},
-        "schema_family_coverage": {"state": schema_family_coverage["state"], "ledger_record_families": schema_family_coverage["ledger_record_family_count"], "shared_infrastructure_families": schema_family_coverage["shared_infrastructure_family_count"], "migration_report_outputs": schema_family_coverage["migration_report_output_count"], "artifact_shapes": schema_family_coverage["artifact_shape_count"], "schema_branches_checked": schema_family_coverage["schema_branches_checked"]},
+        "schema_family_coverage": {"state": schema_family_coverage["state"], "ledger_record_families": schema_family_coverage["ledger_record_family_count"], "shared_infrastructure_families": schema_family_coverage["shared_infrastructure_family_count"], "migration_report_outputs": schema_family_coverage["migration_report_output_count"], "artifact_shapes": schema_family_coverage["artifact_shape_count"], "schema_branches_checked": schema_family_coverage["schema_branches_checked"], "family_contracts_checked": schema_family_coverage["family_contracts_checked"], "family_contract_errors": schema_family_coverage["family_contract_errors"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],
             "matched": source_semantics["expected_outcomes_matched"],

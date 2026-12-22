@@ -85,7 +85,7 @@ Before a migration dry-run, the source pin must be refreshed to the exact then-c
 - Current-main `articles/critical-infrastructure-damage.html` blob: `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`; the dashboard displays ≥616.
 - Current-main `fatality-ledger/p1-audit/P-CHECKPOINT-INVENTORY-2026-12-21.csv` blob: `be635bd113f33b4ae7e4afb531ae60e9b518e506`; 223 data rows, with the latest transition still 608→609 through 20 Dec.
 
-The P=616 public page claim is not discarded, but it is not represented as a fully reconciled structured checkpoint in this migration inventory. The last fully crosswalked P remains 609 through 20 Dec. RPT-09 carries both facts and marks the later published figure partially reconciled.
+The 21 Dec main-branch inventory is preserved as the 223-row predecessor through P609. The proposal branch adds the 227-row 22 Dec inventory and the six-row P609→P616 crosswalk: 609→610 (+1) and 610→616 (+6) are itemized increments, with the disputed third Sloviansk worker excluded. The cumulative P610/P616 anchors remain partially reconciled because earlier P history contains unresolved components; independent review of the new bridge is pending. P609 remains the last fully crosswalked checkpoint before this itemized extension.
 
 
 ## Current proposal-branch P extension pins

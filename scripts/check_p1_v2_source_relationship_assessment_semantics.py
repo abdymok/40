@@ -10,6 +10,7 @@ PACKS = (
     "source-relationship-fixtures-v0.1.0-proposed.json",
     "source-assessment-fixtures-v0.1.0-proposed.json",
     "source-relationship-assessment-identity-fixtures-v0.1.0-proposed.json",
+    "source-lineage-fixtures-v0.1.0-proposed.json",
 )
 ID_FIELDS = {
     "source":"source_id", "source_version":"source_version_id",

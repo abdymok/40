@@ -902,3 +902,15 @@ The maintainer has now approved the four previously outstanding design defaults,
 **Closed:** four design-decision blockers. **Still prohibited:** production ID allocation, target-record generation, migration, canonical-ledger mutation, merge, schema freeze and release. These approvals do not change D=666, P=616 or A=NOT_COMPUTED.
 
 Next bounded work: implement and test the deterministic derivation helper against exact UTF-8/JSON test vectors; then update the single outstanding-gates register and proceed to report acceptance, compatibility and production operational-safety evidence. Do not reopen Decisions 7–10 absent a concrete failing test or source contradiction.
+
+
+## Current authoritative progress — 22 December 2026, after G1 identity/date proposal work
+
+- Latest completed full validation before this proposal tranche: GitHub Actions #3380 PASS; GitLab backup #8466 SUCCESS. The preceding #3379 failure was isolated to the read-only migration source preflight; #3380 passed.
+- New proposal tranche commit: `19d534867b7a8b243e706fba26b6bc31504cc584`.
+- New full validation #3391 and GitLab backup #8474 are pending at this checkpoint; do not report them as passed until completed.
+- Incident architecture: self-contained incident entity was already approved for proposal implementation. The crosswalk skeleton contains 291 unique legacy keys and zero target IDs.
+- New ID-allocation recommendation: one-time opaque UUIDv4 allocation in a separately authorized all-or-nothing transaction, with exact committed manifest replay. This mechanism is proposed only; it is not approved and no IDs are allocated.
+- Nine event-date corrections: a proposal now models 18 timing assertions as nine initial/corrected supersession chains, leaving one active corrected event date per incident. All nine date pairs and P treatment are guarded by a read-only checker and synthetic tests added to CI. No count, P effective date, D/A/P metric or canonical source is changed.
+- All 50 mapping templates remain PROVISIONAL; zero confirmed or executed. No schema freeze, production ID allocation, target generation, migration, merge or release is authorized.
+- Pinned measures remain D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED.

@@ -49,6 +49,14 @@ class SchemaMetaValidationTests(unittest.TestCase):
         self.assertEqual(result["state"], "REJECT")
         self.assertTrue(any("duplicate $id" in x for x in result["issues"]))
 
+    def test_legacy_mapping_required_fields_are_declared(self):
+        schema = json.loads(Path(
+            "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json"
+        ).read_text(encoding="utf-8"))
+        definition = schema["$defs"]["legacy_mapping"]
+        undeclared = sorted(set(definition.get("required", [])) - set(definition.get("properties", {})))
+        self.assertEqual(undeclared, [])
+
 
 class HistoricalPReportSchemaTests(unittest.TestCase):
     @classmethod

@@ -120,6 +120,8 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
     positive_structurally_valid = 0
     scenarios_without_payload = 0
     negative_structural_observations = 0
+    negative_structural_expected_matched = 0
+    structural_expected_outcome_mismatches: list[dict[str, Any]] = []
     excluded_packs = 0
     excluded_scenarios = 0
 
@@ -173,7 +175,11 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
                     for message in validate_record(record, schemas_by_type)
                 )
 
-            if expected == "PASS":
+            structural_expected = fixture.get("expected_structural_outcome")
+            if structural_expected is None and expected == "PASS":
+                structural_expected = "PASS"
+
+            if structural_expected == "PASS":
                 positive_with_records += 1
                 if scenario_errors:
                     positive_failures.append({
@@ -183,9 +189,20 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
                     })
                 else:
                     positive_structurally_valid += 1
+            elif structural_expected == "REJECT":
+                if scenario_errors:
+                    negative_structural_observations += 1
+                    negative_structural_expected_matched += 1
+                else:
+                    structural_expected_outcome_mismatches.append({
+                        "pack": path.name,
+                        "fixture_id": fixture_id,
+                        "expected": "REJECT",
+                        "actual": "PASS",
+                    })
             elif scenario_errors:
-                # Negative/blocked cases can intentionally contain malformed
-                # records; without a declared validation layer, do not grade them.
+                # Negative/blocked cases without an explicit structural layer
+                # remain observations; semantic rejection is not inferred.
                 negative_structural_observations += 1
 
         pack_summaries.append({
@@ -212,6 +229,8 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         "positive_scenarios_structurally_valid": positive_structurally_valid,
         "scenarios_without_record_payload": scenarios_without_payload,
         "negative_scenarios_with_structural_errors_not_graded": negative_structural_observations,
+        "negative_structural_expected_outcomes_matched": negative_structural_expected_matched,
+        "structural_expected_outcome_mismatches": structural_expected_outcome_mismatches,
         "excluded_fixture_packs": excluded_packs,
         "excluded_fixture_scenarios": excluded_scenarios,
         "positive_scenario_failures": positive_failures,
@@ -224,7 +243,7 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         "read_only": True,
         "packs": pack_summaries,
     }
-    failed = bool(schema_errors or positive_failures or not pack_paths)
+    failed = bool(schema_errors or positive_failures or structural_expected_outcome_mismatches or not pack_paths)
     return result, 1 if failed else 0
 
 

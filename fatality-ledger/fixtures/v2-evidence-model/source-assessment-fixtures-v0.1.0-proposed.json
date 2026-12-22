@@ -61,7 +61,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -169,7 +175,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -290,7 +302,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -303,7 +321,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
           "source_id": "src_00000000-0000-4000-8000-000000000002",
           "preserved_wording": "Synthetic preserved wording 2.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -420,7 +444,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -532,7 +562,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -644,7 +680,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -764,7 +806,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -777,7 +825,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
           "source_id": "src_00000000-0000-4000-8000-000000000002",
           "preserved_wording": "Synthetic preserved wording 2.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -866,7 +920,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -974,7 +1034,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -1095,7 +1161,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -1108,7 +1180,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
           "source_id": "src_00000000-0000-4000-8000-000000000002",
           "preserved_wording": "Synthetic preserved wording 2.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,
@@ -1217,7 +1295,13 @@
           "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
           "source_id": "src_00000000-0000-4000-8000-000000000001",
           "preserved_wording": "Synthetic preserved wording 1.",
-          "preserved_copy_ref": null,
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
           "content_hash": null,
           "content_hash_algorithm": null,
           "supersedes_source_version_id": null,

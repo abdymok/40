@@ -50,7 +50,32 @@ def _verify_pin(raw: bytes, pin: dict[str, Any]) -> dict[str, Any]:
 
 
 def _check_crosswalks(incidents: list[dict[str, Any]], incident_manifest: dict[str, Any],
-                      source_manifest: dict[str, Any]) -> list[dict[str, Any]]:
+                      source_manifest: dict[str, Any], pin: dict[str, Any]) -> list[dict[str, Any]]:
+    expected_pin = {"repository": "abdymok/40", "commit": pin.get("commit"),
+                    "path": pin.get("path"), "blob_sha": pin.get("blob_sha")}
+    for label, manifest, identity_path in (
+        ("incident", incident_manifest, "/incident_id"),
+        ("source", source_manifest, "/sources/*/source_id"),
+    ):
+        manifest_pin = manifest.get("source_pin")
+        if not isinstance(manifest_pin, dict) or any(manifest_pin.get(k) != v for k, v in expected_pin.items()):
+            raise CaptureError(f"{label} crosswalk source pin does not match the mapping-plan source pin")
+        if manifest_pin.get("identity_field_path") != identity_path:
+            raise CaptureError(f"{label} crosswalk identity field path is incorrect")
+        if manifest.get("status") != "PROPOSED_NOT_ALLOCATED" or manifest.get("execution_status") != "NOT_RUN":
+            raise CaptureError(f"{label} crosswalk must remain PROPOSED_NOT_ALLOCATED / NOT_RUN")
+    if incident_manifest.get("source_record_count") != len(incidents):
+        raise CaptureError("incident crosswalk declared source count does not match pinned source")
+    if incident_manifest.get("unique_legacy_identity_count") != len(incidents):
+        raise CaptureError("incident crosswalk declared unique identity count is incorrect")
+    if incident_manifest.get("target_incident_ids_allocated") != 0:
+        raise CaptureError("incident crosswalk must contain zero allocated target IDs")
+    if source_manifest.get("source_incident_count") != len(incidents):
+        raise CaptureError("source crosswalk incident count does not match pinned source")
+    if source_manifest.get("target_source_ids_allocated") != 0:
+        raise CaptureError("source crosswalk must contain zero allocated target IDs")
+    if source_manifest.get("source_pin", {}).get("byte_sha256") != pin.get("content_sha256"):
+        raise CaptureError("source crosswalk byte SHA-256 does not match the mapping-plan source pin")
     incident_rows = incident_manifest.get("rows")
     source_rows = source_manifest.get("rows")
     if not isinstance(incident_rows, list) or len(incident_rows) != len(incidents):
@@ -99,7 +124,7 @@ def build_report(raw: bytes, pin: dict[str, Any], incident_manifest: dict[str, A
     incidents = strict_json_loads(raw)
     if not isinstance(incidents, list):
         raise CaptureError("pinned source must be a JSON array")
-    source_index = _check_crosswalks(incidents, incident_manifest, source_manifest)
+    _check_crosswalks(incidents, incident_manifest, source_manifest, pin)
 
     requests: list[dict[str, str]] = []
     specs: list[tuple[str, int, int | None, str, str]] = []

@@ -26,7 +26,8 @@ class SourceVersionEvidencePolicyTests(unittest.TestCase):
  def test_source_version_fixture_without_copy_is_rejected(self):
   pack=json.loads((self.fixtures/"source-lineage-fixtures-v0.1.0-proposed.json").read_text())
   fixture=next(f for f in pack["fixtures"] if f["id"]=="SVL-001")
-  fixture["records"][0]["preserved_copy_ref"]=None
+  version=next(record for record in fixture["records"] if record.get("record_type")=="source_version")
+  version["preserved_copy_ref"]=None
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp);(root/"source-lineage-fixtures.json").write_text(json.dumps(pack))
    result=verify(self.schema,self.plan,root)

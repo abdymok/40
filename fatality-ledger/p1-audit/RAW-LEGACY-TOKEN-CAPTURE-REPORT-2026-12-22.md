@@ -37,3 +37,9 @@ GitHub Actions PR run #3066 (run ID `51010034544`) passed 85/85 steps. GitLab ba
 - The tests are synthetic; no production revision row was transformed and no canonical source data was changed.
 
 **Status:** bounded exact-token capture implementation and synthetic tests PASS; production source-pin verification NOT_RUN; mapping execution NOT_RUN; target v2 generation unauthorized.
+
+## Pinned source field-presence census
+
+A read-only parse of the pinned `incidents.json` source at commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` counted 291 incident records and 375 revision rows. Across the 375 rows: `recorded_at`, `reason`, `source_ids`, `new_value` and `revision_id` are present in all rows; `revision_type` is present in 57 and absent in 318; `old_value` is present in 85 and explicitly null in 290; `ledger_effective_at` is present in 314 and explicitly null in 61. No absent state was conflated with explicit null.
+
+This census establishes parsed presence distribution only. Exact lexical token hashes have not yet been generated across all 375 source rows; the helper's 12 passing tests are synthetic.

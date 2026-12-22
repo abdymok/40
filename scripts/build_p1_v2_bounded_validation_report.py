@@ -265,6 +265,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{source_semantics['fixtures_evaluated']} source relationship/assessment semantic cases; "
         f"outcomes {source_semantics['expected_outcomes_matched']}/{source_semantics['fixtures_evaluated']} ({source_semantics['outcome_counts']}); "
         f"tranche-two semantic cases {tranche_two['expected_outcomes_matched']}/{tranche_two['fixtures_evaluated']} ({tranche_two['outcome_counts']}); "
+        f"incident identity merge/split cases {incident_identity['expected_outcomes_matched']}/{incident_identity['fixtures_evaluated']} ({incident_identity['outcome_counts']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "

@@ -9,8 +9,7 @@ This is the current breadcrumb for the report tranche. Do not repeat the complet
 
 - Current-main source snapshot: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`; 291 incident records; D=666.
 - A remains NOT_COMPUTED. Do not substitute the Ladder v1 legacy `accepted_incident_contribution=658` field for A.
-- The last fully crosswalked structured P checkpoint remains P=609 through 20 Dec; the current P inventory is 223 rows and ends at 608→609.
-- Current main's Method page and chronology dashboard publish P=616 through 21 Dec. The +7 is Artur Avagyan (+1; incident date 20 Dec, death reported 21 Dec) and six deaths in four incidents on 21 Dec. The disputed third Sloviansk utility-worker death is excluded. This later P=616 page claim is published but only PARTIALLY_RECONCILED to the structured P inventory; the 609→610 and 610→616 row-level crosswalk is still missing.
+- P=609 remains the last fully crosswalked checkpoint before the new proposal-branch extension. The 21 Dec main-branch inventory is 223 rows and ends at 608→609; the proposal branch now has a 227-row 22 Dec inventory and a six-row 609→616 crosswalk. The 609→610 (+1, Artur Avagyan) and 610→616 (+6, four incidents) transitions are `itemized_increment`; the disputed third Sloviansk utility-worker component is excluded. The cumulative P610/P616 anchors remain partially reconciled because earlier P history has unresolved components; independent review is pending. The Yashnohirka event time is explicitly not treated as a death time.
 - The Ladder r3 and Black Square production r3 remain pinned historical snapshots at 285 incidents / D=658 / P=608, not live mirrors of current main.
 
 ### Ten mandatory read-only reports — prepared
@@ -25,40 +24,43 @@ All ten report artifacts are present on this branch, in contract order:
 6. `MIGRATION-HISTORICAL-P-INVENTORY-REPORT-2026-12-22.md`
 7. `MIGRATION-EXCEPTION-AND-INDETERMINACY-REPORT-2026-12-22.md`
 8. `MIGRATION-DELAYED-DEATH-TIMING-REPORT-2026-12-22.md`
-9. `MIGRATION-BEFORE-AFTER-ARITHMETIC-REPORT-2026-12-22.md`
-10. `MIGRATION-COMPATIBILITY-REPORT-2026-12-22.md`
+9. `MIGRATION-BEFORE-AFTER-ARITHMETIC-AND-NONMUTATION-REPORT-2026-12-22.md`
+10. `MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md`
 
 RPT-08 covers ten non-initial delayed-death revisions representing eleven deaths, the Zimin initial-record example, and the later current-main Artur Avagyan initial-record extension: 12 cases / 13 deaths, with 84 separate temporal assertions. Unknown death dates remain unknown; injury tracking is excluded.
 
-RPT-09 records D 658→659→666; P 608→609→616 (the final +7 published but partially reconciled); A null at every snapshot. The D−P raw difference is not a case allocation or A.
+RPT-09 records D 658→659→666; P 608→609→616, with the +7 increment itemized in the proposal-branch crosswalk and cumulative P history still partially reconciled; A null at every snapshot. The D−P raw difference is not a case allocation or A.
 
-RPT-10 inventories 42 compatibility items: 18 compatible, 0 incompatible, 19 not applicable and 5 not tested. The five untested items are the Ladder v2 feed, Black Square current-r3 validation, Black Square v2 feed, current P inventory versus published P=616, and the proposed v2 output/schema/runner. These prevent a compatibility PASS.
+RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not applicable and 4 not tested. The four untested items are the Ladder v2 feed, current Black Square r3 browser/data-contract validation, Black Square v2 feed, and the proposed v2 output/schema/runner. The P609→P616 structural bridge test has passed; independent review remains pending.
 
 ### Current branch and review boundary
+- Proposal-branch P609→P616 regression suite: workflow #25 / run `50970419724` passed; the integrated full ledger workflow #2541 also passed all 49 steps, including all five migration-audit test suites.
+- Proposal-branch P inventory: 227 rows in the 22 Dec extension; the 21 Dec main-branch 223-row inventory remains preserved as the predecessor through P609.
+- Report-schema fixture pack: 24 fixtures (`MRPT-001`–`MRPT-024)); contract text previously said 20, and JSON metadata version 0.2.0 conflicts with the v0.1.0 filename. This is an open freeze dependency.
 
 - PR #383 remains open, draft and unmerged; it carries the migration-contract branch.
 - PR #384 remains open, draft and unmerged; its base is the PR #383 head branch. Do not merge either PR or publish v2 outputs without the remaining gates and explicit authorization.
-- Latest branch commit before this checkpoint update: `a925d9bb13bbad00ae40300a5179e2a57151cbb4`.
-- Latest validation run on the report-tranche commit: run #2483 (`50968785341`), Validate fatality ledger, COMPLETED SUCCESS. All 42 workflow steps completed; 41 succeeded and the conditional daily-totals comparison step was skipped because its trigger condition was not met. The run validated the v1 ledger, source/revision graph, draft v2 schemas and bounded structural/semantic fixture suites; it did not execute the ten-report acceptance runner or the 70 migration acceptance scenarios.
-- GitLab backup run #7946 (`50968785323`) completed successfully. It mirrors main/tags, not this draft branch.
+- Latest branch commit before this checkpoint refresh: `a9b836e2b188ca22d0ec0a89770fc72da7844dc9`.
+- Latest completed full validation: run #2541 (`50970796758`) on report commit `3bde134`; Validate fatality ledger, COMPLETED SUCCESS. All 49 steps passed with no failures or skips, including the five proposal-branch migration-audit regression suites and the P609→P616 bridge test. The run does not execute the ten-report JSON acceptance runner or the separate 70 synthetic migration acceptance scenarios.
+- GitLab backup run #7978 (`50970796763`) completed successfully. It mirrors main/tags, not this draft branch.
 - The current-main v1 validator, chronology validator, Pages build and Ladder r3 data-contract/browser smoke checks were previously successful at their pinned main commits. They do not execute the v2 report acceptance suite.
 
 ### Remaining gates — do not mark complete
 
-1. Wait for run #2483 and inspect its full job/step result.
-2. Freeze the ten-report JSON envelope and each RPT row schema, required/optional fields, canonical serialization and digest profile.
-3. Implement the deterministic report acceptance runner; validate all ten report payloads against frozen schemas.
-4. Execute the 70 synthetic migration acceptance scenarios; they remain NOT_RUN until a runner executes them and records outcomes.
-5. Build the 609→610 and 610→616 P row-level crosswalk; reconcile the published P=616 claim without changing the last fully crosswalked P=609 evidence.
-6. Complete the five RPT-10 untested compatibility items, including the Black Square production browser/touch check.
-7. Continue the whole-dataset lineage, append-only persistence, D/A/P non-mutation and production-operation tests listed below; obtain independent review before any migration/release.
+1. Freeze the ten-report JSON envelope and each RPT row schema, required/optional fields, canonical serialization and digest profile.
+2. Implement the deterministic report acceptance runner; the ten narrative reports are prepared, but machine-readable RPT-01 through RPT-10 outputs/acceptance remain NOT_RUN.
+3. Resolve the report-schema fixture mismatch: the proposed fixture file contains 24 cases, not the 20 stated in the contract, and its JSON metadata says 0.2.0 while its filename says v0.1.0.
+4. Execute the separate 70 synthetic migration acceptance scenarios; they remain NOT_RUN.
+5. Obtain independent review of the itemized P609→P616 bridge and retain the unresolved cumulative historical P cases.
+6. Complete the four RPT-10 untested compatibility items, including current Black Square r3 browser/touch validation.
+7. Continue whole-dataset lineage, append-only persistence, D/A/P non-mutation and production-operation tests; obtain independent certification before any migration/release.
 
 No canonical incident, source, revision, scope decision, D/A/P value, public page, dashboard, Ladder release or Black Square production page was changed by this report tranche.
 
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Latest branch commit before this checkpoint update (CI pending):** `a925d9bb13bbad00ae40300a5179e2a57151cbb4` (all ten narrative migration reports present).  
+**Latest branch commit before this checkpoint refresh:** `a9b836e2b188ca22d0ec0a89770fc72da7844dc9` (ten canonical narrative reports, P609→P616 bridge and audit tests present).  
 **Last earlier CI-verified proposal checkpoint:** `a35fd0f21351116f62b5fa2b1189abde6bc5389a`.  
 **Implementation/schema checkpoint:** `0fca36570b5c3c59c4c34824174ae4309c9861b4`  
 

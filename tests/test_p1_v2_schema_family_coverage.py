@@ -77,6 +77,13 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         for subject_type, prefix in expected_subject_prefixes.items():
             self.assertTrue(conditions[subject_type].startswith("^" + prefix))
 
+    def test_legacy_mapping_schema_accepts_variable_one_to_many_cardinality(self):
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        cardinalities = schema["$defs"]["legacy_mapping"]["properties"]["mapping_cardinality"]["enum"]
+        self.assertIn("one_to_many_variable", cardinalities)
+
     def test_source_support_labels_have_raw_capture_only_destination(self):
         from jsonschema import Draft202012Validator
 

@@ -112,6 +112,8 @@ def parse_compatibility_table(markdown, source_ref):
             raise ValueError(f"bad compatibility table row: {cells[:2]}")
         cid, ctype, interface, version, expected, observed, result, test_ref, evidence, impact, action = cells
         result = result.lower().replace(" ", "_")
+        test_ref = None if test_ref.lower() in {"null", "—", "-", "n/a", "none"} else "test:" + test_ref
+        evidence = None if evidence.lower() in {"null", "—", "-", "n/a", "none"} else evidence
         status = {"compatible":"matched", "incompatible":"exception",
                   "not_tested":"preserved", "not_applicable":"not_applicable"}[result]
         row = row_base("compatibility", cid, [source_ref])
@@ -120,8 +122,8 @@ def parse_compatibility_table(markdown, source_ref):
             "legacy_interface": interface, "v1_version_or_commit": version,
             "expected_input_contract": expected, "observed_input_contract": observed,
             "compatibility_result": result,
-            "test_ref": None if test_ref.lower() == "null" else "test:" + test_ref,
-            "evidence_refs": [evidence] if evidence and evidence.lower() != "null" else [],
+            "test_ref": test_ref,
+            "evidence_refs": [evidence] if evidence else [],
             "impact": impact, "required_action": action,
         })
         output.append(row)
@@ -304,6 +306,8 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     pins = sorted(pinned, key=lambda p: (p["path"], p["commit"]))
     incidents = json.loads(raw[f"{SOURCE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
     baseline_incidents = json.loads(raw[f"{BASELINE_COMMIT[:12]}:fatality-ledger/incidents.json"].decode("utf-8"))
+    if len(baseline_incidents) != 286 or sum(int(i["documented_deaths"]) for i in baseline_incidents) != 659:
+        raise ValueError("Pinned baseline snapshot does not match the 286-incident / D=659 checkpoint")
     by_id = {i["incident_id"]: i for i in incidents}
     revision_map = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_map']}"])
     null_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['null_dates']}"])

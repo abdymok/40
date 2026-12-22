@@ -766,3 +766,21 @@ Current proposed mapping-plan inventory:
 The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. Nine incident fields are provisionally captured in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Source-family support labels remain blocked and are not converted into evidence links.
 
 The documentation refresh and ten-cardinality refinement were verified by GitHub Actions push run #3188 (93/93 steps), PR validation #3189 (91/91 steps), and GitLab backup #8343 (success), at head `410ac9c3ce9c271453d8bc7b0287b736a24007ea`. The updated readiness report, schema pins, mapping candidate inventory, 291-row crosswalk and fail-closed tests are included in that verified head. PR #384 remains open, draft and unmerged. No target IDs have been allocated, no target v2 records have been generated, and no canonical or public data has been modified.
+
+
+## Whole-model incident reference integration — 22 Dec 2026
+
+The incident entity is now the typed identity anchor across the proposed ledger model, not only in claim subject references:
+- Every direct `incident_id` property in claim, fatality_unit, count_cohort, count_partition, scope_decision, p_contribution, revision_annotation and certification pin objects now requires the `inc_<UUID>` namespace.
+- `timing_assertion.subject_id` remains polymorphic. Its schema applies the correct prefix for each declared `subject_type`; the resolver chooses the target family from that type rather than assuming every subject is an incident.
+- The whole-dataset resolver explicitly handles this conditional reference and has positive/wrong-namespace tests.
+- Synthetic claim, tranche-two and issue-vocabulary fixtures now include actual incident entity records for their typed incident references. The append-only history fixture uses the same opaque ID format.
+- A schema-family test scans all registered schemas to ensure typed incident IDs use the right namespace and all timing subject types have conditional patterns.
+
+Latest verification after this integration:
+- GitHub Actions push run #3216 passed 93/93 steps.
+- GitHub Actions PR validation #3217 passed 91/91 steps.
+- GitLab backup #8360 succeeded.
+- Verified head: `089ffaebde9a88f74eb084369d9e4cfa64043620`.
+
+The mapping plan remains 44 PROVISIONAL, six BLOCKED, zero CONFIRMED and zero EXECUTED; 44 candidate target families, 42 candidate target fields, ten undetermined cardinalities. No target incident IDs were allocated. All ten report candidates remain blocked; report acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN. No production or canonical data has been modified.

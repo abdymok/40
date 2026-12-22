@@ -60,19 +60,19 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertTrue(result["read_only"])
         self.assertFalse(result["production_data_mutated"])
 
-    def test_current_plan_has_only_three_protected_blockers_and_no_confirmed_mappings(self):
+    def test_current_plan_has_only_one_protected_blocker_and_no_confirmed_mappings(self):
         from pathlib import Path
         current = json.loads(Path(
             "fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json"
         ).read_text(encoding="utf-8"))
         result = validate_mapping_plan(current)
         self.assertEqual(result["state"], "PASS", result["issues"])
-        self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 3)
-        self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 47)
+        self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 1)
+        self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 49)
         self.assertEqual(sum(x["disposition"] == "confirmed" for x in current["mappings"]), 0)
-        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 7)
-        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 47)
-        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 45)
+        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 5)
+        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 49)
+        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 47)
         self.assertFalse(current["target_generation_authorized"])
         self.assertEqual(current["execution_status"], "NOT_RUN")
 

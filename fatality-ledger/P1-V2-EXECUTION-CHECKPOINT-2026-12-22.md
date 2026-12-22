@@ -1,3 +1,35 @@
+## Latest authoritative checkpoint — 22 December 2026, consumer previews and candidate bundle verified
+
+This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.
+
+Current branch/PR head: `7039ceb2872b54c54c7a4104c8e00386158dabfb`. PR #384 remains draft, open and unmerged.
+
+### Verified candidate and consumer work
+- Candidate generation workflow #24: SUCCESS; artifact ID `17552269165`, bundle `p1-v2-candidate-records-and-reports-2026-12-22` (expires 21 January 2027). Run: https://github.com/abdymok/40/actions/runs/51074551699.
+- Candidate set remains 3,264 records across four families: 291 incidents, 866 sources, 375 revision annotations and 1,732 legacy mappings.
+- Ten reports regenerated: 848 rows, 38 source pins and 13 frozen target-contract pins. Compatibility tally: 22 compatible, 19 not applicable, one not tested. The remaining not-tested item is full-output acceptance; this tally is not ten-report acceptance.
+- Black Square v2 preview: data/build and browser/touch checks PASS.
+- Ladder v2 preview: data-contract and browser checks PASS; the manifest-integrity check hashes the exact response bytes.
+- Consumer PRs remain drafts. No consumer production site or feed was changed.
+
+### Latest CI evidence at this head
+- PR validation #3730: SUCCESS.
+- GitLab backup #8698: SUCCESS.
+- Full push validation #3729: IN PROGRESS, not a pass. Latest observation: 99/121 steps successful, zero failures; Black Square r3 desktop/mobile/touch compatibility tests were running. Do not report completion until the workflow concludes.
+
+### Gate state
+- G1: schema/DSL freeze `P1-V2-FREEZE-2026-12-22-01` CLOSED. Source-version/claim-source lineage remains blocked for the 866 URL-only metadata references; no source versions or claim-source links may be fabricated.
+- G2: all 29 canonical writers approved; candidate generation covers four field-capture families only. Remaining target-family construction and mapping execution/acceptance are not complete.
+- G3: ten reports are generated and structurally validated (848 rows). Compatibility tally is 22/19/1 as above; report-specific full-output acceptance remains NOT_RUN and the migration gate remains BLOCKED.
+- G4: Ladder and Black Square v2 preview checks PASS. Consumer PRs remain drafts; production r3 remains unchanged and no release is authorized.
+- G5: synthetic append-only, scoped authorization/revocation, rollback and backup/restore prototypes PASS. Production persistence adapter, real authorization/revocation, whole-graph resolution and production recovery remain NOT_RUN.
+- G6: CLOSED for accepted review scope. No second Credis review.
+- G7: OPEN. No certification, merge, production migration or release.
+
+D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical ledger mutation, D/A/P change, public export change or production write occurred.
+
+---
+
 ## Latest authoritative update — 22 December 2026, shared consumer preview generated
 
 Current branch head before this checkpoint: `6d258a2ccb53fff80655f718b7909e331bbd3b07`. PR #384 remains draft/open/unmerged.

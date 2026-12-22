@@ -16,7 +16,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from scripts.check_p1_v2_migration_acceptance_inventory import PACK_SPECS
+try:
+    from scripts.check_p1_v2_migration_acceptance_inventory import PACK_SPECS
+except ModuleNotFoundError:  # direct execution places this file's directory on sys.path
+    from check_p1_v2_migration_acceptance_inventory import PACK_SPECS
 
 ROOT = Path(__file__).resolve().parents[1]
 PASS, REJECT = "PASS", "REJECT"

@@ -246,7 +246,9 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{references['fixtures_evaluated']} typed-reference cases; "
         f"{canonical_digest['fixtures_evaluated']} canonical JSON digest-profile cases; "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
-        f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; findings {cross_record['finding_counts']}). "
+        f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
+        f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
+        f"findings {cross_record['finding_counts']}). "
         f"The structural runner found {structural['fixture_scenarios_discovered']} in-scope scenarios, "
         f"{structural['scenarios_without_record_payload']} without record payloads, and "
         f"{structural['excluded_fixture_scenarios']} explicitly excluded transitional scenarios. "
@@ -345,6 +347,9 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "references": cross_record["references_checked"],
             "scenario_states": cross_record["scenario_states"],
             "finding_counts": cross_record["finding_counts"],
+            "expected_outcomes_matched": cross_record["expected_outcomes_matched"],
+            "expected_outcome_count": cross_record["expected_outcome_count"],
+            "unexpected_outcomes": cross_record["unexpected_outcomes"],
         },
         "canonical_json_digest": {
             "fixtures": canonical_digest["fixtures_evaluated"],

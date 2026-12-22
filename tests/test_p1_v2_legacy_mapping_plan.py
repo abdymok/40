@@ -59,6 +59,19 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertTrue(result["read_only"])
         self.assertFalse(result["production_data_mutated"])
 
+    def test_current_plan_has_only_six_protected_blockers_and_no_confirmed_mappings(self):
+        from pathlib import Path
+        current = json.loads(Path(
+            "fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json"
+        ).read_text(encoding="utf-8"))
+        result = validate_mapping_plan(current)
+        self.assertEqual(result["state"], "PASS", result["issues"])
+        self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 6)
+        self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 44)
+        self.assertEqual(sum(x["disposition"] == "confirmed" for x in current["mappings"]), 0)
+        self.assertFalse(current["target_generation_authorized"])
+        self.assertEqual(current["execution_status"], "NOT_RUN")
+
     def test_missing_target_schema_file_pins_are_rejected(self):
         value = plan()
         value.pop("target_schema_file_pins")

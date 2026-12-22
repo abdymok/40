@@ -1,0 +1,289 @@
+{
+  "registry_id": "p1-v2-record-family-schema-registry",
+  "registry_version": "0.1.0-proposed",
+  "status": "PROPOSED",
+  "dialect": "https://json-schema.org/draft/2020-12/schema",
+  "ledger_record_families": [
+    {
+      "name": "source",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/source"
+    },
+    {
+      "name": "source_version",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/source_version"
+    },
+    {
+      "name": "source_observation",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/source_observation"
+    },
+    {
+      "name": "source_relationship",
+      "schema_file": "p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/source_relationship"
+    },
+    {
+      "name": "source_assessment",
+      "schema_file": "p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/source_assessment"
+    },
+    {
+      "name": "claim",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/claim"
+    },
+    {
+      "name": "claim_source_link",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/claim_source_link"
+    },
+    {
+      "name": "claim_assessment",
+      "schema_file": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/claim_assessment"
+    },
+    {
+      "name": "incident_identity_decision",
+      "schema_file": "p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/incident_identity_decision"
+    },
+    {
+      "name": "fatality_unit",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/fatality_unit"
+    },
+    {
+      "name": "count_cohort",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/count_cohort"
+    },
+    {
+      "name": "count_partition",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/count_partition"
+    },
+    {
+      "name": "scope_decision",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/scope_decision"
+    },
+    {
+      "name": "p_checkpoint",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/p_checkpoint"
+    },
+    {
+      "name": "p_contribution",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/p_contribution"
+    },
+    {
+      "name": "p_transition",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/p_transition"
+    },
+    {
+      "name": "publication_attempt",
+      "schema_file": "p1-v2-publication-attempt-1.0-proposed.schema.json",
+      "location": "root",
+      "schema_pointer": "#"
+    },
+    {
+      "name": "timing_assertion",
+      "schema_file": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/timing_assertion"
+    },
+    {
+      "name": "revision_annotation",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/revision_annotation"
+    },
+    {
+      "name": "issue",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/issue"
+    },
+    {
+      "name": "legacy_mapping",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/legacy_mapping"
+    },
+    {
+      "name": "reassessment",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/reassessment"
+    },
+    {
+      "name": "p_public_correction",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/p_public_correction"
+    },
+    {
+      "name": "a_certification",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/a_certification"
+    },
+    {
+      "name": "migration_reconciliation",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/migration_reconciliation"
+    },
+    {
+      "name": "review_signoff",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/review_signoff"
+    },
+    {
+      "name": "dry_run_manifest",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/dry_run_manifest"
+    }
+  ],
+  "shared_infrastructure_record_families": [
+    {
+      "name": "issue_event",
+      "schema_file": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/issue_event"
+    },
+    {
+      "name": "vocabulary_entry",
+      "schema_file": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/vocabulary_entry"
+    }
+  ],
+  "artifact_shapes": [
+    {
+      "name": "vocabulary_release_manifest",
+      "schema_file": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/vocabulary_release_manifest"
+    },
+    {
+      "name": "validation_run_report",
+      "schema_file": "p1-v2-validation-run-report-1.0-proposed.schema.json",
+      "location": "root",
+      "schema_pointer": "#"
+    }
+  ],
+  "migration_report_outputs": [
+    {
+      "name": "incident",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/incident"
+    },
+    {
+      "name": "revision",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/revision"
+    },
+    {
+      "name": "nullDate",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/nullDate"
+    },
+    {
+      "name": "partial",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/partial"
+    },
+    {
+      "name": "pCheckpoint",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/pCheckpoint"
+    },
+    {
+      "name": "pComponent",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/pComponent"
+    },
+    {
+      "name": "issue",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/issue"
+    },
+    {
+      "name": "timing",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/timing"
+    },
+    {
+      "name": "arithmetic",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/arithmetic"
+    },
+    {
+      "name": "compatibility",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/compatibility"
+    }
+  ],
+  "common_report_definitions": [
+    {
+      "name": "pin",
+      "schema_file": "p1-v2-ten-migration-reports-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/pin"
+    }
+  ],
+  "embedded_objects": [
+    {
+      "name": "raw_value_capture",
+      "schema_file": "p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
+      "location": "$defs",
+      "schema_pointer": "#/$defs/raw_value_capture",
+      "classification": "embedded object; not an independent ledger record family"
+    }
+  ],
+  "counts": {
+    "ledger_record_families": 27,
+    "shared_infrastructure_record_families": 2,
+    "migration_report_outputs": 10,
+    "artifact_shapes": 2
+  },
+  "notes": [
+    "The registry distinguishes ledger record families from shared infrastructure, report output definitions and embedded objects.",
+    "The publication_attempt family is defined at the root of its dedicated schema file.",
+    "The vocabulary_release_manifest and validation_run_report are artifact shapes, not additional ledger record families.",
+    "Presence in this registry proves schema-branch mapping only; it does not prove field-level completeness, semantic correctness or production approval."
+  ]
+}

@@ -75,3 +75,18 @@ A read-only parse of the exact source pin (`e2b1390884c56db3f3708ede7a8ff8482d1a
 | `revision_id` | 375 | 0 | 0 |
 
 The 318 absent `revision_type` values, 290 explicit-null `old_value` values and 61 explicit-null `ledger_effective_at` values must remain distinct. These are parsed presence counts from the pinned source. Exact lexical token hashes are a separate capture operation; the helper is tested synthetically but has not yet been run across all 375 source rows.
+
+## 7. Full exact-token capture against the pinned 375-row source — PASS
+
+The workflow now executes `scripts/capture_p1_v2_revision_raw_values.py` against the exact pinned source using `git show <commit>:<path>`. The runner verifies the Git blob SHA-1 and exact file-byte SHA-256 before capturing all eight raw revision fields.
+
+GitHub Actions #3097 passed 91/91 steps; GitLab backup #8290 passed. The retained artifact is `p1-v2-revision-raw-token-capture`, ID `17525014724`.
+
+- Source: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-ledger/incidents.json`.
+- Git blob SHA-1 verified: `d3d14459599ef778f5c869629a47695444918567`.
+- Exact source-byte SHA-256 verified: `64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba`.
+- 291 incidents, 375 revisions, eight fields per revision, 3,000 presence-aware captures.
+- 2,682 exact token digests; 318 absent `revision_type` values correctly have no token digest.
+- Field presence exactly matches §6; the capture artifact SHA-256 is `77b39e11c49a092226773125fd1f69320e9a65d6e0a7dc603b3dbe5880d8f9ef`.
+
+This closes the source-token capture and pin-verification task for the legacy revision history. It does not approve mapping, revision kinds, target IDs, cardinality or transformations. No v2 target records were generated; mapping execution remains NOT_RUN.

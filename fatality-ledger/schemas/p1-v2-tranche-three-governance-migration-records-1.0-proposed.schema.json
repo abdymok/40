@@ -1023,6 +1023,73 @@
               "type": "null"
             }
           ]
+        },
+        "mapping_role": {
+          "enum": [
+            "field_capture",
+            "collection_expansion",
+            "expanded_record_field_capture",
+            "parent_array_grouping_assertion",
+            "source_projection_assertion"
+          ]
+        },
+        "candidate_target_record_family": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "projection_group_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^PROJ-[A-Z0-9-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "projection_write_policy": {
+          "oneOf": [
+            {
+              "enum": [
+                "CANONICAL_WRITE",
+                "ASSERT_ONLY",
+                "EXPANSION_ONLY"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "canonical_mapping_plan_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^LMAP-[0-9]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "asserts_parent_mapping_plan_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^LMAP-[0-9]{3}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -1048,7 +1115,13 @@
         "mapping_group_id",
         "proposed_targets",
         "many_to_one_reconciliation_ref",
-        "cardinality_rule"
+        "cardinality_rule",
+        "mapping_role",
+        "candidate_target_record_family",
+        "projection_group_id",
+        "projection_write_policy",
+        "canonical_mapping_plan_id",
+        "asserts_parent_mapping_plan_id"
       ],
       "additionalProperties": false,
       "allOf": [
@@ -1061,7 +1134,17 @@
             },
             "required": [
               "mapping_cardinality"
-            ]
+            ],
+            "not": {
+              "properties": {
+                "mapping_role": {
+                  "const": "source_projection_assertion"
+                }
+              },
+              "required": [
+                "mapping_role"
+              ]
+            }
           },
           "then": {
             "properties": {
@@ -1119,7 +1202,17 @@
             },
             "required": [
               "mapping_cardinality"
-            ]
+            ],
+            "not": {
+              "properties": {
+                "mapping_role": {
+                  "const": "collection_expansion"
+                }
+              },
+              "required": [
+                "mapping_role"
+              ]
+            }
           },
           "then": {
             "properties": {
@@ -1149,7 +1242,17 @@
             },
             "required": [
               "mapping_cardinality"
-            ]
+            ],
+            "not": {
+              "properties": {
+                "mapping_role": {
+                  "const": "parent_array_grouping_assertion"
+                }
+              },
+              "required": [
+                "mapping_role"
+              ]
+            }
           },
           "then": {
             "properties": {
@@ -1248,6 +1351,181 @@
             "properties": {
               "mapping_cardinality": {
                 "const": "unmapped"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_role": {
+                "const": "source_projection_assertion"
+              }
+            },
+            "required": [
+              "mapping_role"
+            ]
+          },
+          "then": {
+            "properties": {
+              "mapping_cardinality": {
+                "const": "one_to_one"
+              },
+              "proposed_targets": {
+                "maxItems": 0
+              },
+              "candidate_target_record_family": {
+                "type": "null"
+              },
+              "projection_write_policy": {
+                "const": "ASSERT_ONLY"
+              },
+              "projection_group_id": {
+                "type": "string",
+                "pattern": "^PROJ-[A-Z0-9-]+$"
+              },
+              "canonical_mapping_plan_id": {
+                "type": "string",
+                "pattern": "^LMAP-[0-9]{3}$"
+              },
+              "asserts_parent_mapping_plan_id": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_role": {
+                "const": "parent_array_grouping_assertion"
+              }
+            },
+            "required": [
+              "mapping_role"
+            ]
+          },
+          "then": {
+            "properties": {
+              "mapping_cardinality": {
+                "const": "many_to_one"
+              },
+              "proposed_targets": {
+                "maxItems": 0
+              },
+              "candidate_target_field_path": {
+                "type": "null"
+              },
+              "candidate_target_field": {
+                "type": "null"
+              },
+              "projection_write_policy": {
+                "const": "ASSERT_ONLY"
+              },
+              "projection_group_id": {
+                "type": "string",
+                "pattern": "^PROJ-[A-Z0-9-]+$"
+              },
+              "canonical_mapping_plan_id": {
+                "type": "string",
+                "pattern": "^LMAP-[0-9]{3}$"
+              },
+              "asserts_parent_mapping_plan_id": {
+                "type": "string",
+                "pattern": "^LMAP-[0-9]{3}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_role": {
+                "const": "collection_expansion"
+              }
+            },
+            "required": [
+              "mapping_role"
+            ]
+          },
+          "then": {
+            "properties": {
+              "mapping_cardinality": {
+                "const": "one_to_many_variable"
+              },
+              "proposed_targets": {
+                "maxItems": 0
+              },
+              "candidate_target_field_path": {
+                "type": "null"
+              },
+              "candidate_target_field": {
+                "type": "null"
+              },
+              "candidate_target_record_family": {
+                "type": "string",
+                "minLength": 1
+              },
+              "projection_write_policy": {
+                "const": "EXPANSION_ONLY"
+              },
+              "projection_group_id": {
+                "type": "null"
+              },
+              "canonical_mapping_plan_id": {
+                "type": "null"
+              },
+              "asserts_parent_mapping_plan_id": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "projection_group_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "projection_group_id"
+            ]
+          },
+          "then": {
+            "properties": {
+              "canonical_mapping_plan_id": {
+                "type": "string",
+                "pattern": "^LMAP-[0-9]{3}$"
+              },
+              "projection_write_policy": {
+                "enum": [
+                  "CANONICAL_WRITE",
+                  "ASSERT_ONLY"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "projection_write_policy": {
+                "const": "CANONICAL_WRITE"
+              }
+            },
+            "required": [
+              "projection_write_policy"
+            ]
+          },
+          "then": {
+            "properties": {
+              "proposed_targets": {
+                "minItems": 1
+              },
+              "candidate_target_record_family": {
+                "type": "string",
+                "minLength": 1
               }
             }
           }

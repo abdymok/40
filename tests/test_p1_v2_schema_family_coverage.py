@@ -22,6 +22,27 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         self.assertEqual(result["missing_or_unmapped_branches"], [])
         self.assertEqual(result["production_schema_approval"], "NOT_RUN")
 
+    def test_revision_annotation_preserves_raw_legacy_revision_metadata(self):
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        revision = schema["$defs"]["revision_annotation"]
+        required = set(revision["required"])
+        properties = revision["properties"]
+        raw_fields = (
+            "legacy_recorded_at_raw",
+            "legacy_reason_raw",
+            "legacy_revision_type_raw",
+            "legacy_source_ids_raw",
+        )
+        for field in raw_fields:
+            self.assertIn(field, required)
+            self.assertEqual(properties[field]["$ref"], "#/$defs/raw_value_capture")
+        self.assertNotEqual(properties["recorded_at"].get("$ref"), "#/$defs/raw_value_capture")
+        self.assertNotEqual(properties["proposed_revision_kind"].get("$ref"), "#/$defs/raw_value_capture")
+        self.assertNotEqual(properties["evidence_refs"].get("$ref"), "#/$defs/raw_value_capture")
+        self.assertFalse(revision["additionalProperties"])
+
     def test_family_contract_rejects_wrong_schema_version_and_unrequired_primary_id(self):
         schema = {
             "$defs": {

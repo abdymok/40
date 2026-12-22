@@ -181,7 +181,7 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
         }
         with AppendOnlySQLiteStore(self.path) as store:
             store.append(first)
-            with self.assertRaises(sqlite3.IntegrityError):
+            with self.assertRaises(AppendOnlyStoreError):
                 store.append(second)
             self.assertEqual(store.event_count(), 1)
             self.assertTrue(store.verify_chain()["valid"])

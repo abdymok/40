@@ -73,6 +73,16 @@ class RawTokenCaptureTests(unittest.TestCase):
         with self.assertRaises(RawTokenCaptureError):
             self.capture(b'{"a":1} trailing', "/a")
 
+    def test_non_json_numeric_constants_are_rejected(self):
+        with self.assertRaises(RawTokenCaptureError):
+            self.capture(b'{"value":NaN}', "/value")
+        with self.assertRaises(RawTokenCaptureError):
+            self.capture(b'{"value":Infinity}', "/value")
+
+    def test_noncanonical_array_index_is_rejected(self):
+        with self.assertRaises(RawTokenCaptureError):
+            self.capture(b'{"items":[10,20]}', "/items/01")
+
     def test_exact_source_metadata_is_required(self):
         with self.assertRaises(RawTokenCaptureError):
             capture_json_pointer(

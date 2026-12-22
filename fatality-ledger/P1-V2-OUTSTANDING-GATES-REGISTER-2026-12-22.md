@@ -62,3 +62,15 @@ Proceed through G1 only where the exact field/cardinality decision is supported;
 - GitLab backup #8486: **SUCCESS** on the same commit.
 - The full run includes the corrected residual-review preflight, all nine date-correction checks, mapping path/cardinality checks, the 70 synthetic scenarios, ten blocked report validation and Black Square r3 browser/touch checks.
 - The preflight now correctly requires the separate review register to carry `MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY` while independently requiring the source-register status to remain `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION`. This preserves the approved review boundary without changing canonical source data.
+
+
+## Latest verified checkpoint — 22 December 2026 (supersedes earlier run summary above)
+
+- GitHub Actions full push validation #3416 (run ID `51034678319`): **PASS, 100 successful steps, zero failures**, head `b6d8c9f208dbd27a656a06804e5d3f688c7bbf98`.
+- GitHub Actions PR validation #3417: **PASS**. GitLab backup #8489: **SUCCESS**.
+- This run verifies the allocator's fail-closed tests and read-only dry run, pinned source/identity crosswalk checks, all 50 mapping pointers and cardinality rules, nine event-date correction checks, 70 synthetic migration acceptance scenarios, ten blocked-report generation/validation, source preflight and Black Square r3 browser/touch compatibility.
+- The allocator dry run generated no IDs. No v2 target records or production store exist; no canonical data, public output or D/A/P measure was changed.
+- G1 remains OPEN: all 50 mapping rows are PROVISIONAL (zero CONFIRMED / EXECUTED); schemas remain PROPOSED and transformation DSL NOT_FROZEN. Required mapping-record evidence/test/approval references and source-version/claim lineage are not complete. The approved incident-ID and nine-date-chain policies remain design approvals only; actual ID allocation and target construction are not authorized.
+- G2 remains CLOSED at the migration review-register-only boundary. G3–G7 remain open: production report acceptance, consumer compatibility, production operational safety, independent review of post-PASS changes, and final certification/authority.
+- D=666; P=616 through 21 December (cumulative history PARTIAL); A=NOT_COMPUTED.
+- Next work is bounded to G1 field-level mapping disposition and source-version/evidence lineage, then independent review of the resulting delta. Do not rerun already-passing suites absent changed inputs or acceptance contracts.

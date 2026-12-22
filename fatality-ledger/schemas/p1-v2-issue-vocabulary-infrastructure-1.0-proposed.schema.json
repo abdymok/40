@@ -50,16 +50,30 @@
           "minLength": 1
         },
         "occurred_at": {
-          "type": "string",
-          "format": "date-time"
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "recorded_at": {
           "type": "string",
           "format": "date-time"
         },
         "actor_id": {
-          "type": "string",
-          "minLength": 1
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "prior_event_id": {
           "oneOf": [

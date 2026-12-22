@@ -3041,7 +3041,315 @@
         }
       ],
       "note": "Negative control: reopened event points to a triaged event instead of the exact prior resolution event."
+    },
+    {
+      "id": "IVOC-018",
+      "expected": "PASS",
+      "category": null,
+      "description": "A contiguous issue event chain opens, triages, adds evidence and resolves; projection is replayed from terminal event.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "issue_event",
+          "issue_event_id": "issev_00000000-0000-4000-8000-000000000001",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "sequence": 1,
+          "event_kind": "opened",
+          "occurred_at": null,
+          "recorded_at": "2026-01-01T00:01:00Z",
+          "actor_id": null,
+          "prior_event_id": null,
+          "change": {
+            "status": "open",
+            "materiality": "blocking",
+            "affected_gates": [
+              "validation"
+            ],
+            "unknown_or_conflict": "Synthetic unresolved question."
+          },
+          "evidence_refs": [],
+          "rationale": "Synthetic fixture rationale.",
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0",
+          "event_hash_profile": "RFC8785-JCS-SHA256-v1"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue_event",
+          "issue_event_id": "issev_00000000-0000-4000-8000-000000000002",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "sequence": 2,
+          "event_kind": "triaged",
+          "occurred_at": "2026-01-01T00:00:00Z",
+          "recorded_at": "2026-01-01T00:01:00Z",
+          "actor_id": "actor_synthetic",
+          "prior_event_id": "issev_00000000-0000-4000-8000-000000000001",
+          "change": {
+            "status": "under_review",
+            "next_action": "Inspect synthetic evidence."
+          },
+          "evidence_refs": [],
+          "rationale": "Synthetic fixture rationale.",
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0",
+          "event_hash_profile": "RFC8785-JCS-SHA256-v1"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue_event",
+          "issue_event_id": "issev_00000000-0000-4000-8000-000000000003",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "sequence": 3,
+          "event_kind": "evidence_added",
+          "occurred_at": "2026-01-01T00:00:00Z",
+          "recorded_at": "2026-01-01T00:01:00Z",
+          "actor_id": "actor_synthetic",
+          "prior_event_id": "issev_00000000-0000-4000-8000-000000000002",
+          "change": {
+            "evidence_refs_added": [
+              {
+                "record_type": "claim",
+                "record_id": "clm_00000000-0000-4000-8000-000000000001"
+              }
+            ]
+          },
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "rationale": "Synthetic fixture rationale.",
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0",
+          "event_hash_profile": "RFC8785-JCS-SHA256-v1"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue_event",
+          "issue_event_id": "issev_00000000-0000-4000-8000-000000000004",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "sequence": 4,
+          "event_kind": "resolved",
+          "occurred_at": "2026-01-01T00:00:00Z",
+          "recorded_at": "2026-01-01T00:01:00Z",
+          "actor_id": "actor_synthetic",
+          "prior_event_id": "issev_00000000-0000-4000-8000-000000000003",
+          "change": {
+            "status": "resolved",
+            "resolution_refs": [
+              {
+                "record_type": "scope_decision",
+                "record_id": "sdec_00000000-0000-4000-8000-000000000001"
+              }
+            ],
+            "resolution_rationale": "Synthetic evidence resolves the issue."
+          },
+          "evidence_refs": [
+            {
+              "record_type": "scope_decision",
+              "record_id": "sdec_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "rationale": "Synthetic fixture rationale.",
+          "event_hash": null,
+          "vocabulary_release_id": "vocab-release-0.1.0",
+          "event_hash_profile": "RFC8785-JCS-SHA256-v1"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000011",
+          "vocabulary_name": "issue_event_kind",
+          "code": "opened",
+          "definition": "Creates an issue and establishes its initial open state.",
+          "scope": "Issue-event lifecycle only.",
+          "inclusion_notes": "Use when the issue event is opened.",
+          "exclusion_notes": "Do not use as a substitute for source status, claim assessment, scope adjudication or D/A/P changes.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_decision_157",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000012",
+          "vocabulary_name": "issue_event_kind",
+          "code": "triaged",
+          "definition": "Records review triage and the next action for an issue.",
+          "scope": "Issue-event lifecycle only.",
+          "inclusion_notes": "Use when the issue event is triaged.",
+          "exclusion_notes": "Do not use as a substitute for source status, claim assessment, scope adjudication or D/A/P changes.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_decision_157",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000013",
+          "vocabulary_name": "issue_event_kind",
+          "code": "evidence_added",
+          "definition": "Appends evidence references to an existing issue.",
+          "scope": "Issue-event lifecycle only.",
+          "inclusion_notes": "Use when the issue event is evidence_added.",
+          "exclusion_notes": "Do not use as a substitute for source status, claim assessment, scope adjudication or D/A/P changes.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_decision_157",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000014",
+          "vocabulary_name": "issue_event_kind",
+          "code": "resolved",
+          "definition": "Records an evidence-backed issue resolution.",
+          "scope": "Issue-event lifecycle only.",
+          "inclusion_notes": "Use when the issue event is resolved.",
+          "exclusion_notes": "Do not use as a substitute for source status, claim assessment, scope adjudication or D/A/P changes.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_decision_157",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_entry",
+          "vocab_entry_id": "vocab_00000000-0000-4000-8000-000000000015",
+          "vocabulary_name": "issue_event_kind",
+          "code": "reopened",
+          "definition": "Reopens a previously resolved issue on new contradictory or material evidence.",
+          "scope": "Issue-event lifecycle only.",
+          "inclusion_notes": "Use when the issue event is reopened.",
+          "exclusion_notes": "Do not use as a substitute for source status, claim assessment, scope adjudication or D/A/P changes.",
+          "status": "active",
+          "introduced_in": "vocab-release-0.1.0",
+          "supersedes_entry_id": null,
+          "approval_ref": "synthetic_decision_157",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "vocabulary_release_manifest",
+          "release_id": "vocab-release-0.1.0",
+          "entries": [
+            {
+              "vocabulary_name": "issue_event_kind",
+              "entry_ids": [
+                "vocab_00000000-0000-4000-8000-000000000011",
+                "vocab_00000000-0000-4000-8000-000000000012",
+                "vocab_00000000-0000-4000-8000-000000000013",
+                "vocab_00000000-0000-4000-8000-000000000014",
+                "vocab_00000000-0000-4000-8000-000000000015"
+              ]
+            }
+          ],
+          "content_hash": null,
+          "content_hash_profile": "RFC8785-JCS-SHA256-v1"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "issue",
+          "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+          "issue_category": "validation",
+          "affected_record_refs": [
+            {
+              "record_type": "issue_event",
+              "record_id": "issev_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "unknown_or_conflict": "Synthetic fixture issue record.",
+          "materiality": "non_blocking",
+          "affected_gates": [],
+          "why_it_matters": "Provides the issue target for isolated synthetic event-chain fixtures.",
+          "evidence_refs": [],
+          "next_action": "Review the synthetic fixture.",
+          "status": "open",
+          "resolution_refs": [],
+          "resolution_rationale": null,
+          "supersedes_issue_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "updated_by_event_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "documented_deaths_snapshot": null,
+          "fatality_unit_refs": [],
+          "cohort_refs": [],
+          "coverage": "incomplete",
+          "partition_status": "provisional",
+          "partition_basis": "Synthetic incomplete partition included only to resolve fixture references.",
+          "evidence_refs": [],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "incident_synthetic_001",
+          "status": "pending",
+          "allocation_coverage": "incomplete",
+          "documented_deaths_at_decision": null,
+          "documented_deaths_evidence_ref": null,
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic pending scope decision included only as a referenced target.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "not_approved",
+          "approved_at": null,
+          "approved_by": null,
+          "approval_ref": null
+        }
+      ],
+      "projection": {
+        "issue_id": "iss_00000000-0000-4000-8000-000000000001",
+        "status": "resolved",
+        "terminal_event_id": "issev_00000000-0000-4000-8000-000000000004",
+        "resolution_refs": [
+          "decision_synthetic_001"
+        ]
+      },
+      "note": "Positive control: unknown historical occurrence time and actor identity remain explicit nulls rather than being inferred."
     }
   ],
-  "note": " Added IVOC-015 as a negative control for event-kind/payload mismatch under Decision 157. Added IVOC-016 and IVOC-017 for opening-event and exact-reopening-lineage invariants."
+  "note": " Added IVOC-015 as a negative control for event-kind/payload mismatch under Decision 157. Added IVOC-016 and IVOC-017 for opening-event and exact-reopening-lineage invariants. Added IVOC-018 to confirm unknown historical occurrence time and actor identity remain null."
 }

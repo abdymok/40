@@ -13,10 +13,41 @@ import sqlite3
 from pathlib import Path
 from typing import Any, Iterable
 
-from scripts.check_p1_v2_cross_record_references import PRIMARY_ID_FIELDS
 from scripts.p1_v2_digest import canonical_json_bytes
 
 ZERO_HASH = "0" * 64
+
+RECORD_ID_FIELDS = {
+    "source": "source_id",
+    "source_version": "source_version_id",
+    "source_observation": "source_observation_id",
+    "source_relationship": "source_relationship_id",
+    "source_assessment": "source_assessment_id",
+    "claim": "claim_id",
+    "claim_source_link": "claim_source_link_id",
+    "claim_assessment": "claim_assessment_id",
+    "incident_identity_decision": "incident_identity_decision_id",
+    "fatality_unit": "fatality_unit_id",
+    "count_cohort": "cohort_id",
+    "count_partition": "partition_id",
+    "scope_decision": "decision_id",
+    "p_checkpoint": "checkpoint_id",
+    "p_contribution": "contribution_id",
+    "p_transition": "transition_id",
+    "publication_attempt": "publication_attempt_event_id",
+    "timing_assertion": "timing_assertion_id",
+    "revision_annotation": "revision_annotation_id",
+    "issue": "issue_id",
+    "legacy_mapping": "legacy_mapping_id",
+    "reassessment": "reassessment_id",
+    "p_public_correction": "public_correction_id",
+    "a_certification": "certification_id",
+    "migration_reconciliation": "reconciliation_id",
+    "review_signoff": "review_id",
+    "dry_run_manifest": "dry_run_id",
+    "issue_event": "issue_event_id",
+    "vocabulary_entry": "vocab_entry_id",
+}
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS event_log (
     sequence INTEGER PRIMARY KEY AUTOINCREMENT,

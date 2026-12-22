@@ -29,11 +29,14 @@ from scripts.check_p1_v2_issue_vocabulary_fixtures import run as run_issue_vocab
 from scripts.check_p1_v2_json_pointer_fixtures import run as run_json_pointer
 from scripts.check_p1_v2_typed_reference_fixtures import run as run_typed_references
 from scripts.check_p1_v2_cross_record_references import run as run_cross_record_references
+from scripts.check_p1_v2_canonical_json_digest_fixtures import run as run_canonical_json_digest
+from scripts.p1_v2_digest import compute_record_digest
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
 REPORT_SCHEMA_PATH = Path("fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json")
 ISSUE_FIXTURE_PATH = Path("fatality-ledger/fixtures/v2-evidence-model/issue-vocabulary-fixtures-v0.1.0-proposed.json")
+CANONICAL_DIGEST_FIXTURE_PATH = Path("fatality-ledger/fixtures/v2-evidence-model/canonical-json-digest-profile-fixtures-v0.1.0-proposed.json")
 
 
 def utc_now() -> str:
@@ -91,12 +94,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         Path("fatality-ledger/fixtures/v2-evidence-model"),
         Path("fatality-ledger/schemas"),
     )
+    canonical_digest, canonical_digest_code = run_canonical_json_digest(CANONICAL_DIGEST_FIXTURE_PATH)
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
         "json_pointer": pointer,
         "typed_references": references,
         "cross_record_references": cross_record,
+        "canonical_json_digest": canonical_digest,
     }
     codes = {
         "structural": structural_code,
@@ -104,13 +109,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "json_pointer": pointer_code,
         "typed_references": references_code,
         "cross_record_references": cross_record_code,
+        "canonical_json_digest": canonical_digest_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -237,6 +243,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"{issue['fixtures_evaluated']} issue/vocabulary cases; "
         f"{pointer['fixtures_evaluated']} JSON Pointer cases; "
         f"{references['fixtures_evaluated']} typed-reference cases; "
+        f"{canonical_digest['fixtures_evaluated']} canonical JSON digest-profile cases; "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; findings {cross_record['finding_counts']}). "
         f"The structural runner found {structural['fixture_scenarios_discovered']} in-scope scenarios, "
@@ -245,7 +252,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "Overall BLOCKED because full cross-record, history, domain, authorization, release and migration checks "
         "were not executed. The bounded cross-record pass found unresolved fixture-local targets and records them as blockers. "
         "Descriptive-only scenarios are not treated as passes. "
-        "result_digest remains null pending an approved canonicalization rule."
+        "The report result_digest is computed under the approved Decision 158 profile; production manifest verification and full validation-result reproducibility remain separate gates."
     )
     report = {
         "schema_version": "1.0",
@@ -258,7 +265,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "schema_pins": schema_pins,
         "configuration_digest": hashlib.sha256(config_bytes).hexdigest(),
         "runtime_environment": (
-            f"Python {platform.python_version()}; jsonschema {version('jsonschema')}; "
+            f"Python {platform.python_version()}; jsonschema {version('jsonschema')}; rfc8785 {version('rfc8785')}; "
             f"{platform.platform()}; GitHub Actions"
         ),
         "vocabulary_release_pins": vocabulary_release_pins,
@@ -276,6 +283,17 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "result_digest": None,
         "result_digest_profile": "RFC8785-JCS-SHA256-v1",
     }
+
+    report["result_digest"] = compute_record_digest(
+        report,
+        integer_semantic_paths=[
+            "/severity_counts/info",
+            "/severity_counts/warning",
+            "/severity_counts/error",
+            "/severity_counts/blocker",
+            "/severity_counts/fatal",
+        ],
+    )
 
     schema = json.loads(REPORT_SCHEMA_PATH.read_text(encoding="utf-8"))
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
@@ -327,8 +345,13 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
             "scenario_states": cross_record["scenario_states"],
             "finding_counts": cross_record["finding_counts"],
         },
+        "canonical_json_digest": {
+            "fixtures": canonical_digest["fixtures_evaluated"],
+            "matched": canonical_digest["expected_outcomes_matched"],
+            "outcome_counts": canonical_digest["outcome_counts"],
+        },
         "checks_not_run": report["checks_not_run"],
-        "result_digest": None,
+        "result_digest": report["result_digest"],
     }
     return report, metadata
 

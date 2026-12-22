@@ -28,6 +28,41 @@ class ResidualRevisionDispositionProposalTests(unittest.TestCase):
         self.assertEqual(len(through_609), 37)
         self.assertTrue(all(row["P_increment_quantity"] == "" for row in through_609))
 
+    def test_p609_p616_bridge_identity_and_quantity_map_is_exact(self):
+        bridge = {
+            row["incident_id"]: int(row["P_increment_quantity"])
+            for row in self.rows
+            if row["P_membership_disposition"] == "ACCEPTED_IN_P609_TO_P616_BRIDGE"
+        }
+        self.assertEqual(
+            bridge,
+            {
+                "UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN": 1,
+                "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED": 2,
+                "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED": 1,
+                "UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK": 2,
+                "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED": 1,
+            },
+        )
+
+    def test_six_later_revision_classifications_match_evidence_review(self):
+        later = {
+            row["revision_id"]: row["proposed_revision_kind"]
+            for row in self.rows
+            if row["revision_index"] != "0"
+        }
+        self.assertEqual(
+            later,
+            {
+                "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE-REV-002": "fatality_count_increase_candidate",
+                "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE-REV-002": "delayed_death_candidate",
+                "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-002": "fatality_count_increase_candidate",
+                "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-003": "manual_type_review",
+                "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE-REV-004": "delayed_death_candidate",
+                "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE-REV-002": "fatality_count_increase_candidate",
+            },
+        )
+
     def test_six_later_revisions_are_evidence_reviewed_but_not_applied(self):
         later = [row for row in self.rows if row["revision_index"] != "0"]
         self.assertEqual(len(later), 6)

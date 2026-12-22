@@ -27,6 +27,7 @@ SCENARIO_TYPES = {
     "null_effective_date_report_": "null_effective_date_report",
     "partial_inclusion_report_": "partial_inclusion_report",
     "historical_p_inventory_report_": "historical_p_inventory_report",
+    "historical_p_": "historical_p_inventory_report",
     "indeterminacy_exception_report_": "indeterminacy_exception_report",
     "delayed_death_timing_report_": "delayed_death_timing_report",
     "before_after_arithmetic_report_": "before_after_arithmetic_report",

@@ -15,14 +15,14 @@ The v2 registry names 28 ledger record families and two shared infrastructure fa
 
 The 50-template proposed plan was checked read-only against its own inventory:
 
-- One `blocked`; 49 `provisional`; zero confirmed; zero explicit unmapped exceptions.
-- All 49 provisional rows name a candidate target record family; 47 name a candidate target field.
-- Five cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
+- Zero `blocked`; 50 `provisional`; zero confirmed; zero explicit unmapped exceptions.
+- All 50 provisional rows name a candidate target record family; 48 name a candidate target field.
+- Four cardinalities remain `undetermined`; the others are proposed `one_to_one` candidates.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the one blocked template, the five undetermined cardinalities, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to resolve the four undetermined cardinalities and obtain mapping approvals, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 
@@ -34,7 +34,7 @@ The statuses below describe readiness, not completed mappings. A BLOCKED item mu
 | incident_date | `timing_assertion.date_value`, temporal role `event_time`, one candidate per incident | PROVISIONAL | Keep date precision; do not invent time, timezone, death time, report time or P-effective time. |
 | location object and components | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | No flattening, normalization, inferred settlement/district or atomic location claims are authorized. |
 | incident_description | `incident.legacy_field_captures`, presence-aware raw preservation | PROVISIONAL | Do not auto-split narrative into claims or treat each clause as independently verified. |
-| documented_deaths | Aggregate count-cohort candidate only after count-basis, partition and evidence decisions | BLOCKED | Do not create one `fatality_unit` per numeric death or treat D as A. |
+| documented_deaths | `incident.legacy_field_captures`, raw aggregate preservation only | PROVISIONAL | Do not create count_cohort records, allocate counts to partitions, create one `fatality_unit` per numeric death or treat D as A. A future count-cohort semantic mapping remains a separate decision. |
 | scope_classification | `incident.legacy_field_captures`, raw label only | PROVISIONAL | Preserve the exact label and presence state; do not map it to adjudicated scope or accepted quantities. |
 | evidence_classification | `incident.legacy_field_captures`, raw label only | PROVISIONAL | Preserve the exact label and presence state; do not treat it as a reviewed source assessment or reliability score. |
 | last_verified_date | `incident.legacy_field_captures`, distinct verification datum | PROVISIONAL | Do not reinterpret as event, publication, retrieval or v2 recording time. |

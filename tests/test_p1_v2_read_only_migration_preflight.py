@@ -123,6 +123,15 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         self.assertEqual(manifest["record_count"], 1)
         self.assertEqual(manifest["records"][0]["legacy_incident_id"], "TEST-INCIDENT-001")
         self.assertTrue((self.out / "preflight-summary.md").exists())
+        field_inventory = json.loads((self.out / "legacy-field-inventory.json").read_text())
+        revision_null = next(
+            row for row in field_inventory["field_occurrences"]
+            if row["record_type"] == "revision"
+            and row["field_pointer"] == "/ledger_effective_at"
+        )
+        self.assertTrue(revision_null["explicit_null"])
+        self.assertEqual(revision_null["value_type"], "null")
+        self.assertEqual(field_inventory["families"]["source"]["record_count"], 1)
         self.assertEqual(before, git(self.root, "status", "--porcelain"))
 
     def test_refuses_output_inside_repository(self):

@@ -513,6 +513,32 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": null,
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000001",
           "incident_id": null,

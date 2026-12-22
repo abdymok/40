@@ -980,8 +980,15 @@
                 }
               },
               "approval_ref": {
-                "type": "string",
-                "minLength": 1
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
               }
             },
             "required": [
@@ -1000,6 +1007,17 @@
             {
               "type": "string",
               "pattern": "^review_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cardinality_rule": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
             },
             {
               "type": "null"
@@ -1029,7 +1047,8 @@
         "mapping_cardinality",
         "mapping_group_id",
         "proposed_targets",
-        "many_to_one_reconciliation_ref"
+        "many_to_one_reconciliation_ref",
+        "cardinality_rule"
       ],
       "additionalProperties": false,
       "allOf": [
@@ -1049,6 +1068,12 @@
               "proposed_targets": {
                 "minItems": 1,
                 "maxItems": 1
+              },
+              "mapping_group_id": {
+                "type": "null"
+              },
+              "cardinality_rule": {
+                "type": "null"
               },
               "many_to_one_reconciliation_ref": {
                 "type": "null"
@@ -1071,6 +1096,43 @@
             "properties": {
               "proposed_targets": {
                 "minItems": 2
+              },
+              "mapping_group_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cardinality_rule": {
+                "type": "null"
+              },
+              "many_to_one_reconciliation_ref": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_cardinality": {
+                "const": "one_to_many_variable"
+              }
+            },
+            "required": [
+              "mapping_cardinality"
+            ]
+          },
+          "then": {
+            "properties": {
+              "proposed_targets": {
+                "minItems": 1
+              },
+              "mapping_group_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cardinality_rule": {
+                "type": "string",
+                "minLength": 1
               },
               "many_to_one_reconciliation_ref": {
                 "type": "null"
@@ -1096,6 +1158,10 @@
                 "maxItems": 1
               },
               "mapping_group_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cardinality_rule": {
                 "type": "string",
                 "minLength": 1
               },
@@ -1128,6 +1194,41 @@
               "exception_issue_id": {
                 "type": "string",
                 "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "mapping_group_id": {
+                "type": "null"
+              },
+              "cardinality_rule": {
+                "type": "null"
+              },
+              "many_to_one_reconciliation_ref": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "mapping_status": {
+                "const": "confirmed"
+              }
+            },
+            "required": [
+              "mapping_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "proposed_targets": {
+                "items": {
+                  "properties": {
+                    "approval_ref": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
               }
             }
           }

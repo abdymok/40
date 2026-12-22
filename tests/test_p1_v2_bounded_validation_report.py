@@ -55,6 +55,9 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertIn("canonical_json_digest_profile_fixture_execution", config["checks_required"])
         self.assertIn("validation_run_report_digest_computation", config["executed_checks"])
         self.assertIn("scripts/p1_v2_digest.py", config["fixed_source_paths"])
+        self.assertIn("incident_identity_merge_split_semantic_subset", config["executed_checks"])
+        self.assertIn("scripts/check_p1_v2_incident_identity_semantics.py", config["fixed_source_paths"])
+        self.assertIn("fatality-ledger/fixtures/incident-identity-contract/identity-merge-split-record-fixtures-v0.1.0-proposed.json", config["fixed_source_paths"])
 
 
 if __name__ == "__main__":

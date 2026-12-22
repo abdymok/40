@@ -1196,3 +1196,10 @@ At code/test head `d74ff0daa04ffb7fd8e5757b406e90c1312b641c`, the new type-aware
 Push validation #3657 passed (122 steps), PR validation #3658 passed, and GitLab backup #8644 succeeded. This is an isolated temporary SQLite prototype, not production storage. The shared-infrastructure schema validator also passes: 136 records across 21 fixtures, 44 expected-PASS records with zero errors, two expected negative schema rejects. Schemas remain PROPOSED_NOT_FROZEN.
 
 Remaining: production persistence and real authorization/revocation, rollback/replay and backup/restore acceptance; schema/DSL freeze; ten-report acceptance; Ladder/Black Square v2 compatibility; final certification. No second Credis review is requested; prior PASS remains accepted. PR #384 remains draft/unmerged.
+
+
+## Schema/DSL freeze decision prepared — approval pending
+
+A pinned freeze decision package is prepared at `fatality-ledger/p1-audit/P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md`. Recommendation: freeze the exact nine schema blobs, registry, 29-row approved transformation catalog and RFC8785-JCS-SHA256-v1 digest profile as `P1-V2-FREEZE-2026-12-22-01`, without renames, `$id` changes or semantic edits. Future changes would require new versioned files and a new freeze decision.
+
+No freeze has been applied; registry remains PROPOSED and catalog remains MAINTAINER_APPROVED_NOT_EXECUTED. Awaiting explicit maintainer approval of this exact snapshot. This is separate from the user's already-recorded authorization for production migration execution. No second Credis review is requested; the prior PASS remains accepted.

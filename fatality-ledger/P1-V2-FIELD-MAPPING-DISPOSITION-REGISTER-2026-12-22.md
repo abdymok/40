@@ -246,3 +246,8 @@ The three shared infrastructure schemas now have a dedicated executable JSON Sch
 ## Issue-event/vocabulary append-only prototype update — 22 December 2026
 
 A temporary SQLite prototype now passes for issue_event, vocabulary_entry and vocabulary_release_manifest, including digest/sequence checks, immutable supersession, UPDATE/DELETE rejection, invalid-reference rejection and reopen recovery. Push validation #3657, PR validation #3658 and GitLab backup #8644 passed. This closes prototype-level storage behavior only; production persistence and operational authorization/recovery remain open. Schemas remain proposed and unfrozen.
+
+
+## Transformation catalog freeze status
+
+All 29 canonical writers remain maintainer-approved. The exact catalog blob is pinned in `P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md`; catalog status remains MAINTAINER_APPROVED_NOT_EXECUTED. The proposed no-rename schema/DSL freeze is awaiting separate maintainer approval; no freeze has been applied.

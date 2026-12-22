@@ -221,3 +221,8 @@ Source lineage inventory: pinned `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` cont
 The new isolated SQLite prototype test for issue_event, vocabulary_entry and vocabulary_release_manifest passed. It verifies digest-checked release manifests and events, vocabulary supersession by new immutable rows, event sequence/predecessor checks, rejection of UPDATE/DELETE on all three tables, rejection of invalid references/digests, and reopen recovery. Push #3657 (122 steps), PR #3658, and GitLab backup #8644 passed at `d74ff0daa04ffb7fd8e5757b406e90c1312b641c`.
 
 Prototype-level append-only testing is now PASS. Production storage, actual authorization/revocation, rollback/replay, backup/restore remain NOT_RUN. Shared infrastructure schemas remain PROPOSED_NOT_FROZEN. No second Credis review is requested; the earlier PASS remains accepted.
+
+
+## Schema/DSL freeze decision status
+
+The exact schema/registry/catalog/digest snapshot and recommended no-rename freeze are documented in `fatality-ledger/p1-audit/P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md`. Freeze identifier proposed: `P1-V2-FREEZE-2026-12-22-01`. Status remains AWAITING_MAINTAINER_APPROVAL; no schema or catalog status has been changed. This is the next governance gate before report-specific candidate acceptance and v2 consumer feed implementation.

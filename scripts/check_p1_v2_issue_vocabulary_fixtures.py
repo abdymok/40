@@ -232,22 +232,75 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
                 ))
 
     projection = fixture.get("projection")
-    if isinstance(projection, dict) and by_issue:
+    if by_issue:
         if len(by_issue) != 1:
-            findings.append(_finding("V2-ISS-002", fixture_id, "Projection is ambiguous across multiple issue histories."))
+            findings.append(_finding("V2-ISS-002", fixture_id, "Issue projection is ambiguous across multiple issue histories."))
         else:
             issue_id, issue_events = next(iter(by_issue.items()))
-            terminal = max(issue_events, key=lambda e: e.get("sequence", 0))
-            terminal_status = terminal.get("change", {}).get("status")
-            if (
-                projection.get("issue_id") != issue_id
-                or projection.get("terminal_event_id") != terminal.get("issue_event_id")
-                or projection.get("status") != terminal_status
-            ):
-                findings.append(_finding(
-                    "V2-ISS-002", fixture_id,
-                    "Stored issue projection differs from replay of the terminal event.",
-                ))
+            ordered = sorted(issue_events, key=lambda e: (e.get("sequence", 0), str(e.get("issue_event_id", ""))))
+            terminal = ordered[-1]
+            replay: dict[str, Any] = {}
+            replay_evidence: list[dict[str, str]] = []
+            seen_evidence: set[tuple[str, str]] = set()
+
+            def add_evidence(ref: Any) -> None:
+                key = _typed_ref_key(ref)
+                if key is not None and key not in seen_evidence:
+                    seen_evidence.add(key)
+                    replay_evidence.append({"record_type": key[0], "record_id": key[1]})
+
+            for event in ordered:
+                change = event.get("change", {})
+                if not isinstance(change, dict):
+                    continue
+                kind = event.get("event_kind")
+                event_refs = event.get("evidence_refs", [])
+                if isinstance(event_refs, list):
+                    for ref in event_refs:
+                        add_evidence(ref)
+                if kind == "opened":
+                    replay.update({"status": "open", "materiality": change.get("materiality"),
+                        "affected_gates": change.get("affected_gates"),
+                        "unknown_or_conflict": change.get("unknown_or_conflict"),
+                        "next_action": None, "resolution_refs": [], "resolution_rationale": None})
+                elif kind == "triaged":
+                    replay["status"] = "under_review"
+                    replay["next_action"] = change.get("next_action")
+                elif kind == "evidence_added":
+                    refs = change.get("evidence_refs_added", [])
+                    if isinstance(refs, list):
+                        for ref in refs:
+                            add_evidence(ref)
+                elif kind == "resolved":
+                    replay.update({"status": "resolved", "next_action": None,
+                        "resolution_refs": change.get("resolution_refs", []),
+                        "resolution_rationale": change.get("resolution_rationale")})
+                elif kind == "reopened":
+                    replay.update({"status": "open", "next_action": None,
+                        "resolution_refs": [], "resolution_rationale": None})
+
+            replay["evidence_refs"] = replay_evidence
+            replay["updated_by_event_id"] = terminal.get("issue_event_id")
+            issue_records = [r for r in records if isinstance(r, dict) and
+                r.get("record_type") == "issue" and r.get("issue_id") == issue_id]
+            if len(issue_records) != 1:
+                findings.append(_finding("V2-ISS-002", fixture_id,
+                    f"Issue {issue_id!r} must have exactly one materialized issue projection."))
+            else:
+                issue_record = issue_records[0]
+                mismatched = [field for field, expected_value in replay.items()
+                    if issue_record.get(field) != expected_value]
+                if mismatched:
+                    findings.append(_finding("V2-ISS-002", fixture_id,
+                        f"Issue {issue_id!r} materialized projection differs from event replay for fields {sorted(mismatched)!r}."))
+
+            if isinstance(projection, dict):
+                projection_expected = {"issue_id": issue_id, "terminal_event_id": terminal.get("issue_event_id"), **replay}
+                mismatched = [field for field, actual_value in projection.items()
+                    if field in projection_expected and actual_value != projection_expected[field]]
+                if mismatched:
+                    findings.append(_finding("V2-ISS-002", fixture_id,
+                        f"Stored issue projection differs from event replay for fields {sorted(mismatched)!r}."))
 
     # Explicitly supplied vocabulary code lookups must resolve within the
     # exact pinned release, not merely somewhere in the dataset.

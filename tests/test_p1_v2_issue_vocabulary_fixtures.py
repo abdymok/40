@@ -190,8 +190,8 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
             self.skipTest("repository fixture pack is not present in this test environment")
         result, exit_code = run(path)
         self.assertEqual(exit_code, 0, json.dumps(result["mismatches"], indent=2))
-        self.assertEqual(result["fixtures_evaluated"], 18)
-        self.assertEqual(result["expected_outcomes_matched"], 18)
+        self.assertEqual(result["fixtures_evaluated"], 19)
+        self.assertEqual(result["expected_outcomes_matched"], 19)
         self.assertFalse(result["fixture_pack_execution_status_mutated"])
 
 

@@ -32,6 +32,9 @@ AUDIT_DOCS = {
     "compatibility": "fatality-ledger/p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md",
     "independent_review": "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md",
     "independent_review_delta": "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md",
+    "residual_revision_review": "fatality-ledger/p1-audit/RESIDUAL-REVISION-EVIDENCE-REVIEW-2026-12-22.md",
+    "first_history_reconciliation": "fatality-ledger/p1-audit/FIRST-HISTORY-42-ROW-P-RECONCILIATION-2026-12-22.md",
+    "revision_disposition_proposal": "fatality-ledger/p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.md",
 }
 SCHEMA_PATHS = [
     "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
@@ -65,6 +68,11 @@ def make_pin(root: Path, commit: str, path: str, role: str):
 
 def parse_csv(raw: bytes):
     return list(csv.DictReader(raw.decode("utf-8-sig").splitlines()))
+
+def parse_json_field(value, default=None):
+    if value is None or value == "":
+        return default
+    return json.loads(value)
 
 def split_refs(value):
     return [x.strip() for x in value.split(";") if x.strip()] if value else []
@@ -331,6 +339,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     by_id = {i["incident_id"]: i for i in incidents}
     revision_map = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_map']}"])
     revision_gaps = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_gaps']}"])
+    revision_proposals = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_disposition_proposal']}"])
     if len(revision_gaps) != 48 or any(
         row.get("review_status") != "NOT_REVIEWED"
         or row.get("candidate_kind") != "UNASSIGNED"
@@ -339,11 +348,42 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         for row in revision_gaps
     ):
         raise ValueError("Revision coverage gap register must retain exactly 48 residual unreviewed, unassigned rows")
+    gap_ids = {row["revision_id"] for row in revision_gaps}
+    proposal_by_id = {row["revision_id"]: row for row in revision_proposals}
+    if len(revision_proposals) != 48 or set(proposal_by_id) != gap_ids:
+        raise ValueError("The non-mutating disposition proposal must cover the 48 residual revision IDs exactly once")
+    reviewed_initial = [row for row in revision_map if row.get("revision_index") == "0"]
+    reviewed_later = [row for row in revision_map if row.get("revision_index") != "0"]
+    residual_initial = [row for row in revision_gaps if row.get("revision_index") == "0"]
+    residual_later = [row for row in revision_gaps if row.get("revision_index") != "0"]
+    event_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['event_dates']}"])
+    source_revision_ids = [
+        revision["revision_id"]
+        for incident in incidents
+        for revision in (incident.get("revision_history") or [])
+        if isinstance(revision, dict) and revision.get("revision_id")
+    ]
+    review_ids = {row["revision_id"] for row in revision_map}
+    event_ids = {row["revision_id"] for row in event_dates}
+    if (
+        len(source_revision_ids) != 375 or len(set(source_revision_ids)) != 375
+        or len(reviewed_initial) != 249 or len(reviewed_later) != 69
+        or len(residual_initial) != 42 or len(residual_later) != 6
+        or len(event_dates) != 9
+        or (review_ids & event_ids) or (review_ids & gap_ids) or (event_ids & gap_ids)
+        or review_ids | event_ids | gap_ids != set(source_revision_ids)
+    ):
+        raise ValueError("Revision populations must reconcile disjointly to 291 initial + 75 later + 9 event-date = 375 source revisions")
+    if sum(int(row["P_increment_quantity"]) for row in revision_proposals
+           if row["P_membership_disposition"] == "ACCEPTED_IN_P609_TO_P616_BRIDGE") != 7:
+        raise ValueError("Five accepted P609→P616 bridge identities must account for exactly +7")
+    if sum(int(row["P_increment_quantity"]) for row in revision_proposals
+           if row["revision_index"] != "0") != 7:
+        raise ValueError("Six reviewed later revisions must retain their separately reconciled historical P increments (+7)")
     null_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['null_dates']}"])
     partial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['partial']}"])
     p_inventory = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_inventory']}"])
     p_bridge = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_bridge']}"])
-    event_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['event_dates']}"])
     initial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['initial_records']}"])
     delayed = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['delayed_timing']}"])
     compatibility = parse_compatibility_table(
@@ -386,7 +426,8 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         })
         incident_rows.append(row)
 
-    # RPT-03: exactly the 69 non-initial revisions in the 318-row review population.
+    # RPT-03: all 75 non-initial revisions (69 reviewed-status + six residual later rows).
+    # The 291 initial rows are accounted separately in totals: 249 reviewed-status + 42 residual.
     revision_rows = []
     event_revision_ids = {r["revision_id"] for r in event_dates}
     for index, crosswalk in enumerate(revision_map, 1):
@@ -413,6 +454,33 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             "rationale": crosswalk.get("reason") or "Candidate classification retained without final v2 mapping approval.",
             "review_ref": refs[AUDIT_CSVS["revision_status"]],
             "event_date_crosswalk_ref": f"event-date:{rid}" if rid in event_revision_ids else None,
+        })
+        revision_rows.append(row)
+
+    for index, gap in enumerate(residual_later, 1):
+        iid, rid = gap["incident_id"], gap["revision_id"]
+        proposal = proposal_by_id[rid]
+        source_ids = parse_json_field(gap.get("source_ids_json"), [])
+        reason = parse_json_field(gap.get("reason_json"), "Residual source revision preserved without classification.")
+        row = row_base("revision", f"REV-GAP-{index:02d}-{rid}", [
+            refs[AUDIT_CSVS["revision_gaps"]],
+            refs[AUDIT_CSVS["revision_disposition_proposal"]],
+            refs[AUDIT_DOCS["residual_revision_review"]],
+            refs["current_main_source:fatality-ledger/incidents.json"],
+            *[f"source:{sid}" for sid in source_ids],
+        ])
+        row.update({
+            "row_status": "preserved", "legacy_revision_id": rid, "legacy_incident_id": iid,
+            "source_row_pin": refs[AUDIT_CSVS["revision_gaps"]],
+            "raw_old_value": parse_json_field(gap.get("old_value_json")),
+            "raw_new_value": parse_json_field(gap.get("new_value_json")),
+            "raw_effective_value": parse_json_field(gap.get("ledger_effective_at_json")),
+            "proposed_revision_kind": proposal.get("proposed_revision_kind") or None,
+            "mapping_status": "blocked",
+            "evidence_refs": [f"source:{sid}" for sid in source_ids],
+            "rationale": "Formal source-register disposition remains UNASSIGNED and NOT_APPLIED. " + str(reason),
+            "review_ref": refs[AUDIT_DOCS["residual_revision_review"]],
+            "event_date_crosswalk_ref": None,
         })
         revision_rows.append(row)
 
@@ -624,7 +692,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
              refs[AUDIT_CSVS["p_bridge"]], refs[AUDIT_DOCS["compatibility"]]]),
         make_issue("ISSUE-REVISION-COVERAGE", "revision_lineage",
             ["artifact:legacy-revision-history", "artifact:initial-record-crosswalk", "artifact:revision-review-crosswalk"],
-            "The pinned legacy source contains 375 revision-history records. The 318-row review-status register accounts for 249 initial and 69 non-initial rows; the nine event-date corrections are separately accounted for in their own crosswalk. The remaining 48 source revisions across 43 incidents are itemized in a residual gap register and remain NOT_REVIEWED, UNASSIGNED and without a P disposition.",
+            "The pinned legacy source contains 375 revision-history records: 291 initial rows, 75 later revisions and nine separately crosswalked event-date corrections. The 318-row review-status register contains 249 initial and 69 later rows. The 48-row residual gap register contains the remaining 42 initial and six later rows across 43 incidents; all 48 remain NOT_REVIEWED, UNASSIGNED and without a formal P disposition. The non-mutating disposition proposal does not change those source-register states.",
             "Complete source review of all 48 residual gap-register rows. The nine event-date corrections are already represented in their separate crosswalk and are not part of this queue. Until each residual row is reviewed, preserve it as NOT_REVIEWED and UNASSIGNED, with no semantic kind or P disposition.",
             [refs[AUDIT_CSVS["initial_records"]], refs[AUDIT_CSVS["revision_map"]], refs[AUDIT_CSVS["revision_gaps"]], refs["current_main_source:fatality-ledger/incidents.json"]]),
         make_issue("ISSUE-TIMING-UNKNOWN", "temporal_evidence",
@@ -694,7 +762,22 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     totals_by_type = {
         "source_pin_report": {"pinned_artifact_count": len(pin_rows)},
         "incident_preservation_report": {"incident_count": len(incident_rows), "documented_deaths_D": sum(int(i["documented_deaths"]) for i in incidents)},
-        "revision_map_report": {"non_initial_revision_count": len(revision_rows), "mapping_status": "provisional_or_blocked"},
+        "revision_map_report": {
+             "initial_rows_accounted": len(reviewed_initial) + len(residual_initial),
+             "initial_rows_in_review_status_register": len(reviewed_initial),
+             "initial_rows_in_residual_gap_register": len(residual_initial),
+             "non_initial_rows_total": len(revision_rows),
+             "non_initial_rows_in_review_status_register": len(reviewed_later),
+             "non_initial_rows_in_residual_gap_register": len(residual_later),
+             "non_initial_rows_by_mapping_status": {
+                 status: sum(row["mapping_status"] == status for row in revision_rows)
+                 for status in sorted({row["mapping_status"] for row in revision_rows})
+             },
+             "event_date_corrections_separate_total": len(event_dates),
+             "source_revision_history_total": len(source_revision_ids),
+             "coverage_reconciled": True,
+             "mapping_status": "provisional_or_blocked",
+         },
         "null_effective_date_report": {"null_effective_date_count": len(null_rows)},
         "partial_inclusion_report": {"candidate_count": len(partial_rows)},
         "historical_p_inventory_report": {

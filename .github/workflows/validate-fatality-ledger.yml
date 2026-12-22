@@ -35,6 +35,8 @@ on:
       - 'tests/test_p1_v2_append_only_snapshot_semantics.py'
       - 'scripts/check_legacy_dataset_reference_integrity.py'
       - 'tests/test_legacy_dataset_reference_integrity.py'
+      - 'scripts/p1_v2_append_only_store_prototype.py'
+      - 'tests/test_p1_v2_append_only_store_prototype.py'
       - 'scripts/p1_v2_read_only_migration_preflight.py'
       - 'tests/test_p1_v2_read_only_migration_preflight.py'
       - 'scripts/check_p1_v2_legacy_mapping_plan.py'
@@ -197,6 +199,9 @@ jobs:
       - name: Test read-only migration preflight engine
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_read_only_migration_preflight.py'
+      - name: Test isolated append-only SQLite storage prototype
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_append_only_store_prototype.py'
       - name: Test fail-closed legacy mapping plan validator
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_plan.py'

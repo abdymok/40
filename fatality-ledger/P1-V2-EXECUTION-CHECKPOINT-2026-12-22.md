@@ -13,6 +13,8 @@
 - The v0.3 migration-report schema fixture runner executed 28 scenarios: 13 PASS, 15 REJECT, all expected outcomes matched, zero mismatches. The fixture pack remains `NOT_RUN` and production report acceptance remains `NOT_RUN`.
 - D=666; P=616 published through 21 Dec with cumulative history PARTIAL; A=NOT_COMPUTED. Migration gate remains BLOCKED; certification NOT_RUN; production_data_mutated=false. PR #384 remains draft and unmerged.
 - Latest report-set artifact ID `17521644751`; synthetic scenario artifact `17522523239`; schema-fixture artifact `17522657481`. Full report-set run summary pins baseline commit `813c45758ad3189427a41ec732064dcecc67ecba` and source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+- Strict RPT-03 schema/validator follow-through: the schema requires all typed population totals and all four mapping-status keys (including zeros); the report-set validator recomputes the distribution and rejects inconsistent totals or residual later rows not marked blocked. Negative tests cover both cases. GitHub Actions #2978 (ID `51002467494`) SUCCESS, 87/87; GitLab #8224 (ID `51002467516`) SUCCESS. Latest artifact `17521644751`: 10/10, 844 rows, 34 source pins, zero schema/semantic/cross-report issues; SHA-256 `30faeb5062a23cf1ce65f1b01ad0e792b9ed965f57965214b4952ec11a35ccc6`. Migration gate BLOCKED; certification NOT_RUN; no production mutation.
+
 ### Residual revision evidence review — 22 December
 ### First-history residual reconciliation — 22 December
 ### Issue error-catalogue reconciliation — 22 December

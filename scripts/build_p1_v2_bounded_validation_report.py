@@ -36,6 +36,7 @@ from scripts.check_p1_v2_tranche_two_semantics import run as run_tranche_two
 from scripts.check_p1_v2_incident_identity_semantics import run as run_incident_identity
 from scripts.check_p1_v2_claim_lineage_semantics import run as run_claim_lineage
 from scripts.check_p1_v2_append_only_snapshot_semantics import run as run_append_only_snapshots
+from scripts.check_legacy_dataset_reference_integrity import run as run_legacy_dataset_reference_integrity
 
 
 CONFIG_PATH = Path("fatality-ledger/config/p1-v2-bounded-ci-config-0.1.0.json")
@@ -107,6 +108,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
     incident_identity_code = 0 if incident_identity.get("expected_outcomes_matched") == incident_identity.get("fixtures_evaluated") and all(x.get("valid") for x in incident_identity.get("structural_results", [])) and incident_identity.get("decision_lineage", {}).get("state") == "PASS" else 1
     claim_lineage, claim_lineage_code = run_claim_lineage(Path("fatality-ledger/fixtures/v2-evidence-model"))
     append_only_snapshot, append_only_snapshot_code = run_append_only_snapshots()
+    legacy_dataset_references, legacy_dataset_references_code = run_legacy_dataset_reference_integrity()
     results = {
         "structural": structural,
         "issue_vocabulary": issue,
@@ -119,6 +121,7 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "incident_identity_semantics": incident_identity,
         "claim_lineage_semantics": claim_lineage,
         "append_only_snapshot_semantics": append_only_snapshot,
+        "legacy_dataset_source_revision_references": legacy_dataset_references,
     }
     codes = {
         "structural": structural_code,
@@ -132,13 +135,14 @@ def run_bounded_checkers() -> dict[str, dict[str, Any]]:
         "incident_identity_semantics": incident_identity_code,
         "claim_lineage_semantics": claim_lineage_code,
         "append_only_snapshot_semantics": append_only_snapshot_code,
+        "legacy_dataset_source_revision_references": legacy_dataset_references_code,
     }
     failures = [name for name, code in codes.items() if code != 0]
     if failures:
         raise RuntimeError(f"Bounded fixture checkers failed: {', '.join(failures)}")
     if structural.get("schema_errors") or structural.get("positive_scenario_failures"):
         raise RuntimeError("Structural checker returned schema or positive-scenario failures.")
-    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics", "append_only_snapshot_semantics"):
+    for name in ("issue_vocabulary", "json_pointer", "typed_references", "cross_record_references", "canonical_json_digest", "source_relationship_assessment_semantics", "tranche_two_semantics", "incident_identity_semantics", "claim_lineage_semantics", "append_only_snapshot_semantics", "legacy_dataset_source_revision_references"):
         if results[name].get("expected_outcomes_matched") != results[name].get("fixtures_evaluated"):
             raise RuntimeError(f"{name} checker did not match every expected fixture outcome.")
     if structural.get("positive_scenarios_structurally_valid") != structural.get("positive_scenarios_with_record_payload"):
@@ -222,6 +226,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
     incident_identity = checker_results["incident_identity_semantics"]
     claim_lineage = checker_results["claim_lineage_semantics"]
     append_only_snapshot = checker_results["append_only_snapshot_semantics"]
+    legacy_dataset_references = checker_results["legacy_dataset_source_revision_references"]
     report_findings = []
     for item in cross_record.get("findings", []):
         finding_key = "|".join((
@@ -282,6 +287,11 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         f"claim/assessment lineage cases {claim_lineage['expected_outcomes_matched']}/{claim_lineage['fixtures_evaluated']} ({claim_lineage['outcome_counts']}); "
         f"append-only snapshot cases {append_only_snapshot['expected_outcomes_matched']}/{append_only_snapshot['fixtures_evaluated']} ({append_only_snapshot['outcome_counts']}); "
         f"production storage mutation proof {append_only_snapshot['production_storage_mutation_proof']}; "
+        f"legacy dataset references incidents={legacy_dataset_references['incident_count']}, "
+        f"sources={legacy_dataset_references['source_count']}, "
+        f"revisions={legacy_dataset_references['revision_count']}, "
+        f"revision-source refs={legacy_dataset_references['revision_source_reference_count']} "
+        f"({legacy_dataset_references['state']}); "
         f"{cross_record['fixture_scenarios_evaluated']} record-bearing scenarios in the bounded cross-record resolver "
         f"({cross_record['references_checked']} references; states {cross_record['scenario_states']}; "
         f"expected outcomes {cross_record['expected_outcomes_matched']}/{cross_record['fixtures_evaluated']}; "
@@ -396,6 +406,7 @@ def build_report() -> tuple[dict[str, Any], dict[str, Any]]:
         "incident_identity_semantics": {"fixtures": incident_identity["fixtures_evaluated"], "matched": incident_identity["expected_outcomes_matched"], "outcome_counts": incident_identity["outcome_counts"], "structural_records_valid": incident_identity["structural_records_valid"], "decision_lineage": incident_identity["decision_lineage"]},
         "claim_lineage_semantics": {"fixtures": claim_lineage["fixtures_evaluated"], "matched": claim_lineage["expected_outcomes_matched"], "outcome_counts": claim_lineage["outcome_counts"]},
         "append_only_snapshot_semantics": {"fixtures": append_only_snapshot["fixtures_evaluated"], "matched": append_only_snapshot["expected_outcomes_matched"], "outcome_counts": append_only_snapshot["outcome_counts"], "production_storage_mutation_proof": append_only_snapshot["production_storage_mutation_proof"]},
+        "legacy_dataset_source_revision_references": {"state": legacy_dataset_references["state"], "incidents": legacy_dataset_references["incident_count"], "sources": legacy_dataset_references["source_count"], "revisions": legacy_dataset_references["revision_count"], "revision_source_references": legacy_dataset_references["revision_source_reference_count"], "dataset_file_sha256": legacy_dataset_references["dataset_file_sha256"]},
         "source_relationship_assessment_semantics": {
             "fixtures": source_semantics["fixtures_evaluated"],
             "matched": source_semantics["expected_outcomes_matched"],

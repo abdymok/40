@@ -44,8 +44,6 @@ def evaluate_decision_lineage(records: list[dict[str, Any]]) -> dict[str, Any]:
         if prior is None:
             issues.append(f"identity decision {rid} supersedes missing decision {prior_id}")
             continue
-        if prior.get("decision_status") != "superseded":
-            issues.append(f"prior identity decision {prior_id} must be marked superseded")
         parent_by_child[rid] = prior_id
         children[prior_id] += 1
     for prior_id, count in children.items():

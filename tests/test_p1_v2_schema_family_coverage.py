@@ -22,6 +22,61 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         self.assertEqual(result["missing_or_unmapped_branches"], [])
         self.assertEqual(result["production_schema_approval"], "NOT_RUN")
 
+    def test_all_typed_incident_id_fields_use_the_incident_entity_namespace(self):
+        root = Path(__file__).resolve().parents[1]
+        registry = json.loads(
+            (root / "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json")
+            .read_text(encoding="utf-8")
+        )
+        schema_files = sorted({x["schema_file"] for x in registry["ledger_record_families"]})
+        expected = "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        checked = 0
+
+        def walk(node):
+            nonlocal checked
+            if isinstance(node, list):
+                for child in node:
+                    walk(child)
+            elif isinstance(node, dict):
+                field = node.get("properties", {}).get("incident_id")
+                if isinstance(field, dict):
+                    patterns = []
+                    if field.get("type") == "string" and field.get("pattern"):
+                        patterns.append(field["pattern"])
+                    for branch in field.get("oneOf", []):
+                        if isinstance(branch, dict) and branch.get("type") == "string":
+                            patterns.append(branch.get("pattern"))
+                    self.assertTrue(patterns, "typed incident_id field must declare an ID pattern")
+                    self.assertTrue(all(x == expected for x in patterns))
+                    checked += 1
+                for child in node.values():
+                    walk(child)
+
+        schemas = {}
+        for name in schema_files:
+            schemas[name] = json.loads(
+                (root / "fatality-ledger/schemas" / name).read_text(encoding="utf-8")
+            )
+            walk(schemas[name])
+        self.assertGreaterEqual(checked, 9)
+
+        tranche_two = schemas["p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json"]
+        timing = tranche_two["$defs"]["timing_assertion"]
+        expected_subject_prefixes = {
+            "incident": "inc_", "fatality_unit": "funit_", "count_cohort": "coh_",
+            "source": "src_", "claim": "clm_", "scope_decision": "sdec_",
+            "p_checkpoint": "pchk_",
+        }
+        conditions = {
+            item["if"]["properties"]["subject_type"]["const"]:
+            item["then"]["properties"]["subject_id"]["pattern"]
+            for item in timing["allOf"]
+            if item.get("if", {}).get("properties", {}).get("subject_type", {}).get("const")
+        }
+        self.assertEqual(set(conditions), set(expected_subject_prefixes))
+        for subject_type, prefix in expected_subject_prefixes.items():
+            self.assertTrue(conditions[subject_type].startswith("^" + prefix))
+
     def test_incident_entity_requires_v2_identity_and_preserves_legacy_key(self):
         from jsonschema import Draft202012Validator
 

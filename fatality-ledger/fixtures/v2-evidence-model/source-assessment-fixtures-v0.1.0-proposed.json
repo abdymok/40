@@ -40,7 +40,84 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
     },
     {
       "id": "SASM-002",
@@ -70,7 +147,80 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "The publisher is an official municipal body competent to state its own operational decisions; this does not establish accuracy on unrelated subjects.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
     },
     {
       "id": "SASM-003",
@@ -104,7 +254,115 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source-2",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Synthetic preserved wording 2.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "syndicated_from",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Synthetic evidence establishes a syndication relationship.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000003",
+          "assessment_dimension": "independence",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000002"
+            }
+          ],
+          "assessment_scope": "Whether these two reports independently originated the same December 2026 incident statement.",
+          "assessment_conclusion": "The two reports are not independent for this statement because a documented syndication relationship links the second to the first.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_relationship",
+              "record_id": "srrel_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
     },
     {
       "id": "SASM-004",
@@ -138,7 +396,85 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Always reliable.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
     },
     {
       "id": "SASM-005",
@@ -172,7 +508,85 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Reliability score: 9/10.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
     },
     {
       "id": "SASM-006",
@@ -206,7 +620,85 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "independence",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
     },
     {
       "id": "SASM-007",
@@ -235,7 +727,88 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source-2",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Synthetic preserved wording 2.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "independence",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000002"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "These sources are definitely independent.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
     },
     {
       "id": "SASM-008",
@@ -269,7 +842,84 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "trustworthiness",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
     },
     {
       "id": "SASM-009",
@@ -300,7 +950,81 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": null
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            "src_00000000-0000-4000-8000-000000000001"
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": null,
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
     },
     {
       "id": "SASM-010",
@@ -334,7 +1058,132 @@
         "assessed_at": "2026-12-21T10:00:00Z",
         "assessed_by": "reviewer_1",
         "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000099"
-      }
+      },
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source-2",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Synthetic preserved wording 2.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-01-01T00:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Synthetic observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000099",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000002"
+            }
+          ],
+          "assessment_scope": "Reporting of unrelated sports statements.",
+          "assessment_conclusion": "This source is authoritative for sports reporting.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Synthetic scoped assessment with explicit limitations and evidence.",
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "actor_synthetic",
+          "supersedes_assessment_id": null
+        },
+        {
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "For this narrow scope, the publisher consistently reproduces attributed official statements and preserves corrections; this does not establish independent verification of the underlying facts.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "source_observation",
+              "record_id": "srcobs_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "The assessment is limited to observed handling of this source category and period. It distinguishes accurate attribution from independent verification and records the available examples and limitations.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": "reviewer_1",
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000099",
+          "schema_version": "2.0",
+          "record_type": "source_assessment"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
     }
   ]
 }

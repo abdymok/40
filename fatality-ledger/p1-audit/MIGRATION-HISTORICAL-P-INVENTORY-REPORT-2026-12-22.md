@@ -114,8 +114,8 @@ At current-main commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`:
 The later page publication describes seven additions: Artur Avagyan (+1), whose incident is dated 20 Dec and death was reported on 21 Dec, plus six deaths in four separate incidents on 21 Dec. The disputed third Sloviansk utility-worker death is expressly excluded. The page claim is now supported by a separate six-row migration-audit crosswalk: five accepted incident components totaling +7 deaths, plus one explicit excluded disputed Sloviansk third-death claim. The separate 22 Dec extension inventory contains 227 rows (23 anchors, 203 transitions and one correction) and adds P610 and P616. The original 223-row predecessor inventory remains frozen and unchanged. RPT-09 can reconcile the 609→610→616 increment; the cumulative historical P composition remains partially reconciled for earlier reasons.
 
 
-## 10. Current-main extension references
+## 10. Proposal-branch extension references
 
 - Extended inventory: `P-CHECKPOINT-INVENTORY-2026-12-22.csv`, blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`.
-- Incremental crosswalk: `P-609-616-CROSSWALK-2026-12-22.csv`, blob `81c600e55329cdfad66948312fd4a4c0212b8a3a`.
+- Incremental crosswalk: `P-609-616-CROSSWALK-2026-12-22.csv`, blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1` (Yashnohirka event time is kept out of the death_time field).
 - The predecessor 21 Dec inventory and all of its historical row dispositions remain intact. The new extension adds two published checkpoint anchors (≥610 through 20 Dec and ≥616 through 21 Dec) and two transitions (+1, +6).

@@ -1,8 +1,8 @@
 ## 22 December update — isolated append-only persistence prototype
 
-An isolated SQLite event-store prototype and nine adversarial tests have been added on the proposal branch. GitHub Actions run #2649 (`50978172215`) passed **62/62 workflow steps**, no failures or skips; the prototype's nine tests all passed.
+An isolated SQLite event-store prototype and thirteen adversarial tests have been added on the proposal branch. GitHub Actions run #2663 (`50978855688`) passed **62/62 workflow steps**, no failures or skips; the prototype's thirteen tests all passed.
 
-Coverage includes immutable predecessor preservation and deterministic replay after reopen; SQL UPDATE/DELETE rejection triggers; atomic rollback for duplicate IDs and invalid batches; strict primary-ID validation; hash-chain tamper detection and replay refusal; global record-ID uniqueness; and an exact match between the prototype's primary-ID map and the proposed registry's 28 families (26 ledger + two shared infrastructure), including the `vocab_entry_id` alias.
+Coverage includes immutable predecessor preservation and deterministic replay after reopen; SQL UPDATE/DELETE rejection triggers; atomic rollback for duplicate IDs, invalid batches and changed idempotency bindings; identical-retry idempotency; rejection of changed content under an existing ID; mixed retry/new-record batches; strict primary-ID validation; hash-chain tamper detection and replay refusal; global record-ID uniqueness; and an exact match between the prototype's primary-ID map and the proposed registry's 28 families (26 ledger + two shared infrastructure), including the `vocab_entry_id` alias.
 
 Detailed scope and limits are recorded in `fatality-ledger/p1-audit/MIGRATION-APPEND-ONLY-PERSISTENCE-PROTOTYPE-REPORT-2026-12-22.md`.
 

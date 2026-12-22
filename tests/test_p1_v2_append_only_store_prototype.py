@@ -101,6 +101,19 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
             self.assertEqual(store.event_count(), 1)
             self.assertTrue(store.verify_chain()["valid"])
 
+    def test_idempotency_conflict_rolls_back_new_records_in_same_batch(self):
+        existing = claim(1, "Original")
+        changed = claim(1, "Changed")
+        new = claim(2, "Would otherwise append")
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append(existing)
+            with self.assertRaises(AppendOnlyStoreError):
+                store.append_batch([new, changed])
+            self.assertEqual(store.event_count(), 1)
+            replay = store.replay()
+            self.assertEqual(replay["record_count"], 1)
+            self.assertTrue(store.verify_chain()["valid"])
+
     def test_mixed_idempotent_retry_and_new_record_batch_is_atomic(self):
         existing = claim(1, "Existing")
         new = claim(2, "New")

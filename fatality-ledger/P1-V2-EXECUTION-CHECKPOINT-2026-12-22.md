@@ -1177,3 +1177,9 @@ A dedicated executable JSON Schema validator has been added for the three Decisi
 - Full push validation #3636: SUCCESS (119/119); PR validation #3635: SUCCESS (121/121); GitLab backup #8629: SUCCESS at code head `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`.
 
 This closes the missing executable JSON Schema check for the three shared infrastructure families. Storage-level append-only proof for issue_event/vocabulary tables remains OPEN; the separate candidate-artifact SQLite transaction test does not close that gate. No second Credis review is requested; the prior post-PASS PASS remains accepted.
+
+## Decision 157 issue/vocabulary append-only staging acceptance — 22 December 2026
+
+PR validation #3650 (run 51061081993) passed 121/121 at `154d1034f11ac2eae4ec25d2df4d21ee9a9c0f7c`. The dedicated temporary SQLite prototype test passed 2/2 tests using actual issue_event, vocabulary_entry and vocabulary_release_manifest fixture records. It validates proposed schemas; append-only UPDATE/DELETE triggers; vocabulary supersession and release membership; content digests; active event-kind membership; contiguous issue-event predecessor chains; close/reopen recovery; and atomic release-bundle behavior. An intentionally invalid event chain caused the complete bundle transaction to roll back with zero rows.
+
+This is synthetic staging evidence only. No production registry/storage, authorization/revocation, whole-production graph resolution or production backup/restore/recovery was tested. Schemas remain PROPOSED_NOT_FROZEN; no production registry or ledger mutation occurred. G5 remains OPEN.

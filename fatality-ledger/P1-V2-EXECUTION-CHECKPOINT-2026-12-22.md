@@ -17,6 +17,13 @@
 - This closes source-token capture and source pin verification for legacy revision history. It does not approve revision kinds, target mappings, annotation IDs, cardinality or transformations. Mapping execution NOT_RUN; no v2 target records generated; no production data mutated.
 - Latest full report set from the same run: 844 rows, 34 source pins, nine proposed-schema pins; 10/10 reports; zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `ea15383d18594caeabe409ec943f3e19b721499a50cc55c9a6b10fbad07c3676`; artifact `17525884120`.
 - D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. All ten reports blocked and acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN.
+
+### Next architecture blocker: incident identity model — 22 December
+
+- Read-only analysis `fatality-ledger/P1-V2-INCIDENT-LEVEL-MAPPING-AND-IDENTITY-GAP-ANALYSIS-2026-12-22.md` identifies a real model gap: the 27-family ledger registry has no `incident` record family, while proposed typed references use `record_type=incident` for claims and incident-identity predecessor/successor references.
+- Do not infer or mint new incident IDs, treat legacy IDs as resolved v2 records, or mark these references compatible without an explicit identity model.
+- Two options are documented: (1) add a self-contained proposed `incident` record family/schema and load incident entities into the whole-dataset graph; or (2) define incidents as external identity anchors with a pinned, versioned identity manifest and clarify typed-reference semantics.
+- The 291-incident source census, D=666, 375-revision raw-token capture and all source pins are now evidenced. Incident mapping remains blocked pending this architecture choice; no incident target records were generated.
 ## 22 December current-state correction — supersedes stale summaries below
 ### Raw-token capture and abrupt-exit recovery extensions — 22 December
 

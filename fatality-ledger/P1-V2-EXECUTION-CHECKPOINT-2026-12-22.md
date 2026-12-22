@@ -763,7 +763,7 @@ Current proposed mapping-plan inventory:
 - Candidate field assignments are proposals only. They do not authorize transformation, target ID allocation, target record creation or production writes.
 - The six blocked templates are `incident:/incident_id`, `incident:/documented_deaths`, `incident:/scope_classification`, `incident:/evidence_classification`, `source:/supports` and `source:/supports/*`.
 
-The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. Eleven incident templates are provisionally preserved: the exact legacy ID in `incident.legacy_identity.legacy_incident_id`, and ten narrative/location/classification/support values in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Two source-family support templates are also provisionally preserved in `source.legacy_field_captures` without evidence-link interpretation. Source-family support labels remain blocked and are not converted into evidence links.
+The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. All incident templates are provisionally preserved: the exact legacy ID in `incident.legacy_identity.legacy_incident_id`, and narrative/location/classification/support/documented-death values in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Two source-family support templates are provisionally preserved in `source.legacy_field_captures` without evidence-link interpretation. Source-family support labels remain blocked and are not converted into evidence links.
 
 The documentation refresh and ten-cardinality refinement were verified by GitHub Actions push run #3188 (93/93 steps), PR validation #3189 (91/91 steps), and GitLab backup #8343 (success), at head `410ac9c3ce9c271453d8bc7b0287b736a24007ea`. The updated readiness report, schema pins, mapping candidate inventory, 291-row crosswalk and fail-closed tests are included in that verified head. PR #384 remains open, draft and unmerged. No target IDs have been allocated, no target v2 records have been generated, and no canonical or public data has been modified.
 
@@ -792,7 +792,7 @@ The approved incident entity schema and pinned crosswalk now support provisional
 - `/incident_id` → `incident.legacy_identity.legacy_incident_id`, preserving the exact legacy key. The v2 `incident_entity_id` remains null in the crosswalk skeleton and target ID allocation remains unauthorized.
 - `/scope_classification` and `/evidence_classification` → `incident.legacy_field_captures`, preserving exact labels and presence states only. No mapping to scope adjudication, public contribution, source assessment or reliability is made.
 
-The mapping plan now stands at 49 PROVISIONAL, one BLOCKED, zero CONFIRMED and zero EXECUTED. All 47 provisional rows name a candidate target family; 45 name a candidate target field; seven cardinalities remain undetermined. The only blocked templates are `/documented_deaths`, source-family `/supports`, and source-family `/supports/*`.
+The mapping plan now stands at 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero EXECUTED. All 47 provisional rows name a candidate target family; 45 name a candidate target field; seven cardinalities remain undetermined. The only blocked templates are `/documented_deaths`, source-family `/supports`, and source-family `/supports/*`.
 
 These latest mapping-plan/validator/test/document changes follow the verified head `089ffaebde9a88f74eb084369d9e4cfa64043620` and await the next full CI result. No mapping has been executed and no target ID or target record has been created.
 
@@ -804,3 +804,10 @@ The proposed `source` schema now has an optional presence-aware `legacy_field_ca
 The two source-family support templates have moved from BLOCKED to PROVISIONAL. The mapping plan now stands at 49 PROVISIONAL, one BLOCKED (`incident:/documented_deaths`), zero CONFIRMED and zero EXECUTED; 49 candidate target families, 47 candidate target fields and five undetermined cardinalities. The only remaining blocked template is the aggregate documented-death count, pending the separate count-cohort, partition and D-basis decision.
 
 This source-schema/mapping-plan extension and its tests follow the last verified head `610882ca2b51366b8c08ece2546c90b4dc987bdb` (push run #3229, 93/93; GitLab backup #8367). They await a new full CI result. No target IDs, target records or canonical writes have been created.
+
+
+## Documented-death aggregate preservation — 22 Dec 2026
+
+The last previously blocked template, `incident:/documented_deaths`, is now PROVISIONAL with a strictly raw-preservation destination: `incident.legacy_field_captures`. The mapping-plan validator enforces this boundary: it rejects any proposal that maps this source field to `count_cohort.quantity` or to a person-level record within this plan. This preserves the exact D input and presence state without authorizing count-cohort creation, partition allocation, A calculation or fatality-unit generation.
+
+The 50-template plan now has zero BLOCKED, 50 PROVISIONAL, zero CONFIRMED and zero EXECUTED mappings. All 50 have candidate target families; 48 have candidate target fields; four cardinalities remain undetermined. This is a complete provisional candidate inventory, not an approved or executed migration map. Count-cohort semantics for D remain a separate approval gate.

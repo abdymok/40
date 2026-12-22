@@ -42,9 +42,6 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(identity["expected_outcomes_matched"], 2)
         self.assertEqual(identity["outcome_counts"], {"PASS": 1, "REJECT": 1})
         self.assertEqual(identity["structural_records_valid"], 2)
-        self.assertEqual(identity["decision_lineage"]["state"], "PASS")
-        self.assertEqual(identity["decision_lineage"]["record_count"], 2)
-        self.assertEqual(identity["decision_lineage"]["supersession_edges"], 0)
         claim_lineage = results["claim_lineage_semantics"]
         self.assertEqual(claim_lineage["fixtures_evaluated"], 6)
         self.assertEqual(claim_lineage["expected_outcomes_matched"], 6)

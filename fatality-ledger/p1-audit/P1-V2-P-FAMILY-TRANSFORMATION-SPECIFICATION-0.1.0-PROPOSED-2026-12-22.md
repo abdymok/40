@@ -114,6 +114,7 @@ Every one of the 227 rows must be assigned exactly one disposition before record
 - `BLOCKED_SEMANTIC_CLASSIFICATION`: transition type or net effect is not supported by the source evidence.
 - `UNALLOCATED_AGGREGATE_TRANSITION`: accepted total change is known but incident-level composition is not; candidate only with aggregate/unallocated component and explicit rationale.
 - `HISTORICAL_CONTEXT_ONLY`: source row documents a historical state or note but is not a separate transition.
+- `PENDING_GRAPH_REVIEW`: source row is retained for review, but no unique predecessor/successor identity or accepted transition semantics have been established.
 
 ### 5.1 Mapping to frozen `transition_type`
 
@@ -175,7 +176,11 @@ No `p_contribution` records are in scope for this tranche. The frozen schema req
 7. **Acceptance:** run dedicated graph, chronology, idempotency, duplicate-summary, correction, lower-bound, partial-composition and no-D/A/P-mutation checks. Synthetic fixture expected outcomes are not test results; execute and report them separately.
 8. **Contribution tranche:** remain blocked pending verified claims and claim-source lineage.
 
-## 8. Required acceptance invariants
+## 8. Read-only disposition register
+
+The first-pass source-row disposition register is committed at `fatality-ledger/p1-audit/P-CHECKPOINT-TRANSITION-DISPOSITION-REGISTER-2026-12-22.csv`, with a companion README. It covers all 227 pinned source rows exactly once. The register proposes 20 exact checkpoint anchors as candidates; 198 transition rows remain pending graph review; and the explicitly withdrawn, approximate, non-additive, unmatched, zero-delta and correction rows receive conservative special dispositions. These are proposed read-only dispositions only. They do not assign IDs, accept graph edges or create candidate target records.
+
+## 9. Required acceptance invariants
 
 - Every candidate checkpoint has one immutable identity and a pinned source row.
 - Every candidate transition has exactly one predecessor and one successor checkpoint identity.
@@ -192,7 +197,7 @@ No `p_contribution` records are in scope for this tranche. The frozen schema req
 - No source version, claim, claim-source link or digest is fabricated.
 - Identical retries are idempotent; same key with different content fails closed.
 
-## 9. Approval requested before execution
+## 10. Approval requested before execution
 
 The following decisions require explicit maintainer approval before the next phase:
 

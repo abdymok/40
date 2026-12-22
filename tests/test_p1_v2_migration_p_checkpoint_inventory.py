@@ -212,5 +212,47 @@ class TestPCheckpointEndpointCandidateMatrix(unittest.TestCase):
 
 
 
+class TestPCheckpointSourceRowDispositionRegister(unittest.TestCase):
+    """Read-only proposed dispositions cover the pinned source inventory once."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = read_csv("P-CHECKPOINT-TRANSITION-DISPOSITION-REGISTER-2026-12-22.csv")
+
+    def test_register_covers_all_source_rows_once(self):
+        self.assertEqual(len(self.rows), 227)
+        keys = [row["source_row_key"] for row in self.rows]
+        self.assertEqual(len(set(keys)), 227)
+        self.assertEqual(
+            {row["row_type"] for row in self.rows},
+            {"checkpoint_anchor", "transition", "correction"},
+        )
+
+    def test_proposed_disposition_counts_are_pinned(self):
+        counts = {}
+        for row in self.rows:
+            counts[row["proposed_disposition"]] = counts.get(row["proposed_disposition"], 0) + 1
+        self.assertEqual(counts, {
+            "CHECKPOINT_CANDIDATE": 20,
+            "WITHDRAWN_SOURCE_ROW": 3,
+            "BLOCKED_APPROXIMATE_VALUE": 2,
+            "NON_ADDITIVE_SUMMARY": 1,
+            "BLOCKED_SEMANTIC_CLASSIFICATION": 1,
+            "UNALLOCATED_AGGREGATE_TRANSITION": 1,
+            "BLOCKED_ENDPOINT_IDENTITY": 1,
+            "PENDING_GRAPH_REVIEW": 198,
+        })
+
+    def test_special_rows_are_not_promoted_to_incident_contributions(self):
+        unmatched = [row for row in self.rows if row["proposed_disposition"] == "UNALLOCATED_AGGREGATE_TRANSITION"]
+        self.assertEqual(len(unmatched), 1)
+        self.assertEqual((unmatched[0]["from_total"], unmatched[0]["to_total"]), ("517", "518"))
+        self.assertFalse(unmatched[0]["incident_ids"].strip())
+        correction = [row for row in self.rows if row["proposed_disposition"] == "BLOCKED_ENDPOINT_IDENTITY"]
+        self.assertEqual(len(correction), 1)
+        self.assertEqual((correction[0]["from_total"], correction[0]["to_total"]), ("502", "498"))
+
+
+
 if __name__ == "__main__":
     unittest.main()

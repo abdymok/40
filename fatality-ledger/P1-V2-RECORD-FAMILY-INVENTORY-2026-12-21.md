@@ -19,12 +19,15 @@ This inventory consolidates the record families currently named across the three
 | `claim` | `clm_` / `claim_id` | 1 | Atomic evidence-assessable proposition | Contradiction links; full proposition vocabulary; incident attribution relationship |
 | `claim_source_link` | `csl_` / `claim_source_link_id` | 1 | Exact source-version locator and evidentiary role | Locator registry; source independence/relationship; authority/weight separation |
 | `claim_assessment` | `cas_` / `claim_assessment_id` | 1 | Reasoned, append-only assessment history | Assessment supersession projection; sufficiency and conflict handling |
+| `incident_identity_decision` | `iidc_` / `incident_identity_decision_id` | 1 addendum / Decision 133 | Evidence-linked identity match, merge and split decision | Full incident-history registry; global merge/split graph; production D/A/P non-mutation integration |
 | `fatality_unit` | `funit_` / `fatality_unit_id` | 2 | One evidence-supported individual death | Exact evidence-reference namespace; partition membership/cardinality |
 | `count_cohort` | `coh_` / `cohort_id` | 2 | Evidence-supported aggregate count without invented identities | Cohort lineage and disjointness; membership in successor partitions |
+| `count_partition` | `part_` / `partition_id` | 2 addendum / Decision 148 | Disjoint partition for count components | Pairwise disjointness, complete allocation and same-incident ownership |
 | `scope_decision` | `sdec_` / `decision_id` | 2 | Explicit disposition/allocation against D snapshot | Exact evidence snapshot pin; typed refs; D=0 schema details; authority |
 | `p_checkpoint` | `pchk_` / `checkpoint_id` | 2 | Historical public minimum at a dated checkpoint | Composition, unallocated/unknown components and immutable checkpoint arithmetic |
 | `p_contribution` | `pcon_` / `contribution_id` | 2 | Contribution represented at a public checkpoint | Distinct additions/reclassifications/withdrawals; attribution lineage |
-| `p_transition` | `ptr_` / `transition_id` | 2 | Explicit change between P checkpoints | Component-level signed quantities, offsetting corrections, reason and evidence |
+| `p_transition` | `ptrans_` / `transition_id` | 2 | Explicit change between P checkpoints | Component-level signed quantities, offsetting corrections, reason and evidence |
+| `publication_attempt` | `pubatt_` / `publication_attempt_id` | 2 addendum / Decision 147 | Append-only publication attempt and authorization audit event | State sequencing, commit-time authorization binding and atomic pointer commit |
 | `timing_assertion` | `time_` / `timing_assertion_id` | 2 | Date/time/interval/unknown temporal assertion | Inclusivity, open intervals, timezone ambiguity, source provenance |
 | `revision_annotation` | `rann_` / `revision_annotation_id` | 3 | Annotation of immutable legacy revision | Revision-kind vocabulary; source pins; review authority |
 | `issue` | `iss_` / `issue_id` | 3 | Stable identity/current projection of unresolved issue | Current-state projection must derive from event history |
@@ -42,12 +45,12 @@ This inventory consolidates the record families currently named across the three
 
 | Proposed family / artifact | Purpose | Status |
 |---|---|---|
-| `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Maintainer-approved design direction (21 Dec 2026); exact event payload schema and integrity implementation remain open |
-| `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Maintainer-approved design direction (21 Dec 2026); exact registry schema remains open |
-| vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Maintainer-approved design direction (21 Dec 2026); exact manifest schema remains open |
+| `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Proposed structural schema and bounded fixtures exist; event-chain sequence, projection replay and payload-by-kind semantic validation remain open |
+| `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Proposed structural schema and bounded fixtures exist; release uniqueness, canonical hash verification and historical-code interpretation remain open |
+| vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Proposed artifact-shape branch exists; release immutability, canonical digest and consumer pin enforcement remain open |
 | source publication-time claim/provenance | Prevents observation time being mistaken for publisher time | Proposed; design choice on projection versus claim remains open |
-| source relationship / independence record | Distinguishes mirrors, reposts, syndication and independent reporting | Not yet specified |
-| incident identity/lineage records | Matching, merge/split and unresolved identity outcomes | Not yet specified |
+| source relationship / independence record | Distinguishes mirrors, reposts, syndication and independent reporting | `source_relationship` and `source_assessment` now have proposed schemas and bounded lineage fixtures; global reference resolution and complete independence adjudication remain open |
+| incident identity/lineage records | Matching, merge/split and unresolved identity outcomes | `incident_identity_decision` has a proposed schema and merge/split/allocation/lineage fixtures; the complete incident-history registry and production operation integration remain NOT_RUN |
 | actor/authorization and audit records | Authenticated accountability, RBAC and protected actions | Separate security/operations specification required |
 
 ## C. Global invariants every family must satisfy
@@ -74,12 +77,12 @@ This inventory consolidates the record families currently named across the three
 
 ## E. Next closure sequence
 
-1. Obtain maintainer approval/revision of the shared `issue_event`, vocabulary registry and publication-time provenance proposal.
-2. Consolidate the 22 named families plus approved shared infrastructure into one authoritative field catalogue and global reference graph.
-3. Resolve source relationship/independence and incident identity/lineage.
+1. Freeze exact payload-by-kind semantics for `issue_event`, vocabulary release/consumer pins and publication-time provenance.
+2. Consolidate all 27 ledger families plus the two shared infrastructure families into one authoritative field catalogue and global reference graph.
+3. Extend source relationship and incident identity lineage from bounded fixtures to the complete pinned dataset.
 4. Close P checkpoint composition and component-level P transition semantics.
 5. Freeze exact JSON Schemas, stable error codes and requirement-to-fixture mapping.
-6. Encode and execute all synthetic fixtures in isolated test infrastructure; retain run evidence.
+6. Execute all remaining fixtures and production-level integration checks in isolated test infrastructure; retain run evidence.
 7. Independent review against exact artifact pins; only then reconsider Decision 32 and the separate implementation gate.
 
 No production data, validators, migration, D/A/P values, public outputs, merge or release are changed or authorized.
@@ -137,3 +140,12 @@ The 21 December inventory remains the design catalogue. Its proposed family coun
 - D/A/P non-mutation has a ten-scenario synthetic contract subset (four PASS, five REJECT, one BLOCKED); production operation integration remains NOT_RUN.
 - The bounded cross-record resolver covers 91 fixture scenarios (89 PASS, two expected BLOCKED). Full v2 production graph resolution and the complete incident-history registry remain NOT_RUN.
 - Decision 32 remains FAIL / NOT YET COMPLETE. The full 24-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.
+
+
+## Execution update — 22 December 2026
+
+The 21 December inventory has been reconciled to **27 ledger record families**, plus two shared infrastructure record families. The ten migration-report outputs and validation-run report remain separate artifact contracts.
+
+The current bounded execution evidence is recorded in `P1-V2-EXECUTION-CHECKPOINT-2026-12-22.md`: 37 fixture packs, 367 scenarios discovered, 469 embedded record instances structurally checked; 91 fixture-level cross-record scenarios; 30 source relationship/assessment/lineage scenarios; 13 append-only snapshot scenarios; ten synthetic D/A/P non-mutation scenarios; and the read-only legacy dataset source/revision graph.
+
+These results do not certify the full 27-family model, full production v2 graph, production storage immutability, D/A/P operation integration or migration readiness. Decision 32 remains FAIL / NOT YET COMPLETE. PR #384 remains draft and unmerged.

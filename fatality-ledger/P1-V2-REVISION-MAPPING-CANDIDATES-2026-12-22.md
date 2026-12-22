@@ -58,3 +58,20 @@ A read-only helper now exists at `scripts/p1_v2_raw_token_capture.py`. It resolv
 Twelve synthetic tests cover empty strings, explicit null, absent values, escaped strings, empty arrays, array traversal, pointer escaping, duplicate object keys, malformed pointers, invalid UTF-8, trailing content and non-JSON numeric constants. GitHub Actions PR run #3066 passed 85/85; GitLab backup #8272 passed. The evidence and limits are recorded in `p1-audit/RAW-LEGACY-TOKEN-CAPTURE-REPORT-2026-12-22.md`.
 
 This closes a bounded implementation/test gap only. Source commit/blob/whole-file pin verification remains separate; the helper is not wired into a production mapping engine; no target annotation has been generated; mapping approval, ID generation and cardinality decisions remain open.
+
+## 6. Pinned-source revision field-presence census
+
+A read-only parse of the exact source pin (`e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, `fatality-ledger/incidents.json`) confirms 291 incident records and 375 revision-history rows. Field presence across those 375 rows is:
+
+| Legacy field | Present | Explicit null | Absent |
+|---|---:|---:|---:|
+| `recorded_at` | 375 | 0 | 0 |
+| `reason` | 375 | 0 | 0 |
+| `revision_type` | 57 | 0 | 318 |
+| `source_ids` | 375 | 0 | 0 |
+| `old_value` | 85 | 290 | 0 |
+| `new_value` | 375 | 0 | 0 |
+| `ledger_effective_at` | 314 | 61 | 0 |
+| `revision_id` | 375 | 0 | 0 |
+
+The 318 absent `revision_type` values, 290 explicit-null `old_value` values and 61 explicit-null `ledger_effective_at` values must remain distinct. These are parsed presence counts from the pinned source. Exact lexical token hashes are a separate capture operation; the helper is tested synthetically but has not yet been run across all 375 source rows.

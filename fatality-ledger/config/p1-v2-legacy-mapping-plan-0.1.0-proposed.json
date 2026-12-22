@@ -1137,9 +1137,9 @@
   ],
   "target_schema_file_pins": [
     {
-      "commit": "69f913ff3b374fbd1403d81c194d2fa203246e7b",
+      "commit": "c42fe83fc417b989e7ff91fc4f14891aa3f41335",
       "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
-      "blob_sha": "e06eca291299826020f91d08c18163f8bdd34d83",
+      "blob_sha": "c50d234529bbbd1c1a6094a2e7056870a02655fd",
       "status": "PROPOSED"
     },
     {

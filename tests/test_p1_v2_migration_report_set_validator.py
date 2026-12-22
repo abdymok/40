@@ -61,7 +61,8 @@ def make_reports():
             "non_initial_rows_total": 1,
             "non_initial_rows_in_review_status_register": 1,
             "non_initial_rows_in_residual_gap_register": 0,
-            "non_initial_rows_by_mapping_status": {"confirmed": 1},
+            "non_initial_rows_by_mapping_status": {"confirmed": 1, "provisional": 0, "blocked": 0, "unmapped": 0},
+            "mapping_status": "provisional_or_blocked",
             "event_date_corrections_separate_total": 0,
             "source_revision_history_total": 2,
             "coverage_reconciled": True,
@@ -221,7 +222,8 @@ class MigrationReportSetValidatorTests(unittest.TestCase):
             "non_initial_rows_total": 1,
             "non_initial_rows_in_review_status_register": 0,
             "non_initial_rows_in_residual_gap_register": 1,
-            "non_initial_rows_by_mapping_status": {"provisional": 1},
+            "non_initial_rows_by_mapping_status": {"confirmed": 0, "provisional": 1, "blocked": 0, "unmapped": 0},
+            "mapping_status": "provisional_or_blocked",
             "source_revision_history_total": 2,
         })
         result = validate_report_set(reports, self.schema)

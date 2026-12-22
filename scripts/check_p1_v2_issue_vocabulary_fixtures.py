@@ -20,6 +20,7 @@ ERROR_SEVERITY = {
     "V2-ISS-002": "error",
     "V2-ISS-003": "error",
     "V2-ISS-004": "error",
+    "V2-ISS-005": "error",
     "V2-VOC-001": "error",
     "V2-VOC-002": "error",
     "V2-VOC-003": "fatal",
@@ -177,6 +178,25 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
     for issue_id, issue_events in by_issue.items():
         ordered = sorted(issue_events, key=lambda e: (e.get("sequence", 0), str(e.get("issue_event_id", ""))))
         sequences = [e.get("sequence") for e in ordered]
+        if ordered:
+            opened_events = [e for e in ordered if e.get("event_kind") == "opened"]
+            if ordered[0].get("event_kind") != "opened" or len(opened_events) != 1:
+                findings.append(_finding(
+                    "V2-ISS-005", fixture_id,
+                    f"Issue {issue_id!r} must have exactly one opened event at sequence 1.",
+                ))
+        last_resolution_id = None
+        for event in ordered:
+            kind = event.get("event_kind")
+            if kind == "resolved":
+                last_resolution_id = event.get("issue_event_id")
+            elif kind == "reopened":
+                supplied_resolution_id = event.get("change", {}).get("resolution_event_id") if isinstance(event.get("change"), dict) else None
+                if not last_resolution_id or supplied_resolution_id != last_resolution_id:
+                    findings.append(_finding(
+                        "V2-ISS-005", fixture_id,
+                        f"Issue {issue_id!r} reopened event must reference the exact preceding resolution event.",
+                    ))
         if sequences != list(range(1, len(ordered) + 1)):
             findings.append(_finding(
                 "V2-ISS-001", fixture_id,

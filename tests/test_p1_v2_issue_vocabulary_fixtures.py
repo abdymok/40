@@ -110,6 +110,38 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         self.assertEqual(result["actual"], "REJECT")
         self.assertIn("V2-ISS-004", {x["code"] for x in result["findings"]})
 
+    def test_issue_history_must_begin_with_exactly_one_opened_event(self):
+        f = {
+            "id": "T9",
+            "expected": "REJECT",
+            "records": [
+                event(1, "triaged", None, {"status": "under_review", "next_action": "Review"}),
+                vocab_entry("v1", "triaged"),
+                manifest(["v1"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertEqual(result["actual"], "REJECT")
+        self.assertIn("V2-ISS-005", {x["code"] for x in result["findings"]})
+
+    def test_reopened_event_must_reference_exact_prior_resolution(self):
+        f = {
+            "id": "T10",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {"status": "open", "materiality": "blocking", "affected_gates": ["validation"], "unknown_or_conflict": "Question"}),
+                event(2, "resolved", "event-1", {"status": "resolved", "resolution_refs": [{"record_type": "claim", "record_id": "clm-1"}], "resolution_rationale": "Resolved."}, [{"record_type": "claim", "record_id": "clm-1"}]),
+                event(3, "reopened", "event-2", {"status": "open", "reopen_reason": "New evidence", "resolution_event_id": "event-1"}),
+                vocab_entry("v1", "opened"),
+                vocab_entry("v2", "resolved"),
+                vocab_entry("v3", "reopened"),
+                manifest(["v1", "v2", "v3"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertEqual(result["actual"], "REJECT")
+        self.assertIn("V2-ISS-005", {x["code"] for x in result["findings"]})
+
     def test_duplicate_code_is_rejected(self):
         f = {
             "id": "T4",
@@ -158,8 +190,8 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
             self.skipTest("repository fixture pack is not present in this test environment")
         result, exit_code = run(path)
         self.assertEqual(exit_code, 0, json.dumps(result["mismatches"], indent=2))
-        self.assertEqual(result["fixtures_evaluated"], 15)
-        self.assertEqual(result["expected_outcomes_matched"], 15)
+        self.assertEqual(result["fixtures_evaluated"], 17)
+        self.assertEqual(result["expected_outcomes_matched"], 17)
         self.assertFalse(result["fixture_pack_execution_status_mutated"])
 
 

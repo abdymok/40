@@ -20,6 +20,8 @@ on:
       - 'scripts/check_p1_v2_typed_reference_fixtures.py'
       - 'tests/test_p1_v2_typed_reference_fixtures.py'
       - 'scripts/check_p1_v2_cross_record_references.py'
+      - 'scripts/check_p1_v2_source_relationship_assessment_semantics.py'
+      - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'
       - 'scripts/check_p1_v2_canonical_json_digest_fixtures.py'
       - 'tests/test_p1_v2_canonical_json_digest.py'
@@ -76,6 +78,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_cross_record_references.py'
       - name: Run bounded cross-record reference resolver
         run: python scripts/check_p1_v2_cross_record_references.py
+      - name: Test source relationship and assessment semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_relationship_assessment_semantics.py'
+      - name: Run source relationship and assessment semantic subset
+        run: python scripts/check_p1_v2_source_relationship_assessment_semantics.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
       - name: Test bounded validation-run report builder

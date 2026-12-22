@@ -107,6 +107,38 @@ class IncidentSourceRawCaptureTests(unittest.TestCase):
         with self.assertRaisesRegex(CaptureError, "source identity crosswalk mismatch"):
             build_report(raw, pin, incident_manifest, source_manifest, enforce_baseline=False)
 
+
+    def test_crosswalk_source_pin_mismatch_fails_closed(self):
+        raw, pin, incident_manifest, source_manifest = self.fixture()
+        incident_manifest["source_pin"] = {
+            "repository": "abdymok/40", "commit": "f" * 40,
+            "path": pin["path"], "blob_sha": pin["blob_sha"],
+            "identity_field_path": "/incident_id",
+        }
+        with self.assertRaisesRegex(CaptureError, "incident crosswalk source pin"):
+            build_report(raw, pin, incident_manifest, source_manifest, enforce_baseline=False)
+
+    def test_nonzero_allocated_id_count_fails_closed(self):
+        raw, pin, incident_manifest, source_manifest = self.fixture()
+        incident_manifest.update({
+            "source_pin": {"repository": "abdymok/40", "commit": pin["commit"],
+                           "path": pin["path"], "blob_sha": pin["blob_sha"],
+                           "identity_field_path": "/incident_id"},
+            "status": "PROPOSED_NOT_ALLOCATED", "execution_status": "NOT_RUN",
+            "source_record_count": 1, "unique_legacy_identity_count": 1,
+            "target_incident_ids_allocated": 1,
+        })
+        source_manifest.update({
+            "source_pin": {"repository": "abdymok/40", "commit": pin["commit"],
+                           "path": pin["path"], "blob_sha": pin["blob_sha"],
+                           "byte_sha256": pin["content_sha256"],
+                           "identity_field_path": "/sources/*/source_id"},
+            "status": "PROPOSED_NOT_ALLOCATED", "execution_status": "NOT_RUN",
+            "source_incident_count": 1, "target_source_ids_allocated": 0,
+        })
+        with self.assertRaisesRegex(CaptureError, "zero allocated target IDs"):
+            build_report(raw, pin, incident_manifest, source_manifest, enforce_baseline=False)
+
     def test_allocation_authority_or_existing_target_id_rejected(self):
         raw, pin, incident_manifest, source_manifest = self.fixture()
         incident_manifest["target_id_allocation_authorized"] = True

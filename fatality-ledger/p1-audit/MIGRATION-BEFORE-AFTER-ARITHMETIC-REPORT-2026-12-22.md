@@ -117,7 +117,7 @@ Read-only checks:
 - Five new current-main incident IDs account for +7 D.
 - P=608→609 is supported by a separately pinned bridge and one incident crosswalk.
 - Current main's Method page and chronology dashboard publish P=616 through 21 Dec, citing the seven later deaths.
-- The current P inventory still ends at 609; no structured 609→616 crosswalk is present. P=616 is therefore published but partially reconciled for migration.
+- The 22 Dec extension now supplies the missing 609→610 (+1) and 610→616 (+6) transitions. Five accepted incident components total +7 deaths; one disputed third Sloviansk claim is explicitly excluded. The incremental 609→616 path is reconciled; the older cumulative P composition remains partial.
 - A remains null in every comparison row.
 
 ## 6. Acceptance status and non-change
@@ -125,7 +125,7 @@ Read-only checks:
 - Nine arithmetic rows: present (three measures across three snapshot pairs).
 - D, A and P: separate definitions, scopes, values and certification states.
 - Unknown/uncomputed values: null; no coercion to zero.
-- Reconciliation: D and the historical 608→609 P bridge reconciled; P comparisons without a comparable current-main checkpoint are marked not_comparable; A remains not_comparable.
+- Reconciliation: D and the historical 608→609 P bridge reconciled; P=608→609 and 609→616 increments are reconciled; cumulative historic composition remains partial; A remains not_comparable.
 - Independent review: pending.
 - Machine-readable RPT-09 acceptance: NOT_RUN; proposed schema/runner remains a separate gate.
 

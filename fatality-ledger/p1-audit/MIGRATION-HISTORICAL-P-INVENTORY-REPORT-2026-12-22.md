@@ -111,4 +111,11 @@ At current-main commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`:
 - `articles/critical-infrastructure-damage.html` (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616.
 - The current-main P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and still ends at 608→609; it contains no 609→610 or 610→616 transition rows.
 
-The later page publication describes seven additions: Artur Avagyan (+1), whose incident is dated 20 Dec and death was reported on 21 Dec, plus six deaths in four separate incidents on 21 Dec. The disputed third Sloviansk utility-worker death is expressly excluded. The page claim is supported by its cited source narrative, but the row-level P checkpoint crosswalk has not yet been added to this inventory. RPT-09 therefore records P=616 as published but PARTIALLY_RECONCILED; P=609 remains the last fully crosswalked checkpoint. Do not discard P=616, and do not claim that this historical inventory itself reconciles it.
+The later page publication describes seven additions: Artur Avagyan (+1), whose incident is dated 20 Dec and death was reported on 21 Dec, plus six deaths in four separate incidents on 21 Dec. The disputed third Sloviansk utility-worker death is expressly excluded. The page claim is now supported by a separate six-row migration-audit crosswalk: five accepted incident components totaling +7 deaths, plus one explicit excluded disputed Sloviansk third-death claim. The separate 22 Dec extension inventory contains 227 rows (23 anchors, 203 transitions and one correction) and adds P610 and P616. The original 223-row predecessor inventory remains frozen and unchanged. RPT-09 can reconcile the 609→610→616 increment; the cumulative historical P composition remains partially reconciled for earlier reasons.
+
+
+## 10. Current-main extension references
+
+- Extended inventory: `P-CHECKPOINT-INVENTORY-2026-12-22.csv`, blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`.
+- Incremental crosswalk: `P-609-616-CROSSWALK-2026-12-22.csv`, blob `81c600e55329cdfad66948312fd4a4c0212b8a3a`.
+- The predecessor 21 Dec inventory and all of its historical row dispositions remain intact. The new extension adds two published checkpoint anchors (≥610 through 20 Dec and ≥616 through 21 Dec) and two transitions (+1, +6).

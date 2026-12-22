@@ -458,8 +458,8 @@
               ],
               "component_refs": [
                 {
-                  "record_type": "count_cohort",
-                  "record_id": "coh_00000000-0000-4000-8000-000000000001"
+                  "component_type": "count_cohort",
+                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
                 }
               ]
             }
@@ -611,8 +611,8 @@
               ],
               "component_refs": [
                 {
-                  "record_type": "count_cohort",
-                  "record_id": "coh_00000000-0000-4000-8000-000000000001"
+                  "component_type": "count_cohort",
+                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
                 }
               ]
             },
@@ -629,8 +629,8 @@
               ],
               "component_refs": [
                 {
-                  "record_type": "count_cohort",
-                  "record_id": "coh_00000000-0000-4000-8000-000000000001"
+                  "component_type": "count_cohort",
+                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
                 }
               ]
             }

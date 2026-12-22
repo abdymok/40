@@ -1037,3 +1037,14 @@ This entry supersedes the earlier "next bounded task" wording above where it say
 - No IDs allocated, no target records generated, no canonical ledger mutation, no public output change, no schema freeze, no migration, no merge or release.
 
 No-repeat instruction: the semantic review is now closed for the exact catalog snapshot above. Do not ask Credis to repeat it. If a material change is made to any of the 29 transformations, prepare a delta-only review package containing only changed rows and affected contracts.
+
+## G1 evidence-reference hardening — 22 December 2026
+
+- Strengthened `scripts/check_p1_v2_target_transformation_catalog.py` so a non-empty locator string is no longer sufficient evidence.
+- Test references must now be `git_commit` locators with a full 40-character lowercase commit SHA and repository-relative path.
+- Source evidence commit references must match the catalog's exact pinned legacy source commit. URL-only evidence is rejected because a URL does not establish a preserved content version.
+- CI artifact evidence must carry an immutable GitHub Actions artifact ID and a 64-character SHA-256 content digest.
+- Added negative tests for malformed test pins, URL-only evidence, and malformed artifact digests. This is a proposal-only validator/test change; it creates no source versions, claim-source links, target records or IDs.
+- Commits: validator hardening `0edbf7a43da31f46bd0d74413c3647c67466be94`; test additions `27254880ef6f32baf72bc25f31a3b9b23c8b120f`; initialization correction `288e9d68e98c821d9c343527877e0103188d012d`.
+- Validation is pending for head `288e9d68e98c821d9c343527877e0103188d012d`. Do not treat this change as PASS until the push and PR workflows complete successfully.
+- This closes a reference-format weakness only. It does not prove that every cited commit/path exists, that an external source has been preserved, or that any mapping is approved. Those require the pinned artifacts, actual source-version evidence where available, and explicit maintainer decisions.

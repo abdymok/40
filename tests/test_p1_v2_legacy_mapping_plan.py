@@ -1,3 +1,4 @@
+import json
 import unittest
 
 from scripts.check_p1_v2_legacy_mapping_plan import validate_mapping_plan

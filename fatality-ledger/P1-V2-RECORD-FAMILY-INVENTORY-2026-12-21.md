@@ -39,7 +39,7 @@ This inventory consolidates the record families currently named across the three
 | `review_signoff` | `review_` / `review_id` | 3 | Pinned independent review and outcome | Qualification/independence, privacy, findings and invalidation |
 | `dry_run_manifest` | `dryrun_` / `dry_run_id` | 3 | Pinned dry-run execution and acceptance evidence | Runtime/config pins, reports, actual result hashes and rollback proof |
 
-**Count:** 27 ledger record families are named in the current tranches/addenda. The shared infrastructure families `issue_event` and `vocabulary_entry` are tracked separately; the `vocabulary_release_manifest` is an artifact-shape contract, not an additional ledger record family. This is an inventory of documented families, not a claim that the model is frozen or complete.
+**Count:** 27 ledger record families are named in the current tranches/addenda and mapped in `fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json`. The shared infrastructure families `issue_event` and `vocabulary_entry` are tracked separately; the `vocabulary_release_manifest` is an artifact-shape contract, not an additional ledger record family. This is an inventory of documented families, not a claim that the model is frozen or complete.
 
 ## B. Shared infrastructure proposed but not yet approved as normative
 
@@ -140,6 +140,7 @@ The 21 December inventory remains the design catalogue. Its proposed family coun
 - D/A/P non-mutation has a ten-scenario synthetic contract subset (four PASS, five REJECT, one BLOCKED); production operation integration remains NOT_RUN.
 - The bounded cross-record resolver covers 91 fixture scenarios (89 PASS, two expected BLOCKED). Full v2 production graph resolution and the complete incident-history registry remain NOT_RUN.
 - All eight proposed JSON Schemas pass Draft 2020-12 meta-validation (44 internal references checked, no broken or external references). The schemas remain proposed and are not production-frozen.
+- The machine-readable family registry maps 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches; field-level completeness and semantic completeness remain separate gates.
 - Decision 32 remains FAIL / NOT YET COMPLETE. The full 27-family model, approved shared infrastructure, global reference graph, production append-only proof, migration, authorization/release controls and independent certification remain open gates.
 
 

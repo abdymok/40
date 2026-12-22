@@ -7,6 +7,7 @@ from pathlib import Path
 
 from scripts.p1_v2_read_only_migration_preflight import (
     AUDIT_FILES,
+    ENGINE_FILES,
     CSV_EXPECTATION_PATHS,
     PreflightError,
     run_preflight,
@@ -70,6 +71,11 @@ class ReadOnlyMigrationPreflightTests(unittest.TestCase):
         write_csv(self.root / "fatality-ledger/incident-ledger.csv", [{
             "incident_id": "TEST-INCIDENT-001", "documented_deaths": "2"
         }])
+
+        for path in ENGINE_FILES:
+            target = self.root / path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text("pinned engine fixture\\n", encoding="utf-8")
 
         for path in AUDIT_FILES:
             target = self.root / path

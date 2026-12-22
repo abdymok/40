@@ -239,7 +239,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-002",
@@ -252,7 +253,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-003",
@@ -265,7 +267,8 @@
       "justification": "Legacy incident date is a date-only event-time candidate; no time or timezone is inferred.",
       "mapping_executed": false,
       "candidate_target_field": "date_value",
-      "candidate_target_field_path": "/date_value"
+      "candidate_target_field_path": "/date_value",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-004",
@@ -278,7 +281,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-005",
@@ -291,7 +295,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_identity.legacy_incident_id",
-      "candidate_target_field_path": "/legacy_identity/legacy_incident_id"
+      "candidate_target_field_path": "/legacy_identity/legacy_incident_id",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-006",
@@ -304,7 +309,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-007",
@@ -317,7 +323,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-008",
@@ -330,7 +337,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-009",
@@ -343,7 +351,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-010",
@@ -356,7 +365,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-011",
@@ -369,7 +379,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-012",
@@ -383,7 +394,8 @@
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_id",
       "cardinality_rule": "expand_revision_history_elements_in_source_order",
-      "candidate_target_field_path": "/legacy_revision_id"
+      "candidate_target_field_path": "/legacy_revision_id",
+      "mapping_role": "collection_expansion"
     },
     {
       "mapping_id": "LMAP-013",
@@ -396,7 +408,8 @@
       "justification": "Each legacy revision object is a candidate for one annotation, retaining its own legacy revision identity.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_id",
-      "candidate_target_field_path": "/legacy_revision_id"
+      "candidate_target_field_path": "/legacy_revision_id",
+      "mapping_role": "expanded_record_field_capture"
     },
     {
       "mapping_id": "LMAP-014",
@@ -409,7 +422,8 @@
       "justification": "Preserve the legacy effective-time value as raw provenance, not as event or publication time.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_effective_at_raw",
-      "candidate_target_field_path": "/legacy_effective_at_raw"
+      "candidate_target_field_path": "/legacy_effective_at_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-015",
@@ -422,7 +436,8 @@
       "justification": "Preserve the exact new-value token and presence state.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_new_value_raw",
-      "candidate_target_field_path": "/legacy_new_value_raw"
+      "candidate_target_field_path": "/legacy_new_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-016",
@@ -435,7 +450,8 @@
       "justification": "Preserve the exact old-value token and presence state.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_old_value_raw",
-      "candidate_target_field_path": "/legacy_old_value_raw"
+      "candidate_target_field_path": "/legacy_old_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-017",
@@ -448,7 +464,8 @@
       "justification": "Preserve legacy reason without converting it to a v2 rationale.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_reason_raw",
-      "candidate_target_field_path": "/legacy_reason_raw"
+      "candidate_target_field_path": "/legacy_reason_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-018",
@@ -461,7 +478,8 @@
       "justification": "Preserve the legacy timestamp separately from v2 annotation recorded_at.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_recorded_at_raw",
-      "candidate_target_field_path": "/legacy_recorded_at_raw"
+      "candidate_target_field_path": "/legacy_recorded_at_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-019",
@@ -474,7 +492,8 @@
       "justification": "Preserve the exact legacy revision identifier; no new ID is derived here.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_id",
-      "candidate_target_field_path": "/legacy_revision_id"
+      "candidate_target_field_path": "/legacy_revision_id",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-020",
@@ -487,7 +506,8 @@
       "justification": "Preserve legacy revision type verbatim; do not infer proposed_revision_kind.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_type_raw",
-      "candidate_target_field_path": "/legacy_revision_type_raw"
+      "candidate_target_field_path": "/legacy_revision_type_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-021",
@@ -500,7 +520,8 @@
       "justification": "Preserve the complete legacy source-ID array; do not reinterpret it as v2 evidence references.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw",
-      "candidate_target_field_path": "/legacy_source_ids_raw"
+      "candidate_target_field_path": "/legacy_source_ids_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-022",
@@ -514,7 +535,8 @@
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw",
       "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal",
-      "candidate_target_field_path": "/legacy_source_ids_raw"
+      "candidate_target_field_path": "/legacy_source_ids_raw",
+      "mapping_role": "parent_array_grouping_assertion"
     },
     {
       "mapping_id": "LMAP-023",
@@ -527,7 +549,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "incident",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-024",
@@ -541,7 +564,8 @@
       "mapping_executed": false,
       "candidate_target_field": "source_id",
       "cardinality_rule": "expand_source_objects_in_source_order_without_url_deduplication",
-      "candidate_target_field_path": "/source_id"
+      "candidate_target_field_path": "/source_id",
+      "mapping_role": "collection_expansion"
     },
     {
       "mapping_id": "LMAP-025",
@@ -554,7 +578,8 @@
       "justification": "Each embedded legacy source object is a candidate for one v2 source record; no URL-based deduplication.",
       "mapping_executed": false,
       "candidate_target_field": "source_id",
-      "candidate_target_field_path": "/source_id"
+      "candidate_target_field_path": "/source_id",
+      "mapping_role": "expanded_record_field_capture"
     },
     {
       "mapping_id": "LMAP-026",
@@ -567,7 +592,8 @@
       "justification": "Preserve source notes as raw legacy field data; no title, wording or rationale reinterpretation.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_value_raw",
-      "candidate_target_field_path": "/legacy_value_raw"
+      "candidate_target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-027",
@@ -581,7 +607,8 @@
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
       "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-028",
@@ -594,7 +621,8 @@
       "justification": "Preserve publisher attribution wording exactly; no publisher entity normalization.",
       "mapping_executed": false,
       "candidate_target_field": "publisher",
-      "candidate_target_field_path": "/publisher"
+      "candidate_target_field_path": "/publisher",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-029",
@@ -607,7 +635,8 @@
       "justification": "Preserve the descriptive legacy source ID in a source-pinned crosswalk; target src_UUID allocation is not authorized.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_value_raw",
-      "candidate_target_field_path": "/legacy_value_raw"
+      "candidate_target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-030",
@@ -620,7 +649,8 @@
       "justification": "Candidate direct source-type field; exact vocabulary compatibility remains to be validated.",
       "mapping_executed": false,
       "candidate_target_field": "source_type",
-      "candidate_target_field_path": "/source_type"
+      "candidate_target_field_path": "/source_type",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-031",
@@ -633,7 +663,8 @@
       "justification": "Preserve the complete supports label array for each embedded source object as raw data; do not reinterpret labels as source IDs or evidence links.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-032",
@@ -646,7 +677,8 @@
       "justification": "Preserve each nested supports label verbatim as raw data; do not reinterpret it as a v2 reference.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-033",
@@ -659,7 +691,8 @@
       "justification": "Preserve the exact URL; no normalization or URL-based identity merge.",
       "mapping_executed": false,
       "candidate_target_field": "original_url",
-      "candidate_target_field_path": "/original_url"
+      "candidate_target_field_path": "/original_url",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-034",
@@ -672,7 +705,8 @@
       "justification": "Preserve legacy effective-time value as raw provenance.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_effective_at_raw",
-      "candidate_target_field_path": "/legacy_effective_at_raw"
+      "candidate_target_field_path": "/legacy_effective_at_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-035",
@@ -685,7 +719,8 @@
       "justification": "Preserve exact legacy new-value token and presence state.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_new_value_raw",
-      "candidate_target_field_path": "/legacy_new_value_raw"
+      "candidate_target_field_path": "/legacy_new_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-036",
@@ -698,7 +733,8 @@
       "justification": "Preserve exact legacy old-value token and presence state.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_old_value_raw",
-      "candidate_target_field_path": "/legacy_old_value_raw"
+      "candidate_target_field_path": "/legacy_old_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-037",
@@ -711,7 +747,8 @@
       "justification": "Preserve legacy reason; do not promote it to v2 rationale.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_reason_raw",
-      "candidate_target_field_path": "/legacy_reason_raw"
+      "candidate_target_field_path": "/legacy_reason_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-038",
@@ -724,7 +761,8 @@
       "justification": "Preserve legacy recorded_at separately from v2 annotation recording time.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_recorded_at_raw",
-      "candidate_target_field_path": "/legacy_recorded_at_raw"
+      "candidate_target_field_path": "/legacy_recorded_at_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-039",
@@ -737,7 +775,8 @@
       "justification": "Preserve exact legacy revision ID as distinct provenance identity.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_id",
-      "candidate_target_field_path": "/legacy_revision_id"
+      "candidate_target_field_path": "/legacy_revision_id",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-040",
@@ -750,7 +789,8 @@
       "justification": "Preserve the legacy revision_type in the dedicated presence-aware raw field; do not infer proposed_revision_kind.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_revision_type_raw",
-      "candidate_target_field_path": "/legacy_revision_type_raw"
+      "candidate_target_field_path": "/legacy_revision_type_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-041",
@@ -763,7 +803,8 @@
       "justification": "Preserve the source-ID array verbatim; do not create evidence references.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw",
-      "candidate_target_field_path": "/legacy_source_ids_raw"
+      "candidate_target_field_path": "/legacy_source_ids_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-042",
@@ -777,7 +818,8 @@
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw",
       "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal",
-      "candidate_target_field_path": "/legacy_source_ids_raw"
+      "candidate_target_field_path": "/legacy_source_ids_raw",
+      "mapping_role": "parent_array_grouping_assertion"
     },
     {
       "mapping_id": "LMAP-043",
@@ -790,7 +832,8 @@
       "justification": "Preserve source notes as raw data because the source record has no equivalent notes field.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_value_raw",
-      "candidate_target_field_path": "/legacy_value_raw"
+      "candidate_target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-044",
@@ -804,7 +847,8 @@
       "mapping_executed": false,
       "candidate_target_field": "legacy_field_captures",
       "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-045",
@@ -817,7 +861,8 @@
       "justification": "Preserve publisher attribution exactly.",
       "mapping_executed": false,
       "candidate_target_field": "publisher",
-      "candidate_target_field_path": "/publisher"
+      "candidate_target_field_path": "/publisher",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-046",
@@ -830,7 +875,8 @@
       "justification": "Preserve exact legacy source ID in the crosswalk; no target source ID is allocated.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_value_raw",
-      "candidate_target_field_path": "/legacy_value_raw"
+      "candidate_target_field_path": "/legacy_value_raw",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-047",
@@ -843,7 +889,8 @@
       "justification": "Candidate direct source-type field; vocabulary compatibility remains to be checked.",
       "mapping_executed": false,
       "candidate_target_field": "source_type",
-      "candidate_target_field_path": "/source_type"
+      "candidate_target_field_path": "/source_type",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-048",
@@ -856,7 +903,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "source",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-049",
@@ -869,7 +917,8 @@
       "mapping_executed": false,
       "candidate_target_record_family": "source",
       "candidate_target_field": "legacy_field_captures",
-      "candidate_target_field_path": "/legacy_field_captures"
+      "candidate_target_field_path": "/legacy_field_captures",
+      "mapping_role": "field_capture"
     },
     {
       "mapping_id": "LMAP-050",
@@ -882,7 +931,8 @@
       "justification": "Preserve exact source URL without canonicalization or deduplication.",
       "mapping_executed": false,
       "candidate_target_field": "original_url",
-      "candidate_target_field_path": "/original_url"
+      "candidate_target_field_path": "/original_url",
+      "mapping_role": "field_capture"
     }
   ],
   "target_schema_file_pins": [

@@ -34,6 +34,16 @@ The separate synthetic ten-report schema/semantic fixture runner evaluated **24/
 
 This closes the earlier fixture count/version inventory discrepancy and validates only the synthetic report-schema cases. It does not execute the ten production migration reports or the report acceptance runner against real migration outputs.
 
+## 22 December update — isolated publication transaction and recovery prototype
+
+A separate SQLite publication prototype now passes ten PATR-001..PATR-010 analog tests in run #2700 (50980473251). It exercises staged preparation without public visibility; all-gates-before-commit; artifact/release/event durability before pointer switch; precommit rollback; timeout recovery before and after commit; identical-attempt idempotency; changed-binding rejection; fail-closed quarantine of ambiguous pointer state; and append-only postcommit correction.
+
+The prototype pins the expected predecessor release, verifies artifact digests and a hash-chained event stream, and uses a transaction plus a database guard to ensure the public pointer cannot reference a missing release/artifact/commit event.
+
+Detailed report: fatality-ledger/p1-audit/MIGRATION-PUBLICATION-TRANSACTION-PROTOTYPE-REPORT-2026-12-22.md.
+
+This remains synthetic. Gate values are booleans, artifact bytes are held in the same SQLite database, and no production authorization, external object store, release pointer, public page or ledger operation was invoked. The official PATR fixture pack remains NOT_RUN; the prototype tests are separate. Production publication, rollback/recovery and authorization integration remain NOT_RUN.
+
 ## 22 December update — isolated append-only persistence prototype
 
 An isolated SQLite event-store prototype and thirteen adversarial tests have been added on the proposal branch. GitHub Actions run #2663 (`50978855688`) passed **62/62 workflow steps**, no failures or skips; the prototype's thirteen tests all passed.

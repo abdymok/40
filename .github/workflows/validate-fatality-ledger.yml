@@ -255,6 +255,12 @@ jobs:
       - name: Verify all proposed mapping target paths against pinned schemas
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python scripts/verify_p1_v2_mapping_target_paths.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Test nine event-date correction timing assertion plan
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_event_date_correction_assertion_plan.py'
+      - name: Audit proposal-only nine event-date correction chain plan
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_event_date_correction_assertion_plan.py --csv fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv
       - name: Test collection expansion and raw-array grouping contract
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_cardinality_contract.py'

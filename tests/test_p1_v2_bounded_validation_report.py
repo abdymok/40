@@ -3,7 +3,7 @@ import subprocess
 import unittest
 from pathlib import Path
 
-from scripts.build_p1_v2_bounded_validation_report import git_bytes
+from scripts.build_p1_v2_bounded_validation_report import git_bytes, run_bounded_checkers
 
 
 class BoundedValidationReportTests(unittest.TestCase):
@@ -21,6 +21,14 @@ class BoundedValidationReportTests(unittest.TestCase):
         source_pin = schema["properties"]["source_pins"]["items"]["properties"]
         self.assertEqual(source_pin["blob_sha"]["pattern"], "^[a-fA-F0-9]{40}$")
         self.assertEqual(source_pin["content_sha256"]["pattern"], "^[a-fA-F0-9]{64}$")
+
+    def test_cross_record_expected_negative_outcomes_are_explicitly_matched(self):
+        results = run_bounded_checkers()
+        cross_record = results["cross_record_references"]
+        self.assertEqual(cross_record["fixtures_evaluated"], 22)
+        self.assertEqual(cross_record["expected_outcomes_matched"], 22)
+        self.assertEqual(cross_record["unexpected_outcomes"], [])
+        self.assertEqual(cross_record["scenario_states"], {"BLOCKED": 2, "PASS": 20})
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

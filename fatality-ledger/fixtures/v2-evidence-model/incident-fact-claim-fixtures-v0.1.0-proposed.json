@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "warning": "Record-bearing synthetic fixtures are structurally eligible where the proposed schemas support the record shape. Structural validation does not establish cross-record resolution, semantic lineage, source truth, projection reproducibility or D/A/P non-mutation. Scenarios requiring those additional contracts remain unexecuted; expected outcomes are not test results. IFCT-010 has a structural-negative payload demonstrating that a claim record cannot carry an undeclared D field; this is not a proof against mutation outside the claim record boundary.",
+  "warning": "Record-bearing synthetic fixtures are structurally eligible where the proposed schemas support the record shape. Structural validation does not establish cross-record resolution, semantic lineage, source truth, projection reproducibility or D/A/P non-mutation. Scenarios requiring those additional contracts remain unexecuted; expected outcomes are not test results. IFCT-010 has a structural-negative payload demonstrating that a claim record cannot carry an undeclared D field; this is not a proof against mutation outside the claim record boundary. Claim supersession and assessment supersession are separate lineages: a first assessment on a successor claim does not supersede the predecessor claim's assessment. The successor assessment references supersedes_claim_id and leaves supersedes_assessment_id null.",
   "fixtures": [
     {
       "id": "IFCT-001",
@@ -162,7 +162,8 @@
           "supersedes_claim_id": null
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-002",
@@ -311,7 +312,8 @@
           "supersedes_claim_id": null
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-004",
@@ -387,7 +389,8 @@
           "supersedes_claim_id": null
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-005",
@@ -532,11 +535,12 @@
           ],
           "assessed_at": "2026-12-21T12:00:00Z",
           "assessed_by": "fixture",
-          "supersedes_assessment_id": "cas_00000000-0000-4000-8000-000000000107",
+          "supersedes_assessment_id": null,
           "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000107"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-007",
@@ -714,11 +718,12 @@
           ],
           "assessed_at": "2026-12-21T12:00:00Z",
           "assessed_by": "fixture",
-          "supersedes_assessment_id": "cas_00000000-0000-4000-8000-000000000110",
+          "supersedes_assessment_id": null,
           "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000110"
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-008",
@@ -801,7 +806,8 @@
           "supersedes_claim_id": null
         }
       ],
-      "expected_structural_outcome": "PASS"
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
     },
     {
       "id": "IFCT-010",

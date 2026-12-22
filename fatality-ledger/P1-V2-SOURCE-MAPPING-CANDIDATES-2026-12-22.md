@@ -66,3 +66,15 @@ The required v2 `source.created_at` is not recoverable from legacy `published_at
 
 This proposal preserves the distinction between source publication, source retrieval/observation, source-version recording and v2 source-record creation. It is NOT APPROVED; no source records or source versions have been generated.
 
+
+
+## 7. Approved source identity policy — 22 December 2026
+
+The maintainer approved the following deterministic identity rule (Decision 7):
+
+- Namespace: `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`.
+- Identifier: `src_` + lowercase canonical UUIDv5(namespace, exact legacy `source_id` string).
+- Input is the exact legacy string encoded as UTF-8. No trimming, Unicode normalization, case-folding, URL canonicalization or URL-based deduplication is permitted.
+- Repeated URL values do not collapse distinct legacy source identities; all 866 legacy source IDs remain separate identity inputs.
+
+This is an approved design rule only. No source IDs have been allocated or generated, and the mapping remains unexecuted.

@@ -1147,7 +1147,12 @@
           "assessment_scope": "Reporting of unrelated sports statements.",
           "assessment_conclusion": "This source is authoritative for sports reporting.",
           "assessment_status": "superseded",
-          "evidence_refs": [],
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000002"
+            }
+          ],
           "evidence_locators": [],
           "rationale": "Synthetic scoped assessment with explicit limitations and evidence.",
           "assessed_at": "2026-01-01T00:00:00Z",

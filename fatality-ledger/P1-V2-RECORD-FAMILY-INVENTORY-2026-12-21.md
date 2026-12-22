@@ -48,7 +48,7 @@ This inventory consolidates the record families currently named across the three
 | `issue_event` | Append-only issue lifecycle events; current issue state derived by replay | Proposed structural schema and bounded fixtures exist; event-chain sequence, projection replay and payload-by-kind semantic validation remain open |
 | `vocabulary_entry` | Immutable definitions for versioned controlled vocabulary codes | Proposed structural schema and bounded fixtures exist; release uniqueness, canonical hash verification and historical-code interpretation remain open |
 | vocabulary release manifest | Pins namespace versions, entry IDs and content hashes to a dataset/schema release | Proposed artifact-shape branch exists; release immutability, canonical digest and consumer pin enforcement remain open |
-| source publication-time claim/provenance | Prevents observation time being mistaken for publisher time | Proposed; design choice on projection versus claim remains open |
+| source publication-time claim/provenance | Prevents observation time being mistaken for publisher time | Approved design uses the existing `claim` and `timing_assertion` families; bounded fixtures exist, while projection/semantic validation remains open |
 | source relationship / independence record | Distinguishes mirrors, reposts, syndication and independent reporting | `source_relationship` and `source_assessment` now have proposed schemas and bounded lineage fixtures; global reference resolution and complete independence adjudication remain open |
 | incident identity/lineage records | Matching, merge/split and unresolved identity outcomes | `incident_identity_decision` has a proposed schema and merge/split/allocation/lineage fixtures; the complete incident-history registry and production operation integration remain NOT_RUN |
 | actor/authorization and audit records | Authenticated accountability, RBAC and protected actions | Separate security/operations specification required |
@@ -68,12 +68,12 @@ This inventory consolidates the record families currently named across the three
 
 ## D. Completeness findings
 
-- Tranche 1 still has a historical contradiction: §1's shared `record_type` list predates `source_observation`; the next consolidated revision must update it and remove/deprecate `source_version.observed_at` and authoritative version-level `source_condition`.
-- Tranche 2's D=0 and partition design direction is approved, but exact machine-readable constraints and stable validator outcomes are not yet authored.
+- Tranche 1's shared `record_type` list and the historical `source_version.observed_at` / version-level `source_condition` treatment still require a consolidated editorial reconciliation; the current schemas and fixtures should not be mistaken for a frozen field-level bundle.
+- Tranche 2's D=0 and partition direction has proposed structural schemas and bounded semantic fixtures; cohort/unit non-overlap, same-incident ownership and allocation arithmetic remain open semantic gates.
 - P checkpoint composition and P-transition component arithmetic remain unresolved and unapproved.
 - Tranche 3 defines an `issue` record but not the complete issue-event payload contract; the maintainer has approved the `issue_event` design direction, while event-specific payload schemas and integrity implementation remain open.
 - The maintainer has approved the immutable vocabulary registry/release-manifest design direction; exact entry and manifest schemas remain to be specified.
-- There is no consolidated JSON Schema bundle, stable error-code catalogue, complete fixture runner, or executed test evidence.
+- There is no frozen consolidated JSON Schema bundle or complete eight-phase production validator. Stable error codes are approved as a design catalogue, and bounded CI execution evidence exists, but full semantic coverage and production integration remain open.
 
 ## E. Next closure sequence
 

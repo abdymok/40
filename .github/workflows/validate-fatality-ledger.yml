@@ -73,6 +73,8 @@ on:
       - 'tests/test_p1_v2_legacy_mapping_schema_contract.py'
       - 'scripts/check_p1_v2_mapping_projection_contract.py'
       - 'tests/test_p1_v2_mapping_projection_contract.py'
+      - 'scripts/check_p1_v2_source_version_evidence_policy.py'
+      - 'tests/test_p1_v2_source_version_evidence_policy.py'
       - 'scripts/check_p1_v2_schema_family_coverage.py'
       - 'tests/test_p1_v2_schema_family_coverage.py'
       - 'fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json'
@@ -128,6 +130,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_projection_contract.py'
       - name: Validate canonical mapping projection and no-write assertions
         run: python scripts/check_p1_v2_mapping_projection_contract.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Test source-version evidence policy
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_version_evidence_policy.py'
+      - name: Validate source-version evidence policy
+        run: python scripts/check_p1_v2_source_version_evidence_policy.py
       - name: Run Draft 2020-12 schema meta-validation
         run: python scripts/check_p1_v2_schema_meta_validation.py
       - name: Test 28-family schema coverage registry

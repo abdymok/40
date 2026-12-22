@@ -979,3 +979,10 @@ New validator: `scripts/check_p1_v2_mapping_projection_contract.py`; tests: `tes
 The first full push after implementation exposed one interaction with the existing publication-time guard: nested LMAP-027 still needed to be recognised as ASSERT_ONLY against LMAP-044. That guard was corrected and a focused regression test added. The corrected full validation is pending at this checkpoint.
 
 This closes the projection collision decision and proposal-only implementation gate only. It does not approve any mapping row. All 50 remain PROVISIONAL. Remaining work: per-field semantic/evidence/test/approval package and source-version/claim lineage. No IDs allocated, no target records generated, no production migration, no canonical mutation, no D/A/P change, no PR merge.
+
+
+## Approved source-version evidence rule — 22 December 2026
+
+Maintainer approved: metadata-only legacy source objects retain `current_version_id=null`; no `source_version` is created until an exact archived copy/verified content snapshot is available with a verifiable locator, content digest and capture timestamp. A URL alone is insufficient. `claim_source_link` requires a real `source_version_id`; URLs and legacy `supports` labels never create evidence links. Legacy `published_at` remains raw metadata only.
+
+The core schema now requires every proposed `source_version` to carry a non-null preserved-copy reference, non-empty digest and capture timestamp. The policy validator and focused regression tests enforce the rule. No source versions, claim links or target records were generated; all mappings remain PROVISIONAL.

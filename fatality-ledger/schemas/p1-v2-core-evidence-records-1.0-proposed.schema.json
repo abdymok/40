@@ -389,37 +389,16 @@
                   "minLength": 1
                 },
                 "content_digest": {
-                  "oneOf": [
-                    {
-                      "type": "string",
-                      "minLength": 1
-                    },
-                    {
-                      "type": "null"
-                    }
-                  ]
+                  "type": "string",
+                  "minLength": 1
                 },
                 "captured_at": {
-                  "oneOf": [
-                    {
-                      "type": "string",
-                      "minLength": 1
-                    },
-                    {
-                      "type": "null"
-                    }
-                  ]
+                  "type": "string",
+                  "format": "date-time"
                 },
                 "source_version_id": {
-                  "oneOf": [
-                    {
-                      "type": "string",
-                      "minLength": 1
-                    },
-                    {
-                      "type": "null"
-                    }
-                  ]
+                  "type": "string",
+                  "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
                 }
               },
               "required": [
@@ -430,9 +409,6 @@
                 "source_version_id"
               ],
               "additionalProperties": false
-            },
-            {
-              "type": "null"
             }
           ]
         },

@@ -1,6 +1,6 @@
 # P1 v2 Source Identity and Publication-Time Mapping Analysis — 2026-12-22
 
-Status: READ-ONLY ANALYSIS / PROPOSED POLICY OPTIONS ONLY  
+Status: READ-ONLY ANALYSIS / SOURCE-VERSION POLICY APPROVED 22 DECEMBER 2026  
 Legacy source snapshot commit: `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`  
 Legacy file: `fatality-ledger/incidents.json`  
 Legacy file blob: `d3d14459599ef778f5c869629a47695444918567`  
@@ -104,3 +104,20 @@ The pinned source contains 57 URL values reused by multiple source objects. URL-
 
 The skeleton is at `fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-SKELETON-2026-12-22.json`; the new validator `scripts/check_p1_v2_source_identity_crosswalk.py` verifies all 866 rows against the exact pinned Git blob and byte SHA-256, source-array order, exact IDs, and the zero-target-allocation boundary. Synthetic tests cover duplicate IDs, attempted target allocation, ordinal gaps, URL deduplication, bad pins and pointer/ordinal mismatch. The validator is read-only and creates no v2 records.
 
+
+
+## 7. Approved source-version and claim-link evidence gate — 22 December 2026
+
+The maintainer approved the conservative rule:
+
+- A legacy URL, publisher, title, source type or `published_at` value is metadata, not proof that the external content was captured.
+- Metadata-only source records retain `current_version_id = null`.
+- Do not create a `source_version` until an exact archived source copy or verified content snapshot exists and is recorded with a verifiable locator, content digest and capture timestamp.
+- A URL by itself is not a qualifying copy. A URL locator is acceptable only when the associated captured content digest and capture timestamp independently identify the preserved copy.
+- A `claim_source_link` must reference an actual `source_version_id`; do not infer claim links from legacy URLs or `supports` labels.
+- Legacy `published_at` remains presence-aware raw metadata in `source.legacy_field_captures`. It does not populate `current_version_id`, create a source version, or create a publication-time claim/timing assertion.
+- A source observation may record metadata-only or inaccessible outcomes with a null `source_version_id`; it must not pretend a content snapshot exists.
+
+The proposed core schema now requires a non-null preserved-copy reference for every `source_version`, including a non-empty content digest, capture timestamp and version identifier. The read-only policy validator `scripts/check_p1_v2_source_version_evidence_policy.py` checks this contract, the required claim-link version reference, and the raw-only publication-time mapping. Focused regression tests reject null copy references, missing digests/capture times, metadata-to-version mapping and claim links without a version reference.
+
+This is a policy/schema gate only. No source versions, claim links, source observations, or target records were generated. Existing source identity crosswalk remains unallocated; all 50 legacy mappings remain PROVISIONAL.

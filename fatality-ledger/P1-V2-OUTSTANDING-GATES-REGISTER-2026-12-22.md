@@ -117,3 +117,12 @@ The maintainer approved and the branch implements the canonical-writer policy. T
 Closed: projection-policy decision and proposal-only implementation; duplicate-write prevention across the 16 projection groups.
 
 Still open: per-field semantic approval; complete target-specific transformation specifications and pinned test/evidence references; source-version and claim/source-link lineage; actual incident/source/annotation ID allocation (policy approved, execution separately gated); target-record construction; production migration; release/report acceptance. All 50 mappings remain PROVISIONAL. Do not repeat source capture or the 70 synthetic scenario suite unless an input or acceptance contract changes.
+
+
+## 22 December 2026 — source-version evidence policy approved and encoded
+
+Closed: the policy decision that metadata-only legacy source objects do not create source versions or claim-source links. Metadata-only `source` records retain `current_version_id=null`. A `source_version` requires an exact archived copy/verified content snapshot plus a verifiable locator, non-empty content digest and capture timestamp. A URL alone is insufficient. `claim_source_link` requires an actual source-version ID. Legacy `published_at` remains raw metadata only.
+
+Implemented proposal-only: the core evidence schema now requires a non-null preserved-copy reference with digest and capture timestamp for every source version; `scripts/check_p1_v2_source_version_evidence_policy.py` and its focused tests enforce schema and mapping boundaries.
+
+Still open: actual source-version/claim-link lineage only for content that can be independently captured and verified; target-specific mapping evidence/test/approval package; independent review; incident/source/annotation ID allocation; target generation; production migration; release certification. No records were generated and no production data changed.

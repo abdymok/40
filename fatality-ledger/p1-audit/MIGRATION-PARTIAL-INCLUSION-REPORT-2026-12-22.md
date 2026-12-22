@@ -60,3 +60,12 @@ The Zaporizhia 22 October missile-strike candidate has a last incident-specific 
 - No public-minimum checkpoint is rewritten by this report.
 
 This report is a bounded candidate allocation and carry-forward reconciliation. It does not resolve the separate two historical P-membership indeterminacies, approve the proposed v2 revision_kind map, authorize a new P checkpoint, complete the remaining migration reports, run a migration dry-run or certify production readiness. Independent review remains pending.
+
+
+## 6. Later current-main P publication boundary
+
+This report's nine-candidate allocation and carry-forward test are pinned through P=609 as of 20 Dec. Current main subsequently publishes P=610 through 20 Dec and P=616 through 21 Dec on the Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) and chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`).
+
+The seven later published additions are Artur Avagyan (+1) and six deaths in four separate incidents on 21 Dec. None is one of the nine candidate incident IDs in this report. The disputed third Sloviansk utility-worker death is excluded from P=616. Accordingly, the nine-candidate D=53 / P=39 / remainder=14 allocation is unchanged by the named additions, but this report does not certify those candidate dispositions against a refreshed P=616 crosswalk.
+
+The current-main P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains 223 rows and ends at 608→609; no 609→610 or 610→616 rows are present. P=616 is a published page claim, partially reconciled for migration. P=609 remains the last fully crosswalked checkpoint. A remains NOT_COMPUTED.

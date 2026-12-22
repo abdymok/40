@@ -14,7 +14,7 @@
       "category": "canonicalization",
       "operation": "canonicalize_equal",
       "description": "Object member ordering produces identical canonical bytes and digest.",
-      "records": [
+      "test_records": [
         {
           "record_type": "validation_run_report",
           "result_digest_profile": "RFC8785-JCS-SHA256-v1",
@@ -39,7 +39,7 @@
       "category": "canonicalization",
       "operation": "unicode_distinct",
       "description": "UTF-8 strings are preserved without implicit Unicode normalization.",
-      "records": [
+      "test_records": [
         {
           "record_type": "validation_run_report",
           "result_digest_profile": "RFC8785-JCS-SHA256-v1",
@@ -111,7 +111,7 @@
       "category": "canonicalization",
       "operation": "canonical_distinct",
       "description": "Explicit null and absent properties remain distinct inputs and produce distinct canonical objects.",
-      "records": [
+      "test_records": [
         {
           "record_type": "validation_run_report",
           "result_digest_profile": "RFC8785-JCS-SHA256-v1",
@@ -139,7 +139,7 @@
       "category": "digest_preimage",
       "operation": "digest_exclusion_equal",
       "description": "A record's own digest field is excluded from its digest preimage.",
-      "records": [
+      "test_records": [
         {
           "record_type": "validation_run_report",
           "result_digest_profile": "RFC8785-JCS-SHA256-v1",

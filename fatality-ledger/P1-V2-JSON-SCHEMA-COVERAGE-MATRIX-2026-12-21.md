@@ -174,3 +174,20 @@ Bounded execution is now present, but it is not a Decision 32 pass:
 - Production v2 graph resolution, complete incident-history registry, storage-layer append-only proof, production D/A/P operation integration, full authorization/release implementation and independent certification remain `NOT_RUN`.
 
 Latest verified CI run #2321 passed all 35 workflow stages; GitLab backup #7819 passed. The validation report remains overall BLOCKED. Decision 32 remains FAIL / NOT YET COMPLETE; no production migration, canonical-data edit, D/A/P change, merge or release is authorized.
+
+
+## Current verified execution status — 22 December 2026
+
+This section supersedes the earlier 37-pack / 367-scenario / 469-record and 91-cross-record-scenario counts above.
+
+- Structural inventory: 38 packs, 374 scenarios discovered, 541 embedded record instances checked; three packs / 33 scenarios excluded; 15 negative structural observations not graded; 14 explicit negative structural outcomes matched.
+- Cross-record resolver: 96 scenarios (94 PASS, two BLOCKED).
+- Decision 157 issue/vocabulary checker: 19/19 expected outcomes matched (six PASS, eleven REJECT, two BLOCK), including kind/payload binding, sequence/opening and exact reopening lineage, and materialized issue projection replay.
+- Decision 156 JSON Pointer checker: 8/8 expected outcomes matched; production pinned-schema resolution and transformations remain NOT_RUN.
+- Decisions 158–159 canonical digest checker: 12/12 expected outcomes matched (ten PASS, two REJECT), including issue_event and vocabulary_release_manifest JCS/SHA-256 vectors.
+- Schema meta-validation: eight proposed Draft 2020-12 schema files valid; 44 internal references resolved, no external references. This remains proposal-level structural validation, not production schema freeze.
+- Legacy reference check: 286 incidents, 858 unique sources, 370 unique revisions and 744 revision-to-source references; zero duplicates or dangling references.
+
+Latest verified branch snapshot: commit 2526ccd0f9ddfb148f52614cab0a332d0f8cd2a9. GitHub Actions #2410 passed all 42 workflow steps; GitLab backup #7902 passed. Validation artifact ID 17506769134, SHA-256 4a0d5c555d8ba3936a753fa250c049ab9b7b42c53e3837942be4fc57d7356b60.
+
+Production v2 graph resolution, full-history replay, storage-layer append-only proof, production D/A/P operation integration, migration execution/rollback, authorization/release implementation and independent certification remain NOT_RUN/BLOCKED. Decision 32 remains FAIL / NOT YET COMPLETE; no production migration, canonical-data edit, D/A/P change, merge or release is authorized.

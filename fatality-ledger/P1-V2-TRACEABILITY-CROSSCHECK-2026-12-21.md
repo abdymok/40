@@ -345,3 +345,19 @@ Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The 
 ## Decision 157 — shared infrastructure schemas
 
 The shared infrastructure schema is no longer merely a generic placeholder: it now defines the five controlled issue event kinds and strict payload variants, immutable vocabulary-entry fields and manifest membership shape. The fixture pack includes all five event-kind entries and a valid negative case where the pinned release omits the requested code. Semantic replay, append-only enforcement, uniqueness, release immutability and digest verification remain unexecuted. No production registry or release has been created.
+
+
+## Current execution and decision reconciliation — 22 December 2026
+
+This addendum supersedes earlier status statements in this cross-check where they say publication-time authority is undecided, Decision 156/157 fixtures remain wholly NOT_RUN, or no semantic execution has occurred.
+
+- Decision 128 is approved: publication-time authority is claim-only (publication_time claim + timing_assertion, exact claim_source_link/source_version evidence); no independently writable published_at/published_date fields in canonical v2 source. Legacy production fields remain unchanged.
+- Decision 156: all eight JSON Pointer fixture outcomes matched in bounded CI. Production source/target pin verification and mapping execution remain NOT_RUN.
+- Decision 157: five issue-event kinds only, each bound to its strict payload; exactly one opened event at sequence 1; reopened references the exact preceding resolution event; materialized issue projection is checked against event replay. The issue/vocabulary pack has 19 scenarios, all 19 expected outcomes matched (six PASS, eleven REJECT, two BLOCK). Unknown historical occurred_at/actor_id values remain explicit nulls.
+- Decisions 158–159: 12 canonical digest vectors matched (ten PASS, two REJECT), including issue_event and vocabulary_release_manifest under RFC8785-JCS-SHA256-v1. This is synthetic digest verification, not production manifest/event verification.
+- Current bounded structural inventory: 38 fixture packs, 374 scenarios discovered and 541 embedded record instances checked; three packs / 33 scenarios are excluded; 15 negative scenarios with structural errors are observed but not graded; 14 explicit negative structural outcomes are matched.
+- Current bounded cross-record resolver: 96 fixture scenarios, 94 PASS and two BLOCKED. It is not full production graph resolution.
+- All eight proposed JSON Schema files pass Draft 2020-12 meta-validation; 44 internal references resolve and no external references remain. The family registry maps 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 branches; 29 record-family contracts are checked.
+- Legacy source/revision reference check remains 286 incidents, 858 unique sources, 370 unique revisions and 744 revision-to-source references, with zero duplicates/dangling references.
+
+Durable append-only storage, full production v2 history replay, production vocabulary release immutability/digest verification, operation-level D/A/P non-mutation, full migration dry-run/rollback, authorization/release controls and independent certification remain NOT_RUN/BLOCKED. Decision 32 remains FAIL / NOT YET COMPLETE. The fixture packs' own execution_status metadata is not mutated by these bounded runners.

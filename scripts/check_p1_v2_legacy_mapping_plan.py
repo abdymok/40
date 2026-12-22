@@ -255,7 +255,18 @@ def validate_mapping_plan(plan: Any) -> dict[str, Any]:
             add("MAP-043", base + "/cardinality_rule", "cardinality_rule is valid only for a registered variable one-to-many, raw-array many-to-one, or publication-time raw-capture rule")
 
         if (family, pointer) in PUBLICATION_TIME_RULES:
-            if candidate_family != "source" or candidate_field != "legacy_field_captures" or row.get("cardinality_rule") != PUBLICATION_RAW_CAPTURE_RULE or row.get("target_field_rule") is not None:
+            if mapping_role == "source_projection_assertion":
+                valid_publication_projection = (
+                    candidate_family is None
+                    and candidate_field is None
+                    and row.get("canonical_mapping_plan_id") == "LMAP-044"
+                    and row.get("projection_write_policy") == "ASSERT_ONLY"
+                    and row.get("cardinality_rule") == PUBLICATION_RAW_CAPTURE_RULE
+                    and row.get("target_field_rule") is None
+                )
+                if not valid_publication_projection:
+                    add("MAP-058", base, "nested publication-time projection must be ASSERT_ONLY against canonical source mapping LMAP-044; do not create timing assertions without Decision 128 lineage")
+            elif candidate_family != "source" or candidate_field != "legacy_field_captures" or row.get("cardinality_rule") != PUBLICATION_RAW_CAPTURE_RULE or row.get("target_field_rule") is not None:
                 add("MAP-058", base, "publication-time legacy values must be preserved raw on source records; do not create timing assertions without Decision 128 claim/evidence lineage")
         elif row.get("target_field_rule") is not None:
             add("MAP-059", base + "/target_field_rule", "conditional target-field rule is not permitted outside registered publication-time fields")

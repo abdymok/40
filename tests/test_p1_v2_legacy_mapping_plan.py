@@ -258,6 +258,30 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(value)
         self.assertEqual(result["state"], "PASS", result["issues"])
 
+    def test_nested_publication_time_projection_is_assertion_only(self):
+        value = plan()
+        row = value["mappings"][0]
+        row.update({
+            "source_record_family": "incident",
+            "source_pointer_template": "/sources/*/published_at",
+            "candidate_target_record_family": None,
+            "candidate_target_field": None,
+            "candidate_target_field_path": None,
+            "mapping_role": "source_projection_assertion",
+            "projection_group_id": "PROJ-SRC-PUBLISHED",
+            "projection_write_policy": "ASSERT_ONLY",
+            "canonical_mapping_plan_id": "LMAP-044",
+            "asserts_parent_mapping_plan_id": None,
+            "cardinality": "one_to_one",
+            "cardinality_rule": "preserve_publication_value_raw_with_date_datetime_kind_no_assertion_creation",
+            "justification": "Nested source projection is assertion-only; canonical write is LMAP-044.",
+        })
+        value["source_field_templates"][0]["source_record_family"] = "incident"
+        value["source_field_templates"][0]["source_pointer_template"] = "/sources/*/published_at"
+        result = validate_mapping_plan(value)
+        self.assertEqual(result["state"], "PASS", result["issues"])
+
+
     def test_publication_time_timing_assertion_is_rejected_without_decision_128_lineage(self):
         value = plan()
         row = value["mappings"][0]

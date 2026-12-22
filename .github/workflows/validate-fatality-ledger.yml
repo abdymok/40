@@ -187,3 +187,27 @@ jobs:
       - name: Test ten-report fixture inventory and version pin
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_fixture_inventory.py'
+      - name: Test read-only migration preflight engine
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_read_only_migration_preflight.py'
+      - name: Fetch pinned current-main source commit
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          git fetch --no-tags --unshallow origin main
+          git cat-file -e 'e2b1390884c56db3f3708ede7a8ff8482d1af8f6^{commit}'
+      - name: Run read-only migration source preflight
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/p1_v2_read_only_migration_preflight.py
+          --repo-root .
+          --source-commit e2b1390884c56db3f3708ede7a8ff8482d1af8f6
+          --audit-commit "$GITHUB_SHA"
+          --output-dir "$RUNNER_TEMP/p1-v2-read-only-preflight"
+      - name: Upload read-only migration preflight artifacts
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-read-only-migration-preflight
+          path: ${{ runner.temp }}/p1-v2-read-only-preflight/
+          if-no-files-found: error
+          retention-days: 30

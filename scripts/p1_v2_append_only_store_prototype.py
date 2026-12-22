@@ -85,9 +85,7 @@ class AppendOnlySQLiteStore:
             record_type = record.get("record_type")
             if not isinstance(record_type, str) or not record_type:
                 raise AppendOnlyStoreError(f"record {index} has no record_type")
-            id_field = PRIMARY_ID_FIELDS.get(record_type)
-            if not id_field:
-                raise AppendOnlyStoreError(f"unsupported record_type: {record_type}")
+            id_field = PRIMARY_ID_FIELDS.get(record_type, f"{record_type}_id")
             record_id = record.get(id_field)
             if not isinstance(record_id, str) or not record_id:
                 raise AppendOnlyStoreError(f"{record_type} record has no {id_field}")

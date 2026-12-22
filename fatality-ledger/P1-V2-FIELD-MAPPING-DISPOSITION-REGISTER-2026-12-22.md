@@ -236,3 +236,8 @@ Full push validation #3598, PR validation #3597 and GitLab backup #8605 all PASS
 Candidate bundle staging transaction test passed in a temporary SQLite database with synthetic gates; full push validation #3609, PR validation #3608 and GitLab backup #8612 all passed at `8e10bbc93df850f627d1ee9a336291df8d2d576b`. Candidate/report artifact ID 17547750707, SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`.
 
 This remains staging-only. It does not close production persistence, real authorization/revocation, rollback/replay/restore/recovery, report acceptance, schema/DSL freeze, consumer compatibility or final certification. The internal delta record was updated to identify genuinely new implementation material. No second Credis review is requested; the prior post-PASS PASS remains accepted.
+
+
+## Shared infrastructure schema validation update — 22 December 2026
+
+The three shared infrastructure schemas now have a dedicated executable JSON Schema validator and tests. It checked 136 records across 21 fixtures; all 44 records in expected-PASS fixtures were schema-valid and two schema-invalid negative records were rejected. Main CI and backup passed (#3636, #3635, #8629). Schema status remains proposed/not frozen. Storage-level append-only proof for issue_event/vocabulary tables remains open; no production registry or ledger writes occurred.

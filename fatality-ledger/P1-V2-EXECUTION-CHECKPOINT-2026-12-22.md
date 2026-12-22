@@ -1166,3 +1166,14 @@ Candidate workflow #7 (run 51059340655) passed, including the new record-level i
 Both staging tests passed: bundle publication transaction/reopen (1/1) and record-level append/replay/reopen (1/1). Candidate workflow artifact ID 17548180441, SHA-256 b06a98801e74835c9274354136f3c3ff799002b67ddf2b64260e2d7137c0ac8f, expires 21 January 2027. Workflow run: https://github.com/abdymok/40/actions/runs/51059340655.
 
 This is synthetic staging evidence only. The SQLite database was temporary to the CI runner; no production adapter or real authorization/revocation service was used. It does not close G5. Ten report-specific acceptance states remain NOT_RUN, production target_refs remain empty, and no production write or D/A/P mutation occurred. No second Credis review is requested; the accepted post-PASS PASS remains on file.
+
+## Shared infrastructure JSON Schema validation PASS — 22 December 2026
+
+A dedicated executable JSON Schema validator has been added for the three Decision 157 shared infrastructure record families: `issue_event`, `vocabulary_entry`, and `vocabulary_release_manifest`. It is distinct from the prior semantic fixture runner.
+
+- 21 fixtures inspected; 136 records checked (42 issue_event, 74 vocabulary_entry, 20 vocabulary_release_manifest).
+- 44 records in expected-PASS fixtures across all three record families; zero schema errors. Two schema-invalid records in negative fixtures were rejected as expected.
+- Validator read-only; no vocabulary registry mutation. Schema status remains `PROPOSED_NOT_FROZEN`.
+- Full push validation #3636: SUCCESS (119/119); PR validation #3635: SUCCESS (121/121); GitLab backup #8629: SUCCESS at code head `bc61dd9b393d60920e9eaa9a8482dceb647f48ea`.
+
+This closes the missing executable JSON Schema check for the three shared infrastructure families. Storage-level append-only proof for issue_event/vocabulary tables remains OPEN; the separate candidate-artifact SQLite transaction test does not close that gate. No second Credis review is requested; the prior post-PASS PASS remains accepted.

@@ -1,3 +1,13 @@
+## 22 December update — stable, non-self-referential delta review package
+
+The independent-review delta package now points to the current ten-report candidate set through the PR/checkpoint rather than embedding its own generated artifact ID. This removes a self-reference: the report set pins the review package, while the PR and checkpoint identify the generated artifact.
+
+The branch-head run #2876 (`50991757009`) passed **86/86 steps**; PR run #2877 (`50991763568`) passed; GitLab backup #8168 (`50991757020`) passed.
+
+Current candidate report artifact: `p1-v2-blocked-migration-report-set`, ID `17519177612`; archive SHA-256 `fabe27e39034bcb8eec1cd5782fa9041bc71303660d721378217a0147723d42f`. It was generated from audit commit `9285221bf92a23feb8607f3ebbff6c30f79f1665`, with source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+
+The set contains ten reports and 834 rows, 30 verified source pins and nine proposed-schema pins. D=666; P=616 through 21 Dec with cumulative history PARTIAL; A=NOT_COMPUTED. Structural validation is PASS and source pins are VERIFIED, but all ten reports remain blocked, every report acceptance result remains NOT_RUN, no target v2 records were generated and production data was not mutated.
+
 ## 22 December update — latest branch-head validation and report artifact
 
 The latest branch-head workflow, GitHub Actions push run #2870 (`50991247273`), passed **86/86 steps**. It includes the corrected three-way revision partition test, the pinned Black Square r3 browser/touch suite, report generation, schema validation and source-pin verification. PR run #2871 (`50991256817`) passed; GitLab backup #8165 (`50991247263`) passed.

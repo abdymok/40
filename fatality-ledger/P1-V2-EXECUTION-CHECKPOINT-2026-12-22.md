@@ -39,7 +39,7 @@ RPT-10 inventories 42 compatibility items: 18 compatible, 0 incompatible, 19 not
 - PR #383 remains open, draft and unmerged; it carries the migration-contract branch.
 - PR #384 remains open, draft and unmerged; its base is the PR #383 head branch. Do not merge either PR or publish v2 outputs without the remaining gates and explicit authorization.
 - Latest branch commit before this checkpoint update: `a925d9bb13bbad00ae40300a5179e2a57151cbb4`.
-- Latest validation run on that commit: run #2483 (`50968785341`), Validate fatality ledger, IN_PROGRESS at checkpoint time.
+- Latest validation run on the report-tranche commit: run #2483 (`50968785341`), Validate fatality ledger, COMPLETED SUCCESS. All 42 workflow steps completed; 41 succeeded and the conditional daily-totals comparison step was skipped because its trigger condition was not met. The run validated the v1 ledger, source/revision graph, draft v2 schemas and bounded structural/semantic fixture suites; it did not execute the ten-report acceptance runner or the 70 migration acceptance scenarios.
 - GitLab backup run #7946 (`50968785323`) completed successfully. It mirrors main/tags, not this draft branch.
 - The current-main v1 validator, chronology validator, Pages build and Ladder r3 data-contract/browser smoke checks were previously successful at their pinned main commits. They do not execute the v2 report acceptance suite.
 

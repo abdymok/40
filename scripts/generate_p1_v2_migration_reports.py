@@ -578,7 +578,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         make_issue("ISSUE-SCHEMA-PROPOSED", "schema_freeze", ["artifact:v2-schemas"],
             "The v2 record-family registry and report schemas remain PROPOSED.",
             "Freeze schema versions, required fields, serialization and digest profile.",
-            [refs[REPORT_CONTRACT], *[refs[p] for p in SCHEMA_PATHS]]),
+            [refs[REPORT_CONTRACT], *[refs["schema:" + p] for p in SCHEMA_PATHS]]),
         make_issue("ISSUE-LEGACY-MAPPING", "legacy_mapping", ["artifact:legacy-mapping-plan"],
             "The legacy mapping plan contains provisional and blocked field mappings; no target generation is authorized.",
             "Resolve every source field disposition, target pointer and transformation with independent review.",

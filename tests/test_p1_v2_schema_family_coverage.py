@@ -11,14 +11,14 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         result, code = run()
         self.assertEqual(code, 0, result["issues"])
         self.assertEqual(result["state"], "PASS")
-        self.assertEqual(result["ledger_record_family_count"], 27)
+        self.assertEqual(result["ledger_record_family_count"], 28)
         self.assertEqual(result["shared_infrastructure_family_count"], 2)
         self.assertEqual(result["migration_report_output_count"], 10)
         self.assertEqual(result["artifact_shape_count"], 2)
-        self.assertEqual(result["schema_branches_checked"], 43)
-        self.assertEqual(result["family_contracts_checked"], 29)
+        self.assertEqual(result["schema_branches_checked"], 44)
+        self.assertEqual(result["family_contracts_checked"], 30)
         self.assertEqual(result["family_contract_errors"], [])
-        self.assertEqual(result["unique_registry_names"], 43)
+        self.assertEqual(result["unique_registry_names"], 44)
         self.assertEqual(result["missing_or_unmapped_branches"], [])
         self.assertEqual(result["production_schema_approval"], "NOT_RUN")
 
@@ -151,7 +151,7 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
             "common_report_definitions": [],
             "embedded_objects": [],
             "counts": {
-                "ledger_record_families": 27,
+                "ledger_record_families": 28,
                 "shared_infrastructure_record_families": 2,
                 "migration_report_outputs": 10,
                 "artifact_shapes": 2,
@@ -159,7 +159,7 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         }
         result = evaluate_registry(registry, Path("/nonexistent"))
         self.assertEqual(result["state"], "REJECT")
-        self.assertTrue(any("must contain exactly 27" in x for x in result["issues"]))
+        self.assertTrue(any("must contain exactly 28" in x for x in result["issues"]))
 
 
 if __name__ == "__main__":

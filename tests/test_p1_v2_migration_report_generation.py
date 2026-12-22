@@ -50,6 +50,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
             compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
             self.assertNotIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertNotIn("consumer:black-square-r3-browser", compatibility_issue["subject_refs"])
+            source_pins = next(r for r in reports if r["report_type"] == "source_pin_report")
             review_delta = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-INDEPENDENT-REVIEW-DELTA")
             self.assertIn("Credis returned PASS on 21 Dec 2026", review_delta["unknown_or_conflict"])
             self.assertIn("do not repeat the original A–D review", review_delta["action_required"])
@@ -57,7 +58,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
                                 for ref in review_delta["evidence_refs"]))
             self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md"
                                 for r in source_pins["rows"]))
-            self.assertEqual(exceptions["row_count"], 11)
+            self.assertEqual(exceptions["row_count"], 12)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
             self.assertIn("remaining 57 source revisions across 51 incidents", revision_issue["unknown_or_conflict"])
             self.assertIn("249 initial-record rows are separately accounted for", revision_issue["unknown_or_conflict"])

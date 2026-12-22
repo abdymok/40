@@ -17,6 +17,8 @@ EXPECTED = {
     "LMAP-042": ("parent_array_grouping_assertion", "revision", "/source_ids/*", "revision_annotation", "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
     "LMAP-013": ("expanded_record_field_capture", "incident", "/revision_history/*", "revision_annotation", "one_to_one", None),
     "LMAP-025": ("expanded_record_field_capture", "incident", "/sources/*", "source", "one_to_one", None),
+    "LMAP-031": ("field_capture", "incident", "/sources/*/supports", "incident", "one_to_one", None),
+    "LMAP-032": ("field_capture", "incident", "/sources/*/supports/*", "incident", "one_to_one", None),
 }
 
 

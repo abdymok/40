@@ -6,7 +6,7 @@
   "validator_version": null,
   "canonicalization": null,
   "execution_status": "NOT_RUN",
-  "warning": "Record-bearing synthetic fixtures are structurally eligible where the proposed schemas support the record shape. Structural validation does not establish cross-record resolution, semantic lineage, source truth, projection reproducibility or D/A/P non-mutation. Scenarios requiring those additional contracts remain unexecuted; expected outcomes are not test results.",
+  "warning": "Record-bearing synthetic fixtures are structurally eligible where the proposed schemas support the record shape. Structural validation does not establish cross-record resolution, semantic lineage, source truth, projection reproducibility or D/A/P non-mutation. Scenarios requiring those additional contracts remain unexecuted; expected outcomes are not test results. IFCT-010 has a structural-negative payload demonstrating that a claim record cannot carry an undeclared D field; this is not a proof against mutation outside the claim record boundary.",
   "fixtures": [
     {
       "id": "IFCT-001",
@@ -808,7 +808,23 @@
       "expected": "REJECT",
       "category": "AUTOMATIC_DAP_MUTATION",
       "description": "Claim creation or assessment attempts to change D, A or P without separate adjudication.",
-      "value": null
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000113",
+          "incident_id": "inc_synthetic_001",
+          "proposition_type": "quantity",
+          "proposition": "A claim must not directly mutate the documented-deaths measure.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null,
+          "documented_deaths": 7
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
     }
   ]
 }

@@ -3,14 +3,14 @@
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
 **Pull request:** [#384 — Draft reconciled v2 schema proposal](https://github.com/abdymok/40/pull/384)  
 **Status:** proposal branch only; PR remains open, draft and unmerged.  
-**Last verified code checkpoint:** `65d0494ed036f08713d16b8d867e706133edae23`
+**Last verified code checkpoint:** `9c8f81aaf003a593e67ec90454ef7552d08b22d2`
 
 ## Latest verified CI
 
-- GitHub Actions validation run **#2309**: passed, all 31 workflow stages.
-- GitLab backup run **#7802**: passed.
-- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17502969001`.
-- Artifact SHA-256: `7111f2789eba6bfc8e83fbfe57e5fce395111ba2cf712b19f5dd291b54c5af7b`.
+- GitHub Actions validation run **#2315**: passed, all 33 workflow stages.
+- GitLab backup run **#7810**: passed.
+- Validation artifact: `p1-v2-bounded-validation-run-report`, artifact ID `17502529580`.
+- Artifact SHA-256: `9da64b153cb2a9a556ab3c0702cf00af7b9ef73740360329aa55749949f631d6`.
 - Legacy ledger validator: `status=ok`; 286 incident records, 858 source records, 659 documented deaths at this validation checkpoint.
 
 ## Executed bounded work
@@ -30,7 +30,8 @@
 13. Source version lineage: same-source predecessor checks, source ownership of current-version pointers, branch and cycle rejection.
 14. Source relationship lineage: source-pair and relationship-proposition continuity, branch and cycle rejection.
 15. Source assessment lineage: dimension, subject and scope continuity, branch and cycle rejection, with predecessor status preserved.
-16. Bounded validation-run report generation, schema validation and artifact upload.
+16. Read-only legacy dataset source/revision graph verification: 286 incidents, 858 unique source IDs, 370 unique revision IDs and 744 revision-to-source references; zero duplicates or dangling references.
+17. Bounded validation-run report generation, schema validation and artifact upload.
 
 The identity-allocation regression tests additionally cover explicit unallocation with a reason, successor membership, shared application rationale and duplicate target allocation. The append-only snapshot suite rejects deletion, duplicate identity and changes to prior claim/assessment/identity records.
 

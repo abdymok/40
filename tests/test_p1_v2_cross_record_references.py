@@ -89,7 +89,7 @@ class CrossRecordReferenceTests(unittest.TestCase):
             "records": [claim],
         }, NS)
         self.assertEqual(result["state"], "BLOCKED")
-        self.assertFalse(result["expected_outcome_matched")
+        self.assertFalse(result["expected_outcome_matched"])
 
     def test_type_namespace_disagreement_is_error(self):
         claim = record(

@@ -44,6 +44,8 @@ on:
       - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
       - 'scripts/verify_p1_v2_mapping_field_inventory.py'
       - 'tests/test_p1_v2_mapping_field_inventory.py'
+      - 'scripts/check_p1_v2_migration_acceptance_inventory.py'
+      - 'tests/test_p1_v2_migration_acceptance_inventory.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'scripts/check_p1_v2_schema_meta_validation.py'
@@ -221,6 +223,12 @@ jobs:
           --source-commit e2b1390884c56db3f3708ede7a8ff8482d1af8f6
           --audit-commit "$GITHUB_SHA"
           --output-dir "$RUNNER_TEMP/p1-v2-read-only-preflight"
+      - name: Test 70-scenario migration acceptance inventory
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_acceptance_inventory.py'
+      - name: Inventory 70 migration acceptance scenarios without execution
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_migration_acceptance_inventory.py --repo-root .
       - name: Test mapping field inventory verifier
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_field_inventory.py'

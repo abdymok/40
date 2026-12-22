@@ -9,6 +9,10 @@ REVIEWED = ROOT / "fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGI
 GAPS = ROOT / "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"
 
 
+def compact_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
 def load_csv(path):
     with path.open(encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
@@ -47,17 +51,17 @@ class RevisionCoverageGapRegisterTests(unittest.TestCase):
             self.assertEqual(row["incident_id"], incident["incident_id"])
             self.assertEqual(int(row["revision_index"]), index)
             self.assertEqual(row["recorded_at"], revision.get("recorded_at", ""))
-            self.assertEqual(row["old_value_json"], json.dumps(revision.get("old_value")))
-            self.assertEqual(row["new_value_json"], json.dumps(revision.get("new_value")))
-            self.assertEqual(row["source_ids_json"], json.dumps(revision.get("source_ids") or []))
-            self.assertEqual(row["reason_json"], json.dumps(revision.get("reason")))
+            self.assertEqual(row["old_value_json"], compact_json(revision.get("old_value")))
+            self.assertEqual(row["new_value_json"], compact_json(revision.get("new_value")))
+            self.assertEqual(row["source_ids_json"], compact_json(revision.get("source_ids") or []))
+            self.assertEqual(row["reason_json"], compact_json(revision.get("reason")))
             self.assertEqual(
                 row["ledger_effective_at_presence"],
                 "EXPLICIT_NULL" if "ledger_effective_at" in revision and revision["ledger_effective_at"] is None
                 else "POPULATED" if "ledger_effective_at" in revision
                 else "ABSENT",
             )
-            self.assertEqual(row["ledger_effective_at_json"], json.dumps(revision.get("ledger_effective_at")))
+            self.assertEqual(row["ledger_effective_at_json"], compact_json(revision.get("ledger_effective_at")))
             self.assertEqual(row["review_status"], "NOT_REVIEWED")
             self.assertEqual(row["candidate_kind"], "UNASSIGNED")
             self.assertEqual(row["P_review_status"], "NOT_REVIEWED")

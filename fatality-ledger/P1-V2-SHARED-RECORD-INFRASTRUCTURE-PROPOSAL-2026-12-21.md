@@ -1,7 +1,7 @@
 # V2 SHARED RECORD INFRASTRUCTURE — PROPOSAL
 **Date:** 21 December 2026  
 **Branch:** `p1-v2-schema-reconciled-2026-12-21`  
-**Status:** PARTIALLY APPROVED DESIGN DIRECTION — ISSUE EVENTS AND VOCABULARY REGISTRY APPROVED BY MAINTAINER ON 21 DECEMBER 2026; PUBLICATION-TIME PROVENANCE REMAINS OPEN; NOT IMPLEMENTED
+**Status:** PARTIALLY APPROVED DESIGN DIRECTION — ISSUE EVENTS AND VOCABULARY REGISTRY APPROVED UNDER DECISION 157; CLAIM-ONLY PUBLICATION-TIME AUTHORITY APPROVED UNDER DECISION 128; IMPLEMENTATION AND PRODUCTION VALIDATION REMAIN OPEN
 
 ## Purpose
 
@@ -88,16 +88,17 @@ A dataset/schema release MUST pin an immutable manifest listing each vocabulary 
 - Unknown codes fail validation for a pinned release unless explicitly preserved as raw legacy data in a migration exception.
 - Registry records are not an excuse to add unbounded free text to operational fields; extension is governed and reviewable.
 
-## 3. Source publication-time provenance
+## 3. Source publication-time provenance — superseded by Decision 128
 
-The source record currently carries `published_at` and `published_date` but does not say which retained evidence supports them. Add explicit provenance rather than relying on timestamp resemblance or observation time.
+The earlier proposal to add source-level `publication_time_claim_id` and `publication_time_status` is withdrawn. Decision 128 approved claim-only authority:
 
-Proposed additions to `source`:
+- Remove independently writable `published_at` and `published_date` from the canonical v2 `source` record.
+- Represent each publication-time assertion as a `publication_time` claim and a linked `timing_assertion` whose subject is that claim.
+- Link the claim through one or more `claim_source_link` records to exact source versions and locators.
+- A displayed source publication date is a read-only, reproducible projection only when unambiguous; conflicting assertions remain preserved without automatic winner selection.
+- A date-only assertion remains date-only. Source-observation time is never substituted for publication time.
 
-- `publication_time_claim_id`: string or null, reference to a claim whose proposition type is `publication_time` and which states the publication date/time with its supported precision.
-- `publication_time_status`: `asserted`, `unknown`, or `disputed`, derived from the current assessment chain for that claim; it is a projection, not independent evidence.
-
-The publication-time claim must link through one or more claim-source-link records to exact source versions and locators. If no publication-time evidence exists, both published fields remain null and status is unknown. A source observation timestamp MUST NOT be copied into a publication field absent independent evidence. If sources conflict, preserve competing claims and mark disputed/unresolved; do not choose the earliest/latest by default. A date-only assertion must remain date-only. This proposal requires updating the proposition vocabulary with `publication_time` and defining whether the published fields are materialized projections or removed in favor of the claim.
+The separate publication-time resolution proposal and the Decision 128 approval record below are authoritative. Legacy source publication fields are preserved during proposal/migration planning; this decision does not authorize deleting or rewriting production fields. Exact reference typing, timing-evidence reference typing and deterministic display-projection schema remain specification/implementation details before schema freeze.
 
 ## 4. Cross-family reference rules
 
@@ -151,12 +152,12 @@ Approved design constraints:
 
 This approval authorizes incorporation into the next consolidated specification and authoring of synthetic fixtures. It does not approve JSON Schema as executable, implementation, validator changes, production issue/event/vocabulary records, migration, canonical-data changes, D/A/P changes, merge or release.
 
-Publication-time provenance remains an open design question; no choice has been approved between source-level materialized projections and claim-only representation.
+Decision 128 has resolved the publication-time authority question in favor of claim-only representation. Remaining details are exact reference typing, timing-evidence reference typing and deterministic read-only projection schema.
 
 
 ## 10. Publication-time provenance follow-up
 
-The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) Decision 128 approved claim-only authority: remove independently writable `published_at` / `published_date` from canonical `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. No publication-time design choice is approved by this note.
+The separate [publication-time provenance resolution proposal](P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md) Decision 128 approved claim-only authority: remove independently writable `published_at` / `published_date` from canonical `source`; represent each publication-time assertion as a `publication_time` claim plus a `timing_assertion` whose subject is that claim and whose evidence references exact claim-source links. A displayed source date is a read-only projection only when unambiguous. Ten synthetic fixture scenarios have been authored; see the publication-time fixture pack. This note incorporates the Decision 128 approval; it does not authorize production changes or migration.
 
 
 ## Maintainer approval record — Decision 128 (21 December 2026)
@@ -182,7 +183,7 @@ Decision 129 establishes one consistent representation rule across all record fa
 - Reject unknown/forbidden types, ID/type mismatch, dangling references, duplicate logical references and cross-dataset/release references.
 - Never infer a multi-target reference type heuristically from an ID prefix.
 
-Publication-time `subject_ref` and `evidence_refs` are fixed-target fields (`source` and `claim_source_link`, respectively), so strings are sufficient with strict checks. Tranche-2 evidence arrays permitting either claims or source links require typed objects unless narrowed to one family. Approved for specification and fixture work only; not implementation or migration authorization.
+Under Decision 128, publication-time `subject_ref` and `evidence_refs` are fixed-target fields (`claim` and `claim_source_link`, respectively), so strings are sufficient with strict checks. Tranche-2 evidence arrays permitting either claims or source links require typed objects unless narrowed to one family. Approved for specification and fixture work only; not implementation or migration authorization.
 
 
 The publication-time proposal is now approved under Decision 128. Decision 129 is also approved: fixed-target references use simple IDs with strict validation; multi-target references use typed objects containing `record_type` and `record_id`. See the tranche-1 revision 0.2.0 and tranche-2 specification for the field-level application. Ten typed-reference fixtures are synthetic and unexecuted. No implementation or migration authority is conferred.

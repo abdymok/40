@@ -6,7 +6,7 @@
 
 ## 1. Completed work
 
-- Decisions 1–157 are recorded in the schema decision log. Decisions 133–157 have corresponding field-level specification, schema, fixture or reconciliation artifacts to varying levels of completion; execution evidence is summarized below.
+- Decisions 1–159 are recorded in the schema decision log. Decisions 133–157 have corresponding field-level specification, schema, fixture or reconciliation artifacts to varying levels of completion; execution evidence is summarized below.
 - Field-level specification tranches 1–3 and a tranche-1 successor revision are present. They contain substantial proposed record contracts and invariants, but are not a frozen production schema.
 - The review evidence for Credis Dervish's bounded A–D review is recorded in `p1-audit/CREDIS-INDEPENDENT-REVIEW-SCOPE-RECONCILIATION-2026-12-21.md`. Her reported PASS is preserved and will not be requested again for the same scope.
 - The 318-row map, 318-row review-status register, nine-row event-date crosswalk, semantic review and reconciled design still match the hashes requested for the independent review. The pinned historical completeness-review blob remains retrievable even though the branch's current completeness-review file has advanced.
@@ -454,3 +454,10 @@ The issue/vocabulary pack now has 19 scenarios, all 19 expected outcomes matched
 Verified commit 40cb1840aa22e2bb7d4953a9d88afc8c1de3de61; GitHub Actions #2403 and GitLab backup #7899 passed. Artifact ID 17507405813, SHA-256 73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d.
 
 Latest bounded inventory: 38 packs, 374 scenarios, 541 embedded records; three packs / 33 scenarios excluded, 15 negative structural observations not graded, 14 explicit negative structural outcomes matched. Cross-record resolver: 96 scenarios (94 PASS, two BLOCKED). Digest-profile fixtures: 12/12 expected outcomes matched.
+
+
+## Update — Decision 128 publication-time authority reconciliation (22 December 2026)
+
+A consistency review found stale wording in the shared-infrastructure proposal that still described publication-time authority as undecided and proposed source-level publication_time_claim_id / publication_time_status fields. That wording contradicted the approved Decision 128 claim-only model. The proposal now explicitly withdraws the source-level fields and records the approved rule: publication time is represented by a publication_time claim plus timing_assertion; exact source-version evidence is linked through claim_source_link; display dates are read-only projections only when unambiguous.
+
+This is a documentation/specification reconciliation only. It does not authorize removal or mutation of legacy production fields, migration, or public-output changes. Verified specification snapshot: c86ced115b8318a8fe98dbae186ab5312e4619f0; GitHub Actions #2405 and GitLab backup #7900 passed. Artifact ID 17506669263, SHA-256 2be8fe31aaada77ab7c944b0071f42719a8dacbf48ee1b50a7c1d05ea4f17cfd.

@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable implementation snapshot: commit `40cb1840aa22e2bb7d4953a9d88afc8c1de3de61`.
-- GitHub Actions validation run #2403 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7899 for that exact commit: passed.
-- Validation artifact ID `17507405813`; SHA-256 `73e36392f3ddb3abf8a2350af5be029efb5c992f69cd28545294705ab4c2c20d`.
+- Latest reviewable specification snapshot: commit `c86ced115b8318a8fe98dbae186ab5312e4619f0`.
+- GitHub Actions validation run #2405 for that exact commit: passed (all 42 workflow steps).
+- GitLab backup run #7900 for that exact commit: passed.
+- Validation artifact ID `17506669263`; SHA-256 `2be8fe31aaada77ab7c944b0071f42719a8dacbf48ee1b50a7c1d05ea4f17cfd`.
 
 ### Requested independent delta review
 
@@ -156,3 +156,8 @@ The issue-event schema now accepts null occurred_at and actor_id values for unkn
 ## 19. Materialized issue projection replay delta — 22 December 2026
 
 The bounded issue/vocabulary checker now compares the event-replayed state to the materialized issue record, not only to a separate fixture projection. It checks status, materiality, affected gates, unresolved question, next action, accumulated typed evidence references, resolution fields and terminal event ID. IVOC-019 rejects a materiality mismatch; valid fixture projections were reconciled. The pack has 19/19 expected outcomes matched. This is new executable review material; full production-history replay and storage immutability remain NOT_RUN/BLOCKED.
+
+
+## 20. Decision 128 publication-time authority reconciliation — 22 December 2026
+
+The shared-infrastructure proposal had retained stale language that publication-time authority remained undecided and suggested source-level publication_time_claim_id / publication_time_status fields. The latest snapshot withdraws those source-level fields and records the approved claim-only model: publication_time claim plus timing_assertion, exact claim-source links to source versions/locators, and read-only display projection only when unambiguous. This is a documentation/specification correction; no production fields or public outputs were changed.

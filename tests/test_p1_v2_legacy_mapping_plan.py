@@ -70,6 +70,9 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 6)
         self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 44)
         self.assertEqual(sum(x["disposition"] == "confirmed" for x in current["mappings"]), 0)
+        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 10)
+        self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 44)
+        self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 42)
         self.assertFalse(current["target_generation_authorized"])
         self.assertEqual(current["execution_status"], "NOT_RUN")
 

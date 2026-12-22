@@ -1,0 +1,76 @@
+import csv
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "fatality-ledger/incidents.json"
+REVIEWED = ROOT / "fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv"
+GAPS = ROOT / "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"
+
+
+def load_csv(path):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def source_revision_index():
+    incidents = json.loads(SOURCE.read_text(encoding="utf-8"))
+    result = {}
+    for incident in incidents:
+        for index, revision in enumerate(incident.get("revision_history") or []):
+            result[revision["revision_id"]] = (incident, index, revision)
+    return incidents, result
+
+
+class RevisionCoverageGapRegisterTests(unittest.TestCase):
+    def test_reviewed_and_unreviewed_registers_partition_all_source_revisions(self):
+        incidents, source = source_revision_index()
+        reviewed = load_csv(REVIEWED)
+        gaps = load_csv(GAPS)
+        reviewed_ids = [row["revision_id"] for row in reviewed]
+        gap_ids = [row["revision_id"] for row in gaps]
+
+        self.assertEqual(len(incidents), 291)
+        self.assertEqual(len(source), 375)
+        self.assertEqual(len(reviewed), 318)
+        self.assertEqual(len(set(reviewed_ids)), 318)
+        self.assertEqual(len(gaps), 57)
+        self.assertEqual(len(set(gap_ids)), 57)
+        self.assertTrue(set(reviewed_ids).isdisjoint(gap_ids))
+        self.assertEqual(set(reviewed_ids) | set(gap_ids), set(source))
+
+    def test_gap_rows_are_lossless_captures_not_semantic_classifications(self):
+        _, source = source_revision_index()
+        for row in load_csv(GAPS):
+            incident, index, revision = source[row["revision_id"]]
+            self.assertEqual(row["incident_id"], incident["incident_id"])
+            self.assertEqual(int(row["revision_index"]), index)
+            self.assertEqual(row["recorded_at"], revision.get("recorded_at", ""))
+            self.assertEqual(row["old_value_json"], json.dumps(revision.get("old_value")))
+            self.assertEqual(row["new_value_json"], json.dumps(revision.get("new_value")))
+            self.assertEqual(row["source_ids_json"], json.dumps(revision.get("source_ids") or []))
+            self.assertEqual(row["reason_json"], json.dumps(revision.get("reason")))
+            self.assertEqual(
+                row["ledger_effective_at_presence"],
+                "EXPLICIT_NULL" if "ledger_effective_at" in revision and revision["ledger_effective_at"] is None
+                else "POPULATED" if "ledger_effective_at" in revision
+                else "ABSENT",
+            )
+            self.assertEqual(row["ledger_effective_at_json"], json.dumps(revision.get("ledger_effective_at")))
+            self.assertEqual(row["review_status"], "NOT_REVIEWED")
+            self.assertEqual(row["candidate_kind"], "UNASSIGNED")
+            self.assertEqual(row["P_review_status"], "NOT_REVIEWED")
+            self.assertEqual(row["disposition"], "PRESERVE_WITHOUT_CLASSIFICATION")
+
+    def test_gap_inventory_spans_51_incidents_and_preserves_latest_rows(self):
+        gaps = load_csv(GAPS)
+        self.assertEqual(len({row["incident_id"] for row in gaps}), 51)
+        ids = {row["revision_id"] for row in gaps}
+        self.assertIn("UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001", ids)
+        self.assertIn("UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK-REV-001", ids)
+        self.assertIn("UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED-REV-001", ids)
+
+
+if __name__ == "__main__":
+    unittest.main()

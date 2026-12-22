@@ -235,6 +235,7 @@ def run(fixtures_dir: Path, schemas_dir: Path) -> tuple[dict[str, Any], int]:
         "scenario_states": dict(sorted(counts.items())),
         "expected_outcomes_matched": sum(1 for item in results if item["expected_outcome_matched"]),
         "expected_outcome_count": len(results),
+        "fixtures_evaluated": len(results),
         "outcome_counts": dict(sorted(Counter(item["state"] for item in results).items())),
         "unexpected_outcomes": [
             {"fixture_pack": item["fixture_pack"], "fixture_id": item["fixture_id"],

@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable branch snapshot: merge commit `ff501ef6d01e6eaa1afbd9fa929a9c29ee09f42a`.
-- GitHub Actions validation run #2369 for that exact commit: passed.
-- GitLab backup run #7881 for that exact commit: passed.
-- Validation artifact ID `17506206094`; SHA-256 `ffe7faa4638d69ff665b3269473b5ec1409420f2a19643df7e96943fcf4d12df`.
+- Latest reviewable branch snapshot: commit `109f8520f42119d95d54d37866cf6e4b083473c0`.
+- GitHub Actions validation run #2373 for that exact commit: passed (all 39 workflow stages).
+- GitLab backup run #7884 for that exact commit: passed.
+- Validation artifact ID `17505753244`; SHA-256 `02b6ca2e59ab2149f15fde53d30b363ff798f6ece19f5c73249bf495350d96a4`.
 
 ### Requested independent delta review
 

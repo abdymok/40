@@ -11,6 +11,19 @@ The pinned source contains 291 incident records, D=666, 866 source records and 3
 
 The v2 registry names 27 ledger record families and two shared infrastructure families. Its eight Draft 2020-12 schemas are structurally meta-valid, but the registry and field specifications remain proposals, not frozen production contracts.
 
+## 1.1 Machine-counted mapping-plan state
+
+The 50-template proposed plan was checked read-only against its own inventory:
+
+- 16 `blocked`; 34 `provisional`; zero confirmed; zero explicit unmapped exceptions.
+- 37 rows name a candidate target record family; **zero rows name a candidate target field pointer**.
+- All 50 cardinalities remain `undetermined`.
+- Zero approvals, zero transformations, zero executed mappings.
+- Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
+- Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
+
+This is the actual blocker state, not a partial mapping result. The next step is to resolve destination field pointers and cardinalities with evidence and schema review, while retaining all mappings as proposals.
+
 ## 2. Legacy-to-v2 mapping readiness matrix
 
 The statuses below describe readiness, not completed mappings. A BLOCKED item must remain a preserved legacy value or explicit migration exception until the named dependency is resolved.

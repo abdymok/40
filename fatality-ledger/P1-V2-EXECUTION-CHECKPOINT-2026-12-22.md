@@ -1,3 +1,21 @@
+## 22 December update — pinned Black Square r3 browser/touch compatibility completed
+
+The current Black Square production r3 snapshot has now passed its existing Playwright browser suite, executed read-only from its exact production commit `0530001f8d730aebd1adfd81a145ce6c6d82f729`. No Black Square repository or production page was modified.
+
+The test ran at four viewports: 320×568, 375×812, 414×896 with touch enabled, and 1440×900. It verified the 2,046-mark composition (1,388 observations and 658 deaths), date ordering, absence of viewport overflow, accessible mark names and modal roles, pointer/touch activation, keyboard navigation, popup/source-link presence, About-panel links/content, caption layout and absence of JavaScript page errors. All four viewport cases passed.
+
+- GitHub Actions run #2808 (`50986828634`) passed **86/86 steps**.
+- PR validation run #2809 (`50986838492`) passed.
+- GitLab backup run #8130 (`50986828595`) passed.
+- Browser screenshot artifact: `p1-v2-black-square-r3-browser-touch-compatibility`, ID `17516548527`; eight screenshots cover the four viewports and About panels.
+- COMP-037 is now `compatible` for the pinned r3 consumer snapshot, with test ref `50986435939` (run #2802).
+
+This validates the existing r3 consumer behavior only. It does not refresh the snapshot, validate a v2 feed or authorize publication. COMP-039 (Black Square v2 feed) remains not tested.
+
+The compatibility inventory is now **20 compatible, 0 incompatible, 19 not applicable and 3 not tested**. The remaining untested items are Ladder v2 feed, Black Square v2 feed and proposed v2 output/schema/runner.
+
+The refreshed blocked candidate report artifact is `p1-v2-blocked-migration-report-set`, ID `17516814048`; archive SHA-256 `6152afc86967893323913bbd8846558a66e22608e5d844496f343eb552eabb7f`. It contains ten reports and 831 rows, 28 verified source pins and nine proposed-schema pins. Structural validation is PASS and source pins are VERIFIED, but all reports remain blocked, acceptance remains NOT_RUN, migration gate remains BLOCKED and certification remains NOT_RUN. No v2 target records or production/public data were changed.
+
 ## 22 December update — COMP-022 README status compatibility test completed
 
 The dated fatality-ledger README status note is no longer left untested. A new regression test reads the exact pinned current-main README at `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` and verifies that its 22 Dec status section reports 291 incidents, D=666, 866 sources, 375 revisions, P=616 through 21 Dec and P=610 through 20 Dec. It also verifies that older totals are explicitly under a superseded historical heading and that the current status does not reuse the old 286/D659/P609 snapshot.

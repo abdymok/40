@@ -119,10 +119,10 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest branch/documentation checkpoint: commit `72bed61c36c66bac79cdc2e9854d333e173c89cc`.
-- GitHub Actions validation run #2363 for that exact commit: passed.
-- Validation artifact ID `17504199018`; SHA-256 `752cf0120ae6e32d30348492e1c4fe6dad02e2bc4f0d231b58a32eb61b33eb31`.
-- GitLab backup run #7875 for that commit was cancelled; the preceding backup run #7874 passed for commit `89e70430d465d6651dee66cf90b7b279e5abec51`. The latest commit therefore has green validation but no verified backup completion.
+- Latest reviewable branch snapshot: merge commit `ff501ef6d01e6eaa1afbd9fa929a9c29ee09f42a`.
+- GitHub Actions validation run #2369 for that exact commit: passed.
+- GitLab backup run #7881 for that exact commit: passed.
+- Validation artifact ID `17506206094`; SHA-256 `ffe7faa4638d69ff665b3269473b5ec1409420f2a19643df7e96943fcf4d12df`.
 
 ### Requested independent delta review
 

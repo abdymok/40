@@ -208,11 +208,43 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(plan([row]))
         self.assertIn("MAP-057", {x["code"] for x in result["issues"]})
 
-    def test_many_to_one_is_fail_closed(self):
+    def test_many_to_one_raw_array_grouping_rule_passes_proposal_only(self):
         value = plan()
-        value["mappings"][0]["cardinality"] = "many_to_one"
+        row = value["mappings"][0]
+        row.update({
+            "source_pointer_template": "/revision_history/*/source_ids/*",
+            "cardinality": "many_to_one",
+            "candidate_target_record_family": "revision_annotation",
+            "candidate_target_field": "legacy_source_ids_raw",
+            "cardinality_rule": "preserve_items_in_parent_raw_array_by_source_ordinal",
+            "justification": "Raw source-ID array elements are grouped in original ordinal order; no typed evidence links are created.",
+        })
+        value["source_field_templates"][0]["source_pointer_template"] = "/revision_history/*/source_ids/*"
+        result = validate_mapping_plan(value)
+        self.assertEqual(result["state"], "PASS", result["issues"])
+        self.assertFalse(result["target_generation_authorized"])
+
+    def test_many_to_one_semantic_aggregation_remains_blocked(self):
+        value = plan()
+        row = value["mappings"][0]
+        row["cardinality"] = "many_to_one"
+        row["cardinality_rule"] = "invent_a_combined_evidence_link"
         result = validate_mapping_plan(value)
         self.assertIn("MAP-044", {x["code"] for x in result["issues"]})
+
+    def test_publication_time_requires_date_datetime_branch(self):
+        value = plan()
+        row = value["mappings"][0]
+        row.update({
+            "source_pointer_template": "/published_at",
+            "candidate_target_record_family": "timing_assertion",
+            "candidate_target_field": None,
+            "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value",
+            "justification": "Branch by exact source type; preserve null; infer no midnight or timezone.",
+        })
+        value["source_field_templates"][0]["source_pointer_template"] = "/published_at"
+        result = validate_mapping_plan(value)
+        self.assertEqual(result["state"], "PASS", result["issues"])
 
     def test_one_to_many_requires_every_destination_as_separate_row(self):
         rows = []

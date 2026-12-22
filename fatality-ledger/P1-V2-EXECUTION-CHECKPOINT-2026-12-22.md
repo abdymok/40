@@ -1,3 +1,18 @@
+## 22 December current-state correction — supersedes stale summaries below
+
+This is the authoritative current position as of proposal-branch head `86ae8d4aa30e62e79463427e47583c309c641ce3`. Earlier dated entries below are retained as historical breadcrumbs; where they conflict with this section, this section controls.
+
+- Latest full proposal-branch GitHub Actions run #2880 (`50992491456`): **86/86 steps passed**. GitLab backup #8170 (`50992491447`): success.
+- Revision source coverage is **318 + 9 + 48 = 375**, pairwise disjoint. The residual queue is **48 rows across 43 incidents**: 42 at revision index 0 and six later revisions (four index 1, one index 2, one index 3). This is positional accounting, not semantic classification. All 48 remain `NOT_REVIEWED`, `UNASSIGNED`, `P_review_status=NOT_REVIEWED`, `PRESERVE_WITHOUT_CLASSIFICATION`. The nine event-date corrections remain in their separate crosswalk. Do not repeat their review.
+- P609→P610→P616 is itemized as +1 then +6, total +7 across five accepted incident identities. The disputed third Sloviansk worker remains excluded at zero. Cumulative P history remains PARTIAL; A remains NOT_COMPUTED.
+- The ten-report candidate set remains structurally validated with source pins verified, but all ten reports are blocked and report-specific acceptance remains NOT_RUN. No target v2 records or production after-state have been generated.
+- Credis's 21 Dec PASS applies to the original pinned A–D package only. The delta-only review package is at `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`; the original review must not be repeated. A reply draft requesting review of only these deltas has been prepared in Gmail but has **not been sent**.
+- PR #384 remains open, draft and unmerged. Its description has been corrected to the 48-row partition and latest CI position. No migration, canonical edit, merge, or publication is authorized.
+
+**Next action:** send the prepared delta-only review request to Credis, then complete the 48-row evidence review and independent delta disposition. Production-operation persistence, D/A/P non-mutation, authorization/revocation, rollback/replay, and certification remain separate unrun gates.
+
+---
+
 ## 22 December update — final non-self-referential candidate report snapshot
 
 The non-self-referential review package is pinned and the latest validation run completed successfully. GitHub Actions push run #2878 (`50992191186`) passed **86/86 steps**; PR run #2879 (`50992198089`) passed; GitLab backup #8169 (`50992191203`) passed.

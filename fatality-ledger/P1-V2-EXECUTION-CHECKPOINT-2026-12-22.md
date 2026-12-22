@@ -720,3 +720,12 @@ Remaining incident-identity work:
 5. Refresh the single blocker register and obtain any required independent delta review only after the implementation tranche is complete; no new review request is sent without maintainer instruction.
 
 The 16 blocked / 34 provisional mapping dispositions remain unchanged. No target v2 incident IDs or records were generated; no production data, D/A/P measure, canonical register, exports or public output were modified.
+
+
+## Incident identity crosswalk skeleton — 22 Dec 2026
+
+A read-only census of the exact legacy source pin `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` (`fatality-ledger/incidents.json`, blob `d3d14459599ef778f5c869629a47695444918567`) produced a 291-row identity crosswalk skeleton. All 291 legacy `incident_id` values are non-empty and unique in that pinned snapshot. The rows preserve source ordinal and exact legacy ID; every `target_incident_entity_id` remains null and every allocation state remains `PENDING_SEPARATE_AUTHORIZATION`.
+
+Added `scripts/check_p1_v2_incident_identity_crosswalk.py` and five unit tests. The validator checks row count, unique legacy IDs, contiguous source order, exact legacy-key preservation, source-pin syntax, and the hard prohibition on target ID allocation. It explicitly reports source snapshot reconciliation as `NOT_RUN` and target ID allocation as `NOT_AUTHORIZED`; it does not claim to have re-read the historical source commit during test execution.
+
+The new manifest, validator and tests are included in the bounded CI source pin list. No target IDs were generated. The 291-row skeleton is not a completed migration mapping or authorization to allocate IDs.

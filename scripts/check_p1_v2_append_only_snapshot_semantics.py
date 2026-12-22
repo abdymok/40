@@ -15,6 +15,9 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
 from scripts.check_p1_v2_cross_record_references import PRIMARY_ID_FIELDS
 from scripts.p1_v2_digest import canonical_json_bytes
 

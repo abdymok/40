@@ -7,10 +7,10 @@ Source pin: commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, path `fatality-le
 
 ## 1. Current disposition
 
-- 50 mapping templates: 50 PROVISIONAL, 0 BLOCKED, 0 CONFIRMED, 0 EXECUTED.
+- 29 canonical field-writing mappings: MAINTAINER_APPROVED; 21 no-write assertion/expansion/grouping rows remain non-writers; 0 mappings executed.
 - Roles: 44 field captures, 2 collection expansions, 2 expanded-record field captures, 2 parent-array grouping assertions.
 - Cardinalities: 46 one-to-one, 2 variable one-to-many, 2 many-to-one raw-array groupings.
-- All 50 candidate target JSON Pointers have been structurally resolved against proposed schema pins. This is not semantic approval.
+- All 50 source templates are accounted for; 29 canonical writer targets are structurally resolved and now explicitly maintainer-approved. The 21 no-write rows remain no-write.
 - The mapping plan remains PROPOSED; target schemas remain PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains unauthorized.
 - No production target IDs, source IDs, timing IDs, annotations or target records have been generated.
 
@@ -189,3 +189,12 @@ The new projection contract validator checks exact group membership, canonical r
 ## Target transformation specification coverage — 22 December 2026
 
 Candidate transformation specs and pinned test/evidence references for all 29 canonical field writers are indexed in `config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json`. The catalog deliberately excludes the 21 no-write assertion/expansion/grouping rows. The catalog is PROPOSED_NOT_APPROVED; every row remains NOT_APPROVED / NOT_RUN. This does not convert any mapping into a confirmed mapping.
+
+
+## Maintainer approval — 22 December 2026
+
+The maintainer explicitly approved all 29 canonical field-writing mappings individually as a set. The approval is recorded in PR #384 comment [7949913111](https://github.com/abdymok/40/pull/384#issuecomment-7949913111) and applied row-by-row in the transformation catalog with `approval_status=MAINTAINER_APPROVED` and `approval_ref=PR-384-comment-7949913111`.
+
+Approved canonical writers (29): LMAP-001–011, LMAP-023, LMAP-025, LMAP-034–041, LMAP-043–050.
+
+This closes the semantic field-approval decision for the exact reviewed transformation definitions. It does not approve the 21 no-write assertion/expansion/grouping rows as writers. It does not authorize ID allocation, source-version or claim-source-link creation, target-record generation, production persistence, canonical-ledger mutation, schema freeze, migration, merge or release. Those remain separate gates. All 29 rows remain `execution_status=NOT_RUN`; no target record has been generated.

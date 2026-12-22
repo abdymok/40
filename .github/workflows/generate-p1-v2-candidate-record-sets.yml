@@ -15,6 +15,7 @@ on:
       - tests/test_p1_v2_candidate_records_append_only_staging.py
       - .github/workflows/generate-p1-v2-candidate-record-sets.yml
       - tests/test_p1_v2_candidate_artifact_staging_transaction.py
+      - scripts/generate_p1_v2_migration_reports.py
 
 permissions:
   contents: read
@@ -92,7 +93,7 @@ jobs:
           digest_path = "scripts/p1_v2_digest.py"
           def blob(path):
               raw = Path(path).read_bytes()
-              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\\0" + raw).hexdigest()
+              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
           if freeze.get("freeze_id") != "P1-V2-FREEZE-2026-12-22-01" or freeze.get("status") != "FROZEN":
               raise SystemExit("Approved freeze manifest is not FROZEN")
           registry = json.loads(Path(registry_path).read_text())

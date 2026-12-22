@@ -237,10 +237,10 @@ class TestPCheckpointSourceRowDispositionRegister(unittest.TestCase):
             "WITHDRAWN_SOURCE_ROW": 3,
             "BLOCKED_APPROXIMATE_VALUE": 2,
             "NON_ADDITIVE_SUMMARY": 1,
-            "BLOCKED_SEMANTIC_CLASSIFICATION": 1,
+            "BLOCKED_SEMANTIC_CLASSIFICATION": 2,
             "UNALLOCATED_AGGREGATE_TRANSITION": 1,
-            "BLOCKED_ENDPOINT_IDENTITY": 1,
-            "PENDING_GRAPH_REVIEW": 198,
+            "BLOCKED_ENDPOINT_IDENTITY": 5,
+            "PENDING_GRAPH_REVIEW": 193,
         })
 
 

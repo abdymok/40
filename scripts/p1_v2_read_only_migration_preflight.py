@@ -403,6 +403,44 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
     checks.append({"check_id": "P_DISPUTED_SLOVIANSK_THIRD_EXCLUDED",
         "expected": True, "actual": disputed_exclusion,
         "result": "PASS" if disputed_exclusion else "FAIL"})
+    revision_population_expected = {
+        "source_total": expected["revision_count"],
+        "initial": expected["initial_record_crosswalk_rows"] + expected["residual_initial_rows"],
+        "later_non_date": expected["revision_status_rows"] - expected["initial_record_crosswalk_rows"] + expected["residual_later_rows"],
+        "event_date": expected["event_date_rows"],
+        "review_status_register": expected["revision_status_rows"],
+        "residual_gap_register": expected["revision_gap_rows"],
+    }
+    revision_population_actual = {
+        "source_total": len(source_revision_id_set),
+        "initial": len(review_initial) + len(gap_initial),
+        "later_non_date": len(review_later) + len(gap_later),
+        "event_date": len(event_ids),
+        "review_status_register": len(review_ids),
+        "residual_gap_register": len(gap_ids),
+    }
+    checks.append({"check_id": "PINNED_SOURCE_REVISION_POPULATION_RECONCILIATION",
+        "expected": revision_population_expected, "actual": revision_population_actual,
+        "result": "PASS" if revision_population_ok else "FAIL"})
+    checks.append({"check_id": "RESIDUAL_REVISION_PROPOSAL_PRESERVES_SOURCE_STATUS",
+        "expected": {"proposal_rows": expected["revision_disposition_proposal_rows"],
+                     "all_ids_match_gap_register": True, "all_rows_proposed_not_applied": True},
+        "actual": {"proposal_rows": len(proposal_rows),
+                   "all_ids_match_gap_register": proposal_ids == gap_ids,
+                   "all_rows_proposed_not_applied": proposal_status_ok},
+        "result": "PASS" if proposal_status_ok else "FAIL"})
+    checks.append({"check_id": "FIRST_HISTORY_P_MEMBERSHIP_CROSSWALK",
+        "expected": {"through_P609": 37 if proposal_rows else 0,
+                     "P609_to_P616_bridge_identities": 5 if proposal_rows else 0,
+                     "bridge_delta": 7 if proposal_rows else 0,
+                     "six_later_historical_increments": 7 if proposal_rows else 0},
+        "actual": {"through_P609": len(initial_through_609),
+                   "P609_to_P616_bridge_identities": len(initial_bridge),
+                   "bridge_delta": sum(proposal_bridge_map.values()),
+                   "six_later_historical_increments": sum(
+                       int(row.get("P_increment_quantity", "")) for row in later_proposal
+                   )},
+        "result": "PASS" if p_membership_ok else "FAIL"})
     registry = json.loads(payloads[AUDIT_FILES[10]].decode("utf-8"))
     schema_status = registry.get("status", "UNKNOWN")
     checks.append({"check_id": "V2_SCHEMA_REGISTRY_REMAINS_PROPOSED",
@@ -436,6 +474,23 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
             "python_implementation": sys.implementation.name,
             "platform": sys.platform,
             "preflight_dependency_profile": "Python standard library only",
+        },
+        "revision_population": {
+            **revision_population_actual,
+            "review_status_register_disjoint": not (review_ids & event_ids or review_ids & gap_ids),
+            "residual_gap_register_disjoint": not (event_ids & gap_ids),
+            "all_source_revision_ids_reconciled": revision_sets_exhaustive,
+        },
+        "residual_revision_proposal": {
+            "proposal_rows": len(proposal_rows),
+            "all_ids_match_gap_register": proposal_ids == gap_ids,
+            "source_register_states_unchanged": proposal_status_ok,
+            "initial_through_P609": len(initial_through_609),
+            "initial_in_P609_to_P616_bridge": len(initial_bridge),
+            "P609_to_P616_bridge_delta": sum(proposal_bridge_map.values()),
+            "six_later_historical_P_increment": sum(
+                int(row.get("P_increment_quantity", "")) for row in later_proposal
+            ),
         },
         "audit_row_counts": {key: len(rows) for key, rows in audit_rows.items()},
         "pins": pins, "checks": checks, "blocking_failures": failures,
@@ -475,6 +530,8 @@ def run_preflight(repo_root, source_commit, audit_commit, output_dir, expectatio
         f"- Incidents: {len(incidents)}", f"- D: {documented_deaths}",
         f"- Sources: {len(source_to_incident)}", f"- Revisions: {len(revision_ids)}",
         f"- Revision-to-source links: {revision_source_links}",
+        f"- Revision population: {revision_population_actual['initial']} initial; {revision_population_actual['later_non_date']} later non-date; {revision_population_actual['event_date']} separate event-date corrections; {revision_population_actual['source_total']} total",
+        f"- Residual revisions: {len(gap_ids)} gap rows and {len(proposal_ids)} proposed dispositions; source statuses unchanged",
         "- A: NOT_COMPUTED",
         "- P: published claim 616 through 21 Dec; last fully crosswalked 609; cumulative history PARTIAL",
         "- Transformation: NOT_RUN", "", "## Checks", "",

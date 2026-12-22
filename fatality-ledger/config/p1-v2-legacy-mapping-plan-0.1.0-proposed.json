@@ -366,11 +366,12 @@
       "source_pointer_template": "/revision_history",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_many_variable",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Revision-history collection expands to annotations; variable per-incident cardinality and allocation policy remain open.",
+      "justification": "Revision-history collection expands to annotations; variable per-incident cardinality and allocation policy remain open. Variable expansion is deterministic: one target record per source array element in original source order; an empty array yields zero targets.",
       "mapping_executed": false,
-      "candidate_target_field": "legacy_revision_id"
+      "candidate_target_field": "legacy_revision_id",
+      "cardinality_rule": "expand_revision_history_elements_in_source_order"
     },
     {
       "mapping_id": "LMAP-013",
@@ -486,9 +487,9 @@
       "source_pointer_template": "/revision_history/*/source_ids/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Nested source-ID items remain represented by the parent raw array; no independent evidence-link mapping is proposed.",
+      "justification": "Nested source-ID items remain represented by the parent raw array; no independent evidence-link mapping is proposed. Each source array item is preserved at the corresponding ordinal within the single presence-aware raw source-ID array capture; no evidence reference is created.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw"
     },
@@ -510,11 +511,12 @@
       "source_pointer_template": "/sources",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_many_variable",
       "candidate_target_record_family": "source",
-      "justification": "Embedded source collection expands to source records; exact collection cardinality and ID crosswalk remain separate gates.",
+      "justification": "Embedded source collection expands to source records; exact collection cardinality and ID crosswalk remain separate gates. Variable expansion is deterministic: one target record per source array element in original source order; an empty array yields zero targets.",
       "mapping_executed": false,
-      "candidate_target_field": "source_id"
+      "candidate_target_field": "source_id",
+      "cardinality_rule": "expand_source_objects_in_source_order_without_url_deduplication"
     },
     {
       "mapping_id": "LMAP-025",
@@ -725,9 +727,9 @@
       "source_pointer_template": "/source_ids/*",
       "source_presence_policy": "preserve_present_null_absent",
       "disposition": "provisional",
-      "cardinality": "undetermined",
+      "cardinality": "one_to_one",
       "candidate_target_record_family": "revision_annotation",
-      "justification": "Nested source-ID items remain covered by the parent raw-array capture; no independent evidence-link mapping.",
+      "justification": "Nested source-ID items remain covered by the parent raw-array capture; no independent evidence-link mapping. Each source array item is preserved at the corresponding ordinal within the single presence-aware raw source-ID array capture; no evidence reference is created.",
       "mapping_executed": false,
       "candidate_target_field": "legacy_source_ids_raw"
     },
@@ -853,9 +855,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "d889a73e832e9189921893930cdd884a4cff1518",
+      "commit": "91ae31f0d1508570906d732aef0cc23cf09f9a7e",
       "path": "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json",
-      "blob_sha": "f504fd894fe71a67194ae77ca2e795c5ac7cdba8",
+      "blob_sha": "be331e6f5cb1bd8bd98cc6973345ff3d8c39f0cc",
       "status": "PROPOSED"
     },
     {

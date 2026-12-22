@@ -6,7 +6,7 @@
 
 ## 1. Completed work
 
-- Decisions 1–145 are recorded in the schema decision log, with decisions 133–145 cross-checked against field-level specification tranches and acceptance fixtures.
+- Decisions 1–157 are recorded in the schema decision log. Decisions 133–157 have corresponding field-level specification, schema, fixture or reconciliation artifacts to varying levels of completion; execution evidence is summarized below.
 - Field-level specification tranches 1–3 and a tranche-1 successor revision are present. They contain substantial proposed record contracts and invariants, but are not a frozen production schema.
 - The review evidence for Credis Dervish's bounded A–D review is recorded in `p1-audit/CREDIS-INDEPENDENT-REVIEW-SCOPE-RECONCILIATION-2026-12-21.md`. Her reported PASS is preserved and will not be requested again for the same scope.
 - The 318-row map, 318-row review-status register, nine-row event-date crosswalk, semantic review and reconciled design still match the hashes requested for the independent review. The pinned historical completeness-review blob remains retrievable even though the branch's current completeness-review file has advanced.
@@ -35,8 +35,8 @@ Decisions 143–145 and their new field-level material were not among the artifa
 
 - PR #383 — migration contract: open, draft, unmerged; 2 changed files.
 - PR #384 — reconciled schema proposal: open, draft, unmerged; 43 changed files at the time of this assessment.
-- No canonical ledger data, D/A/P figures, validators, exports or public pages have been changed by this work.
-- No production schema has been implemented; no migration or dry run has been run; no executable fixture suite has been reported as passing.
+- No canonical ledger data, D/A/P figures, production validators, exports or public pages have been changed by this work. Proposed validators and bounded semantic runners have been added on the draft PR branch.
+- No production schema has been frozen or implemented; no migration or dry run has been run. Bounded proposal fixture suites now execute in CI and have passing runs, but full v2 validation remains blocked.
 - Decision 32 remains **FAIL / NOT YET COMPLETE**. The documents are a substantial design package, not an implementation-ready or migration-authorized release.
 
 ## 5. Closure criteria for this design tranche
@@ -361,3 +361,6 @@ The bounded tests are real executed evidence for the listed contracts. They must
 The current authoritative coverage matrix and reconciled record-family inventory identify **27 ledger record families**, plus two shared infrastructure record families (`issue_event` and `vocabulary_entry`). The vocabulary release manifest is a separate artifact-shape contract. Ten migration-report variants and the validation-run report are output artifacts, not ledger record families.
 
 Earlier dated notes in this assessment refer to interim counts (24, 25 or 26) and are historical snapshots. They are superseded by the 27-family inventory and coverage matrix. The 27-family count does not imply that Decision 32 is complete: production reference resolution, complete lineage, semantic execution, storage proof and release gates remain open.
+
+
+The current authoritative family count is 27 ledger record families plus the two shared infrastructure record families `issue_event` and `vocabulary_entry`; see the reconciled inventory and coverage matrix. Earlier 24/25/26-family counts in dated interim updates are historical and superseded.

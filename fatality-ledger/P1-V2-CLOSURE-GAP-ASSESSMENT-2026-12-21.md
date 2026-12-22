@@ -177,3 +177,23 @@ The schema-validated report artifact is available [here](https://github.com/abdy
 ## Update — fixture dependency closure and cross-record rerun (21 December 2026)
 
 [CI workflow 2177](https://github.com/abdymok/40/actions/runs/50873345975) passed at commit `129e2c03a1e3251fc22ffea24bbf2a6db3896ccc`. Synthetic target records were added to the positive/self-contained issue/vocabulary and publication-time scenarios. Structural validation now checks 154 embedded records; all 11 positive record-bearing scenarios pass. The bounded resolver checks 140 references across 22 scenarios: 20 PASS and two BLOCKED, with exactly two `V2-REF-003` findings. Both remaining blockers are intentional dangling-target negatives: IVOC-004's missing prior issue event and PUBTIME-007's missing source version. They remain blockers under the approved catalogue and must not be repaired away. The run also passed all 14 Decision 157, eight JSON Pointer and 11 typed-reference expected-outcome cases, the legacy ledger validator, CSV consistency and validation-report schema checks. The uploaded report is [here](https://github.com/abdymok/40/actions/runs/50873345975/artifacts/17468383361). It remains overall BLOCKED because the full semantic/history/domain/release/migration phases and 323 scenarios without record payloads are still outstanding. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+
+## Update — Decision 158 executable canonical-digest tranche added (22 December 2026)
+
+The branch now contains an implementation proposal for the already approved Decision 158 profile and Decision 159 schema binding:
+
+- scripts/p1_v2_digest.py implements strict duplicate-key JSON parsing, RFC 8785 canonical UTF-8 serialization, the exact P1V2 record-type domain separator, per-record digest-field exclusion, explicit integer-semantic safe-integer checks, digest verification and separate exact-source-byte SHA-256.
+- scripts/check_p1_v2_canonical_json_digest_fixtures.py and tests/test_p1_v2_canonical_json_digest.py add a bounded executable checker and unit tests.
+- The canonical-digest fixture pack now contains ten concrete synthetic vectors covering ordering, Unicode non-normalization, escaping, numbers, duplicate keys, null versus absence, digest-field exclusion, domain separation, safe-integer rejection and source-byte versus structured-record hashing. Test vectors use test_records, not the structural runner's records payload field; they must not be miscounted as ledger records.
+- requirements-v2-validation.txt pins rfc8785==0.1.4.
+- The bounded validation workflow runs the new unit tests and fixture checker. The report builder computes validation_run_report.result_digest under Decision 158 and records the runtime package version.
+- The bounded CI configuration is versioned 0.2.0; it distinguishes report-digest computation from full validation-result reproducibility.
+
+**Execution status at this checkpoint:** The implementation and test files are committed to this branch, but no CI run has yet been returned for the new head. The prior successful workflow 2183 predates these changes and is not evidence that the new checker or report-digest integration passes. Do not mark these fixtures passed until a run against the exact updated commit completes.
+
+**Still NOT_RUN / BLOCKED:** production vocabulary-manifest digest verification; persisted issue-event digest verification; append-only storage proof; full semantic/history/domain validation; full validation-result reproducibility; complete execution of scenarios without embedded record payloads; production source/target pin verification; migration and rollback. The bounded report must remain BLOCKED while required phases are unexecuted. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+No canonical ledger data, D/A/P values, production validators, exports, public pages, migration or release have been changed or authorized. PR #384 remains open, draft and unmerged. Credis's completed A–D review is not being repeated and does not extend to these later additions.
+
+**Next action:** obtain and inspect CI evidence for the exact branch head, correct any failures, and update this checkpoint with the actual run ID, head SHA, artifact digest and remaining blockers. Do not repeat the earlier completed A–D review or the already matched Decision 157/156/typed-reference checks unless a regression requires it.

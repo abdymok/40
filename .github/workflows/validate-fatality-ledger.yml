@@ -206,9 +206,6 @@ jobs:
       - name: Test ten-report fixture inventory and version pin
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_fixture_inventory.py'
-      - name: Test complete source revision coverage gap register
-        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
-        run: python -m unittest discover -s tests -p 'test_p1_v2_revision_coverage_gap_register.py'
       - name: Test read-only migration preflight engine
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_read_only_migration_preflight.py'
@@ -234,6 +231,9 @@ jobs:
         run: |
           git fetch --no-tags origin 813c45758ad3189427a41ec732064dcecc67ecba
           git cat-file -e '813c45758ad3189427a41ec732064dcecc67ecba^{commit}'
+      - name: Test complete source revision coverage gap register
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_revision_coverage_gap_register.py'
       - name: Run read-only migration source preflight
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-

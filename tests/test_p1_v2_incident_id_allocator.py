@@ -63,6 +63,8 @@ class IncidentIdAllocatorTests(unittest.TestCase):
         self.assertEqual(state["target_incident_ids_allocated"], EXPECTED_COUNT)
         self.assertTrue(state["already_allocated"])
         self.assertEqual(result["allocation_metadata"]["allocation_count"], EXPECTED_COUNT)
+        self.assertRegex(result["allocation_metadata"]["allocation_transaction_id"], r"^alloc_[0-9a-f-]{36}$")
+        self.assertTrue(result["allocation_metadata"]["allocated_at"])
         self.assertEqual(result["rows"][0]["allocation_status"], "ALLOCATED")
         self.assertEqual(result["rows"][-1]["allocation_status"], "ALLOCATED")
         calls = []
@@ -110,6 +112,28 @@ class IncidentIdAllocatorTests(unittest.TestCase):
         manifest["target_incident_ids_allocated"] = 1
         with self.assertRaisesRegex(AllocationError, "partial allocation"):
             validate_skeleton(manifest)
+
+
+    def test_row_ordinals_and_source_identity_are_exact(self):
+        bad_ordinal = skeleton()
+        bad_ordinal["rows"][7]["source_record_ordinal"] = 8
+        with self.assertRaisesRegex(AllocationError, "source_record_ordinal"):
+            validate_skeleton(bad_ordinal)
+        bad_identity = skeleton()
+        bad_identity["rows"][7]["source_record_id"] = "DIFFERENT"
+        with self.assertRaisesRegex(AllocationError, "source_record_id"):
+            validate_skeleton(bad_identity)
+
+    def test_allocated_manifest_requires_transaction_id_and_utc_time(self):
+        counter = iter(range(1, EXPECTED_COUNT + 1))
+        result = allocate_manifest(
+            skeleton(), authorized=True, authorization_ref="approval",
+            authorized_by="maintainer", authorized_at="2026-12-22T10:00:00Z",
+            uuid_factory=lambda: uuid.UUID(int=next(counter), version=4),
+        )
+        result["allocation_metadata"]["allocation_transaction_id"] = "bad"
+        with self.assertRaisesRegex(AllocationError, "allocation_transaction_id"):
+            validate_skeleton(result)
 
     def test_missing_authorization_metadata_is_rejected(self):
         with self.assertRaisesRegex(AllocationError, "durable authorization reference"):

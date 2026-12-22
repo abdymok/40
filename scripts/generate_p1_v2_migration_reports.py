@@ -939,7 +939,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path, candidate_man
         reports.append(make_report(
             report_type, f"RPT-{index:02d}-{run_id}", run_id, generated_at,
             rows_by_type[report_type], totals_by_type[report_type],
-            pins, schema_pins, code, description,
+            pins, target_pins, code, description,
         ))
 
     if candidate_manifest is not None:

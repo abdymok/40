@@ -17,12 +17,13 @@ The 50-template proposed plan was checked read-only against its own inventory:
 
 - Zero `blocked`; 50 `provisional`; zero confirmed; zero explicit unmapped exceptions.
 - All 50 provisional rows name a candidate target record family and target field.
-- No cardinalities remain `undetermined`: 48 are proposed `one_to_one`, and two use explicit variable `one_to_many_variable` expansion rules.
+- No cardinalities remain `undetermined`: 46 are proposed `one_to_one`, two use explicit variable `one_to_many_variable` expansion rules, and two use constrained `many_to_one` raw-array grouping rules.
+- All 50 candidate destination fields now have explicit candidate RFC 6901 JSON Pointers. The new read-only verifier resolves 50/50 pointers against the exact schema-file blob pins in the proposal plan; this checks structural path existence only.
 - Zero approvals, zero transformations, zero executed mappings.
 - Plan metadata validator: PASS means the proposal is internally well-formed and fail-closed; it does not mean the mappings are complete, approved or executable.
 - Target schema registry remains PROPOSED; transformation DSL remains NOT_FROZEN; target generation remains explicitly unauthorized.
 
-This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to review the two variable collection-expansion rules and obtain mapping approvals, and the semantic prerequisites for each candidate, while retaining all mappings as proposals.
+This is the current proposal state, not a completed mapping result. The raw-preservation candidates remain provisional. The remaining work is to acceptance-test the two collection-expansion rules and two raw-array grouping rules, close the semantic prerequisites for each candidate, and obtain explicit field-level mapping approvals. All mappings remain proposals.
 
 ## 2. Legacy-to-v2 mapping readiness matrix
 
@@ -128,3 +129,23 @@ The mapping plan remains 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED and zero E
 ## Publication-time reconciliation — Decision 128 (22 Dec 2026)
 
 The maintainer-approved date-versus-datetime preservation rule is implemented at the legacy-capture layer, not as direct creation of a `timing_assertion`. The legacy `published_at` values are preserved with exact presence state and raw token provenance in `source.legacy_field_captures`, with date-versus-datetime kind retained from the exact source value. This is required by the earlier approved Decision 128: normalized publication time is claim-only and requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping row.
+
+
+## 2.3 Exact target-path audit — 22 Dec 2026
+
+The proposal plan now records `candidate_target_field_path` as an RFC 6901 JSON Pointer for each of its 50 rows. The path verifier checks the exact pinned registry family, the exact pinned schema-file Git blob SHA, the dotted candidate-field/path-token correspondence, and property resolution within the family schema.
+
+**Current structural result:** 50/50 candidate target paths resolve; zero unresolved paths. The check is read-only and does not approve a mapping, prove source semantics, validate runtime collection expansion, freeze a schema, or authorize target generation.
+
+Cardinality inventory, reconciled from the actual plan:
+
+| Cardinality | Rows | Treatment |
+|---|---:|---|
+| `one_to_one` | 46 | Candidate field capture or raw-preservation field |
+| `one_to_many_variable` | 2 | Revision-history and embedded-source collection expansion in source order |
+| `many_to_one` | 2 | Nested source-ID items grouped into the parent raw array at original ordinals |
+| **Total** | **50** | All remain provisional and unexecuted |
+
+The parent collection rows (`/revision_history`, `/sources`) define record expansion. The child/member rows (`/revision_history/*`, `/sources/*`) describe fields on those same expanded records; they must not independently emit duplicate target records. Likewise, the two nested `source_ids/*` many-to-one rows preserve the items within the parent raw array; they must not emit separate evidence links or duplicate array captures. This execution distinction requires explicit synthetic acceptance tests before any mapping is executable.
+
+The current path check confirms that proposed destinations exist in the pinned proposed schemas. It does not settle whether the mappings are semantically complete or safe, whether every required target field can be populated, whether a source value is represented exactly once, or whether the transformation DSL is adequate. No mapping is approved or executed; no target IDs or records are generated.

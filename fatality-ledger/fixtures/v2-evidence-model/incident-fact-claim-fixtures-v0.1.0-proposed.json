@@ -17,6 +17,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000101",
           "original_url": null,
@@ -45,7 +61,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000101",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "event_date",
           "proposition": "The event occurred on 4 May 2026.",
           "subject_ref": null,
@@ -57,7 +73,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000102",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the named facility.",
           "subject_ref": null,
@@ -69,7 +85,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000103",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "incident_attribution",
           "proposition": "The source attributes the event to an air attack.",
           "subject_ref": null,
@@ -181,6 +197,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000103",
           "original_url": null,
@@ -235,7 +267,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000104",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the east terminal.",
           "subject_ref": null,
@@ -247,7 +279,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000105",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the west terminal.",
           "subject_ref": null,
@@ -324,6 +356,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000105",
           "original_url": null,
@@ -352,7 +400,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000106",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "other",
           "proposition": "The source states that the facility was damaged.",
           "subject_ref": null,
@@ -406,6 +454,22 @@
       "description": "A corrected claim supersedes only the prior claim in the same proposition lineage.",
       "value": null,
       "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
         {
           "schema_version": "2.0",
           "record_type": "source",
@@ -462,7 +526,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000107",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the north site.",
           "subject_ref": null,
@@ -474,7 +538,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000108",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the south site.",
           "subject_ref": null,
@@ -551,6 +615,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000108",
           "original_url": null,
@@ -605,7 +685,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000109",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "event_date",
           "proposition": "The event occurred on 6 May 2026.",
           "subject_ref": null,
@@ -617,7 +697,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000110",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the north site.",
           "subject_ref": null,
@@ -629,7 +709,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000111",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "location",
           "proposition": "The event occurred at the south site.",
           "subject_ref": null,
@@ -741,6 +821,22 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "source",
           "source_id": "src_00000000-0000-4000-8000-000000000110",
           "original_url": null,
@@ -769,7 +865,7 @@
           "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000112",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "identity",
           "proposition": "The identity of the affected person is not established.",
           "subject_ref": null,
@@ -818,9 +914,25 @@
       "records": [
         {
           "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
           "record_type": "claim",
           "claim_id": "clm_00000000-0000-4000-8000-000000000113",
-          "incident_id": "inc_synthetic_001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
           "proposition_type": "quantity",
           "proposition": "A claim must not directly mutate the documented-deaths measure.",
           "subject_ref": null,

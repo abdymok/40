@@ -39,7 +39,7 @@ This inventory consolidates the record families currently named across the three
 | `review_signoff` | `review_` / `review_id` | 3 | Pinned independent review and outcome | Qualification/independence, privacy, findings and invalidation |
 | `dry_run_manifest` | `dryrun_` / `dry_run_id` | 3 | Pinned dry-run execution and acceptance evidence | Runtime/config pins, reports, actual result hashes and rollback proof |
 
-**Count:** 24 record families are named in the current tranches/addenda, including the approved-design `source_relationship` and `source_assessment` families. This is an inventory of documented families, not a claim that 22 complete JSON Schemas exist.
+**Count:** 27 ledger record families are named in the current tranches/addenda. The shared infrastructure families `issue_event` and `vocabulary_entry` are tracked separately; the `vocabulary_release_manifest` is an artifact-shape contract, not an additional ledger record family. This is an inventory of documented families, not a claim that the model is frozen or complete.
 
 ## B. Shared infrastructure proposed but not yet approved as normative
 
@@ -90,7 +90,7 @@ No production data, validators, migration, D/A/P values, public outputs, merge o
 
 ## F. Publication-time provenance status
 
-The approved publication-time model uses the existing `claim` and `timing_assertion` families together, adds `publication_time` to the proposition vocabulary, and removes independently writable `published_at` / `published_date` fields from canonical `source`. Ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`; they remain unexecuted. The `timing_assertion` family is already counted among the 22 named families.
+The approved publication-time model uses the existing `claim` and `timing_assertion` families together, adds `publication_time` to the proposition vocabulary, and removes independently writable `published_at` / `published_date` fields from canonical `source`. Ten synthetic fixtures are in `fixtures/v2-evidence-model/publication-time-fixtures-v0.1.0-proposed.json`; they remain unexecuted. The `timing_assertion` family is already counted among the 27 named ledger families.
 
 
 ## Decision 128 — publication-time representation approved

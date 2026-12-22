@@ -25,6 +25,7 @@ from scripts.p1_v2_digest import (
 def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
     fixture_id = fixture.get("id", "UNIDENTIFIED")
     operation = fixture.get("operation")
+    actual_override = None
     try:
         if operation == "canonicalize_equal":
             left, right = fixture["test_records"]
@@ -52,6 +53,7 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
                 passed = True
             else:
                 passed = False
+            actual_override = "REJECT" if passed else "FAIL"
         elif operation == "canonical_distinct":
             records = fixture["test_records"]
             canonical = [canonical_json_bytes(_without_digest(item)).decode("utf-8") for item in records]
@@ -73,6 +75,7 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
                 passed = True
             else:
                 passed = False
+            actual_override = "REJECT" if passed else "FAIL"
         elif operation == "source_bytes_separate":
             raw_values = [value.encode("utf-8") for value in fixture["source_bytes"]]
             source_digests = [source_bytes_sha256(value) for value in raw_values]
@@ -82,7 +85,7 @@ def _evaluate(fixture: dict[str, Any]) -> dict[str, Any]:
             passed = passed and record_digest == fixture["expected_record_digest"]
         else:
             raise DigestProfileError(f"Unknown fixture operation: {operation!r}")
-        actual = "PASS" if passed else "FAIL"
+        actual = actual_override or ("PASS" if passed else "FAIL")
         detail = "Expected canonicalization/digest behavior observed." if passed else "Observed result differs from the pinned expected vector."
     except DigestProfileError as exc:
         actual, detail = "REJECT", str(exc)

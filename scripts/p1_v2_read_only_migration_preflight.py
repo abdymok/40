@@ -558,8 +558,11 @@ def main():
         "incident_count": summary["source_snapshot"]["incident_count"],
         "D": summary["source_snapshot"]["documented_deaths_D"],
         "A": summary["A"]["status"], "P": summary["P"],
+        "revision_population": summary["revision_population"],
+        "residual_revision_proposal": summary["residual_revision_proposal"],
         "checks_passed": sum(c["result"] == "PASS" for c in summary["checks"]),
-        "checks_failed": len(summary["blocking_failures"])}, ensure_ascii=False, sort_keys=True))
+        "checks_failed": len(summary["blocking_failures"]),
+        "failed_checks": summary["blocking_failures"]}, ensure_ascii=False, sort_keys=True))
     return 0 if summary["status"] == "PASS" else 1
 
 if __name__ == "__main__":

@@ -43,6 +43,61 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         self.assertNotEqual(properties["evidence_refs"].get("$ref"), "#/$defs/raw_value_capture")
         self.assertFalse(revision["additionalProperties"])
 
+    def test_revision_annotation_raw_metadata_preserves_present_null_absent_and_empty_array(self):
+        from jsonschema import Draft202012Validator
+
+        root = Path(__file__).resolve().parents[1]
+        schema_path = root / "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        validator = Draft202012Validator(schema)
+
+        def capture(state, field_path, parsed_value_marker=...):
+            value = {
+                "presence_state": state,
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "INC-001",
+                "source_field_path": field_path,
+                "raw_token_sha256": None if state == "absent" else "a" * 64,
+            }
+            if parsed_value_marker is not ...:
+                value["parsed_value"] = parsed_value_marker
+            return value
+
+        record = {
+            "schema_version": "2.0",
+            "record_type": "revision_annotation",
+            "revision_annotation_id": "rann_00000000-0000-4000-8000-000000000001",
+            "legacy_source_pin": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "legacy_file_path": "fatality-ledger/incidents.json",
+            "incident_id": "INC-001",
+            "legacy_revision_id": "REV-001",
+            "legacy_revision_index": 0,
+            "legacy_old_value_raw": capture("present", "/revision_history/0/old_value", 1),
+            "legacy_new_value_raw": capture("present", "/revision_history/0/new_value", 2),
+            "legacy_effective_at_raw": capture("explicit_null", "/revision_history/0/ledger_effective_at", None),
+            "legacy_recorded_at_raw": capture("present", "/revision_history/0/recorded_at", "2026-12-01"),
+            "legacy_reason_raw": capture("explicit_null", "/revision_history/0/reason", None),
+            "legacy_revision_type_raw": capture("absent", "/revision_history/0/revision_type"),
+            "legacy_source_ids_raw": capture("present", "/revision_history/0/source_ids", []),
+            "proposed_revision_kind": None,
+            "mapping_status": "blocked",
+            "evidence_refs": [],
+            "rationale": "Raw legacy values are retained without semantic substitution.",
+            "supersedes_annotation_id": None,
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": None,
+        }
+        self.assertEqual(list(validator.iter_errors(record)), [])
+
+        invalid = json.loads(json.dumps(record))
+        invalid["legacy_revision_type_raw"]["parsed_value"] = None
+        self.assertTrue(list(validator.iter_errors(invalid)))
+
+        invalid_absent = json.loads(json.dumps(record))
+        invalid_absent["legacy_revision_type_raw"]["parsed_value"] = "fatality_count_increase"
+        self.assertTrue(list(validator.iter_errors(invalid_absent)))
+
     def test_family_contract_rejects_wrong_schema_version_and_unrequired_primary_id(self):
         schema = {
             "$defs": {

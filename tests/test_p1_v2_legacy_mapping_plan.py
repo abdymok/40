@@ -70,7 +70,8 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertEqual(sum(x["disposition"] == "blocked" for x in current["mappings"]), 0)
         self.assertEqual(sum(x["disposition"] == "provisional" for x in current["mappings"]), 50)
         self.assertEqual(sum(x["disposition"] == "confirmed" for x in current["mappings"]), 0)
-        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 4)
+        self.assertEqual(sum(x["cardinality"] == "undetermined" for x in current["mappings"]), 0)
+        self.assertEqual(sum(x["cardinality"] == "one_to_many_variable" for x in current["mappings"]), 2)
         self.assertEqual(sum(bool(x.get("candidate_target_record_family")) for x in current["mappings"]), 50)
         self.assertEqual(sum(bool(x.get("candidate_target_field")) for x in current["mappings"]), 48)
         self.assertFalse(current["target_generation_authorized"])
@@ -172,6 +173,40 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertEqual(result["state"], "PASS", result["issues"])
         self.assertFalse(result["target_generation_authorized"])
 
+
+    def test_variable_one_to_many_requires_registered_collection_rule(self):
+        row = {
+            "mapping_id": "MAP-012",
+            "source_record_family": "incident",
+            "source_pointer_template": "/revision_history",
+            "source_presence_policy": "preserve_present_null_absent",
+            "disposition": "provisional",
+            "cardinality": "one_to_many_variable",
+            "candidate_target_record_family": "revision_annotation",
+            "candidate_target_field": "legacy_revision_id",
+            "cardinality_rule": "expand_revision_history_elements_in_source_order",
+            "justification": "One annotation per revision array element in original order.",
+            "mapping_executed": False,
+        }
+        result = validate_mapping_plan(plan([row]))
+        self.assertEqual(result["state"], "PASS", result["issues"])
+
+    def test_variable_one_to_many_rejects_missing_or_wrong_expansion_rule(self):
+        row = {
+            "mapping_id": "MAP-012",
+            "source_record_family": "incident",
+            "source_pointer_template": "/revision_history",
+            "source_presence_policy": "preserve_present_null_absent",
+            "disposition": "provisional",
+            "cardinality": "one_to_many_variable",
+            "candidate_target_record_family": "revision_annotation",
+            "candidate_target_field": "legacy_revision_id",
+            "cardinality_rule": "sort_revisions_by_date_and_merge",
+            "justification": "Invalid transformation rule.",
+            "mapping_executed": False,
+        }
+        result = validate_mapping_plan(plan([row]))
+        self.assertIn("MAP-057", {x["code"] for x in result["issues"]})
 
     def test_many_to_one_is_fail_closed(self):
         value = plan()

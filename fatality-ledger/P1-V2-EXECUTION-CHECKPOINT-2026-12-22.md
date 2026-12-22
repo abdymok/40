@@ -8,6 +8,18 @@ Detailed scope and limits are recorded in `fatality-ledger/p1-audit/MIGRATION-AP
 
 This is a synthetic prototype only. It is not a production storage adapter. SQLite triggers can be bypassed by an administrator; the hash chain detects the tested tampering but is not a signed/external audit anchor. Production authorization, revocation, backup/restore, crash recovery, concurrency/load behavior, actor identity, and D/A/P non-mutation at the actual operation/service boundary remain NOT_RUN. No production data was imported or changed.
 
+## 22 December update — mapping plan independently matched to pinned field census
+
+In GitHub Actions run #2649 (\`50978172215\`), the mapping field-inventory verifier passed **9/9 checks** against the exact field census emitted by the same pinned preflight run:
+- Census byte SHA-256 matched exactly: \`b5ff0eb2002132d4d55db72d7b60283e7a2eb08abdc14ef1c1feb2447ae6d53b\`.
+- Source commit and path matched the plan's exact pin.
+- All 50 mapping templates matched all 50 census templates; no missing or extra paths.
+- All 50 mapping rows covered the census exactly once.
+- Family totals matched: 33 incident templates / 291 records; 9 revision templates / 375 records; 8 source templates / 866 records.
+- Census structure, occurrence/null counts and value-type totals were internally consistent; no raw source values were copied.
+
+The 50-row plan remains 16 BLOCKED and 34 PROVISIONAL; no row is confirmed, no target field is frozen, cardinality remains undetermined, and mapping execution remains NOT_RUN. This closes source-inventory coverage only, not target resolution or migration approval.
+
 ## 22 December update — pinned whole-dataset source preflight (latest run)
 
 GitHub Actions push run #2625 (`50977392036`) passed **all 59 workflow steps**, with no failures or skipped steps. The dedicated read-only migration preflight executed and uploaded artifact `p1-v2-read-only-migration-preflight` (ID `17512769426`, 188,609 bytes). Pull-request run #2626 also completed successfully; its branch-gated steps are intentionally executed in the push run.
@@ -22,7 +34,7 @@ The artifact also contains a value-free legacy field census: 50 aggregate field 
 
 The engine pins its own source files and execution configuration, emits the preservation manifest and summaries outside the repository, and verifies that the working-tree status is unchanged during the run. This establishes a reproducible, pinned source-preservation preflight. It is **not** a v2 transformation, storage proof, production-operation test, or migration certification. The v2 schema registry remains PROPOSED and the transformation remains NOT_RUN.
 
-Next gate: implement an isolated append-only persistence prototype and adversarial tests (insert, attempted update/delete, predecessor preservation, rollback and deterministic replay). This will remain synthetic until a v2 storage/service contract is frozen; it must not be represented as proof about a production service that does not yet exist.
+The isolated append-only SQLite prototype and nine adversarial tests are now implemented and passed in run #2649. The next storage gate is independent review of the prototype's contract limits, followed by a real v2 service/storage contract; production storage integrity remains NOT_RUN.
 
 # P1 v2 execution checkpoint — 22 December 2026
 

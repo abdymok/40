@@ -1,6 +1,6 @@
 # Latest authoritative gate state — 22 December 2026, full validation restored
 
-Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 remains draft/open/unmerged; subsequent checkpoint/register edits are documentation-only.
+Validated code/test head: `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. PR #384 remains draft/open/unmerged; subsequent checkpoint/register edits are documentation-only.
 
 | Gate | Current state | Evidence / next action |
 |---|---|---|
@@ -18,7 +18,7 @@ Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 re
 - No IDs allocated and no P target records generated. `p_contribution` remains blocked.
 - Maintainer approval is required for the proposed series ID, separate UUIDv4 allocation manifests, pinned row-ordinal identity rule and source-row disposition/transition semantics.
 - The approximate `≈80` anchor, two withdrawn anchors, non-additive 525→557 summary and withdrawn 495→499 row are not candidate records. The 80→81 and 192→192 transitions remain blocked.
-- This is a proposal only; the frozen schema and 29 approved writers remain unchanged. The 22 December inventory regression tests are in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`; they validate the audit CSV's structure and arithmetic, not P-record construction or migration. A separate read-only endpoint candidate matrix lists numeric matches for all 203 transitions; it does not resolve identities or choose graph edges.
+- This is a proposal only; the frozen schema and 29 approved writers remain unchanged. The 22 December inventory regression tests are in code/test commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`; they validate the audit CSV's structure and arithmetic, not P-record construction or migration. A separate read-only endpoint candidate matrix lists numeric matches for all 203 transitions; it does not resolve identities or choose graph edges. The matrix shows one row with no numeric from-total match (80→81), 21 rows with multiple numeric candidates, and a 192→192 row with a later numeric match at source row 222 but no earlier predecessor. Source-row order is not chronology.
 
 ## Latest verified evidence
 
@@ -27,10 +27,10 @@ Validated code/test head: `661af52456fc74b6a2829f9d73c18bd5bb5b6569`. PR #384 re
 - Compatibility tally: 22 compatible, 19 not applicable, 1 not tested. The single not-tested item is full-output acceptance; it is not a report-acceptance PASS.
 - Ladder v2 preview: data-contract and browser checks PASS.
 - Black Square v2 preview: data/build and browser/touch checks PASS.
-- Full push validation #3751: SUCCESS, 122/122 steps, zero failures.
-- PR validation #3752: SUCCESS, 65 executed steps passed, 55 conditional skips, zero failures.
-- GitLab backup #8711: SUCCESS.
-- The stale report-generation test assertion was corrected without weakening validation; the 22 December P inventory regression tests were added in commit `661af52456fc74b6a2829f9d73c18bd5bb5b6569`.
+- Full push validation #3757: SUCCESS, 122/122 steps, zero failures.
+- PR validation #3758: SUCCESS, 65 executed steps passed, 55 conditional skips, zero failures.
+- GitLab backup #8714: SUCCESS.
+- The P inventory regression and endpoint-matrix tests are in commit `a6e4b63e0e5c2e7b6306d5c4601ef8a15fd6ff5c`. An earlier test expectation failed in #3755 and was corrected; the full validation now passes without weakened checks.
 - Source versions=0; claim-source links=0. URL-only sources remain metadata-only.
 - D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
 - No production writes, canonical ledger mutation, D/A/P change, public export change, consumer production release, PR merge or certification.

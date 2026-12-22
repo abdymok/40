@@ -159,10 +159,12 @@ def _revision_population_errors(report: dict[str, Any]) -> list[str]:
     if totals.get("coverage_reconciled") is not True:
         errors.append("RPT-03 must explicitly state that source revision coverage is reconciled")
 
-    actual_status_counts = {}
+    status_values = ("confirmed", "provisional", "blocked", "unmapped")
+    actual_status_counts = {status: 0 for status in status_values}
     for row in rows:
         status = row.get("mapping_status") if isinstance(row, dict) else None
-        actual_status_counts[status] = actual_status_counts.get(status, 0) + 1
+        if status in actual_status_counts:
+            actual_status_counts[status] += 1
     declared_status_counts = totals.get("non_initial_rows_by_mapping_status")
     if not isinstance(declared_status_counts, dict) or declared_status_counts != actual_status_counts:
         errors.append("RPT-03 mapping-status totals do not match its revision rows")

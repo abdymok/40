@@ -94,13 +94,16 @@ from scripts.p1_v2_append_only_store_prototype import AppendOnlySQLiteStore, ZER
 store = AppendOnlySQLiteStore(sys.argv[1])
 store.connection.execute("BEGIN IMMEDIATE")
 store.connection.execute(
-    """ + '"""' + """INSERT INTO event_log
+    '''INSERT INTO event_log
        (sequence, event_id, record_type, record_id, payload_json,
         previous_event_hash, event_hash)
-       VALUES (1, 'uncommitted-event', 'claim',
-               'clm_00000000-0000-4000-8000-000000000102',
-               '{}', ?, '""" + "f" * 64 + """')""" + """,
-    (ZERO_HASH,),
+       VALUES (1, ?, 'claim', ?, '{}', ?, ?)''',
+    (
+        "uncommitted-event",
+        "clm_00000000-0000-4000-8000-000000000102",
+        ZERO_HASH,
+        "f" * 64,
+    ),
 )
 os._exit(0)
 """

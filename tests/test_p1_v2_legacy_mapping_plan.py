@@ -236,12 +236,14 @@ class LegacyMappingPlanTests(unittest.TestCase):
         value = plan()
         row = value["mappings"][0]
         row.update({
+            "source_record_family": "source",
             "source_pointer_template": "/published_at",
             "candidate_target_record_family": "timing_assertion",
             "candidate_target_field": None,
             "target_field_rule": "source_date_to_timing_assertion.date_value; source_datetime_to_timing_assertion.datetime_value",
             "justification": "Branch by exact source type; preserve null; infer no midnight or timezone.",
         })
+        value["source_field_templates"][0]["source_record_family"] = "source"
         value["source_field_templates"][0]["source_pointer_template"] = "/published_at"
         result = validate_mapping_plan(value)
         self.assertEqual(result["state"], "PASS", result["issues"])

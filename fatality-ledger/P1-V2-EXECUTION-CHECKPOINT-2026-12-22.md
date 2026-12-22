@@ -1,5 +1,22 @@
 # P1 v2 execution checkpoint — 22 December 2026
 
+## 22 December update — isolated read-only source preflight executed
+
+The maintainer's “go for it” authorized the narrowly scoped read-only preflight on an isolated, pinned source copy only. It did not authorize a v2 transformation, production write, canonical edit, PR merge or release.
+
+GitHub Actions run #2593 (`50974351350`) passed all 57 workflow steps. The new preflight engine ran against:
+- Legacy source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` (current-main snapshot).
+- Separate audit/contract commit `a9651a7f14cd477e4e11c162e2500a02a249738c`.
+
+Result: PASS, 18/18 checks, zero failures. It independently verified 291 incident identities, D=666, 866 unique source IDs, 375 unique revision IDs, 752 revision-to-source links, JSON/CSV incident and D parity, and the required P1 crosswalk row populations. The P609→P616 itemized increment is +7; the separately disputed third Sloviansk claim remains excluded. A remains NOT_COMPUTED; cumulative historical P remains PARTIAL.
+
+The run emitted an external-to-repository record-preservation manifest with one canonical digest per legacy incident, plus JSON and Markdown preflight summaries. Artifact: `p1-v2-read-only-migration-preflight`, ID `17512136453`. The workflow checked that the repository working tree was unchanged and wrote outputs only under the runner's temporary directory.
+
+A first full run (#2589) correctly failed closed because the initial P exclusion predicate misread the accepted two-death row as the disputed third claim. The crosswalk was inspected, the predicate was corrected to test the separate `excluded_pending_corroboration` row, and the complete rerun passed. The failure and correction are preserved in CI history.
+
+Scope boundary: this is source-preservation preflight, not a v2 transformation or full migration dry run. It does not emit target v2 records, prove v2 storage append-only behavior, complete the ten production reports, certify A, or establish authorization/revocation and rollback at a storage/service boundary. Those remain blocked pending exact schema freeze and implementation review.
+
+
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 

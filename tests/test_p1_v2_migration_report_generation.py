@@ -51,8 +51,13 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertEqual(exceptions["row_count"], 11)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
-            self.assertIn("57 source revisions remain", revision_issue["unknown_or_conflict"])
+            self.assertIn("57-row gap register", revision_issue["unknown_or_conflict"])
             self.assertIn("249 initial rows", revision_issue["unknown_or_conflict"])
+            self.assertTrue(any("REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv" in ref
+                                for ref in revision_issue["evidence_refs"]))
+            source_pins = next(r for r in reports if r["report_type"] == "source_pin_report")
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv"
+                                for r in source_pins["rows"]))
             self.assertEqual(result["validation_state"], "PASS", result["issues"])
             self.assertEqual(result["migration_gate"], "BLOCKED")
             self.assertEqual(result["source_pin_verification"], "VERIFIED")

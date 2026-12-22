@@ -47,3 +47,8 @@ The pinned snapshot has one unique legacy source ID per embedded source object, 
 Do not merge records solely because URLs appear similar. Do not generate source IDs or target records during this read-only analysis.
 
 No mapping is executed, no v2 source record is generated, and no production data is changed.
+
+
+## Publication-time reconciliation — Decision 128 (22 Dec 2026)
+
+The maintainer-approved date-versus-datetime preservation rule is implemented at the legacy-capture layer, not as direct creation of a `timing_assertion`. The legacy `published_at` values are preserved with exact presence state and raw token provenance in `source.legacy_field_captures`, with date-versus-datetime kind retained from the exact source value. This is required by the earlier approved Decision 128: normalized publication time is claim-only and requires a `publication_time` claim, a linked `timing_assertion`, and exact source-version evidence links/locators. A legacy timestamp alone cannot manufacture that evidence chain. No midnight, timezone or precision is inferred; no timing assertion is created by this mapping row.

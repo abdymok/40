@@ -1,6 +1,6 @@
 # P1 v2 migration contract — proposed decision and implementation boundary
 
-**Status:** Draft for maintainer review. No v2 schema, canonical migration, adjudication, validator change or publication is authorized by this document.  
+**Status:** MIGRATION CONTRACT APPROVED BY MAINTAINER ON 21 DECEMBER 2026. This approves the preservation, D/A/P separation, evidence constraints, prohibited-inference rules, required reports/fixtures and separate approval gates below. It does not freeze the exact v2 schema, approve the P1 decision record/addendum, authorize production migration, canonical edits, PR merge or release.  
 **Prepared:** 21 December 2026  
 **Scope:** Contract for preserving the fatality register's evidence, current scope adjudication and historical public-minimum record during a future v2 migration.  
 **Related work:** P1 decision record; proposed decision-record addendum; P1 schema-v2 design; partial-inclusion audit and 421→609 carry-forward; event-date correction audit; initial-record source-review closeout.
@@ -13,7 +13,7 @@ The governing rule is:
 
 > Migration may normalize the representation of evidence and decisions; it must not manufacture evidence, adjudication or historical publication membership.
 
-This is a proposed contract, not an approval of the underlying P1 decision record, its proposed addendum, the v2 schema design or any individual scope decision.
+The contract's preservation and migration-boundary requirements were approved by the maintainer on 21 December 2026 as recorded in §12. That approval does not approve the underlying P1 decision record or its proposed addendum, freeze the exact v2 schema, adjudicate any individual scope decision, or authorize production migration.
 
 ## 2. Three independent measures
 
@@ -286,7 +286,7 @@ Validators must be divided into distinct classes:
 The work must proceed through separate approvals:
 
 1. **Approve the P1 decision record and proposed addendum** (or record explicit amendments). This is not implied by approval of this contract.
-2. **Approve this migration contract's preservation, representation and prohibited-inference rules.**
+2. **Approved 21 December 2026:** this migration contract's preservation, representation and prohibited-inference rules.
 3. **Approve the exact v2 schema and sidecar design**, including identifiers, nullability, versioning and compatibility.
 4. **Complete and review read-only migration reports and dry-run fixtures.**
 5. **Approve a migration plan** with a reversible snapshot and exact source pin.
@@ -302,18 +302,32 @@ The work must proceed through separate approvals:
 - Do not calculate or publish a certified v2 A.
 - Do not rewrite historical P checkpoints or change D/A/P totals.
 - Do not regenerate the dashboard, chronology, Ladder or Black Square.
-- Do not merge PR #382 or treat its proposed addendum as approved merely because this contract exists.
+- Do not merge PR #382, PR #383 or PR #384. Approval of this contract does not approve the P1 decision-record addendum or either implementation PR.
 - Do not move or delete existing public export paths.
 
-## 11. Open maintainer decisions
+## 11. Maintainer decision status
 
-The following questions require explicit approval or amendment:
+The six contract decisions below were approved by the maintainer on 21 December 2026. Their approval closes the contract questions only; it does not approve the P1 decision-record addendum, exact v2 schema freeze, production migration, canonical edits, PR merges or publication.
 
-1. Adopt the preservation requirements in sections 2–3?
-2. Adopt the three-layer separation and explicit allocation model in section 4?
-3. Adopt the P1 evidence constraints in section 5 as migration inputs, including P=39/14 for the nine candidates and the two historical P indeterminacies?
-4. Adopt the prohibited-inference list in section 7 as hard migration constraints?
-5. Require all ten reports and the minimum dry-run fixtures in section 8 before any canonical migration?
-6. Keep schema, read-only audit, migration, validator and release work as separate approval gates?
+1. **APPROVED:** preservation requirements in sections 2–3, including lossless evidence/provenance and immutable historical publication membership.
+2. **APPROVED:** the three-layer D/A/P separation and explicit accepted/excluded/pending allocation model in section 4.
+3. **APPROVED:** P1 evidence constraints in section 5, including nine candidates (D=53), eight partial and one fully included (Nova Vodolaha), P=39/14 split, two historical P-membership indeterminacies, and the separate Kyiv attribution exception.
+4. **APPROVED:** all prohibited-inference rules in section 7 as hard migration constraints; unknowns remain unresolved and migration must stop for human review rather than guess.
+5. **APPROVED:** all ten reports and minimum dry-run fixtures in section 8 are mandatory before any canonical migration.
+6. **APPROVED:** audit, schema, migration, validator, reconciliation and release remain separate approval gates.
 
-**Until these questions are answered, this document remains a proposal. It does not approve the P1 addendum, certify A, authorize schema implementation, authorize migration or authorize publication.**
+The P1 decision record/addendum and exact v2 schema remain subject to their own approval processes. No production migration, canonical record edit, D/A/P change, merge of PR #383/#384 or release is authorized.
+
+
+## 12. Maintainer approval record — 21 December 2026
+
+The maintainer explicitly approved the six contract decisions listed in §11 in the project conversation on 21 December 2026:
+
+- lossless preservation of incident identity, evidence, source/revision provenance and historical publication facts;
+- strict separation of documented deaths (D), currently accepted contribution (A) and historical public minimum (P), with append-only P checkpoints;
+- explicit accepted/excluded/pending scope allocation, without manufacturing victim identities or forcing incomplete partitions;
+- the reviewed P1 inputs: nine export candidates with D=53, eight partial and one fully included (Nova Vodolaha), P-included portions totaling 39 and 14 remaining outside P through the P=609 checkpoint; two P-membership indeterminacies remain indeterminate, and the Kyiv Sviatoshynsky attribution exception remains distinct;
+- all prohibited-inference rules as hard constraints, with unknown/pending/indeterminate values preserved and human review required rather than guessing;
+- all ten migration reports and the specified minimum dry-run fixtures as mandatory; audit, schema, migration, validator, reconciliation and release are separate gates.
+
+This approval does not approve the P1 decision record/addendum, freeze the exact v2 schema, authorize implementation against production, authorize any canonical record or D/A/P change, authorize merge of PR #383 or #384, or authorize public release. Both PRs remain open and draft. The production register, historical checkpoints and public outputs must remain unchanged until the relevant separate approvals and release gates are satisfied.

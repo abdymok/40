@@ -4,7 +4,7 @@
 **Prior review outcome:** Credis PASS received 22 December 2026 at 08:47:32 Kyiv time (06:47:32 UTC).  
 **Prior review record:** `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-CREDIS-2026-12-22.md`.  
 **Prior scope:** the five bounded items in the earlier delta package (318-row status/note-only map update; schema/report/digest completeness; 48 residual-row preservation; P609→P616 bridge; ten blocked reports and synthetic results). Do not repeat that review.  
-**Current PR branch head:** `4d6176d479ca55f3b0130c3aab25425a2d6c5585`.  
+**Current PR branch head:** `c0bca97694398bd6176b5359b46419604ce73a81`.  
 **Pre-response branch head:** `ba5f9180569866bff3c8c36a85d3d7c19555e597` (the commit immediately preceding the commit that records Credis's PASS).  
 **Scope:** material design, schema, mapping, preservation and validation changes made after the PASS. This package is not an authorization request.
 
@@ -96,13 +96,13 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 - Pull-request validation #3311 (run ID `51023475271`): PASS, 48 executed steps passed; 43 conditional steps skipped.
 - GitLab backup #8423 (run ID `51023462809`): PASS.
 - Latest full-run artifacts:
-  - blocked ten-report set: `17532408257`;
-  - report schema fixtures: `17533300076`;
-  - 70-scenario acceptance results: `17531822705`;
-  - bounded validation report: `17532870800`;
-  - exact revision raw-token capture: `17532885766`;
-  - Black Square r3 compatibility: `17531384190`;
-  - read-only migration preflight: `17531967568`.
+  - blocked ten-report set: `17532516982`;
+  - report schema fixtures: `17532746238`;
+  - 70-scenario acceptance results: `17531733567`;
+  - bounded validation report: `17533315393`;
+  - exact revision raw-token capture: `17532636637`;
+  - Black Square r3 compatibility: `17532024674`;
+  - read-only migration preflight: `17533161603`.
 
 ### Exact source and proposal blobs
 
@@ -126,6 +126,7 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 | Six-row residual evidence review | `d7959353fe1d71dfc0c392ec16e395c621287df3` |
 | Issue error-catalogue reconciliation | `64d829d44eada9c49f3610802ff3583e4d99c153` |
 | Source identity/publication-time analysis | `ba8afb0262e050e806ea681b91550e7d885c1ea6` |
+| Revision mapping candidates and proposed annotation-ID policy | `f6b71139b368c67ffb0b6fd1af7e78c444f47599` |
 | Source mapping candidates | `b70ba342d62afc37bf903c5c8f1d42bb61145d71` |
 | Legacy field mapping readiness | `c171fbfbe22ea0f20370066f5c113f20bd9abb52` |
 

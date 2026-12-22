@@ -28,7 +28,7 @@ def make_reports():
         "revision_map_report": [build_row("revision")],
         "null_effective_date_report": [build_row("nullDate")],
         "partial_inclusion_report": [build_row("partial")],
-        "historical_p_inventory_report": [build_row("pCheckpoint"), build_row("pComponent")],
+        "historical_p_inventory_report": [build_row("pCheckpoint", "row-P-checkpoint"), build_row("pComponent", "row-P-component")],
         "indeterminacy_exception_report": [build_row("issue")],
         "delayed_death_timing_report": [build_row("timing")],
         "before_after_arithmetic_report": [],

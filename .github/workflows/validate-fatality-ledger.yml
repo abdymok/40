@@ -35,6 +35,8 @@ on:
       - 'tests/test_p1_v2_append_only_snapshot_semantics.py'
       - 'scripts/check_legacy_dataset_reference_integrity.py'
       - 'tests/test_legacy_dataset_reference_integrity.py'
+      - 'scripts/p1_v2_read_only_migration_preflight.py'
+      - 'tests/test_p1_v2_read_only_migration_preflight.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'scripts/check_p1_v2_schema_meta_validation.py'

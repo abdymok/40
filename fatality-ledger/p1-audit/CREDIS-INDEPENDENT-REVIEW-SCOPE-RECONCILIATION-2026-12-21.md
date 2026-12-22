@@ -105,3 +105,33 @@ Decision 156 freezes RFC 6901 JSON Pointer for source/target mapping paths. The 
 ## 14. Decision 157 — shared issue/vocabulary schema delta
 
 The shared infrastructure schema has now been tightened to five strict issue-event kinds/payloads, immutable vocabulary entries and exact release-manifest membership. Twelve synthetic fixtures have been aligned. This is new field-level specification work outside the original A–D review; the Credis review is not being repeated. All fixtures remain NOT_RUN and no runtime/production validation is claimed.
+
+
+## 15. Post-review delta — 22 December 2026 (new review scope only)
+
+The original A–D review remains closed and accepted as reported. It must not be repeated. The following work was added after the pinned review set and is a distinct, not-yet-reviewed delta:
+
+- Decisions 156–159: RFC 6901 JSON Pointer field-path grammar; strict issue-event and vocabulary-release contracts; RFC 8785 JCS/SHA-256 digest profile; and explicit digest-profile identity in records/schemas/reports.
+- Eight proposed Draft 2020-12 JSON Schema files, with 44 internal references checked and no broken or external references.
+- A machine-readable family registry covering 27 ledger families, two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches; 29 record-family contracts are checked for required primary IDs, record type/version and closed-object policy.
+- Bounded semantic and structural runners integrated into CI, including typed references, cross-record resolution, source/claim/identity lineage, append-only snapshot comparisons, synthetic D/A/P non-mutation checks, schema meta-validation and validation-run report generation.
+- Updated closure-gap assessment distinguishing actual bounded execution from whole-history and production gates.
+
+### Exact review pins
+
+- Latest branch/documentation checkpoint: commit `89e70430d465d6651dee66cf90b7b279e5abec51` (checkpoint update; validation run pending at time of this note).
+- Latest fully verified evidence before that documentation-only checkpoint: commit `14c21290a733545051ae644bd178486e554a6f78`.
+- GitHub Actions validation run #2360: passed.
+- GitLab backup run #7865: passed.
+- Validation artifact ID `17505657418`; SHA-256 `e29feb008303820e55153e80b694b77f00b2a51445bda2766ae1d46d7c31656b`.
+
+### Requested independent delta review
+
+Review only the post-A–D additions listed above and the updated closure-gap assessment. In particular:
+
+1. Confirm the Decisions 156–159 additions are internally consistent with the approved evidence, provenance and append-only boundaries.
+2. Review the completeness and correctness of the proposed field-level/schema contracts, especially issue/vocabulary event chains, immutable vocabulary releases, typed references and digest preimages.
+3. Assess whether the bounded checker outcomes and fixture classifications are represented accurately, including PASS, REJECT, BLOCKED, excluded and NOT_RUN distinctions.
+4. Identify material omissions or contradictions in the revised closure gates and confirm whether the remaining whole-history, production-persistence, operation-level D/A/P, migration and release gates are correctly stated.
+
+Do not re-review the original A–D artifacts or ask the reviewer to repeat the same assessment. This is a focused delta review, not a request to certify production readiness, approve migration, change D/A/P, merge either PR or authorize release. No response to this delta has yet been received; the review remains pending.

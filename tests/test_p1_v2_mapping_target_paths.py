@@ -22,8 +22,8 @@ class MappingTargetPathTests(unittest.TestCase):
         registry_raw = json.dumps(registry, separators=(",", ":")).encode()
         path = "fatality-ledger/schemas/incident.schema.json"
         plan = {
-            "target_schema_registry_pin": {"status": "PROPOSED", "blob_sha": git_blob_sha1(registry_raw)},
-            "target_schema_file_pins": [{"path": path, "blob_sha": git_blob_sha1(raw), "status": "PROPOSED"}],
+            "target_schema_registry_pin": {"status": "FROZEN", "blob_sha": git_blob_sha1(registry_raw)},
+            "target_schema_file_pins": [{"path": path, "blob_sha": git_blob_sha1(raw), "status": "FROZEN"}],
             "mappings": [{
                 "mapping_id": "MAP-001",
                 "candidate_target_record_family": "incident",

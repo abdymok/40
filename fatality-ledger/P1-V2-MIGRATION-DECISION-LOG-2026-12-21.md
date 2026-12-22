@@ -128,3 +128,17 @@ Approve setting v2 record creation time from the actual UTC migration-transactio
 
 **Boundary for Decisions 7–10:** These approvals settle design defaults only. They do not authorize production ID allocation, target-record generation, migration execution, canonical-ledger changes, PR merge, schema freeze, release or publication.
 
+
+
+## Decision 11 — residual revision disposition in migration review register
+
+**Status: APPROVED by maintainer, 22 December 2026. Review-register scope only.**
+
+Approve applying the 48 proposed dispositions in `p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv` to the migration review register:
+
+- 42 initial-history rows are preserved as initial records without semantic revision classification.
+- Six later revisions retain the proposed row-level dispositions: two same-incident toll updates, two delayed deaths under their original incident dates, one same-incident recovery reconciliation, and one site-attribution/manual-type-review case.
+
+The proposal CSV records `MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY` for all 48 rows. The detailed approval boundary and validation requirements are in `p1-audit/RESIDUAL-REVISION-DISPOSITION-APPROVAL-2026-12-22.md`.
+
+**Boundary:** This approval applies only to the migration review register. It does not change the canonical source register, canonical ledger, incident records, source records or revision history. It does not change D, A or P, allocate production IDs, generate target records, authorize migration, freeze schemas, merge a PR, release or publish. All 48 source-register status fields remain `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION`. The nine event-date corrections remain separate.

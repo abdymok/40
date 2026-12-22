@@ -1048,3 +1048,9 @@ No-repeat instruction: the semantic review is now closed for the exact catalog s
 - Commits: validator hardening `0edbf7a43da31f46bd0d74413c3647c67466be94`; test additions `27254880ef6f32baf72bc25f31a3b9b23c8b120f`; initialization correction `288e9d68e98c821d9c343527877e0103188d012d`.
 - Validation is pending for head `288e9d68e98c821d9c343527877e0103188d012d`. Do not treat this change as PASS until the push and PR workflows complete successfully.
 - This closes a reference-format weakness only. It does not prove that every cited commit/path exists, that an external source has been preserved, or that any mapping is approved. Those require the pinned artifacts, actual source-version evidence where available, and explicit maintainer decisions.
+
+### Evidence-reference negative control extension
+
+- Added one further negative test proving that a source-evidence commit different from the pinned legacy source commit is rejected (`TSC-017`).
+- Latest code/test head: `7e91edb0dd959a60060a3c3e5f205e01c8f3f878`.
+- The workflow lookup has not yet returned a run for this latest head. Validation status remains PENDING; no PASS is claimed.

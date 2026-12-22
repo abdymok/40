@@ -2,7 +2,7 @@
 
 This block supersedes earlier status statements in this file where they conflict. Historical entries are retained as an audit trail.
 
-Current branch/PR head: `7039ceb2872b54c54c7a4104c8e00386158dabfb`. PR #384 remains draft, open and unmerged.
+Code/test evidence head: `7039ceb2872b54c54c7a4104c8e00386158dabfb`. The checkpoint/register documentation updates are committed at `f062b4339881fe1d2cd7ebc6512b3390b7a65878` and `7746d5bcb9fa832da38d9873ca90527136faa8c7`; these are documentation-only changes. PR #384 remains draft, open and unmerged.
 
 ### Verified candidate and consumer work
 - Candidate generation workflow #24: SUCCESS; artifact ID `17552269165`, bundle `p1-v2-candidate-records-and-reports-2026-12-22` (expires 21 January 2027). Run: https://github.com/abdymok/40/actions/runs/51074551699.

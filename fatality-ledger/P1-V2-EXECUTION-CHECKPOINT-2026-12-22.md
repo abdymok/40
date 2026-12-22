@@ -1,3 +1,19 @@
+## Current consolidated status — 22 December 2026
+
+This status supersedes earlier provisional G1 notes below. The branch head is `c57779cd28f3a0727f93f70f453771babb7ff6cf`.
+
+- Canonical writer policy: APPROVED and implemented; 16 projection groups have one canonical writer each. Nested duplicate paths are no-write assertions; 2 collection expansions are expansion-only; 2 parent-array rows are grouping assertions.
+- Embedded `supports` labels: source-record ownership APPROVED. LMAP-031/032 are ASSERT_ONLY; LMAP-048/049 are the sole source writers.
+- Source-version policy: APPROVED and implemented. Metadata-only sources keep `current_version_id=null`; every `source_version` requires a preserved-copy locator, 64-character digest and capture timestamp; a URL alone is insufficient; claim-source links require a source-version ID.
+- Synthetic fixture packs were aligned: 95 source-version fixture records now carry synthetic-only preserved-copy evidence. The fixture-wide validator checks all packs and has a negative test for missing copy evidence.
+- Core schema pin in the mapping plan updated to schema commit `c42fe83fc417b989e7ff91fc4f14891aa3f41335`, blob `c50d234529bbbd1c1a6094a2e7056870a02655fd`.
+- Latest PR validation #3496: PASS. GitLab backup #8536: SUCCESS. Full push #3495 remains in progress at the Chromium installation step; no full-push PASS is claimed.
+- All 50 mappings remain PROVISIONAL. No IDs allocated, no target v2 records generated, no production migration, no canonical ledger mutation, no D/A/P change, no schema freeze or PR merge.
+
+Next bounded task: prepare the target-specific transformation specification and pinned test/evidence reference package for the 29 canonical field-writing rows. Then request one independent semantic delta review and explicit per-field approval. Do not repeat the completed raw captures, 70-scenario suite, pointer audit, projection-collision work or source-version policy tests absent a changed input or contract.
+
+---
+
 ## Current authoritative correction — 22 December 2026
 
 This block supersedes any earlier status text in this checkpoint that says Decisions 7–10 are unapproved, or that describes earlier validation runs as the latest.

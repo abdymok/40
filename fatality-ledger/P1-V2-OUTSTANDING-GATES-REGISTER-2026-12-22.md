@@ -80,15 +80,15 @@ Proceed through G1 only where the exact field/cardinality decision is supported;
 
 The authoritative row-by-row working index is `fatality-ledger/P1-V2-FIELD-MAPPING-DISPOSITION-REGISTER-2026-12-22.md`. It covers all 50 proposed mappings and must be updated in place; do not recreate the inventory in another document.
 
-- LMAP-031/032 remain incident-level raw captures at the original nested source pointers. Both incident and source schemas allow raw support-label captures in their respective contexts. This is not a target-pointer failure; semantic ownership is still open. Regression tests pin the current incident-level proposal and the distinct source-family mappings LMAP-048/049. No dual-write and no evidence-link interpretation.
+- Support-label ownership is CLOSED: LMAP-031/032 are no-write nested provenance assertions; LMAP-048/049 are the sole canonical writers on source records. No dual-write or evidence-link interpretation.
 - Exact 375-row revision raw-token capture is complete (3,000 captures, 2,682 digests, 318 absent `revision_type` tokens). Do not repeat without a source-pin/extractor change.
 - 70 synthetic migration acceptance scenarios, 50 structural pointer checks, cardinality checks and Black Square r3 browser/touch baseline have already passed on prior full runs. Do not rerun just to reconfirm; rerun only when the relevant code, inputs or acceptance contract changes.
 - Latest allocator hardening full push #3422 PASS, PR #3423 PASS, GitLab backup #8493 SUCCESS. Later support-ownership regression tests passed PR validation #3430 and backup #8499 at `934a0419e4199d9e8694d38a4d7f2039e1fd3720`. The 50-row disposition register and latest checkpoint notes are documentation-only additions after that validated code head.
 - The approved UUIDv4 incident-ID and UUIDv5 source/revision identity policies remain design approvals only. The 291-incident and 866-source crosswalks contain no target IDs. No allocation or target generation is authorized by these notes.
-- Source-version policy is not frozen: metadata-only legacy source objects do not establish captured external content. The conservative candidate is `current_version_id=null` and no `source_version` until a verified copy/content snapshot exists; do not turn a URL or `published_at` into a source version.
+- Source-version policy is APPROVED and encoded: metadata-only sources retain `current_version_id=null`; a source version requires a preserved copy, locator, 64-character digest and capture timestamp; a URL alone is insufficient. Claim-source links require a real source-version ID.
 - D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
 
-Immediate G1 sequence: (1) exact-token capture for remaining incident/source field templates; (2) field-specific synthetic transform tests; (3) resolve the support-label owner and source-version/evidence-link rules; (4) construct the target-specific evidence/test/approval package. Then obtain a bounded independent delta review. G3–G7 remain dependent on actual target output and separate authority.
+Immediate G1 sequence: (1) prepare the target-specific transformation specification and pinned test/evidence references for the 29 canonical field writers; (2) run the bounded mapping-plan validator and synthetic field-level tests; (3) request one independent semantic delta review; (4) obtain explicit per-field approval. Exact-token captures, 70 acceptance scenarios, pointer checks, projection policy and source-version policy are already closed; do not repeat them without changed inputs/contracts. G3–G7 remain dependent on actual target output and separate authority.
 
 
 ## Latest verified state and no-repeat update — 22 December 2026
@@ -97,7 +97,7 @@ Immediate G1 sequence: (1) exact-token capture for remaining incident/source fie
 - Latest exact incident/source capture artifact is `17538832295`, SHA-256 `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`. It includes strict validation of crosswalk source pins, status, declared cardinalities, original ordinals, identity equality and zero allocated IDs.
 - 291 incidents, 866 source objects, 16,357 exact token captures/digests. The 375-row revision raw-token capture is also already complete. Do not repeat either capture unless the pinned source or capture implementation changes.
 - The 50-row field mapping disposition register now includes candidate transformation families and existing test coverage. All 50 remain PROVISIONAL; the transformation DSL and schemas remain unfrozen.
-- Open G1 issues now explicitly include: source-family projection overlap (nested incident paths vs flattened source-family paths), embedded support-label ownership, target-specific `legacy_mapping` test/evidence/approval references, source-version/content policy, and the claim/source-version lineage required for event/publication timing assertions.
+- Open G1 issues now are: target-specific `legacy_mapping` transformation/test/evidence/approval references for the 29 canonical field writers; independent semantic review; and actual source-version/claim-source lineage only where exact content copies can be independently captured. Projection collisions, support-label ownership and the metadata-only source-version policy are closed.
 - No IDs or target records have been generated. D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED.
 
 

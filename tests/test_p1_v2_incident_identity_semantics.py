@@ -40,7 +40,7 @@ class IncidentIdentityContractTests(unittest.TestCase):
 
     def test_identity_decision_lineage_cannot_branch(self):
         records = [
-            {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_old", "decision_status": "superseded", "supersedes_decision_id": None},
+            {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_old", "decision_status": "accepted", "supersedes_decision_id": None},
             {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_new1", "decision_status": "accepted", "supersedes_decision_id": "iidc_old"},
             {"record_type": "incident_identity_decision", "incident_identity_decision_id": "iidc_new2", "decision_status": "accepted", "supersedes_decision_id": "iidc_old"},
         ]

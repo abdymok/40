@@ -52,6 +52,20 @@ def make_reports():
     rows["before_after_arithmetic_report"] = [d, a, p]
 
     totals = {
+        "revision_map_report": {
+            "initial_rows_accounted": 1,
+            "initial_rows_in_review_status_register": 1,
+            "initial_rows_in_residual_gap_register": 0,
+            "review_status_register_total": 2,
+            "residual_gap_register_total": 0,
+            "non_initial_rows_total": 1,
+            "non_initial_rows_in_review_status_register": 1,
+            "non_initial_rows_in_residual_gap_register": 0,
+            "non_initial_rows_by_mapping_status": {"confirmed": 1},
+            "event_date_corrections_separate_total": 0,
+            "source_revision_history_total": 2,
+            "coverage_reconciled": True,
+        },
         "historical_p_inventory_report": {"checkpoint_count": 1, "component_count": 1},
         "indeterminacy_exception_report": {"unresolved_count": 1},
         "before_after_arithmetic_report": {
@@ -182,6 +196,40 @@ class MigrationReportSetValidatorTests(unittest.TestCase):
             self.assertEqual(result["source_pin_verification"], "VERIFIED", result["issues"])
             self.assertEqual(result["validation_state"], "PASS", result["issues"])
             self.assertEqual(result["migration_gate"], "BLOCKED")
+
+    def test_revision_population_totals_are_cross_checked(self):
+        reports = make_reports()
+        result = validate_report_set(reports, self.schema)
+        self.assertEqual(result["validation_state"], "PASS", result["issues"])
+        reports[2]["totals"]["initial_rows_accounted"] = 2
+        result = validate_report_set(reports, self.schema)
+        self.assertTrue(any(item["code"] == "RPTSET-016" for item in result["issues"]))
+        self.assertGreater(result["semantic_error_count"], 0)
+        self.assertEqual(result["migration_gate"], "BLOCKED")
+
+    def test_residual_later_revision_rows_must_remain_blocked(self):
+        reports = make_reports()
+        revision = reports[2]
+        revision["rows"][0]["row_id"] = "REV-GAP-001"
+        revision["rows"][0]["mapping_status"] = "provisional"
+        revision["totals"].update({
+            "initial_rows_accounted": 1,
+            "initial_rows_in_review_status_register": 0,
+            "initial_rows_in_residual_gap_register": 1,
+            "review_status_register_total": 0,
+            "residual_gap_register_total": 2,
+            "non_initial_rows_total": 1,
+            "non_initial_rows_in_review_status_register": 0,
+            "non_initial_rows_in_residual_gap_register": 1,
+            "non_initial_rows_by_mapping_status": {"provisional": 1},
+            "source_revision_history_total": 2,
+        })
+        result = validate_report_set(reports, self.schema)
+        self.assertTrue(any(
+            item["code"] == "RPTSET-016" and "must remain blocked" in item["message"]
+            for item in result["issues"]
+        ))
+        self.assertEqual(result["migration_gate"], "BLOCKED")
 
     def test_gate_requires_complete_reports_acceptance_and_verified_pins(self):
         with tempfile.TemporaryDirectory() as temp:

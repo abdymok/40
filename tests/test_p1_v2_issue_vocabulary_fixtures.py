@@ -93,6 +93,23 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
         result = evaluate_fixture(f)
         self.assertIn("V2-ISS-003", {x["code"] for x in result["findings"]})
 
+    def test_event_kind_must_match_its_approved_payload_shape(self):
+        f = {
+            "id": "T8",
+            "expected": "REJECT",
+            "records": [
+                event(1, "opened", None, {
+                    "status": "under_review",
+                    "next_action": "Review evidence",
+                }),
+                vocab_entry("v1", "opened"),
+                manifest(["v1"]),
+            ],
+        }
+        result = evaluate_fixture(f)
+        self.assertEqual(result["actual"], "REJECT")
+        self.assertIn("V2-ISS-004", {x["code"] for x in result["findings"]})
+
     def test_duplicate_code_is_rejected(self):
         f = {
             "id": "T4",
@@ -141,8 +158,8 @@ class IssueVocabularySemanticFixtureTests(unittest.TestCase):
             self.skipTest("repository fixture pack is not present in this test environment")
         result, exit_code = run(path)
         self.assertEqual(exit_code, 0, json.dumps(result["mismatches"], indent=2))
-        self.assertEqual(result["fixtures_evaluated"], 14)
-        self.assertEqual(result["expected_outcomes_matched"], 14)
+        self.assertEqual(result["fixtures_evaluated"], 15)
+        self.assertEqual(result["expected_outcomes_matched"], 15)
         self.assertFalse(result["fixture_pack_execution_status_mutated"])
 
 

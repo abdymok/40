@@ -276,7 +276,142 @@
         "event_hash",
         "event_hash_profile"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "opened"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "materiality",
+                  "affected_gates",
+                  "unknown_or_conflict"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "open"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "triaged"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "next_action"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "under_review"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "evidence_added"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "evidence_refs_added"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "resolved"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "resolution_refs",
+                  "resolution_rationale"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "resolved"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "reopened"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "reopen_reason",
+                  "resolution_event_id"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "open"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "vocabulary_entry": {
       "type": "object",

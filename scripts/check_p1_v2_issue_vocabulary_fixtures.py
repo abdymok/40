@@ -19,6 +19,7 @@ ERROR_SEVERITY = {
     "V2-ISS-001": "error",
     "V2-ISS-002": "error",
     "V2-ISS-003": "error",
+    "V2-ISS-004": "error",
     "V2-VOC-001": "error",
     "V2-VOC-002": "error",
     "V2-VOC-003": "fatal",
@@ -42,6 +43,15 @@ def _typed_ref_key(ref: Any) -> tuple[str, str] | None:
     if isinstance(record_type, str) and isinstance(record_id, str):
         return record_type, record_id
     return None
+
+
+EVENT_CHANGE_CONTRACTS = {
+    "opened": ({"status", "materiality", "affected_gates", "unknown_or_conflict"}, "open"),
+    "triaged": ({"status", "next_action"}, "under_review"),
+    "evidence_added": ({"evidence_refs_added"}, None),
+    "resolved": ({"status", "resolution_refs", "resolution_rationale"}, "resolved"),
+    "reopened": ({"status", "reopen_reason", "resolution_event_id"}, "open"),
+}
 
 
 def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
@@ -121,6 +131,41 @@ def evaluate_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
                 "V2-VOC-001",
                 fixture_id,
                 f"Issue event kind {kind!r} is not active in its exact pinned vocabulary release {release_id!r}.",
+            ))
+
+    # Decision 157 binds each event kind to exactly its approved payload shape.
+    for event in events:
+        kind = event.get("event_kind")
+        change = event.get("change")
+        contract = EVENT_CHANGE_CONTRACTS.get(kind)
+        if contract is None or not isinstance(change, dict):
+            findings.append(_finding(
+                "V2-ISS-004", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} has an unknown event kind or non-object change payload.",
+            ))
+            continue
+        required_fields, required_status = contract
+        missing_fields = sorted(required_fields - set(change))
+        wrong_status = required_status is not None and change.get("status") != required_status
+        bad_evidence = False
+        if kind == "evidence_added":
+            refs = change.get("evidence_refs_added")
+            bad_evidence = (
+                not isinstance(refs, list)
+                or not refs
+                or any(_typed_ref_key(ref) is None for ref in refs)
+            )
+        if missing_fields or wrong_status or bad_evidence:
+            details = []
+            if missing_fields:
+                details.append(f"missing payload fields {missing_fields!r}")
+            if wrong_status:
+                details.append(f"status must be {required_status!r}")
+            if bad_evidence:
+                details.append("evidence_refs_added must contain one or more typed references")
+            findings.append(_finding(
+                "V2-ISS-004", fixture_id,
+                f"Issue event {event.get('issue_event_id')!r} ({kind!r}) violates its Decision 157 payload contract: " + "; ".join(details) + ".",
             ))
 
     # Check event sequence and predecessor chain independently per issue.

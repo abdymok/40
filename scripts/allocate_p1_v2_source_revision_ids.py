@@ -198,7 +198,7 @@ def build_manifests(
         "manifest_version": "1.0.0-allocated",
         "status": "ALLOCATED",
         "execution_status": "IDENTITY_ALLOCATED_ONLY",
-        "architecture": "one_v2_source_identity_per_legacy_source_object",
+        "architecture": "one_v2_source_identity_candidate_per_legacy_source_object",
         "identity_key_policy": "exact_legacy_source_id_string",
         "namespace": SOURCE_NAMESPACE,
         "target_id_allocation_authorized": True,

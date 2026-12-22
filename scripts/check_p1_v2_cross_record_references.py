@@ -33,6 +33,7 @@ def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str
     Multi-target object references remain handled by the typed-reference path.
     """
     result: dict[tuple[str, str], str] = {}
+    namespaces_by_prefix = {prefix: family for family, prefix in schema_namespaces(schema_dir).items()}
     for path in sorted(schema_dir.glob("*.schema.json")):
         schema = json.loads(path.read_text(encoding="utf-8"))
         for definition in schema.get("$defs", {}).values():
@@ -51,7 +52,7 @@ def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str
                     if isinstance(node, dict):
                         pattern = node.get("pattern")
                         if isinstance(pattern, str):
-                            match = re.match(r"^\\^([A-Za-z][A-Za-z0-9]*)_", pattern)
+                            match = re.match(r"^\^([A-Za-z][A-Za-z0-9]*)_", pattern)
                             if match:
                                 patterns.add(match.group(1) + "_")
                         for child in node.values():
@@ -64,7 +65,7 @@ def schema_fixed_reference_fields(schema_dir: Path) -> dict[tuple[str, str], str
                 collect(spec)
                 if len(patterns) == 1:
                     prefix = next(iter(patterns))
-                    target = next((name for name, ns in schema_namespaces(schema_dir).items() if ns == prefix), None)
+                    target = namespaces_by_prefix.get(prefix)
                     if target:
                         result[(family, field)] = target
     return result

@@ -745,3 +745,24 @@ After that verified checkpoint, the mapping proposal was conservatively refined:
 - All new candidates remain raw-preservation-only where specified. No transformations, target IDs, target records or canonical writes are authorized. Mapping-plan execution remains `NOT_RUN`; target generation remains false.
 
 The raw-preservation mapping refinement and its updated tests are newer than run #3157 and therefore await the next full CI result. Do not treat the 44 provisional rows as confirmed or executed.
+
+
+## Mapping candidate inventory and full CI checkpoint — 22 Dec 2026
+
+Latest validated code head before this checkpoint's documentation refresh: `8e8e9ed657fa0a567d5a5e6d4058a40ae21d5189`.
+- GitHub Actions push run #3173 passed 93/93 steps.
+- GitHub Actions PR validation run #3174 passed 91/91 steps.
+- GitLab backup #8334 succeeded.
+- The run included the 28-family registry, nine-schema meta-validation, incident entity and reference fixtures, 291-row crosswalk integrity check, append-only prototype consistency, mapping-plan tests, complete mapping-plan validator, pinned field inventory, 70 synthetic acceptance scenarios, blocked ten-report generation/validation and the existing browser/preflight checks.
+
+Current proposed mapping-plan inventory:
+- 50 source templates total.
+- 44 PROVISIONAL; six BLOCKED; zero CONFIRMED; zero explicit unmapped exceptions; zero EXECUTED.
+- All 44 provisional rows now name a candidate target record family; 42 name a candidate target field.
+- Twelve cardinalities remain `undetermined`; the remainder are proposed `one_to_one`.
+- Candidate field assignments are proposals only. They do not authorize transformation, target ID allocation, target record creation or production writes.
+- The six blocked templates are `incident:/incident_id`, `incident:/documented_deaths`, `incident:/scope_classification`, `incident:/evidence_classification`, `source:/supports` and `source:/supports/*`.
+
+The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. Nine incident fields are provisionally captured in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Source-family support labels remain blocked and are not converted into evidence links.
+
+The documentation refresh following run #3173 and the latest candidate-field additions are newer than that CI run; the next full run must verify the updated readiness report and checkpoint pins. PR #384 remains open, draft and unmerged. No target IDs have been allocated, no target v2 records have been generated, and no canonical or public data has been modified.

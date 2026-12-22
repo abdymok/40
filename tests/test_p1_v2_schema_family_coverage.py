@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.check_p1_v2_schema_family_coverage import evaluate_registry, run
+from scripts.check_p1_v2_schema_family_coverage import _family_contract_errors, evaluate_registry, run
 
 
 class SchemaFamilyCoverageTests(unittest.TestCase):
@@ -16,9 +16,36 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         self.assertEqual(result["migration_report_output_count"], 10)
         self.assertEqual(result["artifact_shape_count"], 2)
         self.assertEqual(result["schema_branches_checked"], 43)
+        self.assertEqual(result["family_contracts_checked"], 29)
+        self.assertEqual(result["family_contract_errors"], [])
         self.assertEqual(result["unique_registry_names"], 43)
         self.assertEqual(result["missing_or_unmapped_branches"], [])
         self.assertEqual(result["production_schema_approval"], "NOT_RUN")
+
+    def test_family_contract_rejects_wrong_schema_version_and_unrequired_primary_id(self):
+        schema = {
+            "$defs": {
+                "source": {
+                    "type": "object",
+                    "properties": {
+                        "record_type": {"const": "source"},
+                        "schema_version": {"const": "1.0"},
+                        "source_id": {"type": "string"},
+                    },
+                    "required": ["record_type", "schema_version"],
+                    "additionalProperties": True,
+                }
+            }
+        }
+        entry = {
+            "name": "source",
+            "location": "$defs",
+            "primary_id_field": "source_id",
+        }
+        errors = _family_contract_errors(schema, entry)
+        self.assertTrue(any("schema_version" in x for x in errors))
+        self.assertTrue(any("not required" in x for x in errors))
+        self.assertTrue(any("additionalProperties=false" in x for x in errors))
 
     def test_same_name_in_distinct_categories_is_allowed(self):
         registry = {

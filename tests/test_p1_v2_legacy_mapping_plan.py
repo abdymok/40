@@ -1,0 +1,175 @@
+import unittest
+
+from scripts.check_p1_v2_legacy_mapping_plan import validate_mapping_plan
+
+
+def plan(mappings=None):
+    return {
+        "mapping_plan_version": "0.1.0-proposed",
+        "status": "PROPOSED",
+        "execution_status": "NOT_RUN",
+        "target_generation_authorized": False,
+        "transformation_dsl_status": "NOT_FROZEN",
+        "target_schema_status": "PROPOSED",
+        "source_pin": {
+            "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "path": "fatality-ledger/incidents.json",
+            "blob_sha": "a" * 40,
+            "content_sha256": "b" * 64,
+        },
+        "target_schema_registry_pin": {
+            "commit": "c" * 40,
+            "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
+            "blob_sha": "d" * 40,
+            "status": "PROPOSED",
+        },
+        "mappings": mappings if mappings is not None else [{
+            "mapping_id": "MAP-001",
+            "source_record_family": "incident",
+            "source_pointer_template": "/incident_date",
+            "source_presence_policy": "preserve_present_null_absent",
+            "disposition": "provisional",
+            "cardinality": "one_to_one",
+            "candidate_target_record_family": "timing_assertion",
+            "candidate_target_field": "event_occurrence_date",
+            "justification": "Candidate only; source evidence and target contract require review.",
+            "mapping_executed": False,
+        }],
+    }
+
+
+class LegacyMappingPlanTests(unittest.TestCase):
+    def test_valid_provisional_plan_passes_without_authorizing_generation(self):
+        result = validate_mapping_plan(plan())
+        self.assertEqual(result["state"], "PASS", result["issues"])
+        self.assertFalse(result["target_generation_authorized"])
+        self.assertEqual(result["mapping_execution"], "NOT_RUN")
+        self.assertTrue(result["read_only"])
+        self.assertFalse(result["production_data_mutated"])
+
+    def test_missing_vs_null_presence_policy_is_rejected(self):
+        value = plan()
+        value["mappings"][0]["source_presence_policy"] = "collapse_null_and_absent"
+        result = validate_mapping_plan(value)
+        self.assertEqual(result["state"], "REJECT")
+        self.assertIn("MAP-025", {x["code"] for x in result["issues"]})
+
+    def test_confirmed_or_approved_mapping_is_rejected_before_freeze(self):
+        value = plan()
+        value["mappings"][0]["disposition"] = "confirmed"
+        value["mappings"][0]["approval_ref"] = "approval-123"
+        result = validate_mapping_plan(value)
+        codes = {x["code"] for x in result["issues"]}
+        self.assertIn("MAP-026", codes)
+        self.assertIn("MAP-037", codes)
+
+    def test_target_generation_cannot_be_enabled(self):
+        value = plan()
+        value["target_generation_authorized"] = True
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-005", {x["code"] for x in result["issues"]})
+
+    def test_protected_identity_and_death_count_fields_remain_blocked(self):
+        rows = []
+        for i, pointer in enumerate(("/incident_id", "/documented_deaths", "/scope_classification")):
+            rows.append({
+                "mapping_id": f"MAP-{i+1:03d}",
+                "source_record_family": "incident",
+                "source_pointer_template": pointer,
+                "source_presence_policy": "preserve_present_null_absent",
+                "disposition": "provisional",
+                "cardinality": "one_to_one",
+                "candidate_target_record_family": "claim",
+                "candidate_target_field": "proposition",
+                "justification": "Candidate only.",
+                "mapping_executed": False,
+            })
+        result = validate_mapping_plan(plan(rows))
+        self.assertEqual(sum(x["code"] == "MAP-039" for x in result["issues"]), 3)
+
+    def test_many_to_one_is_fail_closed(self):
+        value = plan()
+        value["mappings"][0]["cardinality"] = "many_to_one"
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-044", {x["code"] for x in result["issues"]})
+
+    def test_one_to_many_requires_every_destination_as_separate_row(self):
+        rows = []
+        for index in (1, 3):
+            rows.append({
+                "mapping_id": f"MAP-{index:03d}",
+                "source_record_family": "incident",
+                "source_pointer_template": f"/field_{index}",
+                "source_presence_policy": "preserve_present_null_absent",
+                "disposition": "provisional",
+                "cardinality": "one_to_many",
+                "candidate_target_record_family": "claim",
+                "candidate_target_field": f"candidate_{index}",
+                "justification": "Each destination is a separate candidate.",
+                "mapping_executed": False,
+                "destination_group_id": "GROUP-1",
+                "destination_count": 3,
+                "destination_index": index,
+            })
+        result = validate_mapping_plan(plan(rows))
+        self.assertIn("MAP-045", {x["code"] for x in result["issues"]})
+
+    def test_complete_one_to_many_group_passes_as_proposal_only(self):
+        rows = []
+        for index in (1, 2):
+            rows.append({
+                "mapping_id": f"MAP-{index:03d}",
+                "source_record_family": "incident",
+                "source_pointer_template": f"/field_{index}",
+                "source_presence_policy": "preserve_present_null_absent",
+                "disposition": "provisional",
+                "cardinality": "one_to_many",
+                "candidate_target_record_family": "claim",
+                "candidate_target_field": f"candidate_{index}",
+                "justification": "Each destination is separately described.",
+                "mapping_executed": False,
+                "destination_group_id": "GROUP-1",
+                "destination_count": 2,
+                "destination_index": index,
+            })
+        result = validate_mapping_plan(plan(rows))
+        self.assertEqual(result["state"], "PASS", result["issues"])
+        self.assertFalse(result["target_generation_authorized"])
+
+    def test_unmapped_exception_requires_issue_and_reason(self):
+        value = plan()
+        row = value["mappings"][0]
+        row.update({
+            "disposition": "unmapped_exception",
+            "cardinality": "unmapped",
+            "candidate_target_record_family": None,
+            "candidate_target_field": None,
+        })
+        result = validate_mapping_plan(value)
+        codes = {x["code"] for x in result["issues"]}
+        self.assertIn("MAP-031", codes)
+        self.assertIn("MAP-032", codes)
+
+    def test_duplicate_source_pointer_is_rejected(self):
+        value = plan()
+        duplicate = dict(value["mappings"][0], mapping_id="MAP-002")
+        value["mappings"].append(duplicate)
+        result = validate_mapping_plan(value)
+        codes = {x["code"] for x in result["issues"]}
+        self.assertIn("MAP-024", codes)
+
+    def test_invalid_json_pointer_escape_is_rejected(self):
+        value = plan()
+        value["mappings"][0]["source_pointer_template"] = "/revision_history/*/bad~2field"
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-023", {x["code"] for x in result["issues"]})
+
+    def test_transform_is_not_allowed_before_dsl_freeze(self):
+        value = plan()
+        value["mappings"][0]["transformation"] = {"name": "guess-date"}
+        result = validate_mapping_plan(value)
+        self.assertIn("MAP-038", {x["code"] for x in result["issues"]})
+
+
+if __name__ == "__main__":
+    unittest.main()

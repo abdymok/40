@@ -239,8 +239,8 @@ def build_report(raw: bytes, pin: dict[str, Any], incident_manifest: dict[str, A
                   for k, v in presence.items()}
         if actual != expected:
             raise CaptureError(f"pinned incident/source field-presence census mismatch: {actual!r}")
-        if len(incident_rows) != 291 or len(source_rows) != 866 or len(captures) != 14400:
-            raise CaptureError("pinned population/capture count differs from 291 incidents / 866 sources / 14,400 captures")
+        if len(incident_rows) != 291 or len(source_rows) != 866 or len(captures) != 16357:
+            raise CaptureError("pinned population/capture count differs from 291 incidents / 866 sources / 16,357 captures")
     return report
 
 

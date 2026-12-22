@@ -12,9 +12,9 @@
     "content_sha256": "64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba"
   },
   "target_schema_registry_pin": {
-    "commit": "282645b35ab552524dba3e5c16f6c6683c7c6ebf",
+    "commit": "d5e2c84147590c0be1350645b6842b503da892a8",
     "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
-    "blob_sha": "ade7e088cf53288f2e9443a05e7477c365bdd6ad",
+    "blob_sha": "7ca164f30f80cd3b0d8f582ef8dfa7999869453c",
     "status": "PROPOSED"
   },
   "source_field_inventory": {

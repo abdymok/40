@@ -15,10 +15,10 @@ EXPECTED = {
     "LMAP-024": ("collection_expansion", "incident", "/sources", "source", "one_to_many_variable", "expand_source_objects_in_source_order_without_url_deduplication"),
     "LMAP-022": ("parent_array_grouping_assertion", "incident", "/revision_history/*/source_ids/*", None, "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
     "LMAP-042": ("parent_array_grouping_assertion", "revision", "/source_ids/*", None, "many_to_one", "preserve_items_in_parent_raw_array_by_source_ordinal"),
-    "LMAP-013": ("source_projection_assertion", "incident", "/revision_history/*", None, "one_to_one", None)
+    "LMAP-013": ("source_projection_assertion", "incident", "/revision_history/*", None, "one_to_one", None),
     "LMAP-025": ("expanded_record_field_capture", "incident", "/sources/*", "source", "one_to_one", None),
-    "LMAP-031": ("field_capture", "incident", "/sources/*/supports", "incident", "one_to_one", None),
-    "LMAP-032": ("field_capture", "incident", "/sources/*/supports/*", "incident", "one_to_one", None),
+    "LMAP-031": ("source_projection_assertion", "incident", "/sources/*/supports", None, "one_to_one", None),
+    "LMAP-032": ("source_projection_assertion", "incident", "/sources/*/supports/*", None, "one_to_one", None),
 }
 
 

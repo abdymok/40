@@ -50,15 +50,19 @@ def verify(plan,catalog):
       import re
       if not re.fullmatch(r"github-actions-artifact:[0-9]+:.+",locator) or not isinstance(ref.get("content_digest"),str) or not re.fullmatch(r"[0-9a-f]{64}",ref["content_digest"]):
        add("TSC-017",refpath,"artifact evidence requires an immutable artifact ID and 64-character SHA-256 digest")
-  if spec.get("approval_status")!="NOT_APPROVED":add("TSC-012",f"/mappings/{mid}/approval_status","catalog cannot grant field approval")
+  if spec.get("approval_status")!="MAINTAINER_APPROVED" or spec.get("approval_ref")!="PR-384-comment-7949913111":
+   add("TSC-012",f"/mappings/{mid}/approval_status","each canonical writer must carry the explicit maintainer approval reference")
   if spec.get("execution_status")!="NOT_RUN" or spec.get("target_record_generated") is not False:add("TSC-013",f"/mappings/{mid}","catalog cannot claim execution or target generation")
  boundary=catalog.get("approval_boundary",{})
- for key,value in (("all_mappings_provisional",True),("field_approval","NOT_GRANTED"),("mapping_execution","NOT_RUN"),("target_ids_allocated",False),("target_v2_records_generated",False),("production_data_mutated",False)):
+ approval=catalog.get("approval_record",{})
+ if approval.get("decision")!="APPROVE_ALL_29_CANONICAL_FIELD_WRITERS" or approval.get("evidence",{}).get("comment_id")!=7949913111 or len([x for x in specs if x.get("approval_status")=="MAINTAINER_APPROVED" and x.get("approval_ref")=="PR-384-comment-7949913111"])!=29:
+  add("TSC-018","/approval_record","approval record must evidence the maintainer's exact 29-writer approval")
+ for key,value in (("all_mappings_provisional",False),("field_approval","ALL_29_APPROVED"),("mapping_execution","NOT_RUN"),("target_ids_allocated",False),("target_v2_records_generated",False),("production_data_mutated",False)):
   if boundary.get(key)!=value:add("TSC-014",f"/approval_boundary/{key}",f"must remain {value!r}")
  pin=catalog.get("source_pin",{})
  pin_commit=pin.get("commit")
  if pin.get("commit")!="e2b1390884c56db3f3708ede7a8ff8482d1af8f6" or pin.get("git_blob_sha1")!="d3d14459599ef778f5c869629a47695444918567" or pin.get("sha256")!="64ad1cae0df7fb7136275b8ba65820676474d9630fb67e62b3989c3d3ae763ba":add("TSC-015","/source_pin","source pin must match the approved legacy snapshot")
- return {"runner":"p1-v2-target-transformation-catalog","runner_version":"0.1.0-proposed","state":"PASS" if not issues else "FAIL","mapping_plan_writer_count":len(writers),"catalog_writer_count":len(specs),"no_write_rows_excluded":catalog.get("no_write_rows_excluded"),"issue_count":len(issues),"issues":issues,"field_approval":"NOT_GRANTED","mapping_execution":"NOT_RUN","target_records_generated":False,"production_data_mutated":False,"read_only":True}
+ return {"runner":"p1-v2-target-transformation-catalog","runner_version":"0.1.0-proposed","state":"PASS" if not issues else "FAIL","mapping_plan_writer_count":len(writers),"catalog_writer_count":len(specs),"no_write_rows_excluded":catalog.get("no_write_rows_excluded"),"issue_count":len(issues),"issues":issues,"field_approval":"ALL_29_APPROVED","mapping_execution":"NOT_RUN","target_records_generated":False,"production_data_mutated":False,"read_only":True}
 def main():
  p=argparse.ArgumentParser();p.add_argument("--plan",type=Path,default=PLAN);p.add_argument("--catalog",type=Path,default=CATALOG);a=p.parse_args()
  result=verify(json.loads(a.plan.read_text()),json.loads(a.catalog.read_text()));json.dump(result,sys.stdout,indent=2);print();return 0 if result["state"]=="PASS" else 1

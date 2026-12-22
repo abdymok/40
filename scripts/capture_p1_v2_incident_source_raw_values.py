@@ -38,7 +38,7 @@ class CaptureError(ValueError):
 
 
 def git_blob_sha1(raw: bytes) -> str:
-    return hashlib.sha1(f"blob {len(raw)}\\0".encode("ascii") + raw).hexdigest()
+    return hashlib.sha1(f"blob {len(raw)}\0".encode("ascii") + raw).hexdigest()
 
 
 def _verify_pin(raw: bytes, pin: dict[str, Any]) -> dict[str, Any]:
@@ -279,7 +279,7 @@ def main() -> int:
     rendered = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True)
     if args.json_out:
         args.json_out.parent.mkdir(parents=True, exist_ok=True)
-        args.json_out.write_text(rendered + "\\n", encoding="utf-8")
+        args.json_out.write_text(rendered + "\n", encoding="utf-8")
     print(json.dumps({
         "status": report["status"], "incident_count": report["incident_count"],
         "source_object_count": report["source_object_count"],

@@ -71,6 +71,13 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(meta["meta_valid_schema_count"], 8)
         self.assertGreater(meta["internal_references_checked"], 0)
         self.assertEqual(meta["external_references"], [])
+        coverage = results["schema_family_coverage"]
+        self.assertEqual(coverage["state"], "PASS")
+        self.assertEqual(coverage["ledger_record_family_count"], 27)
+        self.assertEqual(coverage["shared_infrastructure_family_count"], 2)
+        self.assertEqual(coverage["migration_report_output_count"], 10)
+        self.assertEqual(coverage["artifact_shape_count"], 2)
+        self.assertEqual(coverage["schema_branches_checked"], 43)
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

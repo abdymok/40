@@ -301,12 +301,24 @@ def make_report(report_type, report_id, run_id, generated_at, rows, totals,
     return report
 
 
-def generate(repo_root: Path, audit_commit: str, output_dir: Path):
+def generate(repo_root: Path, audit_commit: str, output_dir: Path, candidate_manifest_path: Path | None = None):
     generated_at = subprocess.run(
         ["git", "-C", str(repo_root), "show", "-s", "--format=%cI", audit_commit],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True, text=True,
     ).stdout.strip()
     run_id = f"P1V2-{SOURCE_COMMIT[:12]}-{audit_commit[:12]}"
+    candidate_manifest = None
+    candidate_manifest_sha256 = None
+    if candidate_manifest_path is not None:
+        candidate_bytes = candidate_manifest_path.read_bytes()
+        candidate_manifest = json.loads(candidate_bytes.decode("utf-8"))
+        expected_counts = {"incidents": 291, "sources": 866, "revision_annotations": 375, "legacy_mappings": 1732}
+        if (candidate_manifest.get("status") != "PASS"
+                or candidate_manifest.get("generation_state") != "CANDIDATE_ONLY_NOT_PRODUCTION"
+                or candidate_manifest.get("record_counts") != expected_counts
+                or candidate_manifest.get("production_data_mutated") is not False):
+            raise ValueError("Candidate manifest is not a complete, validated, staging-only 3,264-record set")
+        candidate_manifest_sha256 = hashlib.sha256(candidate_bytes).hexdigest()
     pinned, raw, refs = [], {}, {}
     for commit, paths, role in [
         (BASELINE_COMMIT, BASELINE_PATHS, "baseline_snapshot"),
@@ -868,15 +880,15 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
     }
     issue_codes = {
         "source_pin_report": ("SCHEMA_NOT_FROZEN", "Proposed schema and digest profile remain unfrozen."),
-        "incident_preservation_report": ("TARGET_TRANSFORMATION_NOT_RUN", "No target incident records have been generated."),
-        "revision_map_report": ("REVISION_MAPPING_PROVISIONAL", "Revision mapping remains provisional; raw values are preserved."),
+        "incident_preservation_report": ("TARGET_TRANSFORMATION_NOT_RUN", "Staging candidate incident records exist, but no production target records have been generated or accepted."),
+        "revision_map_report": ("REVISION_MAPPING_PROVISIONAL", "Raw revision fields are preserved in staging annotations; semantic revision-kind mapping remains provisional."),
         "null_effective_date_report": ("NULL_DATE_SEMANTICS_NOT_FROZEN", "Null effective-date dispositions are preserved but not migrated."),
         "partial_inclusion_report": ("PARTIAL_INCLUSION_NOT_APPROVED", "P membership allocations remain a separate review gate."),
         "historical_p_inventory_report": ("CUMULATIVE_P_HISTORY_PARTIAL", "The P609→P616 increment is itemized; cumulative historical P remains partial."),
         "indeterminacy_exception_report": ("UNRESOLVED_EXCEPTIONS_REMAIN", "Named unresolved issues continue to block migration."),
-        "delayed_death_timing_report": ("TIMING_MAPPING_NOT_APPROVED", "Unknown dates and legacy recorded_at semantics remain unmapped."),
-        "before_after_arithmetic_report": ("A_NOT_COMPUTED", "A remains null and the after-state migration has not run."),
-        "compatibility_report": ("COMPATIBILITY_CERTIFICATION_NOT_RUN", "Three compatibility items remain not tested."),
+        "delayed_death_timing_report": ("TIMING_MAPPING_NOT_APPROVED", "No timing assertions were generated; unknown dates and legacy recorded_at semantics remain unmapped."),
+        "before_after_arithmetic_report": ("A_NOT_COMPUTED", "A remains null and no production migration has run; staging candidates did not change D/A/P."),
+        "compatibility_report": ("COMPATIBILITY_CERTIFICATION_NOT_RUN", "Three compatibility items remain not tested; no v2 consumer feeds have been generated from the candidate set."),
     }
     reports = []
     for index, report_type in enumerate(ordered_types, 1):
@@ -886,6 +898,15 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             rows_by_type[report_type], totals_by_type[report_type],
             pins, schema_pins, code, description,
         ))
+
+    if candidate_manifest is not None:
+        candidate_note = (
+            "A validated staging-only candidate set exists (3,264 records; candidate manifest SHA-256 "
+            + candidate_manifest_sha256
+            + "). It is not production output; target_refs intentionally remain empty and production acceptance is not run."
+        )
+        for report in reports:
+            report.setdefault("limitations", []).append(candidate_note)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     for old in output_dir.glob("*.json"):
@@ -911,6 +932,10 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         "all_reports_blocked": all(r["status"] == "blocked" for r in reports),
         "all_acceptance_not_run": all(r["acceptance"]["result"] == "not_run" for r in reports),
         "target_v2_records_generated": False,
+        "candidate_v2_records_generated": candidate_manifest is not None,
+        "candidate_generation_state": candidate_manifest.get("generation_state") if candidate_manifest else None,
+        "candidate_record_counts": candidate_manifest.get("record_counts") if candidate_manifest else None,
+        "candidate_manifest_sha256": candidate_manifest_sha256,
         "production_data_mutated": False,
     }
 
@@ -921,8 +946,10 @@ def main():
     parser.add_argument("--audit-commit", required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--summary-out", type=Path)
+    parser.add_argument("--candidate-manifest", type=Path)
     args = parser.parse_args()
-    summary = generate(args.repo_root.resolve(), args.audit_commit, args.output_dir.resolve())
+    summary = generate(args.repo_root.resolve(), args.audit_commit, args.output_dir.resolve(),
+                       args.candidate_manifest.resolve() if args.candidate_manifest else None)
     rendered = json.dumps(summary, ensure_ascii=False, sort_keys=True, indent=2) + "\n"
     if args.summary_out:
         args.summary_out.parent.mkdir(parents=True, exist_ok=True)

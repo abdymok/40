@@ -162,6 +162,22 @@ class PublicationTransactionPrototypeTests(unittest.TestCase):
             self.assertEqual(before, after)
             self.assertEqual(store.event_count(), 1)
 
+    def test_patr_011_full_wal_sync_integrity_and_reopen_recovery(self):
+        artifact = b"durable-artifact"
+        with PublicationTransactionPrototype(self.path) as store:
+            prepared = store.prepare("attempt-durable", binding(store, artifact), artifact)
+            committed = store.commit("attempt-durable", all_gates())
+            self.assertEqual(prepared["status"], "PREPARED")
+            self.assertEqual(store.connection.execute("PRAGMA synchronous").fetchone()[0], 2)
+            self.assertEqual(store.integrity_check(), "ok")
+            self.assertEqual(store.checkpoint()["busy"], 0)
+            self.assertEqual(store.read_current_release()["release_id"], committed["release_id"])
+        with PublicationTransactionPrototype(self.path) as reopened:
+            self.assertEqual(reopened.connection.execute("PRAGMA synchronous").fetchone()[0], 2)
+            self.assertEqual(reopened.integrity_check(), "ok")
+            self.assertEqual(reopened.read_current_release()["release_id"], committed["release_id"])
+            self.assertEqual(reopened.recover("attempt-durable")["status"], "COMMITTED")
+
     def test_patr_010_postcommit_correction_is_new_event_and_preserves_original(self):
         with PublicationTransactionPrototype(self.path) as store:
             original_artifact = b"original-release"

@@ -331,3 +331,10 @@ The maintainer explicitly approved the six contract decisions listed in §11 in 
 - all ten migration reports and the specified minimum dry-run fixtures as mandatory; audit, schema, migration, validator, reconciliation and release are separate gates.
 
 This approval does not approve the P1 decision record/addendum, freeze the exact v2 schema, authorize implementation against production, authorize any canonical record or D/A/P change, authorize merge of PR #383 or #384, or authorize public release. Both PRs remain open and draft. The production register, historical checkpoints and public outputs must remain unchanged until the relevant separate approvals and release gates are satisfied.
+
+
+## 13. Source pin report status — 22 December 2026
+
+Report 1 in §8 has been prepared as `p1-audit/MIGRATION-SOURCE-PIN-REPORT-2026-12-22.md`. It pins the historical D=658/P=608 export, the migration-contract D=659/P=609-through-Dec.20 snapshot, and the later current-main D=666 snapshot, with exact commit and Git blob IDs for JSON/CSV exports and the P/revision/date crosswalk evidence.
+
+Status: PREPARED — INDEPENDENT REVIEW PENDING. This report is read-only. A remains NOT_COMPUTED; P after 20 December is not inferred from the later D total. The source pin must be refreshed again before any future migration dry-run. The report does not close the other nine reports or authorize migration.

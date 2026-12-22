@@ -1,0 +1,130 @@
+import sqlite3
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.p1_v2_append_only_store_prototype import (
+    AppendOnlySQLiteStore,
+    AppendOnlyStoreError,
+)
+
+
+def claim(suffix, proposition):
+    return {
+        "record_type": "claim",
+        "claim_id": f"clm_00000000-0000-4000-8000-{suffix:012x}",
+        "proposition": proposition,
+    }
+
+
+def assessment(suffix, claim_id, status):
+    return {
+        "record_type": "claim_assessment",
+        "claim_assessment_id": f"cas_00000000-0000-4000-8000-{suffix:012x}",
+        "claim_id": claim_id,
+        "status": status,
+    }
+
+
+class AppendOnlySQLitePrototypeTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.path = Path(self.temp.name) / "synthetic-v2.sqlite"
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def test_append_and_successor_preserve_predecessor_and_replay(self):
+        first = claim(1, "Original proposition")
+        second = claim(2, "Corrected proposition")
+        second["supersedes_claim_id"] = first["claim_id"]
+        with AppendOnlySQLiteStore(self.path) as store:
+            first_event = store.append(first)
+            second_event = store.append(second)
+            self.assertEqual(first_event["sequence"], 1)
+            self.assertEqual(second_event["sequence"], 2)
+            self.assertEqual(second_event["previous_event_hash"], first_event["event_hash"])
+            self.assertTrue(store.verify_chain()["valid"])
+            replay = store.replay()
+            self.assertEqual(replay["record_count"], 2)
+            records = {row["record_id"]: row["payload"] for row in replay["records"]}
+            self.assertEqual(records[first["claim_id"]], first)
+            self.assertEqual(records[second["claim_id"]], second)
+        with AppendOnlySQLiteStore(self.path) as reopened:
+            self.assertTrue(reopened.verify_chain()["valid"])
+            self.assertEqual(reopened.replay()["snapshot_sha256"], replay["snapshot_sha256"])
+
+    def test_sql_update_and_delete_are_rejected_by_database_triggers(self):
+        with AppendOnlySQLiteStore(self.path) as store:
+            event = store.append(claim(1, "Immutable"))
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.connection.execute(
+                    "UPDATE event_log SET payload_json='{}' WHERE event_id=?",
+                    (event["event_id"],),
+                )
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.connection.execute(
+                    "DELETE FROM event_log WHERE event_id=?", (event["event_id"],)
+                )
+            self.assertEqual(store.event_count(), 1)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_duplicate_record_in_batch_rolls_back_entire_batch(self):
+        first = claim(1, "First")
+        duplicate = claim(1, "Duplicate identity")
+        with AppendOnlySQLiteStore(self.path) as store:
+            with self.assertRaises(sqlite3.IntegrityError):
+                store.append_batch([claim(2, "Would be first"), first, duplicate])
+            self.assertEqual(store.event_count(), 0)
+            self.assertTrue(store.verify_chain()["valid"])
+
+    def test_invalid_record_after_valid_record_rolls_back_transaction(self):
+        first = claim(1, "Valid")
+        invalid = {"record_type": "unknown_family", "unknown_family_id": "x"}
+        with AppendOnlySQLiteStore(self.path) as store:
+            with self.assertRaises(AppendOnlyStoreError):
+                store.append_batch([first, invalid])
+            self.assertEqual(store.event_count(), 0)
+
+    def test_record_identity_must_match_supported_primary_id_field(self):
+        invalid = {
+            "record_type": "claim",
+            "not_claim_id": "clm_00000000-0000-4000-8000-000000000001",
+        }
+        with AppendOnlySQLiteStore(self.path) as store:
+            with self.assertRaises(AppendOnlyStoreError):
+                store.append(invalid)
+            self.assertEqual(store.event_count(), 0)
+
+    def test_hash_chain_detects_direct_tampering_after_trigger_bypass(self):
+        with AppendOnlySQLiteStore(self.path) as store:
+            event = store.append(claim(1, "Original"))
+            store.connection.execute("DROP TRIGGER event_log_no_update")
+            store.connection.execute(
+                "UPDATE event_log SET payload_json='{}' WHERE event_id=?",
+                (event["event_id"],),
+            )
+            verification = store.verify_chain()
+            self.assertFalse(verification["valid"])
+            self.assertTrue(any("hash mismatch" in item for item in verification["errors"]))
+            with self.assertRaises(AppendOnlyStoreError):
+                store.replay()
+
+    def test_distinct_record_families_can_share_no_global_id(self):
+        shared = "same-id"
+        first = {"record_type": "claim", "claim_id": shared, "proposition": "A"}
+        second = {
+            "record_type": "claim_assessment",
+            "claim_assessment_id": shared,
+            "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+            "status": "supported",
+        }
+        with AppendOnlySQLiteStore(self.path) as store:
+            store.append(first)
+            store.append(second)
+            self.assertEqual(store.event_count(), 2)
+            self.assertTrue(store.verify_chain()["valid"])
+
+
+if __name__ == "__main__":
+    unittest.main()

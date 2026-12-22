@@ -19,6 +19,7 @@ class CrossRecordReferenceTests(unittest.TestCase):
         expected = {
             "source": "src_",
             "claim": "clm_",
+            "incident": "inc_",
             "fatality_unit": "funit_",
             "count_cohort": "coh_",
             "scope_decision": "sdec_",
@@ -28,6 +29,64 @@ class CrossRecordReferenceTests(unittest.TestCase):
         }
         for family, prefix in expected.items():
             self.assertEqual(namespaces.get(family), prefix)
+
+
+    def test_incident_entity_primary_namespace_is_derived_and_resolves(self):
+        incident_id = "inc_00000000-0000-4000-8000-000000000001"
+        incident = {
+            "schema_version": "2.0",
+            "record_type": "incident",
+            "incident_entity_id": incident_id,
+            "legacy_identity": {
+                "legacy_incident_id": "LEGACY-001",
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-001",
+                "source_field_path": "/incident_id",
+                "raw_token_sha256": None,
+            },
+            "legacy_field_captures": [],
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": "fixture",
+        }
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "incident", "record_id": incident_id},
+        )
+        namespaces = schema_namespaces(Path("fatality-ledger/schemas"))
+        result = resolve_scenario({"id": "XREF-INCIDENT-001", "records": [incident, claim]}, namespaces)
+        self.assertEqual(result["state"], "PASS", result["findings"])
+        self.assertEqual(result["references_checked"], 1)
+
+    def test_incident_typed_reference_with_wrong_namespace_fails(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={"record_type": "incident", "record_id": "LEGACY-001"},
+        )
+        result = resolve_scenario(
+            {"id": "XREF-INCIDENT-002", "records": [claim]},
+            schema_namespaces(Path("fatality-ledger/schemas")),
+        )
+        self.assertEqual(result["state"], "FAIL")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-002")
+
+    def test_dangling_incident_entity_reference_blocks(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "incident",
+                "record_id": "inc_00000000-0000-4000-8000-000000000099",
+            },
+        )
+        result = resolve_scenario(
+            {"id": "XREF-INCIDENT-003", "records": [claim]},
+            schema_namespaces(Path("fatality-ledger/schemas")),
+        )
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-003")
 
     def test_fixed_target_fields_are_derived_from_schema_not_value_prefixes(self):
         fields = schema_fixed_reference_fields(Path("fatality-ledger/schemas"))

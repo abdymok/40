@@ -46,6 +46,7 @@ def _forbidden_measure_paths(value: Any, prefix: str = "") -> list[str]:
 
 
 RECORD_ID_FIELDS = {
+    "incident": "incident_entity_id",
     "source": "source_id",
     "source_version": "source_version_id",
     "source_observation": "source_observation_id",

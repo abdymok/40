@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Isolated SQLite append-only persistence prototype for synthetic v2 records.
+
+This is a contract experiment, not a production storage adapter. It accepts
+only synthetic records supplied by tests or callers and never reads/writes the
+canonical fatality ledger.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import sqlite3
+from pathlib import Path
+from typing import Any, Iterable
+
+from scripts.check_p1_v2_cross_record_references import PRIMARY_ID_FIELDS
+from scripts.p1_v2_digest import canonical_json_bytes
+
+ZERO_HASH = "0" * 64
+SCHEMA_SQL = """
+CREATE TABLE IF NOT EXISTS event_log (
+    sequence INTEGER PRIMARY KEY AUTOINCREMENT,
+    event_id TEXT NOT NULL UNIQUE,
+    record_type TEXT NOT NULL,
+    record_id TEXT NOT NULL,
+    payload_json TEXT NOT NULL,
+    previous_event_hash TEXT NOT NULL,
+    event_hash TEXT NOT NULL UNIQUE,
+    UNIQUE(record_type, record_id)
+);
+CREATE TRIGGER IF NOT EXISTS event_log_no_update
+BEFORE UPDATE ON event_log
+BEGIN SELECT RAISE(ABORT, 'append-only event log: UPDATE prohibited'); END;
+CREATE TRIGGER IF NOT EXISTS event_log_no_delete
+BEFORE DELETE ON event_log
+BEGIN SELECT RAISE(ABORT, 'append-only event log: DELETE prohibited'); END;
+"""
+
+class AppendOnlyStoreError(ValueError):
+    pass
+
+
+def _hash_event(sequence: int, record_type: str, record_id: str,
+                payload: dict[str, Any], previous_hash: str) -> str:
+    envelope = {
+        "sequence": sequence,
+        "record_type": record_type,
+        "record_id": record_id,
+        "payload": payload,
+        "previous_event_hash": previous_hash,
+    }
+    return hashlib.sha256(canonical_json_bytes(envelope)).hexdigest()
+
+
+class AppendOnlySQLiteStore:
+    """Small, transactional event store used only to test persistence contracts."""
+
+    def __init__(self, path: str | Path):
+        self.path = str(path)
+        self.connection = sqlite3.connect(self.path, isolation_level=None)
+        self.connection.execute("PRAGMA foreign_keys = ON")
+        self.connection.execute("PRAGMA journal_mode = WAL")
+        self.connection.executescript(SCHEMA_SQL)
+
+    def close(self) -> None:
+        self.connection.close()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        self.close()
+
+    def append(self, record: dict[str, Any]) -> dict[str, Any]:
+        return self.append_batch([record])[0]
+
+    def append_batch(self, records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
+        batch = list(records)
+        if not batch:
+            return []
+        prepared = []
+        for index, record in enumerate(batch):
+            if not isinstance(record, dict):
+                raise AppendOnlyStoreError(f"record {index} must be an object")
+            record_type = record.get("record_type")
+            if not isinstance(record_type, str) or not record_type:
+                raise AppendOnlyStoreError(f"record {index} has no record_type")
+            id_field = PRIMARY_ID_FIELDS.get(record_type)
+            if not id_field:
+                raise AppendOnlyStoreError(f"unsupported record_type: {record_type}")
+            record_id = record.get(id_field)
+            if not isinstance(record_id, str) or not record_id:
+                raise AppendOnlyStoreError(f"{record_type} record has no {id_field}")
+            prepared.append((record_type, record_id, record))
+
+        emitted = []
+        try:
+            self.connection.execute("BEGIN IMMEDIATE")
+            last = self.connection.execute(
+                "SELECT sequence, event_hash FROM event_log ORDER BY sequence DESC LIMIT 1"
+            ).fetchone()
+            sequence = int(last[0]) + 1 if last else 1
+            previous_hash = str(last[1]) if last else ZERO_HASH
+            for record_type, record_id, payload in prepared:
+                payload_json = canonical_json_bytes(payload).decode("utf-8")
+                event_hash = _hash_event(sequence, record_type, record_id, payload, previous_hash)
+                event_id = f"evt_{event_hash}"
+                self.connection.execute(
+                    """INSERT INTO event_log
+                       (sequence, event_id, record_type, record_id, payload_json,
+                        previous_event_hash, event_hash)
+                       VALUES (?, ?, ?, ?, ?, ?, ?)""",
+                    (sequence, event_id, record_type, record_id, payload_json,
+                     previous_hash, event_hash),
+                )
+                emitted.append({
+                    "sequence": sequence, "event_id": event_id,
+                    "record_type": record_type, "record_id": record_id,
+                    "previous_event_hash": previous_hash, "event_hash": event_hash,
+                })
+                sequence += 1
+                previous_hash = event_hash
+            self.connection.execute("COMMIT")
+            return emitted
+        except Exception:
+            if self.connection.in_transaction:
+                self.connection.execute("ROLLBACK")
+            raise
+
+    def verify_chain(self) -> dict[str, Any]:
+        rows = self.connection.execute(
+            """SELECT sequence, event_id, record_type, record_id, payload_json,
+                      previous_event_hash, event_hash
+               FROM event_log ORDER BY sequence"""
+        ).fetchall()
+        expected_sequence, previous_hash, errors = 1, ZERO_HASH, []
+        for row in rows:
+            sequence, event_id, record_type, record_id, payload_json, prior, stored = row
+            try:
+                payload = json.loads(payload_json)
+                actual = _hash_event(sequence, record_type, record_id, payload, previous_hash)
+            except Exception as exc:
+                errors.append(f"sequence {sequence}: invalid payload/hash input: {exc}")
+                continue
+            if sequence != expected_sequence:
+                errors.append(f"sequence gap: expected {expected_sequence}, got {sequence}")
+            if prior != previous_hash:
+                errors.append(f"sequence {sequence}: previous hash mismatch")
+            if stored != actual:
+                errors.append(f"sequence {sequence}: event hash mismatch")
+            if event_id != f"evt_{stored}":
+                errors.append(f"sequence {sequence}: event ID mismatch")
+            previous_hash = stored
+            expected_sequence += 1
+        return {
+            "valid": not errors,
+            "event_count": len(rows),
+            "head_hash": previous_hash if rows else ZERO_HASH,
+            "errors": errors,
+        }
+
+    def replay(self) -> dict[str, Any]:
+        integrity = self.verify_chain()
+        if not integrity["valid"]:
+            raise AppendOnlyStoreError("cannot replay invalid event chain: " + "; ".join(integrity["errors"]))
+        records = {}
+        for record_type, record_id, payload_json in self.connection.execute(
+            "SELECT record_type, record_id, payload_json FROM event_log ORDER BY sequence"
+        ):
+            key = (record_type, record_id)
+            if key in records:
+                raise AppendOnlyStoreError(f"duplicate replay identity: {record_type}:{record_id}")
+            records[key] = json.loads(payload_json)
+        ordered = [
+            {"record_type": kind, "record_id": rid, "payload": payload}
+            for (kind, rid), payload in sorted(records.items())
+        ]
+        digest = hashlib.sha256(canonical_json_bytes(ordered)).hexdigest()
+        return {
+            "record_count": len(ordered),
+            "records": ordered,
+            "snapshot_sha256": digest,
+            "event_chain_head": integrity["head_hash"],
+        }
+
+    def event_count(self) -> int:
+        return int(self.connection.execute("SELECT COUNT(*) FROM event_log").fetchone()[0])

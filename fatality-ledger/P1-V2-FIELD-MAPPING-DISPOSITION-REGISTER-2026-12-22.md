@@ -241,3 +241,8 @@ This remains staging-only. It does not close production persistence, real author
 ## Shared infrastructure schema validation update — 22 December 2026
 
 The three shared infrastructure schemas now have a dedicated executable JSON Schema validator and tests. It checked 136 records across 21 fixtures; all 44 records in expected-PASS fixtures were schema-valid and two schema-invalid negative records were rejected. Main CI and backup passed (#3636, #3635, #8629). Schema status remains proposed/not frozen. Storage-level append-only proof for issue_event/vocabulary tables remains open; no production registry or ledger writes occurred.
+
+
+## Issue-event/vocabulary append-only prototype update — 22 December 2026
+
+A temporary SQLite prototype now passes for issue_event, vocabulary_entry and vocabulary_release_manifest, including digest/sequence checks, immutable supersession, UPDATE/DELETE rejection, invalid-reference rejection and reopen recovery. Push validation #3657, PR validation #3658 and GitLab backup #8644 passed. This closes prototype-level storage behavior only; production persistence and operational authorization/recovery remain open. Schemas remain proposed and unfrozen.

@@ -215,3 +215,9 @@ Dedicated JSON Schema validation now passes for issue_event, vocabulary_entry an
 The schema-validator gap is closed. Storage-level append-only proof for these three record families remains OPEN; production registry mutation, production storage, and real authorization/revocation remain NOT_RUN. No second Credis review is requested; the prior PASS remains accepted.
 
 Source lineage inventory: pinned `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` contains 291 incidents / 866 source references; all 866 have URLs, but none contains preserved source content. URL-only references remain metadata-only and cannot be promoted to source_version or claim_source_link. Exact, lawful and reproducible content capture plus provenance is required before lineage construction.
+
+## Issue-event/vocabulary append-only prototype status — 22 December 2026
+
+The new isolated SQLite prototype test for issue_event, vocabulary_entry and vocabulary_release_manifest passed. It verifies digest-checked release manifests and events, vocabulary supersession by new immutable rows, event sequence/predecessor checks, rejection of UPDATE/DELETE on all three tables, rejection of invalid references/digests, and reopen recovery. Push #3657 (122 steps), PR #3658, and GitLab backup #8644 passed at `d74ff0daa04ffb7fd8e5757b406e90c1312b641c`.
+
+Prototype-level append-only testing is now PASS. Production storage, actual authorization/revocation, rollback/replay, backup/restore remain NOT_RUN. Shared infrastructure schemas remain PROPOSED_NOT_FROZEN. No second Credis review is requested; the earlier PASS remains accepted.

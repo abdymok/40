@@ -758,12 +758,12 @@ Latest validated code head before this checkpoint's documentation refresh: `8e8e
 Current proposed mapping-plan inventory:
 - 50 source templates total.
 - 44 PROVISIONAL; six BLOCKED; zero CONFIRMED; zero explicit unmapped exceptions; zero EXECUTED.
-- All 44 provisional rows now name a candidate target record family; 42 name a candidate target field.
-- Ten cardinalities remain `undetermined`; the remainder are proposed `one_to_one`.
+- All 47 provisional rows now name a candidate target record family; 45 name a candidate target field.
+- Seven cardinalities remain `undetermined`; the remainder are proposed `one_to_one`.
 - Candidate field assignments are proposals only. They do not authorize transformation, target ID allocation, target record creation or production writes.
 - The six blocked templates are `incident:/incident_id`, `incident:/documented_deaths`, `incident:/scope_classification`, `incident:/evidence_classification`, `source:/supports` and `source:/supports/*`.
 
-The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. Nine incident fields are provisionally captured in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Source-family support labels remain blocked and are not converted into evidence links.
+The readiness report now distinguishes raw-preservation-only candidates from semantic mappings. Eleven incident templates are provisionally preserved: the exact legacy ID in `incident.legacy_identity.legacy_incident_id`, and ten narrative/location/classification/support values in `incident.legacy_field_captures`; the two revision-type templates are preserved in `revision_annotation.legacy_revision_type_raw`. Source-family support labels remain blocked and are not converted into evidence links.
 
 The documentation refresh and ten-cardinality refinement were verified by GitHub Actions push run #3188 (93/93 steps), PR validation #3189 (91/91 steps), and GitLab backup #8343 (success), at head `410ac9c3ce9c271453d8bc7b0287b736a24007ea`. The updated readiness report, schema pins, mapping candidate inventory, 291-row crosswalk and fail-closed tests are included in that verified head. PR #384 remains open, draft and unmerged. No target IDs have been allocated, no target v2 records have been generated, and no canonical or public data has been modified.
 
@@ -784,3 +784,14 @@ Latest verification after this integration:
 - Verified head: `089ffaebde9a88f74eb084369d9e4cfa64043620`.
 
 The mapping plan remains 44 PROVISIONAL, six BLOCKED, zero CONFIRMED and zero EXECUTED; 44 candidate target families, 42 candidate target fields, ten undetermined cardinalities. No target incident IDs were allocated. All ten report candidates remain blocked; report acceptance NOT_RUN; migration gate BLOCKED; certification NOT_RUN. No production or canonical data has been modified.
+
+
+## Raw identity and classification preservation refinement — 22 Dec 2026
+
+The approved incident entity schema and pinned crosswalk now support provisional, raw-only candidates for `/incident_id`, `/scope_classification` and `/evidence_classification`. These three templates have moved from BLOCKED to PROVISIONAL:
+- `/incident_id` → `incident.legacy_identity.legacy_incident_id`, preserving the exact legacy key. The v2 `incident_entity_id` remains null in the crosswalk skeleton and target ID allocation remains unauthorized.
+- `/scope_classification` and `/evidence_classification` → `incident.legacy_field_captures`, preserving exact labels and presence states only. No mapping to scope adjudication, public contribution, source assessment or reliability is made.
+
+The mapping plan now stands at 47 PROVISIONAL, three BLOCKED, zero CONFIRMED and zero EXECUTED. All 47 provisional rows name a candidate target family; 45 name a candidate target field; seven cardinalities remain undetermined. The only blocked templates are `/documented_deaths`, source-family `/supports`, and source-family `/supports/*`.
+
+These latest mapping-plan/validator/test/document changes follow the verified head `089ffaebde9a88f74eb084369d9e4cfa64043620` and await the next full CI result. No mapping has been executed and no target ID or target record has been created.

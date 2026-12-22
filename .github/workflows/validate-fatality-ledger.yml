@@ -41,6 +41,7 @@ on:
       - 'tests/test_p1_v2_publication_transaction_prototype.py'
       - 'scripts/p1_v2_read_only_migration_preflight.py'
       - 'tests/test_p1_v2_read_only_migration_preflight.py'
+      - 'tests/test_p1_v2_compatibility_readme_status.py'
       - 'scripts/check_p1_v2_legacy_mapping_plan.py'
       - 'tests/test_p1_v2_legacy_mapping_plan.py'
       - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
@@ -234,6 +235,9 @@ jobs:
       - name: Test complete source revision coverage gap register
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_revision_coverage_gap_register.py'
+      - name: Test dated current README compatibility status
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_compatibility_readme_status.py'
       - name: Run read-only migration source preflight
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-

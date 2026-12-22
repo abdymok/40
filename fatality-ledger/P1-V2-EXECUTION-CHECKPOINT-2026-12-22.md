@@ -1,6 +1,10 @@
 # P1 v2 execution checkpoint — 22 December 2026
 
 ## 22 December update — isolated read-only source preflight executed
+The preflight engine now also emits `legacy-field-inventory.json`: a field census for the incident, source and revision families, with record-relative RFC 6901 field pointers, value types, explicit-null flags and aggregate field-presence counts. It does not copy or rewrite raw field values; exact original bytes remain protected by the pinned source artifact digests. The unit test explicitly verifies that a null legacy effective date remains a null, rather than becoming absent or a guessed date.
+
+The expanded engine passed GitHub Actions run #2599 (`50974698945`), 57/57 workflow steps, with the same 18/18 preflight checks passing and no failures. The refreshed artifact is `p1-v2-read-only-migration-preflight`, ID `17511763299` (188,083 bytes). This is now the current preflight evidence; run #2593 is its earlier version.
+
 
 The maintainer's “go for it” authorized the narrowly scoped read-only preflight on an isolated, pinned source copy only. It did not authorize a v2 transformation, production write, canonical edit, PR merge or release.
 

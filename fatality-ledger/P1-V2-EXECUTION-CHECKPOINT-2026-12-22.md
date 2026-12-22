@@ -1,3 +1,13 @@
+## 22 December update — final non-self-referential candidate report snapshot
+
+The non-self-referential review package is pinned and the latest validation run completed successfully. GitHub Actions push run #2878 (`50992191186`) passed **86/86 steps**; PR run #2879 (`50992198089`) passed; GitLab backup #8169 (`50992191203`) passed.
+
+Candidate report artifact: `p1-v2-blocked-migration-report-set`, ID `17519830448`; archive SHA-256 `d0a2084866059ed6348d2478712150f0679956f37dee95ef2771fc22f1d5c1d9`. Audit commit `eb42e4be3d80be815b550f35f91f7b78864bf6e6`; pinned source commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`.
+
+The report set contains ten reports, 834 rows, 30 verified source pins and nine proposed-schema pins. RPT-07 has 12 issue rows, including the 48-row residual revision gap and bounded independent-review delta. Compatibility remains 20 compatible, 0 incompatible, 19 not applicable and 3 not tested.
+
+The generated summary explicitly records `GENERATED_BLOCKED_CANDIDATE_REPORT_SET`, all ten reports blocked, all report acceptance NOT_RUN, no target v2 records generated and no production data mutation. D=666; P=616 through 21 Dec with cumulative history PARTIAL; A=NOT_COMPUTED. This is the current verified proposal snapshot, not a migration.
+
 ## 22 December update — stable, non-self-referential delta review package
 
 The independent-review delta package now points to the current ten-report candidate set through the PR/checkpoint rather than embedding its own generated artifact ID. This removes a self-reference: the report set pins the review package, while the PR and checkpoint identify the generated artifact.

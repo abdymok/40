@@ -823,16 +823,7 @@
           "relationship_type": "translated_from",
           "direction": "a_to_b",
           "relationship_status": "supported",
-          "evidence_refs": [
-            {
-              "record_type": "source_version",
-              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
-            },
-            {
-              "record_type": "source_version",
-              "record_id": "srcv_00000000-0000-4000-8000-000000000002"
-            }
-          ],
+          "evidence_refs": [],
           "evidence_locators": [],
           "rationale": "The publisher identifies source A as the original and source B as its translation; the cited retained versions preserve the relevant attribution.",
           "supersedes_relationship_id": null,

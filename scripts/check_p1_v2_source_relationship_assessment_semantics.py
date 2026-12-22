@@ -35,6 +35,30 @@ def build_index(records):
             result[(kind,rid)]=record
     return result
 
+def source_version_issues(record,index):
+    issues=[]
+    prior_id=record.get("supersedes_source_version_id")
+    if prior_id is not None:
+        prior=index.get(("source_version",prior_id))
+        if prior is None:
+            issues.append("superseded source version does not resolve")
+        elif prior_id==record.get("source_version_id"):
+            issues.append("source version cannot supersede itself")
+        elif prior.get("source_id")!=record.get("source_id"):
+            issues.append("source version supersession must retain source identity")
+    return issues
+
+def source_issues(record,index):
+    issues=[]
+    current_id=record.get("current_version_id")
+    if current_id is not None:
+        current=index.get(("source_version",current_id))
+        if current is None:
+            issues.append("source current_version_id does not resolve")
+        elif current.get("source_id")!=record.get("source_id"):
+            issues.append("source current_version_id belongs to a different source")
+    return issues
+
 def relationship_issues(record,index):
     issues=[]
     a,b=record.get("source_a_id"),record.get("source_b_id")
@@ -55,6 +79,17 @@ def relationship_issues(record,index):
                 issues.append(f"source_{side}_version_id does not resolve")
             elif version.get("source_id")!=source_id:
                 issues.append(f"source_{side}_version_id belongs to a different source")
+    prior_id=record.get("supersedes_relationship_id")
+    if prior_id is not None:
+        prior=index.get(("source_relationship",prior_id))
+        if prior is None:
+            issues.append("superseded source relationship does not resolve")
+        elif prior_id==record.get("source_relationship_id"):
+            issues.append("source relationship cannot supersede itself")
+        else:
+            for field in ("source_a_id","source_b_id","relationship_type","direction"):
+                if prior.get(field)!=record.get(field):
+                    issues.append(f"relationship supersession must retain {field}")
     refs=record.get("evidence_refs") or []
     locators=record.get("evidence_locators") or []
     if status!="unresolved" and not refs and not locators:
@@ -127,15 +162,58 @@ def assessment_issues(record,index):
                 issues.append("supersession must retain assessment scope")
     return issues
 
+def lineage_issues(records,index):
+    issues=[]
+    families=(
+        ("source_version","source_version_id","supersedes_source_version_id"),
+        ("source_relationship","source_relationship_id","supersedes_relationship_id"),
+        ("source_assessment","source_assessment_id","supersedes_assessment_id"),
+    )
+    for family,id_field,parent_field in families:
+        parent_by_child={}
+        children=Counter()
+        for record in records:
+            if record.get("record_type")!=family:
+                continue
+            rid=record.get(id_field)
+            prior_id=record.get(parent_field)
+            if not isinstance(rid,str) or prior_id is None:
+                continue
+            if prior_id==rid:
+                issues.append(f"{family} lineage cannot self-reference")
+                continue
+            if (family,prior_id) not in index:
+                continue
+            parent_by_child[rid]=prior_id
+            children[prior_id]+=1
+        for prior_id,count in children.items():
+            if count>1:
+                issues.append(f"{family} lineage branches from {prior_id} to {count} successors")
+        for start in parent_by_child:
+            seen=set()
+            current=start
+            while current in parent_by_child:
+                if current in seen:
+                    issues.append(f"{family} lineage contains a cycle")
+                    break
+                seen.add(current)
+                current=parent_by_child[current]
+    return issues
+
 def evaluate(fixture):
     records=fixture.get("records") or []
     index=build_index(records)
     issues=[]
     for record in records:
-        if record.get("record_type")=="source_relationship":
+        if record.get("record_type")=="source":
+            issues.extend(source_issues(record,index))
+        elif record.get("record_type")=="source_version":
+            issues.extend(source_version_issues(record,index))
+        elif record.get("record_type")=="source_relationship":
             issues.extend(relationship_issues(record,index))
         elif record.get("record_type")=="source_assessment":
             issues.extend(assessment_issues(record,index))
+    issues.extend(lineage_issues(records,index))
     actual="REJECT" if issues else "PASS"
     expected=fixture.get("expected_semantic_outcome")
     return {"fixture_id":fixture.get("fixture_id") or fixture.get("id") or "UNIDENTIFIED","expected":expected,"actual":actual,"matched":actual==expected,"issues":issues}

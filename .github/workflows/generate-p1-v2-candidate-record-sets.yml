@@ -18,6 +18,9 @@ on:
       - scripts/generate_p1_v2_migration_reports.py
       - scripts/build_p1_v2_visualization_consumer_preview.py
       - tests/test_p1_v2_visualization_consumer_preview.py
+      - scripts/build_p1_v2_consumer_transport_feed.py
+      - tests/test_p1_v2_consumer_transport_feed.py
+      - fatality-ledger/consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json
       - tests/test_p1_v2_migration_report_generation.py
       - tests/test_p1_v2_candidate_migration_report_integration.py
       - fatality-ledger/p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md
@@ -178,6 +181,18 @@ jobs:
           P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
           P1_V2_REPORTS_DIR: ${{ runner.temp }}/p1-v2-candidate-reports
         run: python -m unittest discover -s tests -p 'test_p1_v2_visualization_consumer_preview.py'
+
+      - name: Rebuild and verify pinned consumer transport feed
+        run: |
+          set -euo pipefail
+          python scripts/build_p1_v2_consumer_transport_feed.py \
+            --repo-root . \
+            --output "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json"
+          cmp "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json" \
+            "fatality-ledger/consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json"
+
+      - name: Test pinned consumer transport feed
+        run: python -m unittest discover -s tests -p 'test_p1_v2_consumer_transport_feed.py'
 
       - name: Bundle candidate records, reports and consumer preview for review
         run: |

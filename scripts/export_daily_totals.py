@@ -32,7 +32,7 @@ def build_csv(records):
         totals[incident_date]["documented_deaths"] += deaths
 
     stream = StringIO(newline="")
-    writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\\n")
+    writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
     writer.writeheader()
     for incident_date in sorted(totals):
         writer.writerow({

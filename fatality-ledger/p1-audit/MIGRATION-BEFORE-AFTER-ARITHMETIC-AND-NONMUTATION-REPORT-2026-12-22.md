@@ -12,10 +12,10 @@ The exact current-main source snapshot is:
 - `fatality-ledger/incident-ledger.csv` blob: `6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9`
 - Incident rows: 291 in both exports
 - D: 666 documented deaths, independently summed from JSON and CSV
-- P: current Method/Chronology pages publish 616 through 21 December; the structured P inventory remains crosswalked through 609 as of 20 December. P=616 is published but partially reconciled; the 608→609 bridge remains the last fully crosswalked checkpoint.
+- P: current Method/Chronology pages publish 616 through 21 December. P=609 remains the last fully crosswalked checkpoint before the new bridge; the proposal branch now carries a 227-row 22 Dec inventory and a six-row 609→610→616 crosswalk. Both increments are itemized (+1 and +6); the cumulative P616 anchor remains partially reconciled because earlier P history has unresolved components. Independent review is pending.
 - A: NOT_COMPUTED in the P1 v2 migration baseline; no A value is inferred from D or legacy consumer fields
 
-The migration-contract branch still carries the earlier 813c source snapshot (286 incidents, D=659, P=609 through 20 December). It is not the current migration source. Current main is 291 incidents/D=666; its Method page and chronology dashboard publish P=616 through 21 December, while the structured P inventory still ends at P=609. A final dry-run must refresh the source pin to the exact then-current main commit and reconcile the 609→610 and 610→616 P contributions with a row-level crosswalk before treating P=616 as fully reconciled.
+The migration-contract branch still carries the earlier 813c source snapshot (286 incidents, D=659, P=609 through 20 December). It is not the current migration source. Current main is 291 incidents/D=666; its Method page and chronology dashboard publish P=616 through 21 December. The proposal branch now carries `P-609-616-CROSSWALK-2026-12-22.csv` (six rows, five accepted incident identities, +7 accepted deaths) and `P-CHECKPOINT-INVENTORY-2026-12-22.csv` (227 rows). The 609→610 (+1) and 610→616 (+6) transitions are itemized_increment; the P610/P616 cumulative anchors remain partially_reconciled. A final dry-run must refresh the source pin and obtain independent review of the bridge and its temporal/source semantics.
 
 
 ## 1A. Historical source-snapshot arithmetic (not a migration after-state)
@@ -26,11 +26,13 @@ These are three distinct legacy source snapshots, not a before/after migration c
 |---|---:|---:|---:|---|
 | Historical export baseline, commit `54171041605f9c8273268714664a86a89139b30e` | 285 | 658 | 608 | NOT_COMPUTED |
 | Migration-contract source, commit `813c45758ad3189427a41ec732064dcecc67ecba` | 286 | 659 | 609 through 20 Dec | NOT_COMPUTED |
-| Current-main source, commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | 616 published through 21 Dec; structured inventory still 609 | NOT_COMPUTED |
+| Current-main source, commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` | 291 | 666 | 616 published through 21 Dec; proposal-branch 609→616 bridge itemized, cumulative anchor partially reconciled | NOT_COMPUTED |
 
-D arithmetic across these source snapshots is +1, then +7, for +8 overall. Both JSON and CSV independently sum to D=666 at current main. P arithmetic is +1 from 608→609 (fully crosswalked), then +7 from 609→616 (published but only partially reconciled to the structured inventory). The later +7 comprises Artur Avagyan (+1; incident dated 20 Dec, hospital death reported 21 Dec) and six deaths in four incidents on 21 Dec. The disputed third Sloviansk utility-worker death is excluded. The current 223-row P inventory has no 609→610 or 610→616 transition rows.
+D arithmetic across these source snapshots is +1, then +7, for +8 overall. Both JSON and CSV independently sum to D=666 at current main. P arithmetic is +1 from 608→609 (fully crosswalked), then +7 from 609→616 (itemized in the proposal-branch bridge as +1 and +6). The later +7 comprises Artur Avagyan (+1; incident dated 20 Dec, hospital death reported 21 Dec) and six deaths in four incidents on 21 Dec. The disputed third Sloviansk utility-worker death is excluded. The 22 Dec proposal-branch P inventory has 227 rows and includes both itemized transitions; the P610/P616 anchors remain partially reconciled because older cumulative P history still has unresolved components. Independent review of the new bridge remains pending.
 
 At current main, D−P=50 is a raw arithmetic difference only. It is not A, a list of missing deaths, or a case allocation. A remains NOT_COMPUTED. These historical source comparisons do not fill the migration after-state fields below.
+
+Pinned incremental bridge artifacts: `P-609-616-CROSSWALK-2026-12-22.csv` blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`; `P-CHECKPOINT-INVENTORY-2026-12-22.csv` blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`; bridge note blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee].
 
 ## 2. After-state
 

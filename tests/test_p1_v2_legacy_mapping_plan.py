@@ -22,8 +22,8 @@ def plan(mappings=None):
         "status": "PROPOSED",
         "execution_status": "NOT_RUN",
         "target_generation_authorized": False,
-        "transformation_dsl_status": "NOT_FROZEN",
-        "target_schema_status": "PROPOSED",
+        "transformation_dsl_status": "FROZEN",
+        "target_schema_status": "FROZEN",
         "source_pin": {
             "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
             "path": "fatality-ledger/incidents.json",
@@ -34,13 +34,13 @@ def plan(mappings=None):
             "commit": "e" * 40,
             "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
             "blob_sha": "f" * 40,
-            "status": "PROPOSED",
+            "status": "FROZEN",
         }],
         "target_schema_registry_pin": {
             "commit": "c" * 40,
             "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
             "blob_sha": "d" * 40,
-            "status": "PROPOSED",
+            "status": "FROZEN",
         },
         "source_field_templates": [
             {"source_record_family": row["source_record_family"],
@@ -78,6 +78,16 @@ class LegacyMappingPlanTests(unittest.TestCase):
         self.assertFalse(current["target_generation_authorized"])
         self.assertEqual(current["execution_status"], "NOT_RUN")
 
+    def test_stale_proposed_status_is_rejected_after_freeze(self):
+        value = plan()
+        value["transformation_dsl_status"] = "NOT_FROZEN"
+        value["target_schema_status"] = "PROPOSED"
+        value["target_schema_registry_pin"]["status"] = "PROPOSED"
+        value["target_schema_file_pins"][0]["status"] = "PROPOSED"
+        result = validate_mapping_plan(value)
+        codes = {x["code"] for x in result["issues"]}
+        self.assertTrue({"MAP-006", "MAP-007", "MAP-017", "MAP-053"}.issubset(codes))
+
     def test_missing_target_schema_file_pins_are_rejected(self):
         value = plan()
         value.pop("target_schema_file_pins")
@@ -102,7 +112,7 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(value)
         self.assertIn("MAP-025", {x["code"] for x in result["issues"]})
 
-    def test_confirmed_or_approved_mapping_is_rejected_before_freeze(self):
+    def test_confirmed_or_inline_approved_mapping_is_rejected_in_proposal_inventory(self):
         value = plan()
         value["mappings"][0]["disposition"] = "confirmed"
         value["mappings"][0]["approval_ref"] = "approval-123"
@@ -376,7 +386,7 @@ class LegacyMappingPlanTests(unittest.TestCase):
         result = validate_mapping_plan(value)
         self.assertIn("MAP-023", {x["code"] for x in result["issues"]})
 
-    def test_transform_is_not_allowed_before_dsl_freeze(self):
+    def test_inline_transform_is_not_allowed_even_after_dsl_freeze(self):
         value = plan()
         value["mappings"][0]["transformation"] = {"name": "guess-date"}
         result = validate_mapping_plan(value)

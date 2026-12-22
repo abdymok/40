@@ -617,7 +617,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             ["artifact:reviewed-318-row-proposal", "artifact:changed-revision-map",
              "artifact:changed-schema-completeness-review", "artifact:revision-coverage-gap",
              "artifact:P609-P616-bridge", "artifact:ten-report-candidate-set"],
-            "Credis returned PASS on 21 Dec 2026 for the exact pinned A–D review package. Since that review, the proposed revision-kind map and schema-completeness review have changed, and the 57-row revision gap register, P609→P616 bridge and ten-report candidate set were added. These deltas were not in the reviewed package.",
+            "Credis returned PASS on 21 Dec 2026 for the exact pinned A–D review package. Since that review, the proposed revision-kind map and schema-completeness review have changed, and the 48-row residual revision gap register, P609→P616 bridge and ten-report candidate set were added. These deltas were not in the reviewed package.",
             "Obtain independent review of only the post-review deltas and retain the original PASS for its exact pins; do not repeat the original A–D review.",
             [refs[AUDIT_DOCS["independent_review"]], refs[AUDIT_DOCS["independent_review_delta"]],
              refs[AUDIT_CSVS["revision_map"]], refs[AUDIT_CSVS["revision_gaps"]],

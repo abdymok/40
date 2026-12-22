@@ -52,6 +52,10 @@ class MigrationReportGenerationTests(unittest.TestCase):
             self.assertEqual(revision_report["totals"]["event_date_corrections_separate_total"], 9)
             self.assertEqual(revision_report["totals"]["source_revision_history_total"], 375)
             self.assertTrue(revision_report["totals"]["coverage_reconciled"])
+            self.assertEqual(revision_report["totals"]["non_initial_rows_by_mapping_status"], {
+                "confirmed": 0, "provisional": 68, "blocked": 7, "unmapped": 0
+            })
+            self.assertEqual(revision_report["totals"]["mapping_status"], "provisional_or_blocked")
             residual_later = [row for row in revision_report["rows"] if row["row_id"].startswith("REV-GAP-")]
             self.assertEqual(len(residual_later), 6)
             self.assertTrue(all(row["mapping_status"] == "blocked" for row in residual_later))

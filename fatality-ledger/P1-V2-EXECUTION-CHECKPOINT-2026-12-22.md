@@ -8,7 +8,8 @@
 - The run regenerated the ten blocked reports: 844 rows, 34 source pins VERIFIED and nine proposed-schema pins; 10/10 report-set validation, zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `e4627a119cdf4e6ee33933e3e7eb0f04e69f066cabd350c86f72d20fcb6275b9`; artifact `17524977281`.
 - Synthetic migration scenarios: 70/70 expected outcomes matched (37 PASS / 33 REJECT); report schema fixtures: 28/28 matched (13 PASS / 15 REJECT). Fixture packs remain authoring metadata `NOT_RUN`; production report acceptance remains NOT_RUN.
 - D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. Migration gate BLOCKED; certification NOT_RUN; no target v2 records or production mutation.
-- The current-state gate list in `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md` supersedes earlier stale numbered gate lists in this historical checkpoint. It separates completed bounded evidence from the remaining production blockers; no gate is marked complete solely because a prototype or synthetic fixture passed.
+- The current-state gate list in `P1-V2-JSON-SCHEMA-COVERAGE-MATRIX-2026-12-21.md` supersedes earlier stale numbered gate lists in this historical checkpoint.
+- Legacy mapping readiness (read-only): 50 field templates; 16 blocked / 34 provisional / 0 confirmed / 0 unmapped exceptions; 37 candidate target-family labels, zero candidate target-field pointers; all 50 cardinalities undetermined; zero approvals, transformations or executed mappings. The metadata validator PASS is not mapping approval or execution; target generation remains unauthorized. It separates completed bounded evidence from the remaining production blockers; no gate is marked complete solely because a prototype or synthetic fixture passed.
 - Latest scenario artifact `17524866604`; schema-fixture artifact `17525355161`; read-only preflight artifact `17524098369`.
 ### FULL-WAL durability and reopen/recovery prototype — 22 December
 

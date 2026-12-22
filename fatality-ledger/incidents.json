@@ -21290,5 +21290,284 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN",
+    "incident_date": "2026-12-20",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike in Zaporizhia on Dec. 20 wounded Artur Avagyan, 20, a worker with Proliska's rapid-response humanitarian mission. He died in hospital at 01:45 on Dec. 21; the attack date, not the later time of death, is used as the incident date.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21",
+        "publisher": "Suspilne Zaporizhzhia, reporting Proliska humanitarian mission worker Artur Avagyan's death",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://suspilne.media/zaporizhzhia/1468363-aviaudar-rf-vbiv-20-ricnogo-pracivnika-misii-proliska-u-zaporizzi-artura-avagana/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that 20-year-old Proliska rapid-response humanitarian mission worker Artur Avagyan died in hospital during the night of Dec. 21 after being wounded in a Russian airstrike in Zaporizhia on Dec. 20. The incident is dated by the attack, not the later hospital death."
+      },
+      {
+        "source_id": "PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21",
+        "publisher": "Racurs, reporting Artur Avagyan's death and citing Proliska",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://racurs.ua/ua/n218626-u-zaporijji-vid-udaru-aviabomby-zagynuv-20-richnyy-volonter-foto.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that Avagyan, 20, died at 01:45 after being wounded in the Dec. 20 Zaporizhia airstrike."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian fatality from the Dec. 20 Zaporizhia airstrike. Suspilne and Racurs report that 20-year-old humanitarian mission worker Artur Avagyan died in hospital at 01:45 on Dec. 21 after being wounded in the Dec. 20 attack. The incident is dated Dec. 20; this delayed death confirmation raises the provisional public minimum through Dec. 20 from ≥609 to ≥610. It is not a Dec. 21 event.",
+        "source_ids": [
+          "PROLISKA-ARTUR-AVAGYAN-SUSPILNE-2026-12-21",
+          "PROLISKA-ARTUR-AVAGYAN-RACURS-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-20",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED",
+    "incident_date": "2026-12-21",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian strikes in Zaporizhia's Voznesenivsky district on Dec. 21 killed a 51-year-old man and a 24-year-old woman, according to acting head of Zaporizhia Regional Military Administration Mykhailo Semikin.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21",
+        "publisher": "Ukrainska Pravda, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-21T14:00:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports two people killed in strikes in Voznesenivsky district on Dec. 21, identifying them as a 51-year-old man and a 24-year-old woman. Other regional fatalities mentioned in the article concern Dec. 20 and are not included in this incident."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 21 Voznesenivsky-district strikes, reported by Ukrainska Pravda citing acting regional administration head Mykhailo Semikin. The separate six-death regional report in the article concerns Dec. 20 and is not added here.",
+        "source_ids": [
+          "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED",
+    "incident_date": "2026-12-21",
+    "location": {
+      "settlement": "Zhmerynka",
+      "district": null,
+      "region": "Vinnytsia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 16-year-old boy died in hospital after a Russian drone strike on central Zhmerynka on Dec. 21. Eight people were initially reported injured; injuries are excluded.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "VIN-ZHMERYNKA-RBC-2026-12-21",
+        "publisher": "RBC-Ukraine, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://newsukraine.rbc.ua/news/russia-strikes-center-of-ukraine-s-zhmerynka-1797869048.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a boy believed to be 16 died in hospital after the Dec. 21 Russian drone attack on central Zhmerynka."
+      },
+      {
+        "source_id": "VIN-ZHMERYNKA-UKRINFORM-2026-12-21",
+        "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://www.ukrinform.net/rubric-ato/4197573-teenager-killed-eight-injured-as-russian-drone-hits-zhmerynka.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one teenager killed and eight injured after the Russian drone strike on Zhmerynka on Dec. 21."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Vinnytsia regional administration head Natalia Zabolotna reported that a 16-year-old boy died in hospital following the Dec. 21 drone strike on Zhmerynka. Injuries are excluded.",
+        "source_ids": [
+          "VIN-ZHMERYNKA-RBC-2026-12-21",
+          "VIN-ZHMERYNKA-UKRINFORM-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK",
+    "incident_date": "2026-12-21",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone strike on municipal utility workers travelling to work in Sloviansk on Dec. 21 killed two men, aged 33 and 42, according to the Donetsk Regional Prosecutor's Office spokeswoman. A later statement by the regional governor said three utility workers were killed; the additional death is disputed and is not included in the accepted documented-death count.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-NV-PROSECUTOR-2026-12-21",
+        "publisher": "NV, citing Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://nv.ua/ukr/ukraine/events/obstril-slov-yanska-21-grudnya-zaginuli-dvoye-komunalnikiv-ta-civilna-50669994.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that two municipal utility workers, aged 33 and 42, were killed in the Dec. 21 Sloviansk drone strike and three other civilians were injured, citing the prosecutor's spokeswoman."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-UKRINFORM-FILASHKIN-2026-12-21",
+        "publisher": "Ukrinform, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-21T21:08:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4197647-na-doneccini-rosijskij-dron-ubiv-troh-komunalnikiv-se-dvoe-civilnih-poraneni.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Later report quotes Filashkin saying three utility workers were killed and two other civilians injured. This conflicts with the prosecutor's spokeswoman account of two workers killed. The higher third-death claim is retained as a source discrepancy but is not added to the accepted documented-death count pending corroboration."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added the two deaths identified by the Donetsk Regional Prosecutor's Office spokeswoman. Filashkin's later statement reports three utility-worker deaths, but the additional death conflicts with the prosecutor's account and has not been independently identified or corroborated. The accepted count remains two; the third is flagged as disputed and excluded.",
+        "source_ids": [
+          "DON-SLOVIANSK-NV-PROSECUTOR-2026-12-21",
+          "DON-SLOVIANSK-UKRINFORM-FILASHKIN-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED",
+    "incident_date": "2026-12-21",
+    "location": {
+      "settlement": "Yashnohirka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone strike near a shop in Yashnohirka, Kramatorsk community, at approximately 13:20 on Dec. 21 killed a 67-year-old woman. This is a separate incident from the earlier Sloviansk strike on municipal utility workers.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-YASHNOHIRKA-LB-2026-12-21",
+        "publisher": "LB.ua, citing Donetsk Regional Prosecutor's Office spokeswoman Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://lb.ua/society/2026/12/21/790068_rosiyani_atakuvali_komunalnikiv.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a Russian FPV drone killed a 67-year-old woman near a shop in Yashnohirka at approximately 13:20 on Dec. 21. The report distinguishes this from the separate Sloviansk utility-worker attack."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in a separate Dec. 21 FPV-drone strike in Yashnohirka, Kramatorsk community, reported by LB.ua citing the Donetsk Regional Prosecutor's Office spokeswoman. This is distinct from the Sloviansk utility-worker attack.",
+        "source_ids": [
+          "DON-YASHNOHIRKA-LB-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

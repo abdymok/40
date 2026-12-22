@@ -66,6 +66,10 @@ def parse_csv(raw: bytes):
 def split_refs(value):
     return [x.strip() for x in value.split(";") if x.strip()] if value else []
 
+def exact_integer(value):
+    raw = str(value).strip() if value is not None else ""
+    return int(raw) if re.fullmatch(r"-?\d+", raw) else None
+
 def pin_id(pin):
     return f"pin:{pin['commit'][:12]}:{pin['path']}"
 
@@ -483,8 +487,8 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             })
             p_checkpoints.append(row)
         else:
-            before = int(item["from_total"]) if item.get("from_total") else None
-            after = int(item["to_total"]) if item.get("to_total") else None
+            before = exact_integer(item.get("from_total"))
+            after = exact_integer(item.get("to_total"))
             delta = after - before if before is not None and after is not None else None
             incident_ids = split_refs(item.get("incident_ids"))
             kind = "incident_contribution" if len(incident_ids) == 1 else "aggregate" if len(incident_ids) > 1 else "unallocated"

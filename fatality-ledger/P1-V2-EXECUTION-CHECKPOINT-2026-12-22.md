@@ -989,3 +989,6 @@ The core schema now requires every proposed `source_version` to carry a non-null
 
 
 The first run of the strengthened source-version schema correctly rejected legacy synthetic fixture payloads that had represented source versions with null preserved-copy references. Those fixtures were updated with explicitly synthetic, internally consistent artifact locators, 64-character digest placeholders and capture timestamps. These are test fixtures only, not evidence about real sources. The semantic outcomes remain unchanged; the corrected suite must pass before the policy gate is considered validated.
+
+
+The policy validator now scans every evidence-model fixture pack for source-version records and verifies that each synthetic source version has a non-empty locator, 64-character digest, capture timestamp and matching version identifier. The first validation run identified 23 old synthetic records in the relationship/tranche-two packs; these and the 21 source-lineage fixture records have been updated with synthetic-only copy evidence. No production evidence was introduced.

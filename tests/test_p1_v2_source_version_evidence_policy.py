@@ -1,4 +1,4 @@
-import json,unittest
+import json,unittest,tempfile
 from pathlib import Path
 from scripts.check_p1_v2_source_version_evidence_policy import verify
 class SourceVersionEvidencePolicyTests(unittest.TestCase):
@@ -24,8 +24,11 @@ class SourceVersionEvidencePolicyTests(unittest.TestCase):
   self.schema["$defs"]["claim_source_link"]["required"].remove("source_version_id")
   self.assertIn("SVP-008",{x["code"] for x in verify(self.schema,self.plan,self.fixtures)["issues"]})
  def test_source_version_fixture_without_copy_is_rejected(self):
-  fixture=next(f for f in json.loads((self.fixtures/"source-lineage-fixtures-v0.1.0-proposed.json").read_text())["fixtures"] if f["id"]=="SVL-001")
+  pack=json.loads((self.fixtures/"source-lineage-fixtures-v0.1.0-proposed.json").read_text())
+  fixture=next(f for f in pack["fixtures"] if f["id"]=="SVL-001")
   fixture["records"][0]["preserved_copy_ref"]=None
-  result=verify(self.schema,self.plan,self.fixtures)
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);(root/"source-lineage-fixtures.json").write_text(json.dumps(pack))
+   result=verify(self.schema,self.plan,root)
   self.assertIn("SVP-012",{x["code"] for x in result["issues"]})
 if __name__=="__main__":unittest.main()

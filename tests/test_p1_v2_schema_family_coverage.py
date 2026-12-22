@@ -62,6 +62,9 @@ class SchemaFamilyCoverageTests(unittest.TestCase):
         schema_path = root / "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json"
         schema = json.loads(schema_path.read_text(encoding="utf-8"))
         validator = Draft202012Validator(schema)
+        field_paths = schema["$defs"]["incident"]["properties"]["legacy_field_captures"]["items"]["properties"]["field_path"]["enum"]
+        self.assertIn("/sources/*/supports", field_paths)
+        self.assertIn("/sources/*/supports/*", field_paths)
         base = {
             "schema_version": "2.0",
             "record_type": "incident",

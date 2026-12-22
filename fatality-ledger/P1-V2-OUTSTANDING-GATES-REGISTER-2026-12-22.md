@@ -12,6 +12,14 @@ Validated code/test head: `47c05b850b02f846fa8a2b618c45c316164137d3`. PR #384 re
 | G6 — independent review | **CLOSED** for accepted review scope. | No second Credis review. |
 | G7 — certification/release | **OPEN.** PR #384 remains draft/unmerged. | Complete remaining gates, then final certification and a separate release decision. |
 
+## P-family supplemental proposal
+
+- Proposed specification: `fatality-ledger/p1-audit/P1-V2-P-FAMILY-TRANSFORMATION-SPECIFICATION-0.1.0-PROPOSED-2026-12-22.md`, commit `5aae5ab9ebb97ad4177c6d4e52b5426ebe49e0be`.
+- No IDs allocated and no P target records generated. `p_contribution` remains blocked.
+- Maintainer approval is required for the proposed series ID, separate UUIDv4 allocation manifests, pinned row-ordinal identity rule and source-row disposition/transition semantics.
+- The approximate `≈80` anchor, two withdrawn anchors, non-additive 525→557 summary and withdrawn 495→499 row are not candidate records. The 80→81 and 192→192 transitions remain blocked.
+- This is a proposal only; the frozen schema and 29 approved writers remain unchanged.
+
 ## Latest verified evidence
 
 - Candidate workflow #25 SUCCESS; artifact #17554466205: https://github.com/abdymok/40/actions/runs/51076072242.

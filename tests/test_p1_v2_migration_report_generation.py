@@ -44,12 +44,19 @@ class MigrationReportGenerationTests(unittest.TestCase):
                         if r["compatibility_result"] == "not_tested"}
             self.assertEqual(untested, {"COMP-036", "COMP-039", "COMP-042"})
             exceptions = next(r for r in reports if r["report_type"] == "indeterminacy_exception_report")
-            self.assertEqual(exceptions["row_count"], 11)
+            self.assertEqual(exceptions["row_count"], 12)
             self.assertTrue(any(r["issue_id"] == "ISSUE-REVISION-COVERAGE" for r in exceptions["rows"]))
-            self.assertTrue(any("eleven listed issues" in limitation for limitation in exceptions["limitations"]))
+            self.assertTrue(any("twelve listed issues" in limitation for limitation in exceptions["limitations"]))
             compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
             self.assertNotIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertNotIn("consumer:black-square-r3-browser", compatibility_issue["subject_refs"])
+            review_delta = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-INDEPENDENT-REVIEW-DELTA")
+            self.assertIn("Credis returned PASS on 21 Dec 2026", review_delta["unknown_or_conflict"])
+            self.assertIn("do not repeat the original A–D review", review_delta["action_required"])
+            self.assertTrue(any("INDEPENDENT-REVIEW-CREDIS-2026-12-21.md" in ref
+                                for ref in review_delta["evidence_refs"]))
+            self.assertTrue(any(r.get("path") == "fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CREDIS-2026-12-21.md"
+                                for r in source_pins["rows"]))
             self.assertEqual(exceptions["row_count"], 11)
             revision_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-REVISION-COVERAGE")
             self.assertIn("remaining 57 source revisions across 51 incidents", revision_issue["unknown_or_conflict"])

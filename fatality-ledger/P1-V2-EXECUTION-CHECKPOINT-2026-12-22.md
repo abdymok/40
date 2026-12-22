@@ -1,4 +1,13 @@
 ## 22 December current-state correction — supersedes stale summaries below
+### Residual proposal exact-identity tests and full validation — 22 December
+
+- Added exact tests for all five accepted P609→P616 bridge incident identities and quantities (1, 2, 1, 2, 1 = +7), with the 37 identities already in P through P609 left without a new increment.
+- Added exact tests for the six later residual revision IDs and their evidence-review candidate kinds: three fatality-count-increase candidates, two delayed-death candidates, and one `manual_type_review`. All six remain proposal-only; the source register stays `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION`, and the proposal rows remain `PROPOSED_NOT_APPLIED`.
+- Full GitHub Actions #2992 (run ID `51003531529`) SUCCESS, 87/87; pull-request run #2993 (`51003538369`) SUCCESS; GitLab backup #8233 (`51003531570`) SUCCESS.
+- The run regenerated the ten blocked reports: 844 rows, 34 source pins VERIFIED and nine proposed-schema pins; 10/10 report-set validation, zero schema errors, zero semantic errors, zero cross-report issues. Report-set SHA-256 `8083713cf019971a6b986fc02e2d5920bf2d83752d5ed8422c427a534a3dabc0`; artifact `17522379389`.
+- Synthetic migration scenarios: 70/70 expected outcomes matched (37 PASS / 33 REJECT); report schema fixtures: 28/28 matched (13 PASS / 15 REJECT). Fixture packs remain authoring metadata `NOT_RUN`; production report acceptance remains NOT_RUN.
+- D=666; P=616 through 21 Dec, cumulative history PARTIAL; A=NOT_COMPUTED. Migration gate BLOCKED; certification NOT_RUN; no target v2 records or production mutation.
+- Latest scenario artifact `17524035584`; schema-fixture artifact `17523168087`; read-only preflight artifact `17522519131`.
 ### FULL-WAL durability and reopen/recovery prototype — 22 December
 
 - Both isolated SQLite prototypes now explicitly set WAL mode, `synchronous=FULL`, and a 5,000 ms busy timeout. Both expose database integrity checks and explicit FULL WAL checkpoints.

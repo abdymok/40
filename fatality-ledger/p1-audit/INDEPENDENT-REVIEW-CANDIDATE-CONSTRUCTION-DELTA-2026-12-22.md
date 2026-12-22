@@ -103,6 +103,6 @@ This update supersedes the earlier candidate artifact and code/test head in the 
 - Candidate workflow: `.github/workflows/generate-p1-v2-candidate-record-sets.yml`, blob SHA `3dd4300f45d1c772cfb3a5d160acda4c3962070b`.
 - The test packaged the actual candidate-record/report bundle deterministically and exercised the SQLite append-only prototype in a temporary runner database: prepare without exposing a release; commit with explicitly synthetic test gates; verify artifact digest and event hash chain; recover after close/reopen; and confirm UPDATE/DELETE triggers reject mutation. This is a prototype-only test with a synthetic authorization binding, not production persistence or real authorization/revocation.
 - Updated artifact ID: `17547750707`; SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`; expires 21 January 2027. It contains the 3,264 candidate records, ten reports and report summary.
-- Full push validation #3599: SUCCESS (117/117). PR validation #3600: SUCCESS (119/119). GitLab backup #8606: SUCCESS.
+- Full push validation #3609: SUCCESS (117/117). PR validation #3608: SUCCESS (119/119). GitLab backup #8612: SUCCESS.
 
 The review scope now includes this staging transaction test and the distinction between its synthetic gates and actual production authorization. All production non-mutation boundaries and remaining certification gates in the original package still apply.

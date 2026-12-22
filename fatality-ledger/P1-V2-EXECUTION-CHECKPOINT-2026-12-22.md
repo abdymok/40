@@ -34,7 +34,7 @@ The artifact also contains a value-free legacy field census: 50 aggregate field 
 
 The engine pins its own source files and execution configuration, emits the preservation manifest and summaries outside the repository, and verifies that the working-tree status is unchanged during the run. This establishes a reproducible, pinned source-preservation preflight. It is **not** a v2 transformation, storage proof, production-operation test, or migration certification. The v2 schema registry remains PROPOSED and the transformation remains NOT_RUN.
 
-The isolated append-only SQLite prototype and nine adversarial tests are now implemented and passed in run #2649. The next storage gate is independent review of the prototype's contract limits, followed by a real v2 service/storage contract; production storage integrity remains NOT_RUN.
+The isolated append-only SQLite prototype and thirteen adversarial tests passed in run #2663 (62/62 workflow steps). The next storage gate is independent review of the prototype's contract limits, followed by a real v2 service/storage contract; production storage integrity remains NOT_RUN.
 
 # P1 v2 execution checkpoint — 22 December 2026
 

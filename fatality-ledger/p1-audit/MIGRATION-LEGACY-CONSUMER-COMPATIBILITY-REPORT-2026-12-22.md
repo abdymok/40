@@ -47,6 +47,22 @@ The six original public-site/export blob IDs above are identical on the schema p
 
 The legacy `accepted_incident_contribution` field equals D in this snapshot; it must not be assumed to have exactly the same semantics as the proposed v2 A measure without an explicit mapping decision. The r3 snapshot is older than current main (291 incidents, D=666, P=616 through 21 Dec); a refresh requires a separately approved publication and new versioned release.
 
+### Exact incident gap between current 40/main and Ladder r3
+
+A direct legacy-ID anti-join was run against current `40/main` commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6` (291 incidents, D=666) and Ladder's pinned r3 feed (285 incidents, D=658). Exactly six current incidents are absent from r3; their documented-death quantities sum to eight:
+
+| Legacy incident ID | Date | D |
+|---|---|---:|
+| `UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED` | 20 Dec | 1 |
+| `UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN` | 20 Dec | 1 |
+| `UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED` | 21 Dec | 2 |
+| `UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED` | 21 Dec | 1 |
+| `UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK` | 21 Dec | 2 |
+| `UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED` | 21 Dec | 1 |
+| **Total** | | **8** |
+
+This is an exact identity/count comparison, not a P-membership adjudication. The six incidents have no Ladder-specific legacy acceptance assessments in r3. Do not assign them accepted contributions or infer v2 A from their D values. Any future consumer adapter must represent D=666, P=616 through 21 Dec (with cumulative P history PARTIAL), and A=NOT_COMPUTED as separate measures.
+
 ### The Black Square
 
 - Live production branch head: `0530001f8d730aebd1adfd81a145ce6c6d82f729`; production `index.html` blob `00bae2c66591216ab19ed2f60beb6d1b84a6ad89`.

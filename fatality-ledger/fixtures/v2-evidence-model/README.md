@@ -282,3 +282,7 @@ Verified implementation commit 40cb1840aa22e2bb7d4953a9d88afc8c1de3de61; GitHub 
 ## Decision 128 publication-time authority clarification — 22 December 2026
 
 Decision 128 approved claim-only publication-time authority: no independently writable published_at or published_date fields in canonical v2 source records. Each publication-time assertion is a publication_time claim linked to a timing_assertion, with evidence through exact claim-source links and source versions. A displayed date is a read-only projection only when unambiguous. This approval does not authorize deletion or mutation of legacy production fields or public outputs. Exact reference typing and deterministic projection implementation remain open.
+
+## First-class incident entity — proposed v0.1.0
+
+- `incident-entity-reference-fixtures-v0.1.0-proposed.json` adds a self-contained incident entity and a typed claim reference, plus a dangling-reference negative control. The records are synthetic; the pack remains `NOT_RUN` until CI executes it. It does not allocate production IDs or claim completion of the 291-row legacy crosswalk.

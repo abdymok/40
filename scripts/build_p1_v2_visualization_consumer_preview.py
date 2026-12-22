@@ -178,7 +178,7 @@ def build_preview(
             "claim_source_links": 0,
             "source_references_are_metadata_only": True,
             "timing_assertions_created": 0,
-            "legacy_accepted_incident_contribution_imported": False,
+            "legacy_assessment_imported": False,
         },
         "record_counts": {
             "incidents": len(feed_records),
@@ -189,7 +189,7 @@ def build_preview(
             "No A value is inferred from D, P, D-P, or legacy accepted-contribution fields.",
             "No per-incident P contribution is allocated.",
             "No source version or claim-source link is created.",
-            "No legacy accepted_incident_contribution value is imported.",
+            "No legacy assessment value is imported or used as A.",
             "No production consumer file or public export is changed.",
         ],
     }

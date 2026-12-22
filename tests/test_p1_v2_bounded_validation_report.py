@@ -50,9 +50,9 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(claim_lineage["expected_outcomes_matched"], 6)
         self.assertEqual(claim_lineage["outcome_counts"], {"PASS": 6})
         append_only = results["append_only_snapshot_semantics"]
-        self.assertEqual(append_only["fixtures_evaluated"], 6)
-        self.assertEqual(append_only["expected_outcomes_matched"], 6)
-        self.assertEqual(append_only["outcome_counts"], {"PASS": 2, "REJECT": 4})
+        self.assertEqual(append_only["fixtures_evaluated"], 13)
+        self.assertEqual(append_only["expected_outcomes_matched"], 13)
+        self.assertEqual(append_only["outcome_counts"], {"PASS": 6, "REJECT": 7})
         self.assertEqual(append_only["production_storage_mutation_proof"], "NOT_RUN")
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):

@@ -212,6 +212,22 @@
               "type": "null"
             }
           ]
+        },
+        "legacy_recorded_at_raw": {
+          "$ref": "#/$defs/raw_value_capture",
+          "description": "Presence-aware raw legacy revision_history.recorded_at; distinct from this v2 annotation's recorded_at."
+        },
+        "legacy_reason_raw": {
+          "$ref": "#/$defs/raw_value_capture",
+          "description": "Presence-aware raw legacy revision_history.reason; do not reinterpret as a v2 assessment rationale."
+        },
+        "legacy_revision_type_raw": {
+          "$ref": "#/$defs/raw_value_capture",
+          "description": "Presence-aware raw legacy revision_history.revision_type; distinct from proposed_revision_kind."
+        },
+        "legacy_source_ids_raw": {
+          "$ref": "#/$defs/raw_value_capture",
+          "description": "Presence-aware raw legacy revision_history.source_ids array; not a set of v2 source-version evidence references."
         }
       },
       "required": [
@@ -226,6 +242,10 @@
         "legacy_old_value_raw",
         "legacy_new_value_raw",
         "legacy_effective_at_raw",
+        "legacy_source_ids_raw",
+        "legacy_revision_type_raw",
+        "legacy_reason_raw",
+        "legacy_recorded_at_raw",
         "proposed_revision_kind",
         "mapping_status",
         "evidence_refs",

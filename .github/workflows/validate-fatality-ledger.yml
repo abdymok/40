@@ -51,6 +51,8 @@ on:
       - 'tests/test_p1_v2_legacy_mapping_plan.py'
       - 'scripts/check_p1_v2_event_date_correction_assertion_plan.py'
       - 'tests/test_p1_v2_event_date_correction_assertion_plan.py'
+      - 'scripts/allocate_p1_v2_incident_ids.py'
+      - 'tests/test_p1_v2_incident_id_allocator.py'
       - 'tests/test_p1_v2_approved_identity_derivation.py'
       - 'scripts/p1_v2_identity_derivation.py'
       - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
@@ -165,6 +167,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_crosswalk.py'
       - name: Check incident identity crosswalk skeleton
         run: python scripts/check_p1_v2_incident_identity_crosswalk.py
+      - name: Test fail-closed incident ID allocator
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_id_allocator.py'
+      - name: Dry-run approved incident ID allocation policy
+        run: python scripts/allocate_p1_v2_incident_ids.py
       - name: Test source identity crosswalk skeleton integrity
         run: python -m unittest discover -s tests -p 'test_p1_v2_source_identity_crosswalk.py'
       - name: Fetch exact legacy source commit for source crosswalk

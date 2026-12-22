@@ -48,6 +48,8 @@ on:
       - 'tests/test_p1_v2_mapping_field_inventory.py'
       - 'scripts/check_p1_v2_migration_acceptance_inventory.py'
       - 'scripts/run_p1_v2_migration_acceptance_scenarios.py'
+      - 'scripts/validate_p1_v2_migration_report_set.py'
+      - 'tests/test_p1_v2_migration_report_set_validator.py'
       - 'tests/test_p1_v2_migration_acceptance_scenarios.py'
       - 'tests/test_p1_v2_migration_acceptance_inventory.py'
       - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
@@ -239,6 +241,9 @@ jobs:
       - name: Test executable 70-scenario migration acceptance suite
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: python -m unittest discover -s tests -p 'test_p1_v2_migration_acceptance_scenarios.py'
+      - name: Test ten-report cross-report acceptance validator
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_set_validator.py'
       - name: Execute 70 synthetic migration acceptance scenarios
         if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
         run: >-

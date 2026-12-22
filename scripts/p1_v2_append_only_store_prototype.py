@@ -20,7 +20,7 @@ ZERO_HASH = "0" * 64
 # Prototype-level guard: identity, claim and source operations cannot carry
 # fields that directly set or adjust protected D/A/P measures.
 MEASURE_ISOLATED_OPERATION_TYPES = {
-    "incident_identity_decision", "claim", "claim_source_link", "claim_assessment",
+    "incident", "incident_identity_decision", "claim", "claim_source_link", "claim_assessment",
     "source", "source_version", "source_observation", "source_relationship",
     "source_assessment", "revision_annotation", "issue", "issue_event", "reassessment",
 }

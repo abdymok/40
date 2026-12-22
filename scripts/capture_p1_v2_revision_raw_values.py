@@ -191,6 +191,20 @@ def main() -> int:
     try:
         source_pin, raw = load_pinned_source(args.plan)
         report = build_capture_report(raw, source_pin)
+        expected_counts = {
+            "revision_id": {"present": 375, "explicit_null": 0, "absent": 0},
+            "old_value": {"present": 85, "explicit_null": 290, "absent": 0},
+            "new_value": {"present": 375, "explicit_null": 0, "absent": 0},
+            "ledger_effective_at": {"present": 314, "explicit_null": 61, "absent": 0},
+            "recorded_at": {"present": 375, "explicit_null": 0, "absent": 0},
+            "reason": {"present": 375, "explicit_null": 0, "absent": 0},
+            "revision_type": {"present": 57, "explicit_null": 0, "absent": 318},
+            "source_ids": {"present": 375, "explicit_null": 0, "absent": 0},
+        }
+        if report["incident_count"] != 291 or report["revision_row_count"] != 375:
+            raise RevisionCaptureError("pinned source population differs from the reconciled 291-incident / 375-revision baseline")
+        if report["field_presence_counts"] != expected_counts:
+            raise RevisionCaptureError("raw field presence counts differ from the pinned revision census")
     except (RevisionCaptureError, ValueError, OSError) as exc:
         print(json.dumps({"status": "FAIL", "error": str(exc)}, indent=2))
         return 1

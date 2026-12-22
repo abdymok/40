@@ -1,5 +1,7 @@
 import json
 import sqlite3
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -60,6 +62,54 @@ class AppendOnlySQLitePrototypeTests(unittest.TestCase):
             self.assertEqual(reopened.integrity_check(), "ok")
             self.assertTrue(reopened.verify_chain()["valid"])
             self.assertEqual(reopened.replay()["snapshot_sha256"], replay["snapshot_sha256"])
+
+    def test_committed_full_wal_event_survives_abrupt_process_exit_and_reopen(self):
+        script = """
+import os, sys
+from scripts.p1_v2_append_only_store_prototype import AppendOnlySQLiteStore
+store = AppendOnlySQLiteStore(sys.argv[1])
+store.append({
+    "record_type": "claim",
+    "claim_id": "clm_00000000-0000-4000-8000-000000000101",
+    "proposition": "Committed before abrupt process exit",
+})
+os._exit(0)
+"""
+        subprocess.run([sys.executable, "-c", script, str(self.path)], check=True)
+        with AppendOnlySQLiteStore(self.path) as reopened:
+            self.assertEqual(reopened.connection.execute("PRAGMA synchronous").fetchone()[0], 2)
+            self.assertEqual(reopened.integrity_check(), "ok")
+            self.assertTrue(reopened.verify_chain()["valid"])
+            replay = reopened.replay()
+            self.assertEqual(replay["record_count"], 1)
+            self.assertEqual(
+                replay["records"][0]["payload"]["proposition"],
+                "Committed before abrupt process exit",
+            )
+
+    def test_uncommitted_wal_transaction_is_rolled_back_after_abrupt_process_exit(self):
+        script = """
+import os, sys
+from scripts.p1_v2_append_only_store_prototype import AppendOnlySQLiteStore, ZERO_HASH
+store = AppendOnlySQLiteStore(sys.argv[1])
+store.connection.execute("BEGIN IMMEDIATE")
+store.connection.execute(
+    """ + '"""' + """INSERT INTO event_log
+       (sequence, event_id, record_type, record_id, payload_json,
+        previous_event_hash, event_hash)
+       VALUES (1, 'uncommitted-event', 'claim',
+               'clm_00000000-0000-4000-8000-000000000102',
+               '{}', ?, '""" + "f" * 64 + """')""" + """,
+    (ZERO_HASH,),
+)
+os._exit(0)
+"""
+        subprocess.run([sys.executable, "-c", script, str(self.path)], check=True)
+        with AppendOnlySQLiteStore(self.path) as reopened:
+            self.assertEqual(reopened.integrity_check(), "ok")
+            self.assertTrue(reopened.verify_chain()["valid"])
+            self.assertEqual(reopened.event_count(), 0)
+            self.assertEqual(reopened.replay()["record_count"], 0)
 
     def test_sql_update_and_delete_are_rejected_by_database_triggers(self):
         with AppendOnlySQLiteStore(self.path) as store:

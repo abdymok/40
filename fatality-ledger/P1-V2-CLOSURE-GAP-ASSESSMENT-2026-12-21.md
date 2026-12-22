@@ -365,3 +365,44 @@ Earlier dated notes in this assessment refer to interim counts (24, 25 or 26) an
 
 
 The current authoritative family count is 27 ledger record families plus the two shared infrastructure record families `issue_event` and `vocabulary_entry`; see the reconciled inventory and coverage matrix. Earlier 24/25/26-family counts in dated interim updates are historical and superseded.
+
+
+## Execution reconciliation — 22 December 2026
+
+This update supersedes any earlier statement in this assessment that all fixtures remain unexecuted, that schema meta-validation has not occurred, that the validation contract/error catalogue remain only proposed, or that the injury-wording correction is still outstanding.
+
+### Verified bounded execution
+
+At branch checkpoint `0fca36570b5c3c59c4c34824174ae4309c9861b4`, GitHub Actions validation run #2358 and GitLab backup #7863 both completed successfully. The validation artifact was `p1-v2-bounded-validation-run-report`, artifact ID `17505880363`, SHA-256 `f2dca3e82de756abb835ea52438946a66f091621b7e95ebea819d61dc7fa7db7`.
+
+The executed bounded evidence includes:
+
+- Eight proposed JSON Schema files pass Draft 2020-12 meta-validation; 44 internal references checked, none broken or external.
+- The registry covers 27 ledger record families plus two shared infrastructure families, ten migration-report outputs, two artifact shapes and 43 schema branches. The 29 record-family contracts check branch existence, record type/version constants, required string primary IDs and closed-object policy.
+- The bounded inventory discovers 37 fixture packs, 367 scenarios and 469 embedded record instances. Twenty-three scenarios are excluded from structural grading and 14 negative structural cases are not graded; these are not passes.
+- The bounded cross-record resolver evaluated 91 fixture scenarios: 89 PASS and two BLOCKED.
+- Source relationship/assessment/lineage semantics evaluated 30 scenarios: 11 PASS and 19 REJECT.
+- Append-only snapshot semantics evaluated 13 scenarios: six PASS and seven REJECT.
+- Synthetic D/A/P non-mutation semantics evaluated ten scenarios: four PASS, five REJECT and one BLOCKED.
+- Legacy source/revision graph integrity checked 286 incidents, 858 unique source IDs, 370 unique revision IDs and 744 revision-to-source references, with zero duplicate or dangling references.
+- The 70-code validation error catalogue was approved as v1.0.0; the validation contract is approved at design level.
+- The two injury-oriented references in the migration contract were removed; the updated contract contains no injury references.
+
+A PASS/REJECT result above means the bounded checker matched its expected outcome. It does not turn a deliberately rejected negative case into a successful business record, nor does it establish full-history or production-operation certification.
+
+### Remaining blockers — current disposition
+
+1. **Field-level and schema approval:** the proposed schemas are meta-valid and structurally cover the registered families, but are not frozen/approved production schemas. Required/optional/null semantics, identifier grammar, full domain constraints and any unresolved field-level decisions need a final consolidated review and explicit disposition.
+2. **Whole-dataset semantics:** run global typed-reference resolution, identity/claim/source/assessment lineage, uniqueness, cardinality, partition disjointness and cross-record invariants over the complete pinned production record graph and history. Current resolver/lineage results are bounded fixture subsets.
+3. **Unexecuted semantic and record-bearing cases:** reconcile every authored scenario to an executable, correctly classified test. Keep excluded, BLOCKED and NOT_RUN cases visible; do not promote them by editing expected outcomes. Include boundary, concurrency and recovery tests.
+4. **Partition/allocation approval and arithmetic:** obtain explicit maintainer disposition for the count-partition/allocation addendum, then prove non-overlap, ownership, complete partitioning where required, exact allocation arithmetic and D/A/P separation across the full dataset.
+5. **Production append-only proof:** demonstrate durable append-only storage, immutable predecessor preservation, event-chain replay and atomic transaction/recovery against the actual persistence layer. Synthetic before/after snapshots are not storage proof.
+6. **Operation-level D/A/P non-mutation:** exercise actual identity, claim, source reassessment, correction and publication operations and prove they cannot silently mutate D, A or P. The current D/A/P suite is synthetic only; production operation integration remains NOT_RUN.
+7. **Publication and release runtime:** implement and test authorization/grant identity, policy versioning, revocation, signatures/authenticity, durable transaction consistency, atomic public-pointer changes, idempotency, bounded retries, outage recovery and stable errors.
+8. **Ten-report and migration acceptance:** complete report-specific semantic schemas and acceptance criteria, exact source-to-target identity mapping, presence/null/empty preservation, deterministic artifacts, source/runtime pins, full dry-run reconciliation and rollback proof.
+9. **Independent review and sign-off:** Credis's existing PASS remains valid for its bounded A–D review scope and must not be requested again for the same artifacts. Obtain a focused independent review of materially new consolidated specifications, executable evidence and production/migration controls not covered by that review.
+10. **Release decision:** Decision 32 remains FAIL / NOT YET COMPLETE. No migration, production write, D/A/P recalculation, schema deployment, merge or publication is authorized by these bounded passes.
+
+### Closure rule
+
+The design/implementation tranche is not closed merely because the bounded CI is green. Close only after the blockers above have either been satisfied with pinned evidence and independent sign-off, or explicitly retained as out-of-scope with a maintainer-approved decision that does not misrepresent the system as production-ready. PR #383 and PR #384 remain draft and unmerged pending that decision.

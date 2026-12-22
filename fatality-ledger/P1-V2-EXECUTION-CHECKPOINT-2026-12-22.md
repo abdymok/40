@@ -3,6 +3,18 @@
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 
+## 22 December update — Black Square r3 static data-contract check
+
+The live publication source is the `production` branch of `abdymok/the_black_square`, not its default `main` branch. At production commit `0530001f8d730aebd1adfd81a145ce6c6d82f729`, the published `index.html` blob is `00bae2c66591216ab19ed2f60beb6d1b84a6ad89`; `data-source-manifest.json` blob is `b937a24841291b25729e14cffda8c9fc47568bbb`.
+
+A read-only parse of the embedded production data and manifest verified:
+- 1,388 observations, 285 incident records, D=658, P=608 through 20 Dec, and 2,046 total marks.
+- All observation and incident IDs are unique; all required observation/incident fields are present.
+- All embedded source URL fields use HTTPS.
+- Embedded counts and measures agree exactly with the manifest's expected totals and pinned Ladder r3 / 40 commit `2a8a1b`.
+
+This establishes static data-contract consistency for the released r3 snapshot. It does not test browser rendering, desktop/mobile layout, touch interaction, keyboard/accessibility behavior or actual source-link navigation. The page remains intentionally behind current main (291 incidents/D=666/P=616); no feed refresh or publication was made. COMP-037 remains `not_tested` for full browser/touch compatibility.
+
 ## 22 December update — bounded ten-report schema fixture execution
 
 A proposal-branch synthetic runner now builds candidate report payloads from the 24 scenario descriptions, validates each against the proposed Draft 2020-12 ten-report schema and applies limited report-specific semantic checks. The runner pins SHA-256 digests of the schema and fixture pack in its result artifact and leaves the fixture pack's declared `execution_status=NOT_RUN` unchanged.
@@ -57,7 +69,7 @@ RPT-08 covers ten non-initial delayed-death revisions representing eleven deaths
 
 RPT-09 records D 658→659→666; P 608→609→616, with the +7 increment itemized in the proposal-branch crosswalk and cumulative P history still partially reconciled; A null at every snapshot. The D−P raw difference is not a case allocation or A.
 
-RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not applicable and 4 not tested. The four untested items are the Ladder v2 feed, current Black Square r3 browser/data-contract validation, Black Square v2 feed, and the proposed v2 output/schema/runner. The P609→P616 structural bridge test has passed; independent review remains pending.
+RPT-10 inventories 42 compatibility items: 19 compatible, 0 incompatible, 19 not applicable and 4 not tested. The four untested items are the Ladder v2 feed, current Black Square r3 browser/touch validation (static data-contract check completed), Black Square v2 feed, and the proposed v2 output/schema/runner. The P609→P616 structural bridge test has passed; independent review remains pending.
 
 ### Current branch and review boundary
 - Proposal-branch P609→P616 regression suite: workflow #25 / run `50970419724` passed; the integrated full ledger workflow #2541 also passed all 49 steps, including all five migration-audit test suites.

@@ -128,5 +128,61 @@ class LegacyMappingSchemaContractTests(unittest.TestCase):
         record["proposed_targets"] = [self.target()]
         self.assertTrue(self.errors(record))
 
+
+    def test_all_fifty_plan_rows_have_a_valid_provisional_record_shape(self):
+        # Synthetic in-memory records only: nothing is written or generated for production.
+        plan_path = Path("fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json")
+        plan = json.loads(plan_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(plan["mappings"]), 50)
+        for index, row in enumerate(plan["mappings"], start=1):
+            cardinality = row["cardinality"]
+            mapping_group_id = f"synthetic-group:{row['mapping_id']}" if cardinality in {
+                "one_to_many", "one_to_many_variable", "many_to_one"
+            } else None
+            cardinality_rule = row.get("cardinality_rule") if cardinality in {
+                "one_to_many_variable", "many_to_one"
+            } else None
+            target = self.target()
+            target["target_record_type"] = row["candidate_target_record_family"]
+            target["target_field_path"] = row["candidate_target_field_path"]
+            target["justification"] = row["justification"]
+            target["transformation"]["transformation_id"] = "candidate_" + row["mapping_id"].lower()
+            target["transformation"]["specification"] += (
+                " Candidate-only; field rule=" + str(row.get("cardinality_rule") or "none")
+            )
+            record = self.record()
+            synthetic_id = f"SYNTHETIC-{row['mapping_id']}"
+            record.update({
+                "legacy_mapping_id": (
+                    "lmap_00000000-0000-4000-8000-" + f"{index:012x}"
+                ),
+                "source_pin": (
+                    plan["source_pin"]["commit"] + ":" + plan["source_pin"]["path"]
+                    + ":" + plan["source_pin"]["blob_sha"]
+                ),
+                "source_file_path": plan["source_pin"]["path"],
+                "source_record_type": row["source_record_family"],
+                "source_record_id": synthetic_id,
+                "source_field_path": row["source_pointer_template"],
+                "mapping_status": "provisional",
+                "mapping_cardinality": cardinality,
+                "mapping_group_id": mapping_group_id,
+                "cardinality_rule": cardinality_rule,
+                "proposed_targets": [target],
+                "many_to_one_reconciliation_ref": (
+                    "review_00000000-0000-4000-8000-000000000001"
+                    if cardinality == "many_to_one" else None
+                ),
+            })
+            record["legacy_value_raw"].update({
+                "source_commit": plan["source_pin"]["commit"],
+                "source_file_path": plan["source_pin"]["path"],
+                "source_record_id": synthetic_id,
+                "source_field_path": row["source_pointer_template"],
+            })
+            errors = self.errors(record)
+            self.assertEqual(errors, [], f"{row['mapping_id']}: {errors}")
+            self.assertTrue(all(x["approval_ref"] is None for x in record["proposed_targets"]))
+
 if __name__ == "__main__":
     unittest.main()

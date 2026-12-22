@@ -71,3 +71,45 @@ The refreshed P checkpoint inventory has 22 `partially_reconciled` rows, two for
 - No canonical incident, revision, P checkpoint, D/A/P value or public output was changed.
 
 This report does not complete the remaining migration reports, approve proposed revision kinds, authorize migration, or certify production readiness. Independent review remains pending.
+
+
+## 9. Complete exception index for migration mapping
+
+The following index consolidates the mandatory cases in sections 2–3, the unmatched addition in section 4, the historical discrepancies in section 6 and the additional qualified cases found in the row-level review. The issue IDs are report-local references, not new canonical incident IDs.
+
+| Issue ID | Subject | Category | Current disposition and required treatment |
+|---|---|---|---|
+| P1-EX-001 | `UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED` | Historical P membership | INDETERMINATE. Preserve null legacy effective date; do not infer inclusion or exclusion. |
+| P1-EX-002 | `UA-DON-BILENKE-2026-11-12-ATTACK` | Historical P membership | INDETERMINATE. Preserve null legacy effective date; do not infer inclusion or exclusion. |
+| P1-EX-003 | `UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE` | Incident attribution | Death confirmed; incident attribution unresolved. Preserve current P disposition; do not transfer or subtract. Not a third P-membership indeterminacy. |
+| P1-EX-004 | `UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE` | Civilian/non-combatant scope | D=1; civilian/military status unresolved. Keep in D; current A and P contributions remain zero/pending. Do not convert pending to accepted or excluded. |
+| P1-EX-005 | `UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE` | Partial P attribution | D=2; one death is matched at 207→211. Later P inclusion of the second death is unresolved. Preserve the first contribution; do not assume the second entered P or claim a permanent exclusion through 609 from aggregate-only carry-forward. |
+| P1-EX-006 | `UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE` | Historical count discrepancy | Historical P=33; current D=30. Preserve both values; the three-person discrepancy is not reassigned to Bilenke or another incident and no unsupported −3 P correction is made. |
+| P1-EX-007 | Kharkiv city weekly aggregate, 19–25 Oct | Unallocated source aggregate | One death is matched to the 24 Oct Novobavarsky strike; two others remain unallocated. Do not create placeholder incidents, add them to D/P or attribute them to the Epicenter attack. |
+| P1-EX-008 | Sloviansk 517→518 public addition | Unmatched public component | Preserve the +1 public component as unattributed/unallocated. No canonical incident ID, exact strike/site or original official Telegram URL is established; do not invent an incident ID. |
+| P1-EX-009 | `UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE` | Historical P/D divergence | Preliminary three-death toll entered P; current D=2; no −1 dashboard subtraction is evidenced. Preserve P=3 and D=2 separately. |
+| P1-EX-010 | Lozova market REV-002 and REV-004 | Source timestamp timezone | Stored +02 (23 Oct) and +03 (25 Oct) offsets appear inconsistent with Kyiv's 2026 daylight-saving transition. Preserve raw source strings and stored values; do not normalize until source timezone is established. |
+| P1-EX-011 | Chornomorsk market REV-002 | Ledger/source timestamp conflict | Ledger recorded_at 14:06; Suspilne page published 14:12 and chronology shows the three-death state by 14:29. Earlier official post not recovered. Preserve all three values; do not move recorded_at. |
+| P1-EX-012 | Zaporizhia Dniprovsky residential description, 2 Dec | Editorial correction candidate | Primary reporting supports five deaths at the residential building and one separate Oleksandrivsky death. Preserve the current canonical text during P1; any later five-plus-one editorial correction requires separate approval and must not change the public total. |
+
+P1-EX-001 through P1-EX-003 are the three mandatory historical/attribution exceptions; P1-EX-004 is the separate pending-scope case. P1-EX-005 is an additional partial P attribution question, not a third formal historical-membership indeterminacy. P1-EX-006 and P1-EX-009 are historical P/D divergences, not current count corrections. P1-EX-010 and P1-EX-011 are timestamp integrity exceptions, not count changes. P1-EX-007 is an external aggregate that remains outside the canonical incident ledger. P1-EX-008 is a public-minimum component without a canonical incident identity.
+
+## 10. Closed research leads retained as history
+
+These are not active unresolved issues at the pinned cutoff. Their closure evidence remains part of the audit trail:
+
+- **DTEK driver Vitaliy Shcherbyna, 25 Oct:** distinct documented fatality; confirmed exclusion from the historical 148 baseline and additive 421→609 carry-forward. Keep in D; do not add to P without new publication evidence.
+- **Kramatorsk FPV residential-building death, 9 Oct:** incident and death confirmed; historical-subtotal exclusion established in Stage 138.
+- **Nikopol district, 23 Nov:** resolved into two separately sourced Nikopol-city incidents; the regional subtotal remains 401→403, not an extra addition.
+- **Chernihiv shopping-centre death, 9 Dec:** resolved as a historical P exclusion in Stage 371; not a third P-membership indeterminacy.
+- **Kharkiv weekly aggregate, 19–25 Oct:** the identified 24 Oct Novobavarsky death is already represented once in the canonical ledger. Only the other two deaths remain unallocated in P1-EX-007.
+
+A closed exclusion is not an unresolved inclusion. A null legacy effective date can be an established historical exclusion, a superseded toll, a date correction, a placeholder, or a genuine indeterminacy. Preserve the row-level disposition; do not infer status from null alone.
+
+## 11. Migration gate interpretation
+
+Every issue above has an explicit preservation rule. The issue is not silently resolved by arithmetic or by changing an expected test outcome. A case may be carried as unresolved only if the target representation can preserve its exact subject, status, evidence and limitation. If the proposed target schema cannot represent one of these states without inference, that specific mapping remains blocked/unmigrated pending a reviewed schema solution.
+
+The 318-row review register has 249 initial-record rows and 69 non-initial revision rows. Its 249 initial rows have source-content review recorded; one Sviatoshynsky attribution flag remains unresolved. This does not mean all underlying source documents have been exhaustively re-authenticated, and it does not certify A. The ten delayed-death revision rows and the Zimin initial-record example are handled separately in RPT-08. The nine pre-existing typed event-date revisions remain a separate crosswalk, not part of the 318 implicit-revision population.
+
+No canonical incident, revision, source, effective date, scope decision, public checkpoint, D/A/P value, validator, export, dashboard, chronology, Ladder or Black Square was changed by this report.

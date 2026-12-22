@@ -12,7 +12,7 @@ class IncidentIdentityContractTests(unittest.TestCase):
 
     def test_split_cannot_silently_drop_evidence_item(self):
         result=run()
-        case=next(x for x in result["results"] if x["fixture_id"]=="SRAI-006")
+        case=next(x for x in result["results"] if x["fixture_id"]=="IIDC-R-002")
         self.assertEqual(case["actual"],"REJECT")
         self.assertTrue(any("silently omitted" in issue for issue in case["issues"]))
 

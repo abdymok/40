@@ -774,7 +774,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
              "non_initial_rows_in_residual_gap_register": len(residual_later),
              "non_initial_rows_by_mapping_status": {
                  status: sum(row["mapping_status"] == status for row in revision_rows)
-                 for status in sorted({row["mapping_status"] for row in revision_rows})
+                 for status in ("confirmed", "provisional", "blocked", "unmapped")
              },
              "event_date_corrections_separate_total": len(event_dates),
              "source_revision_history_total": len(source_revision_ids),
@@ -839,7 +839,7 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             "non_initial_rows_in_residual_gap_register": len(residual_later),
             "non_initial_rows_by_mapping_status": {
                 status: sum(row["mapping_status"] == status for row in revision_rows)
-                for status in sorted({row["mapping_status"] for row in revision_rows})
+                for status in ("confirmed", "provisional", "blocked", "unmapped")
             },
             "event_date_corrections_separate_total": len(event_dates),
             "source_revision_history_total": len(source_revision_ids),

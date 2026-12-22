@@ -1128,3 +1128,21 @@ Code head: `31b082e6ed157c2df707b0df452302cd003c07e5`.
 All four identity classes remain allocated and immutable: 291 incident, 866 source, 375 revision-annotation, and 1,732 legacy-mapping IDs. No source_version records or claim_source_links were created; no timing_assertions were generated. All source current_version_id values are null. No production data, canonical ledger or public export changed. D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
 
 Remaining gates: bounded independent delta review of candidate generation/report integration (do not repeat the accepted 29-mapping review); schema and transformation DSL freeze; report-specific acceptance against the candidate output; Ladder and Black Square v2 feed/data-contract and browser/touch compatibility; production persistence and operational safeguards (append-only, authorization/revocation, rollback/replay, backup/restore/recovery); final independent certification. PR #384 remains draft and unmerged.
+
+
+## Current authoritative execution state — 22 December 2026, 14:35 Kyiv
+
+This section supersedes earlier historical status statements in this file where they conflict. Historical entries below are retained as an audit trail.
+
+- Maintainer approval of all 29 canonical field writers: CLOSED (PR #384 comment 7949913111). The 21 no-write rows remain non-writers.
+- Explicit authorization for v2 identity allocation, candidate/target construction and production-ledger writes: RECORDED (PR #384 comment 7950011818), subject to all technical gates and with no D/A/P, canonical-source, public-export, merge or release mutation authorized.
+- All four immutable identity manifests allocated and committed: 291 incident IDs; 866 source IDs; 375 revision-annotation IDs; 1,732 legacy-mapping occurrence IDs. Reuse exact manifests; never regenerate.
+- Staging candidate generation: PASS, 3,264 records (291/866/375/1,732), proposed-schema and cross-record identity validation PASS, candidate tests 8/8. Bundle artifact ID 17546641175, SHA-256 0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8 (workflow run 51057381389).
+- Ten reports: 10/10 generated and structurally validated, 844 rows. They remain BLOCKED / acceptance NOT_RUN; production target_refs are empty. The report generator has not performed report-specific acceptance against production output.
+- Full push validation at code head 6410d5eca7cbcae9dc52303f1a9bdd9699096afa: run #3600 SUCCESS, 117/117 steps. GitLab backup #8606 SUCCESS. PR validation #3599 was cancelled by a later branch update; do not claim it passed at this head. Previous PR validation #3597 passed at 31b082e6ed157c2df707b0df452302cd003c07e5.
+- Current main advanced to 5e7588083c34ae48831df5aaf4e765cb3e5ee69e; its incidents.json blob remains d3d14459599ef778f5c869629a47695444918567 and CSV blob remains 6ae7bc4ba7110af650bd4f1d4d14dd75fb93fec9, identical to the pinned source. No new IDs are required for the current migration snapshot.
+- Bounded independent delta review of candidate generation/report integration has been requested from Credis by email; awaiting response. Do not repeat the already accepted 29-mapping review or prior A–D review.
+
+Still open: schema/DSL freeze; source-version and claim-source lineage only where exact preserved content, locator, digest and capture timestamp exist (currently zero source versions and zero claim-source links); report-specific acceptance against a valid dry-run output; Ladder v2 and Black Square v2 feed/data-contract/browser/touch compatibility; production storage adapter and whole-dataset graph resolution; production authorization/revocation, append-only, rollback/replay, backup/restore and recovery acceptance; final independent migration certification. The connected repository tooling currently provides CI and artifacts, not a production storage adapter. No production ledger write has occurred.
+
+Invariants unchanged: D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED. No injuries, person-level allocation, unsupported timing assertions, fabricated source versions or links, canonical ledger mutation, public export change, merge or release.

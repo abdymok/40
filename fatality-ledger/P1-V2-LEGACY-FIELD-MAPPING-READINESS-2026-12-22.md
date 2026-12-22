@@ -165,6 +165,15 @@ The 50-row inventory is a source-field mapping plan, not a complete target-recor
 
 The incident identity architecture decision does not by itself allocate or derive the 291 target incident IDs. The current 291-row crosswalk remains a skeleton with target IDs absent and allocation pending separate authorization. No candidate timing assertion or revision annotation may refer to an invented or legacy-string-as-v2 ID.
 
-The nine event-date corrections remain separately crosswalked. The final mapping contract must state whether the corrected current date is the single active event-time assertion with the original value retained in the revision annotation/correction crosswalk, or whether an explicit superseding timing-assertion chain is required. Neither interpretation may be inferred during target generation.
+The nine event-date corrections remain separately crosswalked. A proposal now recommends 18 timing assertions: one initial date assertion and one corrected assertion per incident, with the corrected assertion explicitly superseding the initial one and remaining the only active event-time assertion. The original revision payload and source lineage remain in the revision annotation and correction crosswalk. A read-only checker validates all nine exact date pairs, no count changes, unchanged P treatment, and the absence of allocated IDs or generated target records. This is a proposed representation, not an approved mapping or execution instruction.
 
 **Result:** 50/50 candidate destination paths resolve structurally, but full target-record completeness is not yet demonstrated. G1 remains open; no mapping is confirmed or executable.
+
+
+## 2.5 Incident target-ID allocation policy — proposal only
+
+The self-contained incident entity architecture is approved for proposal implementation, but its exact target-ID allocation mechanism is not. A separate recommendation proposes one-time opaque UUIDv4 allocation for all 291 incident entities in an authorized all-or-nothing transaction, followed by persistence of the exact allocation manifest in the crosswalk. Replay would reuse the committed manifest and never regenerate IDs. No target IDs are currently allocated. See `P1-V2-INCIDENT-TARGET-ID-ALLOCATION-POLICY-2026-12-22.md`.
+
+## 2.6 Nine event-date correction chains — proposal only
+
+See `P1-V2-EVENT-DATE-CORRECTION-TIMING-ASSERTION-PROPOSAL-2026-12-22.md`. The checker and tests validate the nine audited corrections as 18 planned event-time assertions with nine active corrected values. They explicitly preserve public-minimum effective dates separately from event dates. No D/A/P values or canonical source records are changed.

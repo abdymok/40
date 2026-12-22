@@ -60,6 +60,11 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(legacy_graph["source_count"], 858)
         self.assertEqual(legacy_graph["revision_count"], 370)
         self.assertEqual(legacy_graph["revision_source_reference_count"], 744)
+        dap = results["dap_nonmutation_semantics"]
+        self.assertEqual(dap["fixtures_evaluated"], 10)
+        self.assertEqual(dap["expected_outcomes_matched"], 10)
+        self.assertEqual(dap["outcome_counts"], {"BLOCKED": 1, "PASS": 4, "REJECT": 5})
+        self.assertEqual(dap["production_operation_integration_proof"], "NOT_RUN")
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

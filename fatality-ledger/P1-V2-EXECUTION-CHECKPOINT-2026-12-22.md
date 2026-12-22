@@ -1,3 +1,25 @@
+## 22 December correction — revision coverage partition (supersedes earlier 57-row notes)
+
+A deeper crosswalk comparison found that the earlier 57-row gap register included all nine event-date corrections already covered by the separate `EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv`. Those nine must not be counted as unreviewed or sent back for review.
+
+The corrected, pairwise-disjoint source partition is:
+
+- 318 review-status rows: 249 initial-record rows + 69 non-initial rows.
+- 9 separately crosswalked event-date corrections.
+- 48 residual, genuinely unreviewed revisions across 43 incidents.
+- 318 + 9 + 48 = 375; the three ID sets are pairwise disjoint and their union equals every source revision ID in the pinned 291-incident dataset.
+
+The corrected 48-row residual register contains only populated legacy `ledger_effective_at` values. The eight explicit-null rows in the prior 57-row register were part of the nine separately crosswalked event-date corrections; the Kamianske date correction has a populated effective date. The corrected gap test now verifies all three populations, disjointness, exact 375-row coverage, raw field preservation and the unreviewed status of the 48 residual rows.
+
+Corrected files:
+- `fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv` (48 rows)
+- `fatality-ledger/p1-audit/MIGRATION-REVISION-COVERAGE-GAP-REPORT-2026-12-22.md`
+- `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`
+- The generator now enforces 48 residual rows and describes the separate nine-row date crosswalk.
+- The test suite now proves 318 + 9 + 48 = 375.
+
+All earlier checkpoint statements below that describe 57 unreviewed rows or a 318 + 57 partition are superseded by this correction. No incident value, D, P, A or canonical record was changed; this was an audit-inventory correction only.
+
 ## 22 December update — post-review delta package pinned and validated
 
 Prepared `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-PACKAGE-2026-12-22.md`. It requests review of only the post-Credis changes and explicitly preserves the original 21 Dec A–D PASS without repeating it.

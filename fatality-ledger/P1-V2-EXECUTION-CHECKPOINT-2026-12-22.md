@@ -1,3 +1,13 @@
+## 22 December update — isolated append-only persistence prototype
+
+An isolated SQLite event-store prototype and nine adversarial tests have been added on the proposal branch. GitHub Actions run #2649 (`50978172215`) passed **62/62 workflow steps**, no failures or skips; the prototype's nine tests all passed.
+
+Coverage includes immutable predecessor preservation and deterministic replay after reopen; SQL UPDATE/DELETE rejection triggers; atomic rollback for duplicate IDs and invalid batches; strict primary-ID validation; hash-chain tamper detection and replay refusal; global record-ID uniqueness; and an exact match between the prototype's primary-ID map and the proposed registry's 28 families (26 ledger + two shared infrastructure), including the `vocab_entry_id` alias.
+
+Detailed scope and limits are recorded in `fatality-ledger/p1-audit/MIGRATION-APPEND-ONLY-PERSISTENCE-PROTOTYPE-REPORT-2026-12-22.md`.
+
+This is a synthetic prototype only. It is not a production storage adapter. SQLite triggers can be bypassed by an administrator; the hash chain detects the tested tampering but is not a signed/external audit anchor. Production authorization, revocation, backup/restore, crash recovery, concurrency/load behavior, actor identity, and D/A/P non-mutation at the actual operation/service boundary remain NOT_RUN. No production data was imported or changed.
+
 ## 22 December update — pinned whole-dataset source preflight (latest run)
 
 GitHub Actions push run #2625 (`50977392036`) passed **all 59 workflow steps**, with no failures or skipped steps. The dedicated read-only migration preflight executed and uploaded artifact `p1-v2-read-only-migration-preflight` (ID `17512769426`, 188,609 bytes). Pull-request run #2626 also completed successfully; its branch-gated steps are intentionally executed in the push run.

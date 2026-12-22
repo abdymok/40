@@ -84,14 +84,14 @@ The current 50-template plan remains PROPOSED / NOT_RUN:
 - Incident templates: 33 total, 13 blocked, 20 provisional.
 - Revision templates: 9 total, 1 blocked, 8 provisional.
 - Source templates: 8 total, 2 blocked, 6 provisional.
-- Overall after the approved incident-entity schema and raw-capture proposal: 3 blocked, 47 provisional, zero confirmed, zero executed mappings.
+- Overall after the approved incident-entity and source raw-capture proposals: 1 blocked, 49 provisional, zero confirmed, zero executed mappings.
 
 The aggregate-death template remains blocked:
 - `/documented_deaths`
 
 The following eleven incident templates are now provisional as raw-preservation-only candidates: `/incident_id` targets `incident.legacy_identity.legacy_incident_id` in the exact pinned crosswalk; `/incident_description`, `/last_verified_date`, `/location`, `/location/country`, `/location/district`, `/location/region`, `/location/settlement`, `/scope_classification`, `/evidence_classification`, `/sources/*/supports`, and `/sources/*/supports/*` target `incident.legacy_field_captures`, one capture per source-field occurrence. The legacy `revision_type` template is also provisional against `revision_annotation.legacy_revision_type_raw`. These are unapproved candidates, not semantic mappings or transformations. They preserve raw values and presence states only.
 
-The two source-family support templates (`/supports` and `/supports/*`) remain blocked because the source record itself has no direct support-label field; no evidence-link interpretation is permitted. The only blocked incident template is `/documented_deaths`, pending the separate aggregate count-cohort, partition and D-basis decision. No mapping is confirmed or executed.
+The source-family support templates (`/supports` and `/supports/*`) are now provisional raw-preservation candidates on `source.legacy_field_captures`; no evidence-link interpretation is permitted. The only blocked template is incident `/documented_deaths`, pending the separate aggregate count-cohort, partition and D-basis decision. No mapping is confirmed or executed.
 
 ## 5. Next decision package
 

@@ -21,6 +21,7 @@ AUDIT_CSVS = {
     "partial": "fatality-ledger/p1-audit/PARTIAL-INCLUSION-CROSSWALK-2026-12-21.csv",
     "revision_map": "fatality-ledger/p1-audit/IMPLICIT-REVISION-MAP-2026-12-21.csv",
     "revision_status": "fatality-ledger/p1-audit/IMPLICIT-REVISION-REVIEW-STATUS-REGISTER-2026-12-21.csv",
+    "revision_gaps": "fatality-ledger/p1-audit/REVISION-COVERAGE-GAP-REGISTER-2026-12-22.csv",
     "event_dates": "fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv",
     "null_dates": "fatality-ledger/p1-audit/NULL-EFFECTIVE-DATE-CLASSIFICATION-2026-12-21.csv",
     "initial_records": "fatality-ledger/p1-audit/INITIAL-RECORD-CROSSWALK-2026-12-21.csv",
@@ -327,6 +328,15 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
         raise ValueError("Pinned baseline snapshot does not match the 286-incident / D=659 checkpoint")
     by_id = {i["incident_id"]: i for i in incidents}
     revision_map = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_map']}"])
+    revision_gaps = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['revision_gaps']}"])
+    if len(revision_gaps) != 57 or any(
+        row.get("review_status") != "NOT_REVIEWED"
+        or row.get("candidate_kind") != "UNASSIGNED"
+        or row.get("P_review_status") != "NOT_REVIEWED"
+        or row.get("disposition") != "PRESERVE_WITHOUT_CLASSIFICATION"
+        for row in revision_gaps
+    ):
+        raise ValueError("Revision coverage gap register must retain exactly 57 unreviewed, unassigned rows")
     null_dates = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['null_dates']}"])
     partial = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['partial']}"])
     p_inventory = parse_csv(raw[f"{audit_commit[:12]}:{AUDIT_CSVS['p_inventory']}"])
@@ -603,9 +613,9 @@ def generate(repo_root: Path, audit_commit: str, output_dir: Path):
             [refs[AUDIT_DOCS["compatibility"]]]),
         make_issue("ISSUE-REVISION-COVERAGE", "revision_lineage",
             ["artifact:legacy-revision-history", "artifact:initial-record-crosswalk", "artifact:revision-review-crosswalk"],
-            "The pinned legacy source contains 375 revision-history records. The initial-record crosswalk contains 249 rows and the non-initial revision map contains 69 rows; 57 source revisions remain outside those review crosswalks, and the 249 initial rows are not expanded as individual RPT-03 rows.",
-            "Expand the 249 initial-record rows into explicit report lineage and classify or explicitly preserve all 57 residual revisions as unreviewed before migration.",
-            [refs[AUDIT_CSVS["initial_records"]], refs[AUDIT_CSVS["revision_map"]], refs["current_main_source:fatality-ledger/incidents.json"]]),
+            "The pinned legacy source contains 375 revision-history records. The initial-record crosswalk contains 249 rows and the non-initial revision map contains 69 rows. A separate 57-row gap register covers the remaining source revisions across 51 incidents; all remain NOT_REVIEWED, UNASSIGNED and without a P disposition. The 249 initial rows are not expanded as individual RPT-03 rows.",
+            "Review the 249 initial-record rows and all 57 gap-register rows against pinned evidence. Until then preserve the 57 as unreviewed exceptions; do not assign semantic kinds or P dispositions.",
+            [refs[AUDIT_CSVS["initial_records"]], refs[AUDIT_CSVS["revision_map"]], refs[AUDIT_CSVS["revision_gaps"]], refs["current_main_source:fatality-ledger/incidents.json"]]),
         make_issue("ISSUE-TIMING-UNKNOWN", "temporal_evidence",
             ["artifact:delayed-death-timing"],
             "Several actual death dates and source timestamp offsets remain unknown or unverified; first-report dates are not substituted for death dates.",

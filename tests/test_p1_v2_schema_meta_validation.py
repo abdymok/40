@@ -1,4 +1,8 @@
+import json
 import unittest
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
 
 from scripts.check_p1_v2_schema_meta_validation import DRAFT, evaluate_schemas, run
 
@@ -44,6 +48,124 @@ class SchemaMetaValidationTests(unittest.TestCase):
         ])
         self.assertEqual(result["state"], "REJECT")
         self.assertTrue(any("duplicate $id" in x for x in result["issues"]))
+
+
+class HistoricalPReportSchemaTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.schema = json.loads(Path(
+            "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json"
+        ).read_text(encoding="utf-8"))
+        cls.validator = Draft202012Validator(cls.schema)
+
+    def report(self, row):
+        return {
+            "report_schema_version": "1.0-proposed",
+            "report_type": "historical_p_inventory_report",
+            "report_id": "RPT-06-SCHEMA-TEST",
+            "migration_run_id": "p1-v2-schema-test",
+            "generated_at": "2026-12-22T03:46:00Z",
+            "status": "incomplete",
+            "source_pins": [{
+                "repository": "abdymok/40",
+                "commit": "0" * 40,
+                "path": "fixture.csv",
+                "blob_sha": "0" * 40,
+                "byte_sha256": "0" * 64
+            }],
+            "target_pins": [],
+            "methodology_ref": None,
+            "row_count": 1,
+            "rows": [row],
+            "totals": {},
+            "limitations": ["Synthetic schema-shape test only."],
+            "issues": [],
+            "acceptance": {
+                "criteria_version": "RPT-06-v1.1",
+                "checks": [],
+                "result": "blocked"
+            }
+        }
+
+    def checkpoint(self):
+        return {
+            "row_id": "p-checkpoint-2026-10-11",
+            "source_refs": ["P-CHECKPOINT-INVENTORY-2026-12-21.csv#row=2"],
+            "target_refs": [],
+            "row_status": "preserved",
+            "checkpoint_id": "P-2026-10-11-APPROX-80",
+            "publication_series_id": "ukraine-public-minimum",
+            "published_at": "2026-10-11",
+            "published_at_precision": "date",
+            "published_at_original_expression": "11 October 2026",
+            "as_of_date": "2026-10-11",
+            "as_of_date_precision": "date",
+            "published_total": 80,
+            "published_total_raw": "≈80",
+            "published_total_qualifier": "approximate",
+            "publication_status": "published",
+            "publication_evidence_refs": [{
+                "locator_type": "method_page_snapshot",
+                "locator_value": "method/index.html#2026-10-11",
+                "content_digest": None,
+                "captured_at": None,
+                "source_version_id": None
+            }],
+            "methodology_ref": "method/index.html",
+            "composition_status": "partial",
+            "predecessor_checkpoint_ref": None,
+            "transition_ref": "P-TRANSITION-80-82"
+        }
+
+    def component(self):
+        return {
+            "row_id": "p-component-chabany-removal",
+            "source_refs": ["STAGE-127-CHECKPOINT.md"],
+            "target_refs": [],
+            "row_status": "preserved",
+            "transition_id": "P-TRANSITION-101-98-CHABANY",
+            "component_id": "P-COMPONENT-CHABANY-REMOVAL",
+            "component_kind": "aggregate",
+            "component_event_kind": "publication_removal",
+            "incident_ref": None,
+            "from_total": 101,
+            "to_total": 98,
+            "signed_delta": -3,
+            "direction": "removal",
+            "raw_increment": "-3",
+            "quantity": 3,
+            "quantity_status": "known",
+            "evidence_refs": ["STAGE-127-CHECKPOINT.md"],
+            "lineage_refs": ["P-TRANSITION-98-105"]
+        }
+
+    def test_approximate_checkpoint_and_withdrawal_metadata_are_representable(self):
+        row = self.checkpoint()
+        row["published_total_raw"] = "≈500"
+        row["published_total"] = 500
+        row["published_total_qualifier"] = "approximate"
+        row["publication_status"] = "withdrawn"
+        self.assertEqual(list(self.validator.iter_errors(self.report(row))), [])
+
+    def test_negative_transition_uses_direction_and_signed_delta(self):
+        self.assertEqual(list(self.validator.iter_errors(self.report(self.component()))), [])
+
+    def test_approximate_checkpoint_without_qualifier_is_rejected(self):
+        row = self.checkpoint()
+        del row["published_total_qualifier"]
+        self.assertTrue(list(self.validator.iter_errors(self.report(row))))
+
+    def test_negative_absolute_quantity_is_rejected(self):
+        row = self.component()
+        row["quantity"] = -3
+        self.assertTrue(list(self.validator.iter_errors(self.report(row))))
+
+    def test_component_requires_explicit_direction(self):
+        row = self.component()
+        del row["direction"]
+        self.assertTrue(list(self.validator.iter_errors(self.report(row))))
+
+
 
 
 if __name__ == "__main__":

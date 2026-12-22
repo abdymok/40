@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://abdymok.github.io/40/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json",
   "title": "P1 v2 ten migration report outputs",
-  "description": "Proposed structural schema only. Historical P inventory rows may be checkpoint or composition-component records. Cross-report constraints, source-pin existence, arithmetic, uniqueness, temporal semantics, and read-only execution are not expressible by this schema alone and require the companion report contract and executable validator.",
+  "description": "Proposed structural schema only. Historical P inventory rows preserve published-total precision, publication status, and signed transition direction. Cross-report constraints, source-pin existence, arithmetic, uniqueness, temporal semantics, and read-only execution are not expressible by this schema alone and require the companion report contract and executable validator.",
   "oneOf": [
     {
       "type": "object",
@@ -3437,6 +3437,54 @@
               "type": "null"
             }
           ]
+        },
+        "published_at_precision": {
+          "enum": [
+            "datetime",
+            "date",
+            "interval",
+            "unknown"
+          ]
+        },
+        "published_at_original_expression": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "as_of_date_precision": {
+          "enum": [
+            "date",
+            "interval",
+            "unknown"
+          ]
+        },
+        "published_total_raw": {
+          "type": "string",
+          "minLength": 1
+        },
+        "published_total_qualifier": {
+          "enum": [
+            "exact",
+            "approximate",
+            "at_least",
+            "range",
+            "unknown"
+          ]
+        },
+        "publication_status": {
+          "enum": [
+            "published",
+            "withdrawn",
+            "superseded",
+            "corrected",
+            "unknown"
+          ]
         }
       },
       "required": [
@@ -3453,7 +3501,13 @@
         "methodology_ref",
         "composition_status",
         "predecessor_checkpoint_ref",
-        "transition_ref"
+        "transition_ref",
+        "published_at_precision",
+        "published_at_original_expression",
+        "as_of_date_precision",
+        "published_total_raw",
+        "published_total_qualifier",
+        "publication_status"
       ],
       "additionalProperties": false
     },
@@ -3542,6 +3596,71 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "transition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_total": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "to_total": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "signed_delta": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "enum": [
+            "addition",
+            "removal",
+            "neutral",
+            "unknown"
+          ]
+        },
+        "raw_increment": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "component_event_kind": {
+          "enum": [
+            "incident_contribution",
+            "aggregate_summary",
+            "publication_addition",
+            "publication_removal",
+            "correction",
+            "retrospective",
+            "unknown"
+          ]
         }
       },
       "required": [
@@ -3555,7 +3674,14 @@
         "quantity",
         "quantity_status",
         "evidence_refs",
-        "lineage_refs"
+        "lineage_refs",
+        "transition_id",
+        "from_total",
+        "to_total",
+        "signed_delta",
+        "direction",
+        "raw_increment",
+        "component_event_kind"
       ],
       "additionalProperties": false
     },

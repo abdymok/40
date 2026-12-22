@@ -161,3 +161,12 @@ The following are proposed transformation families for the future DSL. They are 
 - `legacy_mapping` record construction: still incomplete. Each proposed target needs its own deterministic/pure transformation spec, at least one pinned test reference, at least one evidence reference and an explicit approval reference. No such production mapping records exist.
 
 The next implementation should be a proposal-only transformation fixture runner over the pinned capture artifact and synthetic target schemas. It must reject incomplete target construction, duplicate target writes, missing evidence/test refs, absent approval refs, any D/A/P mutation, and any attempt to infer a source version from URL or publication time. No production target generation is implied.
+
+
+## Latest source-capture verification — 22 December 2026
+
+The incident/source capture runner was rerun after adding crosswalk source-pin and metadata guards. Full push #3452, PR validation #3453 and GitLab backup #8514 all passed at `9a7e3b7407a1d6880935904bc21d26120febfe7d`.
+
+Latest artifact `p1-v2-incident-source-raw-token-capture` (ID `17538832295`) has SHA-256 `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`. It confirms 291 incidents, 866 source objects, 16,357 exact raw-token digests, source blob and byte-digest matches, exact crosswalk pins/order/identity, and zero allocated IDs. This supersedes the earlier capture artifact reference in §7; the earlier result remains valid but the latest artifact is the preferred evidence pointer.
+
+The raw-token task is closed. The remaining G1 work is semantic and governance-related, not further source extraction: resolve the paired nested/source-family mappings, finalize transformation fixtures and per-target references, and decide the source-version/claim lineage rules.

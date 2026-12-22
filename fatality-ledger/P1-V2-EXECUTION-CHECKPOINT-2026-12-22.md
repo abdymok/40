@@ -947,3 +947,14 @@ Next bounded work: implement and test the deterministic derivation helper agains
 - Latest code validation: full push #3422 PASS; PR validation #3423 PASS; GitLab backup #8493 SUCCESS at `ec2ad1f69c5170a51196562478e9d83e94f113aa`. Support-ownership regression test changes then passed PR validation #3430 and GitLab backup #8499 at `934a0419e4199d9e8694d38a4d7f2039e1fd3720`. The later disposition/readiness/checkpoint updates are documentation-only.
 - D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED. No canonical data or public output changed.
 - Next bounded work: exact raw-token capture for incident/source templates; field-specific transformation fixtures; resolve embedded support-label ownership; formalize evidence/test/approval references for every proposed target. Then independent delta review. Do not repeat the 375-row revision capture, 70 synthetic acceptance scenarios, 50 pointer resolution, or Black Square r3 baseline unless inputs or contracts change.
+
+
+## Latest verified capture and full validation — 22 December 2026
+
+- Latest full GitHub Actions push validation #3452 (run ID `51039144685`): **PASS, 108 completed steps, zero failures**, head `9a7e3b7407a1d6880935904bc21d26120febfe7d`.
+- PR validation #3453: **PASS**. GitLab backup #8514: **SUCCESS** at the same head.
+- The incident/source capture runner was rerun with strict crosswalk source-pin, status, cardinality, order, identity and zero-allocation checks. It passed against the actual 291/866 source population.
+- Latest capture artifact: `p1-v2-incident-source-raw-token-capture`, ID `17538832295`; JSON SHA-256 `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`.
+- It records 16,357 exact token digests: 7,472 incident-context and 8,885 source-context captures. The source Git blob SHA-1 and whole-file SHA-256 both match the pinned source.
+- Both identity crosswalk skeletons remain PROPOSED_NOT_ALLOCATED / NOT_RUN, with zero target IDs. No target v2 records, canonical mutation, D/A/P change, schema freeze, merge or production migration occurred.
+- Continue from the 50-row disposition register and the no-repeat register below. The exact-token capture task is closed; do not rerun it absent source-pin, crosswalk or extractor changes.

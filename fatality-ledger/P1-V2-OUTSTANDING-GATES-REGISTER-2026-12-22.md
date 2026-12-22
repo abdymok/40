@@ -89,3 +89,13 @@ The authoritative row-by-row working index is `fatality-ledger/P1-V2-FIELD-MAPPI
 - D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED.
 
 Immediate G1 sequence: (1) exact-token capture for remaining incident/source field templates; (2) field-specific synthetic transform tests; (3) resolve the support-label owner and source-version/evidence-link rules; (4) construct the target-specific evidence/test/approval package. Then obtain a bounded independent delta review. G3–G7 remain dependent on actual target output and separate authority.
+
+
+## Latest verified state and no-repeat update — 22 December 2026
+
+- Full push #3452: **PASS, 108 steps**. PR #3453: **PASS**. GitLab backup #8514: **SUCCESS**. Verified code/document head `9a7e3b7407a1d6880935904bc21d26120febfe7d`.
+- Latest exact incident/source capture artifact is `17538832295`, SHA-256 `923835fe51624e53ad2f78fc186cf16bf81b9df6a6546d860568884a23108638`. It includes strict validation of crosswalk source pins, status, declared cardinalities, original ordinals, identity equality and zero allocated IDs.
+- 291 incidents, 866 source objects, 16,357 exact token captures/digests. The 375-row revision raw-token capture is also already complete. Do not repeat either capture unless the pinned source or capture implementation changes.
+- The 50-row field mapping disposition register now includes candidate transformation families and existing test coverage. All 50 remain PROVISIONAL; the transformation DSL and schemas remain unfrozen.
+- Open G1 issues now explicitly include: source-family projection overlap (nested incident paths vs flattened source-family paths), embedded support-label ownership, target-specific `legacy_mapping` test/evidence/approval references, source-version/content policy, and the claim/source-version lineage required for event/publication timing assertions.
+- No IDs or target records have been generated. D=666; P=616 through Dec 21 (cumulative history PARTIAL); A=NOT_COMPUTED.

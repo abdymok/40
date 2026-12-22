@@ -4,7 +4,7 @@
 **Prior review outcome:** Credis PASS received 22 December 2026 at 08:47:32 Kyiv time (06:47:32 UTC).  
 **Prior review record:** `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-DELTA-CREDIS-2026-12-22.md`.  
 **Prior scope:** the five bounded items in the earlier delta package (318-row status/note-only map update; schema/report/digest completeness; 48 residual-row preservation; P609→P616 bridge; ten blocked reports and synthetic results). Do not repeat that review.  
-**Current PR branch head:** `c0bca97694398bd6176b5359b46419604ce73a81`.  
+**Current PR branch head:** `ef7fb6b97ad132c4ed52530f23587e3af7c774a5`.  
 **Pre-response branch head:** `ba5f9180569866bff3c8c36a85d3d7c19555e597` (the commit immediately preceding the commit that records Credis's PASS).  
 **Scope:** material design, schema, mapping, preservation and validation changes made after the PASS. This package is not an authorization request.
 
@@ -81,6 +81,15 @@ Review question: Does this raw-only preservation correctly reconcile the approve
 - Black Square r3 desktop/mobile/touch compatibility checks are included in the full validation workflow and pass. This is not proof that all legacy consumers or production exports are compatible.
 - Review question: Are the prototype claims appropriately bounded, and are production persistence, authorization, rollback/replay and compatibility gates still correctly marked open?
 
+### 2.10 Revision-annotation identity, inclusion and ordinal proposal
+
+- The pinned snapshot has 375 non-empty `revision_id` values, all unique, and 375 unique `(incident_id, revision_id)` pairs.
+- Proposal-level collection cardinality is already approved: one annotation candidate per array element in original source order (`one_to_many_variable`); empty arrays produce zero candidates.
+- Candidate annotation IDs use `rann_` plus UUIDv5 over the exact legacy incident ID and revision ID, encoded as a compact UTF-8 JSON pair. Candidate namespace `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb` is NOT APPROVED. No IDs are generated.
+- `legacy_revision_index` is proposed as the zero-based source-array ordinal, retained as provenance rather than identity.
+- Proposed inclusion is all 375 raw history elements, including initial entries and the nine separately crosswalked event-date corrections. Report accounting still keeps 291 initial, 75 later non-date and nine date corrections separate.
+- Review question: Is this stable identity, index and inclusion proposal suitable for approval, with the stated fail-closed behavior for duplicate keys or changed raw content?
+
 ### 2.9 Issue error-catalogue reconciliation
 
 The approved v1.0.0 issue catalogue remains unchanged. The checker does not emit undeclared `V2-ISS-004` or `V2-ISS-005`; tests assert that only approved codes are emitted. This resolves the code-identity mismatch for the current proposal only, not production issue persistence or manifest verification.
@@ -96,13 +105,13 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 - Pull-request validation #3311 (run ID `51023475271`): PASS, 48 executed steps passed; 43 conditional steps skipped.
 - GitLab backup #8423 (run ID `51023462809`): PASS.
 - Latest full-run artifacts:
-  - blocked ten-report set: `17532516982`;
-  - report schema fixtures: `17532746238`;
-  - 70-scenario acceptance results: `17531733567`;
-  - bounded validation report: `17533315393`;
-  - exact revision raw-token capture: `17532636637`;
-  - Black Square r3 compatibility: `17532024674`;
-  - read-only migration preflight: `17533161603`.
+  - blocked ten-report set: `17531808291`;
+  - report schema fixtures: `17531913087`;
+  - 70-scenario acceptance results: `17532242709`;
+  - bounded validation report: `17532736389`;
+  - exact revision raw-token capture: `17532052853`;
+  - Black Square r3 compatibility: `17531474345`;
+  - read-only migration preflight: `17533455598`.
 
 ### Exact source and proposal blobs
 
@@ -126,7 +135,8 @@ Review question: Is retaining the approved catalogue and rejecting unapproved co
 | Six-row residual evidence review | `d7959353fe1d71dfc0c392ec16e395c621287df3` |
 | Issue error-catalogue reconciliation | `64d829d44eada9c49f3610802ff3583e4d99c153` |
 | Source identity/publication-time analysis | `ba8afb0262e050e806ea681b91550e7d885c1ea6` |
-| Revision mapping candidates and proposed annotation-ID policy | `f6b71139b368c67ffb0b6fd1af7e78c444f47599` |
+| Revision mapping candidates and proposed annotation-ID policy | `c79d1e2bd5c0ccdd9b5221b0919975767eba4b4e` |
+| Tranche-three revision-annotation schema | `be331e6f5cb1bd8bd98cc6973345ff3d8c39f0cc` |
 | Source mapping candidates | `b70ba342d62afc37bf903c5c8f1d42bb61145d71` |
 | Legacy field mapping readiness | `c171fbfbe22ea0f20370066f5c113f20bd9abb52` |
 

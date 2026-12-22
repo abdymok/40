@@ -1,7 +1,7 @@
 ## Latest authoritative state — 22 December 2026 (supersedes earlier status summaries in this checkpoint)
 
-- Latest verified branch head before this revision-ID proposal update: `c0bca97694398bd6176b5359b46419604ce73a81`.
-- GitHub Actions full push validation #3316: PASS, 93/93 steps. Pull-request validation #3317: PASS (48 executed steps passed; 43 conditional steps skipped). GitLab backup #8426: PASS.
+- Current verified PR #384 head before this checkpoint refresh: `ef7fb6b97ad132c4ed52530f23587e3af7c774a5`.
+- GitHub Actions full push validation #3318: PASS, 93/93 steps. Pull-request validation #3319: PASS (48 executed steps passed; 43 conditional steps skipped). GitLab backup #8427: PASS.
 - The provisional mapping inventory is complete at 50/50: 50 PROVISIONAL, zero BLOCKED, zero CONFIRMED, zero EXECUTED; all 50 have candidate target families and candidate target fields. Cardinality is fully specified at proposal level: 46 one-to-one, two variable one-to-many, two narrowly registered many-to-one raw-array groupings; zero undetermined.
 - The two many-to-one rules preserve nested legacy source-ID array items in the parent raw array at original source ordinals. They create no evidence references or source relationships. Semantic aggregation remains rejected.
 - Publication-time mapping is reconciled with Decision 128: preserve the exact legacy `published_at` value and presence state in `source.legacy_field_captures`, retaining date-versus-datetime lexical kind. Do not create a `timing_assertion` from a legacy timestamp alone. A normalized publication-time assertion requires a `publication_time` claim, linked timing assertion and exact source-version evidence lineage. No midnight, timezone or precision is inferred.

@@ -4,7 +4,7 @@
 
 **Source pin:** `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, `fatality-ledger/incidents.json`.
 
-**Target schema pin:** proposed schema files recorded in `config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json` under `target_schema_file_pins`. The relevant current schema is `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json`, blob `94c2f5dc318db88643d42e7a61bad35ced56b90e`.
+**Target schema pin:** proposed schema files recorded in `config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json` under `target_schema_file_pins`. The relevant current schema is `schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json`, blob `be331e6f5cb1bd8bd98cc6973345ff3d8c39f0cc`.
 
 ## 1. Direct preservation candidates
 

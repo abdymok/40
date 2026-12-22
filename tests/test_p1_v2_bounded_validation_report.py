@@ -37,6 +37,11 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(tranche_two["fixtures_evaluated"], 14)
         self.assertEqual(tranche_two["expected_outcomes_matched"], 14)
         self.assertEqual(tranche_two["outcome_counts"], {"NOT_RUN": 3, "PASS": 7, "REJECT": 4})
+        identity = results["incident_identity_semantics"]
+        self.assertEqual(identity["fixtures_evaluated"], 2)
+        self.assertEqual(identity["expected_outcomes_matched"], 2)
+        self.assertEqual(identity["outcome_counts"], {"PASS": 1, "REJECT": 1})
+        self.assertEqual(identity["structural_records_valid"], 2)
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

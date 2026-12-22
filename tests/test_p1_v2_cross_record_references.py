@@ -59,6 +59,62 @@ class CrossRecordReferenceTests(unittest.TestCase):
         self.assertEqual(result["state"], "PASS", result["findings"])
         self.assertEqual(result["references_checked"], 1)
 
+    def test_all_scalar_incident_id_fields_are_fixed_to_incident_namespace(self):
+        fields = schema_fixed_reference_fields(Path("fatality-ledger/schemas"))
+        self.assertEqual(fields[("count_cohort", "incident_id")], "incident")
+        self.assertEqual(fields[("count_partition", "incident_id")], "incident")
+        self.assertEqual(fields[("scope_decision", "incident_id")], "incident")
+        self.assertEqual(fields[("fatality_unit", "incident_id")], "incident")
+        self.assertEqual(fields[("revision_annotation", "incident_id")], "incident")
+        self.assertNotIn(("timing_assertion", "subject_id"), fields)
+
+    def test_timing_assertion_subject_reference_uses_subject_type(self):
+        incident_id = "inc_00000000-0000-4000-8000-000000000001"
+        incident = {
+            "schema_version": "2.0",
+            "record_type": "incident",
+            "incident_entity_id": incident_id,
+            "legacy_identity": {
+                "legacy_incident_id": "LEGACY-001",
+                "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+                "source_file_path": "fatality-ledger/incidents.json",
+                "source_record_id": "LEGACY-001",
+                "source_field_path": "/incident_id",
+                "raw_token_sha256": None,
+            },
+            "legacy_field_captures": [],
+            "recorded_at": "2026-12-22T00:00:00Z",
+            "recorded_by": "fixture",
+        }
+        timing = record(
+            "timing_assertion",
+            "time_00000000-0000-4000-8000-000000000001",
+            subject_type="incident",
+            subject_id=incident_id,
+        )
+        result = resolve_scenario(
+            {"id": "XREF-TIME-INCIDENT", "records": [incident, timing]},
+            schema_namespaces(Path("fatality-ledger/schemas")),
+            schema_fixed_reference_fields(Path("fatality-ledger/schemas")),
+        )
+        self.assertEqual(result["state"], "PASS", result["findings"])
+        self.assertEqual(result["references_checked"], 1)
+
+    def test_timing_assertion_subject_reference_rejects_wrong_family_namespace(self):
+        timing = record(
+            "timing_assertion",
+            "time_00000000-0000-4000-8000-000000000001",
+            subject_type="incident",
+            subject_id="src_00000000-0000-4000-8000-000000000001",
+        )
+        result = resolve_scenario(
+            {"id": "XREF-TIME-WRONG-NAMESPACE", "records": [timing]},
+            schema_namespaces(Path("fatality-ledger/schemas")),
+            schema_fixed_reference_fields(Path("fatality-ledger/schemas")),
+        )
+        self.assertEqual(result["state"], "FAIL")
+        self.assertEqual(result["findings"][0]["code"], "V2-REF-002")
+
     def test_incident_typed_reference_with_wrong_namespace_fails(self):
         claim = record(
             "claim",

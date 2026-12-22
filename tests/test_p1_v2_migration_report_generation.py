@@ -46,7 +46,7 @@ class MigrationReportGenerationTests(unittest.TestCase):
             exceptions = next(r for r in reports if r["report_type"] == "indeterminacy_exception_report")
             self.assertEqual(exceptions["row_count"], 12)
             self.assertTrue(any(r["issue_id"] == "ISSUE-REVISION-COVERAGE" for r in exceptions["rows"]))
-            self.assertTrue(any("twelve listed issues" in limitation for limitation in exceptions["limitations"]))
+            self.assertTrue(any("12 listed issues" in limitation for limitation in exceptions["limitations"]))
             compatibility_issue = next(r for r in exceptions["rows"] if r["issue_id"] == "ISSUE-COMPATIBILITY-UNTESTED")
             self.assertNotIn("consumer:ledger-readme-status-note", compatibility_issue["subject_refs"])
             self.assertNotIn("consumer:black-square-r3-browser", compatibility_issue["subject_refs"])

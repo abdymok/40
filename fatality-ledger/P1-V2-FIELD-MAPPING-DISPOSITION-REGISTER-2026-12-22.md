@@ -229,3 +229,10 @@ No timing_assertion was generated from LMAP-003. No source versions or claim-sou
 The 29 canonical field writers are maintainer-approved and represented in 3,264 staging candidate records (291 incidents, 866 sources, 375 revision annotations, 1,732 legacy_mapping records). Candidate schema and cross-record validation PASS; candidate tests 8/8 PASS. Ten blocked migration reports (844 rows) were generated and structurally validated. Bundle artifact ID 17546641175, SHA-256 `0128e5e019735b18d58fde4d1d6a5e0867308a0314f3ea9100e984b70a0f18e8`.
 
 Full push validation #3598, PR validation #3597 and GitLab backup #8605 all PASS at `31b082e6ed157c2df707b0df452302cd003c07e5`. Candidate output remains staging-only; report-specific acceptance is NOT_RUN. No source versions, claim-source links, timing assertions, production records or public exports were created. Schema/DSL freeze, v2 consumer compatibility, production persistence/operational safeguards and final independent certification remain open.
+
+
+## Staging transaction and final CI update — 22 December 2026
+
+Candidate bundle staging transaction test passed in a temporary SQLite database with synthetic gates; full push validation #3609, PR validation #3608 and GitLab backup #8612 all passed at `8e10bbc93df850f627d1ee9a336291df8d2d576b`. Candidate/report artifact ID 17547750707, SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`.
+
+This remains staging-only. It does not close production persistence, real authorization/revocation, rollback/replay/restore/recovery, report acceptance, schema/DSL freeze, consumer compatibility or final certification. The bounded delta review package was updated and sent to Credis; earlier PASS reviews remain accepted and are not repeated.

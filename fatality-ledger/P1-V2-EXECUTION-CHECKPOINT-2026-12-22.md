@@ -1146,3 +1146,15 @@ This section supersedes earlier historical status statements in this file where 
 Still open: schema/DSL freeze; source-version and claim-source lineage only where exact preserved content, locator, digest and capture timestamp exist (currently zero source versions and zero claim-source links); report-specific acceptance against a valid dry-run output; Ladder v2 and Black Square v2 feed/data-contract/browser/touch compatibility; production storage adapter and whole-dataset graph resolution; production authorization/revocation, append-only, rollback/replay, backup/restore and recovery acceptance; final independent migration certification. The connected repository tooling currently provides CI and artifacts, not a production storage adapter. No production ledger write has occurred.
 
 Invariants unchanged: D=666; P=616 through 21 Dec (cumulative history PARTIAL); A=NOT_COMPUTED. No injuries, person-level allocation, unsupported timing assertions, fabricated source versions or links, canonical ledger mutation, public export change, merge or release.
+
+## Candidate bundle staging-transaction and final CI update — 22 December 2026
+
+Latest code/test head: `8e10bbc93df850f627d1ee9a336291df8d2d576b`.
+
+- Candidate workflow #6 / run 51058444522: SUCCESS (17/17 steps), including candidate generation, ten-report integration, and a new actual-bundle append-only SQLite staging transaction test.
+- The staging transaction test used a temporary CI-runner database and explicitly synthetic gate/authorization values. It verified prepare-without-exposure, commit, artifact digest, append-only event hash chain, close/reopen recovery, and UPDATE/DELETE rejection. This is not production persistence or real authorization/revocation acceptance.
+- Full push validation #3609: SUCCESS (117/117); PR validation #3608: SUCCESS (119/119); GitLab backup #8612: SUCCESS.
+- Latest candidate/report artifact ID `17547750707`, SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`, expires 21 January 2027.
+- The bounded independent delta review package is updated at `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CANDIDATE-CONSTRUCTION-DELTA-2026-12-22.md`; a delta-only request has been sent to Credis. Prior mapping and architecture PASS reviews are not being repeated.
+
+All candidate records remain staging-only. Ten report-specific acceptance states remain NOT_RUN; migration gate remains BLOCKED; production target_refs remain empty. No source_version, claim_source_link or timing_assertion was created; no production/canonical/public data changed. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED. Schema/DSL freeze, report-specific acceptance, Ladder/Black Square v2 compatibility, real production persistence and operational safeguards, and final certification remain open. PR #384 remains draft and unmerged.

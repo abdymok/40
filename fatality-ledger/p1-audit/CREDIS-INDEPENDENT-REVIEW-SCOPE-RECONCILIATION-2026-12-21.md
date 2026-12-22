@@ -119,10 +119,11 @@ The original A–D review remains closed and accepted as reported. It must not b
 
 ### Exact review pins
 
-- Latest reviewable specification snapshot: commit `c3e6a072fdb66087d0d5e4b721a8f37a3ef29af4`.
-- GitHub Actions validation run #2407 for that exact commit: passed (all 42 workflow steps).
-- GitLab backup run #7901 for that exact commit: passed.
-- Validation artifact ID `17505804922`; SHA-256 `341ca9ab7238cea87dbf13983adb974ed9ff7372c5e6d11d61447f4a73f5f10e`.
+- Latest reviewable branch snapshot: commit `46c04555591bb58fd95f2e76bfceb1de58a207a8`.
+- GitHub Actions validation run #2411 for that exact commit: passed (all 42 workflow steps).
+- GitHub pull-request validation run #2412: passed.
+- GitLab backup run #7903 for that exact commit: passed.
+- Validation artifact ID `17505709707`; SHA-256 `48457647767751c9a78859af1efd1545acd9b6e5a319de8f11b193b4634221e0`.
 
 ### Requested independent delta review
 
@@ -166,3 +167,8 @@ The shared-infrastructure proposal had retained stale language that publication-
 ## 21. Decision 128 claim-only authority documentation reconciliation — 22 December 2026
 
 The shared infrastructure proposal and closure assessment now consistently state that publication time is claim-only under Decision 128. Source-level publication_time_claim_id / publication_time_status additions are withdrawn; canonical v2 source records do not carry independently writable published_at / published_date. This is a documentation/specification correction only; legacy production fields and public outputs remain unchanged. Exact timing/reference typing and deterministic display-projection implementation remain open.
+
+
+## 22. Latest traceability and schema-coverage snapshot — 22 December 2026
+
+The current review target is branch head 46c04555591bb58fd95f2e76bfceb1de58a207a8. The traceability cross-check and JSON Schema coverage matrix now reflect Decisions 128 and 156–159 and the bounded outcomes: 19/19 issue/vocabulary scenarios, 12/12 digest vectors, eight schema meta-validations, 374 structural scenarios and 96 cross-record scenarios (94 PASS, two BLOCKED). GitHub Actions #2411 and PR validation #2412 passed; GitLab backup #7903 passed. Artifact ID 17505709707; SHA-256 48457647767751c9a78859af1efd1545acd9b6e5a319de8f11b193b4634221e0.

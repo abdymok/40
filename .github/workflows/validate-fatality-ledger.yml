@@ -30,6 +30,8 @@ on:
       - 'tests/test_p1_v2_append_only_snapshot_semantics.py'
       - 'scripts/check_legacy_dataset_reference_integrity.py'
       - 'tests/test_legacy_dataset_reference_integrity.py'
+      - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
+      - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
       - 'tests/test_p1_v2_tranche_two_semantics.py'
       - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
       - 'scripts/p1_v2_digest.py'
@@ -100,6 +102,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_tranche_two_semantics.py'
       - name: Run tranche-two D/A/P and timing semantic subset
         run: python scripts/check_p1_v2_tranche_two_semantics.py
+      - name: Test D/A/P non-mutation operation semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_dap_nonmutation_semantics.py'
+      - name: Run D/A/P non-mutation operation semantic subset
+        run: python scripts/check_p1_v2_dap_nonmutation_semantics.py
       - name: Test incident identity merge/split semantic subset
         run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_semantics.py'
       - name: Run incident identity merge/split semantic subset

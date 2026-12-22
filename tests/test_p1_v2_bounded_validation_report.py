@@ -54,6 +54,12 @@ class BoundedValidationReportTests(unittest.TestCase):
         self.assertEqual(append_only["expected_outcomes_matched"], 13)
         self.assertEqual(append_only["outcome_counts"], {"PASS": 6, "REJECT": 7})
         self.assertEqual(append_only["production_storage_mutation_proof"], "NOT_RUN")
+        legacy_graph = results["legacy_dataset_source_revision_references"]
+        self.assertEqual(legacy_graph["state"], "PASS")
+        self.assertEqual(legacy_graph["incidents"], 286)
+        self.assertEqual(legacy_graph["sources"], 858)
+        self.assertEqual(legacy_graph["revisions"], 370)
+        self.assertEqual(legacy_graph["revision_source_references"], 744)
 
     def test_bounded_config_keeps_unexecuted_full_phases_explicit(self):
         config = json.loads(Path(

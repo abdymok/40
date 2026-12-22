@@ -361,3 +361,10 @@ Status: PREPARED — INDEPENDENT REVIEW PENDING. This report does not approve th
 Report 4 in §8 has been prepared as `p1-audit/MIGRATION-NULL-EFFECTIVE-DATE-REPORT-2026-12-22.md`. It reconciles all 61 null-effective-date rows: 53 numeric/no-explicit-type revisions (36 established exclusions, 12 interim/superseded tolls, two downward corrections, two historical P-membership indeterminacies and one zero placeholder) plus eight event_date corrections. The separate nine-row event-date crosswalk includes one Kamianske REV-002 correction with a non-null effective date. All nine are source-reviewed with no count or P rewrite.
 
 No null effective date was backfilled. The 8 October Kyiv morning death and 12 November Bilenke death remain indeterminate. Status: PREPARED — INDEPENDENT REVIEW PENDING. No canonical record, D/A/P value or public checkpoint was changed.
+
+
+## 17. Partial-inclusion report status — 22 December 2026
+
+Report 5 in §8 has been prepared as `p1-audit/MIGRATION-PARTIAL-INCLUSION-REPORT-2026-12-22.md`. It reconciles nine candidate incidents with D=53: eight partial inclusions and one full inclusion (Nova Vodolaha), P=39 included and 14 remaining outside P through P=609. The 421→609 bridge contains 88 additive transitions summing exactly +188; no candidate ID appears in any additive transition. The older Nova Vodolaha export allocation (one included, five indeterminate) is corrected by checkpoint evidence to six included.
+
+Status: PREPARED — INDEPENDENT REVIEW PENDING. The 14 remain documented in D and outside P; A is not inferred; no P checkpoint or canonical record was changed.

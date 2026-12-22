@@ -768,9 +768,15 @@
   ],
   "target_schema_file_pins": [
     {
-      "commit": "ab4a90112765ee1e77f0cfc020602f0922c2f248",
+      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
       "path": "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json",
-      "blob_sha": "8ea36a7f6837c558fd78be6063ed700040e898c4",
+      "blob_sha": "a5c95cc494c17bb01fbb28fd1baedce0deb62350",
+      "status": "PROPOSED"
+    },
+    {
+      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
+      "path": "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json",
+      "blob_sha": "82116b60bfcf8d0bbaa5b6c31ec8bb4c993421e8",
       "status": "PROPOSED"
     },
     {
@@ -780,9 +786,9 @@
       "status": "PROPOSED"
     },
     {
-      "commit": "ab4a90112765ee1e77f0cfc020602f0922c2f248",
+      "commit": "034feb450eaed13b421aab75a278f44b44df98f3",
       "path": "fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
-      "blob_sha": "1174cb0f346da4b23a4f6df8d181815dc71d4694",
+      "blob_sha": "af0d960ad283b83fe6c04568aa43890e410313d9",
       "status": "PROPOSED"
     },
     {

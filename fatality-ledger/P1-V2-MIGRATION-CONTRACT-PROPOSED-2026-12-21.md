@@ -354,3 +354,10 @@ Report 3 in §8 has been prepared as `p1-audit/MIGRATION-REVISION-MAP-REPORT-202
 The 61-row null-effective-date classification is separately reconciled (53 numeric rows plus eight event_date rows); the nine-row event-date crosswalk also contains the Kamianske REV-002 correction with a non-null effective date. No null effective date was backfilled, no P disposition changed and no canonical revision type was assigned.
 
 Status: PREPARED — INDEPENDENT REVIEW PENDING. This report does not approve the semantic kind map, resolve the two P indeterminacies, authorize migration or close the remaining reports.
+
+
+## 16. Null-effective-date report status — 22 December 2026
+
+Report 4 in §8 has been prepared as `p1-audit/MIGRATION-NULL-EFFECTIVE-DATE-REPORT-2026-12-22.md`. It reconciles all 61 null-effective-date rows: 53 numeric/no-explicit-type revisions (36 established exclusions, 12 interim/superseded tolls, two downward corrections, two historical P-membership indeterminacies and one zero placeholder) plus eight event_date corrections. The separate nine-row event-date crosswalk includes one Kamianske REV-002 correction with a non-null effective date. All nine are source-reviewed with no count or P rewrite.
+
+No null effective date was backfilled. The 8 October Kyiv morning death and 12 November Bilenke death remain indeterminate. Status: PREPARED — INDEPENDENT REVIEW PENDING. No canonical record, D/A/P value or public checkpoint was changed.

@@ -1,5 +1,23 @@
 # P1 v2 execution checkpoint — 22 December 2026
 
+## 22 December update — complete legacy-field mapping readiness plan
+
+The next safe implementation step from the mapping-readiness review is now in place. This is a machine-readable, fail-closed plan, not a target mapping approval or migration.
+
+- Added \`fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json\`.
+- The plan accounts for all **50 source-field templates** in the pinned legacy field census: 33 incident-family paths, 9 revision paths and 8 source paths.
+- Dispositions: **16 BLOCKED**, **34 PROVISIONAL**, **0 CONFIRMED**. Every row preserves present, explicit-null and absent as distinct states. All 50 cardinalities remain explicitly \`undetermined\`; no target field pointer or transformation is asserted.
+- The validator rejects incomplete field coverage, duplicate IDs or source paths, malformed JSON Pointer escapes, unapproved/confirmed rows, loss of null/absence distinctions, protected identity/D/scope mappings, many-to-one assumptions, incomplete one-to-many groups, premature transformations, and any attempt to authorize target generation.
+- Added 13 unit tests and proposal-branch CI execution of both the validator tests and the complete 50-field plan.
+- GitHub Actions push run **#2625** (\`50977392036\`) passed **59/59 steps**. Pull-request run **#2626** (\`50977400685\`) completed successfully with no failed steps. GitLab backup run **#8024** (\`50977391981\`) passed.
+- Source evidence is pinned to current-main commit \`e2b1390884c56db3f3708ede7a8ff8482d1af8f6\`; schema registry pin is proposal commit \`282645b35ab552524dba3e5c16f6c6683c7c6ebf\`. The field-census input is artifact \`17513130447\`, SHA-256 \`b5ff0eb2002132d4d55db72d7b60283e7a2eb08abdc14ef1c1feb2447ae6d53b\`.
+
+This closes a deterministic coverage check for the legacy field inventory. It does **not** close exact target-pointer resolution, schema freeze, transformation DSL, per-field approvals, source-version retention, whole-v2 lineage, production append-only storage, production D/A/P non-mutation, authorization/revocation, atomic release, rollback or independent certification. No v2 records were generated and no canonical data or public output was changed.
+
+**Latest branch commit:** \`06b5fe8fa8b5be129f7faa2d6e4843d3aea03ed7\`.
+
+---
+
 ## 22 December update — isolated read-only source preflight executed
 The preflight engine now also emits `legacy-field-inventory.json`: a field census for the incident, source and revision families, with record-relative RFC 6901 field pointers, value types, explicit-null flags and aggregate field-presence counts. It does not copy or rewrite raw field values; exact original bytes remain protected by the pinned source artifact digests. The unit test explicitly verifies that a null legacy effective date remains a null, rather than becoming absent or a guessed date.
 

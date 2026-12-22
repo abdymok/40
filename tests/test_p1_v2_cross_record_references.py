@@ -55,6 +55,42 @@ class CrossRecordReferenceTests(unittest.TestCase):
         self.assertEqual(result["state"], "BLOCKED")
         self.assertEqual(result["findings"][0]["code"], "V2-REF-003")
 
+
+    def test_expected_blocked_negative_fixture_is_matched_without_hiding_finding(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "source",
+                "record_id": "src_00000000-0000-4000-8000-000000000099",
+            },
+        )
+        result = resolve_scenario({
+            "id": "XREF-005",
+            "expected_cross_record_state": "BLOCKED",
+            "records": [claim],
+        }, NS)
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertTrue(result["expected_outcome_matched"])
+        self.assertEqual(result["finding_count"], 1)
+
+    def test_unexpected_cross_record_state_is_not_matched(self):
+        claim = record(
+            "claim",
+            "clm_00000000-0000-4000-8000-000000000001",
+            subject_ref={
+                "record_type": "source",
+                "record_id": "src_00000000-0000-4000-8000-000000000099",
+            },
+        )
+        result = resolve_scenario({
+            "id": "XREF-006",
+            "expected_cross_record_state": "PASS",
+            "records": [claim],
+        }, NS)
+        self.assertEqual(result["state"], "BLOCKED")
+        self.assertFalse(result["expected_outcome_matched")
+
     def test_type_namespace_disagreement_is_error(self):
         claim = record(
             "claim",

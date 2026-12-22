@@ -1,0 +1,165 @@
+import csv
+import json
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.p1_v2_read_only_migration_preflight import (
+    AUDIT_FILES,
+    CSV_EXPECTATION_PATHS,
+    PreflightError,
+    run_preflight,
+)
+
+
+def git(root, *args):
+    return subprocess.run(
+        ["git", "-C", str(root), *args],
+        check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+    ).stdout.decode().strip()
+
+
+def write_csv(path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if rows:
+        headers = list(rows[0])
+    else:
+        headers = ["id"]
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=headers)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+class ReadOnlyMigrationPreflightTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name) / "repo"
+        self.root.mkdir()
+        git(self.root, "init")
+        git(self.root, "config", "user.email", "test@example.invalid")
+        git(self.root, "config", "user.name", "Preflight Test")
+        self._write_fixture_repo()
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-m", "fixture source")
+        self.commit = git(self.root, "rev-parse", "HEAD")
+        self.out = Path(self.temp.name) / "outside-output"
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def _write_fixture_repo(self):
+        incident = {
+            "incident_id": "TEST-INCIDENT-001",
+            "incident_date": "2026-12-01",
+            "documented_deaths": 2,
+            "scope_classification": "mixed",
+            "sources": [{"source_id": "TEST-SOURCE-001"}],
+            "revision_history": [{
+                "revision_id": "TEST-REVISION-001",
+                "source_ids": ["TEST-SOURCE-001"],
+                "old_value": 1,
+                "new_value": 2,
+                "ledger_effective_at": None,
+            }],
+        }
+        source = self.root / "fatality-ledger/incidents.json"
+        source.parent.mkdir(parents=True, exist_ok=True)
+        source.write_text(json.dumps([incident]), encoding="utf-8")
+        write_csv(self.root / "fatality-ledger/incident-ledger.csv", [{
+            "incident_id": "TEST-INCIDENT-001", "documented_deaths": "2"
+        }])
+
+        for path in AUDIT_FILES:
+            target = self.root / path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            if path.endswith("p1-v2-record-family-schema-registry-0.1.0.json"):
+                target.write_text(json.dumps({
+                    "registry_version": "test-proposed",
+                    "status": "PROPOSED",
+                }), encoding="utf-8")
+            elif path.endswith("P-609-616-CROSSWALK-2026-12-22.csv"):
+                write_csv(target, [
+                    {"public_minimum_included": "true", "component_deaths": "7",
+                     "decision": "accepted", "notes": ""},
+                    {"public_minimum_included": "false", "component_deaths": "1",
+                     "decision": "third_disputed_excluded", "notes": "third disputed excluded"},
+                ])
+            elif path.endswith(".csv"):
+                write_csv(target, [{"id": "TEST-ROW-001"}])
+            else:
+                target.write_text("proposed fixture\n", encoding="utf-8")
+
+    def expectations(self):
+        return {
+            "incident_count": 1,
+            "documented_deaths": 2,
+            "source_count": 1,
+            "revision_count": 1,
+            "revision_source_links": 1,
+            "p_inventory_rows": 1,
+            "p_609_616_rows": 2,
+            "p_609_616_included_delta": 7,
+            "partial_inclusion_rows": 1,
+            "revision_status_rows": 1,
+            "revision_classification_rows": 1,
+            "event_date_rows": 1,
+            "null_effective_date_rows": 1,
+            "initial_record_crosswalk_rows": 1,
+        }
+
+    def test_pinned_preflight_emits_record_manifest_outside_repo(self):
+        before = git(self.root, "status", "--porcelain")
+        result = run_preflight(
+            self.root, self.commit, self.commit, self.out, self.expectations()
+        )
+        self.assertEqual(result["status"], "PASS")
+        self.assertEqual(result["source_snapshot"]["documented_deaths_D"], 2)
+        self.assertEqual(result["A"], {"status": "NOT_COMPUTED", "value": None})
+        self.assertEqual(result["P"]["itemized_609_to_616_delta"], 7)
+        self.assertEqual(result["P"]["cumulative_historical_reconciliation"], "PARTIAL")
+        manifest = json.loads((self.out / "record-preservation-manifest.json").read_text())
+        self.assertEqual(manifest["record_count"], 1)
+        self.assertEqual(manifest["records"][0]["legacy_incident_id"], "TEST-INCIDENT-001")
+        self.assertTrue((self.out / "preflight-summary.md").exists())
+        self.assertEqual(before, git(self.root, "status", "--porcelain"))
+
+    def test_refuses_output_inside_repository(self):
+        with self.assertRaises(PreflightError):
+            run_preflight(
+                self.root, self.commit, self.commit,
+                self.root / "forbidden-output", self.expectations()
+            )
+
+    def test_rejects_json_csv_death_mismatch(self):
+        path = self.root / "fatality-ledger/incident-ledger.csv"
+        write_csv(path, [{
+            "incident_id": "TEST-INCIDENT-001", "documented_deaths": "3"
+        }])
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-m", "bad CSV fixture")
+        bad_commit = git(self.root, "rev-parse", "HEAD")
+        with self.assertRaises(PreflightError):
+            run_preflight(
+                self.root, bad_commit, bad_commit,
+                self.out, self.expectations()
+            )
+
+    def test_rejects_dangling_revision_source_reference(self):
+        path = self.root / "fatality-ledger/incidents.json"
+        data = json.loads(path.read_text())
+        data[0]["revision_history"][0]["source_ids"] = ["MISSING-SOURCE"]
+        path.write_text(json.dumps(data), encoding="utf-8")
+        git(self.root, "add", ".")
+        git(self.root, "commit", "-m", "dangling revision fixture")
+        bad_commit = git(self.root, "rev-parse", "HEAD")
+        with self.assertRaises(PreflightError):
+            run_preflight(
+                self.root, bad_commit, bad_commit,
+                self.out, self.expectations()
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()

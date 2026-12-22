@@ -1,6 +1,6 @@
 # P1 v2 event-date correction timing-assertion proposal — 22 December 2026
 
-Status: PROPOSAL ONLY / NINE SOURCE-REVIEWED CORRECTIONS / NO TARGET RECORDS GENERATED
+Status: DESIGN POLICY APPROVED 2026-12-22 / NINE SOURCE-REVIEWED CORRECTIONS / NO TARGET RECORDS GENERATED
 Source correction audit: `fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-AUDIT-2026-12-21.md`
 Source crosswalk: `fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv`
 Target schema: `p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json`, `$defs.timing_assertion`
@@ -51,3 +51,13 @@ The read-only checker verifies the exact nine incident/revision pairs and origin
 The current schema's `supersedes_timing_assertion_id` supports this representation, but schema validation alone does not prove evidence completeness or semantic acceptance. Before execution, approve the mapping and ensure each assertion's evidence refs resolve to pinned source versions. The nine corrections remain excluded from any D/A/P recalculation.
 
 No source incident date, revision, public-minimum contribution, canonical ledger, export, dashboard or downstream output is modified by this proposal.
+
+## Maintainer approval — 22 December 2026
+
+Approved by the maintainer in the project conversation on 22 December 2026.
+
+- APPROVED: one-time opaque UUIDv4 incident primary-ID allocation policy, with a single all-or-nothing allocation transaction and a committed 291-row manifest used for every replay.
+- APPROVED: two-assertion event-time supersession chain for each of the nine audited date corrections (18 planned assertions; nine active corrected dates).
+- This approves the design policies only. It does not authorize allocating IDs, generating target records, running a migration, modifying canonical data, changing D/A/P, freezing schemas, merging PR #384, or publishing.
+- Incident ID allocation remains separately gated pending explicit execution authorization and completion of schema/field-mapping approval.
+- Timing assertion IDs and target records remain ungenerated pending the same downstream construction and execution gates.

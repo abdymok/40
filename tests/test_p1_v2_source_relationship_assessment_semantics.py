@@ -12,7 +12,7 @@ FIXTURES = ROOT / "fatality-ledger/fixtures/v2-evidence-model"
 class SourceRelationshipAssessmentSemanticTests(unittest.TestCase):
     def test_all_declared_semantic_expectations_match(self):
         summary, code = run(FIXTURES)
-        self.assertEqual(code, 0)
+        self.assertEqual(code, 0, summary["unexpected_outcomes"])
         self.assertEqual(summary["fixtures_evaluated"], 18)
         self.assertEqual(summary["expected_outcomes_matched"], 18)
         self.assertEqual(summary["outcome_counts"], {"PASS": 8, "REJECT": 10})

@@ -110,6 +110,7 @@ class AppendOnlySQLiteStore:
         if not batch:
             return []
         prepared = []
+        batch_ids: set[str] = set()
         for index, record in enumerate(batch):
             if not isinstance(record, dict):
                 raise AppendOnlyStoreError(f"record {index} must be an object")
@@ -122,6 +123,9 @@ class AppendOnlySQLiteStore:
             record_id = record.get(id_field)
             if not isinstance(record_id, str) or not record_id:
                 raise AppendOnlyStoreError(f"{record_type} record has no {id_field}")
+            if record_id in batch_ids:
+                raise AppendOnlyStoreError(f"duplicate record ID in one batch: {record_id}")
+            batch_ids.add(record_id)
             prepared.append((record_type, record_id, record))
 
         emitted = []
@@ -134,6 +138,27 @@ class AppendOnlySQLiteStore:
             previous_hash = str(last[1]) if last else ZERO_HASH
             for record_type, record_id, payload in prepared:
                 payload_json = canonical_json_bytes(payload).decode("utf-8")
+                existing = self.connection.execute(
+                    """SELECT sequence, event_id, record_type, payload_json,
+                              previous_event_hash, event_hash
+                       FROM event_log WHERE record_id=?""",
+                    (record_id,),
+                ).fetchone()
+                if existing is not None:
+                    old_sequence, old_event_id, old_type, old_payload, old_previous, old_hash = existing
+                    if old_type != record_type or old_payload != payload_json:
+                        raise AppendOnlyStoreError(
+                            f"idempotency conflict for {record_type}:{record_id}; "
+                            "an existing record ID cannot be rebound to different content"
+                        )
+                    emitted.append({
+                        "sequence": old_sequence, "event_id": old_event_id,
+                        "record_type": old_type, "record_id": record_id,
+                        "previous_event_hash": old_previous, "event_hash": old_hash,
+                        "idempotent_replay": True,
+                    })
+                    continue
+
                 event_hash = _hash_event(sequence, record_type, record_id, payload, previous_hash)
                 event_id = f"evt_{event_hash}"
                 self.connection.execute(
@@ -148,6 +173,7 @@ class AppendOnlySQLiteStore:
                     "sequence": sequence, "event_id": event_id,
                     "record_type": record_type, "record_id": record_id,
                     "previous_event_hash": previous_hash, "event_hash": event_hash,
+                    "idempotent_replay": False,
                 })
                 sequence += 1
                 previous_hash = event_hash

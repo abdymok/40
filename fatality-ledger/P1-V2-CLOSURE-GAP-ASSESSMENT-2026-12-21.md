@@ -269,3 +269,19 @@ Two resolver/fixture refinements were made from real CI feedback: (1) CERS-010 n
 No production records, D/A/P values, public exports, production validators, migration, or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
 
 **Next tranche:** source relationship and source assessment/identity fixtures, then the tranche-two count-partition and D/A/P fixture families. Preserve the distinction between structural acceptance, semantic rejection, expected blocking and actual CI execution. Keep production data and writes out of scope.
+
+## Update — source-relationship fixtures now executable at structural/cross-record layers (22 December 2026)
+
+All ten SREL source-relationship scenarios now carry concrete synthetic record sets: source records, source versions, one source observation where required, and the relationship record. The pack remains authored as NOT_RUN; the CI report is separate execution evidence.
+
+Structural expectations are explicit: SREL-005, SREL-006, SREL-009 and SREL-010 are expected structural REJECT cases (invalid direction/type/evidence representation); SREL-004, SREL-007 and SREL-008 remain structurally valid semantic-negative cases (self-link, source/version ownership mismatch, and supported relationship without evidence). SREL-001, SREL-002 and SREL-003 are structurally valid positive cases. The semantic outcomes are not yet executed by a dedicated source-relationship semantic checker.
+
+**Verified run:** [GitHub Actions run 50947057562](https://github.com/abdymok/40/actions/runs/50947057562) completed SUCCESS at head e3f1142191a2cc58c7c15e564b9f30e4215b7920. All workflow steps passed, including the expanded structural runner, cross-record resolver, validation report and artifact upload.
+
+**Latest report artifact:** artifact ID 17500303642; ZIP SHA-256 352ea056da2c48818a5708e9b262f3d88233af43287f0afd070c09ff90070d89; extracted report SHA-256 ca9fac70b20372251b7feeda92853f1c2a53c16ddde713f9c7d989c9a676a293; Decision 158 result_digest 5504f8bee3152e72c9fb17431cc574f1293b7ca208a45f0b7dd5850fb1c730a1.
+
+**Updated bounded coverage:** 236 embedded records; 26 positive scenarios structurally valid; seven explicit structural rejection expectations matched; 44 record-bearing cross-record scenarios; 251 references; 44/44 cross-record expected outcomes matched (42 PASS, two expected BLOCKED). The report retains only the two intentional V2-REF-003 findings in IVOC-004 and PUBTIME-007 and remains overall BLOCKED. The structural runner now reports 311 in-scope scenarios without record payloads, down from 321.
+
+No production records, D/A/P values, public exports, production validators, migration or release were changed or authorized. Decision 32 remains FAIL / NOT YET COMPLETE.
+
+**Next tranche:** source-assessment and incident-identity scenarios (SRAI), while preserving the unresolved identity-allocation field-shape gap rather than inventing a schema. Then proceed to the tranche-two count-partition and D/A/P fixture families. Keep semantic execution distinct from structural and cross-record checks.

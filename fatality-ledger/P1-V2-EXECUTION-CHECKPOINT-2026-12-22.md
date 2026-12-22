@@ -3,6 +3,14 @@
 
 ## 22 December update — ten reports prepared; acceptance still blocked
 
+## 22 December update — bounded ten-report schema fixture execution
+
+A proposal-branch synthetic runner now builds candidate report payloads from the 24 scenario descriptions, validates each against the proposed Draft 2020-12 ten-report schema and applies limited report-specific semantic checks. The runner pins SHA-256 digests of the schema and fixture pack in its result artifact and leaves the fixture pack's declared `execution_status=NOT_RUN` unchanged.
+
+GitHub Actions run #2571 (`50972214345`) passed all 53 workflow steps. The new report-schema fixture test and runner executed 24 generated synthetic cases: 12 PASS and 12 REJECT, with 24/24 expected outcomes matched. Artifact: `p1-v2-migration-report-schema-fixture-results`, ID `17511063690`.
+
+Scope boundary: this is a bounded generated-payload schema/semantic subset, not the full report acceptance contract. It does not execute the ten production report payloads, verify source-pin existence against all sources, enforce global cross-report uniqueness/arithmetic, prove read-only filesystem behavior, or certify migration. The machine-readable production RPT-01–RPT-10 outputs remain NOT_RUN.
+
 ## 22 December update — current-main whole-dataset legacy graph recheck
 
 A fresh read-only comparison was performed against the exact pinned current-main commit `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, with the migration-contract baseline `813c45758ad3189427a41ec732064dcecc67ecba` as the before snapshot.

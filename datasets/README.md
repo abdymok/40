@@ -45,7 +45,7 @@ Their shared release notes are in [the 23 December release README](2026-10-01_to
 | `evidence_text` | The specific physical damage stated in the source. |
 | `attribution` | Person, authority, operator or outlet to which the report is attributed. |
 | `report_type` | Type of report (for example, damage report). |
-| `status` | Review state; `approved` rows are accepted for this release and `held` rows remain under review. |
+| `status` | Review state; `approved` rows are accepted for this release and `held for review` rows remain under review. |
 | `possible_repeat_of` | Related record ID where a possible duplicate/repeat is identified. Blank means no link is recorded, not proof that no repeat exists. |
 | `note` | Qualifications, follow-up status or reasons for holding a row. |
 | `source_urls` | Source URLs, separated within the cell by ` | `. |

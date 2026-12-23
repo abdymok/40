@@ -26,6 +26,12 @@ The release README records the snapshot's counts, status breakdowns, decisions a
 | Source inventory | Versioned inventory JSONL in the private research register | Pins chronology text, source links, IDs and ordering for observation validation. |
 | Ladder publication | [abdymok/the-ladder](https://github.com/abdymok/the-ladder) | Separate generated, versioned publication and manifest. |
 
+## Dated additions
+
+### 23 December 2026 — publication snapshot and status vocabulary
+
+This dated addition records the 23 December publication state without replacing or deleting the earlier map. The public pair is `reported-fatalities.csv` (300 records) and `physical-damage-observations.csv` (933 observations). The damage status value is exactly `held for review` (43 rows), not `held`. The release README is the controlling snapshot note for counts, limitations and decisions.
+
 ## Preservation and status
 
 Older loose CSVs, the “(1)” duplicate-named files, and the 20 December dated snapshot remain in place as historical working artifacts. They are not the current publication pair. Do not rename, move or delete them before or at the 31 December close; preserve existing public paths.

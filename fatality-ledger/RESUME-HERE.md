@@ -2,18 +2,18 @@
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
-## Current main inventory
+## Current reconciliation state — 23 December 2026
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 293 incident records
-- 668 final documented deaths
-- 869 source records
-- 377 revision records
+- **299 incident records / 682 documented deaths / 885 source records / 384 revisions**
 - Latest incident date: Dec. 22, 2026
-- Provisional public minimum: ≥618 through Dec. 22, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (668 − 618).
-- Stage 392 adds one death in Bohdanivka community, reported by Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha, and one death in Kyiv's Sviatoshynskyi district, reported by Mayor Vitali Klitschko and confirmed by the State Emergency Service. Both incidents are dated Dec. 22; the preliminary and confirmed Kyiv reports refer to one person. See [Stage 392](STAGE-392-CHECKPOINT.md).
-- The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
+- Step 1 crosswalk applied: six new release-only incidents; Bohdanivka and Kyiv merged with the two Dec. 22 PR records; Dec. 21 Sloviansk revised from two deaths to three.
+- Bohdanivka and Kyiv remain unresolved as to civilian status. The Dec. 22 Zaporizhia six-death aggregate remains unresolved at victim level. The Dec. 7 Sloviansk record remains flagged for source checking.
+- The previous PR claim of ≥618 through Dec. 22 is withdrawn. No replacement Dec. 22 public minimum is asserted pending membership and overlap reconciliation; ≥616 through Dec. 21 is retained only as the prior published baseline.
+- Dec. 20 release: 288 fatality records / 661 deaths / 881 damage observations. Dec. 23 release: 299 fatality records / 682 deaths / 933 damage observations.
+- Region correction: one National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city in both releases.
+- Two Ichnia damage observations (three houses and one lorry) are added to the releases. The private canonical observation-register change is in [ukraine-war-register PR #108](https://github.com/abdymok/ukraine-war-register/pull/108).
+- PR #390 remains open and unmerged; this branch carries the Step 1 crosswalk corrections. See [Stage 393](STAGE-393-CHECKPOINT.md).
 
 ## Dec. 19 Zaporizhia additional fatalities — Stage 388
 

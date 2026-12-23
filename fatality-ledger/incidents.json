@@ -22200,5 +22200,157 @@
         "revision_type": "scope_classification"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-DNIPROVSKY-RESIDENTIAL-STRIKE-THREE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on a residential building in Zaporizhia's Dniprovskyi district on Dec. 23 killed a 34-year-old woman and her two daughters, aged 11 and 13, according to the acting regional administration head. The three deaths are recorded as one incident.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "S2-ZAP-DNIPROVSKY-2026-12-23-UP",
+        "publisher": "Ukrainska Pravda, citing acting Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069047/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 34-year-old woman and her daughters, aged 11 and 13, were killed in the Dec. 23 strike in Dniprovskyi district."
+      },
+      {
+        "source_id": "S2-ZAP-DNIPROVSKY-2026-12-23-HROMADSKE",
+        "publisher": "Hromadske",
+        "source_type": "news_report",
+        "url": "https://hromadske.ua/en/war/276412-mother-and-two-daughters-killed-in-russian-attacks-on-zaporizhzhia",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Independent report of the deaths of the 34-year-old woman and her two daughters, aged 11 and 13, in Zaporizhia on Dec. 23."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-DNIPROVSKY-RESIDENTIAL-STRIKE-THREE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T15:00:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added three reported civilian deaths in the Dec. 23 Dniprovskyi-district residential strike, supported by two news reports.",
+        "source_ids": [
+          "S2-ZAP-DNIPROVSKY-2026-12-23-UP",
+          "S2-ZAP-DNIPROVSKY-2026-12-23-HROMADSKE"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-FPV-PETROL-STATION-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a petrol station in Zaporizhia on Dec. 23, killing a 61-year-old man and injuring two other people. The source also reports damage to a fuel tank; injuries are excluded from the fatality ledger.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "S2-ZAP-FPV-PETROL-2026-12-23-UP",
+        "publisher": "Ukrainska Pravda, citing acting Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069044/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 61-year-old man was killed and two people injured when an FPV drone struck a petrol station in Zaporizhia on Dec. 23. The source reports damage to a fuel tank but no fire."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-FPV-PETROL-STATION-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T15:00:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one reported civilian death in a separate Dec. 23 FPV-drone strike on a petrol station.",
+        "source_ids": [
+          "S2-ZAP-FPV-PETROL-2026-12-23-UP"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Podilskyi district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Kyiv Mayor Vitali Klitschko reported that a strike hit the roadway in Podilskyi district on Dec. 23, setting 14 cars on fire. Four people were reported killed according to preliminary information. The toll remains preliminary. Under SOP section 101, reported deaths are counted unless a victim is specifically identified as military personnel.",
+    "documented_deaths": 4,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "url": "https://t.me/vitaliy_klitschko/8521",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "verification_status"
+        ],
+        "notes": "Klitschko reported a strike on the road in Podilskyi district, a fire involving 14 cars, and four deaths according to preliminary information. Separate from the overnight ballistic attack; toll may be revised.",
+        "published_at": "2026-12-23T14:51:00+02:00"
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED-REV-001",
+        "recorded_at": "2026-12-23T15:00:00+02:00",
+        "old_value": null,
+        "new_value": 4,
+        "reason": "Added the mayor's preliminary four-death report for the separate Dec. 23 Podilskyi-district road strike. Included under SOP section 101; retain status as check pending later official reconciliation.",
+        "source_ids": [
+          "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

@@ -56,6 +56,8 @@ The dashboard began around Oct. 10. Its first recoverable retrospective fatality
 
 ## Inventory and validation
 
+The Pages publication-total check was corrected to read the first matching reconciliation and inventory entries on the Method page, which is ordered newest first. It had been selecting the oldest historical matches instead.
+
 - Incident ledger: 299 records / 682 documented deaths / 886 sources / 384 revisions.
 - The added Zaporizhia woman source is attached to the existing six-death aggregate record. No seventh fatality record or death is created.
 - The incident CSV and Dec. 23 release CSV are updated with the additional source and clarified scope note. Daily incident-death totals do not change.

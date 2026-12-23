@@ -61,4 +61,6 @@ The Pages publication-total check was corrected to read the first matching recon
 - Incident ledger: 299 records / 682 documented deaths / 886 sources / 384 revisions.
 - The added Zaporizhia woman source is attached to the existing six-death aggregate record. No seventh fatality record or death is created.
 - The incident CSV and Dec. 23 release CSV are updated with the additional source and clarified scope note. Daily incident-death totals do not change.
-- No files have been merged to `main`; PR #390 remains open for Step 3 validation and publication.
+- GitHub Actions at head `b80791347fe5ea6c4b6efc53c2b5f80e32906106`: [fatality-ledger validation PASS](https://github.com/abdymok/40/actions/runs/51252903632), [chronology validation PASS](https://github.com/abdymok/40/actions/runs/51252903702), and [Pages build plus dashboard/Method/ledger consistency check PASS](https://github.com/abdymok/40/actions/runs/51252903683).
+- The Pages artifact was built and checked on the PR branch; it has not been published to the live site because PR #390 remains unmerged.
+- No files have been merged to `main`; PR #390 remains open for Step 3 final review, README cleanup, freeze and publication.

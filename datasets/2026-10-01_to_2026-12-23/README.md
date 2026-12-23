@@ -36,7 +36,7 @@ The 299 records hold 682 documented deaths. Of these, 596 are classified as civi
 | 22 December | 4 | 10 |
 | 23 December | 0 | 0 |
 
-Status: 285 records are "recorded", 12 are "check" (51 deaths) and 2 are "unresolved" (2 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 21 records in the full dataset rest on a single source.
+Status: 285 records are "recorded", 12 are "check" (51 deaths) and 2 are "unresolved" (2 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 23 records in the full dataset rest on a single source.
 
 The December 21 Donetsk total now includes three Sloviansk municipal utility workers, two people in Bilenke and one in Yashnohirka, matching the National Police's six-death regional summary. The earlier two-death Sloviansk report is retained as a source revision, not counted as a separate incident. The December 22 Sloviansk utility-worker death is a separate incident.
 
@@ -52,16 +52,16 @@ A row is not a unique site. It can be a single building, an aggregate such as "s
 
 | category | Approved | Held for review | Total |
 |---|---:|---:|---:|
-| critical infrastructure | 148 | 10 | 158 |
+| critical infrastructure | 148 | 9 | 157 |
 | private or unspecified vehicle | 144 | 6 | 150 |
-| other physical damage | 596 | 27 | 623 |
+| other physical damage | 596 | 28 | 624 |
 | All | 888 | 43 | 931 |
 
 "critical infrastructure" means assets in energy, water, heating, gas, fuel, communications, transport or healthcare, including public transport and ambulances. Private and unspecified vehicles are separated. Homes, schools, shops, industry and the rest are "other physical damage". The split is mechanical, from the recorded sector and asset. To analyse critical infrastructure, filter on category.
 
 The 44 rows marked as follow-up reports may repeat earlier damage. Four new Zaporizhia bridge observations are held for review because they summarise cumulative OSINT assessments of damage reported from Dec. 10–20; they are not presented as four newly damaged bridges on Dec. 21. Other repeats may exist.
 
-entry_date is the date of the chronology entry or, for rows explicitly marked supplementary in note, the date of the source update. It is not necessarily the date of the damage. 12 rows have no stated region, 22 no asset type and 124 no sector in the original Dec. 20 snapshot; the new rows add no guessed classifications.
+entry_date is the date of the chronology entry or, for rows explicitly marked supplementary in note, the date of the source update. It is not necessarily the date of the damage. 12 rows have no stated region, 22 no asset type and 127 no sector in this release; the new rows add no guessed classifications.
 
 ## Decisions made
 
@@ -91,4 +91,4 @@ entry_date is the date of the chronology entry or, for rows explicitly marked su
 
 ## Checks
 
-Record IDs are unique, every row has a source URL, columns are consistent and the totals above match the files. The counts above were recomputed from the exported CSVs. The repository's fatality-ledger and observation validators passed on their canonical source files; they do not validate these two CSVs or the truth of each report.
+Record IDs are unique, every row has a source URL, columns are consistent and the totals above match the files. The counts above were recomputed from the exported CSVs. Structural checks were run on these two CSVs; the canonical fatality-ledger and observation validators were not rerun as part of this export, and no validator establishes the truth of each underlying report.

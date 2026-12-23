@@ -209,6 +209,16 @@
               {
                 "type": "string",
                 "format": "date"
+              },
+              {
+                "type": "string",
+                "enum": [
+                  "civilian",
+                  "non_combatant_emergency_personnel",
+                  "non_combatant_security_personnel",
+                  "mixed_non_combatant",
+                  "unresolved"
+                ]
               }
             ]
           },
@@ -221,6 +231,16 @@
               {
                 "type": "string",
                 "format": "date"
+              },
+              {
+                "type": "string",
+                "enum": [
+                  "civilian",
+                  "non_combatant_emergency_personnel",
+                  "non_combatant_security_personnel",
+                  "mixed_non_combatant",
+                  "unresolved"
+                ]
               }
             ]
           },

@@ -22485,7 +22485,7 @@
         "new_value": 5,
         "reason": "Revised the preliminary four-death toll to five after the Kyiv City Military Administration confirmed the updated toll; Ukrainska Pravda reports both official updates.",
         "source_ids": [
-          "KYIV-PODILSKYI-UP-FIVE-KILLED-2026-12-23"
+          "KYIV-PODILSKY-UP-FIVE-KILLED-2026-12-23"
         ],
         "ledger_effective_at": "2026-12-23",
         "revision_type": "fatality_count"

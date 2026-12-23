@@ -38,7 +38,7 @@ The 300 records hold 683 documented deaths. Of these, 596 are classified as civi
 | 22 December | 5 | 11 |
 | 23 December | 0 | 0 |
 
-Status: 286 records are "recorded", 12 are "check" (51 deaths) and 2 are "unresolved" (2 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 23 records in the full dataset rest on a single source.
+Status: 285 records are "recorded", 12 are "check" (51 deaths) and 3 are "unresolved" (3 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 23 records in the full dataset rest on a single source.
 
 The December 21 Donetsk total now includes three Sloviansk municipal utility workers, two people in Bilenke and one in Yashnohirka, matching the National Police's six-death regional summary. The earlier two-death Sloviansk report is retained as a source revision, not counted as a separate incident. The December 22 Sloviansk utility-worker death is a separate incident.
 

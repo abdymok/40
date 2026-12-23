@@ -254,7 +254,8 @@
             "type": "string",
             "enum": [
               "fatality_count",
-              "event_date"
+              "event_date",
+              "scope_classification"
             ]
           }
         }

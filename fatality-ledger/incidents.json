@@ -21990,7 +21990,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "The State Emergency Service reported six people killed in Russian attacks on Zaporizhia on the evening of Dec. 22. The aggregate report also recorded nine injured, including a child; injuries are excluded. Aggregate citywide toll. A 55-year-old woman killed in a separate FPV-drone report was identified by the regional administration; the available reporting does not provide victim-level details for all six or establish each person's status. Counted once as a six-death reported toll, not as six independently identified civilian records.",
+    "incident_description": "The State Emergency Service reported six people killed in Russian attacks on Zaporizhia on the evening of Dec. 22. The aggregate report also recorded nine injured, including a child; injuries are excluded. A separate official-source report identifies a 55-year-old civilian woman who died in hospital after an FPV drone struck her apartment in Kosmichnyi district that evening. She is counted once as one identified civilian death in the Dec. 22 Zaporizhia casualty set; the available reports do not establish whether she is included in the six-death aggregate. The aggregate is not added separately, and no seventh death is inferred. The remaining five deaths are unresolved as to victim-level civilian status.",
     "documented_deaths": 6,
     "scope_classification": "unresolved",
     "evidence_classification": "official_and_media",
@@ -22020,6 +22020,21 @@
           "location"
         ],
         "notes": "Aggregate citywide toll. A 55-year-old woman killed in a separate FPV-drone report was identified by the regional administration; the available reporting does not provide victim-level details for all six or establish each person's status. Counted once as a six-death reported toll, not as six independently identified civilian records."
+      },
+      {
+        "source_id": "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-S3",
+        "publisher": "Ukrinform, citing acting Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-22",
+        "url": "https://www.ukrinform.net/rubric-ato/4198036-russian-fpv-drone-strike-on-zaporizhzhia-apartment-kills-55yearold-woman.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports that a 55-year-old woman died in hospital after an FPV drone struck her apartment in Kosmichnyi district on the evening of Dec. 22, citing acting regional administration head Mykhailo Semikin. This establishes one identified civilian death in the Dec. 22 Zaporizhia casualty set. The available reporting does not establish whether she is included in the DSNS six-death aggregate. Count her once in the public minimum; do not add the six-death aggregate on top or treat her as a seventh death."
       }
     ],
     "last_verified_date": "2026-12-23",
@@ -22029,7 +22044,7 @@
         "recorded_at": "2026-12-23",
         "old_value": null,
         "new_value": 6,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. Aggregate citywide toll. A 55-year-old woman killed in a separate FPV-drone report was identified by the regional administration; the available reporting does not provide victim-level details for all six or establish each person's status. Counted once as a six-death reported toll, not as six independently identified civilian records.",
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. The DSNS aggregate is six deaths. A separate official-source report identifies one 55-year-old civilian woman killed in a Kosmichnyi-district FPV attack that evening. The public minimum counts one identified civilian death from the Dec. 22 Zaporizhia casualty set only; it does not add the six-death aggregate on top and does not treat the woman as a seventh death. The remaining five deaths are unresolved as to victim-level civilian status.",
         "source_ids": [
           "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-S1",
           "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-S2"

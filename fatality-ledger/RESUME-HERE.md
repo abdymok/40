@@ -1,17 +1,18 @@
-# Reconciliation resume marker — 20 December 2026
+# Reconciliation resume marker — 23 December 2026
 
 This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
 
 ## Current main inventory
 
 - Canonical file: [`incidents.json`](incidents.json)
-- 277 incident records
-- 648 final documented deaths
-- 844 source records
-- 361 revision records
-- Latest incident date: Dec. 19, 2026
-- Provisional public minimum: ≥598 through Dec. 19, 2026, as recorded on the [Method page](../method/index.html).
-- Raw ledger-minus-public arithmetic difference: 50 (648 − 598).
+- 293 incident records
+- 668 final documented deaths
+- 869 source records
+- 377 revision records
+- Latest incident date: Dec. 22, 2026
+- Provisional public minimum: ≥618 through Dec. 22, 2026, as recorded on the [Method page](../method/index.html).
+- Raw ledger-minus-public arithmetic difference: 50 (668 − 618).
+- Stage 392 adds one death in Bohdanivka community, reported by Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha, and one death in Kyiv's Sviatoshynskyi district, reported by Mayor Vitali Klitschko and confirmed by the State Emergency Service. Both incidents are dated Dec. 22; the preliminary and confirmed Kyiv reports refer to one person. See [Stage 392](STAGE-392-CHECKPOINT.md).
 - The Dec. 16, 07:32 Hanzha summary reports two regional deaths: one railway employee killed in the Kamianske district attack and the 37-year-old Dnipro woman already recorded under Dec. 15. The railway attack was first reported on Dec. 15 at 20:08. The unsupported separate two-death Kamianske drone incident has been removed. The railway incident date is corrected to Dec. 15. See [Stage 373](STAGE-373-CHECKPOINT.md). This is not a list of 50 individually identified missing deaths. See [Stage 371](STAGE-371-CHECKPOINT.md) and [Stage 370](STAGE-370-GAP-BRIDGE.md) for the dated line-by-line bridge and three Dec. 14 backfills.
 
 ## Dec. 19 Zaporizhia additional fatalities — Stage 388

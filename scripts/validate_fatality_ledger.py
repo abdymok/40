@@ -209,6 +209,12 @@ def validate(path):
                     errors.append(f"{rid}: new_value must be a non-negative integer")
                 else:
                     previous_count = new
+            elif revision_type == "scope_classification":
+                allowed_scope_values = ALLOWED_SCOPE
+                if old not in allowed_scope_values or new not in allowed_scope_values:
+                    errors.append(f"{rid}: scope-classification revisions require valid old_value and new_value")
+                elif old == new:
+                    errors.append(f"{rid}: scope-classification revision does not change the classification")
             elif revision_type == "event_date":
                 if not valid_date(old) or not valid_date(new):
                     errors.append(f"{rid}: event-date revisions require ISO dates")

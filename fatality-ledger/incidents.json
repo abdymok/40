@@ -21644,7 +21644,7 @@
     "incident_description": "A Russian FPV drone strike near a shop in Yashnohirka, Kramatorsk community, at approximately 13:20 on Dec. 21 killed a 67-year-old woman. This is a separate incident from the earlier Sloviansk strike on municipal utility workers.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DON-YASHNOHIRKA-LB-2026-12-21",
@@ -21660,9 +21660,24 @@
           "location"
         ],
         "notes": "Reports that a Russian FPV drone killed a 67-year-old woman near a shop in Yashnohirka at approximately 13:20 on Dec. 21. The report distinguishes this from the separate Sloviansk utility-worker attack."
+      },
+      {
+        "source_id": "DON-YASHNOHIRKA-NPU-2026-12-22",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "url": "https://npu.gov.ua/news/shestero-zahyblykh-i-troie-poranenykh-politsiia-donechchyny-zadokumentuvala-naslidky-obstriliv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The National Police's Dec. 22 regional summary includes one death in Yashnohirka within the six-death Donetsk regional total. This is a cross-check of the already recorded woman, not an additional death.",
+        "published_at": "2026-12-22"
       }
     ],
-    "last_verified_date": "2026-12-22",
+    "last_verified_date": "2026-12-23",
     "revision_history": [
       {
         "revision_id": "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED-REV-001",

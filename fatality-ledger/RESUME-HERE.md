@@ -5,7 +5,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current reconciliation state — 23 December 2026
 
 - Canonical file: [`incidents.json`](incidents.json)
-- **307 incident records / 697 documented deaths / 902 source records / 396 revisions**
+- **307 incident records / 697 documented deaths / 903 source records / 396 revisions**
 - Latest incident date: Dec. 23, 2026
 - Stage398 closes the outstanding fatality-source queue: Zhmerynka revised to two deaths; one each added for Izium, Raihorodok, Tomakivka and the Kosmichny library worker; Kyiv Podilsky revised from four preliminary deaths to five.
 - **Public minimum: ≥640 through Dec. 23**, up from ≥634 (+6). The Dec. 22 Zaporizhia six-death aggregate is not added on top of the identified 55-year-old woman. The Dec. 23 morning library-worker death is treated as the one fatality in the later morning attack, not counted twice through the citywide seven-person update.

@@ -21813,7 +21813,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Hanzha reports one person killed in Bohdanivka community, where a private house and another structure were destroyed. The victim is not identified as military."
+        "notes": "Hanzha reports one person killed in Bohdanivka community, where a private house and another structure were destroyed. The post does not establish the victim's civilian status; absence of a military identification is not treated as proof of civilian status."
       },
       {
         "source_id": "S2-DNE-BOHDANIVKA-UKRINFORM-2026-12-22",
@@ -21838,7 +21838,8 @@
         "new_value": 1,
         "reason": "The reported death is retained, but the cited sources do not establish civilian status. It is excluded from the public civilian minimum pending affirmative evidence.",
         "source_ids": [
-          "DNE-BOHDANIVKA-2026-12-22-HANZHA-0730"
+          "DNE-BOHDANIVKA-2026-12-22-HANZHA-0730",
+          "S2-DNE-BOHDANIVKA-UKRINFORM-2026-12-22"
         ],
         "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"
@@ -21912,7 +21913,8 @@
         "reason": "Added one reported death; the mayor's preliminary report and the State Emergency Service confirmation refer to the same person. Civilian status remains unresolved, so this death is excluded from the public civilian minimum.",
         "source_ids": [
           "KYIV-KLITSCHKO-SVIATOSHYNSKY-2026-12-23-0000",
-          "KYIV-DSNS-SVIATOSHYNSKY-2026-12-23"
+          "KYIV-DSNS-SVIATOSHYNSKY-2026-12-23",
+          "S2-KYIV-SVIATOSHYNSKY-KYIVINDEPENDENT-2026-12-23"
         ],
         "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"

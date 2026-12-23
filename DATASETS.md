@@ -1,42 +1,33 @@
 # Dataset map
 
-**Last verified:** 21 December 2026  
-**Publication snapshot:** The Ladder `2026-12-21-r3`, built from the 20 December source snapshot.
+**Updated:** 23 December 2026  
+**Current publication snapshot:** 1 October–23 December 2026.
 
-For the authoritative division between canonical records and generated publication files, see [DATA-CONTRACT.md](DATA-CONTRACT.md).
+For a newcomer choosing the right files, start with the [dataset guide](datasets/README.md). It identifies the two current CSVs, defines every column, and labels older loose and duplicate-named files without deleting them.
 
-## Canonical sources
+## Current public CSVs
 
-| Layer | Canonical file or repository location | Notes |
+Use these two files from the dated 23 December release directory:
+
+- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) — 300 fatality incident/residual records.
+- [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) — 933 damage observations.
+
+The release README records the snapshot's counts, status breakdowns, decisions and limitations: [23 December 2026 release](datasets/2026-10-01_to_2026-12-23/README.md).
+
+## Canonical records and derived exports
+
+| Layer | Canonical file or location | Notes |
 |---|---|---|
-| Chronology | Active and monthly archive HTML pages in this repository | Dated, source-checked chronology. The live `main` branch may be newer than a downstream publication snapshot. |
-| Fatality ledger | [`fatality-ledger/incidents.json`](fatality-ledger/incidents.json) | Canonical incident-level JSON; schema and validator are alongside it. |
-| Infrastructure observations | Monthly observation JSONL files in the private research register | Canonical row-level observation records; the private register is not a public data endpoint. |
-| Source inventory | Versioned inventory JSONL in the private research register | Pins chronology entry text, source links, IDs and ordering for observation validation. |
-| Ladder publication | [`abdymok/the-ladder`](https://github.com/abdymok/the-ladder) | Generated, versioned publication files and their manifest. |
-| Fatality CSV | [`fatality-ledger/incident-ledger.csv`](fatality-ledger/incident-ledger.csv) | Derived convenience export; not a replacement for the JSON master. |
+| Chronology | Active and monthly archive HTML pages | Source-linked chronology; main branch may be newer than a dated dataset snapshot. |
+| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master, with schema and validator nearby. |
+| Fatality CSV | [23 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) | Derived public convenience export; not a replacement for the JSON master. |
+| Damage CSV | [23 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) | Dated publication observations; not a unique-site inventory. |
+| Infrastructure observations | Monthly observation JSONL files in the private research register | Private canonical row-level register; not a public data endpoint. |
+| Source inventory | Versioned inventory JSONL in the private research register | Pins chronology text, source links, IDs and ordering for observation validation. |
+| Ladder publication | [abdymok/the-ladder](https://github.com/abdymok/the-ladder) | Separate generated, versioned publication and manifest. |
 
-## Current published snapshot
+## Preservation and status
 
-The Ladder release `2026-12-21-r3` contains:
+Older loose CSVs, the “(1)” duplicate-named files, and the 20 December dated snapshot remain in place as historical working artifacts. They are not the current publication pair. Do not rename, move or delete them before or at the 31 December close; preserve existing public paths.
 
-- 285 fatality incidents and 658 documented deaths in the working ledger;
-- accepted incident contribution of 658 in the current Ladder export;
-- public minimum of 608 through 20 December 2026;
-- 1,388 infrastructure observations: 1,342 approved and 46 held for review;
-- 297 December observations: 261 approved and 36 held for review;
-- source inventory v1.6: 676 entries, captured 20 December.
-
-These are snapshot figures, not live totals. The 50-death difference between 658 and 608 is arithmetic only, not an identified list of deaths.
-
-## Chronology archive indexes
-
-The files `articles/critical-infrastructure-archive-index-2026-10.json`, `...-11.json` and `...-12.json` are lazy-loading pointer indexes for the monthly HTML archives. They are not normalized damage datasets, unique-site inventories or inputs to The Ladder.
-
-## Snapshot boundary
-
-Inventory v1.6 and the Ladder r3 publication pin chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The current `40/main` head at this verification is `539167e22044876df0197a4833f2f1d899df6488`, which includes subsequent chronology changes. Therefore v1.6's 676 entries must not be described as the latest chronology count. Refresh the inventory and reconcile new observations before the next publication.
-
-## Preservation
-
-Keep monthly observation streams separate. Preserve historical releases and existing public paths. Do not rename, move or delete data before the 31 December project close. Closure preserves the pages and records as historical resources.
+The 23 December release contains 43 damage observations held for review. Their held status is retained; they are not promoted to approved merely to simplify publication. See the [open-items list for the 31 December close](articles/open-items-2026-12-31.html).

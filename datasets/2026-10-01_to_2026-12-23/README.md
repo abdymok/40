@@ -6,6 +6,8 @@ Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city dama
 
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
 
+Kyiv city has a separate recap, calculated from the two release CSVs: [Kyiv city recap](../../articles/kyiv-city-recap-2026-12-23.html).
+
 ## Files
 
 | File | One row is | Rows |
@@ -85,12 +87,12 @@ entry_date is the date of the chronology entry or, for rows explicitly marked su
 2. No death records before 5 October. A project note names ten fatality leads for 1–4 October (ten deaths, two of them emergency or police personnel): Vesniane near Sloviansk and Marhanets (1 October), Darnytsky district of Kyiv, near Myronivka and Zolochiv (2 October), and Kharkiv, Kushuhum, Novostepnianske and Velykyi Burluk (4 October). The note gives nine places for the ten, and their source links were not found in the repository. None is counted. Two further leads, Pisky-Radkivsky and Nikopol, were already held.
 3. No further records were found for 15 or 18 October or 6 December. This does not mean nobody was killed. The Kirovohrad attack reported on 15 October is recorded on 14 October.
 4. Three deaths in Chabany, once included in the running public total, have no ledger record and are not counted.
-5. The original damage snapshot through Dec. 20 omitted eight chronology entries added after its source snapshot. The Dec. 19 Ichnia entry is now represented by two observations (three houses and one lorry); seven other entries remain uncoded. The new rows also incorporate Dec. 21–23 entries and selected later official/source updates; this is not a full refresh of every private observation-register record.
-6. 43 damage rows remain held for review.
-7. Some supplementary Dec. 22 source updates are not yet separate entries in the public chronology or the private observation register. Their rows are marked in the note field. The private canonical registers and source masters have not been rewritten by this release.
+5. The original damage snapshot through Dec. 20 omitted eight chronology entries added after its source snapshot. The Dec. 19 Ichnia entry is now represented by two observations (three houses and one lorry). Seven other chronology entries remain uncoded. Their individual titles are not enumerated in the available release crosswalk, so they remain an explicitly disclosed coding gap rather than being guessed or silently treated as covered. The Dec. 15 Dnipro tram observation is already present in the release under Dec. 16. The new rows also incorporate Dec. 21–23 entries and selected later official/source updates; this is not a full refresh of every private observation-register record.
+6. 43 damage rows remain marked `held for review` in the CSV. They have not been promoted to approved and are not a blocker to this labelled release.
+7. Some supplementary Dec. 22 source updates are not yet separate entries in the public chronology or the private observation register. Their rows are marked in the note field. The private canonical registers and source masters have not been rewritten by this release; both are known gaps.
 8. Source links have not all been reopened individually for this release. Some links may no longer load.
 9. Attributed claims remain claims. Inclusion here does not independently verify every underlying report.
 
 ## Checks
 
-Record IDs are unique, every row has a source URL, columns are consistent and the totals above match the files. The counts above were recomputed from the exported CSVs. Structural checks were run on these two CSVs; the canonical fatality-ledger and observation validators were not rerun as part of this export, and no validator establishes the truth of each underlying report.
+Record IDs are unique, every row has a source URL, columns are consistent and the totals above match the files. The counts above were recomputed from the exported CSVs. The final check record will name the exact fatality-ledger validator and deterministic CSV-export check run for this branch, together with the GitHub Actions results for the final commit. The 43 held damage rows, seven uncoded chronology entries and unrewritten private masters are disclosed limitations, not claims of completed reconciliation. No validator establishes the truth of each underlying report.

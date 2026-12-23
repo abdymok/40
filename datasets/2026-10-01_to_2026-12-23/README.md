@@ -2,7 +2,7 @@
 
 Prepared 23 December 2026 from the ukraine@war chronology, fatality ledger, observation register and source-linked updates published through 23 December.
 
-Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka fatality remains unresolved as to civilian status. The later Dec. 23 State Emergency Service update confirms two deaths in the Dec. 22 Kyiv attack. Both are included under SOP section 101, which counts reported deaths unless the person is specifically identified as military personnel. The second death is recorded once as a citywide residual pending exact district-level reconciliation. The public minimum is ≥626 through Dec. 22, carried forward from ≥616 through Dec. 21 with ten countable additions. See [Stage 395](../../fatality-ledger/STAGE-395-KYIV-FATALITY-CLASSIFICATION-2026-12-23.md). The Dec. 22 Zaporizhia aggregate is not added separately; one identified civilian woman is counted once within the casualty set. The Oct. 1–10 opening dashboard baseline is approximate and incomplete. See [Stage 394](../../fatality-ledger/STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
+Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka fatality remains unresolved as to civilian status. The later Dec. 23 State Emergency Service update confirms two deaths in the Dec. 22 Kyiv attack. Both are included under SOP section 101, which counts reported deaths unless the person is specifically identified as military personnel. The second death is recorded once as a citywide residual pending exact district-level reconciliation. The public minimum is ≥634 through Dec. 23, carried forward from ≥626 through Dec. 22 with eight countable additions: three deaths in the Dniprovskyi-district residential strike in Zaporizhia, one man killed at a Zaporizhia petrol station, and four people reported killed in the separate Podilskyi-district strike in Kyiv. The Kyiv toll is preliminary and retained as a check record. The four Dec. 23 records are included under SOP section 101 unless a victim is specifically identified as military personnel. See [Stage 396](../../fatality-ledger/STAGE-396-DEC-23-FATALITY-RECONCILIATION.md). The Dec. 22 Zaporizhia aggregate is not added separately; one identified civilian woman is counted once within the casualty set. The Oct. 1–10 opening dashboard baseline is approximate and incomplete. See [Stage 394](../../fatality-ledger/STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
 
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
 
@@ -12,7 +12,7 @@ Kyiv city has a separate recap, calculated from the two release CSVs: [Kyiv city
 
 | File | One row is | Rows |
 |---|---|---:|
-| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 300 |
+| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 303 |
 | physical-damage-observations.csv | one reported observation of physical damage | 933 |
 
 Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values in one cell are separated by " | ". "not stated" means no value was recorded from the available material.
@@ -21,11 +21,11 @@ Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values i
 
 A record is included when a death in the period is tied to an incident and at least one linked source. Injuries are excluded.
 
-The 300 records hold 683 documented deaths. Of these, 598 are classified as civilian in this dataset. This is a documented project total, not a complete or independently verified civilian death toll. Eight deaths remain unresolved as to civilian status in three records.
+The 303 records hold 691 documented deaths. Of these, 606 are classified as civilian in this dataset. This is a documented project total, not a complete or independently verified civilian death toll. Eight deaths remain unresolved as to civilian status in three records.
 
 | civilian_status | Records | Deaths |
 |---|---:|---:|
-| civilian | 293 | 598 |
+| civilian | 296 | 606 |
 | mixed non combatant (Komyshuvakha, 2 November) | 1 | 72 |
 | non combatant emergency personnel | 2 | 4 |
 | non combatant security personnel | 1 | 1 |
@@ -38,15 +38,15 @@ The 300 records hold 683 documented deaths. Of these, 598 are classified as civi
 | 1–20 December | 77 | 151 |
 | 21 December | 7 | 11 |
 | 22 December | 5 | 11 |
-| 23 December | 0 | 0 |
+| 23 December | 3 | 8 |
 
-Status: 285 records are "recorded", 12 are "check" (51 deaths) and 3 are "unresolved" (3 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 22 records in the full dataset rest on a single source, matching the `source_count` column in the CSV.
+Status: 287 records are "recorded", 13 are "check" (55 deaths) and 3 are "unresolved" (3 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 22 records in the full dataset rest on a single source, matching the `source_count` column in the CSV.
 
 The December 21 Donetsk total now includes three Sloviansk municipal utility workers, two people in Bilenke and one in Yashnohirka, matching the National Police's six-death regional summary. The earlier two-death Sloviansk report is retained as a source revision, not counted as a separate incident. The December 22 Sloviansk utility-worker death is a separate incident.
 
 The December 21 Dnipropetrovsk fatality in Nikopol is dated to the attack on Dec. 21, although it was reported on Dec. 22. The Bohdanivka death is retained as "check": the morning regional update reports one death during attacks beginning the previous evening, while later regional reporting does not explicitly reconcile that incident.
 
-The six-death Zaporizhia toll for Dec. 22 is retained as an aggregate "check" record. The available reports do not identify all six victims individually or establish each person's status. Both deaths in the Dec. 22 Kyiv ballistic attack are classified as civilian under SOP section 101; the later DSNS two-person total is reconciled as two deaths, with the second retained as one citywide residual pending exact district-level attribution.
+The six-death Zaporizhia toll for Dec. 22 is retained as an aggregate "check" record. The available reports do not identify all six victims individually or establish each person's status. Both deaths in the Dec. 22 Kyiv ballistic attack are classified as civilian under SOP section 101; the later DSNS two-person total is reconciled as two deaths, with the second retained as one citywide residual pending exact district-level attribution. The Dec. 23 Kyiv Podilskyi-district strike is a separate incident; Klitschko's four-death toll is preliminary and retained as a check record. The Dec. 23 Zaporizhia release records three deaths in the Dniprovskyi-district residential strike and one separate death in an FPV-drone attack on a petrol station.
 
 ## Physical damage
 
@@ -74,7 +74,7 @@ entry_date is the date of the chronology entry or, for rows explicitly marked su
 - The December 21 Sloviansk utility-worker toll is three, supported by the later city-administration and police updates. The earlier two-death report is retained as a superseded source account, not counted twice.
 - The Donetsk Regional Police's Dec. 22 update is used to add the two Bilenke deaths and to reconcile the six-death regional total for Dec. 21.
 - Later Dnipropetrovsk reports are separated by incident date. The Nikopol death is dated Dec. 21; the two deaths in Ukrainske community are dated Dec. 22. The Bohdanivka death remains a check item because the available updates do not explicitly reconcile it.
-- The Dec. 22 Zaporizhia six-death report is recorded once as an aggregate toll; the separately identified victim is not added a second time.
+- The Dec. 22 Zaporizhia six-death report is recorded once as an aggregate toll; the separately identified victim is not added a second time. The Dec. 23 Zaporizhia residential and petrol-station attacks are separate records. The four preliminary deaths in Kyiv's Podilskyi district are recorded separately from the two deaths in the overnight ballistic attack.
 - The two deaths in the Dec. 22 Kyiv ballistic attack are counted under SOP section 101; the second is retained as one citywide residual, not as an additional total beyond the DSNS two-person toll.
 - The Dec. 22 Kyiv drone attack and later ballistic-missile attack are treated as separate events.
 - The Kremenchuk bridge attack and the Dec. 22 Zaporizhia bridge strike are not entered as physical-damage observations because the reports available for this release confirm an attack and traffic disruption but do not establish the physical damage itself.

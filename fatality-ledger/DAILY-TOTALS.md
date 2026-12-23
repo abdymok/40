@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 22, 2026.
+Position as of Dec. 23, 2026.
 
-This table aggregates the final documented-death values in `incidents.json` by incident date. It covers **299 incident records and 682 documented deaths**. This is the incident-ledger total, not a public civilian fatality minimum. The previously stated ≥618 through Dec. 22 is withdrawn because the Bohdanivka and Kyiv deaths remain unresolved as to civilian status. No replacement Dec. 22 public minimum is asserted pending a separate membership and overlap reconciliation. The Dec. 21 Sloviansk utility-worker incident now records three deaths; the earlier two-death report is retained as an earlier source account, not counted separately. Injuries are excluded.
+This table aggregates the final documented-death values in `incidents.json` by incident date. It covers **307 incident records and 697 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is ≥640 through Dec. 23, 2026; see [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md). The Dec. 21 Zhmerynka incident now records two deaths after a 52-year-old woman died in hospital from injuries sustained in the attack; the previously recorded 15-year-old boy is a separate victim. The Dec. 22 Izium and Raihorodok deaths and the Dec. 23 Tomakivka and Kosmichny library deaths are separately recorded. The Podilsky district toll is revised from four preliminary deaths to five on the later Kyiv City Military Administration update. The Dec. 22 Zaporizhia six-death aggregate remains a separate unresolved group; the identified 55-year-old woman is counted once, and the Dec. 23 library-worker death is treated as the separate morning-attack fatality. Injuries are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -79,5 +79,6 @@ This table aggregates the final documented-death values in `incidents.json` by i
 | 2026-12-18 | 4 | 6 |
 | 2026-12-19 | 6 | 7 |
 | 2026-12-20 | 2 | 2 |
-| 2026-12-21 | 6 | 10 |
-| 2026-12-22 | 5 | 11 |
+| 2026-12-21 | 6 | 11 |
+| 2026-12-22 | 8 | 14 |
+| 2026-12-23 | 5 | 11 |

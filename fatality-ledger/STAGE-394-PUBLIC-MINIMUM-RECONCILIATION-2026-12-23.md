@@ -41,7 +41,7 @@ DSNS reported six people killed in Zaporizhia on the evening of Dec. 22. A separ
 
 ## Opening-period limitation: Oct. 1–10
 
-The dashboard began around Oct. 10. Its first recoverable retrospective fatality snapshot, dated Oct. 11, was labelled approximately 80 and was not a complete or exact national count for Oct. 1–10. Seven itemised incident rows reconstruct to 79 after correcting the Kramatorsk bus-strike toll from 33 to 30. A separate one-death Kyiv citywide row remains indeterminate as to whether it was included; both 79 and 80 fit the rounded snapshot. The dashboard series carries that approximate opening baseline forward. Oct. 1–9 must be treated as an incomplete opening period, not a fully reconstructed census. The incident ledger retains source-supported earlier events where available; it is not used to manufacture a complete early-October dashboard baseline.
+The dashboard began around Oct. 10. Its first recoverable retrospective fatality snapshot, dated Oct. 11, was labelled approximately 80 and was not a complete or exact national count for Oct. 1–10. Seven itemised incident rows reconstruct to 79 after correcting the Kramatorsk bus-strike toll from 33 to 30. A separate one-death Kyiv citywide row remains indeterminate as to whether it was included; both 79 and 80 fit the rounded snapshot. The dashboard series carries that approximate opening baseline forward. Oct. 1–10 must be treated as an incomplete opening period, not a fully reconstructed census. The incident ledger retains source-supported earlier events where available; it is not used to manufacture a complete early-October dashboard baseline.
 
 ## Sources
 

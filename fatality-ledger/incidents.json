@@ -22312,11 +22312,11 @@
     "incident_date": "2026-12-23",
     "location": {
       "settlement": "Kyiv",
-      "district": "Podilsky Bridge",
+      "district": "Podilsky district",
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "Kyiv Mayor Vitali Klitschko reported that a strike hit Podilsky Bridge on Dec. 23, setting 14 cars on fire. Four people were reported killed according to preliminary information. The toll remains preliminary. Under SOP section 101, reported deaths are counted unless a victim is specifically identified as military personnel.",
+    "incident_description": "Kyiv Mayor Vitali Klitschko reported that a strike hit the roadway in Podilsky district on Dec. 23, setting 14 cars on fire. Four people were reported killed according to preliminary information. The toll remains preliminary. Under SOP section 101, reported deaths are counted unless a victim is specifically identified as military personnel.",
     "documented_deaths": 4,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -22333,7 +22333,7 @@
           "location",
           "verification_status"
         ],
-        "notes": "Klitschko reported a strike on the Podilsky Bridge, a fire involving 14 cars, and four deaths according to preliminary information. Separate from the overnight ballistic attack; toll may be revised.",
+        "notes": "Klitschko reported a strike on the Podilsky district, a fire involving 14 cars, and four deaths according to preliminary information. Separate from the overnight ballistic attack; toll may be revised.",
         "published_at": "2026-12-23T14:51:00+02:00"
       }
     ],
@@ -22344,7 +22344,7 @@
         "recorded_at": "2026-12-23T15:00:00+02:00",
         "old_value": null,
         "new_value": 4,
-        "reason": "Added the mayor's preliminary four-death report for the separate Dec. 23 strike at Podilsky Bridge. Included under SOP section 101; retain status as check pending later official reconciliation.",
+        "reason": "Added the mayor's preliminary four-death report for the separate Dec. 23 strike in Podilsky district. Included under SOP section 101; retain status as check pending later official reconciliation.",
         "source_ids": [
           "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451"
         ],

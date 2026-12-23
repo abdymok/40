@@ -2,6 +2,8 @@
 
 This directory contains the working incident-level dataset for the provisional non-combatant fatality count.
 
+Stage397 (23 Dec 2026) is a source-and-damage catch-up only. It identifies additional fatality-source leads for separate incident-level reconciliation; it does not change the incident ledger, daily totals, public minimum or fatality exports. Treat the figures below as the last validated snapshot until those leads are reconciled.
+
 
 
 ## Current status — 23 December 2026

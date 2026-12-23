@@ -22213,7 +22213,7 @@
     "incident_description": "A Russian strike on a residential building in Zaporizhia's Dniprovskyi district on Dec. 23 killed a 34-year-old woman and her two daughters, aged 11 and 13, according to the acting regional administration head. The three deaths are recorded as one incident.",
     "documented_deaths": 3,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "S2-ZAP-DNIPROVSKY-2026-12-23-UP",

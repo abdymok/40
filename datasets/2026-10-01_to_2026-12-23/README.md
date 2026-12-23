@@ -2,6 +2,8 @@
 
 Prepared 23 December 2026 from the ukraine@war chronology, fatality ledger, observation register and source-linked updates published through 23 December.
 
+Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka and Kyiv fatality rows use the canonical incident IDs from the ledger; both remain unresolved as to civilian status. The previous ≥618 public-minimum claim through Dec. 22 is withdrawn pending reconciliation; no replacement figure is asserted here.
+
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
 
 ## Files
@@ -9,7 +11,7 @@ These are documented, reported records. They are not a complete account of what 
 | File | One row is | Rows |
 |---|---|---:|
 | reported-fatalities.csv | a fatal incident or a separately reported residual toll | 299 |
-| physical-damage-observations.csv | one reported observation of physical damage | 931 |
+| physical-damage-observations.csv | one reported observation of physical damage | 933 |
 
 Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values in one cell are separated by " | ". "not stated" means no value was recorded from the available material.
 
@@ -53,9 +55,9 @@ A row is not a unique site. It can be a single building, an aggregate such as "s
 | category | Approved | Held for review | Total |
 |---|---:|---:|---:|
 | critical infrastructure | 148 | 9 | 157 |
-| private or unspecified vehicle | 144 | 6 | 150 |
-| other physical damage | 596 | 28 | 624 |
-| All | 888 | 43 | 931 |
+| private or unspecified vehicle | 145 | 6 | 151 |
+| other physical damage | 597 | 28 | 625 |
+| All | 890 | 43 | 933 |
 
 "critical infrastructure" means assets in energy, water, heating, gas, fuel, communications, transport or healthcare, including public transport and ambulances. Private and unspecified vehicles are separated. Homes, schools, shops, industry and the rest are "other physical damage". The split is mechanical, from the recorded sector and asset. To analyse critical infrastructure, filter on category.
 
@@ -83,7 +85,7 @@ entry_date is the date of the chronology entry or, for rows explicitly marked su
 2. No death records before 5 October. A project note names ten fatality leads for 1–4 October (ten deaths, two of them emergency or police personnel): Vesniane near Sloviansk and Marhanets (1 October), Darnytsky district of Kyiv, near Myronivka and Zolochiv (2 October), and Kharkiv, Kushuhum, Novostepnianske and Velykyi Burluk (4 October). The note gives nine places for the ten, and their source links were not found in the repository. None is counted. Two further leads, Pisky-Radkivsky and Nikopol, were already held.
 3. No further records were found for 15 or 18 October or 6 December. This does not mean nobody was killed. The Kirovohrad attack reported on 15 October is recorded on 14 October.
 4. Three deaths in Chabany, once included in the running public total, have no ledger record and are not counted.
-5. The original damage snapshot through Dec. 20 omitted eight chronology entries added after its source snapshot. The new rows incorporate the Dec. 21–23 entries and selected later official/source updates; this is not a full refresh of every private observation-register record.
+5. The original damage snapshot through Dec. 20 omitted eight chronology entries added after its source snapshot. The Dec. 19 Ichnia entry is now represented by two observations (three houses and one lorry); seven other entries remain uncoded. The new rows also incorporate Dec. 21–23 entries and selected later official/source updates; this is not a full refresh of every private observation-register record.
 6. 43 damage rows remain held for review.
 7. Some supplementary Dec. 22 source updates are not yet separate entries in the public chronology or the private observation register. Their rows are marked in the note field. The private canonical registers and source masters have not been rewritten by this release.
 8. Source links have not all been reopened individually for this release. Some links may no longer load.

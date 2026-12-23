@@ -9,7 +9,7 @@ For a newcomer choosing the right files, start with the [dataset guide](datasets
 
 Use these two files from the dated 23 December release directory:
 
-- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) — 300 fatality incident/residual records.
+- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) — 307 fatality incident/residual records.
 - [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) — 933 damage observations.
 
 The release README records the snapshot's counts, status breakdowns, decisions and limitations: [23 December 2026 release](datasets/2026-10-01_to_2026-12-23/README.md).
@@ -30,7 +30,7 @@ The release README records the snapshot's counts, status breakdowns, decisions a
 
 ### 23 December 2026 — publication snapshot and status vocabulary
 
-This dated addition records the 23 December publication state without replacing or deleting the earlier map. The public pair is `reported-fatalities.csv` (300 records) and `physical-damage-observations.csv` (933 observations). The damage status value is exactly `held for review` (43 rows), not `held`. The release README is the controlling snapshot note for counts, limitations and decisions.
+This dated addition records the 23 December publication state without replacing or deleting the earlier map. The public pair is `reported-fatalities.csv` (307 records) and `physical-damage-observations.csv` (933 observations). The damage status value is exactly `held for review` (43 rows), not `held`. The release README is the controlling snapshot note for counts, limitations and decisions.
 
 ## Preservation and status
 

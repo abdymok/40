@@ -10,7 +10,7 @@ These are documented, reported records. They are not a complete account of what 
 
 | File | One row is | Rows |
 |---|---|---:|
-| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 299 |
+| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 300 |
 | physical-damage-observations.csv | one reported observation of physical damage | 933 |
 
 Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values in one cell are separated by " | ". "not stated" means no value was recorded from the available material.
@@ -19,7 +19,7 @@ Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values i
 
 A record is included when a death in the period is tied to an incident and at least one linked source. Injuries are excluded.
 
-The 299 records hold 682 documented deaths. Of these, 596 are classified as civilian in this dataset. This is a documented project total, not a complete or independently verified civilian death toll. Eight deaths remain unresolved as to civilian status in three records; the earlier Izium record also remains unresolved.
+The 300 records hold 683 documented deaths. Of these, 596 are classified as civilian in this dataset. This is a documented project total, not a complete or independently verified civilian death toll. Nine deaths remain unresolved as to civilian status in four records; the earlier Izium record also remains unresolved.
 
 | civilian_status | Records | Deaths |
 |---|---:|---:|
@@ -27,7 +27,7 @@ The 299 records hold 682 documented deaths. Of these, 596 are classified as civi
 | mixed non combatant (Komyshuvakha, 2 November) | 1 | 72 |
 | non combatant emergency personnel | 2 | 4 |
 | non combatant security personnel | 1 | 1 |
-| unresolved | 4 | 9 |
+| unresolved | 5 | 10 |
 
 | Period by incident date | Records | Deaths |
 |---|---:|---:|
@@ -35,10 +35,10 @@ The 299 records hold 682 documented deaths. Of these, 596 are classified as civi
 | November | 136 | 289 |
 | 1–20 December | 77 | 151 |
 | 21 December | 7 | 11 |
-| 22 December | 4 | 10 |
+| 22 December | 5 | 11 |
 | 23 December | 0 | 0 |
 
-Status: 285 records are "recorded", 12 are "check" (51 deaths) and 2 are "unresolved" (2 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 23 records in the full dataset rest on a single source.
+Status: 286 records are "recorded", 12 are "check" (51 deaths) and 2 are "unresolved" (2 deaths). "check" covers disputed or unreconciled tolls and source-level discrepancies. 23 records in the full dataset rest on a single source.
 
 The December 21 Donetsk total now includes three Sloviansk municipal utility workers, two people in Bilenke and one in Yashnohirka, matching the National Police's six-death regional summary. The earlier two-death Sloviansk report is retained as a source revision, not counted as a separate incident. The December 22 Sloviansk utility-worker death is a separate incident.
 

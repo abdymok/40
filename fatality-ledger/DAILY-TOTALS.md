@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 21, 2026.
+Position as of Dec. 22, 2026.
 
-This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 291 incident records and totals 666 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥616 through Dec. 21. The two figures have different scope and membership and must not be treated as interchangeable. The Dec. 20 Artur Avagyan death is dated to the attack that wounded him, not the Dec. 21 hospital death confirmation. The Dec. 21 Sloviansk incident records two accepted deaths; a later report of a third utility worker killed remains disputed and is not included.
+This table aggregates the final documented-death values in `incidents.json` by incident date. It covers 293 incident records and totals 668 documented deaths. It is the incident-ledger total, not the provisional public civilian fatality minimum of ≥618 through Dec. 22. The two figures have different scope and membership and must not be treated as interchangeable. The Dec. 20 Artur Avagyan death is dated to the attack that wounded him, not the Dec. 21 hospital death confirmation. The Dec. 21 Sloviansk incident records two accepted deaths; a later report of a third utility worker killed remains disputed and is not included. The two Dec. 22 additions are one death in Bohdanivka community and one in Kyiv's Sviatoshynskyi district.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -80,3 +80,4 @@ This table aggregates the final documented-death values in `incidents.json` by i
 | 2026-12-19 | 6 | 7 |
 | 2026-12-20 | 2 | 2 |
 | 2026-12-21 | 4 | 6 |
+| 2026-12-22 | 2 | 2 |

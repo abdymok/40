@@ -44,7 +44,7 @@ The later citywide seven-death update refers to the six deaths in the Dec. 22 ev
 
 - Incident records: **307** (previously 303).
 - Documented deaths: **697** (previously 691).
-- Source records: **902** (previously 892).
+- Source records: **903** (previously 892).
 - Revisions: **396** (previously 390).
 - Wholly civilian deaths: **612** (previously 606).
 - Unresolved deaths: 8; the Dec. 22 Zaporizhia aggregate remains unresolved at victim level.

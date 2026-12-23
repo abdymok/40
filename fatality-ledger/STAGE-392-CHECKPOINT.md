@@ -1,3 +1,5 @@
+> **Superseded on 23 December 2026.** The Step 1 crosswalk in [Stage 393](STAGE-393-CHECKPOINT.md) retains both Dec. 22 deaths in the ledger but classifies their civilian status as unresolved. The earlier claim that they raise the public minimum to ≥618 is withdrawn. This original checkpoint is preserved below as a record of the earlier proposal, not as the current decision.
+
 # Stage 392 — Dec. 22 fatality reconciliation
 
 Date: Dec. 23, 2026  

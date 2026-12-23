@@ -208,3 +208,39 @@ body.infrastructure-page .dashboard-value .u{font-size:12px}
 @media (min-width:601px){
   body.infrastructure-page .chrono-bar{top:-9px}
 }
+
+
+/* Exceptional public-service notice within the ordinary chronology flow. */
+body.infrastructure-page #chronology .chronology-entry.is-announcement{
+  box-sizing:border-box;
+  margin:10px 0 26px;
+  padding:18px 20px 20px;
+  border:1px solid rgba(180,35,24,.28);
+  border-left:6px solid #b42318;
+  border-radius:4px;
+  background:rgba(180,35,24,.055);
+}
+body.infrastructure-page #chronology .chronology-entry.is-announcement .entry-time,
+body.infrastructure-page #chronology .chronology-entry.is-announcement .announcement-label{
+  color:#b42318;
+}
+body.infrastructure-page #chronology .chronology-entry.is-announcement .announcement-label{
+  margin:0 0 7px;
+  font-size:12px;
+  font-weight:750;
+  letter-spacing:.11em;
+}
+body.infrastructure-page #chronology .chronology-entry.is-announcement .entry-body h3 a{
+  color:#a51d16;
+  text-decoration-color:rgba(165,29,22,.45);
+}
+html.chrono-dark body.infrastructure-page #chronology .chronology-entry.is-announcement{
+  border-color:rgba(255,105,97,.35);
+  border-left-color:#ff7169;
+  background:rgba(255,105,97,.09);
+}
+html.chrono-dark body.infrastructure-page #chronology .chronology-entry.is-announcement .entry-time,
+html.chrono-dark body.infrastructure-page #chronology .chronology-entry.is-announcement .announcement-label,
+html.chrono-dark body.infrastructure-page #chronology .chronology-entry.is-announcement .entry-body h3 a{
+  color:#ff8b84;
+}

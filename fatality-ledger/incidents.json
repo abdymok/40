@@ -21855,9 +21855,9 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "One person was found dead in Sviatoshynskyi district after the Russian ballistic-missile attack on Kyiv late on Dec. 22, according to the mayor and the State Emergency Service. The Kyiv Independent reported the same death. The victim's identity and civilian status are not established in the available reports.",
+    "incident_description": "One person was found dead in Sviatoshynskyi district after the Russian ballistic-missile attack on Kyiv late on Dec. 22, according to the mayor and the State Emergency Service. The Kyiv Independent reported the same death. The available reports do not identify either victim as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military personnel.",
     "documented_deaths": 1,
-    "scope_classification": "unresolved",
+    "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
@@ -21918,6 +21918,20 @@
         ],
         "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-22-BALLISTIC-STRIKE-REV-002",
+        "recorded_at": "2026-12-23T09:15:00+02:00",
+        "old_value": "unresolved",
+        "new_value": "civilian",
+        "reason": "Corrected to follow SOP section 101: count reported deaths unless specifically identified as military personnel. The attack struck civilian residential neighbourhoods; no source identifies either victim as military personnel. The later two-person toll is reconciled against the initial Sviatoshynsky report and retained as two deaths total.",
+        "source_ids": [
+          "KYIV-KLITSCHKO-SVIATOSHYNSKY-2026-12-23-0000",
+          "KYIV-DSNS-SVIATOSHYNSKY-2026-12-23",
+          "S2-KYIV-SVIATOSHYNSKY-KYIVINDEPENDENT-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "scope_classification"
       }
     ]
   },
@@ -22123,9 +22137,9 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The victim's identity and civilian status are not established in the available reports.",
+    "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The available reports do not identify either victim as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military personnel.",
     "documented_deaths": 1,
-    "scope_classification": "unresolved",
+    "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
       {
@@ -22171,6 +22185,19 @@
         ],
         "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-002",
+        "recorded_at": "2026-12-23T09:15:00+02:00",
+        "old_value": "unresolved",
+        "new_value": "civilian",
+        "reason": "Corrected to follow SOP section 101: count reported deaths unless specifically identified as military personnel. The attack struck civilian residential neighbourhoods; no source identifies either victim as military personnel. The later two-person toll is reconciled against the initial Sviatoshynsky report and retained as two deaths total.",
+        "source_ids": [
+          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "scope_classification"
       }
     ]
   }

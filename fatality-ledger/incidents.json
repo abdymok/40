@@ -18047,6 +18047,64 @@
     ]
   },
   {
+    "incident_id": "ADD-2026-12-07-SLOVIANSK",
+    "incident_date": "2026-12-07",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 51-year-old man was killed in Sloviansk on Dec. 7, according to reports citing Donetsk Regional Military Administration head Vadym Filashkin. Added 23 December from the repository review file. City level only. Original official post not located.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "S2-ADD-2026-12-07-SLOVIANSK-S1",
+        "publisher": "Interfax-Ukraine",
+        "source_type": "news_report",
+        "url": "https://en.interfax.com.ua/news/general/1248819.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Added 23 December from the repository review file. City level only. Original official post not located."
+      },
+      {
+        "source_id": "S2-ADD-2026-12-07-SLOVIANSK-S2",
+        "publisher": "Novosti Donbas",
+        "source_type": "news_report",
+        "url": "https://novosti.dn.ua/news/411055-na-donechchyni-vid-rosijskyh-obstriliv-odna-lyudyna-zagynula-dvi-poraneno",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Added 23 December from the repository review file. City level only. Original official post not located."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "S2-ADD-2026-12-07-SLOVIANSK-REV-001",
+        "recorded_at": "2026-12-23",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. Added 23 December from the repository review file. City level only. Original official post not located.",
+        "source_ids": [
+          "S2-ADD-2026-12-07-SLOVIANSK-S1",
+          "S2-ADD-2026-12-07-SLOVIANSK-S2"
+        ],
+        "ledger_effective_at": "2026-12-07",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
     "incident_date": "2026-12-07",
     "location": {
@@ -18177,64 +18235,6 @@
           "NAFTOGAZ-KHARKIV-EMPLOYEE-2026-12-07-1107"
         ],
         "ledger_effective_at": "2026-12-07"
-      }
-    ]
-  },
-  {
-    "incident_id": "ADD-2026-12-07-SLOVIANSK",
-    "incident_date": "2026-12-07",
-    "location": {
-      "settlement": "Sloviansk",
-      "district": null,
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A 51-year-old man was killed in Sloviansk on Dec. 7, according to reports citing Donetsk Regional Military Administration head Vadym Filashkin. Added 23 December from the repository review file. City level only. Original official post not located.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "S2-ADD-2026-12-07-SLOVIANSK-S1",
-        "publisher": "Interfax-Ukraine",
-        "source_type": "news_report",
-        "url": "https://en.interfax.com.ua/news/general/1248819.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Added 23 December from the repository review file. City level only. Original official post not located."
-      },
-      {
-        "source_id": "S2-ADD-2026-12-07-SLOVIANSK-S2",
-        "publisher": "Novosti Donbas",
-        "source_type": "news_report",
-        "url": "https://novosti.dn.ua/news/411055-na-donechchyni-vid-rosijskyh-obstriliv-odna-lyudyna-zagynula-dvi-poraneno",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Added 23 December from the repository review file. City level only. Original official post not located."
-      }
-    ],
-    "last_verified_date": "2026-12-23",
-    "revision_history": [
-      {
-        "revision_id": "S2-ADD-2026-12-07-SLOVIANSK-REV-001",
-        "recorded_at": "2026-12-23",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. Added 23 December from the repository review file. City level only. Original official post not located.",
-        "source_ids": [
-          "S2-ADD-2026-12-07-SLOVIANSK-S1",
-          "S2-ADD-2026-12-07-SLOVIANSK-S2"
-        ],
-        "ledger_effective_at": "2026-12-07",
-        "revision_type": "fatality_count"
       }
     ]
   },
@@ -21412,45 +21412,57 @@
     ]
   },
   {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED",
+    "incident_id": "UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED",
     "incident_date": "2026-12-21",
     "location": {
-      "settlement": "Zaporizhia",
-      "district": "Voznesenivsky district",
-      "region": "Zaporizhia region",
+      "settlement": null,
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian strikes in Zaporizhia's Voznesenivsky district on Dec. 21 killed a 51-year-old man and a 24-year-old woman, according to acting head of Zaporizhia Regional Military Administration Mykhailo Semikin.",
-    "documented_deaths": 2,
+    "incident_description": "A 45-year-old man sustained fatal injuries in a Russian FPV-drone attack in Nikopol district on the evening of Dec. 21, according to the regional administration. The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21",
-        "publisher": "Ukrainska Pravda, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S1",
+        "publisher": "Interfax-Ukraine",
         "source_type": "news_report",
-        "published_at": "2026-12-21T14:00:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/",
+        "url": "https://interfax.com.ua/news/general/1256526.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "victim_status",
           "location"
         ],
-        "notes": "Reports two people killed in strikes in Voznesenivsky district on Dec. 21, identifying them as a 51-year-old man and a 24-year-old woman. Other regional fatalities mentioned in the article concern Dec. 20 and are not included in this incident."
+        "notes": "The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date."
+      },
+      {
+        "source_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S2",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068974/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date."
       }
     ],
-    "last_verified_date": "2026-12-22",
+    "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "revision_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-REV-001",
+        "recorded_at": "2026-12-23",
         "old_value": null,
-        "new_value": 2,
-        "reason": "Added two civilian deaths in the Dec. 21 Voznesenivsky-district strikes, reported by Ukrainska Pravda citing acting regional administration head Mykhailo Semikin. The separate six-death regional report in the article concerns Dec. 20 and is not added here.",
+        "new_value": 1,
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date.",
         "source_ids": [
-          "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21"
+          "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S1",
+          "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S2"
         ],
         "ledger_effective_at": "2026-12-21",
         "revision_type": "fatality_count"
@@ -21458,62 +21470,57 @@
     ]
   },
   {
-    "incident_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED",
+    "incident_id": "UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED",
     "incident_date": "2026-12-21",
     "location": {
-      "settlement": "Zhmerynka",
-      "district": null,
-      "region": "Vinnytsia region",
+      "settlement": "Bilenke",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A 16-year-old boy died in hospital after a Russian drone strike on central Zhmerynka on Dec. 21. Eight people were initially reported injured; injuries are excluded.",
-    "documented_deaths": 1,
+    "incident_description": "Russian attacks on Bilenke on Dec. 21 killed two residents. The National Police reported that three guided aerial bombs struck the settlement and destroyed six private houses. The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "VIN-ZHMERYNKA-RBC-2026-12-21",
-        "publisher": "RBC-Ukraine, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
-        "source_type": "news_report",
-        "published_at": "2026-12-21",
-        "url": "https://newsukraine.rbc.ua/news/russia-strikes-center-of-ukraine-s-zhmerynka-1797869048.html",
+        "source_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S1",
+        "publisher": "National Police of Ukraine, Donetsk region",
+        "source_type": "official_statement",
+        "url": "https://npu.gov.ua/news/shestero-zahyblykh-i-troie-poranenykh-politsiia-donechchyny-zadokumentuvala-naslidky-obstriliv",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "victim_status",
           "location"
         ],
-        "notes": "Reports that a boy believed to be 16 died in hospital after the Dec. 21 Russian drone attack on central Zhmerynka."
+        "notes": "The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21."
       },
       {
-        "source_id": "VIN-ZHMERYNKA-UKRINFORM-2026-12-21",
-        "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
+        "source_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S2",
+        "publisher": "Ukrinform",
         "source_type": "news_report",
-        "published_at": "2026-12-21",
-        "url": "https://www.ukrinform.net/rubric-ato/4197573-teenager-killed-eight-injured-as-russian-drone-hits-zhmerynka.html",
+        "url": "https://www.ukrinform.ua/amp/rubric-regions/4197714-rosiani-za-dobu-vbili-sistoh-i-poranili-troh-ziteliv-doneccini.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "victim_status",
-          "location",
-          "corroboration"
+          "location"
         ],
-        "notes": "Reports one teenager killed and eight injured after the Russian drone strike on Zhmerynka on Dec. 21."
+        "notes": "The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21."
       }
     ],
-    "last_verified_date": "2026-12-22",
+    "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED-REV-001",
-        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "revision_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-23",
         "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after Vinnytsia regional administration head Natalia Zabolotna reported that a 16-year-old boy died in hospital following the Dec. 21 drone strike on Zhmerynka. Injuries are excluded.",
+        "new_value": 2,
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21.",
         "source_ids": [
-          "VIN-ZHMERYNKA-RBC-2026-12-21",
-          "VIN-ZHMERYNKA-UKRINFORM-2026-12-21"
+          "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S1",
+          "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S2"
         ],
         "ledger_effective_at": "2026-12-21",
         "revision_type": "fatality_count"
@@ -21672,57 +21679,91 @@
     ]
   },
   {
-    "incident_id": "UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED",
+    "incident_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED",
     "incident_date": "2026-12-21",
     "location": {
-      "settlement": "Bilenke",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
+      "settlement": "Zhmerynka",
+      "district": null,
+      "region": "Vinnytsia region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Bilenke on Dec. 21 killed two residents. The National Police reported that three guided aerial bombs struck the settlement and destroyed six private houses. The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21.",
+    "incident_description": "A Russian drone strike on central Zhmerynka on Dec. 21 killed a 15-year-old boy. A 52-year-old woman, Olha Djura-Sokolovska, died in hospital on Dec. 23 from injuries sustained in the same attack. The incident total is two deaths; injuries are excluded.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S1",
-        "publisher": "National Police of Ukraine, Donetsk region",
-        "source_type": "official_statement",
-        "url": "https://npu.gov.ua/news/shestero-zahyblykh-i-troie-poranenykh-politsiia-donechchyny-zadokumentuvala-naslidky-obstriliv",
+        "source_id": "VIN-ZHMERYNKA-RBC-2026-12-21",
+        "publisher": "RBC-Ukraine, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
+        "source_type": "news_report",
+        "published_at": "2026-12-21",
+        "url": "https://newsukraine.rbc.ua/news/russia-strikes-center-of-ukraine-s-zhmerynka-1797869048.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
+          "victim_status",
           "location"
         ],
-        "notes": "The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21."
+        "notes": "Reports that a boy believed to be 16 died in hospital after the Dec. 21 Russian drone attack on central Zhmerynka."
       },
       {
-        "source_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S2",
-        "publisher": "Ukrinform",
+        "source_id": "VIN-ZHMERYNKA-UKRINFORM-2026-12-21",
+        "publisher": "Ukrinform, citing Vinnytsia Regional Military Administration head Natalia Zabolotna",
         "source_type": "news_report",
-        "url": "https://www.ukrinform.ua/amp/rubric-regions/4197714-rosiani-za-dobu-vbili-sistoh-i-poranili-troh-ziteliv-doneccini.html",
+        "published_at": "2026-12-21",
+        "url": "https://www.ukrinform.net/rubric-ato/4197573-teenager-killed-eight-injured-as-russian-drone-hits-zhmerynka.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "victim_status",
+          "location",
+          "corroboration"
         ],
-        "notes": "The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21."
+        "notes": "Reports one teenager killed and eight injured after the Russian drone strike on Zhmerynka on Dec. 21."
+      },
+      {
+        "source_id": "VIN-ZHMERYNKA-SUSPILNE-OLHA-DJURA-2026-12-23",
+        "publisher": "Suspilne Vinnytsia, citing head doctor of Zhmerynka Hospital Rostyslav Borovskyi",
+        "source_type": "news_report",
+        "url": "https://suspilne.media/vinnytsia/1468962-u-likarni-pomerla-52-ricna-zinka-aka-otrimala-travmi-pid-cas-ataki-na-zmerinku-21-grudna/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that 52-year-old Olha Djura-Sokolovska died in hospital from injuries sustained in the Dec. 21 attack. The report states the attack's death toll rose to two: the previously reported 15-year-old boy and Djura-Sokolovska.",
+        "published_at": "2026-12-23"
       }
     ],
     "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-23",
+        "revision_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
         "old_value": null,
-        "new_value": 2,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. The two deaths are included in the Donetsk Regional Military Administration's six-death tally for Dec. 21.",
+        "new_value": 1,
+        "reason": "Added one civilian death after Vinnytsia regional administration head Natalia Zabolotna reported that a 16-year-old boy died in hospital following the Dec. 21 drone strike on Zhmerynka. Injuries are excluded.",
         "source_ids": [
-          "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S1",
-          "S2-UA-DON-BILENKE-2026-12-21-AIRSTRIKE-TWO-KILLED-S2"
+          "VIN-ZHMERYNKA-RBC-2026-12-21",
+          "VIN-ZHMERYNKA-UKRINFORM-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED-REV-002",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
+        "old_value": 1,
+        "new_value": 2,
+        "reason": "Revised the incident toll to two after 52-year-old Olha Djura-Sokolovska died in hospital on Dec. 23 from injuries sustained in the Dec. 21 attack. She is a second victim, not an age correction to the previously recorded 15-year-old boy.",
+        "source_ids": [
+          "VIN-ZHMERYNKA-SUSPILNE-OLHA-DJURA-2026-12-23"
         ],
         "ledger_effective_at": "2026-12-21",
         "revision_type": "fatality_count"
@@ -21730,21 +21771,67 @@
     ]
   },
   {
-    "incident_id": "UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED",
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED",
     "incident_date": "2026-12-21",
     "location": {
-      "settlement": null,
-      "district": "Nikopol district",
-      "region": "Dnipropetrovsk region",
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A 45-year-old man sustained fatal injuries in a Russian FPV-drone attack in Nikopol district on the evening of Dec. 21, according to the regional administration. The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date.",
-    "documented_deaths": 1,
+    "incident_description": "Russian strikes in Zaporizhia's Voznesenivsky district on Dec. 21 killed a 51-year-old man and a 24-year-old woman, according to acting head of Zaporizhia Regional Military Administration Mykhailo Semikin.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S1",
+        "source_id": "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21",
+        "publisher": "Ukrainska Pravda, citing acting head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-21T14:00:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports two people killed in strikes in Voznesenivsky district on Dec. 21, identifying them as a 51-year-old man and a 24-year-old woman. Other regional fatalities mentioned in the article concern Dec. 20 and are not included in this incident."
+      }
+    ],
+    "last_verified_date": "2026-12-22",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-22T04:30:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 21 Voznesenivsky-district strikes, reported by Ukrainska Pravda citing acting regional administration head Mykhailo Semikin. The separate six-death regional report in the article concerns Dec. 20 and is not added here.",
+        "source_ids": [
+          "ZAP-SEMikin-UP-VOZNESENIVSKY-2026-12-21"
+        ],
+        "ledger_effective_at": "2026-12-21",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Ukrainske community",
+      "district": "Synelnykove district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a car carrying civilians in Ukrainske community on Dec. 22, killing two people, including an 89-year-old woman. A 57-year-old man was seriously injured; injuries are excluded.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S1",
         "publisher": "Interfax-Ukraine",
         "source_type": "news_report",
         "url": "https://interfax.com.ua/news/general/1256526.html",
@@ -21752,12 +21839,13 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "location",
+          "victim_status"
         ],
-        "notes": "The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date."
+        "notes": "Source linked in the Dec. 23 release."
       },
       {
-        "source_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S2",
+        "source_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S2",
         "publisher": "Ukrainska Pravda",
         "source_type": "news_report",
         "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068974/",
@@ -21765,24 +21853,25 @@
           "incident_identity",
           "death_count",
           "incident_date",
-          "location"
+          "location",
+          "victim_status"
         ],
-        "notes": "The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date."
+        "notes": "Source linked in the Dec. 23 release."
       }
     ],
     "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-REV-001",
+        "revision_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-REV-001",
         "recorded_at": "2026-12-23",
         "old_value": null,
-        "new_value": 1,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date.",
+        "new_value": 2,
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. ",
         "source_ids": [
-          "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S1",
-          "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S2"
+          "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S1",
+          "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S2"
         ],
-        "ledger_effective_at": "2026-12-21",
+        "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"
       }
     ]
@@ -21843,6 +21932,280 @@
         ],
         "ledger_effective_at": "2026-12-22",
         "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-RAIHORODOK-2026-12-22-FPV-CAR-ONE-KILLED",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Raihorodok",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a moving civilian car in Raihorodok on Dec. 22, killing a 68-year-old man. The Mykolaivka City Military Administration confirmed the vehicle was hit while moving; the Donetsk Regional Prosecutor's Office reported the death.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-RAIHORODOK-PROSECUTOR-2026-12-22",
+        "publisher": "Donetsk Regional Prosecutor's Office",
+        "source_type": "official_statement",
+        "url": "https://don.gp.gov.ua/ua/news.html?_c=view&_m=publications&_t=rec&id=437825",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The prosecutor's office reported that a Russian strike on a civilian car in Raihorodok killed a 68-year-old man.",
+        "published_at": "2026-12-22"
+      },
+      {
+        "source_id": "DON-RAIHORODOK-SUSPILNE-2026-12-22",
+        "publisher": "Suspilne Donbas, citing the Donetsk Regional Prosecutor's Office and Mykolaivka City Military Administration",
+        "source_type": "news_report",
+        "url": "https://suspilne.media/donbas/1468713-vnaslidok-obstriliv-slovanska-ta-rajgorodka-na-doneccini-22-grudna-e-zagibli-ta-poraneni-so-vidomo-po-naslidki-atak/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one 68-year-old man killed when an FPV drone struck a moving civilian car in Raihorodok on Dec. 22.",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-RAIHORODOK-2026-12-22-FPV-CAR-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in Raihorodok on Dec. 22, reported by the regional prosecutor and corroborated by Suspilne Donbas.",
+        "source_ids": [
+          "DON-RAIHORODOK-PROSECUTOR-2026-12-22",
+          "DON-RAIHORODOK-SUSPILNE-2026-12-22"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Sloviansk on Dec. 22 killed one municipal utility worker, according to Sloviansk City Military Administration head Vadym Liakh. Separate from the three municipal utility workers killed in Sloviansk on Dec. 21.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S1",
+        "publisher": "Ukrainska Pravda",
+        "source_type": "news_report",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068934/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Separate from the three municipal utility workers killed in Sloviansk on Dec. 21."
+      },
+      {
+        "source_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S2",
+        "publisher": "Kyiv Post",
+        "source_type": "news_report",
+        "url": "https://www.kyivpost.com/post/93686",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Separate from the three municipal utility workers killed in Sloviansk on Dec. 21."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-REV-001",
+        "recorded_at": "2026-12-23",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. Separate from the three municipal utility workers killed in Sloviansk on Dec. 21.",
+        "source_ids": [
+          "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S1",
+          "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S2"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-12-22-AIRSTRIKE-ONE-KILLED",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian guided-aerial-bomb strike on Izium on the evening of Dec. 22 killed a man and damaged more than 20 private houses. The Kharkiv Regional Prosecutor's Office identified the victim as a man; injuries are excluded.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KHAR-IZIUM-DSNS-2026-12-22",
+        "publisher": "State Emergency Service of Ukraine, Kharkiv region",
+        "source_type": "official_social_post",
+        "url": "https://t.me/DSNS_Kharkiv/28132",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "DSNS Kharkiv reported one person killed after Russian guided bombs struck the private sector of Izium on Dec. 22.",
+        "published_at": "2026-12-23"
+      },
+      {
+        "source_id": "KHAR-IZIUM-PROSECUTOR-2026-12-22",
+        "publisher": "Kharkiv Regional Prosecutor's Office",
+        "source_type": "official_social_post",
+        "url": "https://t.me/prokuratura_kharkiv/31750",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "The regional prosecutor's office identified the fatality as a man killed in the Dec. 22 Izium airstrike.",
+        "published_at": "2026-12-23"
+      },
+      {
+        "source_id": "KHAR-IZIUM-SUSPILNE-2026-12-23",
+        "publisher": "Suspilne Kharkiv, citing the State Emergency Service and Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "url": "https://suspilne.media/kharkiv/1468907-rf-zavdala-aviaudariv-po-izumu-vveceri-22-grudna-zaginula-sonajmense-odna-ludina/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one man killed in the Dec. 22 guided-bomb strike on Izium, citing DSNS and the regional prosecutor's office.",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-22-AIRSTRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 22 Izium airstrike, confirmed by DSNS and the regional prosecutor's office.",
+        "source_ids": [
+          "KHAR-IZIUM-DSNS-2026-12-22",
+          "KHAR-IZIUM-PROSECUTOR-2026-12-22",
+          "KHAR-IZIUM-SUSPILNE-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The available reports do not identify either victim as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military personnel.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/dsns_telegram/83740",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Later update raises the death toll from the Dec. 22 Kyiv ballistic attack to two; the first death is already represented by the Sviatoshynsky district incident."
+      },
+      {
+        "source_id": "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23",
+        "publisher": "DSNS Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/dsns_kyiv/6322",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "District-level operational update; the exact victim-to-site mapping remains to be reconciled against the earlier mayoral report."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-23T07:58:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the additional death in the State Emergency Service's revised two-person toll. Kept as a separate citywide residual pending reconciliation of the district-level reports; civilian status remains unresolved, so it is excluded from the public civilian minimum.",
+        "source_ids": [
+          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-002",
+        "recorded_at": "2026-12-23T09:15:00+02:00",
+        "old_value": "unresolved",
+        "new_value": "civilian",
+        "reason": "Corrected to follow SOP section 101: count reported deaths unless specifically identified as military personnel. The attack struck civilian residential neighbourhoods; no source identifies either victim as military personnel. The later two-person toll is reconciled against the initial Sviatoshynsky report and retained as two deaths total.",
+        "source_ids": [
+          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "scope_classification"
       }
     ]
   },
@@ -21936,66 +22299,6 @@
     ]
   },
   {
-    "incident_id": "UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED",
-    "incident_date": "2026-12-22",
-    "location": {
-      "settlement": "Ukrainske community",
-      "district": "Synelnykove district",
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian FPV drone struck a car carrying civilians in Ukrainske community on Dec. 22, killing two people, including an 89-year-old woman. A 57-year-old man was seriously injured; injuries are excluded.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S1",
-        "publisher": "Interfax-Ukraine",
-        "source_type": "news_report",
-        "url": "https://interfax.com.ua/news/general/1256526.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Source linked in the Dec. 23 release."
-      },
-      {
-        "source_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S2",
-        "publisher": "Ukrainska Pravda",
-        "source_type": "news_report",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068974/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Source linked in the Dec. 23 release."
-      }
-    ],
-    "last_verified_date": "2026-12-23",
-    "revision_history": [
-      {
-        "revision_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-23",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. ",
-        "source_ids": [
-          "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S1",
-          "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S2"
-        ],
-        "ledger_effective_at": "2026-12-22",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED",
     "incident_date": "2026-12-22",
     "location": {
@@ -22069,135 +22372,123 @@
     ]
   },
   {
-    "incident_id": "UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED",
-    "incident_date": "2026-12-22",
+    "incident_id": "UA-DN-TOMAKIVKA-2026-12-23-AIRSTRIKE-ONE-KILLED",
+    "incident_date": "2026-12-23",
     "location": {
-      "settlement": "Sloviansk",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
+      "settlement": "Tomakivka community",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on Sloviansk on Dec. 22 killed one municipal utility worker, according to Sloviansk City Military Administration head Vadym Liakh. Separate from the three municipal utility workers killed in Sloviansk on Dec. 21.",
+    "incident_description": "A Russian aerial-bomb strike on Tomakivka community in Nikopol district on the night of Dec. 23 killed a 58-year-old woman and damaged six private houses and five cars.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S1",
-        "publisher": "Ukrainska Pravda",
+        "source_id": "DN-TOMAKIVKA-INTERFAX-2026-12-23",
+        "publisher": "Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
         "source_type": "news_report",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068934/",
+        "url": "https://interfax.com.ua/news/general/1256644.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_status"
+          "victim_status",
+          "location"
         ],
-        "notes": "Separate from the three municipal utility workers killed in Sloviansk on Dec. 21."
-      },
-      {
-        "source_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S2",
-        "publisher": "Kyiv Post",
-        "source_type": "news_report",
-        "url": "https://www.kyivpost.com/post/93686",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Separate from the three municipal utility workers killed in Sloviansk on Dec. 21."
+        "notes": "Reports that a 58-year-old woman was killed by an aerial-bomb strike in Tomakivka community on the night of Dec. 23.",
+        "published_at": "2026-12-23"
       }
     ],
     "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-REV-001",
-        "recorded_at": "2026-12-23",
+        "revision_id": "UA-DN-TOMAKIVKA-2026-12-23-AIRSTRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added through the Step 1 fatality crosswalk on 23 December 2026. Separate from the three municipal utility workers killed in Sloviansk on Dec. 21.",
+        "reason": "Added one civilian death after Interfax-Ukraine reported the regional administration's confirmation of a 58-year-old woman killed in Tomakivka community.",
         "source_ids": [
-          "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S1",
-          "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S2"
+          "DN-TOMAKIVKA-INTERFAX-2026-12-23"
         ],
-        "ledger_effective_at": "2026-12-22",
+        "ledger_effective_at": "2026-12-23",
         "revision_type": "fatality_count"
       }
     ]
   },
   {
-    "incident_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL",
-    "incident_date": "2026-12-22",
+    "incident_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED",
+    "incident_date": "2026-12-23",
     "location": {
       "settlement": "Kyiv",
-      "district": null,
+      "district": "Podilsky district",
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The available reports do not identify either victim as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military personnel.",
-    "documented_deaths": 1,
+    "incident_description": "A Russian strike hit the roadway in Kyiv's Podilsky district on Dec. 23, setting 14 cars on fire. Kyiv Mayor Vitali Klitschko initially reported four deaths as preliminary; the Kyiv City Military Administration subsequently confirmed five people killed. The revised official toll is five.",
+    "documented_deaths": 5,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
-        "publisher": "State Emergency Service of Ukraine",
+        "source_id": "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
         "source_type": "official_social_post",
-        "published_at": "2026-12-23",
-        "url": "https://t.me/dsns_telegram/83740",
+        "url": "https://t.me/vitaliy_klitschko/8521",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "corroboration"
+          "location",
+          "verification_status"
         ],
-        "notes": "Later update raises the death toll from the Dec. 22 Kyiv ballistic attack to two; the first death is already represented by the Sviatoshynsky district incident."
+        "notes": "Klitschko reported a strike on the Podilsky district, a fire involving 14 cars, and four deaths according to preliminary information. Separate from the overnight ballistic attack; toll may be revised.",
+        "published_at": "2026-12-23T14:51:00+02:00"
       },
       {
-        "source_id": "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23",
-        "publisher": "DSNS Kyiv",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-23",
-        "url": "https://t.me/dsns_kyiv/6322",
+        "source_id": "KYIV-PODILSKY-UP-FIVE-KILLED-2026-12-23",
+        "publisher": "Ukrainska Pravda, citing Kyiv Mayor Vitali Klitschko and Kyiv City Military Administration",
+        "source_type": "news_report",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069116/",
         "supports": [
           "incident_identity",
           "death_count",
+          "count_revision",
           "incident_date",
+          "location",
+          "verification_status",
           "corroboration"
         ],
-        "notes": "District-level operational update; the exact victim-to-site mapping remains to be reconciled against the earlier mayoral report."
+        "notes": "Reports the mayor's preliminary four-death statement and the Kyiv City Military Administration's subsequent confirmation that five people were killed.",
+        "published_at": "2026-12-23"
       }
     ],
     "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-001",
-        "recorded_at": "2026-12-23T07:58:00+02:00",
+        "revision_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED-REV-001",
+        "recorded_at": "2026-12-23T15:00:00+02:00",
         "old_value": null,
-        "new_value": 1,
-        "reason": "Added the additional death in the State Emergency Service's revised two-person toll. Kept as a separate citywide residual pending reconciliation of the district-level reports; civilian status remains unresolved, so it is excluded from the public civilian minimum.",
+        "new_value": 4,
+        "reason": "Added the mayor's preliminary four-death report for the separate Dec. 23 strike in Podilsky district. Included under SOP section 101; retain status as check pending later official reconciliation.",
         "source_ids": [
-          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
-          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+          "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451"
         ],
-        "ledger_effective_at": "2026-12-22",
+        "ledger_effective_at": "2026-12-23",
         "revision_type": "fatality_count"
       },
       {
-        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-002",
-        "recorded_at": "2026-12-23T09:15:00+02:00",
-        "old_value": "unresolved",
-        "new_value": "civilian",
-        "reason": "Corrected to follow SOP section 101: count reported deaths unless specifically identified as military personnel. The attack struck civilian residential neighbourhoods; no source identifies either victim as military personnel. The later two-person toll is reconciled against the initial Sviatoshynsky report and retained as two deaths total.",
+        "revision_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED-REV-002",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
+        "old_value": 4,
+        "new_value": 5,
+        "reason": "Revised the preliminary four-death toll to five after the Kyiv City Military Administration confirmed the updated toll; Ukrainska Pravda reports both official updates.",
         "source_ids": [
-          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
-          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+          "KYIV-PODILSKYI-UP-FIVE-KILLED-2026-12-23"
         ],
-        "ledger_effective_at": "2026-12-22",
-        "revision_type": "scope_classification"
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
       }
     ]
   },
@@ -22308,45 +22599,62 @@
     ]
   },
   {
-    "incident_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED",
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-KOSMICHNY-LIBRARY-WORKER-KILLED",
     "incident_date": "2026-12-23",
     "location": {
-      "settlement": "Kyiv",
-      "district": "Podilsky district",
-      "region": "Kyiv city",
+      "settlement": "Zaporizhia",
+      "district": "Kosmichny district",
+      "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Kyiv Mayor Vitali Klitschko reported that a strike hit the roadway in Podilsky district on Dec. 23, setting 14 cars on fire. Four people were reported killed according to preliminary information. The toll remains preliminary. Under SOP section 101, reported deaths are counted unless a victim is specifically identified as military personnel.",
-    "documented_deaths": 4,
+    "incident_description": "A Russian FPV drone strike in Zaporizhia's Kosmichny district on Dec. 23 fatally wounded a municipal library employee. The city council reported that a second library employee was physically unharmed but in shock. This is the one fatality reported in the Dec. 23 morning attack, separate from the six deaths in the Dec. 22 evening attack.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_id": "ZAP-KOSMICHNY-LIBRARY-CITY-COUNCIL-2026-12-23",
+        "publisher": "Zaporizhia City Council",
         "source_type": "official_social_post",
-        "url": "https://t.me/vitaliy_klitschko/8521",
+        "url": "https://t.me/zp_city_council/21621",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "verification_status"
+          "victim_status",
+          "location"
         ],
-        "notes": "Klitschko reported a strike on the Podilsky district, a fire involving 14 cars, and four deaths according to preliminary information. Separate from the overnight ballistic attack; toll may be revised.",
-        "published_at": "2026-12-23T14:51:00+02:00"
+        "notes": "The city council reported that a municipal library employee died after sustaining severe injuries in an FPV-drone strike in Kosmichny district on Dec. 23.",
+        "published_at": "2026-12-23"
+      },
+      {
+        "source_id": "ZAP-KOSMICHNY-LIBRARY-SKYNEWSZP-2026-12-23",
+        "publisher": "SkyNewsZP",
+        "source_type": "news_report",
+        "url": "https://sky.zp.ua/u-zaporizhzhi-vnaslidok-udaru-fpv-drona-zaginula-praczivniczya-misko%D1%97-biblioteki/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Corroborates the death of a city library employee after an FPV-drone strike in Kosmichny district on Dec. 23; identifies the city council as the source.",
+        "published_at": "2026-12-23"
       }
     ],
     "last_verified_date": "2026-12-23",
     "revision_history": [
       {
-        "revision_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED-REV-001",
-        "recorded_at": "2026-12-23T15:00:00+02:00",
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-23-KOSMICHNY-LIBRARY-WORKER-KILLED-REV-001",
+        "recorded_at": "2026-12-23T16:30:00+02:00",
         "old_value": null,
-        "new_value": 4,
-        "reason": "Added the mayor's preliminary four-death report for the separate Dec. 23 strike in Podilsky district. Included under SOP section 101; retain status as check pending later official reconciliation.",
+        "new_value": 1,
+        "reason": "Added one civilian death after the city council confirmed that a municipal library employee died from injuries sustained in a Dec. 23 FPV-drone strike. Reconciled as the one death in the morning-attack citywide update, not an additional eighth death.",
         "source_ids": [
-          "KYIV-KLITSCHKO-PODILSKYI-2026-12-23-1451"
+          "ZAP-KOSMICHNY-LIBRARY-CITY-COUNCIL-2026-12-23",
+          "ZAP-KOSMICHNY-LIBRARY-SKYNEWSZP-2026-12-23"
         ],
         "ledger_effective_at": "2026-12-23",
         "revision_type": "fatality_count"

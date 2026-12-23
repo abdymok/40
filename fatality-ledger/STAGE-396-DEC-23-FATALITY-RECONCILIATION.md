@@ -6,7 +6,7 @@ Date: 23 December 2026
 
 Revised public civilian minimum: **≥634 through Dec. 23, 2026**.
 
-The previous dashboard minimum was ≥629 through Dec. 23, which included the three deaths in the Dniprovskyi-district residential strike in Zaporizhia but omitted a separate 61-year-old man killed in an FPV-drone strike on a petrol station and four people reported killed in a separate strike on the Podilsky Bridge.
+The previous dashboard minimum was ≥629 through Dec. 23, which included the three deaths in the Dniprovskyi-district residential strike in Zaporizhia but omitted a separate 61-year-old man killed in an FPV-drone strike on a petrol station and four people reported killed in a separate strike on the Podilsky district.
 
 ## Dec. 23 additions
 
@@ -14,12 +14,12 @@ The previous dashboard minimum was ≥629 through Dec. 23, which included the th
 |---|---:|---:|---|
 | Zaporizhia, Dniprovskyi district residential strike | 3 | +3 | 34-year-old woman and daughters aged 11 and 13; one incident |
 | Zaporizhia, FPV strike on petrol station | 1 | +1 | Separate incident; 61-year-old man |
-| Kyiv, Podilsky Bridge strike | 4 | +4 | Mayor's preliminary toll at 14:51; retained as a check record |
+| Kyiv, Podilsky district strike | 4 | +4 | Mayor's preliminary toll at 14:51; retained as a check record |
 | **Total** | **8** | **+8** | Injuries excluded |
 
-The four Podilsky Bridge deaths are counted provisionally under SOP section 101, which includes reported deaths unless a victim is specifically identified as military personnel. Klitschko's 14:51 post describes the four deaths as preliminary. The record is marked check and should be revisited if a later official update revises the toll or identifies the victims.
+The four Podilsky district deaths are counted provisionally under SOP section 101, which includes reported deaths unless a victim is specifically identified as military personnel. Klitschko's 14:51 post describes the four deaths as preliminary. The record is marked check and should be revisited if a later official update revises the toll or identifies the victims.
 
-The Podilsky Bridge strike is separate from the two deaths in the overnight Dec. 22 Kyiv ballistic attack. The petrol-station death is separate from the three Zaporizhia residential-strike deaths.
+The Podilsky district strike is separate from the two deaths in the overnight Dec. 22 Kyiv ballistic attack. The petrol-station death is separate from the three Zaporizhia residential-strike deaths.
 
 ## Updated inventories
 

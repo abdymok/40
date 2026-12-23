@@ -52,7 +52,7 @@ The dashboard began around Oct. 10. Its first recoverable retrospective fatality
 - [Ukrinform — 55-year-old woman killed in Zaporizhia, Dec. 22](https://www.ukrinform.net/rubric-ato/4198036-russian-fpv-drone-strike-on-zaporizhzhia-apartment-kills-55yearold-woman.html)
 - [Ukrinform — Bohdanivka regional update, Dec. 22](https://www.ukrinform.net/rubric-ato/4197721-russian-forces-attack-dnipropetrovsk-region-more-than-10-times-since-evening-killing-one-and-injuring-one.html)
 - [UA4.News — later Sloviansk city-administration update, Dec. 22](https://ua4.news/en/news/2026/12/sloviansk-three-voda-donbasu-workers-killed/)
-- [National Police of Ukraine — three Sloviansk municipal workers killed, Dec. 22](https://npu.gov.ua/news/shestero-zahyblykh-i-troie-poranenykh-politsiia-donechchyny-zadokumentuvala-nasлідки-obстрілів)
+- [National Police of Ukraine — three Sloviansk municipal workers killed, Dec. 22](https://npu.gov.ua/news/shestero-zahyblykh-i-troie-poranenykh-politsiia-donechchyny-zadokumentuvala-naslidky-obstriliv)
 
 ## Inventory and validation
 

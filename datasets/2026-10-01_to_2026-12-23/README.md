@@ -95,17 +95,12 @@ entry_date is the date of the chronology entry or, for rows explicitly marked su
 
 ## Checks
 
-Direct checks were run against branch commit `c5606e8b13e6231d81fab1202775e253c0c87825`:
+The following checks passed on branch commit `17384b21481c2ad0de0a8624cd5d62d8a4160c4a`:
 
-- 300 incident IDs are unique; all 888 source IDs are unique.
-- All 387 revision-history entries use an accepted revision type. Both `scope_classification` revisions have valid, different old and new values.
-- The deterministic CSV export was reconstructed from `incidents.json` and matched `incident-ledger.csv` byte-for-byte (300 rows; 683 deaths).
+- [Fatality-ledger validation](https://github.com/abdymok/40/actions/runs/51265657812): passed. GitHub Actions ran `python scripts/validate_fatality_ledger.py` and `python scripts/export_fatality_ledger.py --check`; both steps passed.
+- [Chronology validation](https://github.com/abdymok/40/actions/runs/51265657810): passed.
+- [Pages build and publication consistency check](https://github.com/abdymok/40/actions/runs/51265657741): Jekyll build and dashboard/Method/ledger consistency check passed; the Pages artifact was created. Deployment was skipped because this is a pull request.
+- Direct data checks: 300 incident IDs are unique; all 888 source IDs are unique; all 387 revision-history entries use accepted revision types; both scope-classification revisions have valid, different old and new values. Reconstructing the deterministic fatality CSV from `incidents.json` matched the committed `incident-ledger.csv` byte-for-byte (300 rows; 683 deaths).
 - National and Kyiv-city totals were recomputed from the two release CSVs.
 
-GitHub Actions on that branch commit:
-- [Chronology validation](https://github.com/abdymok/40/actions/runs/51265114098): passed.
-- [Pages build and publication consistency check](https://github.com/abdymok/40/actions/runs/51265114092): build and consistency check passed; deployment was skipped because this is a pull request.
-- [GitLab backup](https://github.com/abdymok/40/actions/runs/51265105956): passed.
-- [Fatality-ledger validation](https://github.com/abdymok/40/actions/runs/51265114182): cancelled before a job started; no validator result was produced.
-
-The exact local Python commands `python scripts/validate_fatality_ledger.py` and `python scripts/export_fatality_ledger.py --check` were not run in this environment because a local repository checkout could not resolve github.com. The fatality-ledger Actions run was cancelled before a job started, and no Actions run appeared for the final no-op branch-head commit. The byte-for-byte export reconstruction above is a direct data check, not a claim that the Python command ran. The 43 held damage rows, seven uncoded chronology entries and unrewritten private masters are disclosed limitations, not claims of completed reconciliation. No validator establishes the truth of each underlying report.
+These checks validate structure and consistency, not the truth of every underlying report. The 43 held damage rows, seven uncoded chronology entries and unrewritten private masters remain disclosed limitations.

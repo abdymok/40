@@ -21569,5 +21569,112 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNE-BOHDANIVKA-2026-12-22-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Bohdanivka",
+      "district": "Pavlohrad district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Bohdanivka community in Pavlohrad district on Dec. 22 killed one person and destroyed a private house and another structure, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The victim was not identified as military.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DNE-BOHDANIVKA-2026-12-22-HANZHA-0730",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-22T07:30:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34189",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Hanzha reports one person killed in Bohdanivka community, where a private house and another structure were destroyed. The victim is not identified as military."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-BOHDANIVKA-2026-12-22-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-23T05:15:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 22 attack on Bohdanivka community, reported by Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha. The victim was not identified as military. This is a distinct incident from the Dec. 22 Kyiv attack and raises the provisional public minimum through Dec. 22 by one.",
+        "source_ids": [
+          "DNE-BOHDANIVKA-2026-12-22-HANZHA-0730"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-22-BALLISTIC-STRIKE",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Sviatoshynskyi district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian ballistic missile attack on Kyiv late on Dec. 22 damaged a five-storey residential building in Sviatoshynskyi district, with destruction at the level of its third to fifth floors. Kyiv Mayor Vitali Klitschko reported at midnight that a body had been found in the courtyard; the State Emergency Service subsequently confirmed one person killed.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-KLITSCHKO-SVIATOSHYNSKY-2026-12-23-0000",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T00:00:00+02:00",
+        "url": "https://t.me/vitaliy_klitschko/8509",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Klitschko's 00:00 update says that, according to preliminary information, the body of a deceased person had been found in the courtyard of the damaged residential building in Sviatoshynskyi district."
+      },
+      {
+        "source_id": "KYIV-DSNS-SVIATOSHYNSKY-2026-12-23",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/dsns_telegram/83740",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The State Emergency Service subsequently confirms one person killed in the Sviatoshynskyi district attack."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-22-BALLISTIC-STRIKE-REV-001",
+        "recorded_at": "2026-12-23T05:15:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 22 Kyiv ballistic-missile attack. Mayor Vitali Klitschko's 00:00 Dec. 23 update reported a body found in the courtyard of the damaged Sviatoshynskyi residential building; the State Emergency Service subsequently confirmed one person killed. The incident is dated by the attack, Dec. 22. This raises the provisional public minimum through Dec. 22 by one.",
+        "source_ids": [
+          "KYIV-KLITSCHKO-SVIATOSHYNSKY-2026-12-23-0000",
+          "KYIV-DSNS-SVIATOSHYNSKY-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

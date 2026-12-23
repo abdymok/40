@@ -7,7 +7,7 @@ Branch: `clarify-kyiv-dec23-casualty-timeline-2026-12-23`
 
 **Public minimum: ≥624 through Dec. 22, 2026.**
 
-This is the published dashboard baseline of ≥616 through Dec. 21 plus eight countable civilian/non-combatant deaths. It is a selected-incident public minimum, not a complete national count and not the 682-death incident-ledger total.
+This is the published dashboard baseline of ≥616 through Dec. 21 plus eight countable civilian/non-combatant deaths. It is a selected-incident public minimum, not a complete national count and not the 682-death incident-ledger total. The earlier ≥618 proposal is withdrawn because it counted the Bohdanivka and Kyiv deaths despite unresolved civilian status.
 
 ## Calculation
 

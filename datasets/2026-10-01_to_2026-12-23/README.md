@@ -61,7 +61,7 @@ A row is not a unique site. It can be a single building, an aggregate such as "s
 | critical infrastructure | 148 | 9 | 157 |
 | private or unspecified vehicle | 145 | 6 | 151 |
 | other physical damage | 597 | 28 | 625 |
-| All | 890 | 43 | 933 |
+| All | 906 | 50 | 956 |
 
 "critical infrastructure" means assets in energy, water, heating, gas, fuel, communications, transport or healthcare, including public transport and ambulances. Private and unspecified vehicles are separated. Homes, schools, shops, industry and the rest are "other physical damage". The split is mechanical, from the recorded sector and asset. To analyse critical infrastructure, filter on category.
 
@@ -105,4 +105,4 @@ The following checks passed on branch commit `17384b21481c2ad0de0a8624cd5d62d8a4
 - Direct data checks: 300 incident IDs are unique; all 888 source IDs are unique; all 387 revision-history entries use accepted revision types; both scope-classification revisions have valid, different old and new values. Reconstructing the deterministic fatality CSV from `incidents.json` matched the committed `incident-ledger.csv` byte-for-byte (300 rows; 683 deaths).
 - National and Kyiv-city totals were recomputed from the two release CSVs.
 
-These checks validate structure and consistency, not the truth of every underlying report. The 43 held damage rows, seven uncoded chronology entries and unrewritten private masters remain disclosed limitations.
+These checks validate structure and consistency, not the truth of every underlying report. The 50 held damage rows, seven uncoded chronology entries and unrewritten private masters remain disclosed limitations.

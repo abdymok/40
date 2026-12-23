@@ -11,7 +11,7 @@ Cutoff: reports published through 15:19 Kyiv time on 23 December 2026. Times men
 - Physical-damage register now contains 956 observations: 906 approved and 50 held for review.
 - Kyiv-city damage observations now total 158: 152 approved and 6 held.
 - The chronology now contains a consolidated 23 December source-and-damage review entry.
-- Fatality JSON, incident CSV, public fatality CSV, daily totals, public minimum and Method-page fatality figures were not changed.
+- The canonical fatality JSON, public fatality CSV, daily totals, public minimum and Method-page fatality figures were not changed. The derived incident-ledger.csv was regenerated from the unchanged JSON to match its latest wording; no incident records or totals changed.
 
 ## Damage observations added
 

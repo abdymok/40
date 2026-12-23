@@ -22113,5 +22113,65 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL",
+    "incident_date": "2026-12-22",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The victim's identity and civilian status are not established in the available reports.",
+    "documented_deaths": 1,
+    "scope_classification": "unresolved",
+    "evidence_classification": "official",
+    "sources": [
+      {
+        "source_id": "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+        "publisher": "State Emergency Service of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/dsns_telegram/83740",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Later update raises the death toll from the Dec. 22 Kyiv ballistic attack to two; the first death is already represented by the Sviatoshynsky district incident."
+      },
+      {
+        "source_id": "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23",
+        "publisher": "DSNS Kyiv",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/dsns_kyiv/6322",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "District-level operational update; the exact victim-to-site mapping remains to be reconciled against the earlier mayoral report."
+      }
+    ],
+    "last_verified_date": "2026-12-23",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-23T07:58:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the additional death in the State Emergency Service's revised two-person toll. Kept as a separate citywide residual pending reconciliation of the district-level reports; civilian status remains unresolved, so it is excluded from the public civilian minimum.",
+        "source_ids": [
+          "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",
+          "KYIV-DSNS-KYIV-ADDITIONAL-DEATH-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

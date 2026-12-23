@@ -2,6 +2,8 @@
 
 Prepared 23 December 2026 from the ukraine@war chronology, fatality ledger, observation register and source-linked updates published through 23 December.
 
+Stage397 update: the physical-damage register has been refreshed and five Kyiv observations have been assigned to their event date of 22 December. The fatality exports and totals remain at the previous validated snapshot; new fatality-source leads are listed for separate reconciliation and are not incorporated in this stage.
+
 Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka fatality remains unresolved as to civilian status. The later Dec. 23 State Emergency Service update confirms two deaths in the Dec. 22 Kyiv attack. Both are included under SOP section 101, which counts reported deaths unless the person is specifically identified as military personnel. The second death is recorded once as a citywide residual pending exact district-level reconciliation. The public minimum is ≥634 through Dec. 23, carried forward from ≥626 through Dec. 22 with eight countable additions: three deaths in the Dniprovskyi-district residential strike in Zaporizhia, one man killed at a Zaporizhia petrol station, and four people reported killed in the separate Podilsky district strike in Kyiv. The Kyiv toll is preliminary and retained as a check record. These Dec. 23 deaths are included under SOP section 101 unless a victim is specifically identified as military personnel. See [Stage 396](../../fatality-ledger/STAGE-396-DEC-23-FATALITY-RECONCILIATION.md). The Dec. 22 Zaporizhia aggregate is not added separately; one identified civilian woman is counted once within the casualty set. The Oct. 1–10 opening dashboard baseline is approximate and incomplete. See [Stage 394](../../fatality-ledger/STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
 
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
@@ -13,7 +15,7 @@ Kyiv city has a separate recap, calculated from the two release CSVs: [Kyiv city
 | File | One row is | Rows |
 |---|---|---:|
 | reported-fatalities.csv | a fatal incident or a separately reported residual toll | 303 |
-| physical-damage-observations.csv | one reported observation of physical damage | 933 |
+| physical-damage-observations.csv | one reported observation of physical damage | 956 |
 
 Both are UTF-8 CSV and open in Excel, Google Sheets or Python. Multiple values in one cell are separated by " | ". "not stated" means no value was recorded from the available material.
 
@@ -59,7 +61,7 @@ A row is not a unique site. It can be a single building, an aggregate such as "s
 | critical infrastructure | 148 | 9 | 157 |
 | private or unspecified vehicle | 145 | 6 | 151 |
 | other physical damage | 597 | 28 | 625 |
-| All | 890 | 43 | 933 |
+| All | 906 | 50 | 956 |
 
 "critical infrastructure" means assets in energy, water, heating, gas, fuel, communications, transport or healthcare, including public transport and ambulances. Private and unspecified vehicles are separated. Homes, schools, shops, industry and the rest are "other physical damage". The split is mechanical, from the recorded sector and asset. To analyse critical infrastructure, filter on category.
 
@@ -103,4 +105,4 @@ The following checks passed on branch commit `17384b21481c2ad0de0a8624cd5d62d8a4
 - Direct data checks: 300 incident IDs are unique; all 888 source IDs are unique; all 387 revision-history entries use accepted revision types; both scope-classification revisions have valid, different old and new values. Reconstructing the deterministic fatality CSV from `incidents.json` matched the committed `incident-ledger.csv` byte-for-byte (300 rows; 683 deaths).
 - National and Kyiv-city totals were recomputed from the two release CSVs.
 
-These checks validate structure and consistency, not the truth of every underlying report. The 43 held damage rows, seven uncoded chronology entries and unrewritten private masters remain disclosed limitations.
+These checks validate structure and consistency, not the truth of every underlying report. The 50 held damage rows, seven uncoded chronology entries and unrewritten private masters remain disclosed limitations.

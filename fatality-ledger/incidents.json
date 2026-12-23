@@ -21741,7 +21741,7 @@
     "incident_description": "A 45-year-old man sustained fatal injuries in a Russian FPV-drone attack in Nikopol district on the evening of Dec. 21, according to the regional administration. The death was reported in the Dec. 22 regional update but is assigned to the Dec. 21 attack date.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "S2-UA-DN-NIKOPOL-2026-12-21-FPV-MAN-KILLED-S1",
@@ -21933,7 +21933,7 @@
     "incident_description": "A Russian FPV drone struck a car carrying civilians in Ukrainske community on Dec. 22, killing two people, including an 89-year-old woman. A 57-year-old man was seriously injured; injuries are excluded.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "S2-UA-DN-UKRAINSKE-2026-12-22-CIVILIAN-CAR-ATTACK-TWO-KILLED-S1",
@@ -21993,7 +21993,7 @@
     "incident_description": "The State Emergency Service reported six people killed in Russian attacks on Zaporizhia on the evening of Dec. 22. The aggregate report also recorded nine injured, including a child; injuries are excluded. A separate official-source report identifies a 55-year-old civilian woman who died in hospital after an FPV drone struck her apartment in Kosmichnyi district that evening. She is counted once as one identified civilian death in the Dec. 22 Zaporizhia casualty set; the available reports do not establish whether she is included in the six-death aggregate. The aggregate is not added separately, and no seventh death is inferred. The remaining five deaths are unresolved as to victim-level civilian status.",
     "documented_deaths": 6,
     "scope_classification": "unresolved",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-S1",
@@ -22066,7 +22066,7 @@
     "incident_description": "A Russian attack on Sloviansk on Dec. 22 killed one municipal utility worker, according to Sloviansk City Military Administration head Vadym Liakh. Separate from the three municipal utility workers killed in Sloviansk on Dec. 21.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "S2-UA-DON-SLOVIANSK-2026-12-22-UTILITY-WORKER-KILLED-S1",

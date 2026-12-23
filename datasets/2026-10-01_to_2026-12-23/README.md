@@ -2,7 +2,7 @@
 
 Prepared 23 December 2026 from the ukraine@war chronology, fatality ledger, observation register and source-linked updates published through 23 December.
 
-Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka and Kyiv fatality rows use the canonical incident IDs from the ledger; both remain unresolved as to civilian status. The previous ≥618 public-minimum claim through Dec. 22 is withdrawn pending reconciliation; no replacement figure is asserted here.
+Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city, not Kyiv region. The Dec. 19 Ichnia entry is represented by two additional damage observations (three houses and one lorry). The Bohdanivka and Kyiv fatality rows use the canonical incident IDs from the ledger; both remain unresolved as to civilian status. The public minimum is ≥624 through Dec. 22, carried forward from ≥616 through Dec. 21 with eight countable additions. The Dec. 22 Zaporizhia aggregate is not added separately; one identified civilian woman is counted once within the casualty set. The Oct. 1–9 opening dashboard baseline is approximate and incomplete. See [Stage 394](../../fatality-ledger/STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
 
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
 

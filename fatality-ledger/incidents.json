@@ -22126,7 +22126,7 @@
     "incident_description": "The State Emergency Service subsequently raised the death toll from the Russian ballistic-missile attack on Kyiv late on Dec. 22 from one to two. One death is already recorded in the Sviatoshynsky district incident. This additional death is retained once as a citywide residual because the later official updates do not yet reconcile the precise site with the earlier district-level reports. The victim's identity and civilian status are not established in the available reports.",
     "documented_deaths": 1,
     "scope_classification": "unresolved",
-    "evidence_classification": "official",
+    "evidence_classification": "official_only",
     "sources": [
       {
         "source_id": "KYIV-DSNS-ADDITIONAL-DEATH-2026-12-23",

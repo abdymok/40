@@ -9,11 +9,11 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Latest incident date: Dec. 22, 2026
 - Step 1 crosswalk applied: six new release-only incidents; Bohdanivka and Kyiv merged with the two Dec. 22 PR records; Dec. 21 Sloviansk revised from two deaths to three.
 - Bohdanivka and Kyiv remain unresolved as to civilian status. The Dec. 22 Zaporizhia aggregate remains unresolved at victim level; one identified 55-year-old woman is counted once in the public minimum, not as a seventh death. The Dec. 7 Sloviansk record remains flagged for source checking and outside the public minimum.
-- Public minimum reconciled to **≥624 through Dec. 22**: ≥616 through Dec. 21 plus eight countable additions. See [Stage 394](STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
+- Public minimum reconciled to **≥624 through Dec. 22**: ≥616 through Dec. 21 plus eight countable additions. The earlier ≥618 proposal is withdrawn because it counted Bohdanivka and Kyiv despite unresolved civilian status. See [Stage 394](STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
 - Dec. 20 release: 288 fatality records / 661 deaths / 881 damage observations. Dec. 23 release: 299 fatality records / 682 deaths / 933 damage observations.
 - Region correction: one National Opera fatality and 107 Kyiv-city damage observations are assigned to Kyiv city in both releases.
 - Two Ichnia damage observations (three houses and one lorry) are added to the releases. The private canonical observation-register change is in [ukraine-war-register PR #108](https://github.com/abdymok/ukraine-war-register/pull/108).
-- The dashboard's opening retrospective baseline is approximately 80 on Oct. 11; Oct. 1–9 coverage is incomplete and is not a fully reconstructed census.
+- The dashboard's opening retrospective baseline is approximately 80 on Oct. 11; Oct. 1–10 opening-period coverage is incomplete and is not a fully reconstructed census.
 - PR #390 remains open and unmerged; this branch carries the Step 1 crosswalk and public-minimum corrections. See [Stage 394](STAGE-394-PUBLIC-MINIMUM-RECONCILIATION-2026-12-23.md).
 
 ## Dec. 19 Zaporizhia additional fatalities — Stage 388

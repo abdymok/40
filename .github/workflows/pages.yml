@@ -64,19 +64,19 @@ jobs:
           def number(value):
               return int(value.replace(",", ""))
 
-          dashboard = re.search(r'data-measure=civilian-deaths[\\s\\S]{0,500}?dashboard-value>(≥[0-9,]+)<', chronology)
-          review_note = re.search(r'<details class="[^"]*latest-update[^"]*"[^>]*>([\\s\\S]*?)</details>', chronology)
-          closing_summary = re.search(r'<p class=note id=fatalities-method>([\\s\\S]*?)</p>', chronology)
+          dashboard = re.search(r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-value>(≥[0-9,]+)<', chronology)
+          review_note = re.search(r'<details class="[^"]*latest-update[^"]*"[^>]*>([\s\S]*?)</details>', chronology)
+          closing_summary = re.search(r'<p class=note id=fatalities-method>([\s\S]*?)</p>', chronology)
           method_current = re.search(
-              r'Current totals: provisional public minimum ≥([0-9,]+) through Dec\\.\\s*23\\. '
+              r'Current totals: provisional public minimum ≥([0-9,]+) through Dec\.\s*23\. '
               r'The ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, '
               r'([0-9,]+) source records and ([0-9,]+) revisions; ([0-9,]+) deaths are in records classed wholly civilian',
               method,
           )
           overview_key_figures = re.search(
               r'Key figures — provisional:</strong> at least ([0-9,]+) in the public civilian minimum '
-              r'\\(through 23 December\\); ([0-9,]+) documented deaths in the ledger '
-              r'\\(through 23 December, 23 December release\\); ([0-9,]+) wholly civilian deaths in the ledger',
+              r'\(through 23 December\); ([0-9,]+) documented deaths in the ledger '
+              r'\(through 23 December, 23 December release\); ([0-9,]+) wholly civilian deaths in the ledger',
               overview,
           )
           overview_record_count = re.search(r'All deaths recorded in ([0-9,]+) ledger records', overview)
@@ -84,8 +84,8 @@ jobs:
           if not all((dashboard, review_note, closing_summary, method_current, overview_key_figures, overview_record_count)):
               raise SystemExit("Could not read every public fatality figure copy")
 
-          review_minimum = re.search(r'Public civilian-fatality minimum: (≥[0-9,]+) through Dec\\. 23', review_note.group(1))
-          closing_minimum = re.search(r'provisional civilian fatality minimum of (≥[0-9,]+) through Dec\\. 23', closing_summary.group(1))
+          review_minimum = re.search(r'Public civilian-fatality minimum: (≥[0-9,]+) through Dec\. 23', review_note.group(1))
+          closing_minimum = re.search(r'provisional civilian fatality minimum of (≥[0-9,]+) through Dec\. 23', closing_summary.group(1))
           if not review_minimum or not closing_minimum:
               raise SystemExit("Could not read dashboard review note or chronology closing summary")
 

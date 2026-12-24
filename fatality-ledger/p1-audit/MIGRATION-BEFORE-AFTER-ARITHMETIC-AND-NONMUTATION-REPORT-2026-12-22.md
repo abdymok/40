@@ -85,3 +85,8 @@ When separately authorized, the migration report must compare the same exact sou
 - every output and rollback artifact has an exact commit/blob/hash pin.
 
 Until those checks are actually executed, the migration after-state remains NOT_RUN.
+
+
+## 24 December current-main before-state refresh
+
+The prior candidate before-state (291 incidents/D=666/P≥616 through Dec. 21) is no longer current. Current main `1f923e6e9075feaae265ec09a99124bdf2578ceb` has 307 incidents/D=697; current public P is ≥640 through Dec. 23. D has increased by 31 and P by 24. A remains NOT_COMPUTED; no before/after A comparison is available. D−P=57 is an aggregate diagnostic only, not an allocation. No v2 migration has been run, so the after-state remains NOT_RUN and production non-mutation certification remains open.

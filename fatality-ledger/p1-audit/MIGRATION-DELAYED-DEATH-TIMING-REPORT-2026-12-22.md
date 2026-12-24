@@ -165,3 +165,8 @@ One row is recorded for each temporal role per case: 77 assertions in total. `un
 - Independent review remains pending. The proposed RPT-08 machine-readable acceptance contract is NOT_RUN; this narrative report does not claim an acceptance PASS.
 
 No canonical incident, source, revision, effective date, D/A/P value, public checkpoint, validator, export, dashboard, chronology, Ladder or Black Square was changed.
+
+
+## 24 December current-main timing delta
+
+One additional delayed-death revision appears in the current-main delta: Zhmerynka, 21 December. The 15-year-old boy was the initial victim; a 52-year-old woman died in hospital on 23 December from injuries sustained in the same attack. The revision raises the incident from one to two deaths. Preserve event/injury date 21 Dec, death date 23 Dec, first report 23 Dec, legacy `ledger_effective_at` 21 Dec, and P inclusion in Stage 398's 23 Dec update as separate facts. Do not map the legacy effective date to the later P inclusion date. This adds one delayed-death case to the previous timing crosswalk; the 21 new revision rows and source pins are listed in the current-main refresh report.

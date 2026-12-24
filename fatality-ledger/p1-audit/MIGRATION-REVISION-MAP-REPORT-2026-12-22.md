@@ -74,3 +74,8 @@ P disposition is separate from proposed revision_kind. A fatality_count_increase
 - All 318 proposed revision kinds remain PROPOSED_NOT_APPROVED. No canonical revision_type or revision_kind was changed.
 
 This report does not approve the proposed kind map, change P membership, close the two historical indeterminacies, authorize any canonical edit, complete the other seven migration reports, run a migration dry-run or certify production readiness. Independent review and the separate P1 decision-record/addendum approval remain required.
+
+
+## 24 December current-main revision delta
+
+All 375 revision IDs in the prior candidate source remain present in current main. Current main has 396 revisions, adding 21 rows. All 21 new rows have explicit legacy `revision_type` and non-null `ledger_effective_at`: 19 `fatality_count`, two `scope_classification`. The existing 318 implicit-revision map, 249 initial/69 non-initial partition, 48 residual proposal and nine separately crosswalked event-date corrections are unchanged. The new rows comprise 16 initial entries and five subsequent revisions. The Zhmerynka 1→2 update is a delayed-death case; the two Kyiv scope revisions record legacy classification changes, not automatic v2 A approvals. New IDs are listed in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`. No normalized v2 revision annotations have been written.

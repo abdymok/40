@@ -1,0 +1,60 @@
+{
+  "fixture_pack": "presence-aware-raw-value-capture",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Decision 152 scenarios for present, explicit null and absent raw values. Exact source-token extraction and byte-digest verification require semantic validation against pinned source snapshots. These expected outcomes are not executed results.",
+  "fixtures": [
+    {
+      "fixture_id": "RAWV-001",
+      "scenario": "present_empty_string_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A present empty string retains presence_state=present and parsed_value=\"\"."
+    },
+    {
+      "fixture_id": "RAWV-002",
+      "scenario": "explicit_json_null_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "An explicit source JSON null is presence_state=explicit_null with parsed_value=null."
+    },
+    {
+      "fixture_id": "RAWV-003",
+      "scenario": "absent_field_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A missing source field is presence_state=absent with no parsed_value and no token digest."
+    },
+    {
+      "fixture_id": "RAWV-004",
+      "scenario": "absent_collapsed_to_null",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An absent field cannot be represented as explicit_null or carry parsed_value."
+    },
+    {
+      "fixture_id": "RAWV-005",
+      "scenario": "explicit_null_without_null_payload",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An explicit_null capture must carry parsed_value=null."
+    },
+    {
+      "fixture_id": "RAWV-006",
+      "scenario": "present_value_without_payload",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A present capture must include a non-null parsed_value; empty values remain valid."
+    },
+    {
+      "fixture_id": "RAWV-007",
+      "scenario": "raw_value_bound_to_wrong_source_pin_or_path",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Source commit, file, record and field path must resolve to the exact pinned legacy field."
+    },
+    {
+      "fixture_id": "RAWV-008",
+      "scenario": "normalized_value_replaces_source_bytes",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Normalized or reserialized values cannot replace the immutable source snapshot or exact token provenance."
+    }
+  ]
+}

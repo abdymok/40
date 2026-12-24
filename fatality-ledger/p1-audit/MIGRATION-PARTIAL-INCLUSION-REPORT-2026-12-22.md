@@ -60,3 +60,17 @@ The Zaporizhia 22 October missile-strike candidate has a last incident-specific 
 - No public-minimum checkpoint is rewritten by this report.
 
 This report is a bounded candidate allocation and carry-forward reconciliation. It does not resolve the separate two historical P-membership indeterminacies, approve the proposed v2 revision_kind map, authorize a new P checkpoint, complete the remaining migration reports, run a migration dry-run or certify production readiness. Independent review remains pending.
+
+
+## 6. Later current-main P publication boundary
+
+This report's nine-candidate allocation and carry-forward test are pinned through P=609 as of 20 Dec. Current main subsequently publishes P=610 through 20 Dec and P=616 through 21 Dec on the Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) and chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`).
+
+The seven later published additions are Artur Avagyan (+1) and six deaths in four separate incidents on 21 Dec. The six-row P609→P616 crosswalk names five accepted incident identities; none is one of the nine candidate incident IDs in this report. The disputed third Sloviansk utility-worker death is explicitly excluded. Accordingly, the nine-candidate D=53 / P=39 / remainder=14 allocation is unchanged by the itemized additions.
+
+The 21 Dec main-branch P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains the 223-row predecessor through 608→609. The proposal branch's 22 Dec inventory (blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`) has 227 rows and adds 609→610 and 610→616 as `itemized_increment`; the six-row crosswalk blob is `b169e4ff3077fd411ce8324791512fb5eed7f7f1`. P609 remains the last fully crosswalked checkpoint before this extension. The P610/P616 cumulative anchors remain partially reconciled due earlier historical exceptions, and independent review is pending. A remains NOT_COMPUTED.
+
+
+## 24 December current P boundary
+
+The nine-case incident-specific crosswalk remains bounded by its evidence through P=609: D=53, P=39 and 14 outside the last supported incident-specific boundaries. Current P has since advanced to ≥640 through Dec. 23. The named additions from P609 to P640 do not include any of the nine candidate incident IDs. This does not resolve the earlier aggregate carry-forward composition or justify allocating the 14 deaths by arithmetic. The P=640 current checkpoint and four later transitions are documented in the 24 December source refresh report and the updated historical P report. A remains NOT_COMPUTED; the legacy A=53 is provenance only.

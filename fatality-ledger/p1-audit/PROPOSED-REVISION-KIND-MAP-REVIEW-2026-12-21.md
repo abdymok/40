@@ -31,7 +31,7 @@ The proposed revision_kind describes what the ledger revision did. It does not s
 
 ## Structural confidence and limits
 
-The 249 initial_record rows are classified with STRUCTURAL_HIGH confidence because each is the first revision object in its incident history (revision_index 0, empty old_value). This is a structural classification, not a certification that the source content of all 249 entries has been comprehensively re-audited. The row-level source_review_status is retained so that distinction remains visible.
+The 249 initial_record rows are classified with STRUCTURAL_HIGH confidence because each is the first revision object in its incident history (revision_index 0, empty old_value). The current status register now records row-level source-content review for all 249: 248 without an unresolved incident-attribution flag and one (Kyiv Sviatoshynsky, Dec. 2) with unresolved incident attribution. This is not an exhaustive re-audit of every source document; the structural basis for initial_record remains distinct from source-content review.
 
 The 55 ordinary upward revisions are proposed as fatality_count_increase from their numeric transition and incident history, after removing the ten exact delayed-death revisions. Their P dispositions are already reviewed separately. Source-content review is complete for all 55 ordinary increases: 32 previously reviewed plus 23 checked against contemporaneous original reports on Dec. 21. There are no remaining row-inventoried ordinary-increase cases. All 55 are marked SOURCE_REVIEWED in the CSV.
 
@@ -56,7 +56,21 @@ The remaining 53 null-effective-date rows are the numeric/no-explicit-type cases
 3. Do not convert a proposed kind into an A or P decision. Those are separate adjudication/publication records.
 4. Keep ledger_effective_at unchanged. Do not derive it from incident date, report time, recorded_at, or a P checkpoint.
 5. Retain source_review_status and the confidence/notes in this proposal as migration provenance; do not discard them after assigning a normalized kind.
-6. Resolve any remaining source-review flags before a production migration. In particular, initial_record structural classification does not replace source-content review.
+6. Carry every remaining source/timing limitation and attribution exception into the migration reports and fixtures. All 249 initial rows now have row-level source-content review recorded, but this is not an exhaustive re-audit of every source document; the Sviatoshynsky attribution exception and unresolved death-date precision must remain explicit.
+
+## Row-level reconciliation to the current review register — 21 December
+
+The 318-row proposed map was joined to the current 318-row implicit-revision status register by the exact pair `incident_id + revision_id`. Both files contain 318 unique keys; there are no duplicate keys and no missing rows in either direction. The map's `source_review_status`, `P_review_status` and row-level review note have been refreshed from the current status register. The proposed semantic `revision_kind`, original revision identifiers, source IDs, rationale, classification basis/confidence and `PROPOSED_NOT_APPROVED` approval status are preserved. The Korabelny Oct. 17 delayed-death row is aligned in the status register with the source-verified delayed-death classification.
+
+The refreshed map accounts for 249 initial records and 69 non-initial revisions. The 69 non-initial rows have source-review and P-review dispositions recorded; the nine pre-existing `revision_type=event_date` corrections remain a separate, source-reviewed crosswalk. This establishes row-level audit coverage, not approval of the proposed normalized kinds. Four delayed-death timing rows retain unresolved death-date precision; the Kyiv Sviatoshynsky initial-record attribution exception remains explicit. No legacy revision type, canonical incident, effective date, D/A/P value, schema, validator, export or public output is changed.
+
+
+
+## Maintainer approval — report preparation only — 21 December 2026
+
+The maintainer approved the 318-row semantic revision-kind map for the limited purpose of preparing a separate v2 migration report. This approval is not approval to migrate, write canonical records, implement the schema, change validators or exports, alter D/A/P, merge this PR or publish any output.
+
+The companion CSV's 318 `approval_status` values now read `APPROVED_FOR_REPORT_PREPARATION_ONLY`. The proposed semantic kinds and all source/P review dispositions are unchanged. The approval is scope-limited to report preparation; the migration report remains a proposal and cannot authorize execution.
 
 ## Approval requested
 

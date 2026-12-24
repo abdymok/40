@@ -1,0 +1,72 @@
+{
+  "fixture_pack": "checkpoint-publication-release-controls",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "notice": "Expected outcomes are proposed acceptance criteria, not execution results. Exact authorization schema, actor identity and role model, artifact identity/digest/signature, release-channel protocol, atomicity/recovery semantics and stable error codes remain open. No production release is authorized.",
+  "fixtures": [
+    {
+      "fixture_id": "PRLC-001",
+      "scenario": "internally_valid_checkpoint_remains_unpublished",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A valid internal checkpoint without a release authorization remains internal; no public-release record is created."
+    },
+    {
+      "fixture_id": "PRLC-002",
+      "scenario": "publication_without_explicit_authorization",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A release attempt without explicit attributable authorization bound to the exact checkpoint/version is rejected."
+    },
+    {
+      "fixture_id": "PRLC-003",
+      "scenario": "authorized_release_binds_exact_checkpoint",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A valid authorization for the exact checkpoint/version permits a release record identifying that checkpoint, series, artifact and release time."
+    },
+    {
+      "fixture_id": "PRLC-004",
+      "scenario": "failed_publication_preserves_previous_release",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A failed or interrupted successor publication leaves the previous public artifact and release record unchanged; no partial successor is exposed."
+    },
+    {
+      "fixture_id": "PRLC-005",
+      "scenario": "preview_or_test_artifact_not_a_public_release",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A draft, preview, test or staging artifact presented as a public release is rejected."
+    },
+    {
+      "fixture_id": "PRLC-006",
+      "scenario": "correction_is_new_linked_release",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "An authorized correction creates a new append-only release event linked to the prior release; the prior release record remains unchanged and auditable."
+    },
+    {
+      "fixture_id": "PRLC-007",
+      "scenario": "authorized_retraction_is_explicit_and_auditable",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A retraction records explicit authorization, actor, reason, affected release and resulting public state without deleting release history."
+    },
+    {
+      "fixture_id": "PRLC-008",
+      "scenario": "failed_integrity_gate_blocks_publication",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A failed or unresolved required evidence, validation or ledger-integrity gate blocks release despite operational availability."
+    },
+    {
+      "fixture_id": "PRLC-009",
+      "scenario": "unauthorized_actor_or_mismatched_authorization",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An unauthorized actor or authorization bound to a different checkpoint/version/action cannot publish the target artifact."
+    },
+    {
+      "fixture_id": "PRLC-010",
+      "scenario": "artifact_substitution_or_identity_mismatch",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An artifact whose identity or eventual digest/signature does not match the authorized checkpoint artifact is rejected; the prior release remains intact."
+    }
+  ]
+}

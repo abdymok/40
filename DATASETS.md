@@ -1,6 +1,6 @@
 # Dataset map
 
-**Last verified:** 21 December 2026  
+**Last verified:** 22 December 2026  
 **Publication snapshot:** The Ladder `2026-12-21-r3`, built from the 20 December source snapshot.
 
 For the authoritative division between canonical records and generated publication files, see [DATA-CONTRACT.md](DATA-CONTRACT.md).
@@ -35,7 +35,7 @@ The files `articles/critical-infrastructure-archive-index-2026-10.json`, `...-11
 
 ## Snapshot boundary
 
-Inventory v1.6 and the Ladder r3 publication pin chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The current `40/main` head at this verification is `539167e22044876df0197a4833f2f1d899df6488`, which includes subsequent chronology changes. Therefore v1.6's 676 entries must not be described as the latest chronology count. Refresh the inventory and reconcile new observations before the next publication.
+Inventory v1.6 and the Ladder r3 publication pin chronology commit `2a8a1b427df3280851151e0baef2b522c933884c`. The current `40/main` head at this verification is `e2b1390884c56db3f3708ede7a8ff8482d1af8f6`, which includes subsequent chronology changes. Current main contains 291 fatality incident records and 666 documented deaths; the Method page publishes P610 through 20 December and P616 through 21 December. The Ladder r3 release remains a frozen 285-incident, D=658, P=608 snapshot. Its legacy `accepted_incident_contribution` field is not a certified v2 A value. Therefore v1.6's 676 entries must not be described as the latest chronology count. Refresh the inventory and reconcile new observations before the next publication.
 
 ## Preservation
 

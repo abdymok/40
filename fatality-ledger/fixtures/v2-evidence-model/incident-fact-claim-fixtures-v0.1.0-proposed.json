@@ -1,0 +1,1002 @@
+{
+  "fixture_pack": "P1-V2-INCIDENT-FACT-CLAIM-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Record-bearing synthetic fixtures are structurally eligible where the proposed schemas support the record shape. Structural validation does not establish cross-record resolution, semantic lineage, source truth, projection reproducibility or D/A/P non-mutation. Scenarios requiring those additional contracts remain unexecuted; expected outcomes are not test results. IFCT-010 has a structural-negative payload demonstrating that a claim record cannot carry an undeclared D field; this is not a proof against mutation outside the claim record boundary. Claim supersession and assessment supersession are separate lineages: a first assessment on a successor claim does not supersede the predecessor claim's assessment. The successor assessment references supersedes_claim_id and leaves supersedes_assessment_id null.",
+  "fixtures": [
+    {
+      "id": "IFCT-001",
+      "expected": "PASS",
+      "category": "ATOMIC_EVENT_FACTS",
+      "description": "Event date, location and attribution are recorded as separately assessable claims.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000101",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Synthetic source version",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000101",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000101",
+          "source_id": "src_00000000-0000-4000-8000-000000000101",
+          "preserved_wording": "The event occurred on 4 May at the named facility; the statement attributes it to an air attack.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000101",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000101"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000101",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "event_date",
+          "proposition": "The event occurred on 4 May 2026.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000102",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the named facility.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000103",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "incident_attribution",
+          "proposition": "The source attributes the event to an air attack.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000101",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000101",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000101",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "The event occurred on 4 May.",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000102",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000102",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000101",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "at the named facility",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000103",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000103",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000101",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "attributes it to an air attack",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000101",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000101",
+          "status": "supported",
+          "rationale": "The exact source wording supports the date proposition.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000101"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000102",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000102",
+          "status": "supported",
+          "rationale": "The exact source wording supports the location proposition.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000102"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000103",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000103",
+          "status": "supported",
+          "rationale": "The attribution remains explicitly attributed to the source.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000103"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-002",
+      "expected": "REJECT",
+      "category": "COMPOUND_CLAIM",
+      "description": "A single claim combines event date, location and attribution despite independent assessability.",
+      "value": null
+    },
+    {
+      "id": "IFCT-003",
+      "expected": "PASS",
+      "category": "CONTRADICTORY_REPORTS_RETAINED",
+      "description": "Two source versions make conflicting statements; both claims and links remain visible.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000103",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Source A",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000103",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000103",
+          "source_id": "src_00000000-0000-4000-8000-000000000103",
+          "preserved_wording": "The event occurred at the east terminal.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000103",
+            "content_digest": "3333333333333333333333333333333333333333333333333333333333333333",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000103"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000104",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Source B",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000104",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000104",
+          "source_id": "src_00000000-0000-4000-8000-000000000104",
+          "preserved_wording": "The event occurred at the west terminal.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000104",
+            "content_digest": "4444444444444444444444444444444444444444444444444444444444444444",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000104"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000104",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the east terminal.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000105",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the west terminal.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000104",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000104",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000103",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "east terminal",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000105",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000105",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000104",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "west terminal",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000104",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000104",
+          "status": "disputed",
+          "rationale": "A separate source makes a conflicting location claim.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000104"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000105",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000105",
+          "status": "disputed",
+          "rationale": "A separate source makes a conflicting location claim.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000105"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-004",
+      "expected": "PASS",
+      "category": "SOURCE_STATEMENT_ATTRIBUTED",
+      "description": "Exact source wording and locator are retained as evidence without automatic acceptance.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000105",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Synthetic source version",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000105",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000105",
+          "source_id": "src_00000000-0000-4000-8000-000000000105",
+          "preserved_wording": "The ministry said the facility was damaged.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000105",
+            "content_digest": "5555555555555555555555555555555555555555555555555555555555555555",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000105"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000106",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "The source states that the facility was damaged.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000106",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000106",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000105",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "The ministry said the facility was damaged.",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000106",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000106",
+          "status": "unresolved",
+          "rationale": "Attribution is preserved; source wording alone does not establish acceptance.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000106"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-005",
+      "expected": "REJECT",
+      "category": "SOURCE_STATEMENT_AUTO_ACCEPTED",
+      "description": "A source report is treated as an accepted fact without a separate claim assessment.",
+      "value": null
+    },
+    {
+      "id": "IFCT-006",
+      "expected": "PASS",
+      "category": "PROPOSITION_LINEAGE_CORRECTION",
+      "description": "A corrected claim supersedes only the prior claim in the same proposition lineage.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000106",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Initial report",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000106",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000106",
+          "source_id": "src_00000000-0000-4000-8000-000000000106",
+          "preserved_wording": "The location was initially reported as the north site.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000106",
+            "content_digest": "6666666666666666666666666666666666666666666666666666666666666666",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000106"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000107",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Correction",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000107",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000107",
+          "source_id": "src_00000000-0000-4000-8000-000000000107",
+          "preserved_wording": "Correction: the location was the south site.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000107",
+            "content_digest": "7777777777777777777777777777777777777777777777777777777777777777",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000107"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000107",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the north site.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000108",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the south site.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000107"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000107",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000107",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000106",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "north site",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000108",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000108",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000107",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "Correction: south site",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000107",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000107",
+          "status": "superseded",
+          "rationale": "A later correction supersedes this location proposition.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000107"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000108",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000108",
+          "status": "supported",
+          "rationale": "The corrected location is supported by the correction source.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000108"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000107"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-007",
+      "expected": "PASS",
+      "category": "UNRELATED_CLAIM_UNCHANGED",
+      "description": "Correcting event location leaves the independently recorded event-date claim intact.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000108",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Synthetic source version",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000108",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000108",
+          "source_id": "src_00000000-0000-4000-8000-000000000108",
+          "preserved_wording": "The event occurred on 6 May at the north site.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000108",
+            "content_digest": "8888888888888888888888888888888888888888888888888888888888888888",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000108"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000109",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Synthetic source version",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000109",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000109",
+          "source_id": "src_00000000-0000-4000-8000-000000000109",
+          "preserved_wording": "Correction: the event occurred at the south site.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000109",
+            "content_digest": "9999999999999999999999999999999999999999999999999999999999999999",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000109"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000109",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "event_date",
+          "proposition": "The event occurred on 6 May 2026.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000110",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the north site.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000111",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred at the south site.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000110"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000109",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000109",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000108",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "occurred on 6 May",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000110",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000110",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000108",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "north site",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000111",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000111",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000109",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "Correction: south site",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000109",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000109",
+          "status": "supported",
+          "rationale": "The date proposition is independent of the location correction.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000109"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000110",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000110",
+          "status": "superseded",
+          "rationale": "The initial location proposition is superseded.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000110"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000111",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000111",
+          "status": "supported",
+          "rationale": "The corrected location is supported.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000111"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000110"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-008",
+      "expected": "PASS",
+      "category": "REPRODUCIBLE_INCIDENT_SUMMARY",
+      "description": "Summary is reproducible from a pinned claim and assessment set and is not treated as evidence.",
+      "value": null
+    },
+    {
+      "id": "IFCT-009",
+      "expected": "PASS",
+      "category": "UNKNOWN_IDENTITY_PRESERVED",
+      "description": "Unestablished identity remains null or unresolved; no inferred person is created.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000110",
+          "original_url": null,
+          "publisher": "Synthetic fixture publisher",
+          "title": "Synthetic source version",
+          "source_type": "report",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000110",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000110",
+          "source_id": "src_00000000-0000-4000-8000-000000000110",
+          "preserved_wording": "The report does not identify the affected person.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000110",
+            "content_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+            "captured_at": "2026-12-21T12:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000110"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-21T12:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000112",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "identity",
+          "proposition": "The identity of the affected person is not established.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000112",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000112",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000110",
+          "locator_type": "quotation",
+          "locator_value": "paragraph 2",
+          "source_wording": "does not identify the affected person",
+          "link_role": "supports",
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000112",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000112",
+          "status": "unresolved",
+          "rationale": "The source does not establish a person identity; subject_ref remains null.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000112"
+          ],
+          "assessed_at": "2026-12-21T12:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "id": "IFCT-010",
+      "expected": "REJECT",
+      "category": "AUTOMATIC_DAP_MUTATION",
+      "description": "Claim creation or assessment attempts to change D, A or P without separate adjudication.",
+      "value": null,
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000113",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "quantity",
+          "proposition": "A claim must not directly mutate the documented-deaths measure.",
+          "subject_ref": null,
+          "created_at": "2026-12-21T12:00:00Z",
+          "created_by": "fixture",
+          "supersedes_claim_id": null,
+          "documented_deaths": 7
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    }
+  ]
+}

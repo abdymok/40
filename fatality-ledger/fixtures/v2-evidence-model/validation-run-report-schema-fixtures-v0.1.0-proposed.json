@@ -1,0 +1,61 @@
+{
+  "fixture_pack": "validation-run-report-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "1.0-proposed",
+  "error_catalogue_version": "1.0.0",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Eight expected-outcome cases for the validation result artifact. No validator exists and these fixtures have not been executed. Severity counts, catalogue membership, deterministic ordering, check completeness and read-only enforcement are semantic/runtime requirements.",
+  "fixtures": [
+    {
+      "fixture_id": "VRPT-001",
+      "scenario": "all_required_checks_pass",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Every required check ran; no error/blocker/fatal findings; read_only true; deterministic pinned result."
+    },
+    {
+      "fixture_id": "VRPT-002",
+      "scenario": "required_check_not_run_but_pass_claimed",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "PASS is invalid when checks_not_run is non-empty or required checks are absent."
+    },
+    {
+      "fixture_id": "VRPT-003",
+      "scenario": "blocked_reference_dependency",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "BLOCKED state is used when a required upstream pin/reference prevents a safe conclusion; it is not reported as PASS or FAIL."
+    },
+    {
+      "fixture_id": "VRPT-004",
+      "scenario": "error_code_not_in_catalogue_1_0_0",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Every finding code resolves to the exact approved catalogue version and assigned severity."
+    },
+    {
+      "fixture_id": "VRPT-005",
+      "scenario": "severity_count_does_not_match_findings",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Severity counts exactly equal the findings array counts."
+    },
+    {
+      "fixture_id": "VRPT-006",
+      "scenario": "nondeterministic_finding_order",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Identical inputs/runtime produce identical finding ordering and stable finding keys."
+    },
+    {
+      "fixture_id": "VRPT-007",
+      "scenario": "canonical_write_detected",
+      "expected_outcome": "FAIL",
+      "acceptance_criterion": "Any canonical write attempt is reported and forces FAIL/BLOCKED; no run may be represented as read-only success."
+    },
+    {
+      "fixture_id": "VRPT-008",
+      "scenario": "NOT_RUN_fabricated_timestamps_or_findings",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "NOT_RUN contains no execution timestamps or findings and is not treated as a pass."
+    }
+  ]
+}

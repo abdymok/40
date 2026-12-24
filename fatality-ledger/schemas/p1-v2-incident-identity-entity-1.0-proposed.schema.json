@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-incident-identity-entity-1.0-proposed.schema.json",
+  "title": "P1 v2 incident identity entity",
+  "description": "Proposed first-class incident identity anchor. It preserves the legacy incident key and source-field payload without inferring person-level identities, classifications, dates, or count allocations.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/incident"
+    }
+  ],
+  "$defs": {
+    "incident": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "incident"
+        },
+        "incident_entity_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "legacy_identity": {
+          "type": "object",
+          "properties": {
+            "legacy_incident_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "source_file_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_record_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_field_path": {
+              "const": "/incident_id"
+            },
+            "raw_token_sha256": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "legacy_incident_id",
+            "source_commit",
+            "source_file_path",
+            "source_record_id",
+            "source_field_path",
+            "raw_token_sha256"
+          ],
+          "additionalProperties": false
+        },
+        "legacy_field_captures": {
+          "type": "array",
+          "description": "Presence-aware, lossless parsed-value and token-digest captures for original incident fields. This is preservation, not semantic mapping.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "field_path": {
+                "enum": [
+                  "/documented_deaths",
+                  "/evidence_classification",
+                  "/incident_date",
+                  "/incident_description",
+                  "/last_verified_date",
+                  "/location",
+                  "/location/country",
+                  "/location/district",
+                  "/location/region",
+                  "/location/settlement",
+                  "/revision_history",
+                  "/scope_classification",
+                  "/sources",
+                  "/sources/*/supports",
+                  "/sources/*/supports/*"
+                ]
+              },
+              "capture": {
+                "type": "object",
+                "properties": {
+                  "presence_state": {
+                    "enum": [
+                      "present",
+                      "explicit_null",
+                      "absent"
+                    ]
+                  },
+                  "parsed_value": {},
+                  "source_commit": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  },
+                  "source_file_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_field_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "raw_token_sha256": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "presence_state",
+                  "source_commit",
+                  "source_file_path",
+                  "source_record_id",
+                  "source_field_path",
+                  "raw_token_sha256"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "present"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "not": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "explicit_null"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "absent"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "not": {
+                        "required": [
+                          "parsed_value"
+                        ]
+                      },
+                      "properties": {
+                        "raw_token_sha256": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "field_path",
+              "capture"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "incident_entity_id",
+        "legacy_identity",
+        "legacy_field_captures",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

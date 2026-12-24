@@ -1,0 +1,121 @@
+{
+  "fixture_pack": "validation-error-catalogue-determinism",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "validator_version": null,
+  "error_catalogue_version": "1.0.0",
+  "execution_status": "NOT_RUN",
+  "note": "Decision 151 approves the 70-code catalogue as design version 1.0.0. Expected outcomes and code assignments remain unexecuted; no validator is implemented. These cases test stable code assignment, severity, blocked-vs-failed distinction and deterministic output once an executable validator exists.",
+  "fixtures": [
+    {
+      "fixture_id": "VERR-001",
+      "scenario": "missing_required_field",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-SCH-003"
+      ]
+    },
+    {
+      "fixture_id": "VERR-002",
+      "scenario": "typed_reference_target_missing",
+      "expected_overall_state": "BLOCKED",
+      "expected_error_codes": [
+        "V2-REF-003"
+      ]
+    },
+    {
+      "fixture_id": "VERR-003",
+      "scenario": "source_version_parent_mismatch",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-SRC-001"
+      ]
+    },
+    {
+      "fixture_id": "VERR-004",
+      "scenario": "claim_assessment_links_other_claim",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-CLM-002"
+      ]
+    },
+    {
+      "fixture_id": "VERR-005",
+      "scenario": "unproven_unit_cohort_disjointness",
+      "expected_overall_state": "BLOCKED",
+      "expected_error_codes": [
+        "V2-PAR-002"
+      ]
+    },
+    {
+      "fixture_id": "VERR-006",
+      "scenario": "allocation_quantity_mismatch",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-SCP-003"
+      ]
+    },
+    {
+      "fixture_id": "VERR-007",
+      "scenario": "P_transition_successor_arithmetic_mismatch",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-PTR-002"
+      ]
+    },
+    {
+      "fixture_id": "VERR-008",
+      "scenario": "publication_commit_without_exact_authorization",
+      "expected_overall_state": "BLOCKED",
+      "expected_error_codes": [
+        "V2-REL-001"
+      ]
+    },
+    {
+      "fixture_id": "VERR-009",
+      "scenario": "precommit_failure_mutated_public_pointer",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-REL-005"
+      ]
+    },
+    {
+      "fixture_id": "VERR-010",
+      "scenario": "issue_projection_differs_from_event_replay",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-ISS-002"
+      ]
+    },
+    {
+      "fixture_id": "VERR-011",
+      "scenario": "code_absent_from_pinned_vocabulary_release",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-VOC-001"
+      ]
+    },
+    {
+      "fixture_id": "VERR-012",
+      "scenario": "dry_run_writes_canonical_data",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-DRY-002"
+      ]
+    },
+    {
+      "fixture_id": "VERR-013",
+      "scenario": "same_input_different_deterministic_findings_order",
+      "expected_overall_state": "FAIL",
+      "expected_error_codes": [
+        "V2-MIG-005"
+      ]
+    },
+    {
+      "fixture_id": "VERR-014",
+      "scenario": "required_check_not_run_cannot_return_pass",
+      "expected_overall_state": "BLOCKED",
+      "expected_error_codes": []
+    }
+  ]
+}

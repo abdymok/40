@@ -1,0 +1,823 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json",
+  "title": "P1 v2 source relationship, assessment and incident identity schemas",
+  "description": "Proposed structural schemas only. Pair/cardinality, same-source version ownership, source pair distinctness, supersession graph integrity and operation-specific identity cardinality require semantic validation.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/source_relationship"
+    },
+    {
+      "$ref": "#/$defs/source_assessment"
+    },
+    {
+      "$ref": "#/$defs/incident_identity_decision"
+    }
+  ],
+  "$defs": {
+    "source_relationship": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "source_relationship"
+        },
+        "source_relationship_id": {
+          "type": "string",
+          "pattern": "^srrel_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_a_id": {
+          "type": "string",
+          "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_b_id": {
+          "type": "string",
+          "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_a_version_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_b_version_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "relationship_type": {
+          "enum": [
+            "mirrors",
+            "republication_of",
+            "syndicated_from",
+            "translated_from",
+            "quotes",
+            "derived_from",
+            "shares_origin_with",
+            "related_unspecified"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "a_to_b",
+            "b_to_a",
+            "undirected",
+            "unknown"
+          ]
+        },
+        "relationship_status": {
+          "enum": [
+            "supported",
+            "disputed",
+            "unresolved"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "source_version",
+                  "source_observation",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "evidence_locators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersedes_relationship_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srrel_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "source_relationship_id",
+        "source_a_id",
+        "source_b_id",
+        "source_a_version_id",
+        "source_b_version_id",
+        "relationship_type",
+        "direction",
+        "relationship_status",
+        "evidence_refs",
+        "evidence_locators",
+        "rationale",
+        "supersedes_relationship_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "relationship_type": {
+                "const": "shares_origin_with"
+              }
+            },
+            "required": [
+              "relationship_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "direction": {
+                "const": "undirected"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "relationship_type": {
+                "enum": [
+                  "mirrors",
+                  "republication_of",
+                  "syndicated_from",
+                  "translated_from",
+                  "quotes",
+                  "derived_from"
+                ]
+              }
+            },
+            "required": [
+              "relationship_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "direction": {
+                "enum": [
+                  "a_to_b",
+                  "b_to_a",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "source_assessment": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "source_assessment"
+        },
+        "source_assessment_id": {
+          "type": "string",
+          "pattern": "^sasm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "assessment_dimension": {
+          "enum": [
+            "authority",
+            "reliability",
+            "independence"
+          ]
+        },
+        "subject_refs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "source",
+                  "source_version"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "assessment_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessment_conclusion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessment_status": {
+          "enum": [
+            "current",
+            "disputed",
+            "unresolved",
+            "superseded"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "source_version",
+                  "source_observation",
+                  "source_relationship",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "evidence_locators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "assessed_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_assessment_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^sasm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "source_assessment_id",
+        "assessment_dimension",
+        "subject_refs",
+        "assessment_scope",
+        "assessment_conclusion",
+        "assessment_status",
+        "evidence_refs",
+        "evidence_locators",
+        "rationale",
+        "assessed_at",
+        "assessed_by",
+        "supersedes_assessment_id"
+      ],
+      "additionalProperties": false
+    },
+    "incident_identity_decision": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "incident_identity_decision"
+        },
+        "incident_identity_decision_id": {
+          "type": "string",
+          "pattern": "^iidc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "operation": {
+          "enum": [
+            "match",
+            "merge",
+            "split",
+            "reject_match",
+            "reopen_identity_review"
+          ]
+        },
+        "predecessor_incident_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "incident"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "successor_incident_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "incident"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "decision_status": {
+          "enum": [
+            "proposed",
+            "accepted",
+            "rejected",
+            "disputed",
+            "unresolved",
+            "superseded"
+          ]
+        },
+        "qualitative_confidence": {
+          "enum": [
+            "high",
+            "moderate",
+            "low",
+            "indeterminate"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link",
+                  "source_version",
+                  "source_observation"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_evidence_allocation": {
+          "type": "array",
+          "description": "Explicit claim/evidence-to-successor mapping. Every item in evidence_refs must be represented exactly once unless a documented shared application allocates it to multiple successors.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "item_ref": {
+                "type": "object",
+                "properties": {
+                  "record_type": {
+                    "enum": [
+                      "claim",
+                      "claim_source_link",
+                      "source_version",
+                      "source_observation"
+                    ]
+                  },
+                  "record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "record_type",
+                  "record_id"
+                ],
+                "additionalProperties": false
+              },
+              "allocation_status": {
+                "enum": [
+                  "allocated",
+                  "unallocated"
+                ]
+              },
+              "successor_incident_ref": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "record_type": {
+                        "const": "incident"
+                      },
+                      "record_id": {
+                        "type": "string",
+                        "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                      }
+                    },
+                    "required": [
+                      "record_type",
+                      "record_id"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "unallocated_reason": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "shared_application_rationale": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "item_ref",
+              "allocation_status",
+              "successor_incident_ref",
+              "unallocated_reason",
+              "shared_application_rationale",
+              "rationale"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "allocation_status": {
+                      "const": "allocated"
+                    }
+                  },
+                  "required": [
+                    "allocation_status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "successor_incident_ref": {
+                      "type": "object"
+                    },
+                    "unallocated_reason": {
+                      "type": "null"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "allocation_status": {
+                      "const": "unallocated"
+                    }
+                  },
+                  "required": [
+                    "allocation_status"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "successor_incident_ref": {
+                      "type": "null"
+                    },
+                    "unallocated_reason": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "shared_application_rationale": {
+                      "type": "null"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "minItems": 0
+        },
+        "decided_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "decided_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_decision_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^iidc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "incident_identity_decision_id",
+        "operation",
+        "predecessor_incident_refs",
+        "successor_incident_refs",
+        "decision_status",
+        "qualitative_confidence",
+        "evidence_refs",
+        "rationale",
+        "claim_evidence_allocation",
+        "decided_at",
+        "decided_by",
+        "supersedes_decision_id"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "merge"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "predecessor_incident_refs": {
+                "minItems": 2
+              },
+              "successor_incident_refs": {
+                "minItems": 1,
+                "maxItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "operation": {
+                "const": "split"
+              }
+            },
+            "required": [
+              "operation"
+            ]
+          },
+          "then": {
+            "properties": {
+              "predecessor_incident_refs": {
+                "minItems": 1,
+                "maxItems": 1
+              },
+              "successor_incident_refs": {
+                "minItems": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "fixture_pack": "P1-V2-TYPED-REFERENCE-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic cases only. Structural typed-reference schemas are proposed and bounded semantic reference checks use the frozen Decision 151 catalogue. Expected outcomes are specifications until the checker executes; production dataset pin verification remains outside this fixture harness.",
+  "fixtures": [
+    {
+      "id": "TREF-001",
+      "expected": "PASS",
+      "category": null,
+      "description": "A fixed-target claim_source_link reference uses a simple ID string.",
+      "field_contract": {
+        "field": "claim_source_link.claim_id",
+        "allowed_record_types": [
+          "claim"
+        ],
+        "representation": "string"
+      },
+      "value": "clm_00000000-0000-4000-8000-000000000001",
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-002",
+      "expected": "PASS",
+      "category": null,
+      "description": "A multi-family evidence array uses typed references for both allowed target families.",
+      "field_contract": {
+        "field": "fatality_unit.evidence_refs",
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-003",
+      "expected": "REJECT",
+      "category": "REFERENCE_MULTI_TARGET_UNTYPED",
+      "description": "A multi-family reference array rejects bare string IDs.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        "clm_00000000-0000-4000-8000-000000000001"
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-004",
+      "expected": "REJECT",
+      "category": "REFERENCE_TYPE_NOT_ALLOWED",
+      "description": "A typed reference whose record_type is not allowed by the field is rejected.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "source",
+          "record_id": "src_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "source",
+          "record_id": "src_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "source",
+          "record_id": "src_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-005",
+      "expected": "REJECT",
+      "category": "REFERENCE_TYPE_ID_NAMESPACE_MISMATCH",
+      "description": "A record_type and record_id namespace mismatch is rejected.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-006",
+      "expected": "REJECT",
+      "category": "REFERENCE_DUPLICATE_LOGICAL_TARGET",
+      "description": "The same logical reference appearing twice is rejected.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-007",
+      "expected": "BLOCK",
+      "category": "REFERENCE_DANGLING_OR_CROSS_RELEASE",
+      "description": "A correctly typed ID absent from the pinned dataset blocks validation/certification until resolved or handled by an explicitly permitted migration exception.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000099"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-008",
+      "expected": "REJECT",
+      "category": "REFERENCE_FIXED_TARGET_OBJECT_FORBIDDEN",
+      "description": "A fixed-target string field rejects a typed object even when its record_type is correct.",
+      "field_contract": {
+        "field": "claim_source_link.claim_id",
+        "allowed_record_types": [
+          "claim"
+        ],
+        "representation": "string"
+      },
+      "value": {
+        "record_type": "claim",
+        "record_id": "clm_00000000-0000-4000-8000-000000000001"
+      },
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-009",
+      "expected": "REJECT",
+      "category": "REFERENCE_MIXED_ARRAY_REPRESENTATION",
+      "description": "A multi-family array cannot mix typed objects and bare strings.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        "csl_00000000-0000-4000-8000-000000000001"
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-010",
+      "expected": "REJECT",
+      "category": "REFERENCE_EXTRA_OR_MISSING_KEYS",
+      "description": "A typed reference object must contain exactly record_type and record_id.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001",
+          "url": "https://example.invalid"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "TREF-011",
+      "expected": "BLOCK",
+      "category": "REFERENCE_OUTSIDE_PINNED_DATASET",
+      "description": "A well-typed target exists in the broader synthetic dataset but is outside the exact pinned dataset; resolution is blocked.",
+      "field_contract": {
+        "allowed_record_types": [
+          "claim",
+          "claim_source_link"
+        ],
+        "representation": "array[typed_reference]"
+      },
+      "value": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000099"
+        }
+      ],
+      "dataset_records": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000099"
+        }
+      ],
+      "pinned_record_refs": [
+        {
+          "record_type": "claim",
+          "record_id": "clm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "record_type": "claim_source_link",
+          "record_id": "csl_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    }
+  ]
+}

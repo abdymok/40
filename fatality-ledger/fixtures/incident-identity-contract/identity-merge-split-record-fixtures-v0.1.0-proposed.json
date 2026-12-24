@@ -1,0 +1,146 @@
+{
+  "fixture_pack": "P1-V2-INCIDENT-IDENTITY-RECORD-CONTRACT",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "execution_status": "NOT_RUN",
+  "note": "Synthetic decision-local merge/split records. This pack validates the nested allocation contract and operation cardinality only. It does not claim that external incident histories resolve or that append-only persistence and D/A/P non-mutation have been proven.",
+  "fixtures": [
+    {
+      "fixture_id": "IIDC-R-001",
+      "scenario": "merge_with_complete_claim_evidence_allocation",
+      "expected_semantic_outcome": "PASS",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident_identity_decision",
+          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000101",
+          "operation": "merge",
+          "predecessor_incident_refs": [
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000001"
+            },
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000002"
+            }
+          ],
+          "successor_incident_refs": [
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000003"
+            }
+          ],
+          "decision_status": "accepted",
+          "qualitative_confidence": "high",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000101"
+            },
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000101"
+            }
+          ],
+          "rationale": "Synthetic identity decision; preserves both predecessor identifiers and makes no D/A/P change.",
+          "claim_evidence_allocation": [
+            {
+              "item_ref": {
+                "record_type": "claim",
+                "record_id": "clm_00000000-0000-4000-8000-000000000101"
+              },
+              "allocation_status": "allocated",
+              "successor_incident_ref": {
+                "record_type": "incident",
+                "record_id": "inc_00000000-0000-4000-8000-000000000003"
+              },
+              "unallocated_reason": null,
+              "shared_application_rationale": null,
+              "rationale": "Claim proposition is supported as applying to the merged successor."
+            },
+            {
+              "item_ref": {
+                "record_type": "source_version",
+                "record_id": "srcv_00000000-0000-4000-8000-000000000101"
+              },
+              "allocation_status": "allocated",
+              "successor_incident_ref": {
+                "record_type": "incident",
+                "record_id": "inc_00000000-0000-4000-8000-000000000003"
+              },
+              "unallocated_reason": null,
+              "shared_application_rationale": null,
+              "rationale": "This source version is retained as evidence for the merged successor."
+            }
+          ],
+          "decided_at": "2026-01-01T00:00:00Z",
+          "decided_by": "actor_synthetic",
+          "supersedes_decision_id": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "IIDC-R-002",
+      "scenario": "split_with_silently_omitted_evidence_item",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident_identity_decision",
+          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000102",
+          "operation": "split",
+          "predecessor_incident_refs": [
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000010"
+            }
+          ],
+          "successor_incident_refs": [
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000011"
+            },
+            {
+              "record_type": "incident",
+              "record_id": "inc_00000000-0000-4000-8000-000000000012"
+            }
+          ],
+          "decision_status": "accepted",
+          "qualitative_confidence": "moderate",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000102"
+            },
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000102"
+            }
+          ],
+          "rationale": "Synthetic split decision deliberately omits one evidence item from allocation to test silent-loss rejection.",
+          "claim_evidence_allocation": [
+            {
+              "item_ref": {
+                "record_type": "claim",
+                "record_id": "clm_00000000-0000-4000-8000-000000000102"
+              },
+              "allocation_status": "allocated",
+              "successor_incident_ref": {
+                "record_type": "incident",
+                "record_id": "inc_00000000-0000-4000-8000-000000000011"
+              },
+              "unallocated_reason": null,
+              "shared_application_rationale": null,
+              "rationale": "Claim proposition is allocated to the first successor."
+            }
+          ],
+          "decided_at": "2026-01-01T00:00:00Z",
+          "decided_by": "actor_synthetic",
+          "supersedes_decision_id": null
+        }
+      ]
+    }
+  ]
+}

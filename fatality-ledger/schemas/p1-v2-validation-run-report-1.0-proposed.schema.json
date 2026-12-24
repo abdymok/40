@@ -1,0 +1,621 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-validation-run-report-1.0-proposed.schema.json",
+  "title": "P1 v2 validation-run result artifact",
+  "description": "Proposed structural schema for deterministic validation output under error catalogue 1.0.0. Code membership/severity mapping, ordering, check completeness, severity counts, phase dependencies and read-only behavior require semantic validation.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "record_type": {
+      "const": "validation_run_report"
+    },
+    "validation_run_id": {
+      "type": "string",
+      "pattern": "^run_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "validator_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_bundle_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "error_catalogue_version": {
+      "const": "1.0.0"
+    },
+    "source_pins": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "repository": {
+            "type": "string",
+            "minLength": 1
+          },
+          "commit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{40}$",
+            "description": "Git object blob SHA-1 returned by the repository object database (40 hexadecimal characters)."
+          },
+          "content_sha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$",
+            "description": "SHA-256 digest of the exact file content bytes (64 hexadecimal characters)."
+          }
+        },
+        "required": [
+          "repository",
+          "commit",
+          "path",
+          "blob_sha",
+          "content_sha256"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "schema_pins": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "locator_type": {
+            "enum": [
+              "url",
+              "git_commit",
+              "archive_object",
+              "artifact"
+            ]
+          },
+          "locator_value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "content_digest": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "captured_at": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source_version_id": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "locator_type",
+          "locator_value",
+          "content_digest",
+          "captured_at",
+          "source_version_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "configuration_digest": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "runtime_environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vocabulary_release_pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "release_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "manifest_locator": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "release_id",
+          "manifest_locator"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "started_at": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "completed_at": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "executed_by": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "read_only": {
+      "type": "boolean"
+    },
+    "canonical_write_detected": {
+      "type": "boolean"
+    },
+    "overall_state": {
+      "enum": [
+        "NOT_RUN",
+        "PASS",
+        "FAIL",
+        "BLOCKED"
+      ]
+    },
+    "checks_required": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "checks_not_run": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "severity_counts": {
+      "type": "object",
+      "properties": {
+        "info": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "warning": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "error": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blocker": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fatal": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "info",
+        "warning",
+        "error",
+        "blocker",
+        "fatal"
+      ],
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^V2-[A-Z]+-[0-9]{3}$"
+          },
+          "severity": {
+            "enum": [
+              "info",
+              "warning",
+              "error",
+              "blocker",
+              "fatal"
+            ]
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "record_type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "record_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "record_type",
+                "record_id"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "locator_type": {
+                      "enum": [
+                        "url",
+                        "git_commit",
+                        "archive_object",
+                        "artifact"
+                      ]
+                    },
+                    "locator_value": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "content_digest": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "captured_at": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "source_version_id": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "locator_type",
+                    "locator_value",
+                    "content_digest",
+                    "captured_at",
+                    "source_version_id"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "actual": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "remediation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding_key": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "finding_id",
+          "code",
+          "severity",
+          "stage",
+          "affected_refs",
+          "evidence_refs",
+          "description",
+          "expected",
+          "actual",
+          "remediation",
+          "finding_key"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "result_digest": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "result_digest_profile": {
+      "const": "RFC8785-JCS-SHA256-v1"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_type",
+    "validation_run_id",
+    "validator_version",
+    "schema_bundle_version",
+    "error_catalogue_version",
+    "source_pins",
+    "schema_pins",
+    "configuration_digest",
+    "runtime_environment",
+    "vocabulary_release_pins",
+    "started_at",
+    "completed_at",
+    "executed_by",
+    "read_only",
+    "canonical_write_detected",
+    "overall_state",
+    "checks_required",
+    "checks_not_run",
+    "severity_counts",
+    "findings",
+    "summary",
+    "result_digest",
+    "result_digest_profile"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "overall_state": {
+            "const": "NOT_RUN"
+          }
+        },
+        "required": [
+          "overall_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "started_at": {
+            "type": "null"
+          },
+          "completed_at": {
+            "type": "null"
+          },
+          "findings": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "overall_state": {
+            "const": "PASS"
+          }
+        },
+        "required": [
+          "overall_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "read_only": {
+            "const": true
+          },
+          "canonical_write_detected": {
+            "const": false
+          },
+          "checks_not_run": {
+            "maxItems": 0
+          },
+          "severity_counts": {
+            "properties": {
+              "error": {
+                "const": 0
+              },
+              "blocker": {
+                "const": 0
+              },
+              "fatal": {
+                "const": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "canonical_write_detected": {
+            "const": true
+          }
+        },
+        "required": [
+          "canonical_write_detected"
+        ]
+      },
+      "then": {
+        "properties": {
+          "overall_state": {
+            "enum": [
+              "FAIL",
+              "BLOCKED"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

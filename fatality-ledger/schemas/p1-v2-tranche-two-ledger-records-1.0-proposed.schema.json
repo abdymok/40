@@ -1,0 +1,1583 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json",
+  "title": "P1 v2 tranche-two ledger record schemas",
+  "description": "Proposed structural schema for eight tranche-two families. Decision 148 partition linkage/component_refs and Decision 155 explicit scope-decision approval metadata are included. Cross-record existence, approval authority, disjointness, active partition uniqueness, D arithmetic, allocation cardinality and A projection remain semantic validation.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/fatality_unit"
+    },
+    {
+      "$ref": "#/$defs/count_cohort"
+    },
+    {
+      "$ref": "#/$defs/scope_decision"
+    },
+    {
+      "$ref": "#/$defs/p_checkpoint"
+    },
+    {
+      "$ref": "#/$defs/p_contribution"
+    },
+    {
+      "$ref": "#/$defs/p_transition"
+    },
+    {
+      "$ref": "#/$defs/timing_assertion"
+    },
+    {
+      "$ref": "#/$defs/count_partition"
+    }
+  ],
+  "$defs": {
+    "fatality_unit": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "fatality_unit"
+        },
+        "fatality_unit_id": {
+          "type": "string",
+          "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "fatality_unit_id",
+        "incident_id",
+        "evidence_refs",
+        "created_at",
+        "created_by",
+        "partition_id"
+      ],
+      "additionalProperties": false
+    },
+    "count_cohort": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "count_cohort"
+        },
+        "cohort_id": {
+          "type": "string",
+          "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_cohort_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "cohort_id",
+        "incident_id",
+        "quantity",
+        "basis",
+        "evidence_refs",
+        "created_at",
+        "created_by",
+        "supersedes_cohort_id",
+        "partition_id"
+      ],
+      "additionalProperties": false
+    },
+    "scope_decision": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "scope_decision"
+        },
+        "decision_id": {
+          "type": "string",
+          "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "adjudicated"
+          ]
+        },
+        "allocation_coverage": {
+          "enum": [
+            "complete",
+            "incomplete"
+          ]
+        },
+        "documented_deaths_at_decision": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "documented_deaths_evidence_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "decided_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "allocations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "allocation_id": {
+                "type": "string",
+                "pattern": "^alloc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              },
+              "disposition": {
+                "enum": [
+                  "accepted",
+                  "excluded",
+                  "pending"
+                ]
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "basis": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "enum": [
+                        "claim",
+                        "claim_source_link"
+                      ]
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "component_refs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "component_type": {
+                      "enum": [
+                        "fatality_unit",
+                        "count_cohort"
+                      ]
+                    },
+                    "component_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "component_type",
+                    "component_id"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "allocation_id",
+              "disposition",
+              "quantity",
+              "basis",
+              "evidence_refs",
+              "component_refs"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "supersedes_decision_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "count_partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "approval_status": {
+          "enum": [
+            "approved",
+            "not_approved"
+          ]
+        },
+        "approved_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approved_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval_ref": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "locator_type": {
+                  "enum": [
+                    "url",
+                    "git_commit",
+                    "archive_object",
+                    "artifact"
+                  ]
+                },
+                "locator_value": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "content_digest": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[a-fA-F0-9]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "captured_at": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "format": "date-time"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source_version_id": {
+                  "oneOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "locator_type",
+                "locator_value",
+                "content_digest",
+                "captured_at",
+                "source_version_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "record_type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "record_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "record_type",
+                "record_id"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "decision_id",
+        "incident_id",
+        "status",
+        "allocation_coverage",
+        "documented_deaths_at_decision",
+        "documented_deaths_evidence_ref",
+        "decided_at",
+        "rationale",
+        "evidence_refs",
+        "allocations",
+        "supersedes_decision_id",
+        "recorded_by",
+        "count_partition_id",
+        "approval_status",
+        "approved_at",
+        "approved_by",
+        "approval_ref"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "approval_status": {
+                "const": "approved"
+              }
+            },
+            "required": [
+              "approval_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "status": {
+                "const": "adjudicated"
+              },
+              "approved_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "approved_by": {
+                "type": "string",
+                "minLength": 1
+              },
+              "approval_ref": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "approval_status": {
+                "const": "not_approved"
+              }
+            },
+            "required": [
+              "approval_status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "approved_at": {
+                "type": "null"
+              },
+              "approved_by": {
+                "type": "null"
+              },
+              "approval_ref": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "p_checkpoint": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "p_checkpoint"
+        },
+        "checkpoint_id": {
+          "type": "string",
+          "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "publication_series_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "published_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "published_date": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "as_of_date": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "displayed_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "method_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publication_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "opening_carry_forward_quantity": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "opening_carry_forward_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "reconciliation_status": {
+          "enum": [
+            "reconciled",
+            "partially_reconciled",
+            "legacy_unallocated"
+          ]
+        },
+        "reconciliation_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "checkpoint_id",
+        "publication_series_id",
+        "published_at",
+        "published_date",
+        "as_of_date",
+        "displayed_total",
+        "method_ref",
+        "publication_evidence_refs",
+        "opening_carry_forward_quantity",
+        "opening_carry_forward_evidence_refs",
+        "reconciliation_status",
+        "reconciliation_note",
+        "created_at",
+        "created_by"
+      ],
+      "additionalProperties": false
+    },
+    "p_contribution": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "p_contribution"
+        },
+        "contribution_id": {
+          "type": "string",
+          "pattern": "^pcon_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "checkpoint_id": {
+          "type": "string",
+          "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incremental_quantity": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cumulative_quantity": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "membership_status": {
+          "enum": [
+            "included",
+            "partially_included",
+            "excluded",
+            "indeterminate",
+            "unreconciled"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "prior_contribution_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^pcon_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "contribution_id",
+        "incident_id",
+        "checkpoint_id",
+        "incremental_quantity",
+        "cumulative_quantity",
+        "membership_status",
+        "evidence_refs",
+        "prior_contribution_id",
+        "rationale",
+        "created_at"
+      ],
+      "additionalProperties": false
+    },
+    "p_transition": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "p_transition"
+        },
+        "transition_id": {
+          "type": "string",
+          "pattern": "^ptrans_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "publication_series_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_checkpoint_id": {
+          "type": "string",
+          "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "to_checkpoint_id": {
+          "type": "string",
+          "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "transition_type": {
+          "enum": [
+            "addition",
+            "withdrawal",
+            "reattribution",
+            "correction"
+          ]
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signed_total_delta": {
+          "type": "integer"
+        },
+        "component_deltas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "component_kind": {
+                "enum": [
+                  "incident_contribution",
+                  "aggregate",
+                  "unallocated",
+                  "unattributed",
+                  "unknown"
+                ]
+              },
+              "incident_contribution_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "signed_delta": {
+                "oneOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "enum": [
+                        "claim",
+                        "claim_source_link"
+                      ]
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "component_kind",
+              "incident_contribution_id",
+              "signed_delta",
+              "evidence_refs",
+              "rationale"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "composition_status": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "publication_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url",
+                  "git_commit",
+                  "archive_object",
+                  "artifact"
+                ]
+              },
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "content_digest": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "captured_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source_version_id": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "locator_type",
+              "locator_value",
+              "content_digest",
+              "captured_at",
+              "source_version_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_transition_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^ptrans_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "transition_id",
+        "publication_series_id",
+        "from_checkpoint_id",
+        "to_checkpoint_id",
+        "transition_type",
+        "idempotency_key",
+        "signed_total_delta",
+        "component_deltas",
+        "composition_status",
+        "publication_evidence_refs",
+        "rationale",
+        "created_at",
+        "created_by",
+        "supersedes_transition_id"
+      ],
+      "additionalProperties": false
+    },
+    "timing_assertion": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "timing_assertion"
+        },
+        "timing_assertion_id": {
+          "type": "string",
+          "pattern": "^time_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "subject_type": {
+          "enum": [
+            "incident",
+            "fatality_unit",
+            "count_cohort",
+            "source",
+            "claim",
+            "scope_decision",
+            "p_checkpoint"
+          ]
+        },
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temporal_role": {
+          "enum": [
+            "event_time",
+            "death_time",
+            "source_publication_time",
+            "retrieval_time",
+            "ledger_recording_time",
+            "accepted_contribution_effective_time",
+            "p_publication_time"
+          ]
+        },
+        "value_kind": {
+          "enum": [
+            "date",
+            "datetime",
+            "interval",
+            "unknown"
+          ]
+        },
+        "date_value": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "datetime_value": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "interval_start": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "interval_end": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_wording": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "source_version",
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "supersedes_timing_assertion_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^time_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "timing_assertion_id",
+        "subject_type",
+        "subject_id",
+        "temporal_role",
+        "value_kind",
+        "date_value",
+        "datetime_value",
+        "interval_start",
+        "interval_end",
+        "original_wording",
+        "evidence_refs",
+        "supersedes_timing_assertion_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "incident"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "fatality_unit"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "count_cohort"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "source"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "claim"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "scope_decision"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^sdec_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "subject_type": {
+                "const": "p_checkpoint"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "subject_id": {
+                "type": "string",
+                "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "count_partition": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "count_partition"
+        },
+        "partition_id": {
+          "type": "string",
+          "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "type": "string",
+          "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "documented_deaths_snapshot": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fatality_unit_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "cohort_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "coverage": {
+          "enum": [
+            "complete",
+            "incomplete"
+          ]
+        },
+        "partition_status": {
+          "enum": [
+            "provisional",
+            "confirmed",
+            "blocked",
+            "superseded"
+          ]
+        },
+        "partition_basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "enum": [
+                  "claim",
+                  "claim_source_link"
+                ]
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "supersedes_partition_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^part_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "partition_id",
+        "incident_id",
+        "documented_deaths_snapshot",
+        "fatality_unit_refs",
+        "cohort_refs",
+        "coverage",
+        "partition_status",
+        "partition_basis",
+        "evidence_refs",
+        "supersedes_partition_id",
+        "created_at",
+        "created_by"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "fixture_pack": "P1-V2-DAP-NONMUTATION-OPERATIONS",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_CONTRACT_ONLY",
+  "structural_validation_eligibility": "NOT_APPLICABLE",
+  "exclusion_reason": "These scenarios compare protected D/A/P measure snapshots around synthetic operations; they are evaluated by the dedicated non-mutation semantic checker, not the single-record schema runner.",
+  "note": "A BLOCKED result with a separate adjudication reference is not a PASS. Production operation integration proof remains NOT_RUN.",
+  "fixtures": [
+    {
+      "fixture_id": "DAPNM-001",
+      "operation": {
+        "operation_type": "incident_identity_merge"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "PASS"
+    },
+    {
+      "fixture_id": "DAPNM-002",
+      "operation": {
+        "operation_type": "incident_identity_split"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "PASS"
+    },
+    {
+      "fixture_id": "DAPNM-003",
+      "operation": {
+        "operation_type": "claim_supersession"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "PASS"
+    },
+    {
+      "fixture_id": "DAPNM-004",
+      "operation": {
+        "operation_type": "source_reassessment"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "PASS"
+    },
+    {
+      "fixture_id": "DAPNM-005",
+      "operation": {
+        "operation_type": "incident_identity_merge"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 11,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "REJECT"
+    },
+    {
+      "fixture_id": "DAPNM-006",
+      "operation": {
+        "operation_type": "claim_reassessment"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 3,
+        "P": 8
+      },
+      "expected_state": "REJECT"
+    },
+    {
+      "fixture_id": "DAPNM-007",
+      "operation": {
+        "operation_type": "source_reassessment"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 9
+      },
+      "expected_state": "REJECT"
+    },
+    {
+      "fixture_id": "DAPNM-008",
+      "operation": {
+        "operation_type": "incident_identity_merge",
+        "separate_adjudication_ref": "adjudication_0001"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 11,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "BLOCKED"
+    },
+    {
+      "fixture_id": "DAPNM-009",
+      "operation": {
+        "operation_type": "claim_supersession"
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "REJECT"
+    },
+    {
+      "fixture_id": "DAPNM-010",
+      "operation": {
+        "operation_type": "claim_supersession",
+        "d_delta": 1
+      },
+      "before_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "after_measures": {
+        "D": 10,
+        "A": 2,
+        "P": 8
+      },
+      "expected_state": "REJECT"
+    }
+  ]
+}

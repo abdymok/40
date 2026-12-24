@@ -1,0 +1,300 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-publication-attempt-1.0-proposed.schema.json",
+  "title": "P1 v2 append-only publication-attempt event schema",
+  "description": "Proposed structural schema for publication_attempt events. Attempt sequence, state transition legality, stable attempt context, authorization-to-artifact binding, durable pointer atomicity and idempotent commit require semantic validation.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "2.0"
+    },
+    "record_type": {
+      "const": "publication_attempt"
+    },
+    "publication_attempt_event_id": {
+      "type": "string",
+      "pattern": "^pubatt_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "attempt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "supersedes_event_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^pubatt_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "publication_series_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_id": {
+      "type": "string",
+      "pattern": "^pchk_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "transition_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^ptrans_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "release_action": {
+      "enum": [
+        "publish",
+        "correct",
+        "retract"
+      ]
+    },
+    "artifact_identity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "attempt_state": {
+      "enum": [
+        "prepared",
+        "committed",
+        "failed",
+        "aborted",
+        "ambiguous"
+      ]
+    },
+    "authorization_verification": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "actor_or_authority_ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "policy_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "authorization_ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verified_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "outcome": {
+              "enum": [
+                "authorized",
+                "denied",
+                "expired",
+                "revoked",
+                "out_of_scope",
+                "unverifiable"
+              ]
+            }
+          },
+          "required": [
+            "actor_or_authority_ref",
+            "policy_version",
+            "authorization_ref",
+            "verified_at",
+            "outcome"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "durable_release_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "committed_at": {
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "failure_or_recovery_note": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recorded_by": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_type",
+    "publication_attempt_event_id",
+    "attempt_id",
+    "event_sequence",
+    "supersedes_event_id",
+    "publication_series_id",
+    "checkpoint_id",
+    "transition_id",
+    "release_action",
+    "artifact_identity",
+    "artifact_sha256",
+    "attempt_state",
+    "authorization_verification",
+    "durable_release_id",
+    "committed_at",
+    "failure_or_recovery_note",
+    "recorded_at",
+    "recorded_by"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "attempt_state": {
+            "const": "committed"
+          }
+        },
+        "required": [
+          "attempt_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "authorization_verification": {
+            "allOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "actor_or_authority_ref": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "policy_version": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "authorization_ref": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "verified_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "outcome": {
+                    "enum": [
+                      "authorized",
+                      "denied",
+                      "expired",
+                      "revoked",
+                      "out_of_scope",
+                      "unverifiable"
+                    ]
+                  }
+                },
+                "required": [
+                  "actor_or_authority_ref",
+                  "policy_version",
+                  "authorization_ref",
+                  "verified_at",
+                  "outcome"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "properties": {
+                  "outcome": {
+                    "const": "authorized"
+                  }
+                }
+              }
+            ]
+          },
+          "durable_release_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "committed_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "attempt_state": {
+            "enum": [
+              "prepared",
+              "failed",
+              "aborted",
+              "ambiguous"
+            ]
+          }
+        },
+        "required": [
+          "attempt_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "durable_release_id": {
+            "type": "null"
+          },
+          "committed_at": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

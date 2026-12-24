@@ -104,3 +104,58 @@ Approval of one stage does not imply approval of the next. In particular, approv
 ## All six maintainer decisions recorded
 
 Decisions 1–6 are approved within the boundaries stated above. The proposal remains subject to the separate P1 addendum, exact schema, migration-plan, implementation, reconciliation and release approvals.
+
+
+## Decisions 7–10 — deterministic identities, revision preservation and creation provenance
+
+**Status: APPROVED by maintainer, 22 December 2026. Design approvals only.**
+
+### Decision 7 — source identity derivation
+
+Approve namespace UUID `d1a7f67e-d01f-4f3a-ae4f-4d1809602ffc`. Derive each source identifier as `src_` followed by the lowercase canonical UUIDv5 of the exact legacy `source_id` UTF-8 string. Do not trim, normalize, case-fold, canonicalize URLs or deduplicate by URL. Distinct legacy source IDs remain distinct even when URL values repeat.
+
+### Decision 8 — revision annotation identity derivation
+
+Approve namespace UUID `6c400ff2-2e7d-4883-ada4-d7b78e7b95bb`. Derive each annotation identifier as `rann_` followed by the lowercase canonical UUIDv5 of the exact pair `(legacy incident_id, legacy revision_id)`. Encode the pair as a compact two-element JSON array, in that order, with UTF-8 output, no whitespace and no Unicode normalization. The array ordinal is not part of the identity key.
+
+### Decision 9 — complete raw revision-history preservation
+
+Approve one raw-preservation annotation candidate for each of the 375 source `revision_history` elements, including initial rows and the nine separately crosswalked event-date corrections. Preserve the original source-array position as zero-based `legacy_revision_index`. This is a preservation boundary only: it does not classify revision semantics, change P, or authorize annotation-ID allocation or record generation.
+
+### Decision 10 — v2 creation provenance
+
+Approve setting v2 record creation time from the actual UTC migration-transaction commit time and creator from the authenticated migration principal. Never copy the legacy revision timestamp into v2 creation time. Preserve the legacy timestamp only in its raw legacy capture. If the authenticated principal is unavailable, fail closed rather than inventing an actor.
+
+**Boundary for Decisions 7–10:** These approvals settle design defaults only. They do not authorize production ID allocation, target-record generation, migration execution, canonical-ledger changes, PR merge, schema freeze, release or publication.
+
+
+
+## Decision 11 — residual revision disposition in migration review register
+
+**Status: APPROVED by maintainer, 22 December 2026. Review-register scope only.**
+
+Approve applying the 48 proposed dispositions in `p1-audit/RESIDUAL-REVISION-DISPOSITION-PROPOSAL-2026-12-22.csv` to the migration review register:
+
+- 42 initial-history rows are preserved as initial records without semantic revision classification.
+- Six later revisions retain the proposed row-level dispositions: two same-incident toll updates, two delayed deaths under their original incident dates, one same-incident recovery reconciliation, and one site-attribution/manual-type-review case.
+
+The proposal CSV records `MAINTAINER_APPROVED_REVIEW_REGISTER_ONLY` for all 48 rows. The detailed approval boundary and validation requirements are in `p1-audit/RESIDUAL-REVISION-DISPOSITION-APPROVAL-2026-12-22.md`.
+
+**Boundary:** This approval applies only to the migration review register. It does not change the canonical source register, canonical ledger, incident records, source records or revision history. It does not change D, A or P, allocate production IDs, generate target records, authorize migration, freeze schemas, merge a PR, release or publish. All 48 source-register status fields remain `NOT_REVIEWED / UNASSIGNED / PRESERVE_WITHOUT_CLASSIFICATION`. The nine event-date corrections remain separate.
+
+
+## Proposal package — 22 December 2026 (not maintainer decisions)
+
+### Incident target-ID allocation recommendation
+
+A separate proposal recommends one-time opaque UUIDv4 allocation for the 291 incident entities in a separately authorized all-or-nothing transaction. The exact IDs would be persisted in the committed identity crosswalk; all replays would reuse that manifest. This avoids deriving primary IDs from legacy incident strings, URLs, descriptions or row order. The architecture approval does not approve this specific allocation policy. Status: DESIGN POLICY APPROVED by maintainer 2026-12-22; zero IDs allocated.
+
+Document: `P1-V2-INCIDENT-TARGET-ID-ALLOCATION-POLICY-2026-12-22.md`.
+
+### Nine event-date correction representation recommendation
+
+A separate proposal recommends an explicit two-node `event_time` assertion chain for each of the nine source-reviewed corrections: original date assertion, then corrected date assertion superseding it. This yields 18 planned assertions and nine active corrected dates. The public-minimum effective dates remain unchanged and distinct from event dates. The proposal checker and synthetic tests are read-only and create no target records. Status: DESIGN POLICY APPROVED by maintainer 2026-12-22; no timing assertion IDs or target records generated.
+
+Document: `P1-V2-EVENT-DATE-CORRECTION-TIMING-ASSERTION-PROPOSAL-2026-12-22.md`.
+
+These two design policies are now approved by the maintainer. They do not approve any of the 50 field mappings, authorize actual ID allocation, generate target records, freeze schemas, execute migration, or authorize production writes. D=666, P=616 through Dec 21 (cumulative history PARTIAL), and A=NOT_COMPUTED remain separate and unchanged.

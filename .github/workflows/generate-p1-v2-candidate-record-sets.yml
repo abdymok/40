@@ -1,0 +1,232 @@
+name: Generate P1 v2 candidate record sets (staging only)
+
+on:
+  push:
+    branches:
+      - p1-v2-schema-reconciled-2026-12-21
+    paths:
+      - fatality-ledger/p1-audit/EXECUTE-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY2-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY3-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY4-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY5-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - fatality-ledger/p1-audit/RETRY6-CANDIDATE-RECORD-GENERATION-2026-12-22.json
+      - tests/test_p1_v2_candidate_records_append_only_staging.py
+      - .github/workflows/generate-p1-v2-candidate-record-sets.yml
+      - tests/test_p1_v2_candidate_artifact_staging_transaction.py
+      - scripts/generate_p1_v2_migration_reports.py
+      - scripts/build_p1_v2_visualization_consumer_preview.py
+      - tests/test_p1_v2_visualization_consumer_preview.py
+      - scripts/extract_p1_v2_chronology_entries.py
+      - tests/test_p1_v2_chronology_source_extraction.py
+      - scripts/build_p1_v2_consumer_transport_feed.py
+      - tests/test_p1_v2_consumer_transport_feed.py
+      - fatality-ledger/consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json
+      - tests/test_p1_v2_migration_report_generation.py
+      - tests/test_p1_v2_candidate_migration_report_integration.py
+      - fatality-ledger/p1-audit/MIGRATION-LEGACY-CONSUMER-COMPATIBILITY-REPORT-2026-12-22.md
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p1-v2-candidate-record-generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the authorized migration branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install pinned schema validation dependency
+        run: python -m pip install --requirement requirements-v2-validation.txt
+
+      - name: Verify authorization and all four immutable identity manifests
+        env:
+          GITHUB_ACTOR: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_ACTOR" = "abdymok"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          control = json.loads(Path("fatality-ledger/p1-audit/RETRY6-CANDIDATE-RECORD-GENERATION-2026-12-22.json").read_text())
+          expected = {
+              "operation": "generate_p1_v2_candidate_record_sets",
+              "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
+              "authorized_at": "2026-12-22T12:01:12Z",
+              "authorized_by": "abdymok",
+              "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+              "source_blob_sha1": "d3d14459599ef778f5c869629a47695444918567",
+              "expected_counts": {
+                  "incidents": 291,
+                  "sources": 866,
+                  "revision_annotations": 375,
+                  "legacy_mappings": 1732
+              }
+          }
+          if control != expected:
+              raise SystemExit("Candidate-generation control does not match the exact maintainer authorization.")
+          paths = [
+              "fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/REVISION-ANNOTATION-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json",
+              "fatality-ledger/p1-audit/LEGACY-MAPPING-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json"
+          ]
+          for name in paths:
+              data = json.loads(Path(name).read_text())
+              if data.get("status") != "ALLOCATED":
+                  raise SystemExit(f"{name} is not ALLOCATED")
+          PY
+
+      - name: Verify exact approved frozen schema and DSL contract
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          freeze = json.loads(Path("fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json").read_text())
+          registry_path = "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json"
+          catalog_path = "fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json"
+          digest_path = "scripts/p1_v2_digest.py"
+          def blob(path):
+              raw = Path(path).read_bytes()
+              return hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+          if freeze.get("freeze_id") != "P1-V2-FREEZE-2026-12-22-01" or freeze.get("status") != "FROZEN":
+              raise SystemExit("Approved freeze manifest is not FROZEN")
+          registry = json.loads(Path(registry_path).read_text())
+          catalog = json.loads(Path(catalog_path).read_text())
+          if registry.get("status") != "FROZEN" or catalog.get("status") != "FROZEN":
+              raise SystemExit("Registry and transformation catalog must both be FROZEN")
+          if blob(registry_path) != freeze["registry"]["frozen_blob_sha"]:
+              raise SystemExit("Registry blob differs from the approved freeze snapshot")
+          if blob(catalog_path) != freeze["transformation_catalog"]["frozen_blob_sha"]:
+              raise SystemExit("Transformation catalog blob differs from the approved freeze snapshot")
+          if blob(digest_path) != freeze["digest_implementation"]["blob_sha"]:
+              raise SystemExit("Digest implementation differs from the approved freeze snapshot")
+          if len(freeze.get("schema_snapshot", {})) != 9:
+              raise SystemExit("Freeze manifest must pin exactly nine schemas")
+          for path, expected in freeze["schema_snapshot"].items():
+              if blob(path) != expected:
+                  raise SystemExit(f"Frozen schema blob mismatch: {path}")
+          if catalog.get("writer_count") != 29:
+              raise SystemExit("Frozen catalog must retain exactly 29 approved canonical writers")
+          print("Approved frozen contract verified: 9 schemas, registry, 29-writer catalog, digest implementation.")
+          PY
+
+      - name: Capture exact incident and source raw tokens
+        run: |
+          set -euo pipefail
+          python scripts/capture_p1_v2_incident_source_raw_values.py \
+            --json-out "$RUNNER_TEMP/incident-source-raw-capture.json"
+
+      - name: Capture exact revision raw tokens
+        run: |
+          set -euo pipefail
+          python scripts/capture_p1_v2_revision_raw_values.py \
+            --json-out "$RUNNER_TEMP/revision-raw-capture.json"
+
+      - name: Build and schema-validate candidate records (no production writes)
+        run: |
+          set -euo pipefail
+          git show e2b1390884c56db3f3708ede7a8ff8482d1af8f6:fatality-ledger/incidents.json > "$RUNNER_TEMP/incidents.json"
+          python scripts/build_p1_v2_candidate_record_sets.py \
+            --source "$RUNNER_TEMP/incidents.json" \
+            --incident-source-capture "$RUNNER_TEMP/incident-source-raw-capture.json" \
+            --revision-capture "$RUNNER_TEMP/revision-raw-capture.json" \
+            --output-dir "$RUNNER_TEMP/p1-v2-candidate-records" \
+            --recorded-by "$GITHUB_ACTOR"
+
+      - name: Run candidate population and invariant acceptance tests
+        env:
+          P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_record_sets.py'
+
+      - name: Extract and validate chronology source entries for the historical window
+        run: |
+          set -euo pipefail
+          python scripts/extract_p1_v2_chronology_entries.py \
+            --repo-root . \
+            --source-commit "$GITHUB_SHA" \
+            --date-from "2026-10-01" \
+            --date-through "2026-12-20" \
+            --output "$RUNNER_TEMP/p1-v2-candidate-records/chronology_entries.json"
+          python -m unittest discover -s tests -p 'test_p1_v2_chronology_source_extraction.py'
+
+      - name: Generate ten blocked migration reports against the candidate set
+        run: |
+          set -euo pipefail
+          python scripts/generate_p1_v2_migration_reports.py \
+            --repo-root . \
+            --audit-commit "$GITHUB_SHA" \
+            --output-dir "$RUNNER_TEMP/p1-v2-candidate-reports" \
+            --summary-out "$RUNNER_TEMP/p1-v2-candidate-reports/summary.json" \
+            --candidate-manifest "$RUNNER_TEMP/p1-v2-candidate-records/candidate-generation-manifest.json"
+
+      - name: Validate ten-report set with candidate-state annotation
+        env:
+          P1_V2_CANDIDATE_MANIFEST: ${{ runner.temp }}/p1-v2-candidate-records/candidate-generation-manifest.json
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_migration_report_integration.py'
+
+      - name: Build D/A/P-aware candidate consumer preview
+        run: |
+          set -euo pipefail
+          python scripts/build_p1_v2_visualization_consumer_preview.py \
+            --candidate-dir "$RUNNER_TEMP/p1-v2-candidate-records" \
+            --reports-dir "$RUNNER_TEMP/p1-v2-candidate-reports" \
+            --source-crosswalk "fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json" \
+            --output "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/p1-v2-shared-consumer-preview-0.1.0-proposed.json"
+
+      - name: Test D/A/P-aware candidate consumer preview
+        env:
+          P1_V2_CANDIDATE_DIR: ${{ runner.temp }}/p1-v2-candidate-records
+          P1_V2_REPORTS_DIR: ${{ runner.temp }}/p1-v2-candidate-reports
+        run: python -m unittest discover -s tests -p 'test_p1_v2_visualization_consumer_preview.py'
+
+      - name: Rebuild pinned consumer transport feed
+        run: |
+          set -euo pipefail
+          python scripts/build_p1_v2_consumer_transport_feed.py \
+            --repo-root . \
+            --output "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/p1-v2-consumer-transport-0.1.0-proposed.json"
+
+      - name: Test pinned consumer transport feed
+        run: python -m unittest discover -s tests -p 'test_p1_v2_consumer_transport_feed.py'
+
+      - name: Bundle candidate records, reports and consumer preview for review
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/p1-v2-candidate-bundle/records" "$RUNNER_TEMP/p1-v2-candidate-bundle/reports" "$RUNNER_TEMP/p1-v2-candidate-bundle/consumer-preview"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-records/." "$RUNNER_TEMP/p1-v2-candidate-bundle/records/"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-reports/." "$RUNNER_TEMP/p1-v2-candidate-bundle/reports/"
+          cp -a "$RUNNER_TEMP/p1-v2-candidate-consumer-preview/." "$RUNNER_TEMP/p1-v2-candidate-bundle/consumer-preview/"
+
+      - name: Exercise candidate bundle in isolated append-only SQLite staging prototype
+        env:
+          P1_V2_CANDIDATE_BUNDLE_DIR: ${{ runner.temp }}/p1-v2-candidate-bundle
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_artifact_staging_transaction.py'
+
+      - name: Append all candidate records to isolated append-only staging store
+        env:
+          P1_V2_CANDIDATE_BUNDLE_DIR: ${{ runner.temp }}/p1-v2-candidate-bundle
+        run: python -m unittest discover -s tests -p 'test_p1_v2_candidate_records_append_only_staging.py'
+
+      - name: Upload candidate records and blocked migration reports (not production)
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-candidate-records-and-reports-2026-12-22
+          path: ${{ runner.temp }}/p1-v2-candidate-bundle/
+          if-no-files-found: error
+          retention-days: 30

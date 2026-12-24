@@ -21,3 +21,8 @@ Structural validation after repair:
 - no source data or published totals changed
 
 This was an audit-artifact repair only.
+
+
+## 22 December 2026 — current-main checkpoint extension
+
+The 21 December predecessor inventory is preserved unchanged at 223 rows. A separate migration-audit extension, `P-CHECKPOINT-INVENTORY-2026-12-22.csv`, contains 227 rows: 23 checkpoint anchors, 203 transition rows and one correction row. Four rows were added for P610 and P616 (two checkpoint anchors and two transitions). The corresponding six-row `P-609-616-CROSSWALK-2026-12-22.csv` contains five accepted incident components totaling +7 deaths and one explicit excluded disputed Sloviansk third-death claim. No canonical incident, public page or D/A/P value was changed by creating these audit artifacts.

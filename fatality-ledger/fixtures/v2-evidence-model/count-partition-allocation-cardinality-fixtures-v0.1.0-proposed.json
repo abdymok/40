@@ -1,0 +1,72 @@
+{
+  "fixture_pack": "count-partition-allocation-cardinality-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Ten Decision 148 scenarios. Expected outcomes are not test results. Pairwise non-overlap, cross-partition uniqueness, component quantity derivation, allocation arithmetic, D=0 snapshot verification and A projection require semantic validation.",
+  "fixtures": [
+    {
+      "fixture_id": "PART-001",
+      "scenario": "confirmed_complete_partition_units_and_cohort",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Evidence establishes pairwise-disjoint unit and cohort components whose derived total equals the pinned D snapshot."
+    },
+    {
+      "fixture_id": "PART-002",
+      "scenario": "different_ids_but_overlap_unproven",
+      "expected_outcome": "BLOCK",
+      "acceptance_criterion": "Different unit/cohort IDs do not prove distinct deaths; unresolved overlap blocks partition confirmation."
+    },
+    {
+      "fixture_id": "PART-003",
+      "scenario": "duplicate_component_reference",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A unit or cohort repeated within the combined component set is rejected."
+    },
+    {
+      "fixture_id": "PART-004",
+      "scenario": "component_in_two_active_partitions",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A component cannot belong to two concurrent current non-superseded partitions for the same incident."
+    },
+    {
+      "fixture_id": "PART-005",
+      "scenario": "incomplete_partition_remainder",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Supported components do not exceed known D; remainder is derived and never materialized as a unit, cohort or allocation."
+    },
+    {
+      "fixture_id": "PART-006",
+      "scenario": "complete_partition_does_not_equal_D",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A confirmed complete partition whose component total differs from D is rejected."
+    },
+    {
+      "fixture_id": "PART-007",
+      "scenario": "scope_decision_partition_binding",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Scope decision references one partition and the documented-deaths snapshot matches it."
+    },
+    {
+      "fixture_id": "PART-008",
+      "scenario": "allocation_duplicate_or_outside_partition",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Allocation cannot repeat a component or reference a component outside its bound partition."
+    },
+    {
+      "fixture_id": "PART-009",
+      "scenario": "cohort_split_across_dispositions",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A cohort is indivisible; different dispositions require evidence-backed successor cohorts and partition."
+    },
+    {
+      "fixture_id": "PART-010",
+      "scenario": "valid_D_zero_partition_and_empty_allocation",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Evidence-backed D=0 snapshot has an empty confirmed complete partition and empty complete allocation list; A=0 follows only from the adjudicated decision."
+    }
+  ]
+}

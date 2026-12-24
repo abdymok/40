@@ -1,0 +1,324 @@
+{
+  "fixture_pack": "source-relationship-assessment-identity-schema",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Source relationship and assessment records are exercised in this pack. Incident identity merge/split records are maintained in the separate incident-identity-contract fixture pack so unresolved external incident-history references are not misrepresented as locally resolved.",
+  "fixtures": [
+    {
+      "fixture_id": "SRAI-001",
+      "scenario": "source_relationship_valid_directional_derivation",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A supported derived_from relationship uses an evidenced direction and exact source/version references.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source-2",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Synthetic preserved wording 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "derived_from",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Synthetic source relationship evidence.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "SRAI-002",
+      "scenario": "source_relationship_self_reference_or_invalid_direction",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A source cannot relate to itself; shares_origin_with requires undirected direction and directional relationship types cannot use undirected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "relationship_type": "shares_origin_with",
+          "direction": "undirected",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Synthetic source relationship evidence.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "SRAI-003",
+      "scenario": "source_assessment_valid_scoped_dimension",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A qualitative authority/reliability/independence assessment names its dimension, explicit scope, rationale and evidence.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service statements in Kyiv during December 2026.",
+          "assessment_conclusion": "The source consistently attributes official statements and preserves corrections within this scope.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Synthetic scoped assessment with explicit limitations.",
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "actor_synthetic",
+          "supersedes_assessment_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "SRAI-004",
+      "scenario": "source_assessment_collapsed_numeric_trust_score",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Numeric/ordinal trust scores or an invalid subject count for the dimension are rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source-1",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Reliability score: 5/5.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Synthetic scoped assessment with explicit limitations.",
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "actor_synthetic",
+          "supersedes_assessment_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "SRAI-005",
+      "scenario": "incident_identity_merge_with_lineage",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "An accepted merge preserves at least two predecessor incident identities and one successor with explicit evidence allocation.",
+      "record_payload_status": "BLOCKED_PENDING_EXPLICIT_CLAIM_EVIDENCE_ALLOCATION_CONTRACT"
+    },
+    {
+      "fixture_id": "SRAI-006",
+      "scenario": "incident_identity_split_without_allocation",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A split without claim/evidence allocation or explicit unallocated reasons is rejected.",
+      "record_payload_status": "BLOCKED_PENDING_EXPLICIT_CLAIM_EVIDENCE_ALLOCATION_CONTRACT"
+    }
+  ]
+}

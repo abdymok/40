@@ -1,0 +1,252 @@
+# V2 FIELD-LEVEL SPECIFICATION — TRANCHE 1 (PROPOSED)
+**Date:** 21 December 2026  
+**Branch:** `p1-v2-schema-reconciled-2026-12-21`  
+**Status:** PROPOSAL ONLY — NOT IMPLEMENTED OR APPROVED FOR PRODUCTION
+
+## Purpose and boundary
+
+This document converts approved Decisions 11–12 and 23–26, 33–35 into proposed field-level contracts for the source, source-version, claim, claim-source-link and claim-assessment record families. It is the first tranche of the field-level specification, not a claim that the full v2 schema is complete.
+
+No canonical records, source records, claims, assessments, sidecars, validators, exports or public pages are changed. No migration, merge or release is authorized. Existing D/A/P values and adjudications remain untouched.
+
+The contract is deliberately conservative: unknown values remain null or are represented by an explicit unresolved issue; no source snapshot, hash, locator, timestamp, actor or identity may be invented.
+
+## 1. Shared record envelope
+
+Every persisted v2 record in these families MUST contain:
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `schema_version` | string | yes | Literal `2.0` for this proposed schema release. |
+| `record_type` | string | yes | One of `source`, `source_version`, `claim`, `claim_source_link`, `claim_assessment`. |
+| type-specific ID | string | yes | Stable opaque UUID with the prefix specified below. |
+
+IDs are generated once, never derived from names, dates, row order, counts, URLs or other mutable content, and never reused. UUID text is lowercase canonical hyphenated form after the prefix. Records are append-only once referenced; corrections create new records/versions or explicit superseding records.
+
+Timestamps use RFC 3339 date-time with an explicit UTC offset only where the underlying evidence supports that precision and offset. Date-only source dates remain date-only strings. Unknown timestamps are null, not guessed. A timestamp describing a system action must not be substituted for a source publication or event time.
+
+All reference arrays MUST contain unique IDs. Every reference MUST resolve to the correct record type in the same pinned dataset, unless it is explicitly represented as an unresolved migration exception. No dangling reference may be silently ignored.
+
+## 2. Source record — `record_type: source`
+
+**Identifier:** `source_id`, prefix `src_`.
+
+| Field | Type | Required | Rules |
+|---|---|---:|---|
+| `source_id` | string | yes | `src_` + canonical UUID. |
+| `original_url` | string or null | yes | Original URL as captured; null only if unavailable in legacy evidence. Do not normalize away the original value. |
+| `publisher` | string or null | yes | Publisher as recorded; unknown is null. |
+| `title` | string or null | yes | Available source title; no inferred title. |
+| `source_type` | string or null | yes | Descriptive type where known; null if not established. |
+| `language` | string or null | yes | BCP 47 language tag where known; otherwise null. |
+| `published_at` | string or null | yes | RFC 3339 timestamp only when supported; otherwise null. |
+| `published_date` | string or null | yes | ISO date where source supports date-only precision; otherwise null. Do not duplicate a timestamp's date as a separate asserted publication date unless the source itself supplies it. |
+| `current_version_id` | string or null | yes | `srcv_` reference to the designated current observed version; null if no version is established. |
+| `created_at` | string | yes | Ledger record-creation timestamp, distinct from publication/retrieval time. |
+| `created_by` | string or null | yes | Actor identifier if known; otherwise null with a linked governance issue where material. |
+
+Source records preserve stable source identity and original metadata. Changes to metadata or source representation MUST NOT overwrite a referenced source record; create a new source version and preserve lineage.
+
+## 3. Source-version record — `record_type: source_version`
+
+**Identifier:** `source_version_id`, prefix `srcv_`.
+
+| Field | Type | Required | Rules |
+|---|---|---:|---|
+| `source_version_id` | string | yes | `srcv_` + canonical UUID. |
+| `source_id` | string | yes | Existing `src_` reference. |
+| `observed_at` | string or null | yes | Retrieval/observation timestamp; null if not recorded. Never substitute migration time. |
+| `source_condition` | array of strings | yes | Unique values from `available`, `inaccessible`, `removed`, `corrected`, `retracted`, `archived`. Empty only when condition genuinely unrecorded; explain material unknown through issue record. Multiple conditions may coexist. |
+| `preserved_wording` | string or null | yes | Exact wording only where preserved; null if not captured. |
+| `preserved_copy_ref` | string or null | yes | Exact archive/object reference if actually retained; otherwise null. |
+| `content_hash` | string or null | yes | Hash plus algorithm in `content_hash_algorithm`; only if computed from the retained bytes. |
+| `content_hash_algorithm` | string or null | yes | Algorithm name only when hash exists; both fields null together otherwise. |
+| `supersedes_source_version_id` | string or null | yes | Prior version of the same source, if this is a correction/new observation. |
+| `recorded_at` | string | yes | Ledger recording timestamp, distinct from `observed_at`. |
+| `recorded_by` | string or null | yes | Actor identifier if known. |
+
+A source version is immutable. A later correction, retraction or observation creates another version. `archived` records existence of a preserved copy and does not imply publisher availability or reliability. `inaccessible` does not imply `removed`; neither implies `retracted`.
+
+## 4. Claim record — `record_type: claim`
+
+**Identifier:** `claim_id`, prefix `clm_`.
+
+| Field | Type | Required | Rules |
+|---|---|---:|---|
+| `claim_id` | string | yes | `clm_` + canonical UUID. |
+| `incident_id` | string or null | yes | Existing incident ID when claim is incident-specific; null only for a genuinely non-incident proposition. |
+| `proposition_type` | string | yes | Controlled vocabulary: `death`, `quantity`, `identity`, `event_date`, `incident_attribution`, `other`. |
+| `proposition` | string | yes | One atomic, clearly worded proposition. Do not combine independently assessable claims. |
+| `subject_ref` | string or null | yes | Existing fatality-unit/cohort/incident reference when applicable; null when not established. |
+| `created_at` | string | yes | Ledger creation timestamp. |
+| `created_by` | string or null | yes | Actor identifier if known. |
+| `supersedes_claim_id` | string or null | yes | Explicit prior claim replaced for current use; must be same proposition lineage and acyclic. |
+
+Claim records state propositions, not whether they are accepted. Do not place an assessment status on the immutable claim record. Contradictory propositions remain separate claims and may be linked through assessments/issues; do not average or silently select them.
+
+## 5. Claim-source-link record — `record_type: claim_source_link`
+
+**Identifier:** `claim_source_link_id`, prefix `csl_`.
+
+| Field | Type | Required | Rules |
+|---|---|---:|---|
+| `claim_source_link_id` | string | yes | `csl_` + canonical UUID. |
+| `claim_id` | string | yes | Existing `clm_` reference. |
+| `source_version_id` | string | yes | Exact `srcv_` version relied upon. |
+| `locator_type` | string | yes | `url_fragment`, `page`, `paragraph`, `timestamp`, `quotation`, `other`, or `not_available`. |
+| `locator_value` | string or null | yes | Exact locator when available; null only for `not_available`. |
+| `source_wording` | string or null | yes | Exact relevant wording when preserved; otherwise null. |
+| `link_role` | string | yes | `supports`, `contradicts`, or `contextualizes`. |
+| `created_at` | string | yes | Ledger creation timestamp. |
+| `created_by` | string or null | yes | Actor identifier if known. |
+
+A claim may have multiple links; a source version may support multiple claims. A link identifies what the source is being used to say about the proposition; it does not itself determine claim status or scope allocation. Missing locator precision is explicit, never fabricated.
+
+## 6. Claim-assessment record — `record_type: claim_assessment`
+
+**Identifier:** `claim_assessment_id`, prefix `cas_`.
+
+| Field | Type | Required | Rules |
+|---|---|---:|---|
+| `claim_assessment_id` | string | yes | `cas_` + canonical UUID. |
+| `claim_id` | string | yes | Existing `clm_` reference. |
+| `status` | string | yes | `supported`, `disputed`, `superseded`, `unresolved`. |
+| `rationale` | string | yes | Explicit reasoning; not a bare status label. |
+| `evidence_link_ids` | array of strings | yes | One or more exact `csl_` references relevant to the assessment. Empty only for a documented procedural reassessment with no new evidence; such cases require an issue explaining why. |
+| `assessed_at` | string | yes | Assessment timestamp with supported precision/offset. |
+| `assessed_by` | string or null | yes | Reviewer/actor identifier; null only where legacy provenance is absent and explicitly flagged. |
+| `supersedes_assessment_id` | string or null | yes | Prior assessment for the same claim; null for first assessment. |
+| `supersedes_claim_id` | string or null | yes | Claim supersession is separate from assessment supersession; normally null and populated only when this assessment records the explicit relationship. |
+
+Assessment history is append-only. A new assessment supersedes the prior assessment record but does not delete it. Claim supersession and assessment supersession are separate relationships. The current assessment is the unique terminal assessment in a valid chain; branching or cycles are invalid. Source condition never mechanically sets claim assessment status.
+
+An assessment MUST NOT allocate deaths, alter incident attribution, change D, accepted allocations, A or historical/public P. Any scope change requires a separate explicit scope decision; any public correction requires its own evidenced P transition.
+
+## 7. Cross-record constraints and validation
+
+1. IDs are unique within the dataset and have the correct prefix and UUID syntax.
+2. `schema_version` and `record_type` are present and agree with the record schema.
+3. All references resolve to the expected record type; no cross-type substitution.
+4. `source.current_version_id`, when non-null, resolves to a version belonging to that source.
+5. A source version's `supersedes_source_version_id`, when non-null, resolves to a version of the same source; no cycles or branching current-version lineage.
+6. A claim-source link resolves to one claim and one exact source version.
+7. A claim assessment resolves to one claim and only links belonging to that claim.
+8. Claim and assessment supersession chains are acyclic and have no ambiguous current terminal.
+9. No source condition implies claim status; no claim status implies scope disposition.
+10. No assessment operation changes D, A or P.
+11. All timestamps pass RFC 3339 validation where timestamp precision is asserted; date-only fields pass ISO date validation.
+12. Nulls are permitted only where specified above. An empty string is not a substitute for unknown/null.
+13. Immutable referenced records are not updated in place; changes append a version/assessment or an explicit superseding record.
+14. Every unresolved material reference, missing actor, missing locator or unsupported historical value is represented in the issue/exception register rather than silently repaired.
+
+## 8. Open decisions before this tranche can be marked fully specified
+
+The following require explicit maintainer resolution before a JSON Schema file or validator is frozen:
+
+- Whether `source_type` is a controlled enum or extensible string and its vocabulary.
+- Whether `source_condition` empty array is permitted for legacy rows, and how multi-condition combinations are constrained.
+- Whether `preserved_wording` is stored inline or only as a pointer for size/privacy reasons.
+- Exact supported hash algorithms and whether hashes are computed only at ingestion or also on later verification.
+- The approved claim proposition vocabulary beyond the initial categories listed here.
+- Whether a claim may have multiple subjects or must be split into atomic claims with one subject.
+- Locator vocabulary extension rules and treatment of unstable URLs.
+- Whether assessments may cite an issue record as well as claim-source links.
+- Actor identifier namespace and handling of historical unattributed assessments.
+- Whether a source may have multiple concurrent observed versions without a single current pointer.
+- Exact current-projection derivation and concurrency/write-order controls.
+
+These are real design decisions, not permission to invent defaults. Until resolved, the affected fields remain provisional and Decision 32 remains FAIL / NOT YET COMPLETE.
+
+## 9. Explicit non-actions
+
+This tranche does not implement JSON Schema, create production JSONL sidecars, assign production IDs, populate records, reclassify sources/claims, adjudicate scope, calculate or certify A, reconstruct P, change D/A/P, modify validators, migrate legacy data, merge PR #384 or publish outputs.
+
+
+## 10. Evidence-model resolution proposal
+
+The remaining source, source-version, claim, claim-source-link and claim-assessment design questions have been consolidated into a decision-ready proposal:
+
+- [P1 v2 evidence-model resolution proposal](P1-V2-EVIDENCE-MODEL-RESOLUTION-PROPOSAL-2026-12-21.md)
+
+It addresses source/content-version versus observation identity, condition history, preservation and hashing, controlled vocabularies, claim atomicity, exact locators, assessment sufficiency and proposed fixtures. This is not yet approved as a field-level contract. The separate source-observation record family is explicitly flagged as a structural choice requiring approval; it has not been added to the schema.
+
+
+## 11. Approved source-observation record family — next-revision contract
+
+The maintainer approved a distinct `source_observation` record family on 21 December 2026. This section is the normative design direction for the next proposed field-level revision; it is not a production schema or implementation authorization.
+
+### 11.1 Shared envelope amendment
+
+Add `source_observation` to the shared `record_type` vocabulary. Its stable identifier is `source_observation_id` with prefix `srcobs_`, followed by a canonical lowercase UUID. It is append-only and never reused.
+
+### 11.2 Source-observation record — `record_type: source_observation`
+
+| Field | Type | Required | Contract |
+|---|---|---:|---|
+| `source_observation_id` | string | yes | `srcobs_` + canonical UUID. |
+| `source_id` | string | yes | Existing `src_` reference. |
+| `observed_at` | string or null | yes | RFC 3339 timestamp with supported offset/precision; null only when historical time is unavailable. Never substitute migration or ledger-entry time. |
+| `observation_method` | string or null | yes | Controlled, versioned method code where known; null for unknown legacy method. Do not infer a browser, API or capture method. |
+| `outcome` | string | yes | One of `content_observed`, `metadata_only`, `inaccessible`, `removed_observed`, `capture_failed`, `condition_unresolved`. The code describes this observation, not a permanent source status. |
+| `source_condition` | array of strings | yes | Unique evidenced conditions from `available`, `inaccessible`, `removed`, `corrected`, `retracted`, `archived`; empty only for a legacy observation whose condition was not recorded. Material unknown requires an issue. |
+| `source_version_id` | string or null | yes | Existing `srcv_` reference when content identity is established; null for metadata-only, failed or unresolved observations. |
+| `attempt_reference` | string or null | yes | Existing log/capture reference where retained; never fabricate. |
+| `result_note` | string or null | yes | Factual short note about the observed result or failure; no unsupported explanation. |
+| `issue_refs` | array of strings | yes | Unique issue references for material failure, uncertainty or missing evidence; empty only when no material issue exists. |
+| `recorded_at` | string | yes | Ledger record-creation timestamp, distinct from `observed_at`. |
+| `recorded_by` | string or null | yes | Actor identifier where known; otherwise null with a governance issue where material. |
+
+### 11.3 Integrity and lifecycle rules
+
+1. Each observation belongs to exactly one source.
+2. One observation may link to zero or one source version. It MUST NOT link to a version belonging to another source.
+3. Multiple observations may link to the same source version when the content identity is established; each observation remains separately preserved.
+4. A new source version is created only when a distinct content/evidence state is established, not merely because another retrieval occurred.
+5. A failed or inaccessible capture is preserved as an observation; it does not create a source version or prove that the source was removed, retracted or corrected.
+6. `source_condition` is observation-scoped history. Do not overwrite earlier observations when conditions change. A version-level copy of condition data, if retained for compatibility, is non-authoritative and must be traceable to one or more observations.
+7. `source_version.observed_at` is provisional and must be removed or explicitly deprecated in the next revision; capture-event time is authoritative only on `source_observation.observed_at`.
+8. A source's `current_version_id` remains a convenience projection, not proof of current publisher availability. It may be null where no unique current version is established.
+9. Observation-method and outcome vocabularies require registry definitions, versioning and approval before JSON Schema is frozen.
+10. All observation and version references must resolve within the same pinned dataset; no dangling or cross-source reference is permitted.
+
+### 11.4 Required fixture additions
+
+Author synthetic fixtures for: repeated identical retrievals linked to one content version; changed content creating a successor version; failed capture with no version; metadata-only observation; inaccessible publisher with a retained archive; unresolved condition; cross-source version reference rejection; duplicate observation ID rejection; and observation chronology preserved without overwriting prior history. These are fixture requirements, not executed tests.
+
+No production observations or versions are created by this specification change.
+
+
+## 12. Approved evidence-model contracts — next-revision requirements
+
+The maintainer approved the evidence-model proposal in full on 21 December 2026. The following requirements are approved for incorporation into the next proposed tranche-1 revision. They supersede the corresponding open-design questions in §8, but do not remove the need for exact JSON Schema, vocabulary registry entries, synthetic fixtures and executable validation.
+
+### 12.1 Controlled vocabularies
+
+`source_type`, `proposition_type`, `locator_type`, source-observation method and source-observation outcome MUST use extensible, versioned controlled vocabularies. Each registry entry MUST include a stable code, definition, scope, examples or inclusion/exclusion notes, version, and approval/change reference. Validators MUST NOT silently accept an unregistered new code or silently rewrite an unknown legacy value. Unknown legacy values remain preserved verbatim in the migration exception/issue record until explicitly mapped.
+
+Initial proposition codes are `death`, `quantity`, `identity`, `event_date`, `incident_attribution`, `location`, `civilian_status`, and `other`. `other` requires an explanatory subtype or issue reference. The vocabulary classifies the proposition; it does not establish truth, civilian scope, or an A/P allocation.
+
+### 12.2 Source conditions and preservation
+
+Source conditions are observation-scoped, may coexist only where independently evidenced, and are append-only across observations. An empty condition array is allowed only for unobserved legacy condition data and means unknown, never available; a material unknown requires an issue. A new observation must carry at least one evidenced condition or an explicit unresolved-condition outcome with an issue.
+
+Preserve exact original wording where lawful and proportionate. Where inline preservation is unsuitable, retain an immutable access-controlled copy reference and a precise locator. Neither a normalized paraphrase nor a later reconstruction may be represented as original wording. `preserved_wording` and `preserved_copy_ref` may coexist.
+
+SHA-256 (`sha-256`) is the required baseline for new retained byte objects. Hash the exact retained bytes, record the algorithm, and keep both fields null when no retained bytes were hashed. A hash establishes byte identity only. Verification recomputes from retained bytes and records its own result/time without overwriting the original hash. Do not derive historical hashes from reconstructed text or hash a URL as if it were content.
+
+### 12.3 Claims, links and assessments
+
+Each claim contains one independently assessable proposition. Split independently disputable propositions into separate claims. Aggregate quantity claims must not be expanded into invented person identities. One claim-source link contains exactly one locator target and one evidentiary role (`supports`, `contradicts`, or `contextualizes`); distinct passages or roles require distinct link records. Locator types are controlled and versioned; `not_available` requires a null locator value and a reason/issue where material.
+
+A substantive claim assessment requires a reasoned rationale and one or more evidence-link references. The rationale addresses directness, specificity, provenance, independence, consistency and limitations as applicable. This is a qualitative reasoning checklist, not a numeric score or fixed source-count threshold. Issue references may supplement process context but do not replace evidence links. An empty evidence-link list is permitted only for a procedural reassessment adding no new evidence, with a linked issue and explanation.
+
+Assessment history is append-only. A current assessment may be projected only when the supersession chain is unambiguous. Competing current assessments are retained and flagged; timestamp order alone MUST NOT resolve them. Source condition or source status never mechanically changes claim assessment, and claim assessment never mechanically changes D, A or P.
+
+### 12.4 Fixture status
+
+The SRCV, CLM, CSL, CAS and VOC scenarios in the evidence-model proposal are approved expected scenarios for fixture authoring. SOBS scenarios are also approved. This approval does not mean fixture files exist or tests have run. Decision 32 remains FAIL / NOT YET COMPLETE until the complete field-level specification, JSON Schema, stable error catalogue, executable fixtures and test evidence are independently reviewed.
+
+
+## Decision 128 — approved next-revision contract (21 December 2026)
+
+The maintainer approved claim-only publication-time authority. The `published_at` and `published_date` fields shown in §2 above are retained here solely as historical proposal text and are **superseded for the next proposed tranche-1 revision**; they must not be carried into the canonical v2 `source` schema. Publication time is represented by a `publication_time` claim and a linked `timing_assertion`, supported by exact source-version claim-source links. Source-level display values, if needed, are read-only projections and never independent evidence. Conflicts remain unresolved/disputed rather than automatically selected. See `P1-V2-PUBLICATION-TIME-PROVENANCE-RESOLUTION-PROPOSAL-2026-12-21.md` for the full contract. This approval does not authorize production data changes, migration, validators, exports, public outputs, D/A/P changes, merge or release. Exact reference typing and projection schema remain to be specified before schema freeze.

@@ -1,0 +1,60 @@
+{
+  "fixture_pack": "publication-attempt-event-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Eight expected-outcome scenarios. These are not executed tests. Event sequence/state-machine rules, artifact authorization binding and atomic public-pointer behavior require semantic validation and runtime fault-injection tests.",
+  "fixtures": [
+    {
+      "fixture_id": "PUBA-001",
+      "scenario": "prepared_attempt_does_not_publish",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A prepared event preserves the old public release; staging and authorization checks alone do not change the public pointer."
+    },
+    {
+      "fixture_id": "PUBA-002",
+      "scenario": "committed_with_exact_authorization_and_digest",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Committed event has an authorized verification bound to exact action, series, checkpoint and artifact, plus durable release ID and commit time."
+    },
+    {
+      "fixture_id": "PUBA-003",
+      "scenario": "commit_without_authorization",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A committed event with null, denied, expired, revoked, out-of-scope or unverifiable authorization is rejected."
+    },
+    {
+      "fixture_id": "PUBA-004",
+      "scenario": "failed_attempt_changes_public_pointer",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Failed, aborted or ambiguous pre-commit events cannot claim a durable release or advance the current public pointer."
+    },
+    {
+      "fixture_id": "PUBA-005",
+      "scenario": "ambiguous_outcome_blind_retry",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Ambiguous outcome is quarantined; recovery reads durable state before retry and cannot assume commit or failure."
+    },
+    {
+      "fixture_id": "PUBA-006",
+      "scenario": "event_mutation_or_sequence_gap",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Prior attempt events are immutable; sequence and previous-event linkage must be continuous and stable."
+    },
+    {
+      "fixture_id": "PUBA-007",
+      "scenario": "authorization_for_different_artifact",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Authorization for a different checkpoint, release action, publication series or artifact digest does not authorize this commit."
+    },
+    {
+      "fixture_id": "PUBA-008",
+      "scenario": "post_commit_revocation_rewrites_history",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Later revocation cannot rewrite commit-time authorization; a response requires a new authorized review/correction/retraction event."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "freeze_id": "P1-V2-FREEZE-2026-12-22-01",
+  "status": "FROZEN",
+  "approved_on": "2026-12-22",
+  "approval": "Explicit maintainer approval in ChatGPT conversation on 2026-12-22",
+  "repository": "abdymok/40",
+  "pull_request": 384,
+  "branch": "p1-v2-schema-reconciled-2026-12-21",
+  "decision_document": "fatality-ledger/p1-audit/P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md",
+  "decision_snapshot_commit": "00f08ae2757a6d279d562962fad8c093e57c86d8",
+  "schema_snapshot": {
+    "fatality-ledger/schemas/p1-v2-core-evidence-records-1.0-proposed.schema.json": "c50d234529bbbd1c1a6094a2e7056870a02655fd",
+    "fatality-ledger/schemas/p1-v2-incident-identity-entity-1.0-proposed.schema.json": "29546ad8d49063c112377e3543fe3e7f129e5027",
+    "fatality-ledger/schemas/p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json": "9f254b68292ee60fd844e6306724a50c46203078",
+    "fatality-ledger/schemas/p1-v2-publication-attempt-1.0-proposed.schema.json": "be484c31f1a8b415b0c3b506893edf8a11b677fd",
+    "fatality-ledger/schemas/p1-v2-source-relationship-assessment-identity-1.0-proposed.schema.json": "98f67a60cc0847c73e82b042e9a40ee7aa395391",
+    "fatality-ledger/schemas/p1-v2-ten-migration-reports-1.0-proposed.schema.json": "8cb8baf9971f3073be9580425c51aa61a6209d81",
+    "fatality-ledger/schemas/p1-v2-tranche-three-governance-migration-records-1.0-proposed.schema.json": "49ab3a1850bb94f7296dc7c8ef044963f2ee99ca",
+    "fatality-ledger/schemas/p1-v2-tranche-two-ledger-records-1.0-proposed.schema.json": "edd462f7d6b070d4a4a5effa26f3748227782ec0",
+    "fatality-ledger/schemas/p1-v2-validation-run-report-1.0-proposed.schema.json": "d0d79b5234eedf716fd3249b9c7b9d9fe8b5f9a7"
+  },
+  "registry": {
+    "path": "fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json",
+    "pre_freeze_blob_sha": "7ca164f30f80cd3b0d8f582ef8dfa7999869453c",
+    "frozen_blob_sha": "55dab26b3bf4d52fe062ac7a3b6cd973eaf9997c",
+    "version": "0.1.0-proposed",
+    "governance_status": "FROZEN"
+  },
+  "transformation_catalog": {
+    "path": "fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json",
+    "pre_freeze_blob_sha": "2af6c374115a7891b0a79803cdb986778d627163",
+    "frozen_blob_sha": "6492d064652de4cba7884268378a15895101f76d",
+    "version": "0.1.0-proposed",
+    "governance_status": "FROZEN",
+    "approved_canonical_field_writers": 29,
+    "execution_status": "NOT_RUN"
+  },
+  "digest_implementation": {
+    "path": "scripts/p1_v2_digest.py",
+    "blob_sha": "cf4d3db5ac311e369a7a60a58b842f1d8d09e259",
+    "profile": "RFC8785-JCS-SHA256-v1"
+  },
+  "scope": {
+    "schema_registry_transformation_catalog_and_digest_contract": "FROZEN",
+    "schema_paths_and_ids_changed": false,
+    "semantic_schema_changes": false,
+    "source_versions_created": 0,
+    "claim_source_links_created": 0,
+    "ten_report_acceptance": "NOT_RUN",
+    "consumer_feeds_generated": false,
+    "production_data_mutated": false,
+    "canonical_ledger_mutated": false,
+    "public_export_changed": false,
+    "pull_request_merged": false,
+    "release_published": false
+  },
+  "change_control": "Any future schema or mapping change requires a new versioned file/catalog and a new freeze decision."
+}

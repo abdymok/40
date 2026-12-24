@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-PUBLIC-MINIMUM-SIGNED-TRANSITION-ARITHMETIC",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Numeric bounds, canonicalization, component references, unknown-residual representation, transition idempotency key, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "PSTA-001",
+      "expected": "PASS",
+      "category": "POSITIVE_ADDITION",
+      "description": "Predecessor 100 plus signed delta +7 produces successor 107.",
+      "value": null
+    },
+    {
+      "id": "PSTA-002",
+      "expected": "PASS",
+      "category": "NEGATIVE_WITHDRAWAL",
+      "description": "Predecessor 100 plus signed delta -12 produces successor 88.",
+      "value": null
+    },
+    {
+      "id": "PSTA-003",
+      "expected": "REJECT",
+      "category": "NEGATIVE_SUCCESSOR",
+      "description": "Withdrawal produces a negative successor public minimum.",
+      "value": null
+    },
+    {
+      "id": "PSTA-004",
+      "expected": "PASS",
+      "category": "COMPLETE_COMPONENT_RECONCILIATION",
+      "description": "Known complete component deltas sum exactly to the total delta.",
+      "value": null
+    },
+    {
+      "id": "PSTA-005",
+      "expected": "PASS",
+      "category": "PARTIAL_COMPOSITION_UNKNOWN_RESIDUAL",
+      "description": "Known component movement is preserved and residual component effect remains unknown.",
+      "value": null
+    },
+    {
+      "id": "PSTA-006",
+      "expected": "PASS",
+      "category": "ZERO_NET_REATTRIBUTION",
+      "description": "Offsetting component movements sum to zero and total P remains unchanged.",
+      "value": null
+    },
+    {
+      "id": "PSTA-007",
+      "expected": "PASS",
+      "category": "ZERO_DELTA_NO_CHANGE",
+      "description": "Zero total delta without component movements is classified as no change.",
+      "value": null
+    },
+    {
+      "id": "PSTA-008",
+      "expected": "REJECT",
+      "category": "NON_INTEGER_OR_MALFORMED_DELTA",
+      "description": "Fractional or malformed signed quantity is rejected.",
+      "value": null
+    },
+    {
+      "id": "PSTA-009",
+      "expected": "REJECT",
+      "category": "DUPLICATE_TRANSITION_APPLICATION",
+      "description": "Same transition is applied more than once to the same predecessor.",
+      "value": null
+    },
+    {
+      "id": "PSTA-010",
+      "expected": "REJECT",
+      "category": "SUCCESSOR_MISMATCH_OR_OVERFLOW",
+      "description": "Declared successor fails arithmetic invariant or exceeds supported integer bounds.",
+      "value": null
+    }
+  ]
+}

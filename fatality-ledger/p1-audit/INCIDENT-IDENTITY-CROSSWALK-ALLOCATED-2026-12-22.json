@@ -1,0 +1,2362 @@
+{
+  "manifest_id": "P1-V2-INCIDENT-IDENTITY-CROSSWALK",
+  "manifest_version": "0.1.0-proposed",
+  "status": "ALLOCATED",
+  "execution_status": "NOT_RUN",
+  "architecture": "self_contained_incident_entity",
+  "approval_scope": "proposal_schema_registry_resolver_and_crosswalk_skeleton_only",
+  "target_id_allocation_authorized": true,
+  "source_pin": {
+    "repository": "abdymok/40",
+    "commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+    "path": "fatality-ledger/incidents.json",
+    "blob_sha": "d3d14459599ef778f5c869629a47695444918567",
+    "identity_field_path": "/incident_id"
+  },
+  "source_record_count": 291,
+  "unique_legacy_identity_count": 291,
+  "target_incident_ids_allocated": 291,
+  "rows": [
+    {
+      "source_record_ordinal": 0,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_69a2ed0d-64d3-4438-a867-23958b1bec0a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 1,
+      "source_record_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-10-06-DOCTOR-ZIMIN-DRONE-CAR",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bfc37022-a653-43ce-84b3-719038978934",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 2,
+      "source_record_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
+      "legacy_incident_id": "UA-CHN-PRYLUKY-2026-10-07-RESIDENTIAL-MISSILE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_db58ec05-ef77-463c-82c2-8fa7b4c74e66",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 3,
+      "source_record_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-07-ATTACK",
+      "legacy_incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-07-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_efe5a53b-2779-4de2-93f6-9ea1ded8e43c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 4,
+      "source_record_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-DESNIANSKY-2026-10-07-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_dfcbde8b-067a-4a25-8bea-a2141db302db",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 5,
+      "source_record_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
+      "legacy_incident_id": "UA-DON-BILENKE-2026-10-08-FAB-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c1dc8ca2-cb52-4e0d-bca1-e3a5ff860402",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 6,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-08-FPV-CAR-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9ceaf7fe-f30b-41f8-9826-7e2010880104",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 7,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_290b92b3-bfde-42db-ac04-7baed0a7785a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 8,
+      "source_record_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
+      "legacy_incident_id": "UA-IFR-IVANO-FRANKIVSK-2026-10-08-DRONE-DEBRIS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_48064ad0-944c-4743-b56f-3772e28049af",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 9,
+      "source_record_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_14d3919c-ac20-443a-9d86-944c8e4a074f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 10,
+      "source_record_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-10-08-SHOP-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c4e5c48f-7546-4164-8d07-43b6d3f83929",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 11,
+      "source_record_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
+      "legacy_incident_id": "UA-DNE-SYNELNYKOVE-DISTRICT-2026-10-09-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d5a5f3dd-3599-4e94-a5a6-d340e79b8072",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 12,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-09-FPV-RESIDENTIAL-BUILDINGS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_52694835-c498-4b8c-b424-ac7c81671a6a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 13,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-09-GUIDED-BOMB-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3a117af6-74bd-4a30-8b81-39b85af16ac4",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 14,
+      "source_record_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-POKROVSKE-2026-10-10-DRONE-BOY",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9040b465-5413-4a05-8c69-ebd141b6c607",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 15,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-10-RESIDENTIAL-GLIDE-BOMBS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_30c48774-8726-463e-964b-1cd82213a74f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 16,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-11-ATTACK",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-11-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3dc66d9d-c4e1-4a6e-ba19-79da5dd1adbc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 17,
+      "source_record_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-2026-10-12-KHOLODNOGIRSKY-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d5505bd7-ace4-4e41-824e-76e87a77b4fd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 18,
+      "source_record_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
+      "legacy_incident_id": "UA-KYI-KYIV-DARNYTSKY-2026-10-12-RESIDENTIAL-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b1e67ec3-d72d-4aeb-bc05-a9976ed27060",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 19,
+      "source_record_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-13-EVENING-BALLISTIC",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9b0d03b4-b970-44eb-a673-87d01436fb3f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 20,
+      "source_record_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
+      "legacy_incident_id": "UA-KIR-KROPYVNYTSKYI-2026-10-14-DRONE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e3990a40-e574-4497-9fe2-6ad3579dabad",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 21,
+      "source_record_id": "UA-KYI-KYIV-2026-10-14-OVERNIGHT-STRIKES",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-14-OVERNIGHT-STRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_580b25b5-054a-46ce-b5ae-90c866afddd7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 22,
+      "source_record_id": "UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE",
+      "legacy_incident_id": "UA-VOL-LUTSK-2026-10-14-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d4331afc-76c8-42c5-8d2a-286002931ba8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 23,
+      "source_record_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-2026-10-16-MARKET-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ba3731a4-f0d2-4ce2-859e-10da6f65e6c3",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 24,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-17-PRIVATE-SECTOR-AIRSTRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_421c7332-d34a-4f02-8b53-6d29a932e43c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 25,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-17-RESIDENTIAL-AIRSTRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fccf753a-b505-428e-8682-f646274aa249",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 26,
+      "source_record_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-10-17-KORABELNY-DOUBLE-TAP",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d5266634-9d81-432d-8a5c-c54f678016ea",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 27,
+      "source_record_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
+      "legacy_incident_id": "UA-KHA-NOVA-VODOLAHA-2026-10-19-CENTRAL-PARK-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4cc1894e-9621-49ab-bc1f-16dbd74f09a0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 28,
+      "source_record_id": "UA-KYI-KYIV-2026-10-19-BALLISTIC",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-19-BALLISTIC",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e1024598-1c3a-4b26-8085-34da9d30768d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 29,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-20-HEATING-WORKERS",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-20-HEATING-WORKERS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2bdb952f-1d3e-4ab4-bcde-9e447d5d1078",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 30,
+      "source_record_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL",
+      "legacy_incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8cf233a1-dd85-45d0-9f3b-1ecba5cb21ec",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 31,
+      "source_record_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-CHE-UMAN-2026-10-21-PRIVATE-HOUSE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_376e211e-df04-4bff-8f13-1382d7ed915b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 32,
+      "source_record_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
+      "legacy_incident_id": "UA-DON-DRUZHKIVKA-2026-10-21-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_6cebd9c8-6423-44e7-b1bf-eb963e7fb61e",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 33,
+      "source_record_id": "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHA-KOROTYCH-2026-10-21-MASS-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_6cdacfd3-8c40-44ac-adee-a7325e53d0ef",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 34,
+      "source_record_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC",
+      "legacy_incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-10-21-BALLISTIC",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b7007011-29fc-4716-900c-0551b41e0f83",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 35,
+      "source_record_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE",
+      "legacy_incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-10-21-DRONE-HIGHRISE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d3dac8eb-cba4-49f4-9cf4-d53b0885b54b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 36,
+      "source_record_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
+      "legacy_incident_id": "UA-ZAP-KOMYSHUVAHA-SHCHASLYVE-2026-10-21-FPV-CAR-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c72a5f46-ffe8-4472-af72-d615c4e8d4d9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 37,
+      "source_record_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
+      "legacy_incident_id": "UA-ZAP-KUSHUHUM-2026-10-21-GUIDED-BOMB-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a30f7c8e-8627-47e3-86fb-e7ed992a0422",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 38,
+      "source_record_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-MARHANETS-2026-10-22-RESIDENTIAL-SHELLING",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_98963448-15dd-4640-9ef3-21fd3840b195",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 39,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-22-PRIVATE-SECTOR-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_513e27e7-ef69-45c5-8e10-b186daffc582",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 40,
+      "source_record_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
+      "legacy_incident_id": "UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4eee06d7-1df3-4512-85f0-1924c6a8709f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 41,
+      "source_record_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK",
+      "legacy_incident_id": "UA-KHA-LYMANIVKA-2026-10-22-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3bd0fd38-329a-4b68-8643-54e544878631",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 42,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-10-22-MISSILE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_52827941-683b-4b37-bbd2-da9f24f63072",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 43,
+      "source_record_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-CHE-CHERNIHIV-2026-10-23-ENTERPRISE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8d78d1fc-027d-49c7-8862-a4b1b4b15c60",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 44,
+      "source_record_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-10-23-CIVILIAN-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_19080f59-4fb7-45ab-a8fa-846e6dbc6c87",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 45,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-23-FAB-250-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_05a219ec-cf0f-4824-bfb5-f460efe5907b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 46,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-23-FAB-250-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1ee1725d-1d58-4c17-82fe-8f6436dec177",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 47,
+      "source_record_id": "UA-DNE-SYNELNYKOVE-2026-10-24-DRONE-STRIKE",
+      "legacy_incident_id": "UA-DNE-SYNELNYKOVE-2026-10-24-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4c66ef6b-61b0-44be-ade8-fbd85182b161",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 48,
+      "source_record_id": "UA-DON-YAROVA-2026-10-24-SHELLING",
+      "legacy_incident_id": "UA-DON-YAROVA-2026-10-24-SHELLING",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9f7b99cc-fb95-4430-aa76-0066b854f7a8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 49,
+      "source_record_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-10-24-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d0f7f6a4-b26a-4d21-85eb-2b4ba58be9d7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 50,
+      "source_record_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
+      "legacy_incident_id": "UA-KHA-LOZOVA-2026-10-24-WAREHOUSE-MISSILE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8dfb396c-7efe-454f-933e-ba5b900ed79b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 51,
+      "source_record_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
+      "legacy_incident_id": "UA-SUM-KONOTOP-2026-10-24-FARM-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_387bbc35-7f9d-4832-923d-92853c99e6eb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 52,
+      "source_record_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
+      "legacy_incident_id": "UA-DNE-DNIPROPETROVSK-2026-10-25-DTEK-DRIVER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c24ea335-3abe-4cc8-8be4-9d94d477512f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 53,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-26-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_46e0698d-82f5-4dc0-8570-1944efc7fac1",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 54,
+      "source_record_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-10-25-MINIBUS-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_f0b9e424-ddc1-4bed-a567-abfd26750593",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 55,
+      "source_record_id": "UA-DNE-PAVLOHRAD-2026-10-26-DTEK-MINER",
+      "legacy_incident_id": "UA-DNE-PAVLOHRAD-2026-10-26-DTEK-MINER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_645b192e-50fc-402d-9a30-848e211ebf2f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 56,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-10-27-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_95604a55-9084-4fa7-96ea-5a55f621b17c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 57,
+      "source_record_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK",
+      "legacy_incident_id": "UA-DON-SUKHANIVKA-2026-10-27-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_41d50818-780c-4358-99dc-bd1781562597",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 58,
+      "source_record_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES",
+      "legacy_incident_id": "UA-DON-YASNOHIRKA-2026-10-26-STRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b5bb0eeb-a905-4d1e-955e-8db888b398ca",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 59,
+      "source_record_id": "UA-KYI-KYIV-2026-10-26-ATTACK",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-26-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9f4785e9-7138-4e4f-b2e8-5d9ad806d49d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 60,
+      "source_record_id": "UA-DON-IVERSKE-2026-10-27-ATTACK",
+      "legacy_incident_id": "UA-DON-IVERSKE-2026-10-27-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_100da00c-c63a-4cd0-8faf-3186ae8cd2bc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 61,
+      "source_record_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
+      "legacy_incident_id": "UA-DON-NOVODONETSKE-2026-10-28-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_27fb2928-e4ce-459e-8d0e-c61da2978064",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 62,
+      "source_record_id": "UA-KHA-KHARKIV-OSNOVIANSKY-2026-10-28-DRONE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-OSNOVIANSKY-2026-10-28-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e7a5ed40-3ee4-4ad2-9e34-1afe2436199d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 63,
+      "source_record_id": "UA-CHN-CHERNIHIV-2026-10-29-CENTRAL-DRONE-STRIKE",
+      "legacy_incident_id": "UA-CHN-CHERNIHIV-2026-10-29-CENTRAL-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_34cd77c9-3baa-43d8-a07a-75c7458e2a95",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 64,
+      "source_record_id": "UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-10-29-RAILWAY-STATION-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2b3d38ca-56e4-4bad-9dfd-587b04ab21fb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 65,
+      "source_record_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-10-29-OTHER-ATTACK-59YO",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_5edc7512-e0ba-4853-a991-43bb0e368346",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 66,
+      "source_record_id": "UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-10-29-PUBLIC-HEALTH-INSTITUTION",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a8159d28-0557-433e-ab9a-7b58b17bd0f1",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 67,
+      "source_record_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-10-29-BALLISTIC-ATTACK-DNIPROVSKYI-FATALITY",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0e453fb8-ba66-492d-91b7-e9645d6b5f0d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 68,
+      "source_record_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING",
+      "legacy_incident_id": "UA-POL-KREMENCHUK-2026-10-29-APARTMENT-BUILDING",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a30e039b-0106-4494-942e-4f09d1edcdf8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 69,
+      "source_record_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-10-30-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2d108842-b538-4026-9edd-9769a520ae0f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 70,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-30-ATTACKS",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-30-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_847857d0-57b2-45a5-9d19-226ce98821fc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 71,
+      "source_record_id": "UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE",
+      "legacy_incident_id": "UA-SUM-SHOSTKA-2026-10-30-CIVILIAN-ENTERPRISE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1160ddd5-e6b6-4402-84c3-bc8056f02c8d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 72,
+      "source_record_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ORIKHIV-2026-10-30-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8db15345-99c6-4449-89d4-868b8df34cfc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 73,
+      "source_record_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
+      "legacy_incident_id": "UA-DNE-DNIPRO-DISTRICT-2026-10-31-OVERNIGHT-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_49d84f16-c4dd-4453-85b4-16c2b9c013e5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 74,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-10-31-ATTACK",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-10-31-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_653aaea4-ccc7-4ba8-9a60-7dfbd30b55bf",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 75,
+      "source_record_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
+      "legacy_incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-01-POLICE-VEHICLE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3d9e9177-6332-46f6-8da1-347fe2541016",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 76,
+      "source_record_id": "UA-DON-BILENKE-2026-11-02-FPV",
+      "legacy_incident_id": "UA-DON-BILENKE-2026-11-02-FPV",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_17b5d0e0-3a11-4895-8911-5edfa292f886",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 77,
+      "source_record_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
+      "legacy_incident_id": "UA-DON-DRUZHKIVKA-2026-11-02-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b9381939-8419-4631-aefc-2971a0c04363",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 78,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-02-FPV",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4de1af9c-181b-42e8-871e-05fcbaa2c994",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 79,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-02-AERIAL-BOMBS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e18efe08-d4fe-42ff-b32a-1b4974f12405",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 80,
+      "source_record_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-11-02-GUIDED-BOMBS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9dfc333e-ebca-40cd-8d6e-ef54ce63c0e6",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 81,
+      "source_record_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
+      "legacy_incident_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3ce9f11c-7246-4f93-b0d9-252785d7bd9d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 82,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-03-MORNING-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_99daa8a7-8dcd-44fd-abc8-ac2c8c8a97d0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 83,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-03-FPV-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-03-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_64486a4d-4e8a-46f3-b9ea-331ef59c541c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 84,
+      "source_record_id": "UA-DON-YASNOHIRKA-2026-11-03-FAB-STRIKE",
+      "legacy_incident_id": "UA-DON-YASNOHIRKA-2026-11-03-FAB-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_355a0a27-4ed4-4b2f-b0c3-d3859b3e7b7a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 85,
+      "source_record_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
+      "legacy_incident_id": "UA-KYI-HOTIV-2026-11-03-PRIVATE-HOUSE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_18fcb0d9-154b-479a-b579-8cfd6aaef58c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 86,
+      "source_record_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
+      "legacy_incident_id": "UA-DON-SERHIIVKA-2026-11-04-AIRSTRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d9bcd55b-3bd5-4852-bd0c-e708067c5d48",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 87,
+      "source_record_id": "UA-DON-YASNOHIRKA-2026-11-04-GUIDED-BOMBS",
+      "legacy_incident_id": "UA-DON-YASNOHIRKA-2026-11-04-GUIDED-BOMBS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d7ebb00d-633d-4469-adaa-0a78fc32d4fa",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 88,
+      "source_record_id": "UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK",
+      "legacy_incident_id": "UA-KHE-ANTONIVKA-2026-11-04-DRONE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a854eff7-ce03-49b4-89df-c9dfa99307c3",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 89,
+      "source_record_id": "UA-SUM-PUTYVL-2026-11-04-DRONE-STRIKE",
+      "legacy_incident_id": "UA-SUM-PUTYVL-2026-11-04-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0a8947af-5b89-4946-afe9-7463fe897c14",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 90,
+      "source_record_id": "UA-ZAP-BILENKE-2026-11-04-RSZO",
+      "legacy_incident_id": "UA-ZAP-BILENKE-2026-11-04-RSZO",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_838b99f4-fae3-4793-85d5-bf44ca5190b7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 91,
+      "source_record_id": "UA-ZAP-VILNIANSK-2026-11-04-RESIDENTIAL-DRONES",
+      "legacy_incident_id": "UA-ZAP-VILNIANSK-2026-11-04-RESIDENTIAL-DRONES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_50ba1f9c-4c91-41d5-9bfd-f8ce12b9882b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 92,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-05-FPV-CIVILIAN-CAR",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-05-FPV-CIVILIAN-CAR",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3b4f4fcd-d641-4c23-853c-d2ed70ad8ce6",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 93,
+      "source_record_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT",
+      "legacy_incident_id": "UA-KYI-BROVARY-DISTRICT-2026-11-06-OVERNIGHT",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d095b547-c6b2-4f08-8738-41458a174721",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 94,
+      "source_record_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK",
+      "legacy_incident_id": "UA-RIV-SARNY-DISTRICT-2026-11-06-DRONE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0d1d5757-dd3e-426a-bfb0-f817e684ddbe",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 95,
+      "source_record_id": "UA-DON-BILENKE-2026-11-07-GUIDED-BOMBS",
+      "legacy_incident_id": "UA-DON-BILENKE-2026-11-07-GUIDED-BOMBS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_80467327-a80c-4bd2-a507-afb17960a468",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 96,
+      "source_record_id": "UA-DON-DRUZHKIVKA-2026-11-07-GUIDED-BOMB",
+      "legacy_incident_id": "UA-DON-DRUZHKIVKA-2026-11-07-GUIDED-BOMB",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7f78c039-1433-4c8c-876c-0dea243c3973",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 97,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-07-ATTACK-CLUSTER",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-07-ATTACK-CLUSTER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a404bcbc-2d64-42d1-8a14-755d2d5a3b13",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 98,
+      "source_record_id": "UA-KHA-BEZRUKY-2026-11-07-FPV-CAR",
+      "legacy_incident_id": "UA-KHA-BEZRUKY-2026-11-07-FPV-CAR",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d6c4c322-b015-4c02-a02c-eb8a167d8d3f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 99,
+      "source_record_id": "UA-ODE-ODESA-2026-11-07-INFRASTRUCTURE-STRIKE",
+      "legacy_incident_id": "UA-ODE-ODESA-2026-11-07-INFRASTRUCTURE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_023c2be8-89f7-4411-b4b4-90700ef093d2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 100,
+      "source_record_id": "UA-SUM-LYPOVA-DOLYNA-2026-11-07-DRONE",
+      "legacy_incident_id": "UA-SUM-LYPOVA-DOLYNA-2026-11-07-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_493f3f6d-3579-4e79-bc83-d6d665aa428d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 101,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-08-SUBURB-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b776690f-312c-4813-a56b-59045768a9c5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 102,
+      "source_record_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-08-ATTACK",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-08-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_45323086-e3e1-4e85-b1b5-73efc9b38dbb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 103,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-09-ATTACKS",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-09-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fb281c5b-dbce-4d89-9b16-c3a351a729fd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 104,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-09-ATTACKS",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-09-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8e8308df-bd81-49fd-8e47-402211dbc100",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 105,
+      "source_record_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL",
+      "legacy_incident_id": "UA-KYI-VYSHHOROD-DISTRICT-2026-11-09-RESIDENTIAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_314429a8-aa1c-4148-b585-b3025dfec7e8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 106,
+      "source_record_id": "UA-ODE-ODESA-2026-11-09-FOOD-WAREHOUSE",
+      "legacy_incident_id": "UA-ODE-ODESA-2026-11-09-FOOD-WAREHOUSE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3025cb65-3ec3-439b-915a-8d3b9db6fba0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 107,
+      "source_record_id": "UA-VIN-LADYZHYN-2026-11-09-10-CIVILIAN-ENTERPRISE",
+      "legacy_incident_id": "UA-VIN-LADYZHYN-2026-11-09-10-CIVILIAN-ENTERPRISE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ec5c38c5-05d9-4588-b07b-8775cf84639c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 108,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-10-ATTACK-CLUSTER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d4531211-94c2-4543-b368-9d96153debfd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 109,
+      "source_record_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME",
+      "legacy_incident_id": "UA-DNE-MARGANETS-COMMUNITY-2026-11-10-DRONE-HOME",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_f9d11f91-77dc-4237-88dd-65d4e594bc57",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 110,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-10-ATTACKS",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-10-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8658ad62-4162-485b-95d2-cc3855d549ce",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 111,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-10-ATTACKS",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-10-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1f725362-2147-4803-98a3-3c6d02839ad6",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 112,
+      "source_record_id": "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-SALTIVSKY-2026-11-11-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bada21e3-18e5-4061-82fb-c908b738f6cb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 113,
+      "source_record_id": "UA-KYI-YAHOTYN-2026-11-11-INITIAL-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KYI-YAHOTYN-2026-11-11-INITIAL-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0151b43a-608a-4a6c-997e-7075b080e5c8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 114,
+      "source_record_id": "UA-KYI-YAHOTYN-2026-11-11-REPEAT-STRIKE-RESCUERS",
+      "legacy_incident_id": "UA-KYI-YAHOTYN-2026-11-11-REPEAT-STRIKE-RESCUERS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_933d1ad7-2f10-4ff2-ba72-0b507bf2db60",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 115,
+      "source_record_id": "UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
+      "legacy_incident_id": "UA-ODE-CHORNOMORSK-2026-11-11-MARKET",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a83e7362-15e0-4fef-b093-6d3211572078",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 116,
+      "source_record_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
+      "legacy_incident_id": "UA-DON-BILENKE-2026-11-12-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d3cbb11c-7621-473a-b619-add127aa7079",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 117,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-12-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_17bedc81-9a46-4939-aeeb-fb40896ba98d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 118,
+      "source_record_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-12-RESIDENTIAL-DRONE",
+      "legacy_incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-12-RESIDENTIAL-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_dcd4379e-5580-4a56-a6d1-e2751a73fa4f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 119,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-DISTRICT-2026-11-12-PASSENGER-BUS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4d3632ac-a0ae-4287-9cb7-5179cc9b4eaf",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 120,
+      "source_record_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
+      "legacy_incident_id": "UA-DON-YASNA-POLYANA-2026-11-13-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2c9f0940-e798-495b-918f-9f6f583183cf",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 121,
+      "source_record_id": "UA-KHE-ZOLOTA-BALKA-2026-11-13-DRONE-ATTACK",
+      "legacy_incident_id": "UA-KHE-ZOLOTA-BALKA-2026-11-13-DRONE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4caa432e-2050-44f8-9fc9-c9874f028858",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 122,
+      "source_record_id": "UA-ODE-ODESA-2026-11-13-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-ODE-ODESA-2026-11-13-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_95b24420-04bd-4f97-a668-30216b96ee15",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 123,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-13-PRIVATE-SECTOR-TEEN",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-13-PRIVATE-SECTOR-TEEN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ca6c1147-8450-4c9e-9d1d-db22163e6cd5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 124,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-INDUSTRIAL-FACILITY",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-INDUSTRIAL-FACILITY",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_08b7f93f-b954-4c4d-8ae2-4d73c49a937c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 125,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-13-RESIDENTIAL-RESCUER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d9baacce-0f55-4694-b4ae-719dea157efc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 126,
+      "source_record_id": "UA-CHN-MENA-2026-11-14-CRITICAL-INFRASTRUCTURE",
+      "legacy_incident_id": "UA-CHN-MENA-2026-11-14-CRITICAL-INFRASTRUCTURE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9a41bcc9-56a2-4af3-8aee-0f278811507a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 127,
+      "source_record_id": "UA-DNE-PAVLOHRAD-2026-11-14-MISSILE-STRIKE",
+      "legacy_incident_id": "UA-DNE-PAVLOHRAD-2026-11-14-MISSILE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a6a0b033-4c08-47ed-94aa-cacfd20552f0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 128,
+      "source_record_id": "UA-KHA-BOROVA-2026-11-14-STRIKE",
+      "legacy_incident_id": "UA-KHA-BOROVA-2026-11-14-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4f844bc2-5d89-4f8d-b12a-8466df8cb546",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 129,
+      "source_record_id": "UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS",
+      "legacy_incident_id": "UA-DON-DRUZHKIVKA-2026-11-15-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_278e3134-7121-43b5-b69f-f839b2312dc9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 130,
+      "source_record_id": "UA-DON-LVIVKA-2026-11-15-ATTACK",
+      "legacy_incident_id": "UA-DON-LVIVKA-2026-11-15-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_cd103fb0-1d43-41aa-a58e-84035ffe85ae",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 131,
+      "source_record_id": "UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE",
+      "legacy_incident_id": "UA-CHN-CHERNIHIV-2026-11-16-ENTERPRISE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7adc190d-42fe-4e50-a5b7-d57fa64723e7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 132,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-16-MORNING-ROAD-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8a17393d-e1fa-48eb-8796-5751a411f10e",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 133,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-16-UNIDENTIFIED-SECOND-DEATH",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-16-UNIDENTIFIED-SECOND-DEATH",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_6c4268fc-e3b2-4740-9445-044d3873d46e",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 134,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-16-ATTACK",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-16-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_674cb7a6-e4bb-478b-917d-b64bbb77beca",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 135,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-16-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_26499676-9d2f-4008-ac3e-6a6438e7cc5d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 136,
+      "source_record_id": "UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE",
+      "legacy_incident_id": "UA-KHA-BALAKLIIA-2026-11-16-CITY-CENTRE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_50e3bcf5-bcf0-475d-97b9-aa2edc2f080c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 137,
+      "source_record_id": "UA-KHE-KHERSON-2026-11-16-WATER-UTILITY-DRONE",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-11-16-WATER-UTILITY-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ac35c3a3-38a4-4d28-af2e-7fd587365cc2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 138,
+      "source_record_id": "UA-KHE-SADOVE-2026-11-16-MOPED-DRONE",
+      "legacy_incident_id": "UA-KHE-SADOVE-2026-11-16-MOPED-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bc2d5c37-db96-4a10-9c22-0d1a9249c160",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 139,
+      "source_record_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
+      "legacy_incident_id": "UA-KIR-SVITLOVODSK-2026-11-16-FOOD-PROCESSING-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9150268a-921b-4e73-9d8f-72831b9f3ad3",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 140,
+      "source_record_id": "UA-MYK-MYKOLAIV-2026-11-16-PORT-INDUSTRIAL-STRIKE",
+      "legacy_incident_id": "UA-MYK-MYKOLAIV-2026-11-16-PORT-INDUSTRIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c6bc858b-f92c-41a4-a5c8-9f6784b68878",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 141,
+      "source_record_id": "UA-ZAP-BILENKE-2026-11-16-FPV",
+      "legacy_incident_id": "UA-ZAP-BILENKE-2026-11-16-FPV",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e7322810-8fd2-470c-9e0b-95a563cabedc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 142,
+      "source_record_id": "UA-ZAP-KUSHUHUM-2026-11-16-FPV-70YO",
+      "legacy_incident_id": "UA-ZAP-KUSHUHUM-2026-11-16-FPV-70YO",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ca631904-9b16-4c01-8387-28bd62ea8163",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 143,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-KHORTYTSKY-2026-11-16-DRONE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-KHORTYTSKY-2026-11-16-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_444e4f7c-0d61-4fcd-ae3f-257ec305f31b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 144,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-16-FPV-CAR",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-KOSMICHNY-2026-11-16-FPV-CAR",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_94861cf6-56a6-48c0-945d-55ba8bedf030",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 145,
+      "source_record_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
+      "legacy_incident_id": "UA-DON-SHABELKIVKA-2026-11-16-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bc37442b-ac52-4e44-88b4-966fd8c24d97",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 146,
+      "source_record_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
+      "legacy_incident_id": "UA-DON-YASNOHIRKA-2026-11-16-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ef110f2a-f7c3-4a2e-8f93-6c39a6e0a396",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 147,
+      "source_record_id": "UA-KHA-CHERVONA-KHVYLIA-2026-11-17-DRONE",
+      "legacy_incident_id": "UA-KHA-CHERVONA-KHVYLIA-2026-11-17-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a35dea9a-4a18-43cf-8576-63b6287909c6",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 148,
+      "source_record_id": "UA-KHA-PLOSKE-2026-11-17-DRONE",
+      "legacy_incident_id": "UA-KHA-PLOSKE-2026-11-17-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_920b0c4a-f920-4296-98c8-baeaaaeb9727",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 149,
+      "source_record_id": "UA-KYI-KYIV-OBOLONSKY-2026-11-17-NONRESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-OBOLONSKY-2026-11-17-NONRESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3b85e13d-ae44-4d72-8ca0-51a881640d7f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 150,
+      "source_record_id": "UA-VIN-VINNYTSIA-2026-11-17-PARKING-LOT",
+      "legacy_incident_id": "UA-VIN-VINNYTSIA-2026-11-17-PARKING-LOT",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3a74835c-c457-4a50-99bf-34e6f47bf20f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 151,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-17-INDUSTRIAL-STRIKE-CLUSTER",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-17-INDUSTRIAL-STRIKE-CLUSTER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_5043d9af-d99c-49ef-a48f-08dc3e315207",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 152,
+      "source_record_id": "UA-ODE-ODESA-2026-11-18-CENTRAL-STRIKES",
+      "legacy_incident_id": "UA-ODE-ODESA-2026-11-18-CENTRAL-STRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7c5933f1-4af9-412e-8d5b-7151ef29ea93",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 153,
+      "source_record_id": "UA-ZAP-KUSHUHUM-2026-11-18-FPV-ATTACK",
+      "legacy_incident_id": "UA-ZAP-KUSHUHUM-2026-11-18-FPV-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_da3918ac-dab3-4e83-abed-e64d1f253e22",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 154,
+      "source_record_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK",
+      "legacy_incident_id": "UA-CHN-CHERNIHIV-REGION-2026-11-19-ENERGY-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_baa47684-5e1b-4018-99d7-bd21a18ddee1",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 155,
+      "source_record_id": "UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE",
+      "legacy_incident_id": "UA-KYI-HORENYCHI-2026-11-19-DRONE-HOUSE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_408d96e6-9d35-4130-8f49-8755d8543dff",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 156,
+      "source_record_id": "UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE",
+      "legacy_incident_id": "UA-KYI-KYIV-PODILSKY-2026-11-19-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_594f4772-1129-4057-8b86-67c564472cbd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 157,
+      "source_record_id": "UA-DNE-KRYVYI-RIH-2026-11-20-BALLISTIC-STRIKE",
+      "legacy_incident_id": "UA-DNE-KRYVYI-RIH-2026-11-20-BALLISTIC-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3a5eb829-faeb-43af-b395-ef525bbd16c4",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 158,
+      "source_record_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-11-20-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2ed8eaa0-7d77-445d-be03-84811e0a9177",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 159,
+      "source_record_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-11-20-BALLISTIC-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2a9282bb-43b8-4172-bd9e-60e9ed3386f0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 160,
+      "source_record_id": "UA-LVI-LVIV-SKNYLIV-2026-11-20-RAILWAY-STATION",
+      "legacy_incident_id": "UA-LVI-LVIV-SKNYLIV-2026-11-20-RAILWAY-STATION",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8f5a3651-7a19-4664-a811-216e48d4b567",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 161,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-REGION-2026-11-20-ATTACK-CLUSTER",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-REGION-2026-11-20-ATTACK-CLUSTER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fa0070cd-4c4e-4e2e-94eb-e9827dcad0cb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 162,
+      "source_record_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
+      "legacy_incident_id": "UA-DON-STEPANIIVKA-2026-11-21-CIVILIAN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_da39416f-ffbb-4a29-a11e-85f231a09075",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 163,
+      "source_record_id": "UA-DNE-DNIPRO-2026-11-22-ATTACKS-WOMAN",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-11-22-ATTACKS-WOMAN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_6b3fb74d-bbf3-4a8c-82c9-f81145a19e06",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 164,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-22-AIRSTRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0ca68ecf-469e-4b0d-8a03-69cfc694c10c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 165,
+      "source_record_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
+      "legacy_incident_id": "UA-KYI-BILA-TSERKVA-DISTRICT-2026-11-22-DRONE-HOUSE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a0b9ceeb-43bc-4a2d-b249-f7e57ed016c9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 166,
+      "source_record_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
+      "legacy_incident_id": "UA-KYI-DYMER-2026-11-22-RESIDENTIAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fa9569d4-2a1a-4b08-9d83-d513e08b0cf1",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 167,
+      "source_record_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
+      "legacy_incident_id": "UA-KYI-VYSHNEVE-2026-11-22-NOVUS-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d597e8c0-c38a-4e80-a7a8-4621a8cd64db",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 168,
+      "source_record_id": "UA-SUM-NOVOSLOBIDSKA-MAZIVKA-2026-11-22-DRONE-EXPLOSION",
+      "legacy_incident_id": "UA-SUM-NOVOSLOBIDSKA-MAZIVKA-2026-11-22-DRONE-EXPLOSION",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b5e664ed-0a45-4a80-8bb1-2ce993c58d6b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 169,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-ZAVODSKY-2026-11-22-ENTERPRISE-GUIDED-BOMB",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-ZAVODSKY-2026-11-22-ENTERPRISE-GUIDED-BOMB",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_53b574a3-35d7-4149-a8f4-97f4750f69a3",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 170,
+      "source_record_id": "UA-DNE-NIKOPOL-2026-11-23-ARTILLERY-45YO",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-2026-11-23-ARTILLERY-45YO",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a5dfeb4a-c23f-42ae-95e6-3a5fcb7cb911",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 171,
+      "source_record_id": "UA-DNE-NIKOPOL-2026-11-23-DRONE-ARTILLERY-62YO",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-2026-11-23-DRONE-ARTILLERY-62YO",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_734fdb14-c875-4bd6-933f-3014e235acac",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 172,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-23-EVACUATION-VEHICLE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-23-EVACUATION-VEHICLE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d8a1fe96-cfc1-4e04-a14d-3ab893c60b23",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 173,
+      "source_record_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE",
+      "legacy_incident_id": "UA-SUM-SEREDYNO-BUDSKA-2026-11-23-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4c3dcd9d-9363-4559-b6b7-b15d36b405f9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 174,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-23-PRIVATE-CLINIC",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-23-PRIVATE-CLINIC",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c0e88cf8-9f64-4bbc-99d8-84013c97d543",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 175,
+      "source_record_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
+      "legacy_incident_id": "UA-CHE-HORODNIA-2026-11-24-WOODWORKING-ENTERPRISE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c8d06152-8166-42d4-9b68-902d3ca75e97",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 176,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-24-OFF-DUTY-RESCUER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_79d7388b-8771-4823-a5f0-565de6fc715c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 177,
+      "source_record_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
+      "legacy_incident_id": "UA-ODE-ODESA-DISTRICT-2026-11-24-EVENING",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_680664ee-ad3a-460a-80ed-1c6cb82a9344",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 178,
+      "source_record_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
+      "legacy_incident_id": "UA-ODE-PODILSK-2026-11-24-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_64eece4e-6eb0-4661-8873-740584227901",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 179,
+      "source_record_id": "UA-SUM-SUMY-2026-11-24-CAR-FPV",
+      "legacy_incident_id": "UA-SUM-SUMY-2026-11-24-CAR-FPV",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_53d2b551-d740-4fdc-9675-b5e316cdc8c4",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 180,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-24-VOZNESENIVSKY-RESIDENTIAL",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-24-VOZNESENIVSKY-RESIDENTIAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_70bb0769-c160-408c-a331-447ff63bbe24",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 181,
+      "source_record_id": "UA-ZHY-KOROSTEN-2026-11-24-RAILWAY-STATION",
+      "legacy_incident_id": "UA-ZHY-KOROSTEN-2026-11-24-RAILWAY-STATION",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_84f7c31a-a07f-4e0b-b977-a692eedaef0d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 182,
+      "source_record_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
+      "legacy_incident_id": "UA-CHE-HORODNIA-2026-11-25-SAWMILL-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_877ef8f2-b3fd-4d26-b291-2d2a862e2336",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 183,
+      "source_record_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
+      "legacy_incident_id": "UA-DON-BYLBASIVKA-2026-11-25-POST-OFFICE-DRONE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c55e23a9-eacf-429c-b07b-013ab04c0e4c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 184,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-25-FAB-500-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fc52ee93-61d3-46e6-a9e6-dfc28e484902",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 185,
+      "source_record_id": "UA-KHA-DOVZHYK-2026-11-25-ROAD-ATTACK",
+      "legacy_incident_id": "UA-KHA-DOVZHYK-2026-11-25-ROAD-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e1667345-711d-4c82-af08-bd7dc7154817",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 186,
+      "source_record_id": "UA-KHA-FEDORIVKA-2026-11-25-PASSENGER-BUS",
+      "legacy_incident_id": "UA-KHA-FEDORIVKA-2026-11-25-PASSENGER-BUS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_5ed5cb95-5bd1-4d0e-b584-88183c5a6ca9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 187,
+      "source_record_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
+      "legacy_incident_id": "UA-KHA-MASLII-2026-11-25-ROAD-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8882e042-282e-44f8-a1a5-329d4aef2811",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 188,
+      "source_record_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT",
+      "legacy_incident_id": "UA-KYI-BILA-TSERKVA-2026-11-25-OVERNIGHT",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_61a9c395-f28d-41f6-a4ea-c78cfb4158ba",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 189,
+      "source_record_id": "UA-ZHY-MALYN-2026-11-25-PARKING-AREA",
+      "legacy_incident_id": "UA-ZHY-MALYN-2026-11-25-PARKING-AREA",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d496a3e4-d582-4e6d-8997-9f833feccbf8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 190,
+      "source_record_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK",
+      "legacy_incident_id": "UA-DNE-KRYVYI-RIH-2026-11-26-27-JET-DRONE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7ea1ca1b-f290-4663-84b5-2a8387de6f2d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 191,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-11-26-FAB-250-STRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-11-26-FAB-250-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_38e5b4c1-e68e-4422-aef9-60b9b2d0415f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 192,
+      "source_record_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-KYIVSKY-2026-11-26-PRIVATE-HOUSE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_dfe09952-5b2c-4f5f-8814-ad2f780fca94",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 193,
+      "source_record_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL",
+      "legacy_incident_id": "UA-KHA-KHARKIV-NOVOBAVARSKY-2026-11-26-RESIDENTIAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_f58d1197-e4ae-4e8e-928b-969a74f93854",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 194,
+      "source_record_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHE-KOMYSHANY-2026-11-26-CIVILIAN-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fdb1a4e0-7ad0-4825-8a04-a606bd01ef5b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 195,
+      "source_record_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
+      "legacy_incident_id": "UA-ODE-ODESA-REGION-2026-11-26-OVERNIGHT-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_615f504b-a2ac-47a5-ab5c-577762bdac61",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 196,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-26-DNIPRO-DISTRICT-ATTACK",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-26-DNIPRO-DISTRICT-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_04775918-374d-4403-ae75-2692de72e9bd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 197,
+      "source_record_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-CHE-CHERNIHIV-2026-11-27-ENTERPRISE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fca51b56-43be-4e23-b1e9-d1495708dfb3",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 198,
+      "source_record_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
+      "legacy_incident_id": "UA-CHE-NIZHYN-2026-11-27-ENTERPRISE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1a4f5402-b557-4e0c-a856-212ba553b189",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 199,
+      "source_record_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-11-27-OVERNIGHT-RESIDENTIAL-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1c419bc8-27d1-4016-8ba4-99bb7b3494d4",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 200,
+      "source_record_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
+      "legacy_incident_id": "UA-SUM-KRASNOPILLIA-2026-11-27-GUIDED-BOMB-RESIDENTIAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_15550f14-d9d1-4b67-9563-8220dd05ff01",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 201,
+      "source_record_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE",
+      "legacy_incident_id": "UA-ZHY-MALYN-2026-11-27-BANKNOTE-FACTORY-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e8071f14-cb84-4a85-b77c-c86ba1ba3e83",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 202,
+      "source_record_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
+      "legacy_incident_id": "UA-KYI-KYIV-SOLOMIANSKY-2026-11-28-ADMIN-BUILDING-DEBRIS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7d8dd174-e970-4716-9955-a00032750b18",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 203,
+      "source_record_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-11-28-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_a2d0d37c-6496-4339-b532-47036e67cbe9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 204,
+      "source_record_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE",
+      "legacy_incident_id": "UA-DNP-DNIPRO-2026-11-29-POLIA-AVENUE-APARTMENT-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_de8977e5-f418-4f68-84e7-b740fa37dc5b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 205,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-11-29-SHOP-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_65fcbf94-3cad-4ba6-b61d-2df0a15ad315",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 206,
+      "source_record_id": "UA-ODE-ODESA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-ODE-ODESA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_be811dfa-edcb-43a7-9c11-9cabcc0be718",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 207,
+      "source_record_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK",
+      "legacy_incident_id": "UA-VIN-VINNYTSIA-REGION-2026-11-29-OVERNIGHT-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ecc629a0-45e1-49cd-9530-96ed0ce14ab7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 208,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-11-29-OVERNIGHT-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_ff46f352-dd46-4c1b-a7bc-11a80c67c529",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 209,
+      "source_record_id": "UA-DON-KRASNOTORKA-2026-11-30-CIVILIAN-CAR-DRONE-STRIKE",
+      "legacy_incident_id": "UA-DON-KRASNOTORKA-2026-11-30-CIVILIAN-CAR-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_05533f4f-8d79-4cc6-9522-1099e3f193fc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 210,
+      "source_record_id": "UA-KHA-CHUHUIV-2026-11-30-ENTERPRISE-STRIKE",
+      "legacy_incident_id": "UA-KHA-CHUHUIV-2026-11-30-ENTERPRISE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_87a88c71-f362-4642-926a-19572765a020",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 211,
+      "source_record_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
+      "legacy_incident_id": "UA-DNE-DNIPRO-2026-12-02-OFFICE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fe0d3ed5-db4f-41da-8ff2-6df8e9c614f8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 212,
+      "source_record_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS",
+      "legacy_incident_id": "UA-DNE-NIKOPOL-DISTRICT-2026-12-02-DRONE-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7f40a6ba-d621-4a02-b714-a41c31f09862",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 213,
+      "source_record_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-12-01-KORABELNY-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_688ab36f-5296-44fe-9136-b845d2690ecb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 214,
+      "source_record_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-12-01-COMBINED-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b5d72ef9-9959-4563-a54a-9928075db825",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 215,
+      "source_record_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-2026-12-02-BUS-STATION-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_b945d329-d8e8-49f0-acbe-da837111c191",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 216,
+      "source_record_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2b35043d-e242-4591-b692-84a23c5e064c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 217,
+      "source_record_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-DNIPROVSKY-2026-12-02-INFRASTRUCTURE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_005910dc-0304-47b1-8dc2-d140d05141b5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 218,
+      "source_record_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
+      "legacy_incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c1d0446c-5a09-47f1-8cc7-60743c7d2229",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 219,
+      "source_record_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-ROADWAY-DEBRIS-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_f3d7a049-acd9-481a-b727-7204b9b64213",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 220,
+      "source_record_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-SHEVCHENKIVSKY-2026-12-02-NATIONAL-OPERA-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_47b898da-c5cf-48d0-b996-52e75a28812c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 221,
+      "source_record_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-02-RESIDENTIAL-DEBRIS-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_17a0a491-823c-4982-a9c9-c92cda52ef59",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 222,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-02-STRIKE-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2024a95b-14b7-4342-961d-aa93946bd4fa",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 223,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-OLEKSANDRIVSKY-2026-12-02-PRIVATE-SECTOR-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-OLEKSANDRIVSKY-2026-12-02-PRIVATE-SECTOR-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c7e7f3ae-eb94-482a-afd5-44465675d450",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 224,
+      "source_record_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_5aa3e532-973c-4c6d-90f7-38123afc6e47",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 225,
+      "source_record_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
+      "legacy_incident_id": "UA-KYI-KYIV-OBOLON-2026-12-03-OASIS-SHOPPING-CENTRE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_691d543d-c6d6-4a65-a328-42a4b228086f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 226,
+      "source_record_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
+      "legacy_incident_id": "UA-ZAP-NOVOOLEKSANDRIVKA-2026-12-03-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_25cbcbbb-9d28-4bbc-bce6-77bee3f920d0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 227,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-04-UTILITY-VEHICLE-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c1245f1e-1215-4c80-8cff-f95afbd769b2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 228,
+      "source_record_id": "UA-KHA-MEREFA-2026-12-04-ATTACKS-TWO-KILLED",
+      "legacy_incident_id": "UA-KHA-MEREFA-2026-12-04-ATTACKS-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_0a232d37-928d-40c4-8b07-45c67c631852",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 229,
+      "source_record_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-12-04-EVENING-BALLISTIC-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_48e9f1e0-dad4-4f82-9abb-05b6cfdce045",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 230,
+      "source_record_id": "UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE",
+      "legacy_incident_id": "UA-POL-KREMENCHUK-2026-12-04-ROAD-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_876b293c-209c-467a-8792-d3e22329f47c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 231,
+      "source_record_id": "UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE",
+      "legacy_incident_id": "UA-SUM-SHALYHYNE-2026-12-04-CYCLIST-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4c4fbd44-b372-4ac1-9a20-014385f4650c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 232,
+      "source_record_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_aa7fcf14-de45-4f0a-9130-d5fb9880200b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 233,
+      "source_record_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
+      "legacy_incident_id": "UA-KHM-KHMELNYTSKY-DISTRICT-2026-12-05-RESIDENTIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_67d97c17-ec5a-4196-9aeb-90d973d28ed8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 234,
+      "source_record_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
+      "legacy_incident_id": "UA-RIV-KVASYLIV-2026-12-05-PRIVATE-HOUSEHOLD-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_61b21431-f086-4dff-bd3a-3e611ea779d2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 235,
+      "source_record_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE",
+      "legacy_incident_id": "UA-RIV-RIVNE-2026-12-05-SERVICE-CENTRE-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_59bc2778-c0a4-410d-b4e9-6dabf06d3bfc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 236,
+      "source_record_id": "UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER",
+      "legacy_incident_id": "UA-ZAP-BALABYNE-2026-12-05-FAB-3000-SHELTER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_cb10a685-27bc-499c-8ef4-bcbe192dd097",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 237,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-SHEVCHENKIVSKY-2026-12-05-RESIDENTIAL-STRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bccae65a-7b06-4d0c-b433-0ca48bcbcf4a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 238,
+      "source_record_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
+      "legacy_incident_id": "UA-DNE-KRYVYI-RIH-2026-12-07-APARTMENT-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_27754ece-0008-4a7c-a09d-ff7809212048",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 239,
+      "source_record_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR",
+      "legacy_incident_id": "UA-KHA-IZIUM-2026-12-07-GUIDED-AERIAL-BOMB-PRIVATE-RESIDENTIAL-SECTOR",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8dec0033-2f79-47c6-804d-087024773b17",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 240,
+      "source_record_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-REGION-2026-12-07-NAFTOGAZ-GAS-FACILITY-EMPLOYEE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_67f9da78-c378-4f20-8b09-1e292bc83ea2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 241,
+      "source_record_id": "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK",
+      "legacy_incident_id": "UA-VIN-VINNYTSIA-2026-12-08-CIVILIAN-INFRASTRUCTURE-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_764e0885-7e86-4c22-a360-ae1adef7722c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 242,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-08-REGIONAL-STRIKES-FATALITY",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-08-REGIONAL-STRIKES-FATALITY",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_c9526b93-b2a1-4057-b830-51a143bff826",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 243,
+      "source_record_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE",
+      "legacy_incident_id": "UA-CHN-CHERNIHIV-2026-12-09-SHOPPING-CENTRE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_32168ecf-d0d7-4f04-a3d3-0bbd3016c8ae",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 244,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_f33883fc-0d29-48ff-bdfc-45eba4801c3c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 245,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-09-FAB-250-RESIDENTIAL-AIRSTRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_bd52f8ab-e6ed-43af-80c5-00b45f80d0f9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 246,
+      "source_record_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
+      "legacy_incident_id": "UA-ZAP-KANIVSKE-2026-12-09-CIVILIAN-CAR-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2ddac01b-50e4-4324-96de-7b6ab4afc70e",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 247,
+      "source_record_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE",
+      "legacy_incident_id": "UA-SUM-KRASNOPILLIA-2026-12-10-CIVILIAN-CAR-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_5a252cfa-005c-4c6f-b910-6eb07d1d64e0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 248,
+      "source_record_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE",
+      "legacy_incident_id": "UA-KHE-VELYKOOLEKSANDRIVSKA-2026-12-11-FARM-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7c960c05-b438-4894-abc5-33fd8949b6ca",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 249,
+      "source_record_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED",
+      "legacy_incident_id": "UA-KYI-BUCHA-2026-12-11-ATTACK-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_30209465-2762-460a-8be0-b1ea6d77b7c2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 250,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_d00fcc4c-7607-4fff-b6d2-a9659739dbfb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 251,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-OLEKSANDRIVSKYI-MINIBUS-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-OLEKSANDRIVSKYI-MINIBUS-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_4b04be7d-12dc-41f5-a487-965f65dbe808",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 252,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-12-13-REGIONAL-STRIKE",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-12-13-REGIONAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7a081c32-7544-46d1-bd04-289ab03a5e9b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 253,
+      "source_record_id": "UA-DON-YASNOHIRKA-2026-12-13-REGIONAL-STRIKES",
+      "legacy_incident_id": "UA-DON-YASNOHIRKA-2026-12-13-REGIONAL-STRIKES",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1d08c748-b498-48f3-aee3-2881fe1c45d5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 254,
+      "source_record_id": "UA-DNP-DNIPRO-2026-12-14-ELECTRIC-LOCOMOTIVE-STRIKE",
+      "legacy_incident_id": "UA-DNP-DNIPRO-2026-12-14-ELECTRIC-LOCOMOTIVE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_89a859de-e745-42ef-af90-ff015babe6e9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 255,
+      "source_record_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE",
+      "legacy_incident_id": "UA-DNP-DNIPRO-2026-12-14-PRIVATE-ENTERPRISE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_9cfb37c7-7f8c-4b28-af77-8299c99dd2a0",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 256,
+      "source_record_id": "UA-DNP-DNIPRO-2026-12-14-RAILWAY-INFRASTRUCTURE-STRIKE",
+      "legacy_incident_id": "UA-DNP-DNIPRO-2026-12-14-RAILWAY-INFRASTRUCTURE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_174b1e4e-fa95-49b3-90bc-512c4487e1cb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 257,
+      "source_record_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE",
+      "legacy_incident_id": "UA-DNP-POKROVSKE-2026-12-14-PRIVATE-HOUSE-FPV-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_41413d5b-1f47-44d8-bdcf-3c059b07a72f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 258,
+      "source_record_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE",
+      "legacy_incident_id": "UA-SUM-RICHKY-2026-12-14-RESIDENTIAL-DRONE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e83895b1-e4ef-41b7-b008-59e03e2af7dd",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 259,
+      "source_record_id": "UA-DNP-DNIPRO-2026-12-15-CIVILIAN-STRIKE-WOMAN-KILLED",
+      "legacy_incident_id": "UA-DNP-DNIPRO-2026-12-15-CIVILIAN-STRIKE-WOMAN-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fb4298d6-755e-4250-b7ba-38fa543453b1",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 260,
+      "source_record_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE",
+      "legacy_incident_id": "UA-DNP-KAMIANSKE-2026-12-16-RAILWAY-INFRASTRUCTURE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7530dfd2-b63e-4518-86fc-a91a6035b18f",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 261,
+      "source_record_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER",
+      "legacy_incident_id": "UA-KHA-ZOLOCHIV-COMMUNITY-2026-12-15-FPV-AGRICULTURAL-WORKER",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_687e4752-bba3-4129-aa99-b137f9176ffc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 262,
+      "source_record_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
+      "legacy_incident_id": "UA-KYI-KYIV-2026-12-15-BALLISTIC-MISSILE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8ed1d422-2826-4ffe-b4e4-847b6706c648",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 263,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-15-GUIDED-BOMB-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_1703e123-dcc1-4e11-b727-8ebb8e80f3c2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 264,
+      "source_record_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE",
+      "legacy_incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-MISSILE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_251bd552-a5f9-47ab-a2c8-909956489603",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 265,
+      "source_record_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN",
+      "legacy_incident_id": "UA-KHA-KHARKIV-2026-12-16-KYIVSKYI-RESIDENTIAL-DRONE-85-YEAR-OLD-WOMAN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_308a7adf-e89e-4de2-974b-a7ad4cd9b172",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 266,
+      "source_record_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE",
+      "legacy_incident_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_516bac26-03bc-47c6-b3fd-eb9872e843d5",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 267,
+      "source_record_id": "UA-POL-LUBNY-2026-12-16-DRONE-STRIKE-CAR-TWO-KILLED",
+      "legacy_incident_id": "UA-POL-LUBNY-2026-12-16-DRONE-STRIKE-CAR-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_14d4fc4a-7400-4734-bb2f-2a7d256bbd65",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 268,
+      "source_record_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE",
+      "legacy_incident_id": "UA-ZAP-MARIIVKA-2026-12-16-PRIVATE-HOUSE-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_310b961d-3517-41fc-9515-34fa65ac75a6",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 269,
+      "source_record_id": "UA-ZAP-STEPNE-2026-12-16-CIVILIAN-CAR-STRIKE-GIRL-KILLED",
+      "legacy_incident_id": "UA-ZAP-STEPNE-2026-12-16-CIVILIAN-CAR-STRIKE-GIRL-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e26cdf71-cb01-4968-9f8f-e8e314738feb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 270,
+      "source_record_id": "UA-ZAP-VESELIANKA-2026-12-16-ATTACK-WOMAN-KILLED",
+      "legacy_incident_id": "UA-ZAP-VESELIANKA-2026-12-16-ATTACK-WOMAN-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3b958806-db59-44b0-97ec-5a12a8dc1f76",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 271,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-16-DNIPROVSKY-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7190ee4b-4165-4133-9412-5c1becfaef19",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 272,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-17-ATTACK-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-17-ATTACK-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_2a15d6b4-86a7-4932-b4d3-c2326ab8c58a",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 273,
+      "source_record_id": "UA-DON-TROITSKE-2026-12-17-ATTACK-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-TROITSKE-2026-12-17-ATTACK-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_893f7062-b440-43bc-992f-1948899ff1d2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 274,
+      "source_record_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN",
+      "legacy_incident_id": "UA-KHA-PLOSKE-2026-12-17-ATTACK-86-YEAR-OLD-MAN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_3cc2ab36-f19a-4dad-9d84-9c08b32ca2f7",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 275,
+      "source_record_id": "UA-DON-KRAMATORSK-2026-12-18-ATTACK-TWO-KILLED",
+      "legacy_incident_id": "UA-DON-KRAMATORSK-2026-12-18-ATTACK-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_e27149d1-254e-44b5-a5b2-3a8502470e1c",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 276,
+      "source_record_id": "UA-DON-PRELESNE-2026-12-18-AIRSTRIKE-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-PRELESNE-2026-12-18-AIRSTRIKE-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_6dd8173a-13f8-4489-b87c-5066fb8755fb",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 277,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-18-ATTACK-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-18-ATTACK-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_92f636cc-1b48-44a2-bc28-62c83982ac30",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 278,
+      "source_record_id": "UA-SUMY-MYROPILLIA-2026-12-18-GUIDED-BOMB-TWO-KILLED",
+      "legacy_incident_id": "UA-SUMY-MYROPILLIA-2026-12-18-GUIDED-BOMB-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_00098513-0b03-4e0e-a010-f7a5b34f929b",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 279,
+      "source_record_id": "UA-CHE-CHERKASY-2026-12-19-OVERNIGHT-ATTACK",
+      "legacy_incident_id": "UA-CHE-CHERKASY-2026-12-19-OVERNIGHT-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_30f04515-1e53-4557-a267-0fadd1d4b6c8",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 280,
+      "source_record_id": "UA-DON-ADAMIVKA-2026-12-19-DRONE-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-ADAMIVKA-2026-12-19-DRONE-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_734bad2e-6cb8-42b3-8ddb-08ab971fa62d",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 281,
+      "source_record_id": "UA-DON-DRUZHKIVKA-2026-12-19-ATTACK-ONE-KILLED",
+      "legacy_incident_id": "UA-DON-DRUZHKIVKA-2026-12-19-ATTACK-ONE-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_17470167-1bf7-4422-9d57-715473a8e4ce",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 282,
+      "source_record_id": "UA-KHE-KHERSON-2026-12-19-DNIPROVSKY-ARTILLERY-WOMAN-KILLED",
+      "legacy_incident_id": "UA-KHE-KHERSON-2026-12-19-DNIPROVSKY-ARTILLERY-WOMAN-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_176b7516-f5b0-4b6e-a93e-46e098ee0b53",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 283,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_46e9245d-5b33-416c-ab83-52a0561125fc",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 284,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-19-VOZNESENIVSKY-STRIKE",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_fa770d53-cbf0-4296-98d9-b479e13443ff",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 285,
+      "source_record_id": "UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED",
+      "legacy_incident_id": "UA-KHE-BERISLAV-2026-12-20-DRONE-MAN-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_745f7c9e-9e85-495b-a94b-4356a87e6ff9",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 286,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-20-AIRSTRIKE-ARTUR-AVAGYAN",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_76de33d2-b249-4b65-b7bc-8963633dbd01",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 287,
+      "source_record_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED",
+      "legacy_incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-21-VOZNESENIVSKY-TWO-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_77958c63-0f1d-46b2-8312-f3896ef180d2",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 288,
+      "source_record_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED",
+      "legacy_incident_id": "UA-VIN-ZHMERYNKA-2026-12-21-DRONE-BOY-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_7b9bfda1-dd88-4d73-bfa9-1475e79e9d7e",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 289,
+      "source_record_id": "UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK",
+      "legacy_incident_id": "UA-DON-SLOVIANSK-2026-12-21-UTILITY-WORKERS-ATTACK",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_8f95346d-b084-433f-b8f9-c9ff8c14bc03",
+      "allocation_status": "ALLOCATED"
+    },
+    {
+      "source_record_ordinal": 290,
+      "source_record_id": "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED",
+      "legacy_incident_id": "UA-DON-YASHNOHIRKA-2026-12-21-FPV-WOMAN-KILLED",
+      "legacy_field_path": "/incident_id",
+      "target_incident_entity_id": "inc_66511ed7-4c36-4e24-a532-c0d6f14cf3ff",
+      "allocation_status": "ALLOCATED"
+    }
+  ],
+  "allocation_metadata": {
+    "policy_id": "P1-V2-INCIDENT-TARGET-ID-ALLOCATION-POLICY-2026-12-22",
+    "allocator": "Python uuid.uuid4",
+    "allocator_version": "0.1.0",
+    "allocation_transaction_id": "alloc_ac192d4a-4366-4f35-a0c2-542895552ef7",
+    "allocated_at": "2026-12-22T12:03:09.059093+00:00",
+    "allocation_count": 291,
+    "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
+    "authorized_by": "abdymok",
+    "authorized_at": "2026-12-22T12:01:12Z",
+    "replay_rule": "reuse this exact committed manifest; never regenerate assigned IDs",
+    "atomicity": "all-or-nothing; partial allocation is invalid"
+  }
+}

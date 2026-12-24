@@ -51,3 +51,8 @@ These corrections change the event-date field only where source evidence support
 - The two P-membership indeterminacies remain explicit and unresolved.
 
 This report is a row-level disposition inventory, not proof that every underlying source document has been independently re-audited. It does not resolve the two P indeterminacies, approve any proposed revision_kind, change any canonical record, complete the remaining migration reports or authorize migration.
+
+
+## 24 December current-main delta
+
+The 61 null-effective-date revision IDs remain unchanged and match the current source exactly. All 21 revisions added since the prior candidate snapshot have explicit legacy revision types and non-null `ledger_effective_at`; no new null date was introduced. The current main source pin is `1f923e6e9075feaae265ec09a99124bdf2578ceb`. No null date has been backfilled and no date has been substituted from event or report time.

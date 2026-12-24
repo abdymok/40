@@ -1,0 +1,1066 @@
+{
+  "fixture_pack": "P1-V2-SOURCE-LINEAGE",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "PROPOSED",
+  "description": "Bounded semantic fixtures for source-version, source-relationship and source-assessment lineage. All records are synthetic.",
+  "fixtures": [
+    {
+      "id": "SVL-001",
+      "description": "Same-source version correction with terminal current pointer",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SVL-002",
+      "description": "Source version supersedes version belonging to another source",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SVL-003",
+      "description": "Source version lineage branches",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000003",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 3.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000003",
+            "content_digest": "3333333333333333333333333333333333333333333333333333333333333333",
+            "captured_at": "2026-01-03T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000003"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-03T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SVL-004",
+      "description": "Source version lineage contains a cycle",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SVL-005",
+      "description": "Source current version pointer belongs to another source",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SRL-001",
+      "description": "Relationship reassessment supersedes same pair and proposition",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 1.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 2.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SRL-002",
+      "description": "Relationship supersession changes source pair",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000003",
+          "original_url": "https://example.invalid/source-3",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 3",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000003",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000003",
+          "source_id": "src_00000000-0000-4000-8000-000000000003",
+          "preserved_wording": "Preserved version 3.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000003",
+            "content_digest": "3333333333333333333333333333333333333333333333333333333333333333",
+            "captured_at": "2026-01-03T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000003"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-03T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 1.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000003",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000003",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 2.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SRL-003",
+      "description": "Relationship supersession lineage branches",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 1.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 2.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000003",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 3.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-03T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SRL-004",
+      "description": "Relationship supersession lineage contains a cycle",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/source-2",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 2",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "preserved_wording": "Preserved version 2.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000002",
+            "content_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+            "captured_at": "2026-01-02T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000002"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 1.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "source_a_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_b_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Evidence-based relationship record 2.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-01-02T00:00:00Z",
+          "recorded_by": "fixture"
+        }
+      ]
+    },
+    {
+      "id": "SAL-001",
+      "description": "Source assessment supersession lineage branches",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Assessment conclusion 1.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Assessment rationale 1.",
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Assessment conclusion 2.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Assessment rationale 2.",
+          "assessed_at": "2026-01-02T00:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000003",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Assessment conclusion 3.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Assessment rationale 3.",
+          "assessed_at": "2026-01-03T00:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "id": "SAL-002",
+      "description": "Source assessment supersession lineage contains a cycle",
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/source-1",
+          "publisher": "Synthetic publisher",
+          "title": "Synthetic source 1",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Preserved version 1.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Assessment conclusion 1.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Assessment rationale 1.",
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000002"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+          "assessment_dimension": "reliability",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Reporting of municipal emergency-service casualty statements in Kyiv during December 2026.",
+          "assessment_conclusion": "Assessment conclusion 2.",
+          "assessment_status": "current",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "evidence_locators": [],
+          "rationale": "Assessment rationale 2.",
+          "assessed_at": "2026-01-02T00:00:00Z",
+          "assessed_by": "fixture",
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    }
+  ]
+}

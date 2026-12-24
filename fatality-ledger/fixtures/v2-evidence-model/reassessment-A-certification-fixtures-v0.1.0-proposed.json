@@ -1,0 +1,72 @@
+{
+  "fixture_pack": "reassessment-and-A-certification-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Ten Decision 51/52 scenarios. These are expected outcomes, not executed results. Currentness/approval resolution, allocation deduplication, reviewer independence, digest reproducibility and invalidation on input change require semantic validation.",
+  "fixtures": [
+    {
+      "fixture_id": "REAS-001",
+      "scenario": "affirmed_preserves_prior_assessment",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Affirmed disposition links the immutable prior assessment and preserves its substantive conclusion."
+    },
+    {
+      "fixture_id": "REAS-002",
+      "scenario": "revised_without_resulting_assessment",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Revised disposition requires a separate resulting assessment and explicit evidence/rationale."
+    },
+    {
+      "fixture_id": "REAS-003",
+      "scenario": "withdrawn_does_not_delete_prior",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Withdrawn disposition preserves the prior assessment and records that it is no longer relied upon."
+    },
+    {
+      "fixture_id": "REAS-004",
+      "scenario": "superseded_with_broken_lineage",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Superseded disposition without a resolvable successor or with cyclic/broken lineage is rejected."
+    },
+    {
+      "fixture_id": "REAS-005",
+      "scenario": "reassessment_changes_D_A_P_or_source_status",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Reassessment remains separate from source status, scope and D/A/P; no direct measure changes."
+    },
+    {
+      "fixture_id": "ACER-001",
+      "scenario": "certification_pins_current_approved_decisions_and_partitions",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Certification pins exact current approved scope decisions and confirmed count partitions by ID and digest."
+    },
+    {
+      "fixture_id": "ACER-002",
+      "scenario": "uncertified_or_noncurrent_decision_included",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Pending, unapproved, superseded or invalid decisions cannot contribute to certified A."
+    },
+    {
+      "fixture_id": "ACER-003",
+      "scenario": "A_sum_accepted_allocations_only",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A equals accepted allocation quantities; excluded and pending rows remain visible but do not contribute."
+    },
+    {
+      "fixture_id": "ACER-004",
+      "scenario": "duplicate_component_or_allocation",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Duplicate component/allocation identity is rejected rather than double-counted."
+    },
+    {
+      "fixture_id": "ACER-005",
+      "scenario": "independent_reproduction_mismatch_or_basis_changed",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Certification fails if independent reviewer cannot reproduce A from identical pins or if any basis input changed."
+    }
+  ]
+}

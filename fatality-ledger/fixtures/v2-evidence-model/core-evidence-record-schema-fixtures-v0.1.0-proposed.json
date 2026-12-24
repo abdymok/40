@@ -1,0 +1,639 @@
+{
+  "fixture_pack": "core-evidence-record-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "These are acceptance scenarios, not executed results. Structural schema validation and semantic reference/history checks must be run by a pinned validator before fixtures can pass.",
+  "fixtures": [
+    {
+      "fixture_id": "CERS-001",
+      "scenario": "source_valid_null_unknown_metadata",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Source record has canonical src_ UUID, required envelope and explicit nulls for unavailable metadata.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-002",
+      "scenario": "source_wrong_id_prefix",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A source record carrying a non-src_ identifier is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "CERS-003",
+      "scenario": "source_version_valid_paired_hash",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Source version has a srcv_ ID, src_ parent and both content hash and algorithm, or both null.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-004",
+      "scenario": "source_version_hash_without_algorithm",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A content hash without its algorithm, or algorithm without hash, is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "CERS-005",
+      "scenario": "source_observation_valid_failed_capture",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Failed capture is preserved as an observation with no invented source version.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": null,
+          "observation_method": "automated retrieval",
+          "outcome": "capture_failed",
+          "source_condition": [
+            "inaccessible"
+          ],
+          "source_version_id": null,
+          "attempt_reference": "attempt_synthetic_001",
+          "result_note": "Capture failed; no source version was created.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-006",
+      "scenario": "source_observation_cross_source_version",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An observation referencing a version belonging to a different source is rejected by semantic validation.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000002",
+          "observed_at": null,
+          "observation_method": "automated retrieval",
+          "outcome": "capture_failed",
+          "source_condition": [
+            "inaccessible"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": "attempt_synthetic_001",
+          "result_note": "Capture failed; no source version was created.",
+          "issue_refs": [],
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "CERS-007",
+      "scenario": "claim_valid_atomic_proposition",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Claim contains one atomic proposition, controlled proposition type and typed subject reference where used.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-008",
+      "scenario": "claim_untyped_multifamily_subject",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A multi-family subject reference represented as a bare string is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": "src_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "CERS-009",
+      "scenario": "claim_source_link_valid_not_available_locator",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A not_available locator has null locator_value and exact claim/source-version references.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "not_available",
+          "locator_value": null,
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-010",
+      "scenario": "claim_source_link_fabricated_locator",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A missing locator represented by invented page/paragraph/URL fragment is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "page 3",
+          "source_wording": null,
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "CERS-011",
+      "scenario": "claim_assessment_valid_append_only",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Assessment uses an allowed status, rationale, exact claim-source links and explicit supersession fields.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": {
+            "record_type": "source",
+            "record_id": "src_00000000-0000-4000-8000-000000000001"
+          },
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "page 1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "status": "supported",
+          "rationale": "Synthetic evidence supports the claim.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000001"
+          ],
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "actor_synthetic",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "CERS-012",
+      "scenario": "claim_assessment_link_belongs_to_other_claim",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An assessment linking evidence belonging to another claim is rejected by semantic validation.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "content_hash_algorithm": "sha256",
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": null,
+          "proposition_type": "other",
+          "proposition": "Synthetic atomic proposition.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "page 1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "status": "supported",
+          "rationale": "Synthetic evidence supports the claim.",
+          "evidence_link_ids": [
+            "csl_00000000-0000-4000-8000-000000000001"
+          ],
+          "assessed_at": "2026-01-01T00:00:00Z",
+          "assessed_by": "actor_synthetic",
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    }
+  ]
+}

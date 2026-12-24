@@ -1,0 +1,1552 @@
+{
+  "fixture_pack": "tranche-two-ledger-record-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Fourteen expected-outcome scenarios, two per record family. These are not executed test results. Cross-record ownership, cohort overlap, allocation arithmetic, checkpoint sequencing, transition idempotency, publication authorization/commit and timing interval semantics require a semantic validator.",
+  "fixtures": [
+    {
+      "fixture_id": "T2SC-001",
+      "scenario": "fatality_unit_one_evidenced_death",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "One fatality unit represents one independently evidenced death and contains claim or claim-source-link references.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "fatality_unit",
+          "fatality_unit_id": "funit_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "evidence_refs": [
+            {
+              "record_type": "claim_source_link",
+              "record_id": "csl_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 1,
+          "fatality_unit_refs": [
+            "funit_00000000-0000-4000-8000-000000000001"
+          ],
+          "cohort_refs": [],
+          "coverage": "complete",
+          "partition_status": "confirmed",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-002",
+      "scenario": "fatality_unit_aggregate_quantity",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An aggregate quantity or synthetic remainder cannot be represented as an individual fatality unit.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "fatality_unit",
+          "fatality_unit_id": "funit_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "evidence_refs": [
+            {
+              "record_type": "claim_source_link",
+              "record_id": "csl_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "quantity": 4
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 1,
+          "fatality_unit_refs": [
+            "funit_00000000-0000-4000-8000-000000000001"
+          ],
+          "cohort_refs": [],
+          "coverage": "complete",
+          "partition_status": "confirmed",
+          "partition_basis": "Synthetic partition basis.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-003",
+      "scenario": "count_cohort_positive_quantity",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "A cohort has a positive integer quantity, evidence and explicit lineage field.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_cohort",
+          "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "quantity": 3,
+          "basis": "Three distinct documented deaths in a synthetic cohort.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_cohort_id": null,
+          "partition_id": "part_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 3,
+          "fatality_unit_refs": [],
+          "cohort_refs": [
+            "coh_00000000-0000-4000-8000-000000000001"
+          ],
+          "coverage": "complete",
+          "partition_status": "confirmed",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-004",
+      "scenario": "count_cohort_zero_or_overlap_unresolved",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Zero quantity is invalid; any cohort/unit overlap that cannot be ruled out blocks semantic acceptance.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_cohort",
+          "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "quantity": 0,
+          "basis": "Three distinct documented deaths in a synthetic cohort.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_cohort_id": null,
+          "partition_id": "part_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 0,
+          "fatality_unit_refs": [],
+          "cohort_refs": [
+            "coh_00000000-0000-4000-8000-000000000001"
+          ],
+          "coverage": "complete",
+          "partition_status": "confirmed",
+          "partition_basis": "Synthetic partition basis.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-005",
+      "scenario": "scope_decision_complete_partition",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Complete allocation quantities reconcile exactly to the pinned D snapshot, with accepted/excluded/pending kept distinct.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_cohort",
+          "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "quantity": 3,
+          "basis": "Three distinct documented deaths in a synthetic cohort.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_cohort_id": null,
+          "partition_id": "part_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 3,
+          "fatality_unit_refs": [],
+          "cohort_refs": [
+            "coh_00000000-0000-4000-8000-000000000001"
+          ],
+          "coverage": "complete",
+          "partition_status": "confirmed",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "status": "adjudicated",
+          "allocation_coverage": "complete",
+          "documented_deaths_at_decision": 3,
+          "documented_deaths_evidence_ref": "ledger_revision_synthetic_001",
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic scope decision with explicit allocations.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [
+            {
+              "allocation_id": "alloc_00000000-0000-4000-8000-000000000001",
+              "disposition": "accepted",
+              "quantity": 3,
+              "basis": "Evidence-backed allocation.",
+              "evidence_refs": [
+                {
+                  "record_type": "claim",
+                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
+                }
+              ],
+              "component_refs": [
+                {
+                  "component_type": "count_cohort",
+                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
+                }
+              ]
+            }
+          ],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "approved",
+          "approved_at": "2026-01-01T00:00:00Z",
+          "approved_by": "reviewer_synthetic",
+          "approval_ref": {
+            "locator_type": "url",
+            "locator_value": "https://example.invalid/approval",
+            "content_digest": null,
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          }
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-006",
+      "scenario": "scope_decision_forced_remainder_or_A_inference",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An invented allocation remainder, or A inferred from D rather than accepted allocations, is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim_source_link",
+          "claim_source_link_id": "csl_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "locator_type": "page",
+          "locator_value": "1",
+          "source_wording": "Synthetic source wording.",
+          "link_role": "supports",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_cohort",
+          "cohort_id": "coh_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "quantity": 3,
+          "basis": "Three distinct documented deaths in a synthetic cohort.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_cohort_id": null,
+          "partition_id": "part_00000000-0000-4000-8000-000000000001"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "count_partition",
+          "partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "documented_deaths_snapshot": 5,
+          "fatality_unit_refs": [],
+          "cohort_refs": [
+            "coh_00000000-0000-4000-8000-000000000001"
+          ],
+          "coverage": "incomplete",
+          "partition_status": "provisional",
+          "partition_basis": "Synthetic evidence establishes that the referenced unit/cohort is distinct from every other component in this complete partition.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_partition_id": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "scope_decision",
+          "decision_id": "sdec_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "status": "adjudicated",
+          "allocation_coverage": "incomplete",
+          "documented_deaths_at_decision": 5,
+          "documented_deaths_evidence_ref": "ledger_revision_synthetic_001",
+          "decided_at": "2026-01-01T00:00:00Z",
+          "rationale": "Synthetic scope decision with explicit allocations.",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "allocations": [
+            {
+              "allocation_id": "alloc_00000000-0000-4000-8000-000000000001",
+              "disposition": "accepted",
+              "quantity": 5,
+              "basis": "Remainder inferred from documented deaths snapshot rather than independently evidenced allocation.",
+              "evidence_refs": [
+                {
+                  "record_type": "claim",
+                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
+                }
+              ],
+              "component_refs": [
+                {
+                  "component_type": "count_cohort",
+                  "component_id": "coh_00000000-0000-4000-8000-000000000001"
+                }
+              ]
+            }
+          ],
+          "supersedes_decision_id": null,
+          "recorded_by": "actor_synthetic",
+          "count_partition_id": "part_00000000-0000-4000-8000-000000000001",
+          "approval_status": "approved",
+          "approved_at": "2026-01-01T00:00:00Z",
+          "approved_by": "reviewer_synthetic",
+          "approval_ref": {
+            "locator_type": "url",
+            "locator_value": "https://example.invalid/approval",
+            "content_digest": null,
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          }
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-007",
+      "scenario": "p_checkpoint_preserves_published_total",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Checkpoint preserves the historically displayed P total and unknown opening composition without substituting zero.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 120,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": null,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "legacy_unallocated",
+          "reconciliation_note": "Historical published P total preserved; opening composition is unknown.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-008",
+      "scenario": "p_checkpoint_total_recomputed_from_A",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Historical P is not recalculated from current A or incomplete composition.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 100,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Historical P recomputed from current A snapshot.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-009",
+      "scenario": "p_contribution_incremental_and_cumulative_independent",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Incremental and cumulative quantities may independently be known or null and preserve membership status.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 3,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Synthetic checkpoint.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_contribution",
+          "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "incremental_quantity": null,
+          "cumulative_quantity": 3,
+          "membership_status": "included",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "prior_contribution_id": null,
+          "rationale": "Synthetic contribution record.",
+          "created_at": "2026-01-01T00:00:00Z"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-010",
+      "scenario": "p_contribution_cumulative_added_twice",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Cumulative membership cannot be counted again as a new incremental contribution.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 6,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Synthetic checkpoint.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_contribution",
+          "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "incremental_quantity": 2,
+          "cumulative_quantity": 2,
+          "membership_status": "included",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "prior_contribution_id": null,
+          "rationale": "Synthetic contribution record.",
+          "created_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_contribution",
+          "contribution_id": "pcon_00000000-0000-4000-8000-000000000002",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "incremental_quantity": 4,
+          "cumulative_quantity": 8,
+          "membership_status": "included",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "prior_contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+          "rationale": "Synthetic contribution record.",
+          "created_at": "2026-01-01T00:00:00Z"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-011",
+      "scenario": "p_transition_signed_withdrawal",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Negative signed_total_delta records a withdrawal and successor P equals predecessor P plus delta without becoming negative.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 5,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Predecessor checkpoint.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000002",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 3,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Successor checkpoint.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_contribution",
+          "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "incremental_quantity": 5,
+          "cumulative_quantity": 5,
+          "membership_status": "included",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "prior_contribution_id": null,
+          "rationale": "Synthetic contribution record.",
+          "created_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_transition",
+          "transition_id": "ptrans_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "from_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "to_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000002",
+          "transition_type": "withdrawal",
+          "idempotency_key": "withdrawal-key-001",
+          "signed_total_delta": -2,
+          "component_deltas": [
+            {
+              "component_kind": "incident_contribution",
+              "incident_contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+              "signed_delta": -2,
+              "evidence_refs": [
+                {
+                  "record_type": "claim",
+                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
+                }
+              ],
+              "rationale": "Synthetic signed component delta."
+            }
+          ],
+          "composition_status": "complete",
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "rationale": "Synthetic withdrawal transition.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_transition_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-012",
+      "scenario": "p_transition_replay_or_key_conflict",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Identical key/content is idempotent; same key with changed canonical content or competing successor is rejected.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "incident",
+          "incident_entity_id": "inc_00000000-0000-4000-8000-000000000001",
+          "legacy_identity": {
+            "legacy_incident_id": "LEGACY-SYNTHETIC-001",
+            "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+            "source_file_path": "fatality-ledger/incidents.json",
+            "source_record_id": "LEGACY-SYNTHETIC-001",
+            "source_field_path": "/incident_id",
+            "raw_token_sha256": null
+          },
+          "legacy_field_captures": [],
+          "recorded_at": "2026-12-22T00:00:00Z",
+          "recorded_by": "fixture"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "other",
+          "proposition": "Synthetic evidence claim.",
+          "subject_ref": null,
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_claim_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 5,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Predecessor checkpoint.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000002",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 6,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "First successor.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_checkpoint",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000003",
+          "publication_series_id": "P-series-synthetic",
+          "published_at": "2026-01-01T00:00:00Z",
+          "published_date": "2026-01-01",
+          "as_of_date": "2025-12-31",
+          "displayed_total": 7,
+          "method_ref": null,
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/published-total",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "opening_carry_forward_quantity": 0,
+          "opening_carry_forward_evidence_refs": [],
+          "reconciliation_status": "reconciled",
+          "reconciliation_note": "Competing successor.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_contribution",
+          "contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "incremental_quantity": 5,
+          "cumulative_quantity": 5,
+          "membership_status": "included",
+          "evidence_refs": [
+            {
+              "record_type": "claim",
+              "record_id": "clm_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "prior_contribution_id": null,
+          "rationale": "Synthetic contribution record.",
+          "created_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_transition",
+          "transition_id": "ptrans_00000000-0000-4000-8000-000000000001",
+          "publication_series_id": "P-series-synthetic",
+          "from_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "to_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000002",
+          "transition_type": "withdrawal",
+          "idempotency_key": "same-idempotency-key",
+          "signed_total_delta": 1,
+          "component_deltas": [
+            {
+              "component_kind": "incident_contribution",
+              "incident_contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+              "signed_delta": 1,
+              "evidence_refs": [
+                {
+                  "record_type": "claim",
+                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
+                }
+              ],
+              "rationale": "Synthetic signed component delta."
+            }
+          ],
+          "composition_status": "complete",
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "rationale": "Synthetic withdrawal transition.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_transition_id": null
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "p_transition",
+          "transition_id": "ptrans_00000000-0000-4000-8000-000000000002",
+          "publication_series_id": "P-series-synthetic",
+          "from_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000001",
+          "to_checkpoint_id": "pchk_00000000-0000-4000-8000-000000000003",
+          "transition_type": "withdrawal",
+          "idempotency_key": "same-idempotency-key",
+          "signed_total_delta": 2,
+          "component_deltas": [
+            {
+              "component_kind": "incident_contribution",
+              "incident_contribution_id": "pcon_00000000-0000-4000-8000-000000000001",
+              "signed_delta": 2,
+              "evidence_refs": [
+                {
+                  "record_type": "claim",
+                  "record_id": "clm_00000000-0000-4000-8000-000000000001"
+                }
+              ],
+              "rationale": "Synthetic signed component delta."
+            }
+          ],
+          "composition_status": "complete",
+          "publication_evidence_refs": [
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-before",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            },
+            {
+              "locator_type": "url",
+              "locator_value": "https://example.invalid/p-after",
+              "content_digest": null,
+              "captured_at": "2026-01-01T00:00:00Z",
+              "source_version_id": null
+            }
+          ],
+          "rationale": "Synthetic withdrawal transition.",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic",
+          "supersedes_transition_id": null
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "REJECT"
+    },
+    {
+      "fixture_id": "T2SC-013",
+      "scenario": "timing_assertion_precision_preserved",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Date, datetime, interval and unknown use only the matching value representation; original wording is retained when available.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000001",
+          "subject_type": "source",
+          "subject_id": "src_00000000-0000-4000-8000-000000000001",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-12-21",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "2026-12-21",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        }
+      ],
+      "expected_structural_outcome": "PASS",
+      "expected_semantic_outcome": "PASS"
+    },
+    {
+      "fixture_id": "T2SC-014",
+      "scenario": "timing_assertion_conflict_overwrite_or_injury_field",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Conflicting assertions remain separate; supersession is append-only and no injury field/cohort is permitted.",
+      "records": [
+        {
+          "schema_version": "2.0",
+          "record_type": "source",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "original_url": "https://example.invalid/synthetic-source",
+          "publisher": "Synthetic Publisher",
+          "title": "Synthetic source",
+          "source_type": "web_article",
+          "language": "en",
+          "current_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "created_at": "2026-01-01T00:00:00Z",
+          "created_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Synthetic preserved wording.",
+          "preserved_copy_ref": {
+            "locator_type": "artifact",
+            "locator_value": "synthetic-fixture://verified-copy/srcv_00000000-0000-4000-8000-000000000001",
+            "content_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+            "captured_at": "2026-01-01T00:00:00Z",
+            "source_version_id": "srcv_00000000-0000-4000-8000-000000000001"
+          },
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000001",
+          "subject_type": "source",
+          "subject_id": "src_00000000-0000-4000-8000-000000000001",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-12-20",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "2026-12-20",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic"
+        },
+        {
+          "schema_version": "2.0",
+          "record_type": "timing_assertion",
+          "timing_assertion_id": "time_00000000-0000-4000-8000-000000000002",
+          "subject_type": "source",
+          "subject_id": "src_00000000-0000-4000-8000-000000000001",
+          "temporal_role": "source_publication_time",
+          "value_kind": "date",
+          "date_value": "2026-12-21",
+          "datetime_value": null,
+          "interval_start": null,
+          "interval_end": null,
+          "original_wording": "2026-12-21",
+          "evidence_refs": [
+            {
+              "record_type": "source_version",
+              "record_id": "srcv_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "supersedes_timing_assertion_id": null,
+          "recorded_at": "2026-01-01T00:00:00Z",
+          "recorded_by": "actor_synthetic",
+          "injury_count": 2
+        }
+      ],
+      "expected_structural_outcome": "REJECT",
+      "expected_semantic_outcome": "REJECT"
+    }
+  ]
+}

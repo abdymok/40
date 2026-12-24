@@ -1,0 +1,586 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-issue-vocabulary-infrastructure-1.0-proposed.schema.json",
+  "title": "P1 v2 issue-event and vocabulary infrastructure schemas",
+  "description": "Proposed structural contracts for issue_event, vocabulary_entry and vocabulary_release_manifest. Issue-event payloads are constrained to the five approved event kinds and their payload shapes. Semantic validation must resolve every event kind against an active entry in the exact pinned release; verify contiguous per-issue sequence/prior-event chain, allowed state transitions, replayed projection, evidence-backed resolution/reopening, append-only storage, immutable vocabulary definitions, unique codes per vocabulary/release, release membership, and canonical manifest/event hashes. A null manifest hash is permitted only for an unfrozen draft manifest; a released/frozen manifest requires a verified SHA-256 digest under the separately approved canonicalization contract. Digest-bearing event and manifest records identify the pinned RFC8785-JCS-SHA256-v1 profile.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/issue_event"
+    },
+    {
+      "$ref": "#/$defs/vocabulary_entry"
+    },
+    {
+      "$ref": "#/$defs/vocabulary_release_manifest"
+    }
+  ],
+  "$defs": {
+    "issue_event": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "issue_event"
+        },
+        "issue_event_id": {
+          "type": "string",
+          "pattern": "^issev_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "issue_id": {
+          "type": "string",
+          "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "event_kind": {
+          "enum": [
+            "opened",
+            "triaged",
+            "evidence_added",
+            "resolved",
+            "reopened"
+          ]
+        },
+        "vocabulary_release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "occurred_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actor_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "prior_event_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^issev_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "change": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "const": "open"
+                },
+                "materiality": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "affected_gates": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "unknown_or_conflict": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "materiality",
+                "affected_gates",
+                "unknown_or_conflict"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "const": "under_review"
+                },
+                "next_action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "next_action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "evidence_refs_added": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "record_type": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "record_id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "record_type",
+                      "record_id"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "evidence_refs_added"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "const": "resolved"
+                },
+                "resolution_refs": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "record_type": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "record_id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "record_type",
+                      "record_id"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "resolution_rationale": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "resolution_refs",
+                "resolution_rationale"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "const": "open"
+                },
+                "reopen_reason": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "resolution_event_id": {
+                  "type": "string",
+                  "pattern": "^issev_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                }
+              },
+              "required": [
+                "status",
+                "reopen_reason",
+                "resolution_event_id"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_type",
+              "record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_hash": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-fA-F0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_hash_profile": {
+          "const": "RFC8785-JCS-SHA256-v1"
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "issue_event_id",
+        "issue_id",
+        "sequence",
+        "event_kind",
+        "vocabulary_release_id",
+        "occurred_at",
+        "recorded_at",
+        "actor_id",
+        "prior_event_id",
+        "change",
+        "evidence_refs",
+        "rationale",
+        "event_hash",
+        "event_hash_profile"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "opened"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "materiality",
+                  "affected_gates",
+                  "unknown_or_conflict"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "open"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "triaged"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "next_action"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "under_review"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "evidence_added"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "evidence_refs_added"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "resolved"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "resolution_refs",
+                  "resolution_rationale"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "resolved"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "event_kind": {
+                "const": "reopened"
+              }
+            },
+            "required": [
+              "event_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "change": {
+                "required": [
+                  "status",
+                  "reopen_reason",
+                  "resolution_event_id"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "open"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "vocabulary_entry": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "vocabulary_entry"
+        },
+        "vocab_entry_id": {
+          "type": "string",
+          "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "vocabulary_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inclusion_notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exclusion_notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "active",
+            "deprecated"
+          ]
+        },
+        "introduced_in": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersedes_entry_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "vocab_entry_id",
+        "vocabulary_name",
+        "code",
+        "definition",
+        "scope",
+        "inclusion_notes",
+        "exclusion_notes",
+        "status",
+        "introduced_in",
+        "supersedes_entry_id",
+        "approval_ref",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "vocabulary_release_manifest": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "vocabulary_release_manifest"
+        },
+        "release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entries": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "vocabulary_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "entry_ids": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^vocab_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                }
+              }
+            },
+            "required": [
+              "vocabulary_name",
+              "entry_ids"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "content_hash": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "schema_version": {
+          "const": "2.0"
+        },
+        "content_hash_profile": {
+          "const": "RFC8785-JCS-SHA256-v1"
+        }
+      },
+      "required": [
+        "record_type",
+        "release_id",
+        "entries",
+        "content_hash",
+        "schema_version",
+        "content_hash_profile"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -6,19 +6,109 @@ on:
   push:
     branches:
       - main
+      - p1-v2-schema-reconciled-2026-12-21
     paths:
+      - '.github/workflows/validate-fatality-ledger.yml'
       - 'fatality-ledger/**'
+      - 'tests/test_p1_v2_migration_*.py'
+      - 'tests/test_p1_v2_residual_revision_disposition_proposal.py'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
+      - 'scripts/export_daily_totals.py'
+      - 'tests/test_export_daily_totals.py'
       - 'scripts/run_p1_v2_structural_fixtures.py'
       - 'tests/test_p1_v2_structural_fixtures.py'
       - 'scripts/check_p1_v2_issue_vocabulary_fixtures.py'
+      - 'scripts/validate_p1_v2_shared_infrastructure_schemas.py'
+      - 'scripts/p1_v2_issue_vocabulary_append_only_prototype.py'
+      - 'scripts/run_p1_v2_migration_report_schema_fixtures.py'
       - 'tests/test_p1_v2_issue_vocabulary_fixtures.py'
+      - 'tests/test_p1_v2_shared_infrastructure_schema_validation.py'
+      - 'scripts/p1_v2_issue_vocabulary_append_only_prototype.py'
+      - 'tests/test_p1_v2_issue_vocabulary_append_only_prototype.py'
+      - 'tests/test_p1_v2_issue_vocabulary_append_only_prototype.py'
+      - 'tests/test_p1_v2_migration_report_schema_fixtures.py'
       - 'scripts/check_p1_v2_json_pointer_fixtures.py'
       - 'tests/test_p1_v2_json_pointer_fixtures.py'
       - 'scripts/check_p1_v2_typed_reference_fixtures.py'
       - 'tests/test_p1_v2_typed_reference_fixtures.py'
       - 'scripts/check_p1_v2_cross_record_references.py'
+      - 'scripts/check_p1_v2_source_relationship_assessment_semantics.py'
+      - 'scripts/check_p1_v2_tranche_two_semantics.py'
+      - 'scripts/check_p1_v2_incident_identity_semantics.py'
+      - 'scripts/check_p1_v2_incident_identity_crosswalk.py'
+      - 'tests/test_p1_v2_incident_identity_crosswalk.py'
+      - 'tests/test_p1_v2_incident_identity_semantics.py'
+      - 'scripts/check_p1_v2_claim_lineage_semantics.py'
+      - 'tests/test_p1_v2_claim_lineage_semantics.py'
+      - 'scripts/check_p1_v2_append_only_snapshot_semantics.py'
+      - 'tests/test_p1_v2_append_only_snapshot_semantics.py'
+      - 'scripts/check_legacy_dataset_reference_integrity.py'
+      - 'tests/test_legacy_dataset_reference_integrity.py'
+      - 'scripts/p1_v2_append_only_store_prototype.py'
+      - 'tests/test_p1_v2_append_only_store_prototype.py'
+      - 'scripts/p1_v2_publication_transaction_prototype.py'
+      - 'tests/test_p1_v2_publication_transaction_prototype.py'
+      - 'scripts/p1_v2_read_only_migration_preflight.py'
+      - 'tests/test_p1_v2_read_only_migration_preflight.py'
+      - 'tests/test_p1_v2_revision_coverage_gap_register.py'
+      - 'tests/test_p1_v2_compatibility_readme_status.py'
+      - 'scripts/check_p1_v2_legacy_mapping_plan.py'
+      - 'tests/test_p1_v2_legacy_mapping_plan.py'
+      - 'scripts/check_p1_v2_event_date_correction_assertion_plan.py'
+      - 'tests/test_p1_v2_event_date_correction_assertion_plan.py'
+      - 'scripts/allocate_p1_v2_incident_ids.py'
+      - 'tests/test_p1_v2_incident_id_allocator.py'
+      - 'tests/test_p1_v2_approved_identity_derivation.py'
+      - 'scripts/p1_v2_identity_derivation.py'
+      - 'scripts/allocate_p1_v2_source_revision_ids.py'
+      - 'tests/test_p1_v2_source_revision_identity_allocation.py'
+      - 'scripts/allocate_p1_v2_legacy_mapping_ids.py'
+      - 'tests/test_p1_v2_legacy_mapping_id_allocation.py'
+      - 'fatality-ledger/p1-audit/LEGACY-MAPPING-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
+      - 'fatality-ledger/p1-audit/SOURCE-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
+      - 'fatality-ledger/p1-audit/REVISION-ANNOTATION-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
+      - 'fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json'
+      - 'scripts/verify_p1_v2_mapping_field_inventory.py'
+      - 'tests/test_p1_v2_mapping_field_inventory.py'
+      - 'scripts/check_p1_v2_migration_acceptance_inventory.py'
+      - 'scripts/run_p1_v2_migration_acceptance_scenarios.py'
+      - 'scripts/validate_p1_v2_migration_report_set.py'
+      - 'scripts/generate_p1_v2_migration_reports.py'
+      - 'tests/test_p1_v2_migration_report_generation.py'
+      - 'tests/test_p1_v2_migration_report_set_validator.py'
+      - 'tests/test_p1_v2_migration_acceptance_scenarios.py'
+      - 'tests/test_p1_v2_migration_acceptance_inventory.py'
+      - 'scripts/check_p1_v2_dap_nonmutation_semantics.py'
+      - 'tests/test_p1_v2_dap_nonmutation_semantics.py'
+      - 'scripts/check_p1_v2_schema_meta_validation.py'
+      - 'tests/test_p1_v2_schema_meta_validation.py'
+      - 'tests/test_p1_v2_legacy_mapping_schema_contract.py'
+      - 'scripts/check_p1_v2_mapping_projection_contract.py'
+      - 'tests/test_p1_v2_mapping_projection_contract.py'
+      - 'scripts/check_p1_v2_source_version_evidence_policy.py'
+      - 'tests/test_p1_v2_source_version_evidence_policy.py'
+      - 'scripts/check_p1_v2_target_transformation_catalog.py'
+      - 'tests/test_p1_v2_target_transformation_catalog.py'
+      - 'scripts/check_p1_v2_incident_id_allocation_manifest.py'
+      - 'tests/test_p1_v2_incident_id_allocation_manifest.py'
+      - 'fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-ALLOCATED-2026-12-22.json'
+      - 'fatality-ledger/p1-audit/INCIDENT-IDENTITY-CROSSWALK-SKELETON-2026-12-22.json'
+      - 'fatality-ledger/config/p1-v2-target-transformation-specification-catalog-0.1.0-proposed.json'
+      - 'scripts/check_p1_v2_schema_family_coverage.py'
+      - 'tests/test_p1_v2_schema_family_coverage.py'
+      - 'fatality-ledger/config/p1-v2-record-family-schema-registry-0.1.0.json'
+      - 'tests/test_p1_v2_tranche_two_semantics.py'
+      - 'tests/test_p1_v2_source_relationship_assessment_semantics.py'
+      - 'scripts/p1_v2_digest.py'
+      - 'scripts/p1_v2_raw_token_capture.py'
+      - 'scripts/capture_p1_v2_revision_raw_values.py'
+      - 'scripts/capture_p1_v2_incident_source_raw_values.py'
+      - 'tests/test_p1_v2_incident_source_raw_capture.py'
+      - 'tests/test_p1_v2_raw_token_capture.py'
+      - 'tests/test_p1_v2_revision_raw_capture_run.py'
+      - 'scripts/check_p1_v2_canonical_json_digest_fixtures.py'
+      - 'tests/test_p1_v2_canonical_json_digest.py'
       - 'tests/test_p1_v2_cross_record_references.py'
       - 'scripts/build_p1_v2_bounded_validation_report.py'
       - 'tests/test_p1_v2_bounded_validation_report.py'
@@ -48,6 +138,36 @@ jobs:
         run: python -m pip install --requirement requirements-v2-validation.txt
       - name: Validate ledger and revision history
         run: python scripts/validate_fatality_ledger.py
+      - name: Test legacy dataset source and revision reference integrity
+        run: python -m unittest discover -s tests -p 'test_legacy_dataset_reference_integrity.py'
+      - name: Check legacy dataset source and revision reference integrity
+        run: python scripts/check_legacy_dataset_reference_integrity.py
+      - name: Test Draft 2020-12 schema meta-validation
+        run: python -m unittest discover -s tests -p 'test_p1_v2_schema_meta_validation.py'
+      - name: Test provisional legacy mapping schema contract
+        run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_schema_contract.py'
+      - name: Test canonical mapping projection and no-write assertions
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_projection_contract.py'
+      - name: Validate canonical mapping projection and no-write assertions
+        run: python scripts/check_p1_v2_mapping_projection_contract.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Test source-version evidence policy
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_version_evidence_policy.py'
+      - name: Validate source-version evidence policy
+        run: python scripts/check_p1_v2_source_version_evidence_policy.py
+      - name: Test target-specific transformation specification catalog
+        run: python -m unittest discover -s tests -p 'test_p1_v2_target_transformation_catalog.py'
+      - name: Validate committed 291-row incident ID allocation manifest
+        run: python scripts/check_p1_v2_incident_id_allocation_manifest.py
+      - name: Test committed incident ID allocation manifest and negative controls
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_id_allocation_manifest.py'
+      - name: Validate target-specific transformation specification catalog
+        run: python scripts/check_p1_v2_target_transformation_catalog.py
+      - name: Run Draft 2020-12 schema meta-validation
+        run: python scripts/check_p1_v2_schema_meta_validation.py
+      - name: Test 28-family schema coverage registry
+        run: python -m unittest discover -s tests -p 'test_p1_v2_schema_family_coverage.py'
+      - name: Run 28-family schema coverage registry
+        run: python scripts/check_p1_v2_schema_family_coverage.py
       - name: Test v2 structural fixture runner
         run: python -m unittest discover -s tests -p 'test_p1_v2_structural_fixtures.py'
       - name: Run bounded v2 structural fixture checks
@@ -56,6 +176,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_issue_vocabulary_fixtures.py'
       - name: Run bounded Decision 157 semantic fixture checks
         run: python scripts/check_p1_v2_issue_vocabulary_fixtures.py
+      - name: Test shared infrastructure JSON Schemas
+        run: python -m unittest discover -s tests -p 'test_p1_v2_shared_infrastructure_schema_validation.py'
+      - name: Run shared infrastructure JSON Schema validator
+        run: python scripts/validate_p1_v2_shared_infrastructure_schemas.py
       - name: Test Decision 156 JSON Pointer fixtures
         run: python -m unittest discover -s tests -p 'test_p1_v2_json_pointer_fixtures.py'
       - name: Run bounded Decision 156 JSON Pointer checks
@@ -64,12 +188,72 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_p1_v2_typed_reference_fixtures.py'
       - name: Run bounded typed-reference fixture checks
         run: python scripts/check_p1_v2_typed_reference_fixtures.py
+      - name: Test canonical JSON digest profile fixtures
+        run: python -m unittest discover -s tests -p 'test_p1_v2_canonical_json_digest.py'
+      - name: Run canonical JSON digest profile fixtures
+        run: python scripts/check_p1_v2_canonical_json_digest_fixtures.py
       - name: Test bounded cross-record reference resolver
         run: python -m unittest discover -s tests -p 'test_p1_v2_cross_record_references.py'
       - name: Run bounded cross-record reference resolver
         run: python scripts/check_p1_v2_cross_record_references.py
+      - name: Test source relationship and assessment semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_relationship_assessment_semantics.py'
+      - name: Run source relationship and assessment semantic subset
+        run: python scripts/check_p1_v2_source_relationship_assessment_semantics.py
+      - name: Test tranche-two D/A/P and timing semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_tranche_two_semantics.py'
+      - name: Run tranche-two D/A/P and timing semantic subset
+        run: python scripts/check_p1_v2_tranche_two_semantics.py
+      - name: Test D/A/P non-mutation operation semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_dap_nonmutation_semantics.py'
+      - name: Run D/A/P non-mutation operation semantic subset
+        run: python scripts/check_p1_v2_dap_nonmutation_semantics.py
+      - name: Test incident identity merge/split semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_semantics.py'
+      - name: Run incident identity merge/split semantic subset
+        run: python scripts/check_p1_v2_incident_identity_semantics.py
+      - name: Test incident identity crosswalk skeleton integrity
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_identity_crosswalk.py'
+      - name: Check incident identity crosswalk skeleton
+        run: python scripts/check_p1_v2_incident_identity_crosswalk.py
+      - name: Test fail-closed incident ID allocator
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_id_allocator.py'
+      - name: Dry-run approved incident ID allocation policy
+        run: python scripts/allocate_p1_v2_incident_ids.py
+      - name: Test source identity crosswalk skeleton integrity
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_identity_crosswalk.py'
+      - name: Fetch exact legacy source commit for source crosswalk
+        run: git fetch --no-tags --depth=1 origin e2b1390884c56db3f3708ede7a8ff8482d1af8f6
+      - name: Check source identity crosswalk against pinned source snapshot
+        run: python scripts/check_p1_v2_source_identity_crosswalk.py
+      - name: Test claim and assessment lineage semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_claim_lineage_semantics.py'
+      - name: Run claim and assessment lineage semantic subset
+        run: python scripts/check_p1_v2_claim_lineage_semantics.py
+      - name: Test append-only snapshot semantic subset
+        run: python -m unittest discover -s tests -p 'test_p1_v2_append_only_snapshot_semantics.py'
+      - name: Run append-only snapshot semantic subset
+        run: python scripts/check_p1_v2_append_only_snapshot_semantics.py
       - name: Check incident CSV matches ledger
         run: python scripts/export_fatality_ledger.py --check
+      - name: Test ten migration report schema fixture runner
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_schema_fixtures.py'
+      - name: Execute 28 synthetic migration report schema scenarios
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/run_p1_v2_migration_report_schema_fixtures.py --json-out artifacts/p1-v2-migration-report-schema-fixture-results.json
+      - name: Upload migration report schema fixture results
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-migration-report-schema-fixture-results
+          path: artifacts/p1-v2-migration-report-schema-fixture-results.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Test daily totals export
+        run: python -m unittest discover -s tests -p 'test_export_daily_totals.py'
+      - name: Check daily totals matches canonical ledger
+        run: python scripts/export_daily_totals.py --check
       - name: Test bounded validation-run report builder
         run: python -m unittest discover -s tests -p 'test_p1_v2_bounded_validation_report.py'
       - name: Build and schema-validate bounded validation-run report
@@ -79,5 +263,252 @@ jobs:
         with:
           name: p1-v2-bounded-validation-run-report
           path: artifacts/p1-v2-validation-run-report.json
+          if-no-files-found: error
+          retention-days: 30
+
+      # Read-only migration audit, pinned target paths and proposal-only cardinality contract checks are proposal-branch-only.
+      - name: Test historical P checkpoint inventory
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_p_checkpoint_inventory.py'
+      - name: Test P609 to P616 bridge and disputed exclusion
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_p609_616_bridge.py'
+      - name: Test delayed-death timing crosswalk
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_delayed_death_timing.py'
+      - name: Test exception and indeterminacy register
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_exceptions.py'
+      - name: Test legacy consumer compatibility pins
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_legacy_consumer_compatibility.py'
+      - name: Test ten-report fixture inventory and version pin
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_fixture_inventory.py'
+      - name: Test 48-row residual revision disposition proposal
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_residual_revision_disposition_proposal.py'
+      - name: Test read-only migration preflight engine
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_read_only_migration_preflight.py'
+      - name: Test isolated append-only SQLite storage prototype
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_append_only_store_prototype.py'
+      - name: Test isolated publication transaction and recovery prototype
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_publication_transaction_prototype.py'
+      - name: Test exact raw JSON token capture
+        run: python -m unittest discover -s tests -p 'test_p1_v2_raw_token_capture.py'
+      - name: Test pinned revision raw capture report builder
+        run: python -m unittest discover -s tests -p 'test_p1_v2_revision_raw_capture_run.py'
+      - name: Test pinned incident and source raw capture report builder
+        run: python -m unittest discover -s tests -p 'test_p1_v2_incident_source_raw_capture.py'
+      - name: Test approved v2 identity derivation policy
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_approved_identity_derivation.py'
+      - name: Test allocated source and revision identity manifests against exact pinned source
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_source_revision_identity_allocation.py'
+      - name: Test allocated legacy mapping occurrence identity manifest
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_id_allocation.py'
+      - name: Test fail-closed legacy mapping plan validator
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_legacy_mapping_plan.py'
+      - name: Test exact proposed mapping target paths
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_target_paths.py'
+      - name: Verify all proposed mapping target paths against pinned schemas
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/verify_p1_v2_mapping_target_paths.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Test nine event-date correction timing assertion plan
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_event_date_correction_assertion_plan.py'
+      - name: Audit proposal-only nine event-date correction chain plan
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_event_date_correction_assertion_plan.py --csv fatality-ledger/p1-audit/EVENT-DATE-CORRECTION-CROSSWALK-2026-12-21.csv
+      - name: Test collection expansion and raw-array grouping contract
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_cardinality_contract.py'
+      - name: Verify proposal-only mapping cardinality contract
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_mapping_cardinality_contract.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Validate complete proposed legacy mapping readiness plan
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_legacy_mapping_plan.py --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+      - name: Fetch pinned current-main source commit
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          git fetch --no-tags --unshallow origin main
+          git cat-file -e 'e2b1390884c56db3f3708ede7a8ff8482d1af8f6^{commit}'
+      - name: Capture exact raw tokens for all pinned revision rows
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/capture_p1_v2_revision_raw_values.py --json-out artifacts/p1-v2-revision-raw-token-capture.json
+      - name: Upload pinned revision raw token capture
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-revision-raw-token-capture
+          path: artifacts/p1-v2-revision-raw-token-capture.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Capture exact raw tokens for all pinned incident and source fields
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/capture_p1_v2_incident_source_raw_values.py --json-out artifacts/p1-v2-incident-source-raw-token-capture.json
+      - name: Upload pinned incident and source raw token capture
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-incident-source-raw-token-capture
+          path: artifacts/p1-v2-incident-source-raw-token-capture.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Fetch pinned baseline snapshot commit
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          git fetch --no-tags origin 813c45758ad3189427a41ec732064dcecc67ecba
+          git cat-file -e '813c45758ad3189427a41ec732064dcecc67ecba^{commit}'
+      - name: Test complete source revision coverage gap register
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_revision_coverage_gap_register.py'
+      - name: Test dated current README compatibility status
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_compatibility_readme_status.py'
+      - name: Check out pinned Black Square production r3
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/checkout@v4
+        with:
+          repository: abdymok/the_black_square
+          ref: 0530001f8d730aebd1adfd81a145ce6c6d82f729
+          path: black-square-r3
+          persist-credentials: false
+      - name: Set up Node for Black Square browser compatibility
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install pinned Black Square browser test dependency
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: npm install --no-save --package-lock=false playwright
+      - name: Install Chromium for Black Square compatibility checks
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: npx --prefix black-square-r3 playwright install --with-deps chromium
+      - name: Start pinned Black Square static server
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/black-square-r3-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/index.html >/dev/null 2>&1; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/black-square-r3-http.log
+          exit 1
+      - name: Run Black Square r3 desktop mobile and touch compatibility tests
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        working-directory: black-square-r3
+        run: node scripts/test_browser.mjs
+      - name: Upload Black Square r3 browser and touch screenshots
+        if: always() && github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-black-square-r3-browser-touch-compatibility
+          path: black-square-r3/artifacts/black-square-*.png
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Run read-only migration source preflight
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/p1_v2_read_only_migration_preflight.py
+          --repo-root .
+          --source-commit e2b1390884c56db3f3708ede7a8ff8482d1af8f6
+          --audit-commit "$GITHUB_SHA"
+          --output-dir "$RUNNER_TEMP/p1-v2-read-only-preflight"
+      - name: Test 70-scenario migration acceptance inventory
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_acceptance_inventory.py'
+      - name: Inventory 70 migration acceptance scenarios without execution
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python scripts/check_p1_v2_migration_acceptance_inventory.py --repo-root .
+      - name: Test issue and vocabulary append-only storage prototype
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_issue_vocabulary_append_only_prototype.py'
+
+      - name: Test executable 70-scenario migration acceptance suite
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_acceptance_scenarios.py'
+      - name: Test ten-report cross-report acceptance validator
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_set_validator.py'
+      - name: Test generation and pinned validation of blocked migration reports
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_migration_report_generation.py'
+      - name: Generate ten blocked read-only migration reports
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/generate_p1_v2_migration_reports.py
+          --repo-root .
+          --audit-commit "$GITHUB_SHA"
+          --output-dir "$RUNNER_TEMP/p1-v2-report-candidates"
+          --summary-out "$RUNNER_TEMP/p1-v2-report-generation-summary.json"
+      - name: Validate ten-report candidate set against pinned Git objects
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/validate_p1_v2_migration_report_set.py
+          --reports-dir "$RUNNER_TEMP/p1-v2-report-candidates"
+          --source-root .
+          --json-out "$RUNNER_TEMP/p1-v2-report-set-validation.json"
+      - name: Assert report validation does not authorize migration
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: |
+          python - <<'PY'
+          import json, os
+          path = os.path.join(os.environ["RUNNER_TEMP"], "p1-v2-report-set-validation.json")
+          report = json.load(open(path, encoding="utf-8"))
+          assert report["validation_state"] == "PASS", report["issues"]
+          assert report["migration_gate"] == "BLOCKED", report
+          assert report["migration_certification"] == "NOT_RUN", report
+          PY
+      - name: Upload blocked migration report candidates and validation
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-blocked-migration-report-set
+          path: |
+            ${{ runner.temp }}/p1-v2-report-candidates/
+            ${{ runner.temp }}/p1-v2-report-generation-summary.json
+            ${{ runner.temp }}/p1-v2-report-set-validation.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Execute 70 synthetic migration acceptance scenarios
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/run_p1_v2_migration_acceptance_scenarios.py
+          --repo-root .
+          --json-out "$RUNNER_TEMP/p1-v2-70-scenario-acceptance.json"
+      - name: Upload 70-scenario acceptance execution report
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-70-scenario-acceptance-results
+          path: ${{ runner.temp }}/p1-v2-70-scenario-acceptance.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Test mapping field inventory verifier
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: python -m unittest discover -s tests -p 'test_p1_v2_mapping_field_inventory.py'
+      - name: Verify mapping plan against pinned legacy field census
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        run: >-
+          python scripts/verify_p1_v2_mapping_field_inventory.py
+          --plan fatality-ledger/config/p1-v2-legacy-mapping-plan-0.1.0-proposed.json
+          --field-inventory "$RUNNER_TEMP/p1-v2-read-only-preflight/legacy-field-inventory.json"
+      - name: Upload read-only migration preflight artifacts
+        if: github.ref == 'refs/heads/p1-v2-schema-reconciled-2026-12-21'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p1-v2-read-only-migration-preflight
+          path: ${{ runner.temp }}/p1-v2-read-only-preflight/
           if-no-files-found: error
           retention-days: 30

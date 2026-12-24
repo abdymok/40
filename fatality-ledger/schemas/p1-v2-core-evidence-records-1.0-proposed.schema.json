@@ -1,0 +1,1051 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "p1-v2-core-evidence-records-1.0-proposed.schema.json",
+  "title": "P1 v2 core evidence record schemas",
+  "description": "Proposed structural schemas for six tranche-1 families. The later approved typed-reference rule is applied to claim.subject_ref. Cross-record resolution, append-only enforcement, supersession graph integrity and vocabulary-release pinning require semantic validation.",
+  "oneOf": [
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/source"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "source"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/source_version"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "source_version"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/source_observation"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "source_observation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/claim"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "claim"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/claim_source_link"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "claim_source_link"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "allOf": [
+        {
+          "$ref": "#/$defs/claim_assessment"
+        },
+        {
+          "properties": {
+            "record_type": {
+              "const": "claim_assessment"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "source"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "original_url": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publisher": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_type": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "language": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_version_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legacy_field_captures": {
+          "type": "array",
+          "description": "Presence-aware raw legacy source fields with no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links and preserve legacy publication-time values without creating claims or timing assertions.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "field_path": {
+                "enum": [
+                  "/published_at",
+                  "/supports",
+                  "/supports/*"
+                ]
+              },
+              "capture": {
+                "type": "object",
+                "properties": {
+                  "presence_state": {
+                    "enum": [
+                      "present",
+                      "explicit_null",
+                      "absent"
+                    ]
+                  },
+                  "parsed_value": {},
+                  "source_commit": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  },
+                  "source_file_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_record_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_field_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "raw_token_sha256": {
+                    "oneOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "presence_state",
+                  "source_commit",
+                  "source_file_path",
+                  "source_record_id",
+                  "source_field_path",
+                  "raw_token_sha256"
+                ],
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "present"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "not": {
+                            "type": "null"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "explicit_null"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "required": [
+                        "parsed_value"
+                      ],
+                      "properties": {
+                        "parsed_value": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "presence_state": {
+                          "const": "absent"
+                        }
+                      },
+                      "required": [
+                        "presence_state"
+                      ]
+                    },
+                    "then": {
+                      "not": {
+                        "required": [
+                          "parsed_value"
+                        ]
+                      },
+                      "properties": {
+                        "raw_token_sha256": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "field_path",
+              "capture"
+            ],
+            "additionalProperties": false,
+            "description": "Presence-aware raw legacy source fields with no direct source-record semantic equivalent; preserve support labels without interpreting them as evidence links and preserve legacy publication-time values without creating claims or timing assertions."
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "source_id",
+        "original_url",
+        "publisher",
+        "title",
+        "source_type",
+        "language",
+        "current_version_id",
+        "created_at",
+        "created_by"
+      ],
+      "additionalProperties": false
+    },
+    "source_version": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "source_version"
+        },
+        "source_version_id": {
+          "type": "string",
+          "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "preserved_wording": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "preserved_copy_ref": {
+          "oneOf": [
+            {
+              "type": "object",
+              "properties": {
+                "locator_type": {
+                  "enum": [
+                    "url",
+                    "git_commit",
+                    "archive_object",
+                    "artifact"
+                  ]
+                },
+                "locator_value": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "content_digest": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "captured_at": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "source_version_id": {
+                  "type": "string",
+                  "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                }
+              },
+              "required": [
+                "locator_type",
+                "locator_value",
+                "content_digest",
+                "captured_at",
+                "source_version_id"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "content_hash": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content_hash_algorithm": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_source_version_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "source_version_id",
+        "source_id",
+        "preserved_wording",
+        "preserved_copy_ref",
+        "content_hash",
+        "content_hash_algorithm",
+        "supersedes_source_version_id",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "content_hash": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "content_hash"
+            ]
+          },
+          "then": {
+            "properties": {
+              "content_hash_algorithm": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "content_hash_algorithm": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "content_hash_algorithm"
+            ]
+          },
+          "then": {
+            "properties": {
+              "content_hash": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "source_observation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "source_observation"
+        },
+        "source_observation_id": {
+          "type": "string",
+          "pattern": "^srcobs_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_id": {
+          "type": "string",
+          "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "observed_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observation_method": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "content_observed",
+            "metadata_only",
+            "inaccessible",
+            "removed_observed",
+            "capture_failed",
+            "condition_unresolved"
+          ]
+        },
+        "source_condition": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "available",
+              "inaccessible",
+              "removed",
+              "corrected",
+              "retracted",
+              "archived"
+            ]
+          }
+        },
+        "source_version_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attempt_reference": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "result_note": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "issue_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^iss_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "recorded_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recorded_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "source_observation_id",
+        "source_id",
+        "observed_at",
+        "observation_method",
+        "outcome",
+        "source_condition",
+        "source_version_id",
+        "attempt_reference",
+        "result_note",
+        "issue_refs",
+        "recorded_at",
+        "recorded_by"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "claim"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "incident_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "proposition_type": {
+          "enum": [
+            "death",
+            "quantity",
+            "identity",
+            "event_date",
+            "incident_attribution",
+            "location",
+            "civilian_status",
+            "publication_time",
+            "other"
+          ]
+        },
+        "proposition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_ref": {
+          "oneOf": [
+            {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "const": "fatality_unit"
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^funit_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "const": "count_cohort"
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^coh_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "const": "incident"
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^inc_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "record_type": {
+                      "const": "source"
+                    },
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^src_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                    }
+                  },
+                  "required": [
+                    "record_type",
+                    "record_id"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_claim_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "claim_id",
+        "incident_id",
+        "proposition_type",
+        "proposition",
+        "subject_ref",
+        "created_at",
+        "created_by",
+        "supersedes_claim_id"
+      ],
+      "additionalProperties": false
+    },
+    "claim_source_link": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "claim_source_link"
+        },
+        "claim_source_link_id": {
+          "type": "string",
+          "pattern": "^csl_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "source_version_id": {
+          "type": "string",
+          "pattern": "^srcv_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "locator_type": {
+          "enum": [
+            "url_fragment",
+            "page",
+            "paragraph",
+            "timestamp",
+            "quotation",
+            "other",
+            "not_available"
+          ]
+        },
+        "locator_value": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_wording": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "link_role": {
+          "enum": [
+            "supports",
+            "contradicts",
+            "contextualizes"
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "claim_source_link_id",
+        "claim_id",
+        "source_version_id",
+        "locator_type",
+        "locator_value",
+        "source_wording",
+        "link_role",
+        "created_at",
+        "created_by"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "locator_type": {
+                "const": "not_available"
+              }
+            },
+            "required": [
+              "locator_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "locator_value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "locator_type": {
+                "enum": [
+                  "url_fragment",
+                  "page",
+                  "paragraph",
+                  "timestamp",
+                  "quotation",
+                  "other"
+                ]
+              }
+            },
+            "required": [
+              "locator_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "locator_value": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "claim_assessment": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "2.0"
+        },
+        "record_type": {
+          "const": "claim_assessment"
+        },
+        "claim_assessment_id": {
+          "type": "string",
+          "pattern": "^cas_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "status": {
+          "enum": [
+            "supported",
+            "disputed",
+            "superseded",
+            "unresolved"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_link_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^csl_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          }
+        },
+        "assessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "assessed_by": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_assessment_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^cas_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_claim_id": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^clm_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_type",
+        "claim_assessment_id",
+        "claim_id",
+        "status",
+        "rationale",
+        "evidence_link_ids",
+        "assessed_at",
+        "assessed_by",
+        "supersedes_assessment_id",
+        "supersedes_claim_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

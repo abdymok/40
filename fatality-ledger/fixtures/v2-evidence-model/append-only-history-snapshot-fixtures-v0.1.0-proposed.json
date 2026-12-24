@@ -1,0 +1,602 @@
+{
+  "fixture_pack": "P1-V2-APPEND-ONLY-SNAPSHOT-SEMANTICS",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_SNAPSHOT_VALIDATION_ONLY",
+  "structural_validation_eligibility": "NOT_APPLICABLE",
+  "note": "Before/after snapshots are synthetic. The checker compares canonical record content and identity; it does not prove persistence-layer immutability or production storage behavior.",
+  "fixtures": [
+    {
+      "fixture_id": "APHS-001",
+      "scenario": "append_new_claim_without_changing_predecessor",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        },
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Darnytsky district, Kyiv.",
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-002",
+      "scenario": "mutate_predecessor_claim_proposition",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kharkiv.",
+          "supersedes_claim_id": null
+        },
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Darnytsky district, Kyiv.",
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-003",
+      "scenario": "delete_predecessor_claim",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000002",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Darnytsky district, Kyiv.",
+          "supersedes_claim_id": "clm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-004",
+      "scenario": "duplicate_record_identity_in_after_snapshot",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "The event occurred in Kyiv.",
+          "supersedes_claim_id": null
+        },
+        {
+          "record_type": "claim",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "incident_id": "inc_00000000-0000-4000-8000-000000000001",
+          "proposition_type": "location",
+          "proposition": "Duplicate copy.",
+          "supersedes_claim_id": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-005",
+      "scenario": "append_identity_decision_and_preserve_prior_status",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "incident_identity_decision",
+          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000101",
+          "operation": "match",
+          "decision_status": "accepted",
+          "rationale": "Initial evidenced match.",
+          "supersedes_decision_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "incident_identity_decision",
+          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000101",
+          "operation": "match",
+          "decision_status": "accepted",
+          "rationale": "Initial evidenced match.",
+          "supersedes_decision_id": null
+        },
+        {
+          "record_type": "incident_identity_decision",
+          "incident_identity_decision_id": "iidc_00000000-0000-4000-8000-000000000102",
+          "operation": "match",
+          "decision_status": "accepted",
+          "rationale": "Reassessment with additional evidence.",
+          "supersedes_decision_id": "iidc_00000000-0000-4000-8000-000000000101"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-006",
+      "scenario": "rewrite_prior_assessment_status",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "status": "supported",
+          "rationale": "Original assessment.",
+          "evidence_link_ids": [],
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "status": "disputed",
+          "rationale": "Original assessment.",
+          "evidence_link_ids": [],
+          "supersedes_assessment_id": null,
+          "supersedes_claim_id": null
+        },
+        {
+          "record_type": "claim_assessment",
+          "claim_assessment_id": "cas_00000000-0000-4000-8000-000000000002",
+          "claim_id": "clm_00000000-0000-4000-8000-000000000001",
+          "status": "disputed",
+          "rationale": "New evidence changes the assessment.",
+          "evidence_link_ids": [],
+          "supersedes_assessment_id": "cas_00000000-0000-4000-8000-000000000001",
+          "supersedes_claim_id": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-007",
+      "scenario": "append_source_version_correction",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Original wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Original wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        },
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Corrected wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-12-21T10:00:00Z",
+          "recorded_by": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-008",
+      "scenario": "mutate_prior_source_version_wording",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Original wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Overwritten wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        },
+        {
+          "record_type": "source_version",
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "preserved_wording": "Corrected wording.",
+          "preserved_copy_ref": null,
+          "content_hash": null,
+          "content_hash_algorithm": null,
+          "supersedes_source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-12-21T10:00:00Z",
+          "recorded_by": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-009",
+      "scenario": "append_source_assessment_reassessment",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Initial conclusion.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial rationale.",
+          "assessed_at": "2026-12-20T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Initial conclusion.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial rationale.",
+          "assessed_at": "2026-12-20T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": null
+        },
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Revised conclusion.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "New evidence supports reassessment.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-010",
+      "scenario": "rewrite_prior_source_assessment_status",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Initial conclusion.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial rationale.",
+          "assessed_at": "2026-12-20T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000001",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Initial conclusion.",
+          "assessment_status": "superseded",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial rationale.",
+          "assessed_at": "2026-12-20T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": null
+        },
+        {
+          "record_type": "source_assessment",
+          "source_assessment_id": "sasm_00000000-0000-4000-8000-000000000002",
+          "assessment_dimension": "authority",
+          "subject_refs": [
+            {
+              "record_type": "source",
+              "record_id": "src_00000000-0000-4000-8000-000000000001"
+            }
+          ],
+          "assessment_scope": "Publisher identity and authority.",
+          "assessment_conclusion": "Revised conclusion.",
+          "assessment_status": "current",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "New evidence supports reassessment.",
+          "assessed_at": "2026-12-21T10:00:00Z",
+          "assessed_by": null,
+          "supersedes_assessment_id": "sasm_00000000-0000-4000-8000-000000000001"
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-011",
+      "scenario": "append_source_relationship_reassessment",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial relationship assessment.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial relationship assessment.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        },
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "disputed",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Later evidence disputes the relationship.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-12-21T10:00:00Z",
+          "recorded_by": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-012",
+      "scenario": "rewrite_prior_source_relationship_status",
+      "expected_state": "REJECT",
+      "before_records": [
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "supported",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial relationship assessment.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "disputed",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Initial relationship assessment.",
+          "supersedes_relationship_id": null,
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        },
+        {
+          "record_type": "source_relationship",
+          "source_relationship_id": "srrel_00000000-0000-4000-8000-000000000002",
+          "source_a_id": "src_00000000-0000-4000-8000-000000000001",
+          "source_b_id": "src_00000000-0000-4000-8000-000000000002",
+          "relationship_type": "mirrors",
+          "direction": "a_to_b",
+          "relationship_status": "disputed",
+          "evidence_refs": [],
+          "evidence_locators": [],
+          "rationale": "Later evidence disputes the relationship.",
+          "supersedes_relationship_id": "srrel_00000000-0000-4000-8000-000000000001",
+          "recorded_at": "2026-12-21T10:00:00Z",
+          "recorded_by": null
+        }
+      ]
+    },
+    {
+      "fixture_id": "APHS-013",
+      "scenario": "append_new_source_observation",
+      "expected_state": "PASS",
+      "before_records": [
+        {
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-12-20T10:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Initial capture.",
+          "issue_refs": [],
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        }
+      ],
+      "after_records": [
+        {
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000001",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-12-20T10:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000001",
+          "attempt_reference": null,
+          "result_note": "Initial capture.",
+          "issue_refs": [],
+          "recorded_at": "2026-12-20T10:00:00Z",
+          "recorded_by": null
+        },
+        {
+          "record_type": "source_observation",
+          "source_observation_id": "srcobs_00000000-0000-4000-8000-000000000002",
+          "source_id": "src_00000000-0000-4000-8000-000000000001",
+          "observed_at": "2026-12-21T10:00:00Z",
+          "observation_method": "manual_review",
+          "outcome": "content_observed",
+          "source_condition": [
+            "available"
+          ],
+          "source_version_id": "srcv_00000000-0000-4000-8000-000000000002",
+          "attempt_reference": null,
+          "result_note": "Later observation.",
+          "issue_refs": [],
+          "recorded_at": "2026-12-21T10:00:00Z",
+          "recorded_by": null
+        }
+      ]
+    }
+  ],
+  "exclusion_reason": "These scenarios compare before_records and after_records snapshots; the dedicated append-only semantic checker evaluates them. They are not single-record JSON Schema fixtures."
+}

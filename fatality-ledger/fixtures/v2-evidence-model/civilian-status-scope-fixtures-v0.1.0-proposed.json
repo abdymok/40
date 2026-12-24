@@ -1,0 +1,82 @@
+{
+  "fixture_pack": "P1-V2-CIVILIAN-NONCOMBATANT-STATUS-AND-SCOPE",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "warning": "Synthetic acceptance specifications only. Exact status vocabulary release, event-context and cohort contracts, stable error codes and executable validator remain open. Expected outcomes are not test results.",
+  "fixtures": [
+    {
+      "id": "CNST-001",
+      "expected": "PASS",
+      "category": "SUPPORTED_CIVILIAN_STATUS",
+      "description": "Event-relevant civilian status is supported by specific evidence and separately assessed.",
+      "value": null
+    },
+    {
+      "id": "CNST-002",
+      "expected": "PASS",
+      "category": "SOURCE_LABEL_NOT_AUTOMATIC",
+      "description": "Source wording is preserved as attributed evidence without automatic project acceptance.",
+      "value": null
+    },
+    {
+      "id": "CNST-003",
+      "expected": "REJECT",
+      "category": "LATER_STATUS_CARRIED_BACKWARD",
+      "description": "A later status is silently treated as proof of status at the earlier event.",
+      "value": null
+    },
+    {
+      "id": "CNST-004",
+      "expected": "REJECT",
+      "category": "AFFILIATION_ALONE_DETERMINES_STATUS",
+      "description": "Military affiliation alone is treated as determinative without event-role evidence.",
+      "value": null
+    },
+    {
+      "id": "CNST-005",
+      "expected": "REJECT",
+      "category": "LEAVE_STATUS_EXCEPTION",
+      "description": "Leave status is used to create an automatic exception for a military fatality.",
+      "value": null
+    },
+    {
+      "id": "CNST-006",
+      "expected": "PASS",
+      "category": "UNKNOWN_STATUS_RETAINED",
+      "description": "Insufficient evidence leaves status unknown.",
+      "value": null
+    },
+    {
+      "id": "CNST-007",
+      "expected": "PASS",
+      "category": "CONFLICTING_STATUS_DISPUTED",
+      "description": "Materially conflicting evidence remains disputed pending adjudication.",
+      "value": null
+    },
+    {
+      "id": "CNST-008",
+      "expected": "REJECT",
+      "category": "STATUS_AUTO_ACCEPTS_DEATH",
+      "description": "A status assessment automatically accepts a death into the project register.",
+      "value": null
+    },
+    {
+      "id": "CNST-009",
+      "expected": "PASS",
+      "category": "SCOPE_DECISION_SEPARATE",
+      "description": "Scope inclusion/exclusion is recorded in its own evidence-linked scope decision.",
+      "value": null
+    },
+    {
+      "id": "CNST-010",
+      "expected": "REJECT",
+      "category": "STATUS_AUTOMATIC_DAP_CHANGE",
+      "description": "A status claim or assessment directly mutates D, A or P.",
+      "value": null
+    }
+  ]
+}

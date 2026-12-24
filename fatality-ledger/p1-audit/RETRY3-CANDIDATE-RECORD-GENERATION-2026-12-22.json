@@ -1,0 +1,14 @@
+{
+  "operation": "generate_p1_v2_candidate_record_sets",
+  "authorization_ref": "https://github.com/abdymok/40/pull/384#issuecomment-7950011818",
+  "authorized_at": "2026-12-22T12:01:12Z",
+  "authorized_by": "abdymok",
+  "source_commit": "e2b1390884c56db3f3708ede7a8ff8482d1af8f6",
+  "source_blob_sha1": "d3d14459599ef778f5c869629a47695444918567",
+  "expected_counts": {
+    "incidents": 291,
+    "sources": 866,
+    "revision_annotations": 375,
+    "legacy_mappings": 1732
+  }
+}

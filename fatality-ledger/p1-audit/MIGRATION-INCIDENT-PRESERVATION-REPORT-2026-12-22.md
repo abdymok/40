@@ -50,7 +50,7 @@ All current revision source references resolve to a source ID in the current inc
 ## 4. D/A/P separation
 
 - D: 659 at baseline; 666 at current main, independently summed from both JSON and CSV.
-- P: the last separately pinned public-minimum checkpoint remains 609 through 20 December 2026, supported by the P-608/609 bridge and crosswalk. No later P checkpoint is inferred from the five additions or the D increase.
+- P: the historical export checkpoint is 608 and the migration-contract checkpoint is 609 through 20 December. Current main's Method page and chronology dashboard publish P=616 through 21 December. The proposal branch now contains a six-row 609→616 crosswalk and a 227-row 22 Dec P inventory: 609→610 is +1 (Artur Avagyan), and 610→616 is +6 across four 21 Dec incidents. Both transitions are `itemized_increment`; the disputed third Sloviansk utility worker contributes zero. The cumulative P610/P616 anchors remain partially reconciled because older P history has unresolved components; independent review is pending.
 - A: NOT_COMPUTED. No accepted-contribution total is inferred from D or P.
 
 The five new incidents do not automatically enter P. Their P treatment requires a separate checkpoint/evidence decision. No balancing adjustment or retroactive inference is applied.
@@ -60,3 +60,18 @@ The five new incidents do not automatically enter P. Their P treatment requires 
 The comparison uses exact incident IDs as identity keys and compares every JSON field and every CSV column for each shared ID. Source and revision IDs are collected across the entire embedded graph; duplicates and dangling revision-to-source references are counted explicitly. Both export representations are compared independently.
 
 This is a two-snapshot preservation comparison, not a complete migration dry-run. It does not establish v2 target mapping, every source/revision semantic disposition, the ten-report package, production append-only storage, D/A/P operation non-mutation, rollback or release readiness. Independent review remains pending. The source pin must be refreshed to the exact then-current commit before any migration dry-run.
+
+
+## Subsequent current-main P publication
+
+The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) publishes P=610 through 20 Dec and P=616 through 21 Dec. The chronology dashboard (blob `24f60d0031fa1c6bb9b1c5ba8393c8c10def19ec`) displays ≥616. The 21 Dec main-branch P inventory (blob `be635bd113f33b4ae7e4afb531ae60e9b518e506`) remains the 223-row predecessor through 608→609. The proposal branch now adds a 227-row 22 Dec inventory and six-row P609→P616 crosswalk; both increments are itemized and sum +7. The P610/P616 cumulative anchors remain partially reconciled due older P history, and independent review is pending. D=666 remains verified; A remains NOT_COMPUTED.
+
+
+## P609→P616 itemized bridge
+
+The proposal branch pins `P-609-616-CROSSWALK-2026-12-22.csv` (blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`), `P-CHECKPOINT-INVENTORY-2026-12-22.csv` (blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`) and bridge note (blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee`). The six crosswalk rows contain five accepted incident identities with +7 deaths and one excluded disputed third-worker component with zero contribution. This preserves the public P=616 publication while keeping the older cumulative P exceptions visible.
+
+
+## 24 December current-main delta
+
+Compare prior candidate source `5e7588083c34ae48831df5aaf4e765cb3e5ee69e` (291 incidents/D=666) with current main `1f923e6e9075feaae265ec09a99124bdf2578ceb` (307/D=697). All 291 prior incident IDs remain; 16 new incident IDs are additive. The 16 new records carry D=29; two additional deaths are count revisions to existing records, giving the total D increase of 31. Source references increase 866→903 (+37), revision rows 375→396 (+21). No duplicate incident/source/revision IDs were found. Current JSON and CSV sets and D totals agree. The 16 new incident IDs are listed in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`; the 37 new source rows are in `P1-V2-SOURCE-DELTA-2026-12-24.csv`.

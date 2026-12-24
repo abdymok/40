@@ -1,0 +1,120 @@
+{
+  "fixture_pack": "tranche-three-governance-migration-schema-acceptance",
+  "fixture_pack_version": "0.1.0-proposed",
+  "status": "SYNTHETIC_FIXTURE_AUTHORING_ONLY",
+  "schema_version_target": "2.0-proposed",
+  "validator_version": null,
+  "canonicalization": null,
+  "execution_status": "NOT_RUN",
+  "note": "Eighteen scenarios, two per tranche-three record family. These are expected outcomes, not test results. Semantic reference resolution, raw-value preservation, issue history, A certification gates, full report completeness, reviewer independence and dry-run read-only/rollback behavior require executable validation.",
+  "fixtures": [
+    {
+      "fixture_id": "T3SC-001",
+      "scenario": "revision_annotation_preserves_raw_json",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Legacy old/new/effective values preserve exact JSON types and source pin/path/revision identity."
+    },
+    {
+      "fixture_id": "T3SC-002",
+      "scenario": "revision_annotation_infers_kind_from_numeric_direction",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Revision kind cannot be inferred from numeric direction alone; mapping remains provisional or blocked without evidence and review."
+    },
+    {
+      "fixture_id": "T3SC-003",
+      "scenario": "issue_open_to_resolved_with_history",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Issue state is preserved through append-only event/supersession history with resolution evidence and rationale."
+    },
+    {
+      "fixture_id": "T3SC-004",
+      "scenario": "issue_disappears_without_resolution_evidence",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "An issue cannot be silently deleted or marked resolved without resolution evidence and rationale."
+    },
+    {
+      "fixture_id": "T3SC-005",
+      "scenario": "legacy_mapping_confirmed_with_raw_source",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Mapping preserves raw source value and exact source field path, with evidence and explicit confirmation."
+    },
+    {
+      "fixture_id": "T3SC-006",
+      "scenario": "legacy_mapping_overwrites_source_or_unreviewed_confirmed",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Mapping cannot overwrite legacy raw values or claim confirmed status without evidence and reviewer disposition."
+    },
+    {
+      "fixture_id": "T3SC-007",
+      "scenario": "reassessment_separate_from_scope_or_public_correction",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Reassessment preserves prior state and links any new scope decision/public correction as separate records."
+    },
+    {
+      "fixture_id": "T3SC-008",
+      "scenario": "reassessment_changes_P_or_A_directly",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Reassessment cannot itself alter D/A/P or carry a replacement checkpoint total."
+    },
+    {
+      "fixture_id": "T3SC-009",
+      "scenario": "public_correction_actual_published_artifact",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Correction references the unchanged original checkpoint and an evidence_locator for the actual published correction."
+    },
+    {
+      "fixture_id": "T3SC-010",
+      "scenario": "proposed_correction_recorded_as_published",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "A proposed but unpublished correction cannot be represented as a public-correction record."
+    },
+    {
+      "fixture_id": "T3SC-011",
+      "scenario": "A_certification_all_gates_pass",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Certified A has pinned universe/method, no material blockers, independent review, reconciliation and validation artifacts."
+    },
+    {
+      "fixture_id": "T3SC-012",
+      "scenario": "A_certification_without_review_or_with_blocker",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Certification cannot be certified when required independent review/reconciliation/validation is absent or material blockers remain."
+    },
+    {
+      "fixture_id": "T3SC-013",
+      "scenario": "migration_reconciliation_all_reports_and_measures",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Pass result references all ten reports, fixtures, validators and separate D/A/P reconciliations with exact artifact pins."
+    },
+    {
+      "fixture_id": "T3SC-014",
+      "scenario": "migration_reconciliation_aggregate_only_or_missing_report",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Missing required report/fixture/validator or unresolved material mismatch prevents pass; aggregate totals do not replace record matching."
+    },
+    {
+      "fixture_id": "T3SC-015",
+      "scenario": "review_signoff_artifact_pinned_and_independent",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Reviewer qualifications, independence, exact artifact pins, scope, findings and sign-off are recorded."
+    },
+    {
+      "fixture_id": "T3SC-016",
+      "scenario": "review_signoff_material_change_invalidates_review",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Material changes to reviewed artifact pins reopen/invalidate the affected sign-off; review is not release authorization."
+    },
+    {
+      "fixture_id": "T3SC-017",
+      "scenario": "dry_run_pinned_read_only_with_rollback",
+      "expected_outcome": "PASS",
+      "acceptance_criterion": "Dry run records pinned source/code/config/runtime, fixtures, expected/actual outputs, validators, reports and rollback proof."
+    },
+    {
+      "fixture_id": "T3SC-018",
+      "scenario": "dry_run_missing_fixture_or_rollback_or_writes_canonical",
+      "expected_outcome": "REJECT",
+      "acceptance_criterion": "Dry run fails closed for missing required outputs or rollback evidence and must not write canonical data."
+    }
+  ]
+}

@@ -132,4 +132,4 @@ The 22 December report's P=616 endpoint is superseded by the later public minimu
 | 626→634 through Dec. 23 | +8 | Stage 396 |
 | 634→640 through Dec. 23 | +6 | Stage 398 |
 
-Stage 396's four-death preliminary Podilsky toll is revised to five in Stage 398, accounting for one of the +6. The exact source snapshot and current D/P are in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`. Publication timestamps not stated in the source stages remain unknown. The cumulative P composition remains partially reconciled; P=640 is the actual published minimum, not a total inferred from D.
+Stage 396's four-death preliminary Podilsky toll is revised to five in Stage 398, accounting for one of the +6. The four new transitions are itemized in `P1-P-CHECKPOINT-SUPPLEMENT-616-640-2026-12-24.csv`; the exact source snapshot and current D/P are in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`. Publication timestamps not stated in the source stages remain unknown. The cumulative P composition remains partially reconciled; P=640 is the actual published minimum, not a total inferred from D.

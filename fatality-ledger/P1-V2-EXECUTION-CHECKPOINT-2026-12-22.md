@@ -1359,11 +1359,9 @@ Push validation #3657 passed (122 steps), PR validation #3658 passed, and GitLab
 Remaining: production persistence and real authorization/revocation, rollback/replay and backup/restore acceptance; schema/DSL freeze; ten-report acceptance; Ladder/Black Square v2 compatibility; final certification. No second Credis review is requested; prior PASS remains accepted. PR #384 remains draft/unmerged.
 
 
-## Schema/DSL freeze decision prepared — approval pending
+## Schema/DSL freeze — approved and applied
 
-A pinned freeze decision package is prepared at `fatality-ledger/p1-audit/P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md`. Recommendation: freeze the exact nine schema blobs, registry, 29-row approved transformation catalog and RFC8785-JCS-SHA256-v1 digest profile as `P1-V2-FREEZE-2026-12-22-01`, without renames, `$id` changes or semantic edits. Future changes would require new versioned files and a new freeze decision.
-
-No freeze has been applied; registry remains PROPOSED and catalog remains MAINTAINER_APPROVED_NOT_EXECUTED. Awaiting explicit maintainer approval of this exact snapshot. This is separate from the user's already-recorded authorization for production migration execution. No second Credis review is requested; the prior PASS remains accepted.
+Freeze decision `P1-V2-FREEZE-2026-12-22-01` was explicitly approved by the maintainer in PR #384 comment 7951850964 on 22 December 2026. The freeze manifest is `fatality-ledger/p1-audit/P1-V2-FREEZE-2026-12-22-01.json` (status FROZEN). It pins the nine schema blobs, the frozen registry blob, the frozen transformation-catalog blob, and the RFC8785-JCS-SHA256-v1 digest implementation. Registry and catalog governance status are both FROZEN. No schema paths, schema IDs or schema semantics changed during the freeze. The 29 canonical field writers remain approved; execution remains NOT_RUN. The freeze closes the schema/DSL contract gate only; report acceptance, source lineage, delta identities, candidate refresh, consumer compatibility, production persistence and final certification remain separate gates.
 
 
 ## Current-main source refresh — 24 December 2026
@@ -1381,7 +1379,7 @@ The canonical source has advanced beyond the last P1 v2 candidate snapshot. The 
 
 The existing immutable identity manifests and exact authorization controls are pinned to the earlier 291/866/375/1,732 source snapshot. Do not regenerate or reuse them for the new delta. A new exact source-pinned authorization and all-or-nothing delta allocation controls are required for 16 incident IDs, 37 source IDs, 21 revision IDs and 74 additional source-mapping occurrences. The existing 3,264-record candidate bundle is stale for current main.
 
-The exact schema/DSL freeze decision remains separately pending maintainer approval of the specified blob snapshot. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source authorization and exact freeze approval gates are satisfied.
+The schema/DSL freeze is already approved and applied as `P1-V2-FREEZE-2026-12-22-01` (maintainer comment 7951850964; freeze manifest status FROZEN). The outstanding source-delta identity authorization is separate. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source authorization and exact freeze approval gates are satisfied.
 
 
 ## 24 December report refresh and validation checkpoint
@@ -1395,4 +1393,4 @@ The 24 December current-main delta has now been appended to all ten report docum
 
 Latest PR validation at code head `540105abd295a129a7467a87d59b3cce4c0ee54c`: GitHub Actions run #3921 / 51527900958 completed SUCCESS. The workflow had 120 steps: 65 passed, 55 migration-specific steps were skipped, and zero steps failed. In particular, the ten-report acceptance, P inventory regression, delayed-death/exception checks, source-pin capture, migration preflight, 70-scenario execution, candidate report generation and consumer browser tests were skipped by workflow conditions. This is a successful structural/PR validation run, not migration acceptance or certification.
 
-The 3,264-record candidate bundle and all four immutable identity manifests still pin the older 291/866/375/1,732 source snapshot. No delta identities or new candidate records have been generated. A new exact source-pinned authorization is required for the 307/903/396 current source. The exact schema/DSL freeze decision remains pending approval of the specified snapshot. A remains NOT_COMPUTED; no production write, canonical mutation, D/A/P change, merge or release occurred.
+The 3,264-record candidate bundle and all four immutable identity manifests still pin the older 291/866/375/1,732 source snapshot. No delta identities or new candidate records have been generated. A new exact source-pinned authorization is required for the 307/903/396 current source. The schema/DSL freeze is already approved and applied as `P1-V2-FREEZE-2026-12-22-01` (maintainer comment 7951850964; freeze manifest status FROZEN). A remains NOT_COMPUTED; no production write, canonical mutation, D/A/P change, merge or release occurred.

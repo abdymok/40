@@ -1364,3 +1364,21 @@ Remaining: production persistence and real authorization/revocation, rollback/re
 A pinned freeze decision package is prepared at `fatality-ledger/p1-audit/P1-V2-SCHEMA-DSL-FREEZE-DECISION-2026-12-22.md`. Recommendation: freeze the exact nine schema blobs, registry, 29-row approved transformation catalog and RFC8785-JCS-SHA256-v1 digest profile as `P1-V2-FREEZE-2026-12-22-01`, without renames, `$id` changes or semantic edits. Future changes would require new versioned files and a new freeze decision.
 
 No freeze has been applied; registry remains PROPOSED and catalog remains MAINTAINER_APPROVED_NOT_EXECUTED. Awaiting explicit maintainer approval of this exact snapshot. This is separate from the user's already-recorded authorization for production migration execution. No second Credis review is requested; the prior PASS remains accepted.
+
+
+## Current-main source refresh — 24 December 2026
+
+The canonical source has advanced beyond the last P1 v2 candidate snapshot. The new read-only refresh report is `fatality-ledger/p1-audit/MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`.
+
+- Current `main`: `1f923e6e9075feaae265ec09a99124bdf2578ceb` (merge of chronology PR #404).
+- `incidents.json` blob: `a05f70a40ec30c855bd0d21da4b124b1937209c5`; 307 incidents / D=697.
+- `reported-fatalities.csv` blob: `75d64fbe22e8b792f56b365cdf75babc9e5331a6`; 307 rows / D=697; JSON and CSV incident-ID sets match exactly.
+- Current source graph: 903 source references and 396 revision rows. Relative to the last P1 v2 candidate source (291 / D=666 / 866 / 375), all prior incident, source and revision IDs are preserved; the delta is +16 incidents, +31 D, +37 sources and +21 revisions.
+- The 21 new revision rows are explicitly typed (19 `fatality_count`, two `scope_classification`) and have non-null legacy `ledger_effective_at`. The existing 318-row implicit revision map and 61-row null-date map remain unchanged and match the older revision rows.
+- All 37 new sources are metadata-only. No preserved source bodies/snapshots exist, so no source_version or claim_source_link may be fabricated.
+- P is now ≥640 through 23 December: P616→624 (Stage 394), 624→626 (Stage 395), 626→634 (Stage 396), 634→640 (Stage 398). The previous P609→P616 bridge remains valid.
+- A remains NOT_COMPUTED. The 690 arithmetic from legacy broad scope classifications is not v2 A; all 697 deaths remain unallocated in the v2 model until explicit approved quantity allocations exist.
+
+The existing immutable identity manifests and exact authorization controls are pinned to the earlier 291/866/375/1,732 source snapshot. Do not regenerate or reuse them for the new delta. A new exact source-pinned authorization and all-or-nothing delta allocation controls are required for 16 incident IDs, 37 source IDs, 21 revision IDs and 74 additional source-mapping occurrences. The existing 3,264-record candidate bundle is stale for current main.
+
+The exact schema/DSL freeze decision remains separately pending maintainer approval of the specified blob snapshot. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source authorization and exact freeze approval gates are satisfied.

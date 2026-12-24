@@ -67,7 +67,8 @@ jobs:
           dashboard = re.search(r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-value>(≥[0-9,]+)<', chronology)
           review_note = re.search(r'<details class="[^"]*latest-update[^"]*"[^>]*>([\s\S]*?)</details>', chronology)
           closing_summary = re.search(r'<p class=note id=fatalities-method>([\s\S]*?)</p>', chronology)
-          date_pattern = r"((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?\\s+\\d{1,2}|\\d{1,2}\\s+(?:January|February|March|April|May|June|July|August|September|October|November|December))"
+          dashboard_caption = re.search(r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-caption>([\s\S]*?)</p>', chronology)
+          date_pattern = r"((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December))"
 
           def normalized_date(value):
               value = value.replace(".", "")
@@ -80,20 +81,20 @@ jobs:
               raise SystemExit(f"Unrecognized publication date: {value}")
 
           method_current = re.search(
-              r'Current totals: provisional public minimum ≥([0-9,]+) through ' + date_pattern + r'\\. '
+              r'Current totals: provisional public minimum ≥([0-9,]+) through ' + date_pattern + r'\. '
               r'The ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, '
               r'([0-9,]+) source records and ([0-9,]+) revisions; ([0-9,]+) deaths are in records classed wholly civilian',
               method,
           )
           overview_key_figures = re.search(
               r'Key figures — provisional:</strong> at least ([0-9,]+) in the public civilian minimum '
-              r'\\(through ' + date_pattern + r'\\); ([0-9,]+) documented deaths in the ledger '
-              r'\\(through ' + date_pattern + r',\\s*' + date_pattern + r' release\\); ([0-9,]+) wholly civilian deaths in the ledger',
+              r'\(through ' + date_pattern + r'\); ([0-9,]+) documented deaths in the ledger '
+              r'\(through ' + date_pattern + r',\s*' + date_pattern + r' release\); ([0-9,]+) wholly civilian deaths in the ledger',
               overview,
           )
           overview_record_count = re.search(r'All deaths recorded in ([0-9,]+) ledger records', overview)
 
-          if not all((dashboard, review_note, closing_summary, method_current, overview_key_figures, overview_record_count)):
+          if not all((dashboard, review_note, closing_summary, dashboard_caption, method_current, overview_key_figures, overview_record_count)):
               raise SystemExit("Could not read every public fatality figure copy")
 
           review_minimum = re.search(r'Public civilian-fatality minimum: (≥[0-9,]+) through ' + date_pattern, review_note.group(1))
@@ -120,7 +121,7 @@ jobs:
               raise SystemExit(f"Public minimum copies disagree: {minimums}")
 
           publication_dates = {
-              "dashboard": normalized_date(re.search(date_pattern, dashboard.group(0)).group(1)),
+              "dashboard": normalized_date(re.search(date_pattern, dashboard_caption.group(1)).group(1)),
               "dashboard review note": normalized_date(review_minimum.group(2)),
               "chronology closing summary": normalized_date(closing_minimum.group(2)),
               "Method": normalized_date(method_current.group(2)),

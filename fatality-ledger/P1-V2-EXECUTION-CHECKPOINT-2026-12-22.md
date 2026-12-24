@@ -665,7 +665,7 @@ Result: **18/18 preflight checks PASS; zero failures.** The manifest covers all 
 
 The artifact also contains a value-free legacy field census: 50 aggregate field patterns across incident/source/revision families and 29,953 record-relative RFC 6901 field pointers, with value types and explicit-null flags. This preserves the distinction between absent, explicit null, and populated values; it does not invent effective dates or copy raw field values into the census.
 
-The engine pins its own source files and execution configuration, emits the preservation manifest and summaries outside the repository, and verifies that the working-tree status is unchanged during the run. This establishes a reproducible, pinned source-preservation preflight. It is **not** a v2 transformation, storage proof, production-operation test, or migration certification. The v2 schema registry remains PROPOSED and the transformation remains NOT_RUN.
+The engine pins its own source files and execution configuration, emits the preservation manifest and summaries outside the repository, and verifies that the working-tree status is unchanged during the run. This establishes a reproducible, pinned source-preservation preflight. It is **not** a v2 transformation, storage proof, production-operation test, or migration certification. The v2 schema registry is FROZEN under `P1-V2-FREEZE-2026-12-22-01`; transformation execution remains NOT_RUN.
 
 The isolated append-only SQLite prototype and thirteen adversarial tests passed in run #2663 (62/62 workflow steps). The next storage gate is independent review of the prototype's contract limits, followed by a real v2 service/storage contract; production storage integrity remains NOT_RUN.
 
@@ -708,7 +708,7 @@ The run emitted an external-to-repository record-preservation manifest with one 
 
 A first full run (#2589) correctly failed closed because the initial P exclusion predicate misread the accepted two-death row as the disputed third claim. The crosswalk was inspected, the predicate was corrected to test the separate `excluded_pending_corroboration` row, and the complete rerun passed. The failure and correction are preserved in CI history.
 
-Scope boundary: this is source-preservation preflight, not a v2 transformation or full migration dry run. It does not emit target v2 records, prove v2 storage append-only behavior, complete the ten production reports, certify A, or establish authorization/revocation and rollback at a storage/service boundary. Those remain blocked pending exact schema freeze and implementation review.
+Scope boundary: this is source-preservation preflight, not a v2 transformation or full migration dry run. It does not emit target v2 records, prove v2 storage append-only behavior, complete the ten production reports, certify A, or establish authorization/revocation and rollback at a storage/service boundary. Those remain blocked pending the remaining implementation and acceptance gates; the schema/DSL freeze is already closed.
 
 
 
@@ -1318,7 +1318,7 @@ Latest code/test head: `8e10bbc93df850f627d1ee9a336291df8d2d576b`.
 - Latest candidate/report artifact ID `17547750707`, SHA-256 `ca73fd7cb6245653c0716fbdd7f36675d065b196bc13343d6b3f5162bca0524e`, expires 21 January 2027.
 - The internal delta record is updated at `fatality-ledger/p1-audit/INDEPENDENT-REVIEW-CANDIDATE-CONSTRUCTION-DELTA-2026-12-22.md`. No second Credis review is requested; the prior post-PASS PASS remains accepted. The record separates genuinely new candidate-generation work from material already reviewed.
 
-All candidate records remain staging-only. Ten report-specific acceptance states remain NOT_RUN; migration gate remains BLOCKED; production target_refs remain empty. No source_version, claim_source_link or timing_assertion was created; no production/canonical/public data changed. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED. Schema/DSL freeze, report-specific acceptance, Ladder/Black Square v2 compatibility, real production persistence and operational safeguards, and final certification remain open. PR #384 remains draft and unmerged.
+All candidate records remain staging-only. Ten report-specific acceptance states remain NOT_RUN; migration gate remains BLOCKED; production target_refs remain empty. No source_version, claim_source_link or timing_assertion was created; no production/canonical/public data changed. D=666; P=616 through 21 Dec (history PARTIAL); A=NOT_COMPUTED. Report-specific acceptance, current-source delta identities and candidate refresh, Ladder/Black Square v2 compatibility, real production persistence and operational safeguards, and final certification remain open. The schema/DSL freeze is closed. PR #384 remains draft and unmerged.
 
 ## Record-level candidate append-only staging acceptance — 22 December 2026
 
@@ -1379,7 +1379,7 @@ The canonical source has advanced beyond the last P1 v2 candidate snapshot. The 
 
 The existing immutable identity manifests and exact authorization controls are pinned to the earlier 291/866/375/1,732 source snapshot. Do not regenerate or reuse them for the new delta. A new exact source-pinned authorization and all-or-nothing delta allocation controls are required for 16 incident IDs, 37 source IDs, 21 revision IDs and 74 additional source-mapping occurrences. The existing 3,264-record candidate bundle is stale for current main.
 
-The schema/DSL freeze is already approved and applied as `P1-V2-FREEZE-2026-12-22-01` (maintainer comment 7951850964; freeze manifest status FROZEN). The outstanding source-delta identity authorization is separate. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source authorization and exact freeze approval gates are satisfied.
+The schema/DSL freeze is already approved and applied as `P1-V2-FREEZE-2026-12-22-01` (maintainer comment 7951850964; freeze manifest status FROZEN). The outstanding source-delta identity authorization is separate. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source-pinned delta authorization and remaining technical gates are satisfied; the schema/DSL freeze is already approved and closed.
 
 
 ## 24 December report refresh and validation checkpoint

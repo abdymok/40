@@ -119,3 +119,17 @@ The later page publication describes seven additions: Artur Avagyan (+1), whose 
 - Extended inventory: `P-CHECKPOINT-INVENTORY-2026-12-22.csv`, blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`.
 - Incremental crosswalk: `P-609-616-CROSSWALK-2026-12-22.csv`, blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1` (Yashnohirka event time is kept out of the death_time field).
 - The predecessor 21 Dec inventory and all of its historical row dispositions remain intact. The new extension adds two published checkpoint anchors (≥610 through 20 Dec and ≥616 through 21 Dec) and two transitions (+1, +6).
+
+
+## 24 December current-main P extension
+
+The 22 December report's P=616 endpoint is superseded by the later public minimum ≥640 through Dec. 23. The following four transitions extend the already reconciled P609→P616 bridge:
+
+| Transition | Increment | Evidence |
+|---|---:|---|
+| 616→624 through Dec. 22 | +8 | Stage 394 |
+| 624→626 through Dec. 22 | +2 | Stage 395 |
+| 626→634 through Dec. 23 | +8 | Stage 396 |
+| 634→640 through Dec. 23 | +6 | Stage 398 |
+
+Stage 396's four-death preliminary Podilsky toll is revised to five in Stage 398, accounting for one of the +6. The exact source snapshot and current D/P are in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`. Publication timestamps not stated in the source stages remain unknown. The cumulative P composition remains partially reconciled; P=640 is the actual published minimum, not a total inferred from D.

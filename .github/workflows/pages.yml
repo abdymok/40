@@ -5,7 +5,6 @@ on:
     branches:
       - main
     paths-ignore:
-      - 'fatality-ledger/**'
       - 'scripts/validate_fatality_ledger.py'
       - 'scripts/export_fatality_ledger.py'
   pull_request:
@@ -59,51 +58,72 @@ jobs:
 
           chronology = Path("_site/articles/critical-infrastructure-damage.html").read_text(encoding="utf-8")
           method = Path("_site/method/index.html").read_text(encoding="utf-8")
+          overview = Path("_site/articles/overview.html").read_text(encoding="utf-8")
           ledger = json.loads(Path("fatality-ledger/incidents.json").read_text(encoding="utf-8"))
 
-          dashboard_match = re.search(
-              r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-value>(≥[0-9,]+)<',
-              chronology,
-          )
-          method_minimum_matches = re.findall(
-              r'provisional public minimum from ≥([0-9,]+) to ≥([0-9,]+) through Dec\.\s*[0-9]+',
+          def number(value):
+              return int(value.replace(",", ""))
+
+          dashboard = re.search(r'data-measure=civilian-deaths[\\s\\S]{0,500}?dashboard-value>(≥[0-9,]+)<', chronology)
+          review_note = re.search(r'<details class="[^"]*latest-update[^"]*"[^>]*>([\\s\\S]*?)</details>', chronology)
+          closing_summary = re.search(r'<p class=note id=fatalities-method>([\\s\\S]*?)</p>', chronology)
+          method_current = re.search(
+              r'Current totals: provisional public minimum ≥([0-9,]+) through Dec\\.\\s*23\\. '
+              r'The ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, '
+              r'([0-9,]+) source records and ([0-9,]+) revisions; ([0-9,]+) deaths are in records classed wholly civilian',
               method,
           )
-          method_inventory_matches = re.findall(
-              r'ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, ([0-9,]+) source records and ([0-9,]+) revisions',
-              method,
+          overview_key_figures = re.search(
+              r'Key figures — provisional:</strong> at least ([0-9,]+) in the public civilian minimum '
+              r'\\(through 23 December\\); ([0-9,]+) documented deaths in the ledger '
+              r'\\(through 23 December, 23 December release\\); ([0-9,]+) wholly civilian deaths in the ledger',
+              overview,
           )
-          if not dashboard_match or not method_minimum_matches or not method_inventory_matches:
-              raise SystemExit("Could not read the dashboard/Method publication totals")
+          overview_record_count = re.search(r'All deaths recorded in ([0-9,]+) ledger records', overview)
+
+          if not all((dashboard, review_note, closing_summary, method_current, overview_key_figures, overview_record_count)):
+              raise SystemExit("Could not read every public fatality figure copy")
+
+          review_minimum = re.search(r'Public civilian-fatality minimum: (≥[0-9,]+) through Dec\\. 23', review_note.group(1))
+          closing_minimum = re.search(r'provisional civilian fatality minimum of (≥[0-9,]+) through Dec\\. 23', closing_summary.group(1))
+          if not review_minimum or not closing_minimum:
+              raise SystemExit("Could not read dashboard review note or chronology closing summary")
 
           incident_count = len(ledger)
           death_count = sum(item.get("documented_deaths", 0) for item in ledger)
           source_count = sum(len(item.get("sources", [])) for item in ledger)
           revision_count = sum(len(item.get("revision_history", [])) for item in ledger)
+          civilian_count = sum(
+              item.get("documented_deaths", 0)
+              for item in ledger
+              if item.get("civilian_status") == "civilian"
+          )
 
-          def number(value):
-              return int(value.replace(",", ""))
+          minimums = {
+              "dashboard": dashboard.group(1),
+              "dashboard review note": review_minimum.group(1),
+              "chronology closing summary": closing_minimum.group(1),
+              "Method": "≥" + method_current.group(1),
+              "overview": "≥" + overview_key_figures.group(1),
+          }
+          if len(set(minimums.values())) != 1:
+              raise SystemExit(f"Public minimum copies disagree: {minimums}")
 
-          # The Method page is newest-first; compare its first reconciliation update.
-          method_minimum = "≥" + method_minimum_matches[0][1]
-          if dashboard_match.group(1) != method_minimum:
+          method_inventory = tuple(number(x) for x in method_current.groups()[1:])
+          if method_inventory != (incident_count, death_count, source_count, revision_count, civilian_count):
               raise SystemExit(
-                  f"Dashboard minimum {dashboard_match.group(1)} disagrees with "
-                  f"latest Method minimum {method_minimum}"
+                  f"Method inventory {method_inventory} disagrees with ledger "
+                  f"{(incident_count, death_count, source_count, revision_count, civilian_count)}"
               )
-
-          # The Method page is newest-first; compare its first inventory update.
-          published = tuple(number(value) for value in method_inventory_matches[0])
-          calculated = (incident_count, death_count, source_count, revision_count)
-          if published != calculated:
-              raise SystemExit(
-                  f"Method inventory {published} disagrees with incidents.json {calculated}"
-              )
+          if (number(overview_key_figures.group(2)), number(overview_key_figures.group(3))) != (death_count, civilian_count):
+              raise SystemExit("Overview death figures disagree with incidents.json")
+          if number(overview_record_count.group(1)) != incident_count:
+              raise SystemExit("Overview ledger record count disagrees with incidents.json")
 
           print(
-              f"Publication totals agree: public minimum {dashboard_match.group(1)}; "
-              f"{incident_count} incidents / {death_count} deaths / "
-              f"{source_count} sources / {revision_count} revisions."
+              f"All public minimum copies agree: {minimums['dashboard']}; "
+              f"{incident_count} records / {death_count} deaths / "
+              f"{civilian_count} wholly civilian / {source_count} sources / {revision_count} revisions."
           )
           PY
       - name: Upload artifact

@@ -80,7 +80,7 @@ jobs:
                   "oct": "10", "october": "10", "nov": "11", "november": "11",
                   "dec": "12", "december": "12",
               }
-              match = re.fullmatch(r"([A-Za-z]+)\\s+(\\d{1,2})|(\\d{1,2})\\s+([A-Za-z]+)", value)
+              match = re.fullmatch(r"([A-Za-z]+)\s+(\d{1,2})|(\d{1,2})\s+([A-Za-z]+)", value)
               if not match:
                   raise SystemExit(f"Unrecognized publication date: {value}")
               month = (match.group(1) or match.group(4)).lower()

@@ -129,8 +129,12 @@ jobs:
           if len(set(minimums.values())) != 1:
               raise SystemExit(f"Public minimum copies disagree: {minimums}")
 
+          dashboard_publication_date = re.search(r"through\\s*" + date_pattern, dashboard_caption.group(1))
+          if not dashboard_publication_date:
+              raise SystemExit("Could not read dashboard publication date")
+
           publication_dates = {
-              "dashboard": normalized_date(re.search(date_pattern, dashboard_caption.group(1)).group(1)),
+              "dashboard": normalized_date(dashboard_publication_date.group(1)),
               "dashboard review note": normalized_date(review_minimum.group(2)),
               "chronology closing summary": normalized_date(closing_minimum.group(2)),
               "Method": normalized_date(method_current.group(2)),

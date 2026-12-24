@@ -96,7 +96,7 @@ jobs:
           civilian_count = sum(
               item.get("documented_deaths", 0)
               for item in ledger
-              if item.get("civilian_status") == "civilian"
+              if item.get("scope_classification") == "civilian"
           )
 
           minimums = {

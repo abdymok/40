@@ -1382,3 +1382,17 @@ The canonical source has advanced beyond the last P1 v2 candidate snapshot. The 
 The existing immutable identity manifests and exact authorization controls are pinned to the earlier 291/866/375/1,732 source snapshot. Do not regenerate or reuse them for the new delta. A new exact source-pinned authorization and all-or-nothing delta allocation controls are required for 16 incident IDs, 37 source IDs, 21 revision IDs and 74 additional source-mapping occurrences. The existing 3,264-record candidate bundle is stale for current main.
 
 The exact schema/DSL freeze decision remains separately pending maintainer approval of the specified blob snapshot. No freeze, new ID allocation, candidate regeneration, production write, canonical data mutation, D/A/P change, merge, public export or release has occurred. Stop before these actions until the new source authorization and exact freeze approval gates are satisfied.
+
+
+## 24 December report refresh and validation checkpoint
+
+The 24 December current-main delta has now been appended to all ten report documents (Reports 1–10). Supporting row-level artifacts are:
+
+- `fatality-ledger/p1-audit/P1-V2-SOURCE-DELTA-2026-12-24.csv` — 37 new metadata-only source references.
+- `fatality-ledger/p1-audit/P1-V2-REVISION-DELTA-2026-12-24.csv` — 21 new explicitly typed, non-null-effective-date revision rows.
+- `fatality-ledger/p1-audit/P1-P-CHECKPOINT-SUPPLEMENT-616-640-2026-12-24.csv` — four later P transitions, 616→624→626→634→640.
+- `fatality-ledger/p1-audit/MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md` — exact current source pin and delta analysis.
+
+Latest PR validation at code head `540105abd295a129a7467a87d59b3cce4c0ee54c`: GitHub Actions run #3921 / 51527900958 completed SUCCESS. The workflow had 120 steps: 65 passed, 55 migration-specific steps were skipped, and zero steps failed. In particular, the ten-report acceptance, P inventory regression, delayed-death/exception checks, source-pin capture, migration preflight, 70-scenario execution, candidate report generation and consumer browser tests were skipped by workflow conditions. This is a successful structural/PR validation run, not migration acceptance or certification.
+
+The 3,264-record candidate bundle and all four immutable identity manifests still pin the older 291/866/375/1,732 source snapshot. No delta identities or new candidate records have been generated. A new exact source-pinned authorization is required for the 307/903/396 current source. The exact schema/DSL freeze decision remains pending approval of the specified snapshot. A remains NOT_COMPUTED; no production write, canonical mutation, D/A/P change, merge or release occurred.

@@ -129,7 +129,7 @@ jobs:
           if len(set(minimums.values())) != 1:
               raise SystemExit(f"Public minimum copies disagree: {minimums}")
 
-          dashboard_publication_date = re.search(r"through\\s*" + date_pattern, dashboard_caption.group(1))
+          dashboard_publication_date = re.search(r"through\s*" + date_pattern, dashboard_caption.group(1))
           if not dashboard_publication_date:
               raise SystemExit("Could not read dashboard publication date")
 

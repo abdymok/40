@@ -107,3 +107,8 @@ The earlier exact authorization controls are pinned to source commit `e2b1390884
 ## 9. Stop conditions
 
 No new identity has been allocated. No target records have been regenerated. No source version or claim-source link has been created. No canonical record, D/A/P value, public export, Method page, dashboard, Ladder, Black Square or Kyiv, Interrupted output has been changed. The P1 schema/DSL freeze remains a separate explicit approval gate. No merge, production migration, publication or release is authorized by this report.
+
+
+## P checkpoint supplement
+
+The four later transitions from P616 to P640 are itemized in `P1-P-CHECKPOINT-SUPPLEMENT-616-640-2026-12-24.csv`. It preserves the Stage 394, 395, 396 and 398 totals and the Podilsky four-to-five revision. The earlier P609→P616 bridge remains the prior report's separate six-row crosswalk.

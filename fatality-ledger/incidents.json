@@ -21569,7 +21569,7 @@
           "victim_status",
           "location"
         ],
-        "notes": "Later report quotes Filashkin saying three utility workers were killed and two other civilians injured. This conflicts with the prosecutor's spokeswoman account of two workers killed. The higher third-death claim is retained as a source discrepancy but is not added to the accepted documented-death count pending corroboration."
+        "notes": "Ukrinform's Dec. 21 report quotes Filashkin saying three utility workers were killed and two other civilians injured. This differed from the earlier prosecutor-spokeswoman report of two deaths; Liakh's Dec. 22 update and the National Police's Dec. 22 regional report subsequently corroborated the three-person toll."
       },
       {
         "source_id": "S2-DON-SLOVIANSK-LIAKH-UA4-2026-12-22",
@@ -22622,7 +22622,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian FPV drone strike in Zaporizhia's Kosmichny district on Dec. 23 fatally wounded a municipal library employee. The city council reported that a second library employee was physically unharmed but in shock. This is the one fatality reported in the Dec. 23 morning attack, separate from the six deaths in the Dec. 22 evening attack.",
+    "incident_description": "A separate Russian FPV drone strike in Zaporizhia's Kosmichny district later on Dec. 23 fatally wounded a municipal library employee. The city council reported that a second library employee was physically unharmed but in shock. This death is distinct from the four fatalities reported in the city's Dec. 23 morning attacks and from the six-death aggregate reported for the Dec. 22 evening attack.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -22666,7 +22666,7 @@
         "recorded_at": "2026-12-23T16:30:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death after the city council confirmed that a municipal library employee died from injuries sustained in a Dec. 23 FPV-drone strike. Reconciled as the one death in the morning-attack citywide update, not an additional eighth death.",
+        "reason": "Added one civilian death after the city council confirmed that a municipal library employee died from injuries sustained in a separate Dec. 23 FPV-drone strike in Kosmichny district. The fatality is distinct from the four deaths reported in the Dec. 23 morning attacks and from the six-death Dec. 22 evening aggregate.",
         "source_ids": [
           "ZAP-KOSMICHNY-LIBRARY-CITY-COUNCIL-2026-12-23",
           "ZAP-KOSMICHNY-LIBRARY-SKYNEWSZP-2026-12-23"

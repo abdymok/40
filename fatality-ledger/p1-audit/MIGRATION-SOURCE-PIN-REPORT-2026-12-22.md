@@ -94,3 +94,8 @@ The 21 Dec main-branch inventory is preserved as the 223-row predecessor through
 - `P-609-616-CROSSWALK-2026-12-22.csv`: blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`; six rows, accepted component sum +7, disputed third Sloviansk component excluded.
 - `P-CHECKPOINT-INVENTORY-2026-12-22.csv`: blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`; 227 rows, including itemized 609→610 and 610→616 transitions.
 - The 21 Dec main-branch inventory (223 rows, through P609) remains preserved as the prior checkpoint. The 22 Dec extension is on the proposal branch and does not alter current main or public pages.
+
+
+## 24 December source refresh
+
+Current main is now `1f923e6e9075feaae265ec09a99124bdf2578ceb`: 307 incidents, D=697, 903 sources, 396 revisions; JSON and CSV both contain 307 matching incident IDs and sum to D=697. Blobs: incidents `a05f70a40ec30c855bd0d21da4b124b1937209c5`; CSV `75d64fbe22e8b792f56b365cdf75babc9e5331a6`; SOP `2e6690c7cee641da422bea018f3a0971ec7b9f07`. P is ≥640 through Dec. 23. A remains NOT_COMPUTED. See the dedicated delta report `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`. The previous 291/D666 snapshot remains a historical candidate source, not current main.

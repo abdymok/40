@@ -167,3 +167,8 @@ Current-main and consumer test evidence:
 - The proposal-branch migration-audit regression workflow #25 passed, including the P609→P616 bridge test.
 
 The 42-item inventory totals are: 20 compatible, zero incompatible, 19 not applicable and three not tested. The three untested items are the Ladder v2 feed, the Black Square v2 feed, and production acceptance of the proposed v2 output/schema/runner. The current Black Square r3 production snapshot's browser/touch behavior has been tested and is compatible at its pinned r3 version; this does not test a v2 feed. COMP-022 is tested against the exact pinned current-main README status section. The P609→P616 regression test passed in workflow #25; independent review remains a separate release gate. Untested is not compatible; full compatibility certification remains NOT_RUN.
+
+
+## 24 December current-main compatibility delta
+
+The current canonical source has advanced to 307 incidents/D=697/P≥640 through Dec. 23. The existing 3,264-record v2 candidate bundle and its identity manifests are pinned to the prior 291/D=666/866-source/375-revision snapshot and are stale for current main. No current-main v2 candidate records or consumer feeds have been generated. The Ladder and Black Square public r3 snapshots remain unchanged; Kyiv, Interrupted remains a separate alert-duration feed. Compatibility for a 307/D697 v2 feed is NOT_RUN. Do not refresh or deploy any consumer until the exact source pin, delta identity allocation, schema/DSL freeze, report acceptance, and explicit release authorization are complete.

@@ -71,14 +71,23 @@ jobs:
           date_pattern = r"((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December))"
 
           def normalized_date(value):
-              value = value.replace(".", "")
-              from datetime import datetime
-              for fmt in ("%b %d", "%B %d", "%d %B"):
-                  try:
-                      return datetime.strptime(value, fmt).strftime("%m-%d")
-                  except ValueError:
-                      pass
-              raise SystemExit(f"Unrecognized publication date: {value}")
+              value = value.replace(".", "").strip()
+              month_numbers = {
+                  "jan": "01", "january": "01", "feb": "02", "february": "02",
+                  "mar": "03", "march": "03", "apr": "04", "april": "04",
+                  "may": "05", "jun": "06", "june": "06", "jul": "07", "july": "07",
+                  "aug": "08", "august": "08", "sep": "09", "september": "09",
+                  "oct": "10", "october": "10", "nov": "11", "november": "11",
+                  "dec": "12", "december": "12",
+              }
+              match = re.fullmatch(r"([A-Za-z]+)\\s+(\\d{1,2})|(\\d{1,2})\\s+([A-Za-z]+)", value)
+              if not match:
+                  raise SystemExit(f"Unrecognized publication date: {value}")
+              month = (match.group(1) or match.group(4)).lower()
+              day = int(match.group(2) or match.group(3))
+              if month not in month_numbers or not 1 <= day <= 31:
+                  raise SystemExit(f"Unrecognized publication date: {value}")
+              return f"{month_numbers[month]}-{day:02d}"
 
           method_current = re.search(
               r'Current totals: provisional public minimum ≥([0-9,]+) through ' + date_pattern + r'\. '

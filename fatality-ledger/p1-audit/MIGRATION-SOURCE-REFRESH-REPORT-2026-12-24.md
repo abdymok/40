@@ -106,7 +106,7 @@ The earlier exact authorization controls are pinned to source commit `e2b1390884
 
 ## 9. Stop conditions
 
-No new identity has been allocated. No target records have been regenerated. No source version or claim-source link has been created. No canonical record, D/A/P value, public export, Method page, dashboard, Ladder, Black Square or Kyiv, Interrupted output has been changed. The P1 schema/DSL freeze remains a separate explicit approval gate. No merge, production migration, publication or release is authorized by this report.
+No new identity has been allocated. No target records have been regenerated. No source version or claim-source link has been created. No canonical record, D/A/P value, public export, Method page, dashboard, Ladder, Black Square or Kyiv, Interrupted output has been changed. The P1 schema/DSL freeze is already approved and applied as `P1-V2-FREEZE-2026-12-22-01` (maintainer comment 7951850964; freeze manifest status FROZEN). No freeze change is needed for this source refresh. No merge, production migration, publication or release is authorized by this report.
 
 
 ## P checkpoint supplement

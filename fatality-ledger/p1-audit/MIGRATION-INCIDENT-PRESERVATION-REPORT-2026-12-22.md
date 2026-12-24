@@ -70,3 +70,8 @@ The current-main Method page (blob `aaac4a8a8269c93cb730f60e3a2184deff1b7ed4`) p
 ## P609→P616 itemized bridge
 
 The proposal branch pins `P-609-616-CROSSWALK-2026-12-22.csv` (blob `b169e4ff3077fd411ce8324791512fb5eed7f7f1`), `P-CHECKPOINT-INVENTORY-2026-12-22.csv` (blob `2c5ce5b21e9a37f308099ca626c24d78a2e5a952`) and bridge note (blob `556c5f9bc32b9f6b0206731e64bcf8b480894fee`). The six crosswalk rows contain five accepted incident identities with +7 deaths and one excluded disputed third-worker component with zero contribution. This preserves the public P=616 publication while keeping the older cumulative P exceptions visible.
+
+
+## 24 December current-main delta
+
+Compare prior candidate source `5e7588083c34ae48831df5aaf4e765cb3e5ee69e` (291 incidents/D=666) with current main `1f923e6e9075feaae265ec09a99124bdf2578ceb` (307/D=697). All 291 prior incident IDs remain; 16 new incident IDs are additive. The 16 new records carry D=29; two additional deaths are count revisions to existing records, giving the total D increase of 31. Source references increase 866→903 (+37), revision rows 375→396 (+21). No duplicate incident/source/revision IDs were found. Current JSON and CSV sets and D totals agree. Full row-level delta is in `MIGRATION-SOURCE-REFRESH-REPORT-2026-12-24.md`.

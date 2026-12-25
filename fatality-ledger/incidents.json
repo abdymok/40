@@ -22447,14 +22447,32 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "id": "DON-BYLBASIVKA-FILASHKIN-UKRINFORM-2026-12-24",
+        "source_id": "DON-BYLBASIVKA-FILASHKIN-UKRINFORM-2026-12-24",
         "publisher": "Ukrinform, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "url": "https://www.ukrinform.ua/rubric-regions/4198444-rosiani-za-dobu-vbili-odnogo-zitela-doneccini-ta-dvoh-poranili.html"
+        "source_type": "news_report",
+        "published_at": "2026-12-24T08:33:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4198444-rosiani-za-dobu-vbili-odnogo-zitela-doneccini-ta-dvoh-poranili.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports one person killed in Bylbasivka on Dec. 23, according to Filashkin."
       },
       {
-        "id": "DON-BYLBASIVKA-FILASHKIN-LB-2026-12-24",
+        "source_id": "DON-BYLBASIVKA-FILASHKIN-LB-2026-12-24",
         "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "url": "https://en.lb.ua/news/2026/12/24/55996_russians_kill_injure_donetsk.html"
+        "source_type": "news_report",
+        "published_at": "2026-12-24T11:14:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/24/55996_russians_kill_injure_donetsk.html",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Independently reports one person killed in Bylbasivka on Dec. 23."
       }
     ],
     "last_verified_date": "2026-12-25",
@@ -22488,19 +22506,46 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "id": "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
+        "source_id": "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
         "publisher": "Oleksiy Biloshytsky, Head of Kyiv Patrol Police Department",
-        "url": "https://t.me/OBiloshytskiy"
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T23:09:00+02:00",
+        "url": "https://t.me/OBiloshytskiy",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Biloshytsky's 23:09 Kyiv-time post reports ten deaths citywide in the combined attack. The post is linked through his Telegram channel; the exact post text and time are reproduced by the linked media reports."
       },
       {
-        "id": "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
+        "source_id": "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
         "publisher": "Ukrainska Pravda, citing Oleksiy Biloshytsky",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069214/"
+        "source_type": "news_report",
+        "published_at": "2026-12-24T01:59:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069214/",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports Biloshytsky's citywide statement of ten killed and more than 40 injured."
       },
       {
-        "id": "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23",
+        "source_id": "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23",
         "publisher": "UNN, citing Oleksiy Biloshytsky",
-        "url": "https://unn.ua/en/news/the-death-toll-from-the-attack-on-kyiv-has-risen-to-10"
+        "source_type": "news_report",
+        "published_at": "2026-12-23T22:47:00+02:00",
+        "url": "https://unn.ua/en/news/the-death-toll-from-the-attack-on-kyiv-has-risen-to-10",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports the ten-death figure attributed directly to Biloshytsky, head of Kyiv Patrol Police."
       }
     ],
     "last_verified_date": "2026-12-25",
@@ -22779,9 +22824,18 @@
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "source_id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
         "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/"
+        "source_type": "news_report",
+        "published_at": "2026-12-25T08:13:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports one resident killed in Malotaranivka on Dec. 24."
       }
     ],
     "last_verified_date": "2026-12-25",
@@ -22814,9 +22868,18 @@
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "source_id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
         "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/"
+        "source_type": "news_report",
+        "published_at": "2026-12-25T08:13:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports one resident killed in Sloviansk on Dec. 24."
       }
     ],
     "last_verified_date": "2026-12-25",

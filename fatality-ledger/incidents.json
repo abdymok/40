@@ -22433,6 +22433,94 @@
     ]
   },
   {
+    "incident_id": "UA-DON-BYLBASIVKA-2026-12-23-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Bylbasivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces killed one resident in Bylbasivka on Dec. 23, according to Donetsk Regional Military Administration head Vadym Filashkin. The death was reported in the regional update published on Dec. 24.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "id": "DON-BYLBASIVKA-FILASHKIN-UKRINFORM-2026-12-24",
+        "publisher": "Ukrinform, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "url": "https://www.ukrinform.ua/rubric-regions/4198444-rosiani-za-dobu-vbili-odnogo-zitela-doneccini-ta-dvoh-poranili.html"
+      },
+      {
+        "id": "DON-BYLBASIVKA-FILASHKIN-LB-2026-12-24",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "url": "https://en.lb.ua/news/2026/12/24/55996_russians_kill_injure_donetsk.html"
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-BYLBASIVKA-2026-12-23-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the death reported by Donetsk Regional Military Administration head Vadym Filashkin for Bylbasivka on Dec. 23.",
+        "source_ids": [
+          "DON-BYLBASIVKA-FILASHKIN-UKRINFORM-2026-12-24",
+          "DON-BYLBASIVKA-FILASHKIN-LB-2026-12-24"
+        ],
+        "ledger_effective_at": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-2026-12-23-CITYWIDE-THREE-DEATH-RESIDUAL",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Kyiv",
+      "district": null,
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "Patrol Police Department head Oleksii Biloshytskyi reported ten people killed in Kyiv during the combined Russian attack spanning Dec. 22–23. The ledger separately records two deaths in the overnight attack and five in the Dec. 23 Podilskyi roadway strike. This citywide residual records the three additional deaths implied by Biloshytskyi's citywide total. Available reporting does not establish their specific incident or location; no bridge attribution is made. The available reports do not identify these victims as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "id": "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
+        "publisher": "Oleksii Biloshytskyi, Head of Kyiv Patrol Police Department",
+        "url": "https://t.me/OBiloshytskiy"
+      },
+      {
+        "id": "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
+        "publisher": "Ukrainska Pravda, citing Oleksii Biloshytskyi",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069214/"
+      },
+      {
+        "id": "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23",
+        "publisher": "UNN, citing Oleksii Biloshytskyi",
+        "url": "https://unn.ua/en/news/the-death-toll-from-the-attack-on-kyiv-has-risen-to-10"
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-23-CITYWIDE-THREE-DEATH-RESIDUAL-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Added the three-death citywide residual to reconcile Biloshytskyi's ten-death Kyiv total against the seven deaths already recorded in the overnight and Podilskyi incident records. No incident or bridge location is inferred.",
+        "source_ids": [
+          "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
+          "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
+          "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-PODILSKYI-2026-12-23-ROAD-STRIKE-FOUR-KILLED",
     "incident_date": "2026-12-23",
     "location": {
@@ -22673,6 +22761,76 @@
         ],
         "ledger_effective_at": "2026-12-23",
         "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-MALOTARANIVKA-2026-12-24-ONE-KILLED",
+    "incident_date": "2026-12-24",
+    "location": {
+      "settlement": "Malotaranivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces killed one resident in Malotaranivka on Dec. 24, according to Donetsk Regional Military Administration head Vadym Filashkin. The death was reported in a Dec. 25 regional update.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/"
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-MALOTARANIVKA-2026-12-24-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death in Malotaranivka on Dec. 24, reported by Donetsk Regional Military Administration head Vadym Filashkin.",
+        "source_ids": [
+          "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25"
+        ],
+        "ledger_effective_at": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-24-ONE-KILLED",
+    "incident_date": "2026-12-24",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian forces killed one resident in Sloviansk on Dec. 24, according to Donetsk Regional Military Administration head Vadym Filashkin. The death was reported in a Dec. 25 regional update.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069373/"
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-24-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death in Sloviansk on Dec. 24, reported by Donetsk Regional Military Administration head Vadym Filashkin.",
+        "source_ids": [
+          "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25"
+        ],
+        "ledger_effective_at": "2026-12-24"
       }
     ]
   }

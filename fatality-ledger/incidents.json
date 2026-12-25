@@ -22444,7 +22444,7 @@
     "incident_description": "Russian forces killed one resident in Bylbasivka on Dec. 23, according to Donetsk Regional Military Administration head Vadym Filashkin. The death was reported in the regional update published on Dec. 24.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "DON-BYLBASIVKA-FILASHKIN-UKRINFORM-2026-12-24",
@@ -22824,7 +22824,7 @@
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "source_id": "DON-FILASHKIN-UP-2026-12-25-MALOTARANIVKA",
         "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "news_report",
         "published_at": "2026-12-25T08:13:00+02:00",
@@ -22835,7 +22835,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Reports one resident killed in Malotaranivka on Dec. 24."
+        "notes": "Reports one resident killed in Malotaranivka on Dec. 24. This is the Malotaranivka-specific claim in the same article that separately reports a death in Sloviansk."
       }
     ],
     "last_verified_date": "2026-12-25",
@@ -22847,7 +22847,7 @@
         "new_value": 1,
         "reason": "Added one death in Malotaranivka on Dec. 24, reported by Donetsk Regional Military Administration head Vadym Filashkin.",
         "source_ids": [
-          "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25"
+          "DON-FILASHKIN-UP-2026-12-25-MALOTARANIVKA"
         ],
         "ledger_effective_at": "2026-12-24"
       }
@@ -22868,7 +22868,7 @@
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25",
+        "source_id": "DON-FILASHKIN-UP-2026-12-25-SLOVIANSK",
         "publisher": "Ukrainska Pravda, citing Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "news_report",
         "published_at": "2026-12-25T08:13:00+02:00",
@@ -22879,7 +22879,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Reports one resident killed in Sloviansk on Dec. 24."
+        "notes": "Reports one resident killed in Sloviansk on Dec. 24. This is the Sloviansk-specific claim in the same article that separately reports a death in Malotaranivka."
       }
     ],
     "last_verified_date": "2026-12-25",
@@ -22891,7 +22891,7 @@
         "new_value": 1,
         "reason": "Added one death in Sloviansk on Dec. 24, reported by Donetsk Regional Military Administration head Vadym Filashkin.",
         "source_ids": [
-          "DON-FILASHKIN-UP-SLOVIANSK-MALOTARANIVKA-2026-12-25"
+          "DON-FILASHKIN-UP-2026-12-25-SLOVIANSK"
         ],
         "ledger_effective_at": "2026-12-24"
       }

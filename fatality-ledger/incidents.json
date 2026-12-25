@@ -22908,7 +22908,6 @@
         "url": "https://t.me/borys_filatovv/3984",
         "supports": [
           "death_count",
-          "victim_age",
           "location"
         ],
         "notes": "Confirms the death and identifies the victim as a 40-year-old man."

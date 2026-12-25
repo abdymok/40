@@ -19,8 +19,8 @@ The 23 December release README records that snapshot's counts, status breakdowns
 | Layer | Canonical file or location | Notes |
 |---|---|---|
 | Chronology | Active and monthly archive HTML pages | Source-linked chronology; main branch may be newer than a dated dataset snapshot. |
-| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master; reconciled through Dec. 24 to 311 records and 703 documented deaths. |
-| Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic export of the current JSON master; 311 incident rows. |
+| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master; reconciled through Dec. 24 to 313 records and 705 documented deaths. |
+| Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic export of the current JSON master; 313 incident rows. |
 | Historical release fatality CSV | [23 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) | 307-row snapshot through Dec. 23; it does not include the Dec. 24 reconciliation. |
 | Damage CSV | [23 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) | Dated publication observations; not a unique-site inventory. |
 | Infrastructure observations | Monthly observation JSONL files in the private research register | Private canonical row-level register; not a public data endpoint. |

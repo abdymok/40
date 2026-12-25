@@ -1,0 +1,23 @@
+{
+  "retrieved_at_utc": "2026-12-25T11:30:16.693170Z",
+  "retrieved_at_kyiv": "2026-12-25T13:30:16.693170+02:00",
+  "publisher": "Kyiv City Department of Municipal Security",
+  "authentication": "none",
+  "credential_used": false,
+  "source_url": "https://data.kyivcity.gov.ua/dataset/statystyka-povitrianykh-tryvoh-u-misti-kyievi/resource/cbf3758e-031c-42b0-a477-e731cd79b261/data/download",
+  "dataset": "airAlertHistory",
+  "resource_id": "cbf3758e-031c-42b0-a477-e731cd79b261",
+  "record_count": 6183,
+  "state_counts": {
+    "0": 3071,
+    "1": 3112
+  },
+  "earliest_event_at": "2022-02-25 07:19:07",
+  "latest_event_at": "2026-12-23 17:49:00",
+  "http_status": "200",
+  "content_type": "application/json",
+  "etag": "",
+  "last_modified": "Fri, 25 Dec 2026 11:30:15 GMT",
+  "response_bytes": 370229,
+  "response_sha256": "989aa9e6826afc1bb9ff37b6beaeca52e694dc51ab9c3df199b6edd6d384fbc4"
+}

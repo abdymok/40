@@ -22947,6 +22947,86 @@
     ]
   },
   {
+    "incident_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Kherson",
+      "district": null,
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attacked a 52-year-old woman in central Kherson on the morning of Dec. 23. She died in hospital later that day, according to Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KH-KHERSON-INTERFAX-2026-12-23",
+        "publisher": "Interfax-Ukraine, citing Kherson City Military Administration head Yaroslav Shanko",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T21:08:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1257280.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
+      },
+      {
+        "source_id": "KH-KHERSON-SUSPILNE-2026-12-23",
+        "publisher": "Suspilne Kherson, citing Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T20:24:00+02:00",
+        "url": "https://suspilne.media/amp/kherson/1469379-dronova-ataka-u-seredmisti-hersona-poranena-zinka-pomerla-u-likarni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death in hospital of a 52-year-old woman attacked by a Russian drone in central Kherson on Dec. 23."
+      },
+      {
+        "source_id": "KH-KHERSON-LB-2026-12-23",
+        "publisher": "LB.ua, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T21:34:00+02:00",
+        "url": "https://lb.ua/society/2026/12/23/790606_likarni_pomerla_meshkanka.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after three media reports corroborated the statements of Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
+        "source_ids": [
+          "KH-KHERSON-INTERFAX-2026-12-23",
+          "KH-KHERSON-SUSPILNE-2026-12-23",
+          "KH-KHERSON-LB-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-MALOTARANIVKA-2026-12-24-ONE-KILLED",
     "incident_date": "2026-12-24",
     "location": {

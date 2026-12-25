@@ -1,7 +1,7 @@
 # Dataset map
 
 **Updated:** 26 December 2026  
-**Latest combined public CSV snapshot:** 1 October–23 December 2026. The fatality ledger has since been reconciled through 24 December; its current canonical files are `fatality-ledger/incidents.json` and `fatality-ledger/incident-ledger.csv`.
+**Latest combined public CSV snapshot:** 1 October–23 December 2026. The fatality ledger has since been reconciled through 25 December; its current canonical files are `fatality-ledger/incidents.json` and `fatality-ledger/incident-ledger.csv`.
 
 For a newcomer choosing the right files, start with the [dataset guide](datasets/README.md). It identifies the two current CSVs, defines every column, and labels older loose and duplicate-named files without deleting them.
 
@@ -19,7 +19,7 @@ The 23 December release README records that snapshot's counts, status breakdowns
 | Layer | Canonical file or location | Notes |
 |---|---|---|
 | Chronology | Active and monthly archive HTML pages | Source-linked chronology; main branch may be newer than a dated dataset snapshot. |
-| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master; reconciled through Dec. 24 to 314 records and 706 documented deaths. |
+| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master; reconciled through Dec. 25 to 314 records and 706 documented deaths. |
 | Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic export of the current JSON master; 314 incident rows. |
 | Historical release fatality CSV | [23 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) | 307-row snapshot through Dec. 23; it does not include the Dec. 24 reconciliation. |
 | Damage CSV | [23 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) | Dated publication observations; not a unique-site inventory. |

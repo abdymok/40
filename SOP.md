@@ -111,14 +111,49 @@ The event-recording period closes at **Dec. 31, 2026, 23:59:59 Kyiv time**. Clos
 
 - **Dec. 17–19 — immediate reconciliation.** Correct the stale running notes and footer; align the alert start date and latest interval totals; reconcile the Krasnopillia inclusion date; verify the Southern Bridge impact count; add the missing Dec. 15 Dnipro fatality entry; repair source links and resolve the Dec. 11 Kyiv car-explosion classification.
 - **Dec. 20–24 — editorial and data audit.** Move long running update notes from the chronology to the Changes page while preserving the concise current state and all evidence links. Match every counted death to a chronology entry. Complete the grouped facility audit through Dec. 31, including duplicate-site review and explicit held/unresolved candidates.
-- **Dec. 29–30 — pre-close checks.** Check internal and external links; archive key primary sources and snapshots; decide and document which Kyiv alert tracker governs the final interval series, with discrepancies retained rather than silently blended.
-- **Dec. 31 — event cutoff.** Stop adding events after 23:59:59 Kyiv time. If an alert is still active at the cutoff, include only the elapsed portion through 23:59:59, mark it as clipped and state that it continued beyond the observation window. Label all headline totals provisional.
-- **Jan. 1–13, 2027 — reconciliation tail.** Continue checking for hospital deaths, late official confirmations, source corrections and duplicate/overlap evidence relating to incidents through Dec. 31. Do not add post-cutoff events to the 2026 event record.
-- **Jan. 14 — final publication.** Publish the reconciled figures, tag the repository and freeze the page. Later evidence-based corrections belong in a dated correction log; do not silently rewrite the frozen snapshot.
+- **Dec. 29–30 — pre-close checks.** Complete the grouped facility audit through Dec. 31, including duplicate-site review and explicit held/unresolved candidates. Check internal and external links, source links and public downloads; archive key primary-source pages, posts and snapshots so the evidence remains inspectable. Confirm the chronology's byte-size headroom, archive pointers, IDs and fragments. Decide and document which Kyiv alert tracker governs the final interval series; retain discrepancies rather than silently blending incompatible counts or durations. Confirm the cutoff procedure, including the active-alert clipping rule, and identify any data or visualisation inputs that still need refreshing.
+- **Dec. 31 — event cutoff.** The event window ends at **23:59:59 Kyiv time**. Record qualifying events through that instant and stop adding events after it. If a Kyiv alert is still active, include only the elapsed portion through 23:59:59, mark the interval as **clipped at the event-window cutoff**, and state that it continued beyond the observation window. Do not include later minutes or invent an all-clear time. Reconcile as far as evidence permits, but label every headline figure provisional; Dec. 31 is not the final figures freeze.
+- **Jan. 1–13, 2027 — reconciliation tail.** Continue checking for late hospital deaths, official confirmations, source corrections and duplicate/overlap evidence relating to events dated on or before Dec. 31. Add evidence-based late deaths and corrections with their actual source-publication and incorporation dates. Do not add events that occurred after the cutoff to the closed 2026 event record. Keep all headline totals provisional during this period.
+- **Jan. 14 — final publication and figures freeze.** Publish the reconciled figures for the Dec. 31, 23:59:59 Kyiv-time event cutoff. Update the chronology/dashboard, Method, Overview, dataset map and dated exports consistently; refresh dependent visualisations from their own pinned inputs and workflows; complete any final archive/index update; run validators and link/size checks; add the closure note; tag the repository and freeze the published snapshot. Later evidence-based corrections must be recorded in a dated correction log and must not silently overwrite the frozen snapshot.
 
 The closed-page notice must remain short. At the top of the closed page, show: the event period; the provisional public civilian minimum; the final ledger total; a concise explanation that the arithmetic difference is a comparison of datasets with different membership, not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date the figures were frozen. Do not describe the ledger total as a count of individually identified people unless its own record structure supports that wording.
 
 The Jan. 1 closure notice must not erase chronology entries, blank the chronology, retire any project page or remove anchors. Preserve the full record and mark it closed to new events after Dec. 31. The Jan. 14 freeze applies to the published figures and snapshot; later corrections remain visible in the dated log.
+
+## Dataset releases and derived visualisations
+
+Keep canonical records, public convenience exports and visualisation inputs distinct. A new dated release is a reproducible snapshot, not a replacement for the underlying working records. Preserve earlier dated releases and public paths; update `DATASETS.md` when a new release becomes current.
+
+### Fatality data
+
+- The canonical incident-level master is `fatality-ledger/incidents.json`.
+- Generate the deterministic intermediate CSV with `python scripts/export_fatality_ledger.py`. This writes `fatality-ledger/incident-ledger.csv`; use `python scripts/export_fatality_ledger.py --check` to verify that the committed intermediate is current.
+- Build the dated public `reported-fatalities.csv` from the canonical ledger/export using the established release schema. Do not hand-edit derived rows or totals. State the exact snapshot cutoff, row count, status breakdowns, limitations and relationship between the public minimum and documented ledger totals in the release README.
+- Keep incident records, aggregate/residual records, the public minimum and the ledger's documented-death total conceptually distinct. Do not present the ledger total as individually identified people unless the record structure supports that description.
+
+### Physical-damage observations
+
+- The row-level canonical observations are held in the private research register, in its monthly observation JSONL files. The versioned source-inventory JSONL in that register pins chronology text, source links, IDs and ordering for observation validation.
+- Generate the dated public `physical-damage-observations.csv` from those private canonical records using the established research-register workflow. It is not derived from `fatality-ledger/incidents.json`, and must not be recreated by scraping the chronology HTML.
+- Preserve row status, provenance and the distinction between reported targets, physical damage, service effects and operational restrictions. If the private register or its export workflow is unavailable, do not fabricate or silently substitute a stale CSV; record the blocker and leave the export outstanding.
+
+### Derived visualisations
+
+The related visualisations do not all consume one common source. Refresh each independently from its canonical inputs and verify its own cutoff.
+
+- **The Ladder** (`abdymok/the-ladder`) is a separate, versioned publication, not a live mirror of `40/main`. Its pinned inputs include the fatality-register JSON export, sector-asset-observation data and a versioned chronology source-inventory JSONL. Its public files are generated outputs. Update the source pins, inventory version, manifest hashes, release pointer and page release pin under The Ladder's data contract; run its data-contract check and browser smoke tests before deployment. The current pointer and manifest in `data/exports/ladder/` record the release and SHA-256 pins.
+- **Black Square** uses its own JSON feed and established schema. Refresh and verify its cutoff independently.
+- **Kyiv, Interrupted** uses its own Kyiv alert-history input and interval method. Refresh and verify its cutoff and cumulative figures independently.
+
+Do not manually patch displayed numbers or assume that a change to `40/main` refreshes another project. Preserve each project's schema, versioned history and public paths. If a required canonical input is unavailable, leave the affected visualisation unchanged and state the limitation.
+
+For material fatality additions, exclusions and corrections, also add a concise dated note to `articles/changes.html`. Keep detailed case-by-case reasoning and evidence in the fatality reconciliation/methodology record; the Changes page is the public change log, not a second ledger.
+
+## Opening and publication cutoffs
+
+A displayed cutoff is a factual claim about the scope of the review, not a target timestamp. Do not stamp a page, dashboard, dataset or visualisation with a cutoff until the operator has checked the complete event period and relevant reports available by that cutoff. For an opening snapshot at 00:01 Kyiv time, this includes the full preceding calendar day, relevant late reports and corrections published by 00:01. If the review is incomplete, state the actual date and time reconciled and align all dependent outputs to that real cutoff; never backdate or retain a target cutoff merely because it was planned.
+
+Keep four times distinct wherever they matter: event time, source publication/report time, project incorporation time and publication cutoff. A source published after a cutoff about an earlier event belongs in a later correction/update, with its actual publication and incorporation dates preserved.
 
 ## Closure notice and frozen page
 

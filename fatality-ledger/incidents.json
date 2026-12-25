@@ -22810,6 +22810,144 @@
     ]
   },
   {
+    "incident_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Ukrainske community",
+      "district": "Synelnykove district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a civilian car in Ukrainske community, Synelnykove district, on Dec. 23, killing a 22-year-old woman, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T13:51:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34235",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that Russian forces struck a civilian car in Synelnykove district with a drone; a 22-year-old woman died at the scene."
+      },
+      {
+        "source_id": "DN-SYNELNYKOVE-UP-2026-12-23",
+        "publisher": "Ukrainska Pravda, citing Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T16:25:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069139/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the 22-year-old woman's death in a Russian drone strike on a civilian car in Synelnykove district."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after the regional administration's primary Telegram report and Ukrainska Pravda corroboration were located during the Dec. 25 reconciliation.",
+        "source_ids": [
+          "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
+          "DN-SYNELNYKOVE-UP-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attack in Dnipro on Dec. 23 killed a 40-year-old man, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha; Dnipro Mayor Borys Filatov later identified the victim's age. No source identified the victim as military personnel; the death is included under SOP section 101.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T13:54:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34236",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports one person killed in a Russian drone attack in Dnipro; four women were later reported injured."
+      },
+      {
+        "source_id": "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
+        "publisher": "Borys Filatov, Mayor of Dnipro",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/borys_filatovv/3984",
+        "supports": [
+          "death_count",
+          "victim_age",
+          "location"
+        ],
+        "notes": "Confirms the death and identifies the victim as a 40-year-old man."
+      },
+      {
+        "source_id": "DN-DNIPRO-SUSPILNE-2026-12-23",
+        "publisher": "Suspilne Dnipro, citing Oleksandr Hanzha and Borys Filatov",
+        "source_type": "news_report",
+        "published_at": "2026-12-23",
+        "url": "https://suspilne.media/amp/dnipro/1469234-u-dnipri-vnaslidok-ataki-bpla-gorat-avtomobili/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Corroborates the death in Dnipro and reports Filatov's identification of the victim as a 40-year-old man."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death reported by the regional administration after a drone attack in Dnipro. The mayor identified the victim as a 40-year-old man. No source identifies him as military personnel; counted under SOP section 101.",
+        "source_ids": [
+          "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
+          "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
+          "DN-DNIPRO-SUSPILNE-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-MALOTARANIVKA-2026-12-24-ONE-KILLED",
     "incident_date": "2026-12-24",
     "location": {

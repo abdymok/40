@@ -12222,7 +12222,7 @@
           "incident_date",
           "victim_status"
         ],
-        "notes": "Direct KCMA Telegram post linked by Interfax-Ukraine. It identifies the person killed in Podilskyi district as a 26-year-old man."
+        "notes": "Direct KCMA Telegram post linked by Interfax-Ukraine. It identifies the person killed in Podilsky district as a 26-year-old man."
       },
       {
         "source_id": "KYIV-PODILSKY-SUSPILNE-2026-11-19",
@@ -12237,7 +12237,7 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Reports that one person was killed in Podilskyi district during the Nov. 19 drone attack and identifies the victim as a 26-year-old man based on KCMA information. Confirms the same death as the mayor's post."
+        "notes": "Reports that one person was killed in Podilsky district during the Nov. 19 drone attack and identifies the victim as a 26-year-old man based on KCMA information. Confirms the same death as the mayor's post."
       },
       {
         "source_id": "KYIV-PODILSKY-INTERFAX-2026-11-19",
@@ -12252,7 +12252,7 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Reports one person killed in Podilskyi district on Nov. 19. It links directly to Klitschko's Telegram post and KCMA's post identifying the victim as a 26-year-old man."
+        "notes": "Reports one person killed in Podilsky district on Nov. 19. It links directly to Klitschko's Telegram post and KCMA's post identifying the victim as a 26-year-old man."
       }
     ],
     "last_verified_date": "2026-12-05",
@@ -22482,24 +22482,24 @@
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "Patrol Police Department head Oleksii Biloshytskyi reported ten people killed in Kyiv during the combined Russian attack spanning Dec. 22–23. The ledger separately records two deaths in the overnight attack and five in the Dec. 23 Podilskyi roadway strike. This citywide residual records the three additional deaths implied by Biloshytskyi's citywide total. Available reporting does not establish their specific incident or location; no bridge attribution is made. The available reports do not identify these victims as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military.",
+    "incident_description": "Patrol Police Department head Oleksiy Biloshytsky reported ten people killed in Kyiv during the combined Russian attack spanning Dec. 22–23. The ledger separately records two deaths in the overnight attack and five in the Dec. 23 Podilsky roadway strike. This citywide residual records the three additional deaths implied by Biloshytskyi's citywide total. Available reporting does not establish their specific incident or location; no bridge attribution is made. The available reports do not identify these victims as military personnel. Under SOP section 101, reported deaths are counted unless the person is specifically identified as military.",
     "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
       {
         "id": "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
-        "publisher": "Oleksii Biloshytskyi, Head of Kyiv Patrol Police Department",
+        "publisher": "Oleksiy Biloshytsky, Head of Kyiv Patrol Police Department",
         "url": "https://t.me/OBiloshytskiy"
       },
       {
         "id": "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
-        "publisher": "Ukrainska Pravda, citing Oleksii Biloshytskyi",
+        "publisher": "Ukrainska Pravda, citing Oleksiy Biloshytsky",
         "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069214/"
       },
       {
         "id": "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23",
-        "publisher": "UNN, citing Oleksii Biloshytskyi",
+        "publisher": "UNN, citing Oleksiy Biloshytsky",
         "url": "https://unn.ua/en/news/the-death-toll-from-the-attack-on-kyiv-has-risen-to-10"
       }
     ],
@@ -22510,7 +22510,7 @@
         "recorded_at": "2026-12-25",
         "old_value": null,
         "new_value": 3,
-        "reason": "Added the three-death citywide residual to reconcile Biloshytskyi's ten-death Kyiv total against the seven deaths already recorded in the overnight and Podilskyi incident records. No incident or bridge location is inferred.",
+        "reason": "Added the three-death citywide residual to reconcile Biloshytskyi's ten-death Kyiv total against the seven deaths already recorded in the overnight and Podilsky incident records. No incident or bridge location is inferred.",
         "source_ids": [
           "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
           "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",

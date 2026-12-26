@@ -1,18 +1,25 @@
-# Reconciliation resume marker — 23 December 2026
+# Reconciliation resume marker — 26 December 2026
 
-This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md).
+This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
 
-## Current reconciliation state — 23 December 2026
+## Current reconciliation state — 26 December 2026
 
-- Canonical file: [`incidents.json`](incidents.json)
-- **307 incident records / 697 documented deaths / 903 source records / 396 revisions**
-- Latest incident date: Dec. 23, 2026
-- Stage398 closes the outstanding fatality-source queue: Zhmerynka revised to two deaths; one each added for Izium, Raihorodok, Tomakivka and the Kosmichny library worker; Kyiv Podilsky revised from four preliminary deaths to five.
-- **Public minimum: ≥640 through Dec. 23**, up from ≥634 (+6). The Dec. 22 Zaporizhia six-death aggregate is not added on top of the identified 55-year-old woman. The Dec. 23 morning library-worker death is treated as the one fatality in the later morning attack, not counted twice through the citywide seven-person update.
-- Wholly civilian ledger deaths: 612. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
-- The two deaths in the Dec. 22 Kyiv ballistic attack remain counted under SOP section 101. The second is retained once as a citywide residual pending exact district-level reconciliation.
-- Public release: 307 fatality rows; 292 recorded, 12 check, 3 unresolved. Injuries are excluded.
-- See [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md) for source links, calculations and overlap decisions.
+- Canonical file: [`incidents.json`](incidents.json).
+- **314 incident records / 706 documented deaths (D) / 918 source records / 403 revisions.** Latest incident date: Dec. 24, 2026.
+- **Public minimum (P): ≥649 through Dec. 25.** This is the provisional, selected-incident public minimum, not a complete national count.
+- **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 621 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
+- The 621 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
+- The public minimum rose from ≥640 to ≥643 through Dec. 23 (+3) after a later audit identified one woman killed in Ukrainske community, one man killed in Dnipro, and one woman who died in hospital after a drone attack in central Kherson.
+- The public minimum then rose from ≥643 to ≥649 through Dec. 25 (+6): three Kyiv deaths retained as an unattributed citywide residual against the Patrol Police Department head's ten-death report after seven deaths already represented; one death in Bylbasivka on Dec. 23; and one each in Sloviansk and Malotaranivka on Dec. 24. Do not assign the three Kyiv residual deaths to a bridge or other facility without evidence.
+- The Dec. 22 Zaporizhia six-death aggregate is not added on top of the identified 55-year-old woman. The remaining five deaths stay outside the public minimum pending victim-level status and overlap evidence.
+- The two deaths in the Dec. 22 Kyiv ballistic attack remain counted under SOP section 101. The second is retained once as a citywide residual pending exact district-level reconciliation. Injuries are excluded.
+- The canonical ledger and current deterministic CSV are on `main`. The public combined CSV release remains the dated **23 December** snapshot (307 fatality rows and 956 physical-damage observations); it is not a Dec. 25 combined release. See [DATASETS.md](../DATASETS.md).
+- [The 31 December open-items page](../articles/open-items-2026-12-31.html) still identifies itself as a 23 December snapshot. Reconcile its fatality statuses and damage follow-ups against the Dec. 25 ledger state before treating it as the current checklist.
+- The latest grouped facility audit covers **178 entries through Dec. 16**. The SOP requires the grouped facility audit to be completed through Dec. 29 during the Dec. 29–30 pre-close checks, including duplicate-site review and explicit held/unresolved candidates.
+- Private observation-register working branch: `inventory-refresh-2026-12-24`, commit `90d171dee0ac27633fbfe1ab15fa0061eb6c7cf6`, 14 commits ahead of private `main` and not behind it. Its v1.7 source inventory has 710 entries; its working observations have 1,428 rows (1,342 approved, 86 review), including 40 new review/not-sampled candidates. The snapshot pins chronology commit `1f923e6e9075feaae265ec09a99124bdf2578ceb`, which predates the current `40/main` closeout commits. Refresh and revalidate the source snapshot before any later export; do not silently substitute private `main`.
+- The private register README says its validation workflow failed before runner allocation and executed no steps. This is not a passing CI result. No new Ladder, Black Square or Kyiv, Interrupted release is authorized until A is certified, observation review and required validation gates are complete, and a release is explicitly approved.
+- Kyiv alert working baseline: **506 completed intervals / 16 days, 14 hours, 28 minutes, 10 seconds**, through the Dec. 23, 17:49 Kyiv Digital all-clear. Recheck the public city history and reconcile later intervals before changing either figure. Do not infer an alert or siren from reports of explosions.
+- The Dec. 26 eyewitness entry and Klitschko's 00:37 infrastructure-impact confirmation were merged to `main` in PR #410 at `8e0b6a8541583795993c71b348f3f02ae480c289`; verify the post-merge Pages deployment and live page before calling it published.
 
 ## Dec. 19 Zaporizhia additional fatalities — Stage 388
 

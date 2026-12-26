@@ -23139,5 +23139,84 @@
         "ledger_effective_at": "2026-12-24"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-25-TAVRIISKE-FPV-CAR-ONE-KILLED",
+    "incident_date": "2026-12-25",
+    "location": {
+      "settlement": "Tavriiske",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a civilian car in Tavriiske, Zaporizhia district, on Dec. 25, killing a 78-year-old woman and injuring two men, aged 48 and 88. The 65th Separate Mechanized Brigade reported that the civilians had left Preobrazhenka and that several drones struck the car after it reached Tavriiske. The two injuries are excluded from the fatality count.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-TAVRIISKE-OVA-TELEGRAM-2026-12-25-70363",
+        "publisher": "Zaporizhia Regional Military Administration, citing acting head Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-25T23:10:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70363",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 78-year-old woman was killed and two men aged 48 and 88 were injured when an FPV drone struck a car in Tavriiske."
+      },
+      {
+        "source_id": "ZAP-TAVRIISKE-UKRINFORM-2026-12-25",
+        "publisher": "Ukrinform, citing the 65th Separate Mechanized Brigade",
+        "source_type": "news_report",
+        "published_at": "2026-12-25T21:15:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and two injured when drones struck a civilian car in Tavriiske. The brigade says the three civilians had left Preobrazhenka and that several drones struck the vehicle after it reached Tavriiske."
+      },
+      {
+        "source_id": "ZAP-TAVRIISKE-UP-2026-12-25",
+        "publisher": "Ukrainska Pravda, citing acting Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-25T23:36:00+02:00",
+        "url": "https://www.pravda.com.ua/news/2026/12/25/8069467/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that a 78-year-old woman was killed and two men aged 48 and 88 were injured when an FPV drone struck a car in Tavriiske."
+      }
+    ],
+    "last_verified_date": "2026-12-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-25-TAVRIISKE-FPV-CAR-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-26",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in Tavriiske after the Zaporizhia Regional Military Administration reported that a 78-year-old woman was killed when an FPV drone struck a civilian car on Dec. 25. Ukrinform and Ukrainska Pravda corroborate the incident and fatality. The two injured men are excluded. No existing Tavriiske record or overlapping Dec. 22 Zaporizhia aggregate entry was found; the public minimum rises from ≥649 to ≥650 through Dec. 25.",
+        "source_ids": [
+          "ZAP-TAVRIISKE-OVA-TELEGRAM-2026-12-25-70363",
+          "ZAP-TAVRIISKE-UKRINFORM-2026-12-25",
+          "ZAP-TAVRIISKE-UP-2026-12-25"
+        ],
+        "ledger_effective_at": "2026-12-25",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

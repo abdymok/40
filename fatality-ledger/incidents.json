@@ -22510,14 +22510,14 @@
         "publisher": "Oleksiy Biloshytsky, Head of Kyiv Patrol Police Department",
         "source_type": "official_social_post",
         "published_at": "2026-12-23T23:09:00+02:00",
-        "url": "https://t.me/OBiloshytskiy",
+        "url": "https://t.me/OBiloshytskiy/3105",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Biloshytsky's 23:09 Kyiv-time post reports ten deaths citywide in the combined attack. The post is linked through his Telegram channel; the exact post text and time are reproduced by the linked media reports."
+        "notes": "Exact Telegram permalink recovered and linked. The accessible Telegram page returned the embed shell without exposing post text or timestamp; the reported 23:09 Kyiv-time publication time remains attributed to contemporaneous reporting, not independently confirmed from the Telegram page."
       },
       {
         "source_id": "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
@@ -22546,9 +22546,23 @@
           "location"
         ],
         "notes": "Reports the ten-death figure attributed directly to Biloshytsky, head of Kyiv Patrol Police."
+      },
+      {
+        "source_id": "KYIV-BILOSHYTSKYI-RAYON-TEN-2026-12-24",
+        "publisher": "Rayon.in.ua, citing Oleksiy Biloshytsky",
+        "source_type": "news_report",
+        "published_at": "2026-12-24T11:14:00+02:00",
+        "url": "https://rayon.in.ua/news/1126030-kiyiv-maize-dobu-buv-pid-udarom-rf-zaginuli-10-liudei-i-ponad-40-distali-poranennia",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports ten deaths in Kyiv from the combined attack and directly links Biloshytsky's Telegram post 3105. The article is dated Dec. 24, 11:14; the Telegram post's own timestamp was not independently exposed by the accessible Telegram page."
       }
     ],
-    "last_verified_date": "2026-12-25",
+    "last_verified_date": "2026-12-26",
     "revision_history": [
       {
         "revision_id": "UA-KYI-KYIV-2026-12-23-CITYWIDE-THREE-DEATH-RESIDUAL-REV-001",
@@ -22560,6 +22574,18 @@
           "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
           "KYIV-BILOSHYTSKYI-UP-TEN-2026-12-24",
           "KYIV-BILOSHYTSKYI-UNN-TEN-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23"
+      },
+      {
+        "revision_id": "UA-KYI-KYIV-2026-12-23-CITYWIDE-THREE-DEATH-RESIDUAL-REV-002",
+        "recorded_at": "2026-12-26T05:46:00+02:00",
+        "old_value": 3,
+        "new_value": 3,
+        "reason": "Source-evidence update only: recovered the exact permalink for Biloshytsky's ten-death Telegram statement and added Rayon.in.ua's Dec. 24 report, which cites the post and corroborates the ten-death figure. The accessible Telegram page did not expose the post body or timestamp. No death count or public-minimum figure changed.",
+        "source_ids": [
+          "KYIV-BILOSHYTSKYI-CITYWIDE-TEN-2026-12-23",
+          "KYIV-BILOSHYTSKYI-RAYON-TEN-2026-12-24"
         ],
         "ledger_effective_at": "2026-12-23"
       }

@@ -23231,7 +23231,7 @@
     "incident_description": "One resident of Kramatorsk was killed by Russian attacks on Dec. 25, according to Donetsk Regional Military Administration head Vadym Filashkin. The regional update published on Dec. 26 identifies the date and settlement but gives no further incident-level details.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_reported",
+    "evidence_classification": "official_only",
     "sources": [
       {
         "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",

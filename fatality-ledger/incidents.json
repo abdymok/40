@@ -23263,5 +23263,69 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYIV-DNIPROVSKYI-2026-12-26-BALLISTIC-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Dniprovskyi district",
+      "region": "Kyiv",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 52-year-old man died in hospital from injuries sustained in the Russian attack on Kyiv overnight on Dec. 26. The death was reported in the Dniprovskyi district, where a strike hit a road and damaged nearby apartment buildings and an educational institution.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KYIV-DNIPROVSKYI-UKRINFORM-2026-12-26",
+        "publisher": "Ukrinform, citing the State Emergency Service and Kyiv police",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T08:59:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4199042-u-kievi-vnaslidok-rosijskoi-ataki-odna-ludina-zaginula-i-13-postrazdali.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one fatality in Kyiv's Dniprovskyi district; its police-sourced update identifies the deceased as a 52-year-old man who died in hospital from his wounds."
+      },
+      {
+        "source_id": "KYIV-DNIPROVSKYI-CENSOR-2026-12-26",
+        "publisher": "Censor.NET, citing the State Emergency Service and Kyiv police",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T09:09:00+02:00",
+        "url": "https://censor.net/ua/news/4040676/naslidky-balistychnoi-ataky-rf-na-kyiv-zahynula-liudyna-13-postrazhdalykh",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Independently reports that a 52-year-old man died in hospital from injuries sustained in the overnight attack in Dniprovskyi district."
+      }
+    ],
+    "last_verified_date": "2026-12-26",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYIV-DNIPROVSKYI-2026-12-26-BALLISTIC-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-26",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Ukrinform and Censor.NET, citing Kyiv police and the State Emergency Service, reported that a 52-year-old man died in hospital from wounds sustained in the Dec. 26 attack in Dniprovskyi district.",
+        "source_ids": [
+          "KYIV-DNIPROVSKYI-UKRINFORM-2026-12-26",
+          "KYIV-DNIPROVSKYI-CENSOR-2026-12-26"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

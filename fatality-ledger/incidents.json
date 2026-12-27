@@ -23681,5 +23681,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-MYK-MYKOLAIV-2026-12-27-DRONE-ATTACK-PREGNANT-WOMAN-KILLED",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Mykolaiv",
+      "district": null,
+      "region": "Mykolaiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian attacks on two districts of Mykolaiv on Dec. 27 damaged an apartment building, a tram carrying passengers and a residential building. Mayor Oleksandr Sienkevych reported that a pregnant woman was killed. He described the loss as two lives; the official post does not separately identify or document a second fatality. Injuries were also reported, with details still being clarified.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "MYKOLAIV-SIENKEVYCH-TELEGRAM-2026-12-27-1614",
+        "publisher": "Mykolaiv Mayor Oleksandr Sienkevych",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T16:14:00+02:00",
+        "url": "https://t.me/senkevichonline/23793",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Mayor's official post reports attacks in two Mykolaiv districts, damage to an apartment building, a tram carrying passengers and a residential building, and the death of a pregnant woman. The mayor describes two lives lost, but the post does not separately identify or document a second fatality. Injuries are reported but not enumerated."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-MYK-MYKOLAIV-2026-12-27-DRONE-ATTACK-PREGNANT-WOMAN-KILLED-REV-001",
+        "recorded_at": "2026-12-27T16:14:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Mykolaiv Mayor Oleksandr Sienkevych reported that a pregnant woman was killed in the Dec. 27 attacks. The mayor described two lives lost, but the post does not separately identify or document a second fatality; the register therefore records the explicitly reported death of the woman without inferring an additional fetal death. Injuries are excluded.",
+        "source_ids": [
+          "MYKOLAIV-SIENKEVYCH-TELEGRAM-2026-12-27-1614"
+        ],
+        "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

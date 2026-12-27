@@ -1,4 +1,4 @@
-incident_date,incident_records,documented_deaths
+date,incident_records,documented_deaths
 2026-10-05,1,1
 2026-10-06,1,1
 2026-10-07,3,26
@@ -77,4 +77,4 @@ incident_date,incident_records,documented_deaths
 2026-12-23,10,18
 2026-12-24,2,2
 2026-12-25,2,2
-2026-12-26,3,4
+2026-12-26,6,8

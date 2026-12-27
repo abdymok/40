@@ -167,7 +167,18 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
  body.infrastructure-page .dashboard-leads .dashboard-method-note>summary,body.infrastructure-page .dashboard-leads .dashboard-ballistic>summary{font-size:12px}
 }
 @media screen and (max-width:400px){
- body.infrastructure-page .page-top .tracker-pages{flex-wrap:nowrap;justify-content:space-between;gap:0;font-size:13px;letter-spacing:-.02em}
+ body.infrastructure-page .page-top .tracker-pages{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  align-items:center;
+  gap:7px 13px;
+  font-size:12px;
+  line-height:1.4;
+  letter-spacing:0;
+ }
+ body.infrastructure-page .page-top .tracker-pages>a{flex:0 0 auto}
+ body.infrastructure-page .page-top .tracker-pages>a:first-child svg{transform:none}
 }
 
 /* Keep the fatalities-method disclosure to four visible lines on narrow screens. */

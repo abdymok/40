@@ -23327,5 +23327,131 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-26-KHORTYTSKYI-APARTMENT-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Khortytskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on a nine-storey apartment building in Zaporizhia's Khortytskyi district killed one man on Dec. 26. The strike caused a fire on the upper floors. The regional administration's report was carried by Ukrinform and Ukrainska Pravda.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-KHORTYTSKYI-UKRINFORM-2026-12-26",
+        "publisher": "Ukrinform, citing acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T12:41:00+02:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4199104-one-killed-five-injured-in-russian-strike-on-apartment-block-in-zaporizhzhia.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that one man was killed in the Russian strike on an apartment building in Khortytskyi district on Dec. 26, citing acting regional administration head Mykhailo Semikin."
+      },
+      {
+        "source_id": "ZAP-KHORTYTSKYI-UP-2026-12-26",
+        "publisher": "Ukrainska Pravda, citing acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T12:48:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one man killed in the Khortytskyi district apartment-building strike; its update says Semikin reported the fatality at 10:48."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-26-KHORTYTSKYI-APARTMENT-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 26 strike on a nine-storey apartment building in Zaporizhia's Khortytskyi district. The acting regional administration head's report is carried by Ukrinform and Ukrainska Pravda. No existing Dec. 26 Zaporizhia incident record was found. The death is included in the provisional public minimum under SOP section 101; no military status is reported.",
+        "source_ids": [
+          "ZAP-KHORTYTSKYI-UKRINFORM-2026-12-26",
+          "ZAP-KHORTYTSKYI-UP-2026-12-26"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike on Sloviansk on the morning of Dec. 26 killed two people. The city military administration initially reported one death; its later update raised the toll to two. This is separate from the one-person Sloviansk fatality recorded for Dec. 24.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
+        "publisher": "Interfax-Ukraine, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T16:58:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1258240.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports Liakh's 15:00 update that two people had been killed in the Dec. 26 morning airstrike. The article notes the earlier 08:50 report of one fatality."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-UP-2026-12-26-1611",
+        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T16:11:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069525/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports two people killed in Russian strikes on Sloviansk on Dec. 26, citing Liakh's update as of 15:00."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-27",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 26 morning airstrike on Sloviansk. The city military administration's initial report of one death was superseded by its later 15:00 update reporting two; Interfax-Ukraine and Ukrainska Pravda carry the revised toll. The separate Dec. 24 Sloviansk death remains a distinct incident. Both deaths are included in the provisional public minimum under SOP section 101; no military status is reported.",
+        "source_ids": [
+          "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
+          "DON-SLOVIANSK-UP-2026-12-26-1611"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

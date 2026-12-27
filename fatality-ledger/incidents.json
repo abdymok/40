@@ -23636,5 +23636,50 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-KYI-DNIPROVSKY-2026-12-27-DRONE-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Dniprovsky district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a five-storey residential building in Kyiv's Dniprovsky district on Dec. 27. Kyiv Mayor Vitali Klitschko reported one person killed and one injured. The building's windows were blown out; no fire was reported. The official update does not identify the deceased.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "KYIV-KLITSCHKO-DNIPROVSKY-DRONE-2026-12-27-1554",
+        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T15:54:00+02:00",
+        "url": "https://t.me/s/vitaliy_klitschko",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Klitschko's official Telegram update at 15:54 on Dec. 27 reports a drone strike on a five-storey residential building in Dniprovsky district, one person killed and one injured. The supplied post text does not provide a direct message permalink or identify the deceased. The injured person is excluded from the fatality ledger."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-DNIPROVSKY-2026-12-27-DRONE-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27T15:54:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death reported by Kyiv Mayor Vitali Klitschko in his official Telegram update at 15:54 on Dec. 27. The report identifies a drone strike on a five-storey residential building in Dniprovsky district and one person killed; one injured person is excluded. The deceased is not identified. The source is classified official_only.",
+        "source_ids": [
+          "KYIV-KLITSCHKO-DNIPROVSKY-DRONE-2026-12-27-1554"
+        ],
+        "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

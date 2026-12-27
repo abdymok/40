@@ -672,5 +672,49 @@
       "title_html": "Russian attacks kill two in Sloviansk",
       "day": "2026-12-10"
     }
+  ],
+  "2026-12-19": [
+    {
+      "id": "2026-12-19-chernihiv-energy-and-ichnia-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-chernihiv-energy-and-ichnia-damage",
+      "title_html": "Russian attacks hit energy facility, homes in Chernihiv region",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-donetsk-two-killed-druzhkivka-adamivka",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-donetsk-two-killed-druzhkivka-adamivka",
+      "title_html": "Russian attacks kill two in Donetsk region",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-kherson-dniprovsky-woman-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-kherson-dniprovsky-woman-killed",
+      "title_html": "Artillery strike kills woman in Kherson",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-zaporizhia-two-more-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-zaporizhia-two-more-killed",
+      "title_html": "Two more killed in attacks on Zaporizhia",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-cherkasy-overnight-attack",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-cherkasy-overnight-attack",
+      "title_html": "Russian attack kills man, damages infrastructure in Cherkasy region",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-kharkiv-four-drones-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-kharkiv-four-drones-damage",
+      "title_html": "Russian drone attack damages homes and cars in Kharkiv",
+      "day": "2026-12-19"
+    },
+    {
+      "id": "2026-12-19-zaporizhia-voznesenivsky-fatality",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-19-zaporizhia-voznesenivsky-fatality",
+      "title_html": "Russian attack kills man in Zaporizhia",
+      "day": "2026-12-19"
+    }
   ]
 }

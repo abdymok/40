@@ -1,8 +1,6 @@
 # Incident ledger
 
-This directory contains the working incident-level dataset for the provisional non-combatant fatality count.
-
-Reconciliation update, 27 December 2026: The ledger now contains **322 incident records, 716 documented deaths, 932 source records and 412 revisions**, including **631 deaths in records classed wholly civilian**. The provisional public minimum rises from **≥655 through Dec. 26 to ≥659 through Dec. 26 (+4)** after adding four people killed in Kharkiv (one man), Novopavlivka in Izium district (two people) and Mykolaivka Druha in Lozova district (one woman). All four deaths are reported by Kharkiv Regional Military Administration head Oleh Syniehubov in his Dec. 27, 08:32 official Telegram summary. The three locality-level records are separate; the regional aggregate is not added again. Injuries and acute-stress reactions are excluded. No matching Dec. 26 fatality records were found in the canonical register before this reconciliation.
+Reconciliation update, 27 December 2026 (later update): The ledger now contains **325 incident records, 719 documented deaths, 935 source records and 415 revisions**, including **634 deaths in records classed wholly civilian**. The provisional public minimum rises to **≥662 through Dec. 27** after adding one person killed in the Dec. 27 attacks on Mykolaiv, reported by Mayor Oleksandr Sienkevych. The mayor described two lives lost after a pregnant woman was killed; his post does not separately identify or document a second fatality, so the ledger records the woman's death only. Injuries are excluded. The Dec. 27 daily total is three incident records and three documented deaths: Kyiv, Kremenchuk and Mykolaiv.
 
 ## Current status — 26 December 2026
 

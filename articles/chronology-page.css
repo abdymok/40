@@ -160,7 +160,7 @@ body.infrastructure-page .audio-edition-banner{margin:32px 0 24px}
  body.infrastructure-page .dashboard-leads .dashboard-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:12px;row-gap:2px;padding:10px 0 11px;border-left:0;border-bottom:1px solid var(--rule)}
  body.infrastructure-page .dashboard-leads .dashboard-item:last-child{border-bottom:0}
  body.infrastructure-page .dashboard-leads .dashboard-label{grid-column:1;grid-row:1;margin:0;font-size:12px;line-height:1.35;letter-spacing:.02em;white-space:normal}
- body.infrastructure-page .dashboard-leads .dashboard-value{grid-column:2;grid-row:1;margin:0;font-size:27px;line-height:1.1;white-space:nowrap;text-align:right}
+ body.infrastructure-page .dashboard-leads .dashboard-item .dashboard-value{grid-column:2;grid-row:1 / span 1;align-self:baseline;margin:0;font-size:27px;line-height:1.1;white-space:nowrap;text-align:right}
  body.infrastructure-page .dashboard-leads .dashboard-caption{grid-column:1 / -1;grid-row:2;margin:2px 0 3px;font-size:12px;line-height:1.4}
  body.infrastructure-page .dashboard-leads .dashboard-audit,body.infrastructure-page .dashboard-leads .dashboard-method-note,body.infrastructure-page .dashboard-leads .dashboard-ballistic{grid-column:1 / -1;grid-row:auto;justify-self:start;max-width:100%}
  body.infrastructure-page .dashboard-leads .dashboard-audit{font-size:12px;margin:0 0 2px}

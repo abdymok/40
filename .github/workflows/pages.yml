@@ -90,9 +90,9 @@ jobs:
               return f"{month_numbers[month]}-{day:02d}"
 
           method_current = re.search(
-              r'Current totals: provisional public minimum ≥([0-9,]+) through ' + date_pattern + r'\. '
-              r'The ledger now contains ([0-9,]+) incident records, ([0-9,]+) final documented deaths, '
-              r'([0-9,]+) source records and ([0-9,]+) revisions; ([0-9,]+) deaths are in records classed wholly civilian',
+              r'Update note, 27 December 2026: The latest reconciliation raises the provisional public minimum to ≥([0-9,]+) through ' + date_pattern + r'\. '
+              r'The incident ledger now contains ([0-9,]+) records and ([0-9,]+) documented deaths, '
+              r'([0-9,]+) source records and ([0-9,]+) revisions, including ([0-9,]+) deaths in records classed wholly civilian',
               method,
           )
           overview_key_figures = re.search(

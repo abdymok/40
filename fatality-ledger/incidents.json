@@ -23340,7 +23340,7 @@
     "incident_description": "A Russian strike on a nine-storey apartment building in Zaporizhia's Khortytskyi district killed one man on Dec. 26. The strike caused a fire on the upper floors. The regional administration's report was carried by Ukrinform and Ukrainska Pravda.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "ZAP-KHORTYTSKYI-UKRINFORM-2026-12-26",

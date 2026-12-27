@@ -23591,5 +23591,50 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Kremenchuk",
+      "district": null,
+      "region": "Poltava region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on Kremenchuk on Dec. 27 struck a five-storey apartment building and destroyed a private house at a second location. Mayor Vitalii Maletskyi later reported one person killed and four injured. The available official post does not identify the deceased or provide further victim details.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346",
+        "publisher": "Kremenchuk Mayor Vitalii Maletskyi",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T12:04:00+02:00",
+        "url": "https://t.me/vitalii_maletskyi/1346",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Mayor's official Telegram post reports one person killed and four injured in the Russian attack. The post includes video of the burning/destroyed apartment building. No age, sex or further identity details are supplied."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27T12:04:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Kremenchuk Mayor Vitalii Maletskyi reported the fatality in his official Telegram post. The same post reports four injured; injuries are excluded. The record is classified official_only because the supplied source is the mayor's statement. No victim identity details are inferred.",
+        "source_ids": [
+          "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346"
+        ],
+        "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

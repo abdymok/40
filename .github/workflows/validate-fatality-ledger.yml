@@ -1,24 +1,13 @@
 name: Validate fatality ledger
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'fatality-ledger/**'
-      - 'scripts/validate_fatality_ledger.py'
-      - 'scripts/export_fatality_ledger.py'
-      - '.github/workflows/validate-fatality-ledger.yml'
-  pull_request:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:

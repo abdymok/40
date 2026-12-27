@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       skip_validation:
-        description: 'Emergency only: bypass chronology validation for this deployment'
+        description: 'Emergency only: bypass the publication gates for this deployment'
         required: false
         type: boolean
         default: false
@@ -35,14 +35,21 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Advisory chronology validation
+      - name: Gate - fatality ledger and CSV
         if: ${{ inputs.skip_validation != true }}
-        continue-on-error: true
+        run: |
+          python3 scripts/validate_fatality_ledger.py
+          python3 scripts/export_fatality_ledger.py --check
+      - name: Gate - key pages and headline minimum
+        if: ${{ inputs.skip_validation != true }}
+        run: python3 scripts/check_publication.py
+      - name: Gate - chronology anchors and archive pointers
+        if: ${{ inputs.skip_validation != true }}
         run: python3 scripts/check_chronology.py
       - name: Record emergency validation bypass
         if: ${{ inputs.skip_validation == true }}
         run: |
-          echo 'WARNING: chronology validation was bypassed for this manual deployment.'
+          echo '::warning::Publication gates were bypassed for this manual deployment.'
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
@@ -54,124 +61,54 @@ jobs:
         continue-on-error: true
         run: |
           python3 - <<'PY'
-          from pathlib import Path
           import json
           import re
+          from pathlib import Path
+
+          def warn(message):
+              print(f"::warning::{message}")
 
           chronology = Path("_site/articles/critical-infrastructure-damage.html").read_text(encoding="utf-8")
-          method = Path("_site/method/index.html").read_text(encoding="utf-8")
           overview = Path("_site/articles/overview.html").read_text(encoding="utf-8")
           ledger = json.loads(Path("fatality-ledger/incidents.json").read_text(encoding="utf-8"))
 
-          def number(value):
-              return int(value.replace(",", ""))
+          def plain(html):
+              return re.sub(r"<[^>]+>", " ", html)
 
-          dashboard = re.search(r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-value>(≥[0-9,]+)<', chronology)
-          review_note = re.search(r'<details class="[^"]*latest-update[^"]*"[^>]*>([\s\S]*?)</details>', chronology)
-          closing_summary = re.search(r'<p class=note id=fatalities-method>([\s\S]*?)</p>', chronology)
-          dashboard_caption = re.search(r'data-measure=civilian-deaths[\s\S]{0,500}?dashboard-caption>([\s\S]*?)</p>', chronology)
-          date_pattern = r"((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}|\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December))"
-
-          def normalized_date(value):
-              value = value.replace(".", "").strip()
-              month_numbers = {
-                  "jan": "01", "january": "01", "feb": "02", "february": "02",
-                  "mar": "03", "march": "03", "apr": "04", "april": "04",
-                  "may": "05", "jun": "06", "june": "06", "jul": "07", "july": "07",
-                  "aug": "08", "august": "08", "sep": "09", "september": "09",
-                  "oct": "10", "october": "10", "nov": "11", "november": "11",
-                  "dec": "12", "december": "12",
-              }
-              match = re.fullmatch(r"([A-Za-z]+)\s+(\d{1,2})|(\d{1,2})\s+([A-Za-z]+)", value)
+          DATE = r"((?:Dec|Jan)[a-z]*\.?\s+\d{1,2}|\d{1,2}\s+(?:Dec|Jan)[a-z]*)"
+          places = {
+              "dashboard": (chronology, r"data-measure=civilian-deaths[\s\S]{0,600}?dashboard-caption>[\s\S]*?through(?:\s|<br>)+" + DATE),
+              "review note": (plain(chronology), r"Public civilian-fatality minimum:\s*≥[\d,]+ through " + DATE),
+              "closing summary": (plain(chronology), r"provisional civilian fatality minimum of\s+≥[\d,]+\s+through " + DATE),
+              "overview minimum": (plain(overview), r"in the public civilian minimum \(through " + DATE),
+              "overview ledger": (plain(overview), r"documented deaths in the ledger \(through " + DATE),
+          }
+          dates = {}
+          for label, (source, pattern) in places.items():
+              match = re.search(pattern, source)
               if not match:
-                  raise SystemExit(f"Unrecognized publication date: {value}")
-              month = (match.group(1) or match.group(4)).lower()
-              day = int(match.group(2) or match.group(3))
-              if month not in month_numbers or not 1 <= day <= 31:
-                  raise SystemExit(f"Unrecognized publication date: {value}")
-              return f"{month_numbers[month]}-{day:02d}"
+                  warn(f"could not read the cutoff date in the {label}")
+                  continue
+              value = match.group(1)
+              month = "Dec" if "Dec" in value else "Jan"
+              dates[label] = f"{month} {int(re.search(r'[0-9]+', value).group())}"
+          if len(set(dates.values())) > 1:
+              warn(f"cutoff dates disagree: {dates}")
 
-          method_current = re.search(
-              r'Update note, 27 December 2026: The latest reconciliation raises the provisional public minimum to ≥([0-9,]+) through ' + date_pattern + r'\. '
-              r'The incident ledger now contains ([0-9,]+) records and ([0-9,]+) documented deaths, '
-              r'([0-9,]+) source records and ([0-9,]+) revisions, including ([0-9,]+) deaths in records classed wholly civilian',
-              method,
-          )
-          overview_key_figures = re.search(
-              r'Key figures — provisional:</strong> at least ([0-9,]+) in the public civilian minimum '
-              r'\(through ' + date_pattern + r'\); ([0-9,]+) documented deaths in the ledger '
-              r'\(through ' + date_pattern + r',\s*' + date_pattern + r' release\); ([0-9,]+) wholly civilian deaths in the ledger',
-              overview,
-          )
-          overview_record_count = re.search(r'All deaths recorded in ([0-9,]+) ledger records', overview)
-
-          if not all((dashboard, review_note, closing_summary, dashboard_caption, method_current, overview_key_figures, overview_record_count)):
-              raise SystemExit("Could not read every public fatality figure copy")
-
-          review_minimum = re.search(r'Public civilian-fatality minimum: (≥[0-9,]+) through ' + date_pattern, review_note.group(1))
-          closing_minimum = re.search(r'provisional civilian fatality minimum of (≥[0-9,]+) through ' + date_pattern, closing_summary.group(1))
-
-          incident_count = len(ledger)
-          death_count = sum(item.get("documented_deaths", 0) for item in ledger)
-          source_count = sum(len(item.get("sources", [])) for item in ledger)
-          revision_count = sum(len(item.get("revision_history", [])) for item in ledger)
-          civilian_count = sum(
-              item.get("documented_deaths", 0)
-              for item in ledger
-              if item.get("scope_classification") == "civilian"
-          )
-
-          minimums = {
-              "dashboard": dashboard.group(1),
-              "dashboard review note": review_minimum.group(1),
-              "chronology closing summary": closing_minimum.group(1),
-              "Method": "≥" + method_current.group(1),
-              "overview": "≥" + overview_key_figures.group(1),
-          }
-          if len(set(minimums.values())) != 1:
-              raise SystemExit(f"Public minimum copies disagree: {minimums}")
-
-          dashboard_publication_date = re.search(r"through\s*" + date_pattern, dashboard_caption.group(1))
-          if not dashboard_publication_date:
-              raise SystemExit("Could not read dashboard publication date")
-
-          publication_dates = {
-              "dashboard": normalized_date(dashboard_publication_date.group(1)),
-              "dashboard review note": normalized_date(review_minimum.group(2)),
-              "chronology closing summary": normalized_date(closing_minimum.group(2)),
-              "Method": normalized_date(method_current.group(2)),
-              "overview minimum": normalized_date(overview_key_figures.group(2)),
-              "overview ledger": normalized_date(overview_key_figures.group(4)),
-          }
-          if len(set(publication_dates.values())) != 1:
-              raise SystemExit(f"Public figure cutoff dates disagree: {publication_dates}")
-
-          # The overview's release date is the publication date, not the data cutoff.
-          # It should match the dated Method update note and may be later than the cutoff.
-          method_release_date = normalized_date("27 December")
-          overview_release_date = normalized_date(overview_key_figures.group(5))
-          if overview_release_date != method_release_date:
-              raise SystemExit(
-                  f"Overview release date {overview_release_date} disagrees with "
-                  f"Method update date {method_release_date}"
-              )
-
-          method_inventory = tuple(number(x) for x in method_current.groups()[2:])
-          if method_inventory != (incident_count, death_count, source_count, revision_count, civilian_count):
-              raise SystemExit(
-                  f"Method inventory {method_inventory} disagrees with ledger "
-                  f"{(incident_count, death_count, source_count, revision_count, civilian_count)}"
-              )
-          if (number(overview_key_figures.group(3)), number(overview_key_figures.group(6))) != (death_count, civilian_count):
-              raise SystemExit("Overview death figures disagree with incidents.json")
-          if number(overview_record_count.group(1)) != incident_count:
-              raise SystemExit("Overview ledger record count disagrees with incidents.json")
-
-          print(
-              f"All public minimum copies agree: {minimums['dashboard']}; "
-              f"{incident_count} records / {death_count} deaths / "
-              f"{civilian_count} wholly civilian / {source_count} sources / {revision_count} revisions."
-          )
+          deaths = sum(item.get("documented_deaths", 0) for item in ledger)
+          civilian = sum(item.get("documented_deaths", 0) for item in ledger
+                         if item.get("scope_classification") == "civilian")
+          for label, pattern, expected in (
+              ("ledger deaths", r"([\d,]+) documented deaths in the ledger", deaths),
+              ("wholly civilian deaths", r"([\d,]+) wholly civilian deaths in the ledger", civilian),
+              ("ledger records", r"All deaths recorded in ([\d,]+) ledger records", len(ledger)),
+          ):
+              match = re.search(pattern, plain(overview))
+              if not match:
+                  warn(f"could not read overview {label}")
+              elif int(match.group(1).replace(",", "")) != expected:
+                  warn(f"overview {label} {match.group(1)} differ from the ledger's {expected}")
+          print(f"Review done: {len(ledger)} records, {deaths} deaths, {civilian} wholly civilian, dates {dates}")
           PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4

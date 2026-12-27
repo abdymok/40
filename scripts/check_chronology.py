@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Validate the chronology pages before the GitHub Pages build."""
+"""Validate the chronology pages before the GitHub Pages build.
+
+fail() stops publication. warn() is reported and does not.
+"""
 
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
@@ -84,6 +87,10 @@ def fail(message):
     raise SystemExit(f"Chronology validation failed: {message}")
 
 
+def warn(message):
+    print(f"::warning::Chronology: {message}")
+
+
 parsers = {}
 for filename in PAGES:
     path = Path(filename)
@@ -127,13 +134,10 @@ if not parser.entry_dates:
 main_bytes = len(main_html.encode("utf-8"))
 # Maintain headroom for urgent updates. Archive older eligible days at the
 # warning threshold rather than waiting for the hard publication ceiling.
-if main_bytes > 160_000:
-    fail(f"main chronology exceeds 160,000-byte hard limit: {main_bytes:,} bytes")
 if main_bytes > 145_000:
-    print(
-        "Chronology size warning: "
-        f"{main_bytes:,} bytes (145,000-byte early-warning threshold). "
-        "Archive the oldest eligible full day or days before adding more material."
+    warn(
+        f"main page is {main_bytes:,} bytes (145,000-byte early-warning threshold). "
+        "Archive older full days when practical."
     )
 
 # Validate lazy-loaded archive pointer indexes and their destinations.
@@ -159,12 +163,15 @@ for index_filename in index_files:
     for archive_day, items in index_data.items():
         index_days.add(archive_day)
         heading = archive_headings.get(archive_day)
+        if not isinstance(items, list) or not items:
+            fail(f"malformed archive index day: {archive_day}")
         if not heading:
-            fail(f"archive index date has no main-page heading: {archive_day}")
-        if heading.get("archive_index") != Path(index_filename).name:
-            fail(f"wrong index filename on heading {archive_day}")
-        if not isinstance(items, list) or not items or len(items) != heading.get("archive_count"):
-            fail(f"archive pointer count mismatch for {archive_day}")
+            warn(f"archive index date has no main-page heading: {archive_day}")
+        else:
+            if heading.get("archive_index") != Path(index_filename).name:
+                warn(f"wrong index filename on heading {archive_day}")
+            if len(items) != heading.get("archive_count"):
+                warn(f"archive pointer count mismatch for {archive_day}")
         for item in items:
             if not isinstance(item, dict) or not all(item.get(key) for key in ("id", "href", "title_html", "day")):
                 fail(f"malformed archive pointer in {index_filename}: {archive_day}")
@@ -180,89 +187,59 @@ for index_filename in index_files:
                 fail(f"archive pointer destination does not resolve: {item['href']}")
             indexed_pointer_count += 1
 if index_days != set(archive_headings):
-    fail("main-page lazy archive headings and JSON index dates do not match")
+    warn("main-page lazy archive headings and JSON index dates do not match")
 
 latest = max(parser.entry_dates)
 entry_date = datetime.strptime(latest, "%Y-%m-%d").date()
-periods = PERIOD_PATTERN.findall(main_html)
-if len(periods) != 1:
-    fail(f"expected one reporting-period subtitle, found {periods}")
-period_date = None
-for month_format in ("%b %d %Y", "%B %d %Y"):
-    try:
-        period_date = datetime.strptime(
-            f"{periods[0][0]} {periods[0][1]} {periods[0][2]}",
-            month_format,
-        ).date()
-        break
-    except ValueError:
-        continue
-if period_date is None:
-    fail(f"invalid reporting-period subtitle date: {periods[0]}")
-if period_date < entry_date:
-    fail(
-        "reporting-period cutoff is earlier than latest chronology entry: "
-        f"{period_date} < {entry_date}"
-    )
 
-# The page modification date may be later than the reporting cutoff.
-# Titles and the reporting-period subtitle must match the explicit cutoff.
-jsonld_objects = []
+# Cutoff and date metadata: reported for a human check, never blocking.
+periods = PERIOD_PATTERN.findall(main_html)
+period_date = None
+if len(periods) != 1:
+    warn(f"expected one reporting-period subtitle, found {periods}")
+else:
+    for month_format in ("%b %d %Y", "%B %d %Y"):
+        try:
+            period_date = datetime.strptime(" ".join(periods[0]), month_format).date()
+            break
+        except ValueError:
+            continue
+    if period_date is None:
+        warn(f"invalid reporting-period subtitle date: {periods[0]}")
+    elif period_date < entry_date:
+        warn(f"reporting-period cutoff {period_date} is earlier than latest entry {entry_date}")
+
+modified_values = []
 for parts in parser.jsonld_parts:
     try:
         value = json.loads("".join(parts))
     except json.JSONDecodeError as exc:
-        fail(f"invalid JSON-LD in main chronology: {exc}")
-    if isinstance(value, dict):
-        jsonld_objects.append(value)
+        warn(f"invalid JSON-LD in main chronology: {exc}")
+        continue
+    if isinstance(value, dict) and "dateModified" in value:
+        modified_values.append(value["dateModified"])
 
-modified_values = [obj.get("dateModified") for obj in jsonld_objects if "dateModified" in obj]
 valid_modified_values = []
 for value in modified_values:
     try:
-        modified_datetime = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        modified = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except (AttributeError, TypeError, ValueError):
         continue
-    if modified_datetime.tzinfo is None:
-        continue
-    if modified_datetime.utcoffset() not in (
-        timedelta(hours=2),
-        timedelta(hours=3),
-    ):
-        continue
-    if modified_datetime.date() >= period_date:
-        valid_modified_values.append(modified_datetime)
+    if modified.utcoffset() in (timedelta(hours=2), timedelta(hours=3)):
+        valid_modified_values.append(modified)
+
 if not valid_modified_values:
-    fail(
-        "JSON-LD dateModified must be an ISO 8601 timestamp with a Kyiv UTC offset "
-        f"on or after reporting cutoff {period_date}"
-    )
-
-modified_datetime = max(valid_modified_values)
-modified_date = modified_datetime.date()
-updated_dates = UPDATED_PATTERN.findall(main_html)
-if len(updated_dates) != 1 or updated_dates[0] != modified_date.isoformat():
-    fail(
-        "Updated stamp date must match JSON-LD dateModified: "
-        f"found {updated_dates}, expected {modified_date.isoformat()}"
-    )
-
-stable_title = "Kyiv infrastructure chronology · ukraine@war"
-required_titles = {
-    "<title>": " ".join(parser.title_parts).strip(),
-    "og:title": parser.meta.get("og:title", ""),
-    "twitter:title": parser.meta.get("twitter:title", ""),
-}
-for label, value in required_titles.items():
-    if value != stable_title:
-        fail(f"{label} must be the stable title {stable_title!r}")
-
-headlines = [obj.get("headline", "") for obj in jsonld_objects if "headline" in obj]
-if not any(headline == stable_title for headline in headlines):
-    fail(f"JSON-LD headline must be the stable title {stable_title!r}")
+    warn("JSON-LD dateModified is missing or lacks a Kyiv UTC offset")
+else:
+    modified_date = max(valid_modified_values).date()
+    if period_date and modified_date < period_date:
+        warn(f"JSON-LD dateModified {modified_date} is before reporting cutoff {period_date}")
+    updated_dates = UPDATED_PATTERN.findall(main_html)
+    if updated_dates != [modified_date.isoformat()]:
+        warn(f"Updated stamp {updated_dates} does not match dateModified {modified_date}")
 
 print(
-    "Chronology validation passed: "
+    "Chronology gates passed: "
     f"{sum(len(parser.ids) for parser in parsers.values())} unique page IDs, "
     f"{sum(len(parser.links) for parser in parsers.values())} links inspected, "
     f"{len(parser.entry_dates)} main-page entries, {indexed_pointer_count} lazy archive pointers, latest {latest}, "

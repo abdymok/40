@@ -23459,7 +23459,7 @@
     "incident_date": "2026-12-26",
     "location": {
       "settlement": "Kharkiv",
-      "district": "Kharkiv",
+      "district": null,
       "region": "Kharkiv region",
       "country": "Ukraine"
     },

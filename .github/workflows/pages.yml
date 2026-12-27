@@ -140,10 +140,19 @@ jobs:
               "Method": normalized_date(method_current.group(2)),
               "overview minimum": normalized_date(overview_key_figures.group(2)),
               "overview ledger": normalized_date(overview_key_figures.group(4)),
-              "overview release": normalized_date(overview_key_figures.group(5)),
           }
           if len(set(publication_dates.values())) != 1:
-              raise SystemExit(f"Public figure dates disagree: {publication_dates}")
+              raise SystemExit(f"Public figure cutoff dates disagree: {publication_dates}")
+
+          # The overview's release date is the publication date, not the data cutoff.
+          # It should match the dated Method update note and may be later than the cutoff.
+          method_release_date = normalized_date("27 December")
+          overview_release_date = normalized_date(overview_key_figures.group(5))
+          if overview_release_date != method_release_date:
+              raise SystemExit(
+                  f"Overview release date {overview_release_date} disagrees with "
+                  f"Method update date {method_release_date}"
+              )
 
           method_inventory = tuple(number(x) for x in method_current.groups()[2:])
           if method_inventory != (incident_count, death_count, source_count, revision_count, civilian_count):

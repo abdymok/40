@@ -19,7 +19,7 @@ Date: 28 December 2026
 - Incident records: 329
 - Documented deaths: 724
 - Deaths in wholly civilian records: 639
-- Source records: 948
+- Source records: 950
 - Revisions: 420
 - Provisional public civilian minimum: ≥667 through Dec. 27
 

@@ -32,7 +32,7 @@ The Kharkiv Industrialnyi-district entry retains the final toll of one. Prelimin
 
 - Vesniane: Ukrinform, 1 Oct., citing acting Mykolaiv RMA head Heorhii Reshetilov: https://www.ukrinform.net/rubric-ato/4169855-man-killed-in-russian-drone-attack-on-mykolaiv-region-this-morning.html
 - Sloviansk: Suspilne Donbas and V-variant, both citing city military administration head Vadym Liakh.
-- Marhanets: DSNS official statement and Suspilne Dnipro.
+- Marhanets: DSNS official Telegram post 76331 and Suspilne Dnipro.
 - Kyiv: Kyiv City Police Telegram post 17291 and The New Voice of Ukraine.
 - Myronivka and Skovorodynivka–Pysarivka: Kharkiv RMA head's official Telegram post 26165 and LB.ua, which distinguish the two separate deaths.
 - Kharkiv: Kharkiv Regional Prosecutor's Office official channel archive and UNN. The exact Telegram post permalink was not recovered; the official channel archive contains the statement.

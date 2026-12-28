@@ -23214,38 +23214,6 @@
           "corroboration"
         ],
         "notes": "Independently reports the 58-year-old man's death on the Kramatorsk–Druzhkivka road on Dec. 25, citing the regional prosecutor's office spokesperson."
-      },
-      {
-        "source_id": "DON-LB-2026-12-25-1859",
-        "publisher": "LB.ua, citing Donetsk Regional Prosecutor's Office spokesperson Anastasiia Medvedieva",
-        "source_type": "news_report",
-        "published_at": "2026-12-25T18:59:00+02:00",
-        "url": "https://en.lb.ua/news/2026/12/25/56190_russian_drone_kills_civilian.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Reports a 58-year-old man killed by an FPV drone on the road between Kramatorsk and Druzhkivka at 12:10 on Dec. 25, citing the regional prosecutor's office spokesperson."
-      },
-      {
-        "source_id": "DON-CENSOR-2026-12-25-2017",
-        "publisher": "Censor.NET, citing Donetsk Regional Prosecutor's Office spokesperson Anastasiia Medvedieva",
-        "source_type": "news_report",
-        "published_at": "2026-12-25T20:17:00+02:00",
-        "url": "https://censor.net/en/news/4040643/occupiers-kill-civilian-in-drone-strike-on-road-between-kramatorsk-and-druzhkivka-during-christmas",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Independently reports the 58-year-old man's death on the Kramatorsk–Druzhkivka road on Dec. 25, citing the regional prosecutor's office spokesperson."
       }
     ],
     "last_verified_date": "2026-12-28",

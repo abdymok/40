@@ -23223,10 +23223,9 @@
         "recorded_at": "2026-12-26T08:03:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update. The two Filashkin posts describe the same person: the first gives the regional fatality total and the second specifies the Kramatorsk–Druzhkivka road. LB.ua and Censor.NET independently corroborate that a 58-year-old man was killed by an FPV drone on that road at 12:10 on Dec. 25, citing the regional prosecutor's office. The one death is counted once.",
+        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update. LB.ua and Censor.NET independently report that a 58-year-old man was killed by an FPV drone on the Kramatorsk–Druzhkivka road at 12:10 on Dec. 25, citing the regional prosecutor's office. The single death is counted once.",
         "source_ids": [
           "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",
-          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-DRUZHKIVKA-20353",
           "DON-LB-2026-12-25-1859",
           "DON-CENSOR-2026-12-25-2017"
         ],

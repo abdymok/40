@@ -7,7 +7,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Canonical file: [`incidents.json`](incidents.json).
 - **330 incident records / 725 documented deaths (D) / 953 source records / 421 revisions.** Latest incident date: Dec. 28, 2026.
 - **Public minimum (P): ≥668 through Dec. 28.** This is the provisional, selected-incident public minimum, not a complete national count.
-- **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 639 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
+- **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 640 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
 - The 640 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
 - The public minimum rose from ≥640 to ≥643 through Dec. 23 (+3) after a later audit identified one woman killed in Ukrainske community, one man killed in Dnipro, and one woman who died in hospital after a drone attack in central Kherson.
 - The public minimum then rose from ≥643 to ≥649 through Dec. 25 (+6): three Kyiv deaths retained as an unattributed citywide residual against the Patrol Police Department head's ten-death report after seven deaths already represented; one death in Bylbasivka on Dec. 23; and one each in Sloviansk and Malotaranivka on Dec. 24. Do not assign the three Kyiv residual deaths to a bridge or other facility without evidence.

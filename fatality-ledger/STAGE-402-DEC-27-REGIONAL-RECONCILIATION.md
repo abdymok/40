@@ -27,6 +27,6 @@ The public minimum rises by two from ≥665: one Kovel death and the separately 
 
 ## Sources
 
-- Ivano-Frankivsk: https://www.ukrinform.net/amp/rubric-ato/4199276-russian-drone-attack-kills-man-in-ivanofrankivsk-region.html ; https://www.pravda.com.ua/eng/news/2026/12/27/8069585/index.amp ; https://en.lb.ua/news/2026/12/27/56422_civilian_killed_russian_attack.html
+- Ivano-Frankivsk: https://www.ukrinform.net/amp/rubric-ato/4199276-russian-drone-attack-kills-man-in-ivanofrankivsk-region.html ; https://www.pravda.com.ua/eng/news/2026/12/27/8069585/index.amp ; https://suspilne.media/amp/ivano-frankivsk/1470424-pid-cas-rankovoi-ataki-rf-na-ivano-frankivsini-zaginuv-colovik/
 - Kovel: https://www.ukrinform.net/amp/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html ; https://unn.ua/en/news/the-enemy-attacked-trucks-in-kovel-there-is-one-casualty
 - Mykolaiv: https://interfax.com.ua/news/general/1258400.html ; https://suspilne.media/amp/mykolaiv/1470546-zaginula-vagitna-zinka-e-poraneni-armia-rf-atakuvala-mikolaiv/

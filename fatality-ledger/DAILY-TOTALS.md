@@ -2,7 +2,7 @@
 
 Position as of Dec. 28, 2026.
 
-This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **340 incident records and 737 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥680 through Dec. 28, 2026**. The ledger also contains 975 source records and 432 revisions; 650 deaths are in records classed wholly civilian. The Dec. 27 Ivano-Frankivsk fatality was already included in the public minimum but had been missing from the ledger. The Kovel fatality and the second Mykolaiv death (a 74-year-old woman who died in hospital) are included. The Dec. 28 Zaporizhia Dniprovskyi-district strike killed three people; the 05:53 official follow-up confirmed recovery of two additional bodies and completion of search and rescue. Injuries are excluded. Injuries are excluded.
+This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **341 incident records and 738 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥681 through Dec. 28, 2026**. The ledger also contains 976 source records and 433 revisions; 651 deaths are in records classed wholly civilian. The Dec. 27 Ivano-Frankivsk fatality was already included in the public minimum but had been missing from the ledger. The Kovel fatality and the second Mykolaiv death (a 74-year-old woman who died in hospital) are included. The Dec. 28 Zaporizhia Dniprovskyi-district strike killed three people; the 05:53 official follow-up confirmed recovery of two additional bodies and completion of search and rescue. A separate attack on a transport infrastructure facility in Zhytomyr region killed a 55-year-old man, confirmed by the regional administration at 09:25. Injuries are excluded. Injuries are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -89,4 +89,4 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-25 | 2 | 2 |
 | 2026-12-26 | 8 | 10 |
 | 2026-12-27 | 5 | 6 |
-| 2026-12-28 | 1 | 1 |
+| 2026-12-28 | 2 | 4 |

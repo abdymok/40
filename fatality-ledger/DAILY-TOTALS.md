@@ -2,7 +2,7 @@
 
 Position as of Dec. 28, 2026.
 
-This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **330 incident records and 725 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥668 through Dec. 28, 2026**. The ledger also contains 953 source records and 421 revisions; 640 deaths are in records classed wholly civilian. The Dec. 27 Ivano-Frankivsk fatality was already included in the public minimum but had been missing from the ledger. The Kovel fatality and the second Mykolaiv death (a 74-year-old woman who died in hospital) are included. The Dec. 28 Zaporizhia record adds one woman killed; two people possibly under the rubble are not counted as deaths. Injuries are excluded.
+This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **330 incident records and 725 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥668 through Dec. 28, 2026**. The ledger also contains 954 source records and 421 revisions; 640 deaths are in records classed wholly civilian. The Dec. 27 Ivano-Frankivsk fatality was already included in the public minimum but had been missing from the ledger. The Kovel fatality and the second Mykolaiv death (a 74-year-old woman who died in hospital) are included. The Dec. 28 Zaporizhia record adds one woman killed; two people possibly under the rubble are not counted as deaths. Injuries are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|

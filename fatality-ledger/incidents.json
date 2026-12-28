@@ -24103,11 +24103,11 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70414",
+        "source_id": "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70407",
         "publisher": "Acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
         "source_type": "official_social_post",
         "published_at": null,
-        "url": "https://t.me/zoda_gov_ua/70414",
+        "url": "https://t.me/zoda_gov_ua/70407",
         "supports": [
           "incident_identity",
           "death_count",
@@ -24115,7 +24115,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "Official Telegram post reports one woman killed in the overnight strike on Dniprovskyi district, a private house destroyed, neighboring homes damaged and the fire extinguished. Semikin said two people might remain under the rubble and search-and-rescue operations were continuing. The Telegram preview did not expose the exact post time or the victim's identity."
+        "notes": "Primary official Telegram post for the Dniprovskyi-district fatality. Interfax-Ukraine cites this post for the woman killed, private house destroyed, neighboring homes damaged, fire extinguished and two people possibly under the rubble. Exact post time and victim identity were not exposed in the accessible preview."
       },
       {
         "source_id": "ZAP-UKRINFORM-2026-12-28-0241",
@@ -24131,6 +24131,20 @@
           "corroboration"
         ],
         "notes": "Reports the death of a woman in Dniprovskyi district after a Russian strike destroyed a private house. Cites Semikin's official Telegram statement; two people might remain under the rubble."
+      },
+      {
+        "source_id": "ZAP-INTERFAX-UKRAINE-2026-12-28-0247",
+        "publisher": "Interfax-Ukraine, citing acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T02:47:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1258406-amp.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Confirms one woman killed in Dniprovskyi district and two people possibly under rubble. Separately reports a 70-year-old woman injured in Shevchenkivskyi district; that injury is a different event and is excluded from the fatality ledger."
       },
       {
         "source_id": "ZAP-TSN-2026-12-28-0317",
@@ -24154,10 +24168,11 @@
         "recorded_at": "2026-12-28",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in the Dec. 28 overnight strike on a private house in Dniprovskyi district. Ukrinform and TSN report the official statement. Two people possibly under the rubble remain unlocated and are not counted as deaths; no victim age or identity is inferred.",
+        "reason": "Added one civilian death after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in the Dec. 28 overnight strike on a private house in Dniprovskyi district. The primary official source is Telegram post 70407; Ukrinform, Interfax-Ukraine and TSN report the same fatality. Interfax distinguishes a 70-year-old woman injured in a separate Shevchenkivskyi-district attack; that injury is excluded. Two people possibly under the rubble remain unlocated and are not counted as deaths; no victim age or identity is inferred.",
         "source_ids": [
-          "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70414",
+          "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70407",
           "ZAP-UKRINFORM-2026-12-28-0241",
+          "ZAP-INTERFAX-UKRAINE-2026-12-28-0247",
           "ZAP-TSN-2026-12-28-0317"
         ],
         "ledger_effective_at": "2026-12-28",

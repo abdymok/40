@@ -10,8 +10,9 @@ The death is a separately reported Dec. 28 incident, not part of the Dec. 27 eve
 
 ## Sources
 
-- Zaporizhia Regional Military Administration, official Telegram post 70414: https://t.me/zoda_gov_ua/70414
+- Zaporizhia Regional Military Administration, official Telegram post 70407: https://t.me/zoda_gov_ua/70407
 - Ukrinform, Dec. 28, 02:41 Kyiv time: https://www.ukrinform.ua/rubric-regions/4199443-vorog-udariv-po-privatnomu-budinku-v-zaporizzi-zaginula-zinka-pid-zavalami-mozut-buti-ludi.html
+- Interfax-Ukraine, Dec. 28, 02:47 Kyiv time: https://interfax.com.ua/news/general/1258406-amp.html
 - TSN, Dec. 28, 03:17 Kyiv time: https://tsn.ua/ukrayina/rosiiany-vdaryly-po-zaporizziu-ye-zahybla-pid-zavalamy-mozut-buti-liudy-3254143.html
 
 ## Totals after the update
@@ -19,12 +20,12 @@ The death is a separately reported Dec. 28 incident, not part of the Dec. 27 eve
 - Incident records: 330
 - Documented deaths (D): 725
 - Deaths in wholly civilian records: 640
-- Source records: 953
+- Source records: 954
 - Revisions: 421
 - Provisional public civilian minimum (P): ≥668 through Dec. 28
 - P1 v2 accepted contribution (A): not computed; unchanged
 
-The public minimum rises from ≥667 through Dec. 27 to ≥668 through Dec. 28 (+1). The ledger rises by one incident record, one documented death, three source records and one revision. Injuries and people reported only as possibly under rubble are excluded.
+The public minimum rises from ≥667 through Dec. 27 to ≥668 through Dec. 28 (+1). The ledger rises by one incident record, one documented death, four source records and one revision. Injuries and people reported only as possibly under rubble are excluded.
 
 ## Files updated
 

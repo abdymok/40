@@ -21,9 +21,9 @@ Date: 28 December 2026
 - Deaths in wholly civilian records: 639
 - Source records: 948
 - Revisions: 420
-- Provisional public civilian minimum: ≥668 through Dec. 27
+- Provisional public civilian minimum: ≥667 through Dec. 27
 
-The public minimum rises by three from ≥665: one Ivano-Frankivsk death, one Kovel death and the separately reported 74-year-old Mykolaiv woman. The ledger's documented total also rises by three. Injuries are excluded.
+The public minimum rises by two from ≥665: one Kovel death and the separately reported 74-year-old Mykolaiv woman. The Ivano-Frankivsk death was already included in the public minimum but was missing from the ledger. The ledger's documented total rises by three. Injuries are excluded.
 
 ## Sources
 

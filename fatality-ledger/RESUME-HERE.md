@@ -7,7 +7,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - Canonical file: [`incidents.json`](incidents.json).
 - **341 incident records / 738 documented deaths (D) / 976 source records / 433 revisions.** Latest incident date: Dec. 28, 2026.
 - **Public minimum (P): ≥681 through Dec. 28.** This is the provisional, selected-incident public minimum, not a complete national count.
-- **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 650 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
+- **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 651 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
 - The 651 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
 - Ten source-backed deaths from Oct. 1–4 were added from the Stage 346 external-discovery supplement on Dec. 28; eight are civilian and two are non-combatant public-service personnel. This increases P by ten. The opening Oct. 1–10 period remains incomplete.
 - The public minimum rose from ≥640 to ≥643 through Dec. 23 (+3) after a later audit identified one woman killed in Ukrainske community, one man killed in Dnipro, and one woman who died in hospital after a drone attack in central Kherson.

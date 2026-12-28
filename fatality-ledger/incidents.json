@@ -23228,7 +23228,7 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "One resident of Kramatorsk was killed by Russian attacks on Dec. 25, according to Donetsk Regional Military Administration head Vadym Filashkin. The regional update published on Dec. 26 identifies the date and settlement but gives no further incident-level details.",
+    "incident_description": "One person was killed by an FPV drone on the road between Kramatorsk and Druzhkivka on Dec. 25. Donetsk Regional Military Administration head Vadym Filashkin's Dec. 26 fatality post reported one person killed in Kramatorsk; his accompanying morning operational summary specifies the road between Kramatorsk and Druzhkivka. These are treated as two descriptions of the same fatality, not as separate deaths.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -23246,9 +23246,24 @@
           "location"
         ],
         "notes": "Official regional summary says one resident of Donetsk region was killed on Dec. 25, in Kramatorsk. The post provides no further incident-level details."
+      },
+      {
+        "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-DRUZHKIVKA-20353",
+        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26T10:07:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20353",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The Dec. 26 morning operational summary specifies that the fatal FPV strike occurred on the road between Kramatorsk and Druzhkivka. The regional fatality post published four minutes earlier reports one person killed in Kramatorsk on Dec. 25. These are reconciled as the same Dec. 25 death; no additional fatality is counted."
       }
     ],
-    "last_verified_date": "2026-12-26",
+    "last_verified_date": "2026-12-28",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-12-25-ONE-KILLED-REV-001",
@@ -23724,6 +23739,144 @@
           "MYKOLAIV-SIENKEVYCH-TELEGRAM-2026-12-27-1614"
         ],
         "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike struck a five-storey apartment building in Sloviansk on the evening of Dec. 26, partially destroying the building from the first through fifth floors. One woman was killed and one man was rescued from the rubble. This is a separate incident from the morning Dec. 26 airstrike that killed two people.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+        "publisher": "Donetsk Regional State Emergency Service",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26",
+        "url": "https://www.facebook.com/DSNSDon/posts/pfbid0wrRMXm8ERQ1QufgUQ8LqGLRayAwHmgq565RDg8zXukPumW8FzMXuXXYrPS7Q5E9fl",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The regional State Emergency Service's Dec. 26 report says an evening airstrike partially destroyed a five-storey apartment building in Sloviansk; one woman was killed and a man was rescued."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+        "publisher": "Ministry of Internal Affairs of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26",
+        "url": "https://www.facebook.com/mvs.gov.ua/posts/pfbid02otgMZfCwqtr99ExxpsDP9UJx51Vgyrunvjbn6bbXj5ttg9M1MtpEGKuRKoxqm8x5l",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The ministry's Dec. 26 post confirms emergency workers rescued a man from the rubble and recovered the body of a woman killed in the strike."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE",
+        "publisher": "Suspilne Donbas",
+        "source_type": "news_report",
+        "published_at": "2026-12-27",
+        "url": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budynku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the separate evening Dec. 26 airstrike on a five-storey apartment building, one woman killed and one man rescued. The article separately describes the earlier morning airstrike and states that three people had been killed in Sloviansk by the evening."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the separate evening Dec. 26 airstrike on a five-storey apartment building in Sloviansk. The State Emergency Service and Ministry of Internal Affairs reported the rescue and recovery; Suspilne Donbas independently reports the woman killed. This explains the third Sloviansk death in the regional Dec. 27 daily tally, in addition to the two deaths in the morning airstrike. Counted once under SOP section 101; no military status is reported.",
+        "source_ids": [
+          "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+          "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+          "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Druzhkivka",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "One person was killed in Druzhkivka by a Russian FPV-drone strike on Dec. 26, according to Donetsk Regional Military Administration head Vadym Filashkin's Dec. 27 daily summary. This is separate from the Dec. 25 fatality on the road between Kramatorsk and Druzhkivka.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
+        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T07:54:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20356",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Filashkin's Dec. 27 post states that on Dec. 26 one person was killed in Druzhkivka and three in Sloviansk; four people were killed across the region in total."
+      },
+      {
+        "source_id": "DON-DRUZHKIVKA-LB-2026-12-27-1035",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T10:35:00+02:00",
+        "url": "https://lb.ua/society/2026/12/27/791318_donechchini_dobu_zaginuli.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in Druzhkivka during Dec. 26, alongside three deaths in Sloviansk; injuries are excluded."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian fatality in Druzhkivka on Dec. 26, reported in Filashkin's Dec. 27 regional summary and corroborated by LB.ua. This is a separate date and fatality from the Dec. 25 death on the road between Kramatorsk and Druzhkivka. No military status is reported; included under SOP section 101.",
+        "source_ids": [
+          "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
+          "DON-DRUZHKIVKA-LB-2026-12-27-1035"
+        ],
+        "ledger_effective_at": "2026-12-26",
         "revision_type": "fatality_count"
       }
     ]

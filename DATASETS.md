@@ -1,6 +1,6 @@
 # Dataset map
 
-**Updated:** 26 December 2026  
+**Updated:** 28 December 2026  
 **Latest combined public CSV snapshot:** 1 October–23 December 2026. The fatality ledger has since been reconciled through 27 December; its current canonical files are `fatality-ledger/incidents.json` and `fatality-ledger/incident-ledger.csv`.
 
 For a newcomer choosing the right files, start with the [dataset guide](datasets/README.md). It identifies the two current CSVs, defines every column, and labels older loose and duplicate-named files without deleting them.

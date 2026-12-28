@@ -23877,7 +23877,7 @@
     "incident_description": "Russian attacks on two districts of Mykolaiv on Dec. 27 damaged an apartment building, a tram carrying passengers and a residential building. Mayor Oleksandr Sienkevych reported that a pregnant woman was killed. Later that evening, a 74-year-old woman who had been wounded in the same attacks died in hospital, the regional military administration confirmed. The mayor's phrase about two lives is not treated as a separately documented fetal death; the second recorded death is the 74-year-old woman.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "MYKOLAIV-SIENKEVYCH-TELEGRAM-2026-12-27-1614",
@@ -24007,7 +24007,7 @@
     "incident_description": "A Russian drone attack on Kovel on the evening of Dec. 27 set several parked trucks on fire. Rescuers found a man's body inside one of the trucks; another person sought medical assistance. The Volyn Regional Military Administration and State Emergency Service reported the fatality.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KOVEL-UKRINFORM-2026-12-27-2236",

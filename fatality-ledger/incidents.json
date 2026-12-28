@@ -24087,5 +24087,82 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-28-DNIPROVSKYI-PRIVATE-HOUSE-ONE-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on a private house in Zaporizhia's Dniprovskyi district overnight into Dec. 28 killed a woman. The house was destroyed and neighboring homes were damaged; a fire was extinguished. Acting Zaporizhia Regional Military Administration head Mykhailo Semikin said two people might remain under the rubble while search-and-rescue operations continued. The two potentially missing people are not counted as deaths.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70414",
+        "publisher": "Acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": null,
+        "url": "https://t.me/zoda_gov_ua/70414",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official Telegram post reports one woman killed in the overnight strike on Dniprovskyi district, a private house destroyed, neighboring homes damaged and the fire extinguished. Semikin said two people might remain under the rubble and search-and-rescue operations were continuing. The Telegram preview did not expose the exact post time or the victim's identity."
+      },
+      {
+        "source_id": "ZAP-UKRINFORM-2026-12-28-0241",
+        "publisher": "Ukrinform, citing acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T02:41:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4199443-vorog-udariv-po-privatnomu-budinku-v-zaporizzi-zaginula-zinka-pid-zavalami-mozut-buti-ludi.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death of a woman in Dniprovskyi district after a Russian strike destroyed a private house. Cites Semikin's official Telegram statement; two people might remain under the rubble."
+      },
+      {
+        "source_id": "ZAP-TSN-2026-12-28-0317",
+        "publisher": "TSN, citing acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T03:17:00+02:00",
+        "url": "https://tsn.ua/ukrayina/rosiiany-vdaryly-po-zaporizziu-ye-zahybla-pid-zavalamy-mozut-buti-liudy-3254143.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the same official account: one woman killed in Dniprovskyi district, a private house destroyed and two people possibly under the rubble. This is media corroboration of the regional administration's statement, not a separate victim count."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-28-DNIPROVSKYI-PRIVATE-HOUSE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in the Dec. 28 overnight strike on a private house in Dniprovskyi district. Ukrinform and TSN report the official statement. Two people possibly under the rubble remain unlocated and are not counted as deaths; no victim age or identity is inferred.",
+        "source_ids": [
+          "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70414",
+          "ZAP-UKRINFORM-2026-12-28-0241",
+          "ZAP-TSN-2026-12-28-0317"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

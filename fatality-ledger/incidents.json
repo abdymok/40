@@ -22387,6 +22387,143 @@
     ]
   },
   {
+    "incident_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Dnipro",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attack in Dnipro on Dec. 23 killed a 40-year-old man, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha; Dnipro Mayor Borys Filatov later identified the victim's age. No source identified the victim as military personnel; the death is included under SOP section 101.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T13:54:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34236",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports one person killed in a Russian drone attack in Dnipro; four women were later reported injured."
+      },
+      {
+        "source_id": "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
+        "publisher": "Borys Filatov, Mayor of Dnipro",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23",
+        "url": "https://t.me/borys_filatovv/3984",
+        "supports": [
+          "death_count",
+          "location"
+        ],
+        "notes": "Confirms the death and identifies the victim as a 40-year-old man."
+      },
+      {
+        "source_id": "DN-DNIPRO-SUSPILNE-2026-12-23",
+        "publisher": "Suspilne Dnipro, citing Oleksandr Hanzha and Borys Filatov",
+        "source_type": "news_report",
+        "published_at": "2026-12-23",
+        "url": "https://suspilne.media/amp/dnipro/1469234-u-dnipri-vnaslidok-ataki-bpla-gorat-avtomobili/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Corroborates the death in Dnipro and reports Filatov's identification of the victim as a 40-year-old man."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one death reported by the regional administration after a drone attack in Dnipro. The mayor identified the victim as a 40-year-old man. No source identifies him as military personnel; counted under SOP section 101.",
+        "source_ids": [
+          "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
+          "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
+          "DN-DNIPRO-SUSPILNE-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Ukrainske community",
+      "district": "Synelnykove district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a civilian car in Ukrainske community, Synelnykove district, on Dec. 23, killing a 22-year-old woman, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-23T13:51:00+02:00",
+        "url": "https://t.me/dnipropetrovskaODA/34235",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that Russian forces struck a civilian car in Synelnykove district with a drone; a 22-year-old woman died at the scene."
+      },
+      {
+        "source_id": "DN-SYNELNYKOVE-UP-2026-12-23",
+        "publisher": "Ukrainska Pravda, citing Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T16:25:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069139/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the 22-year-old woman's death in a Russian drone strike on a civilian car in Synelnykove district."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after the regional administration's primary Telegram report and Ukrainska Pravda corroboration were located during the Dec. 25 reconciliation.",
+        "source_ids": [
+          "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
+          "DN-SYNELNYKOVE-UP-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DN-TOMAKIVKA-2026-12-23-AIRSTRIKE-ONE-KILLED",
     "incident_date": "2026-12-23",
     "location": {
@@ -22488,6 +22625,86 @@
           "DON-BYLBASIVKA-FILASHKIN-LB-2026-12-24"
         ],
         "ledger_effective_at": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED",
+    "incident_date": "2026-12-23",
+    "location": {
+      "settlement": "Kherson",
+      "district": null,
+      "region": "Kherson region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attacked a 52-year-old woman in central Kherson on the morning of Dec. 23. She died in hospital later that day, according to Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "KH-KHERSON-INTERFAX-2026-12-23",
+        "publisher": "Interfax-Ukraine, citing Kherson City Military Administration head Yaroslav Shanko",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T21:08:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1257280.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
+      },
+      {
+        "source_id": "KH-KHERSON-SUSPILNE-2026-12-23",
+        "publisher": "Suspilne Kherson, citing Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T20:24:00+02:00",
+        "url": "https://suspilne.media/amp/kherson/1469379-dronova-ataka-u-seredmisti-hersona-poranena-zinka-pomerla-u-likarni/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the death in hospital of a 52-year-old woman attacked by a Russian drone in central Kherson on Dec. 23."
+      },
+      {
+        "source_id": "KH-KHERSON-LB-2026-12-23",
+        "publisher": "LB.ua, citing Kherson Regional Military Administration head Oleksandr Prokudin",
+        "source_type": "news_report",
+        "published_at": "2026-12-23T21:34:00+02:00",
+        "url": "https://lb.ua/society/2026/12/23/790606_likarni_pomerla_meshkanka.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
+      }
+    ],
+    "last_verified_date": "2026-12-25",
+    "revision_history": [
+      {
+        "revision_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-25",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after three media reports corroborated the statements of Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
+        "source_ids": [
+          "KH-KHERSON-INTERFAX-2026-12-23",
+          "KH-KHERSON-SUSPILNE-2026-12-23",
+          "KH-KHERSON-LB-2026-12-23"
+        ],
+        "ledger_effective_at": "2026-12-23",
+        "revision_type": "fatality_count"
       }
     ]
   },
@@ -22836,223 +23053,6 @@
     ]
   },
   {
-    "incident_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED",
-    "incident_date": "2026-12-23",
-    "location": {
-      "settlement": "Ukrainske community",
-      "district": "Synelnykove district",
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone struck a civilian car in Ukrainske community, Synelnykove district, on Dec. 23, killing a 22-year-old woman, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
-        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-23T13:51:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/34235",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Reports that Russian forces struck a civilian car in Synelnykove district with a drone; a 22-year-old woman died at the scene."
-      },
-      {
-        "source_id": "DN-SYNELNYKOVE-UP-2026-12-23",
-        "publisher": "Ukrainska Pravda, citing Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "news_report",
-        "published_at": "2026-12-23T16:25:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069139/index.amp",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Reports the 22-year-old woman's death in a Russian drone strike on a civilian car in Synelnykove district."
-      }
-    ],
-    "last_verified_date": "2026-12-25",
-    "revision_history": [
-      {
-        "revision_id": "UA-DN-SYNELNYKOVE-2026-12-23-CIVILIAN-CAR-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-25",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after the regional administration's primary Telegram report and Ukrainska Pravda corroboration were located during the Dec. 25 reconciliation.",
-        "source_ids": [
-          "DN-SYNELNYKOVE-HANZHA-TELEGRAM-2026-12-23",
-          "DN-SYNELNYKOVE-UP-2026-12-23"
-        ],
-        "ledger_effective_at": "2026-12-23",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED",
-    "incident_date": "2026-12-23",
-    "location": {
-      "settlement": "Dnipro",
-      "district": null,
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone attack in Dnipro on Dec. 23 killed a 40-year-old man, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha; Dnipro Mayor Borys Filatov later identified the victim's age. No source identified the victim as military personnel; the death is included under SOP section 101.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
-        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-23T13:54:00+02:00",
-        "url": "https://t.me/dnipropetrovskaODA/34236",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Reports one person killed in a Russian drone attack in Dnipro; four women were later reported injured."
-      },
-      {
-        "source_id": "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
-        "publisher": "Borys Filatov, Mayor of Dnipro",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-23",
-        "url": "https://t.me/borys_filatovv/3984",
-        "supports": [
-          "death_count",
-          "location"
-        ],
-        "notes": "Confirms the death and identifies the victim as a 40-year-old man."
-      },
-      {
-        "source_id": "DN-DNIPRO-SUSPILNE-2026-12-23",
-        "publisher": "Suspilne Dnipro, citing Oleksandr Hanzha and Borys Filatov",
-        "source_type": "news_report",
-        "published_at": "2026-12-23",
-        "url": "https://suspilne.media/amp/dnipro/1469234-u-dnipri-vnaslidok-ataki-bpla-gorat-avtomobili/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Corroborates the death in Dnipro and reports Filatov's identification of the victim as a 40-year-old man."
-      }
-    ],
-    "last_verified_date": "2026-12-25",
-    "revision_history": [
-      {
-        "revision_id": "UA-DN-DNIPRO-2026-12-23-DRONE-ATTACK-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-25",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one death reported by the regional administration after a drone attack in Dnipro. The mayor identified the victim as a 40-year-old man. No source identifies him as military personnel; counted under SOP section 101.",
-        "source_ids": [
-          "DN-DNIPRO-HANZHA-TELEGRAM-2026-12-23",
-          "DN-DNIPRO-FILATOV-TELEGRAM-2026-12-23",
-          "DN-DNIPRO-SUSPILNE-2026-12-23"
-        ],
-        "ledger_effective_at": "2026-12-23",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED",
-    "incident_date": "2026-12-23",
-    "location": {
-      "settlement": "Kherson",
-      "district": null,
-      "region": "Kherson region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian drone attacked a 52-year-old woman in central Kherson on the morning of Dec. 23. She died in hospital later that day, according to Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "KH-KHERSON-INTERFAX-2026-12-23",
-        "publisher": "Interfax-Ukraine, citing Kherson City Military Administration head Yaroslav Shanko",
-        "source_type": "news_report",
-        "published_at": "2026-12-23T21:08:00+02:00",
-        "url": "https://interfax.com.ua/news/general/1257280.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
-      },
-      {
-        "source_id": "KH-KHERSON-SUSPILNE-2026-12-23",
-        "publisher": "Suspilne Kherson, citing Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin",
-        "source_type": "news_report",
-        "published_at": "2026-12-23T20:24:00+02:00",
-        "url": "https://suspilne.media/amp/kherson/1469379-dronova-ataka-u-seredmisti-hersona-poranena-zinka-pomerla-u-likarni/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Reports the death in hospital of a 52-year-old woman attacked by a Russian drone in central Kherson on Dec. 23."
-      },
-      {
-        "source_id": "KH-KHERSON-LB-2026-12-23",
-        "publisher": "LB.ua, citing Kherson Regional Military Administration head Oleksandr Prokudin",
-        "source_type": "news_report",
-        "published_at": "2026-12-23T21:34:00+02:00",
-        "url": "https://lb.ua/society/2026/12/23/790606_likarni_pomerla_meshkanka.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Reports that a 52-year-old Kherson resident died in hospital after a Russian drone attack in central Kherson on the morning of Dec. 23."
-      }
-    ],
-    "last_verified_date": "2026-12-25",
-    "revision_history": [
-      {
-        "revision_id": "UA-KH-KHERSON-2026-12-23-CENTRAL-DRONE-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-25",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after three media reports corroborated the statements of Kherson City Military Administration head Yaroslav Shanko and regional administration head Oleksandr Prokudin.",
-        "source_ids": [
-          "KH-KHERSON-INTERFAX-2026-12-23",
-          "KH-KHERSON-SUSPILNE-2026-12-23",
-          "KH-KHERSON-LB-2026-12-23"
-        ],
-        "ledger_effective_at": "2026-12-23",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-DON-MALOTARANIVKA-2026-12-24-ONE-KILLED",
     "incident_date": "2026-12-24",
     "location": {
@@ -23141,6 +23141,66 @@
     ]
   },
   {
+    "incident_id": "UA-DON-KRAMATORSK-2026-12-25-ONE-KILLED",
+    "incident_date": "2026-12-25",
+    "location": {
+      "settlement": "Kramatorsk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "One person was killed by an FPV drone on the road between Kramatorsk and Druzhkivka on Dec. 25. Donetsk Regional Military Administration head Vadym Filashkin's Dec. 26 fatality post reported one person killed in Kramatorsk; his accompanying morning operational summary specifies the road between Kramatorsk and Druzhkivka. These are treated as two descriptions of the same fatality, not as separate deaths.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",
+        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26T08:03:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20351",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Official regional summary says one resident of Donetsk region was killed on Dec. 25, in Kramatorsk. The post provides no further incident-level details."
+      },
+      {
+        "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-DRUZHKIVKA-20353",
+        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26T10:07:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20353",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The Dec. 26 morning operational summary specifies that the fatal FPV strike occurred on the road between Kramatorsk and Druzhkivka. The regional fatality post published four minutes earlier reports one person killed in Kramatorsk on Dec. 25. These are reconciled as the same Dec. 25 death; no additional fatality is counted."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-KRAMATORSK-2026-12-25-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-26T08:03:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update.",
+        "source_ids": [
+          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351"
+        ],
+        "ledger_effective_at": "2026-12-25",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-25-TAVRIISKE-FPV-CAR-ONE-KILLED",
     "incident_date": "2026-12-25",
     "location": {
@@ -23220,39 +23280,39 @@
     ]
   },
   {
-    "incident_id": "UA-DON-KRAMATORSK-2026-12-25-ONE-KILLED",
-    "incident_date": "2026-12-25",
+    "incident_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-26",
     "location": {
-      "settlement": "Kramatorsk",
+      "settlement": "Druzhkivka",
       "district": "Kramatorsk district",
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "One person was killed by an FPV drone on the road between Kramatorsk and Druzhkivka on Dec. 25. Donetsk Regional Military Administration head Vadym Filashkin's Dec. 26 fatality post reported one person killed in Kramatorsk; his accompanying morning operational summary specifies the road between Kramatorsk and Druzhkivka. These are treated as two descriptions of the same fatality, not as separate deaths.",
+    "incident_description": "One person was killed in Druzhkivka by a Russian FPV-drone strike on Dec. 26, according to Donetsk Regional Military Administration head Vadym Filashkin's Dec. 27 daily summary. This is separate from the Dec. 25 fatality on the road between Kramatorsk and Druzhkivka.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",
+        "source_id": "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
         "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
         "source_type": "official_social_post",
-        "published_at": "2026-12-26T08:03:00+02:00",
-        "url": "https://t.me/VadymFilashkin/20351",
+        "published_at": "2026-12-27T07:54:00+02:00",
+        "url": "https://t.me/VadymFilashkin/20356",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Official regional summary says one resident of Donetsk region was killed on Dec. 25, in Kramatorsk. The post provides no further incident-level details."
+        "notes": "Filashkin's Dec. 27 post states that on Dec. 26 one person was killed in Druzhkivka and three in Sloviansk; four people were killed across the region in total."
       },
       {
-        "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-DRUZHKIVKA-20353",
-        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-26T10:07:00+02:00",
-        "url": "https://t.me/VadymFilashkin/20353",
+        "source_id": "DON-DRUZHKIVKA-LB-2026-12-27-1035",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T10:35:00+02:00",
+        "url": "https://lb.ua/society/2026/12/27/791318_donechchini_dobu_zaginuli.html",
         "supports": [
           "incident_identity",
           "death_count",
@@ -23260,21 +23320,299 @@
           "location",
           "corroboration"
         ],
-        "notes": "The Dec. 26 morning operational summary specifies that the fatal FPV strike occurred on the road between Kramatorsk and Druzhkivka. The regional fatality post published four minutes earlier reports one person killed in Kramatorsk on Dec. 25. These are reconciled as the same Dec. 25 death; no additional fatality is counted."
+        "notes": "Reports one person killed in Druzhkivka during Dec. 26, alongside three deaths in Sloviansk; injuries are excluded."
       }
     ],
     "last_verified_date": "2026-12-28",
     "revision_history": [
       {
-        "revision_id": "UA-DON-KRAMATORSK-2026-12-25-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-26T08:03:00+02:00",
+        "revision_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update.",
+        "reason": "Added one civilian fatality in Druzhkivka on Dec. 26, reported in Filashkin's Dec. 27 regional summary and corroborated by LB.ua. This is a separate date and fatality from the Dec. 25 death on the road between Kramatorsk and Druzhkivka. No military status is reported; included under SOP section 101.",
         "source_ids": [
-          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351"
+          "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
+          "DON-DRUZHKIVKA-LB-2026-12-27-1035"
         ],
-        "ledger_effective_at": "2026-12-25",
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike struck a five-storey apartment building in Sloviansk on the evening of Dec. 26, partially destroying the building from the first through fifth floors. One woman was killed and one man was rescued from the rubble. This is a separate incident from the morning Dec. 26 airstrike that killed two people.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+        "publisher": "Donetsk Regional State Emergency Service",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26",
+        "url": "https://www.facebook.com/DSNSDon/posts/pfbid0wrRMXm8ERQ1QufgUQ8LqGLRayAwHmgq565RDg8zXukPumW8FzMXuXXYrPS7Q5E9fl",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The regional State Emergency Service's Dec. 26 report says an evening airstrike partially destroyed a five-storey apartment building in Sloviansk; one woman was killed and a man was rescued."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+        "publisher": "Ministry of Internal Affairs of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-26",
+        "url": "https://www.facebook.com/mvs.gov.ua/posts/pfbid02otgMZfCwqtr99ExxpsDP9UJx51Vgyrunvjbn6bbXj5ttg9M1MtpEGKuRKoxqm8x5l",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The ministry's Dec. 26 post confirms emergency workers rescued a man from the rubble and recovered the body of a woman killed in the strike."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE",
+        "publisher": "Suspilne Donbas",
+        "source_type": "news_report",
+        "published_at": "2026-12-27",
+        "url": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budynku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the separate evening Dec. 26 airstrike on a five-storey apartment building, one woman killed and one man rescued. The article separately describes the earlier morning airstrike and states that three people had been killed in Sloviansk by the evening."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the separate evening Dec. 26 airstrike on a five-storey apartment building in Sloviansk. The State Emergency Service and Ministry of Internal Affairs reported the rescue and recovery; Suspilne Donbas independently reports the woman killed. This explains the third Sloviansk death in the regional Dec. 27 daily tally, in addition to the two deaths in the morning airstrike. Counted once under SOP section 101; no military status is reported.",
+        "source_ids": [
+          "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+          "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
+          "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian airstrike on Sloviansk on the morning of Dec. 26 killed two people. The city military administration initially reported one death; its later update raised the toll to two. This is separate from the one-person Sloviansk fatality recorded for Dec. 24.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
+        "publisher": "Interfax-Ukraine, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T16:58:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1258240.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports Liakh's 15:00 update that two people had been killed in the Dec. 26 morning airstrike. The article notes the earlier 08:50 report of one fatality."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-UP-2026-12-26-1611",
+        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-26T16:11:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069525/index.amp",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports two people killed in Russian strikes on Sloviansk on Dec. 26, citing Liakh's update as of 15:00."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-27",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 26 morning airstrike on Sloviansk. The city military administration's initial report of one death was superseded by its later 15:00 update reporting two; Interfax-Ukraine and Ukrainska Pravda carry the revised toll. The separate Dec. 24 Sloviansk death remains a distinct incident. Both deaths are included in the provisional public minimum under SOP section 101; no military status is reported.",
+        "source_ids": [
+          "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
+          "DON-SLOVIANSK-UP-2026-12-26-1611"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 40-year-old man was killed in Russian attacks on Kharkiv on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary published the following morning. The summary gives no further incident-level details.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
+        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T08:32:00+02:00",
+        "url": "https://t.me/synegubov/28955",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27T08:32:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
+        "source_ids": [
+          "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Mykolaivka Druha",
+      "district": "Lozova district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "An 84-year-old woman was killed in Russian attacks on Mykolaivka Druha, Lozova district, on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary published the following morning. The summary gives no further incident-level details.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
+        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T08:32:00+02:00",
+        "url": "https://t.me/synegubov/28955",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27T08:32:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
+        "source_ids": [
+          "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Novopavlivka",
+      "district": "Izium district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 39-year-old woman and a 47-year-old man were killed in Russian attacks on Novopavlivka, Izium district, on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary. Two other residents were injured; injuries are excluded.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
+        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-27T08:32:00+02:00",
+        "url": "https://t.me/synegubov/28955",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "victim_status",
+          "location"
+        ],
+        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-27T08:32:00+02:00",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
+        "source_ids": [
+          "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
+        ],
+        "ledger_effective_at": "2026-12-26",
         "revision_type": "fatality_count"
       }
     ]
@@ -23408,244 +23746,72 @@
     ]
   },
   {
-    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED",
-    "incident_date": "2026-12-26",
+    "incident_id": "UA-IVA-IVANO-FRANKIVSK-2026-12-27-DRONE-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-27",
     "location": {
-      "settlement": "Sloviansk",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
+      "settlement": "Nadvirna",
+      "district": "Nadvirna district",
+      "region": "Ivano-Frankivsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian airstrike on Sloviansk on the morning of Dec. 26 killed two people. The city military administration initially reported one death; its later update raised the toll to two. This is separate from the one-person Sloviansk fatality recorded for Dec. 24.",
-    "documented_deaths": 2,
+    "incident_description": "A Russian drone attack on Ivano-Frankivsk region on Dec. 27 killed a 65-year-old man, born in 1961, after he was wounded. Regional administration head Svitlana Onyshchuk said medics attempted resuscitation but could not save him. A regional official later identified him as a security guard at an enterprise in Nadvirna.",
+    "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
     "sources": [
       {
-        "source_id": "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
-        "publisher": "Interfax-Ukraine, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_id": "IVANO-FRANKIVSK-UKRINFORM-2026-12-27-1121",
+        "publisher": "Ukrinform, citing Ivano-Frankivsk Regional Military Administration head Svitlana Onyshchuk",
         "source_type": "news_report",
-        "published_at": "2026-12-26T16:58:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1258240.html",
+        "published_at": "2026-12-27T11:21:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4199276-russian-drone-attack-kills-man-in-ivanofrankivsk-region.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "corroboration"
+          "victim_status"
         ],
-        "notes": "Reports Liakh's 15:00 update that two people had been killed in the Dec. 26 morning airstrike. The article notes the earlier 08:50 report of one fatality."
+        "notes": "Reports the death of a 65-year-old man, born in 1961, following a morning drone attack; attributes the report to the regional administration head."
       },
       {
-        "source_id": "DON-SLOVIANSK-UP-2026-12-26-1611",
-        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_id": "IVANO-FRANKIVSK-UP-2026-12-27-1014",
+        "publisher": "Ukrainska Pravda, citing Ivano-Frankivsk Regional Military Administration head Svitlana Onyshchuk",
         "source_type": "news_report",
-        "published_at": "2026-12-26T16:11:00+02:00",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069525/index.amp",
+        "published_at": "2026-12-27T10:14:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069585/index.amp",
         "supports": [
-          "incident_identity",
           "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
+          "corroboration",
+          "incident_date"
         ],
-        "notes": "Reports two people killed in Russian strikes on Sloviansk on Dec. 26, citing Liakh's update as of 15:00."
+        "notes": "Reports the 65-year-old man's death and the governor's account of attempted resuscitation."
+      },
+      {
+        "source_id": "IVANO-FRANKIVSK-LB-2026-12-27-0935",
+        "publisher": "LB.ua, citing Ivano-Frankivsk Regional Military Administration head Svitlana Onyshchuk",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T09:35:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/27/56422_civilian_killed_russian_attack.html",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "victim_status"
+        ],
+        "notes": "Reports the man was born in 1961 and was killed in the morning attack; attributes the report to the regional administration head."
       }
     ],
-    "last_verified_date": "2026-12-27",
+    "last_verified_date": "2026-12-28",
     "revision_history": [
       {
-        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-MORNING-AIRSTRIKE-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-27",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Added two civilian deaths in the Dec. 26 morning airstrike on Sloviansk. The city military administration's initial report of one death was superseded by its later 15:00 update reporting two; Interfax-Ukraine and Ukrainska Pravda carry the revised toll. The separate Dec. 24 Sloviansk death remains a distinct incident. Both deaths are included in the provisional public minimum under SOP section 101; no military status is reported.",
-        "source_ids": [
-          "DON-SLOVIANSK-INTERFAX-2026-12-26-1658",
-          "DON-SLOVIANSK-UP-2026-12-26-1611"
-        ],
-        "ledger_effective_at": "2026-12-26",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED",
-    "incident_date": "2026-12-26",
-    "location": {
-      "settlement": "Kharkiv",
-      "district": null,
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A 40-year-old man was killed in Russian attacks on Kharkiv on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary published the following morning. The summary gives no further incident-level details.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
-        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-27T08:32:00+02:00",
-        "url": "https://t.me/synegubov/28955",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
-      }
-    ],
-    "last_verified_date": "2026-12-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-27T08:32:00+02:00",
+        "revision_id": "UA-IVA-IVANO-FRANKIVSK-2026-12-27-DRONE-ATTACK-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
+        "reason": "Added the reported death of a 65-year-old man killed in the Dec. 27 Russian drone attack in Ivano-Frankivsk region. The regional administration head confirmed the death; Ukrinform, Ukrainska Pravda and LB.ua report the official statement. A regional official later identified the man as a security guard at an enterprise in Nadvirna. No military status is reported.",
         "source_ids": [
-          "UA-KHA-KHARKIV-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
-        ],
-        "ledger_effective_at": "2026-12-26",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED",
-    "incident_date": "2026-12-26",
-    "location": {
-      "settlement": "Novopavlivka",
-      "district": "Izium district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A 39-year-old woman and a 47-year-old man were killed in Russian attacks on Novopavlivka, Izium district, on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary. Two other residents were injured; injuries are excluded.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
-        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-27T08:32:00+02:00",
-        "url": "https://t.me/synegubov/28955",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
-      }
-    ],
-    "last_verified_date": "2026-12-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-27T08:32:00+02:00",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
-        "source_ids": [
-          "UA-KHA-NOVOPAVLIVKA-2026-12-26-TWO-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
-        ],
-        "ledger_effective_at": "2026-12-26",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED",
-    "incident_date": "2026-12-26",
-    "location": {
-      "settlement": "Mykolaivka Druha",
-      "district": "Lozova district",
-      "region": "Kharkiv region",
-      "country": "Ukraine"
-    },
-    "incident_description": "An 84-year-old woman was killed in Russian attacks on Mykolaivka Druha, Lozova district, on Dec. 26, according to Kharkiv Regional Military Administration head Oleh Syniehubov's regional summary published the following morning. The summary gives no further incident-level details.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955",
-        "publisher": "Oleh Syniehubov, Head of Kharkiv Regional Military Administration",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-27T08:32:00+02:00",
-        "url": "https://t.me/synegubov/28955",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "victim_status",
-          "location"
-        ],
-        "notes": "Syniehubov's Dec. 27, 08:32 regional daily summary reports this locality and victim count for the preceding day. This is one of three locality-level records represented by the same regional summary; the regional aggregate is not counted separately."
-      }
-    ],
-    "last_verified_date": "2026-12-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-27T08:32:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added the locality-specific fatality count from Kharkiv Regional Military Administration head Oleh Syniehubov's Dec. 27, 08:32 official Telegram summary. The report covers the preceding day; the three reported localities are entered separately to avoid double-counting the regional total. No military status is reported. Included in the provisional public minimum under the project's existing counting rule.",
-        "source_ids": [
-          "UA-KHA-MYKOLAIVKA-DRUHA-2026-12-26-ONE-KILLED-SYNIEHUBOV-TELEGRAM-2026-12-27-28955"
-        ],
-        "ledger_effective_at": "2026-12-26",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED",
-    "incident_date": "2026-12-27",
-    "location": {
-      "settlement": "Kremenchuk",
-      "district": null,
-      "region": "Poltava region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian attack on Kremenchuk on Dec. 27 struck a five-storey apartment building and destroyed a private house at a second location. Mayor Vitalii Maletskyi later reported one person killed and four injured. The available official post does not identify the deceased or provide further victim details.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346",
-        "publisher": "Kremenchuk Mayor Vitalii Maletskyi",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-27T12:04:00+02:00",
-        "url": "https://t.me/vitalii_maletskyi/1346",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "Mayor's official Telegram post reports one person killed and four injured in the Russian attack. The post includes video of the burning/destroyed apartment building. No age, sex or further identity details are supplied."
-      }
-    ],
-    "last_verified_date": "2026-12-27",
-    "revision_history": [
-      {
-        "revision_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-27T12:04:00+02:00",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after Kremenchuk Mayor Vitalii Maletskyi reported the fatality in his official Telegram post. The same post reports four injured; injuries are excluded. The record is classified official_only because the supplied source is the mayor's statement. No victim identity details are inferred.",
-        "source_ids": [
-          "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346"
+          "IVANO-FRANKIVSK-UKRINFORM-2026-12-27-1121",
+          "IVANO-FRANKIVSK-UP-2026-12-27-1014",
+          "IVANO-FRANKIVSK-LB-2026-12-27-0935"
         ],
         "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"
@@ -23706,8 +23872,8 @@
       "region": "Mykolaiv region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on two districts of Mykolaiv on Dec. 27 damaged an apartment building, a tram carrying passengers and a residential building. Mayor Oleksandr Sienkevych reported that a pregnant woman was killed. He described the loss as two lives; the official post does not separately identify or document a second fatality. Injuries were also reported, with details still being clarified.",
-    "documented_deaths": 1,
+    "incident_description": "Russian attacks on two districts of Mykolaiv on Dec. 27 damaged an apartment building, a tram carrying passengers and a residential building. Mayor Oleksandr Sienkevych reported that a pregnant woman was killed. Later that evening, a 74-year-old woman who had been wounded in the same attacks died in hospital, the regional military administration confirmed. The mayor's phrase about two lives is not treated as a separately documented fetal death; the second recorded death is the 74-year-old woman.",
+    "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
     "sources": [
@@ -23725,9 +23891,35 @@
           "victim_status"
         ],
         "notes": "Mayor's official post reports attacks in two Mykolaiv districts, damage to an apartment building, a tram carrying passengers and a residential building, and the death of a pregnant woman. The mayor describes two lives lost, but the post does not separately identify or document a second fatality. Injuries are reported but not enumerated."
+      },
+      {
+        "source_id": "MYKOLAIV-INTERFAX-2026-12-27-2317",
+        "publisher": "Interfax-Ukraine, citing Mykolaiv Regional Military Administration head Heorhii Reshetilov",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T23:17:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1258400.html",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that the death toll rose to two after a 74-year-old woman died in hospital from injuries sustained in the Dec. 27 attack."
+      },
+      {
+        "source_id": "MYKOLAIV-SUSPILNE-2026-12-27-2150",
+        "publisher": "Suspilne Mykolaiv, citing Mykolaiv Regional Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T21:50:00+02:00",
+        "url": "https://suspilne.media/amp/mykolaiv/1470546-zaginula-vagitna-zinka-e-poraneni-armia-rf-atakuvala-mikolaiv/",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Updated report identifies two people killed in the Dec. 27 attacks: an 18-year-old pregnant woman and a 74-year-old woman who died in hospital from her injuries."
       }
     ],
-    "last_verified_date": "2026-12-27",
+    "last_verified_date": "2026-12-28",
     "revision_history": [
       {
         "revision_id": "UA-MYK-MYKOLAIV-2026-12-27-DRONE-ATTACK-PREGNANT-WOMAN-KILLED-REV-001",
@@ -23740,143 +23932,122 @@
         ],
         "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED",
-    "incident_date": "2026-12-26",
-    "location": {
-      "settlement": "Sloviansk",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian airstrike struck a five-storey apartment building in Sloviansk on the evening of Dec. 26, partially destroying the building from the first through fifth floors. One woman was killed and one man was rescued from the rubble. This is a separate incident from the morning Dec. 26 airstrike that killed two people.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
-        "publisher": "Donetsk Regional State Emergency Service",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-26",
-        "url": "https://www.facebook.com/DSNSDon/posts/pfbid0wrRMXm8ERQ1QufgUQ8LqGLRayAwHmgq565RDg8zXukPumW8FzMXuXXYrPS7Q5E9fl",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location"
-        ],
-        "notes": "The regional State Emergency Service's Dec. 26 report says an evening airstrike partially destroyed a five-storey apartment building in Sloviansk; one woman was killed and a man was rescued."
       },
       {
-        "source_id": "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
-        "publisher": "Ministry of Internal Affairs of Ukraine",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-26",
-        "url": "https://www.facebook.com/mvs.gov.ua/posts/pfbid02otgMZfCwqtr99ExxpsDP9UJx51Vgyrunvjbn6bbXj5ttg9M1MtpEGKuRKoxqm8x5l",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
-        ],
-        "notes": "The ministry's Dec. 26 post confirms emergency workers rescued a man from the rubble and recovered the body of a woman killed in the strike."
-      },
-      {
-        "source_id": "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE",
-        "publisher": "Suspilne Donbas",
-        "source_type": "news_report",
-        "published_at": "2026-12-27",
-        "url": "https://suspilne.media/donbas/1470378-vveceri-26-grudna-vijska-rf-zavdali-aviaudaru-po-budynku-u-slovansku-odnu-ludinu-distali-z-pid-ruin-odna-zaginula/",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "corroboration"
-        ],
-        "notes": "Reports the separate evening Dec. 26 airstrike on a five-storey apartment building, one woman killed and one man rescued. The article separately describes the earlier morning airstrike and states that three people had been killed in Sloviansk by the evening."
-      }
-    ],
-    "last_verified_date": "2026-12-28",
-    "revision_history": [
-      {
-        "revision_id": "UA-DON-SLOVIANSK-2026-12-26-EVENING-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "revision_id": "UA-MYK-MYKOLAIV-2026-12-27-DRONE-ATTACK-PREGNANT-WOMAN-KILLED-REV-002",
         "recorded_at": "2026-12-28",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death in the separate evening Dec. 26 airstrike on a five-storey apartment building in Sloviansk. The State Emergency Service and Ministry of Internal Affairs reported the rescue and recovery; Suspilne Donbas independently reports the woman killed. This explains the third Sloviansk death in the regional Dec. 27 daily tally, in addition to the two deaths in the morning airstrike. Counted once under SOP section 101; no military status is reported.",
+        "old_value": 1,
+        "new_value": 2,
+        "reason": "Raised the incident toll from one to two after the Mykolaiv Regional Military Administration reported that a 74-year-old woman wounded in the Dec. 27 attacks died in hospital. Suspilne Mykolaiv independently reports the updated two-person toll. This is a separately documented person; the mayor's earlier phrase about two lives is not used to infer a fetal death.",
         "source_ids": [
-          "DON-SLOVIANSK-DSNS-FACEBOOK-2026-12-26-EVENING-STRIKE",
-          "DON-SLOVIANSK-MVS-FACEBOOK-2026-12-26-EVENING-STRIKE",
-          "DON-SLOVIANSK-SUSPILNE-2026-12-27-EVENING-STRIKE"
+          "MYKOLAIV-INTERFAX-2026-12-27-2317",
+          "MYKOLAIV-SUSPILNE-2026-12-27-2150"
         ],
-        "ledger_effective_at": "2026-12-26",
+        "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"
       }
     ]
   },
   {
-    "incident_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED",
-    "incident_date": "2026-12-26",
+    "incident_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-27",
     "location": {
-      "settlement": "Druzhkivka",
-      "district": "Kramatorsk district",
-      "region": "Donetsk region",
+      "settlement": "Kremenchuk",
+      "district": null,
+      "region": "Poltava region",
       "country": "Ukraine"
     },
-    "incident_description": "One person was killed in Druzhkivka by a Russian FPV-drone strike on Dec. 26, according to Donetsk Regional Military Administration head Vadym Filashkin's Dec. 27 daily summary. This is separate from the Dec. 25 fatality on the road between Kramatorsk and Druzhkivka.",
+    "incident_description": "A Russian attack on Kremenchuk on Dec. 27 struck a five-storey apartment building and destroyed a private house at a second location. Mayor Vitalii Maletskyi later reported one person killed and four injured. The available official post does not identify the deceased or provide further victim details.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "official_only",
     "sources": [
       {
-        "source_id": "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
-        "publisher": "Vadym Filashkin, Head of Donetsk Regional Military Administration",
+        "source_id": "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346",
+        "publisher": "Kremenchuk Mayor Vitalii Maletskyi",
         "source_type": "official_social_post",
-        "published_at": "2026-12-27T07:54:00+02:00",
-        "url": "https://t.me/VadymFilashkin/20356",
+        "published_at": "2026-12-27T12:04:00+02:00",
+        "url": "https://t.me/vitalii_maletskyi/1346",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Filashkin's Dec. 27 post states that on Dec. 26 one person was killed in Druzhkivka and three in Sloviansk; four people were killed across the region in total."
-      },
+        "notes": "Mayor's official Telegram post reports one person killed and four injured in the Russian attack. The post includes video of the burning/destroyed apartment building. No age, sex or further identity details are supplied."
+      }
+    ],
+    "last_verified_date": "2026-12-27",
+    "revision_history": [
       {
-        "source_id": "DON-DRUZHKIVKA-LB-2026-12-27-1035",
-        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "revision_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-27T12:04:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Kremenchuk Mayor Vitalii Maletskyi reported the fatality in his official Telegram post. The same post reports four injured; injuries are excluded. The record is classified official_only because the supplied source is the mayor's statement. No victim identity details are inferred.",
+        "source_ids": [
+          "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346"
+        ],
+        "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-VOL-KOVEL-2026-12-27-DRONE-ATTACK-ONE-KILLED",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Kovel",
+      "district": "Kovel district",
+      "region": "Volyn region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone attack on Kovel on the evening of Dec. 27 set several parked trucks on fire. Rescuers found a man's body inside one of the trucks; another person sought medical assistance. The Volyn Regional Military Administration and State Emergency Service reported the fatality.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KOVEL-UKRINFORM-2026-12-27-2236",
+        "publisher": "Ukrinform, citing the State Emergency Service of Ukraine",
         "source_type": "news_report",
-        "published_at": "2026-12-27T10:35:00+02:00",
-        "url": "https://lb.ua/society/2026/12/27/791318_donechchini_dobu_zaginuli.html",
+        "published_at": "2026-12-27T22:36:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4199434-russian-drone-attack-kills-one-injures-another-in-kovel-several-trucks-set-ablaze.html",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "corroboration"
+          "location"
         ],
-        "notes": "Reports one person killed in Druzhkivka during Dec. 26, alongside three deaths in Sloviansk; injuries are excluded."
+        "notes": "Reports that firefighters found the body of a man in a truck while extinguishing fires after the evening attack."
+      },
+      {
+        "source_id": "KOVEL-UNN-2026-12-27-2024",
+        "publisher": "UNN, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-12-27T20:24:00+02:00",
+        "url": "https://unn.ua/en/news/the-enemy-attacked-trucks-in-kovel-there-is-one-casualty",
+        "supports": [
+          "death_count",
+          "corroboration",
+          "incident_date"
+        ],
+        "notes": "Reports one man killed and another person seeking medical assistance after trucks caught fire in Kovel."
       }
     ],
     "last_verified_date": "2026-12-28",
     "revision_history": [
       {
-        "revision_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED-REV-001",
+        "revision_id": "UA-VOL-KOVEL-2026-12-27-DRONE-ATTACK-ONE-KILLED-REV-001",
         "recorded_at": "2026-12-28",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian fatality in Druzhkivka on Dec. 26, reported in Filashkin's Dec. 27 regional summary and corroborated by LB.ua. This is a separate date and fatality from the Dec. 25 death on the road between Kramatorsk and Druzhkivka. No military status is reported; included under SOP section 101.",
+        "reason": "Added one civilian death in the Dec. 27 evening Russian drone attack on Kovel. The Volyn Regional Military Administration reported a fatality in Kovel community; the State Emergency Service reported that rescuers found a man's body in a truck while extinguishing fires. Ukrinform and UNN report the official accounts.",
         "source_ids": [
-          "DON-DRUZHKIVKA-FILASHKIN-TELEGRAM-2026-12-27-20356",
-          "DON-DRUZHKIVKA-LB-2026-12-27-1035"
+          "KOVEL-UKRINFORM-2026-12-27-2236",
+          "KOVEL-UNN-2026-12-27-2024"
         ],
-        "ledger_effective_at": "2026-12-26",
+        "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"
       }
     ]

@@ -15,10 +15,10 @@
     "sources": [
       {
         "source_id": "OCT01-MARGANETS-DSNS-2026-10-01",
-        "publisher": "State Emergency Service of Ukraine (DSNS), official website",
-        "source_type": "official_statement",
+        "publisher": "State Emergency Service of Ukraine (DSNS), official Telegram post",
+        "source_type": "official_social_post",
         "published_at": "2026-10-01T12:10:00+03:00",
-        "url": "https://indcz.dsns.gov.ua/news/kontakti-pressluzbi-foto-video-na-dnipropetrovshhini-vid-rosiiskogo-fpv-drona-zaginuv-pozeznii-riatuvalnik-jevhen-konovalov",
+        "url": "https://t.me/dsns_telegram/76331",
         "supports": [
           "incident_identity",
           "death_count",
@@ -26,7 +26,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "DSNS identifies the deceased as firefighter-rescuer Yevhen Konovalov, states he was struck in Marhanets while off duty, and confirms his death on 1 October."
+        "notes": "Direct DSNS Telegram post identifying the deceased as firefighter-rescuer Yevhen Konovalov and stating he was struck in Marhanets during his free time. The post confirms the death on 1 October and his more than 20 years of service."
       },
       {
         "source_id": "OCT01-MARGANETS-SUSPILNE-2026-10-01",

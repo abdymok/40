@@ -23787,17 +23787,19 @@
         "notes": "Reports the 65-year-old man's death and the governor's account of attempted resuscitation."
       },
       {
-        "source_id": "IVANO-FRANKIVSK-LB-2026-12-27-0935",
-        "publisher": "LB.ua, citing Ivano-Frankivsk Regional Military Administration head Svitlana Onyshchuk",
+        "source_id": "IVANO-FRANKIVSK-SUSPILNE-2026-12-27-0946",
+        "publisher": "Suspilne Ivano-Frankivsk, citing Ivano-Frankivsk Regional Military Administration head Svitlana Onyshchuk, Nadvirna community head Zinovii Andriiovych and regional administration deputy Volodymyr Babanin",
         "source_type": "news_report",
-        "published_at": "2026-12-27T09:35:00+02:00",
-        "url": "https://en.lb.ua/news/2026/12/27/56422_civilian_killed_russian_attack.html",
+        "published_at": "2026-12-27T09:46:00+02:00",
+        "url": "https://suspilne.media/amp/ivano-frankivsk/1470424-pid-cas-rankovoi-ataki-rf-na-ivano-frankivsini-zaginuv-colovik/",
         "supports": [
+          "incident_identity",
           "death_count",
-          "corroboration",
-          "victim_status"
+          "incident_date",
+          "victim_status",
+          "location"
         ],
-        "notes": "Reports the man was born in 1961 and was killed in the morning attack; attributes the report to the regional administration head."
+        "notes": "Reports the man was born in 1961, identifies him as a local resident and security guard at an enterprise in Nadvirna, and attributes the account to regional and community officials."
       }
     ],
     "last_verified_date": "2026-12-28",
@@ -23811,7 +23813,7 @@
         "source_ids": [
           "IVANO-FRANKIVSK-UKRINFORM-2026-12-27-1121",
           "IVANO-FRANKIVSK-UP-2026-12-27-1014",
-          "IVANO-FRANKIVSK-LB-2026-12-27-0935"
+          "IVANO-FRANKIVSK-SUSPILNE-2026-12-27-0946"
         ],
         "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"

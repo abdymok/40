@@ -36,3 +36,8 @@ The public minimum rises from ≥667 through Dec. 27 to ≥668 through Dec. 28 (
 - Validation: validate_fatality_ledger.py, export_fatality_ledger.py --check and check_chronology.py required.
 
 Do not call the update published until the latest GitHub Actions checks pass and the deployed Pages site is verified.
+
+
+## Subsequent correction — 28 December 2026, 05:53 Kyiv time
+
+The earlier one-death finding is superseded. In a follow-up reply to the original OVA post, acting regional administration head Mykhailo Semikin reported that rescuers had recovered the bodies of two additional people, a man and a woman, from the same Dniprovskyi-district strike. The toll is therefore three, and the search-and-rescue operation was complete. The canonical record was revised from one to three deaths, with no duplicate incident created. The separate Shevchenkivskyi-district report of a lightly injured 70-year-old woman is not part of this fatality record. Source: Zaporizhia OVA official Telegram channel, 05:53, https://t.me/zoda_gov_ua.

@@ -31,13 +31,13 @@ The Kharkiv Industrialnyi-district entry retains the final toll of one. Prelimin
 ## Source crosswalk
 
 - Vesniane: Ukrinform, 1 Oct., citing acting Mykolaiv RMA head Heorhii Reshetilov: https://www.ukrinform.net/rubric-ato/4169855-man-killed-in-russian-drone-attack-on-mykolaiv-region-this-morning.html
-- Sloviansk: Suspilne Donbas and V-variant, both citing city military administration head Vadym Liakh.
-- Marhanets: DSNS official Telegram post 76331 and Suspilne Dnipro.
-- Kyiv: Kyiv City Police Telegram post 17291 and The New Voice of Ukraine.
-- Myronivka and Skovorodynivka–Pysarivka: Kharkiv RMA head's official Telegram post 26165 and LB.ua, which distinguish the two separate deaths.
-- Kharkiv: Kharkiv Regional Prosecutor's Office official channel archive and UNN. The exact Telegram post permalink was not recovered; the official channel archive contains the statement.
-- Kushuhum and Novostepnianske: Zaporizhia RMA official post 68108 and UNN, which distinguish the two separate fatalities.
-- Velykyi Burluk: Kharkiv regional police official statement and Gromada Group Media.
+- Sloviansk: [Suspilne Donbas](https://suspilne.media/donbas/1416833-armia-rf-atakuvala-slovansk-reaktivnou-artilierieu-u-persij-den-zovtna-zaginuv-26-ricnij-colovik/) and [V-variant](https://v-variant.com.ua/rashisti-vdarili-po-sloviansku-z-rieaktivnoyi-artilieriyi-1-liudina-zaghinula-shchie-1-distala-poraniennia/), both citing city military administration head Vadym Liakh.
+- Marhanets: [DSNS official Telegram post 76331](https://t.me/dsns_telegram/76331) and [Suspilne Dnipro](https://suspilne.media/dnipro/1416681-vnaslidok-ataki-fpv-dronom-u-marganci-zaginuv-ratuvalnik-evgen-konovalov/).
+- Kyiv: [Kyiv City Police Telegram post 17291](https://t.me/gunpKyiv/17291) and [The New Voice of Ukraine](https://english.nv.ua/nation/russian-drone-strike-hits-25-story-apartment-building-in-kyiv-killing-one-50646448.html).
+- Myronivka and Skovorodynivka–Pysarivka: [Kharkiv RMA head's official Telegram post 26165](https://t.me/synegubov/26165) and [LB.ua](https://en.lb.ua/news/2026/10/02/43780_russians_kill_two_residents.html), which distinguish the two separate deaths.
+- Kharkiv: [Kharkiv Regional Prosecutor's Office official channel archive](https://t.me/s/prokuratura_kharkiv?after=30828) and [UNN](https://unn.ua/en/news/a-russian-drone-struck-a-high-rise-building-in-kharkiv-killing-2-people). The exact Telegram post permalink was not recovered; the official channel archive contains the statement.
+- Kushuhum and Novostepnianske: [Zaporizhia RMA official post 68108](https://t.me/zoda_gov_ua/68108) and [UNN](https://unn.ua/news/na-zaporizhzhi-rosiiski-fpv-drony-vbyly-dvokh-liudei), which distinguish the two separate fatalities.
+- Velykyi Burluk: [Kharkiv regional police official statement](https://hk.npu.gov.ua/news/politsiia-kharkivshchyny-u-skorboti-pid-chas-vykonannia-sluzhbovykh-oboviazkiv-zahynuv-kapitan-politsii-ihor-halinzovskyi) and [Gromada Group Media](https://gromada.group/en/news/all/kapitan-policiyi-igor-galinzovskij-zaginuv-u-velikomu-burluci-pid-chas-vikonannya-sluzhbovikh-obovyazkiv).
 
 ## Held outside the ten-record supplement
 

@@ -23152,7 +23152,7 @@
     "incident_description": "One person was killed by an FPV drone on the road between Kramatorsk and Druzhkivka on Dec. 25. Donetsk Regional Military Administration head Vadym Filashkin's Dec. 26 fatality post reported one person killed in Kramatorsk; his accompanying morning operational summary specifies the road between Kramatorsk and Druzhkivka. These are treated as two descriptions of the same fatality, not as separate deaths.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",
@@ -23182,6 +23182,38 @@
           "corroboration"
         ],
         "notes": "The Dec. 26 morning operational summary specifies that the fatal FPV strike occurred on the road between Kramatorsk and Druzhkivka. The regional fatality post published four minutes earlier reports one person killed in Kramatorsk on Dec. 25. These are reconciled as the same Dec. 25 death; no additional fatality is counted."
+      },
+      {
+        "source_id": "DON-LB-2026-12-25-1859",
+        "publisher": "LB.ua, citing Donetsk Regional Prosecutor's Office spokesperson Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-12-25T18:59:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/25/56190_russian_drone_kills_civilian.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports a 58-year-old man killed by an FPV drone on the road between Kramatorsk and Druzhkivka at 12:10 on Dec. 25, citing the regional prosecutor's office spokesperson."
+      },
+      {
+        "source_id": "DON-CENSOR-2026-12-25-2017",
+        "publisher": "Censor.NET, citing Donetsk Regional Prosecutor's Office spokesperson Anastasiia Medvedieva",
+        "source_type": "news_report",
+        "published_at": "2026-12-25T20:17:00+02:00",
+        "url": "https://censor.net/en/news/4040643/occupiers-kill-civilian-in-drone-strike-on-road-between-kramatorsk-and-druzhkivka-during-christmas",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Independently reports the 58-year-old man's death on the Kramatorsk–Druzhkivka road on Dec. 25, citing the regional prosecutor's office spokesperson."
       }
     ],
     "last_verified_date": "2026-12-28",
@@ -23191,9 +23223,12 @@
         "recorded_at": "2026-12-26T08:03:00+02:00",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update.",
+        "reason": "Added one civilian death in Kramatorsk on Dec. 25, reported in the Dec. 26 regional administration update. The two Filashkin posts describe the same person: the first gives the regional fatality total and the second specifies the Kramatorsk–Druzhkivka road. LB.ua and Censor.NET independently corroborate that a 58-year-old man was killed by an FPV drone on that road at 12:10 on Dec. 25, citing the regional prosecutor's office. The one death is counted once.",
         "source_ids": [
-          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351"
+          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-20351",
+          "DON-FILASHKIN-TELEGRAM-2026-12-26-KRAMATORSK-DRUZHKIVKA-20353",
+          "DON-LB-2026-12-25-1859",
+          "DON-CENSOR-2026-12-25-2017"
         ],
         "ledger_effective_at": "2026-12-25",
         "revision_type": "fatality_count"

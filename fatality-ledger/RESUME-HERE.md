@@ -1,6 +1,6 @@
 # Reconciliation resume marker — 28 December 2026
 
-This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The latest reconciliation is [Stage 403](STAGE-403-DEC-28-ZAPORIZHIA-FATALITY.md). The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
+This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The latest reconciliation is [Stage 404](STAGE-404-DEC-28-MORNING-PASS.md). The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
 
 ## Current reconciliation state — 28 December 2026
 

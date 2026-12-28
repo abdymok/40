@@ -1,5 +1,605 @@
 [
   {
+    "incident_id": "UA-DNE-MARGANETS-2026-10-01-FIREFIGHTER-KILLED",
+    "incident_date": "2026-10-01",
+    "location": {
+      "settlement": "Marhanets",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 44-year-old DSNS firefighter-rescuer, Yevhen Konovalov, was killed by a Russian drone in Marhanets while off duty. DSNS said he was struck in his free time; he had served for more than 20 years.",
+    "documented_deaths": 1,
+    "scope_classification": "non_combatant_emergency_personnel",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT01-MARGANETS-DSNS-2026-10-01",
+        "publisher": "State Emergency Service of Ukraine (DSNS), official website",
+        "source_type": "official_statement",
+        "published_at": "2026-10-01T12:10:00+03:00",
+        "url": "https://indcz.dsns.gov.ua/news/kontakti-pressluzbi-foto-video-na-dnipropetrovshhini-vid-rosiiskogo-fpv-drona-zaginuv-pozeznii-riatuvalnik-jevhen-konovalov",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "DSNS identifies the deceased as firefighter-rescuer Yevhen Konovalov, states he was struck in Marhanets while off duty, and confirms his death on 1 October."
+      },
+      {
+        "source_id": "OCT01-MARGANETS-SUSPILNE-2026-10-01",
+        "publisher": "Suspilne Dnipro, citing DSNS head Andrii Danyk",
+        "source_type": "news_report",
+        "published_at": "2026-10-01",
+        "url": "https://suspilne.media/dnipro/1416681-vnaslidok-ataki-fpv-dronom-u-marganci-zaginuv-ratuvalnik-evgen-konovalov/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Corroborates the firefighter's death in Marhanets on 1 October and identifies him as an off-duty DSNS rescuer."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-MARGANETS-2026-10-01-FIREFIGHTER-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT01-MARGANETS-DSNS-2026-10-01",
+          "OCT01-MARGANETS-SUSPILNE-2026-10-01"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-10-01-MLRS-ONE-KILLED",
+    "incident_date": "2026-10-01",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": null,
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 26-year-old man was killed in a Russian strike on Sloviansk on 1 October. The city military administration reported the fatality; at least 35 private houses were damaged.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "OCT01-SLOVIANSK-SUSPILNE-2026-10-01",
+        "publisher": "Suspilne Donbas, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-10-01T14:29:00+03:00",
+        "url": "https://suspilne.media/donbas/1416833-armia-rf-atakuvala-slovansk-reaktivnou-artilierieu-u-persij-den-zovtna-zaginuv-26-ricnij-colovik/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports a 26-year-old man killed in the 1 October attack on Sloviansk; cites the city military administration."
+      },
+      {
+        "source_id": "OCT01-SLOVIANSK-VVARIANT-2026-10-01",
+        "publisher": "V-variant, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-10-01T14:27:00+03:00",
+        "url": "https://v-variant.com.ua/rashisti-vdarili-po-sloviansku-z-rieaktivnoyi-artilieriyi-1-liudina-zaghinula-shchie-1-distala-poraniennia/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Independent report corroborating the 26-year-old man's death in Sloviansk on 1 October."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-10-01-MLRS-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT01-SLOVIANSK-SUSPILNE-2026-10-01",
+          "OCT01-SLOVIANSK-VVARIANT-2026-10-01"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-MYK-VESNIANE-2026-10-01-DRONE-ONE-KILLED",
+    "incident_date": "2026-10-01",
+    "location": {
+      "settlement": "Vesniane",
+      "district": "Vesniane community",
+      "region": "Mykolaiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 50-year-old man was killed in a morning Russian drone attack on the Vesniane community in Mykolaiv region. The regional administration also reported a destroyed tractor.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "OCT01-VESNIANE-UKRINFORM-2026-10-01",
+        "publisher": "Ukrinform, citing acting Mykolaiv Regional Military Administration head Heorhii Reshetilov",
+        "source_type": "news_report",
+        "published_at": "2026-10-01T09:19:00+03:00",
+        "url": "https://www.ukrinform.net/rubric-ato/4169855-man-killed-in-russian-drone-attack-on-mykolaiv-region-this-morning.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Reports a 50-year-old man killed in the morning attack on Vesniane community on 1 October; attributes the information to the acting regional administration head."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-MYK-VESNIANE-2026-10-01-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT01-VESNIANE-UKRINFORM-2026-10-01"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-MYRONIVKA-2026-10-02-DRONE-ONE-KILLED",
+    "incident_date": "2026-10-02",
+    "location": {
+      "settlement": "Near Myronivka",
+      "district": "Zolochiv community, Bohodukhiv district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 66-year-old man was killed when a Russian drone struck a civilian car on a road near Myronivka in Zolochiv community, Kharkiv region.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT02-MYRONIVKA-OVA-2026-10-02",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Syniehubov, official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-02",
+        "url": "https://t.me/synegubov/26165",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The regional administration head reported the drone strike on a civilian car near Myronivka and the death of a 66-year-old man."
+      },
+      {
+        "source_id": "OCT02-MYRONIVKA-LB-2026-10-02",
+        "publisher": "LB.ua, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-10-02T11:59:00+03:00",
+        "url": "https://en.lb.ua/news/2026/10/02/43780_russians_kill_two_residents.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the 66-year-old man killed near Myronivka and distinguishes this fatality from the separate tractor strike."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-MYRONIVKA-2026-10-02-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT02-MYRONIVKA-OVA-2026-10-02",
+          "OCT02-MYRONIVKA-LB-2026-10-02"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-SKOVORODYNIVKA-2026-10-02-TRACTOR-DRIVER-KILLED",
+    "incident_date": "2026-10-02",
+    "location": {
+      "settlement": "Skovorodynivka–Pysarivka road",
+      "district": "Zolochiv community, Bohodukhiv district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 50-year-old tractor driver was killed when a Russian drone struck a tractor travelling along the Skovorodynivka–Pysarivka road in Zolochiv community, Kharkiv region.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT02-SKOVORODYNIVKA-OVA-2026-10-02",
+        "publisher": "Kharkiv Regional Military Administration head Oleh Syniehubov, official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-02",
+        "url": "https://t.me/synegubov/26165",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "The regional administration head reported a separate drone strike on a tractor on the Skovorodynivka–Pysarivka road and confirmed the 50-year-old driver's death."
+      },
+      {
+        "source_id": "OCT02-SKOVORODYNIVKA-LB-2026-10-02",
+        "publisher": "LB.ua, citing Kharkiv Regional Military Administration head Oleh Syniehubov",
+        "source_type": "news_report",
+        "published_at": "2026-10-02T11:59:00+03:00",
+        "url": "https://en.lb.ua/news/2026/10/02/43780_russians_kill_two_residents.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the 50-year-old tractor driver killed in the separate strike on the Skovorodynivka–Pysarivka road."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-SKOVORODYNIVKA-2026-10-02-TRACTOR-DRIVER-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT02-SKOVORODYNIVKA-OVA-2026-10-02",
+          "OCT02-SKOVORODYNIVKA-LB-2026-10-02"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-KYIV-DARNYTSKYI-2026-10-02-DRONE-ONE-KILLED",
+    "incident_date": "2026-10-02",
+    "location": {
+      "settlement": "Kyiv",
+      "district": "Darnytskyi district",
+      "region": "Kyiv city",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 24-year-old woman was killed when a Russian drone struck a 25-storey residential building in Kyiv's Darnytskyi district on 2 October.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT02-DARNYTSKYI-POLICE-2026-10-02",
+        "publisher": "National Police of Ukraine, Kyiv City Police official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-02",
+        "url": "https://t.me/gunpKyiv/17291",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Police reported that officers found the body of a 24-year-old woman while inspecting the damaged residential building in Darnytskyi district."
+      },
+      {
+        "source_id": "OCT02-DARNYTSKYI-NV-2026-10-02",
+        "publisher": "The New Voice of Ukraine, citing the National Police",
+        "source_type": "news_report",
+        "published_at": "2026-10-02T09:51:00+03:00",
+        "url": "https://english.nv.ua/nation/russian-drone-strike-hits-25-story-apartment-building-in-kyiv-killing-one-50646448.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the woman's death and corroborates the police account of the residential-building strike."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-KYIV-DARNYTSKYI-2026-10-02-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT02-DARNYTSKYI-POLICE-2026-10-02",
+          "OCT02-DARNYTSKYI-NV-2026-10-02"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-KHARKIV-2026-10-04-INDUSTRIALNYI-ONE-KILLED",
+    "incident_date": "2026-10-04",
+    "location": {
+      "settlement": "Kharkiv",
+      "district": "Industrialnyi district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 42-year-old man driving near the site of a Russian strike on Kharkiv's Industrialnyi district was killed on 4 October. The regional prosecutor's office confirmed one death; earlier preliminary reports of two were corrected.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT04-KHARKIV-PROSECUTOR-2026-10-04",
+        "publisher": "Kharkiv Regional Prosecutor's Office, official Telegram channel archive",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-05",
+        "url": "https://t.me/s/prokuratura_kharkiv?after=30828",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The official channel archive includes the prosecutor's statement that the 4 October attack in Industrialnyi district killed a 42-year-old man. The exact post permalink was not recovered; the post records one death, correcting earlier preliminary reporting."
+      },
+      {
+        "source_id": "OCT04-KHARKIV-UNN-2026-10-04",
+        "publisher": "Ukrainian National News (UNN), citing Kharkiv Mayor Ihor Terekhov",
+        "source_type": "news_report",
+        "published_at": "2026-10-04T20:18:00+03:00",
+        "url": "https://unn.ua/en/news/a-russian-drone-struck-a-high-rise-building-in-kharkiv-killing-2-people",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the final revised toll of one death and explains that an earlier preliminary two-death report was corrected."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-KHARKIV-2026-10-04-INDUSTRIALNYI-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT04-KHARKIV-PROSECUTOR-2026-10-04",
+          "OCT04-KHARKIV-UNN-2026-10-04"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-VELYKYI-BURLUK-2026-10-04-POLICE-CAPTAIN-KILLED",
+    "incident_date": "2026-10-04",
+    "location": {
+      "settlement": "Velykyi Burluk",
+      "district": "Kupiansk district",
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 56-year-old police captain, Ihor Halinzovskyi, was killed when Russian drones struck an administrative building in Velykyi Burluk. He was on duty at the time. Classified as non-combatant security personnel under the project SOP.",
+    "documented_deaths": 1,
+    "scope_classification": "non_combatant_security_personnel",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT04-BURLUK-POLICE-2026-10-04",
+        "publisher": "Kharkiv Regional Police, official website",
+        "source_type": "official_statement",
+        "published_at": "2026-10-05T13:00:00+03:00",
+        "url": "https://hk.npu.gov.ua/news/politsiia-kharkivshchyny-u-skorboti-pid-chas-vykonannia-sluzhbovykh-oboviazkiv-zahynuv-kapitan-politsii-ihor-halinzovskyi",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The official police statement says Captain Ihor Halinzovskyi, aged 56, was killed while performing his duties in the 4 October drone strike on an administrative building in Velykyi Burluk."
+      },
+      {
+        "source_id": "OCT04-BURLUK-GROMADA-2026-10-04",
+        "publisher": "Gromada Group Media, reporting the official National Police statement",
+        "source_type": "news_report",
+        "published_at": "2026-10-05T13:08:00+03:00",
+        "url": "https://gromada.group/en/news/all/kapitan-policiyi-igor-galinzovskij-zaginuv-u-velikomu-burluci-pid-chas-vikonannya-sluzhbovykh-obovyazkiv",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Corroborates the police captain's death on duty in Velykyi Burluk and the 4 October event date."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-VELYKYI-BURLUK-2026-10-04-POLICE-CAPTAIN-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT04-BURLUK-POLICE-2026-10-04",
+          "OCT04-BURLUK-GROMADA-2026-10-04"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-KUSHUHUM-2026-10-04-DRONE-ONE-KILLED",
+    "incident_date": "2026-10-04",
+    "location": {
+      "settlement": "Kushuhum",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 79-year-old man was killed when a Russian drone attacked the grounds of a gardening association in Kushuhum, Zaporizhia region.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT04-KUSHUHUM-OVA-2026-10-04",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-04",
+        "url": "https://t.me/zoda_gov_ua/68108",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The regional administration head reported the fatal drone strike in Kushuhum and identified the deceased as a 79-year-old man."
+      },
+      {
+        "source_id": "OCT04-KUSHUHUM-UNN-2026-10-04",
+        "publisher": "Ukrainian National News (UNN), citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-10-04T15:29:00+03:00",
+        "url": "https://unn.ua/news/na-zaporizhzhi-rosiiski-fpv-drony-vbyly-dvokh-liudei",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the 79-year-old man killed in Kushuhum and distinguishes the separate fatality in Novostepnianske."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-KUSHUHUM-2026-10-04-DRONE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT04-KUSHUHUM-OVA-2026-10-04",
+          "OCT04-KUSHUHUM-UNN-2026-10-04"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-NOVOSTEPNIANSKE-2026-10-04-TRUCK-DRIVER-KILLED",
+    "incident_date": "2026-10-04",
+    "location": {
+      "settlement": "Novostepnianske",
+      "district": "Zaporizhia district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A truck driver was killed when a Russian drone struck a KAMAZ truck travelling through Novostepnianske, Zaporizhia region.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "OCT04-NOVOSTEPNIANSKE-OVA-2026-10-04",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-10-04",
+        "url": "https://t.me/zoda_gov_ua/68108",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The regional administration head reported the drone strike on a moving KAMAZ truck in Novostepnianske and confirmed the driver's death."
+      },
+      {
+        "source_id": "OCT04-NOVOSTEPNIANSKE-UNN-2026-10-04",
+        "publisher": "Ukrainian National News (UNN), citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-10-04T15:29:00+03:00",
+        "url": "https://unn.ua/news/na-zaporizhzhi-rosiiski-fpv-drony-vbyly-dvokh-liudei",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the truck driver's death in Novostepnianske and distinguishes the separate fatality in Kushuhum."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-NOVOSTEPNIANSKE-2026-10-04-TRUCK-DRIVER-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added to the canonical ledger on 28 December 2026 after retrospective source review of the Stage 346 external-discovery supplement. The incident is within the project's reporting period and meets the non-combatant inclusion rule. It was not included in the prior public minimum; this source-backed death is now included. See STAGE-406-OCTOBER-1-4-SUPPLEMENT-INTEGRATION.md.",
+        "source_ids": [
+          "OCT04-NOVOSTEPNIANSKE-OVA-2026-10-04",
+          "OCT04-NOVOSTEPNIANSKE-UNN-2026-10-04"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-KRAMATORSK-2026-10-05-AMBULANCE-AND-HIGHRISE",
     "incident_date": "2026-10-05",
     "location": {

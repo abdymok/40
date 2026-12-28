@@ -24711,8 +24711,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on a private house in Zaporizhia's Dniprovskyi district overnight into Dec. 28 killed a woman. The house was destroyed and neighboring homes were damaged; a fire was extinguished. Acting Zaporizhia Regional Military Administration head Mykhailo Semikin said two people might remain under the rubble while search-and-rescue operations continued. The two potentially missing people are not counted as deaths.",
-    "documented_deaths": 1,
+    "incident_description": "A Russian strike on a private house in Zaporizhia's Dniprovskyi district overnight into Dec. 28 killed three people: a woman initially reported killed, followed by a man and a woman whose bodies rescuers recovered from the rubble. The house was destroyed and neighboring homes were damaged; the fire was extinguished. Acting Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed the three deaths at 05:53 and said the search-and-rescue operation had concluded.",
+    "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
@@ -24773,6 +24773,20 @@
           "corroboration"
         ],
         "notes": "Reports the same official account: one woman killed in Dniprovskyi district, a private house destroyed and two people possibly under the rubble. This is media corroboration of the regional administration's statement, not a separate victim count."
+      },
+      {
+        "source_id": "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-0553",
+        "publisher": "Acting Head of Zaporizhia Regional Military Administration Mykhailo Semikin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28T05:53:00+02:00",
+        "url": "https://t.me/zoda_gov_ua",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "incident_identity",
+          "corroboration"
+        ],
+        "notes": "Official OVA follow-up reply at 05:53 states the death toll from the same Dniprovskyi-district strike had risen to three; rescuers recovered the bodies of one man and one woman, and the search-and-rescue operation was complete. Telegram message permalink was not supplied; channel link retained."
       }
     ],
     "last_verified_date": "2026-12-28",
@@ -24788,6 +24802,18 @@
           "ZAP-UKRINFORM-2026-12-28-0241",
           "ZAP-INTERFAX-UKRAINE-2026-12-28-0247",
           "ZAP-TSN-2026-12-28-0317"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-28-DNIPROVSKYI-PRIVATE-HOUSE-ONE-KILLED-REV-002",
+        "recorded_at": "2026-12-28",
+        "old_value": 1,
+        "new_value": 3,
+        "reason": "Revised after Zaporizhia Regional Military Administration acting head Mykhailo Semikin's 05:53 official Telegram follow-up confirmed that rescuers recovered two more bodies (a man and a woman) from the same Dniprovskyi-district strike, bringing the toll to three and concluding search and rescue. These are added to the one woman reported killed at 02:31. The separate 70-year-old woman lightly injured in Shevchenkivskyi district is not part of this incident and injuries are excluded.",
+        "source_ids": [
+          "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-0553"
         ],
         "ledger_effective_at": "2026-12-28",
         "revision_type": "fatality_count"

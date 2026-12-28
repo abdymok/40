@@ -5,7 +5,7 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 ## Current reconciliation state — 28 December 2026
 
 - Canonical file: [`incidents.json`](incidents.json).
-- **329 incident records / 724 documented deaths (D) / 948 source records / 420 revisions.** Latest incident date: Dec. 27, 2026.
+- **329 incident records / 724 documented deaths (D) / 950 source records / 420 revisions.** Latest incident date: Dec. 27, 2026.
 - **Public minimum (P): ≥667 through Dec. 27.** This is the provisional, selected-incident public minimum, not a complete national count.
 - **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 639 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
 - The 639 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.

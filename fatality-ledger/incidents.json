@@ -24819,5 +24819,50 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZHY-ZHYTOMYR-2026-12-28-TRANSPORT-INFRASTRUCTURE-ONE-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": null,
+      "district": null,
+      "region": "Zhytomyr region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian attack on a transport infrastructure facility in Zhytomyr region killed a 55-year-old man and injured another man, who was hospitalised. The fire caused by the attack was extinguished, according to Zhytomyr Regional Military Administration head Vitaliy Bunechko.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZHYTOMYR-OVA-BUNECHKO-TELEGRAM-2026-12-28-0925",
+        "publisher": "Zhytomyr Regional Military Administration, forwarding head Vitaliy Bunechko's official Telegram post",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28T09:25:00+02:00",
+        "url": "https://t.me/zhytomyrmilitaryadministration/61076",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Official regional administration post forwarded from head Vitaliy Bunechko. Confirms that a 55-year-old man was killed in an attack on a transport infrastructure facility, another man was injured and hospitalised, and the resulting fire was extinguished. No victim identity or facility name is supplied."
+      }
+    ],
+    "last_verified_date": "2026-12-28",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZHY-ZHYTOMYR-2026-12-28-TRANSPORT-INFRASTRUCTURE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-28",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one reported civilian death on the basis of the official Zhytomyr Regional Military Administration post at 09:25, forwarded from head Vitaliy Bunechko. The statement confirms the death of a 55-year-old man in an attack on a transport infrastructure facility. No source identifies the victim as military personnel; the project counts reported deaths unless identified as military. The other man was injured and hospitalised and is excluded.",
+        "source_ids": [
+          "ZHYTOMYR-OVA-BUNECHKO-TELEGRAM-2026-12-28-0925"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

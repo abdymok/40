@@ -716,5 +716,93 @@
       "title_html": "Russian attack kills man in Zaporizhia",
       "day": "2026-12-19"
     }
+  ],
+  "2026-12-21": [
+    {
+      "id": "ua-zaporizhia-2026-12-21-dsns-fire-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-zaporizhia-2026-12-21-dsns-fire-damage",
+      "title_html": "Russian attacks cause 18 fires, injure 36 in Zaporizhia",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "ua-don-sloviansk-2026-12-21-utility-workers",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-don-sloviansk-2026-12-21-utility-workers",
+      "title_html": "Russian drone strike kills three utility workers in Sloviansk",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "ua-vin-zhmerynka-2026-12-21-boy-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-vin-zhmerynka-2026-12-21-boy-killed",
+      "title_html": "Zhmerynka drone strike toll rises to two",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "ua-zaporizhia-2026-12-21-voznesenivsky-two-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-zaporizhia-2026-12-21-voznesenivsky-two-killed",
+      "title_html": "Russian strikes kill two in Zaporizhia",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "ua-don-yashnohirka-2026-12-21-woman-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-don-yashnohirka-2026-12-21-woman-killed",
+      "title_html": "Russian FPV drone kills woman in Yashnohirka",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-chernihiv-drone-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-21-chernihiv-drone-damage",
+      "title_html": "Russian drones damage homes, enterprise in Chernihiv region",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-zaporizhia-dnipro-crossings",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-21-zaporizhia-dnipro-crossings",
+      "title_html": "Russian attacks damage Zaporizhia’s Dnipro crossings, disrupting travel between banks",
+      "day": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-kyiv-municipal-transport-free",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-21-kyiv-municipal-transport-free",
+      "title_html": "Kyiv makes municipal transport free",
+      "day": "2026-12-21"
+    }
+  ],
+  "2026-12-20": [
+    {
+      "id": "ua-zaporizhia-2026-12-20-artur-avagyan",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-zaporizhia-2026-12-20-artur-avagyan",
+      "title_html": "Humanitarian worker dies after Zaporizhia airstrike",
+      "day": "2026-12-20"
+    },
+    {
+      "id": "ua-khe-berislav-2026-12-20-drone-man-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-khe-berislav-2026-12-20-drone-man-killed",
+      "title_html": "Russian drone kills man in Berislav",
+      "day": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-zaporizhia-substation-outage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-20-zaporizhia-substation-outage",
+      "title_html": "Russian strike damages substation in Zaporizhia",
+      "day": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-kyiv-holosiivskyi-drone-debris",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-20-kyiv-holosiivskyi-drone-debris",
+      "title_html": "Drone debris damages car in Kyiv",
+      "day": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-dnipropetrovsk-two-districts-damage",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-20-dnipropetrovsk-two-districts-damage",
+      "title_html": "Russian attacks hit railway and damage homes in Dnipropetrovsk region",
+      "day": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-kharkiv-osnoviansky-homes-infrastructure",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-20-kharkiv-osnoviansky-homes-infrastructure",
+      "title_html": "Russian strikes damage homes and infrastructure in Kharkiv",
+      "day": "2026-12-20"
+    }
   ]
 }

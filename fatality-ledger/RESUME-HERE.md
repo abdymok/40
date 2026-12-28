@@ -1,14 +1,14 @@
 # Reconciliation resume marker — 26 December 2026
 
-This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
+This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The latest reconciliation is [Stage 402](STAGE-402-DEC-27-REGIONAL-RECONCILIATION.md). The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
 
-## Current reconciliation state — 26 December 2026
+## Current reconciliation state — 28 December 2026
 
 - Canonical file: [`incidents.json`](incidents.json).
-- **314 incident records / 706 documented deaths (D) / 919 source records / 404 revisions.** Latest incident date: Dec. 24, 2026.
-- **Public minimum (P): ≥649 through Dec. 25.** This is the provisional, selected-incident public minimum, not a complete national count.
+- **329 incident records / 724 documented deaths (D) / 948 source records / 420 revisions.** Latest incident date: Dec. 27, 2026.
+- **Public minimum (P): ≥667 through Dec. 27.** This is the provisional, selected-incident public minimum, not a complete national count.
 - **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 621 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
-- The 621 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
+- The 639 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
 - The public minimum rose from ≥640 to ≥643 through Dec. 23 (+3) after a later audit identified one woman killed in Ukrainske community, one man killed in Dnipro, and one woman who died in hospital after a drone attack in central Kherson.
 - The public minimum then rose from ≥643 to ≥649 through Dec. 25 (+6): three Kyiv deaths retained as an unattributed citywide residual against the Patrol Police Department head's ten-death report after seven deaths already represented; one death in Bylbasivka on Dec. 23; and one each in Sloviansk and Malotaranivka on Dec. 24. Do not assign the three Kyiv residual deaths to a bridge or other facility without evidence.
 - The Dec. 22 Zaporizhia six-death aggregate is not added on top of the identified 55-year-old woman. The remaining five deaths stay outside the public minimum pending victim-level status and overlap evidence.

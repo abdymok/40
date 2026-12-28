@@ -20191,20 +20191,18 @@
     "evidence_classification": "official_and_media",
     "sources": [
       {
-        "source_id": "KIR-OVA-KROPYVNYTSKY-2026-12-16-1147",
-        "publisher": "Kirovohrad Regional Military Administration, citing head Andrii Raikovych",
+        "source_id": "KIR-OVA-KROPYVNYTSKY-2026-12-16-0538-DIRECT",
+        "publisher": "Kirovohrad Regional Military Administration, official Telegram post",
         "source_type": "official_social_post",
-        "published_at": "2026-12-16T11:47:00+02:00",
-        "url": "https://t.me/kroprada",
+        "published_at": "2026-12-16T05:38:00+02:00",
+        "url": "https://t.me/kirovogradskaoda/30560",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
-          "location",
-          "victim_status",
-          "count_revision"
+          "location"
         ],
-        "notes": "At 11:47, Raikovych reported that a child was the third person killed in the overnight attack, saying the attack had taken the lives of an entire family. The message was posted in the administration's Telegram channel."
+        "notes": "Direct official Telegram post reporting the first two people killed in the overnight attack. It does not report the later third death; the subsequent toll increase is supported by the Ukrinform report citing Raikovych."
       },
       {
         "source_id": "KIR-INTERFAX-KROPYVNYTSKY-2026-12-16-0753",
@@ -20220,9 +20218,24 @@
           "corroboration"
         ],
         "notes": "Reports two people killed in the overnight attack, damage to an industrial facility and a residential-building fire. DSNS said rescuers found the two bodies while extinguishing the fire."
+      },
+      {
+        "source_id": "KIR-UKRINFORM-KROPYVNYTSKY-2026-12-16-1219",
+        "publisher": "Ukrinform, citing Kirovohrad Regional Military Administration head Andrii Raikovych",
+        "source_type": "news_report",
+        "published_at": "2026-12-16T12:19:00+02:00",
+        "url": "https://www.ukrinform.ua/rubric-regions/4195821-u-kropivnickomu-kilkist-zertv-rosijskoi-ataki-zrosla-do-troh-zaginula-rodina-z-ditinou.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports that the death toll in the Dec. 16 Kropyvnytsky attack rose to three after a child died. It attributes the update to Raikovych and supports the third-death revision; the two initial deaths are separately supported by the direct official Telegram post and Interfax-Ukraine."
       }
     ],
-    "last_verified_date": "2026-12-16",
+    "last_verified_date": "2026-12-28",
     "revision_history": [
       {
         "revision_id": "UA-KIR-KROPYVNYTSKY-2026-12-16-RESIDENTIAL-AND-INDUSTRIAL-STRIKE-REV-001",
@@ -20231,6 +20244,7 @@
         "new_value": 2,
         "reason": "Kirovohrad Regional Military Administration head Andrii Raikovych reported two people killed in the overnight attack. The two deaths were included in the provisional public civilian minimum on Dec. 16.",
         "source_ids": [
+          "KIR-OVA-KROPYVNYTSKY-2026-12-16-0538-DIRECT",
           "KIR-INTERFAX-KROPYVNYTSKY-2026-12-16-0753"
         ],
         "ledger_effective_at": "2026-12-16",
@@ -20243,7 +20257,7 @@
         "new_value": 3,
         "reason": "Raikovych reported that a child was the third person killed, bringing the toll in the same incident to three. This raises the provisional public civilian minimum from ≥576 to ≥577.",
         "source_ids": [
-          "KIR-OVA-KROPYVNYTSKY-2026-12-16-1147"
+          "KIR-UKRINFORM-KROPYVNYTSKY-2026-12-16-1219"
         ],
         "ledger_effective_at": "2026-12-16",
         "revision_type": "fatality_count"
@@ -21180,17 +21194,17 @@
     "sources": [
       {
         "source_id": "ZAP-DSNS-2026-12-20-0026-AGGREGATE",
-        "publisher": "State Emergency Service of Ukraine (DSNS)",
-        "source_type": "official_social_post",
+        "publisher": "State Emergency Service of Ukraine (DSNS), official website",
+        "source_type": "official_statement",
         "published_at": "2026-12-20T00:26:00+02:00",
-        "url": "https://t.me/dsns_telegram",
+        "url": "https://dsns.gov.ua/news/nadzvicaini-podiyi/zaporizzia-vnaslidok-rosiiskix-aviaudariv-zaginuli-troje-liudei-shhe-20-travmovani",
         "supports": [
           "death_count",
           "count_revision",
           "incident_date",
           "location"
         ],
-        "notes": "DSNS reported three people killed and 20 injured in Russian airstrikes on Zaporizhia, with residential buildings damaged, eight passenger cars burned at two locations, and rescue operations completed. The post does not identify the victims or disaggregate the deaths by incident. Reuters separately reports two deaths on Saturday and one on Friday; the earlier Friday fatality is already recorded. Injuries are excluded."
+        "notes": "Direct official DSNS website report of the 00:26 Dec. 20 update: three people killed and 20 injured in the Dec. 19 Zaporizhia airstrikes; residential buildings damaged, eight passenger cars burned at two locations and rescue operations completed. The specific Telegram post permalink was not recovered. The report does not identify victims or disaggregate deaths by incident. Reuters separately reports two deaths on Saturday and one on Friday; the earlier Friday fatality is already recorded separately. Injuries are excluded."
       },
       {
         "source_id": "ZAP-REUTERS-2026-12-19-TWO-SATURDAY-DEATHS",
@@ -23870,17 +23884,17 @@
     "sources": [
       {
         "source_id": "KYIV-KLITSCHKO-DNIPROVSKY-DRONE-2026-12-27-1554",
-        "publisher": "Kyiv Mayor Vitali Klitschko",
+        "publisher": "Kyiv City Military Administration, forwarding Mayor Vitalii Klitschko",
         "source_type": "official_social_post",
         "published_at": "2026-12-27T15:54:00+02:00",
-        "url": "https://t.me/s/vitaliy_klitschko",
+        "url": "https://t.me/KyivCityOfficial/23963",
         "supports": [
           "incident_identity",
           "death_count",
           "incident_date",
           "location"
         ],
-        "notes": "Klitschko's official Telegram update at 15:54 on Dec. 27 reports a drone strike on a five-storey residential building in Dniprovsky district, one person killed and one injured. The supplied post text does not provide a direct message permalink or identify the deceased. The injured person is excluded from the fatality ledger."
+        "notes": "Direct Kyiv City Military Administration Telegram post forwarding Klitschko's 13:56 update: a drone struck a five-storey residential building in Dniprovskyi district; one person was found dead and one injured. The deceased is not identified; the injured person is excluded."
       }
     ],
     "last_verified_date": "2026-12-27",

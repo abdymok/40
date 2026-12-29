@@ -836,5 +836,21 @@
       "title_html": "Russian attack kills one in Dnipropetrovsk region",
       "day": "2026-12-22"
     }
+  ],
+  "2026-12-26": [
+    {
+      "id": "2026-12-26-fatality-register-reconciliation",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-26-fatality-register-reconciliation",
+      "title_html": "Fatality register reconciled through Dec. 25",
+      "day": "2026-12-26"
+    }
+  ],
+  "2026-12-23": [
+    {
+      "id": "2026-12-23-regional-source-damage-catchup",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-23-regional-source-damage-catchup",
+      "title_html": "Regional source and damage catch-up",
+      "day": "2026-12-23"
+    }
   ]
 }

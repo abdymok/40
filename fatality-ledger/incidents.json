@@ -24969,6 +24969,36 @@
           "corroboration"
         ],
         "notes": "Reports one person killed in the northern part of Izium in the Dec. 28 drone strike."
+      },
+      {
+        "source_id": "IZIUM-CENSOR-2026-12-28-2159",
+        "publisher": "Censor.NET, citing the Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:59:00+02:00",
+        "url": "https://censor.net/en/news/4041054/russians-attack-izium-with-geran-drone-46-year-old-woman-killed-two-wounded",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that the victim was a 46-year-old woman and that two other women were injured, citing the Kharkiv Regional Prosecutor's Office. Injuries are not counted."
+      },
+      {
+        "source_id": "IZIUM-LB-2026-12-28-2153",
+        "publisher": "LB.ua, citing the Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:53:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/28/56658_russian_strike_izium_kills_woman.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports that a 46-year-old woman was killed in the Dec. 28 strike, citing the regional prosecutor's office."
       }
     ],
     "last_verified_date": "2026-12-29",
@@ -24978,11 +25008,13 @@
         "recorded_at": "2026-12-29",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in the Dec. 28 strike on northern Izium. The city administration reported one fatality; Suspilne, citing the regional prosecutor's office, identifies the victim as a 46-year-old woman. Interfax-Ukraine corroborates the one-death report.",
+        "reason": "Added one civilian death in the Dec. 28 strike on northern Izium. The city administration and Suspilne report one fatality; Censor.NET and LB.ua, citing the Kharkiv Regional Prosecutor's Office, identify the victim as a 46-year-old woman. Interfax-Ukraine corroborates the one-death report. No injuries are included.",
         "source_ids": [
           "IZIUM-MVA-TELEGRAM-2026-12-28-51765",
           "IZIUM-SUSPILNE-2026-12-28-1471018",
-          "IZIUM-INTERFAX-2026-12-28-2138"
+          "IZIUM-INTERFAX-2026-12-28-2138",
+          "IZIUM-CENSOR-2026-12-28-2159",
+          "IZIUM-LB-2026-12-28-2153"
         ],
         "ledger_effective_at": "2026-12-28",
         "revision_type": "fatality_count"

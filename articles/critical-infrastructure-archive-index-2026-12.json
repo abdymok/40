@@ -804,5 +804,37 @@
       "title_html": "Russian strikes damage homes and infrastructure in Kharkiv",
       "day": "2026-12-20"
     }
+  ],
+  "2026-12-22": [
+    {
+      "id": "2026-12-22-national-power-schedules",
+      "href": "critical-infrastructure-archive-2026-12.html#2026-12-22-national-power-schedules",
+      "title_html": "Ukrenergo sets nationwide power schedules for Dec. 22",
+      "day": "2026-12-22"
+    },
+    {
+      "id": "ua-kharkiv-2026-12-22-ukrenergo-substation-missile-strike",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-kharkiv-2026-12-22-ukrenergo-substation-missile-strike",
+      "title_html": "Russian missiles hit Ukrenergo substation in Kharkiv",
+      "day": "2026-12-22"
+    },
+    {
+      "id": "ua-kremenchuk-2026-12-22-kriukiv-bridge",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-kremenchuk-2026-12-22-kriukiv-bridge",
+      "title_html": "Russian attack halts traffic on Kremenchuk bridge",
+      "day": "2026-12-22"
+    },
+    {
+      "id": "ua-zaporizhia-2026-12-22-voznesenivskyi-two-injured",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-zaporizhia-2026-12-22-voznesenivskyi-two-injured",
+      "title_html": "Russian overnight attack injures two in Zaporizhia",
+      "day": "2026-12-22"
+    },
+    {
+      "id": "ua-dn-bogdanivka-2026-12-22-one-killed",
+      "href": "critical-infrastructure-archive-2026-12.html#ua-dn-bogdanivka-2026-12-22-one-killed",
+      "title_html": "Russian attack kills one in Dnipropetrovsk region",
+      "day": "2026-12-22"
+    }
   ]
 }

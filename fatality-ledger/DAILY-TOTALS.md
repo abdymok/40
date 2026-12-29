@@ -1,6 +1,6 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 29, 2026 (updated after the 10:08 Zaporizhia OVA fatality confirmation).
+Position as of Dec. 29, 2026 (updated after the 10:25 Zaporizhia OVA fatality follow-up).
 
 This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **348 incident records and 753 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥696 through Dec. 29, 2026**. The ledger contains **997 source records and 441 revisions**; **666 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. One Dec. 29 death in Zaporizhia's Shevchenkivsky district and two in the Dniprovskyi enterprise strike add three to the public minimum. The enterprise strike wounded seven (six men and one woman); its earlier four-wounded report was superseded. Injuries and missing persons are excluded.
 

@@ -24607,10 +24607,10 @@
       "region": "Poltava region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on Kremenchuk on Dec. 27 struck a five-storey apartment building and destroyed a private house at a second location. Mayor Vitalii Maletskyi later reported one person killed and four injured. The available official post does not identify the deceased or provide further victim details.",
-    "documented_deaths": 1,
+    "incident_description": "A Russian attack on Kremenchuk on Dec. 27 struck a five-storey apartment building and a private house at a second location. The final toll was three people killed: one person died in hospital and rescuers recovered another body from the rubble after the initial fatality report. The Poltava Regional Military Administration and State Emergency Service confirmed the final toll. No victim identities are inferred.",
+    "documented_deaths": 3,
     "scope_classification": "civilian",
-    "evidence_classification": "official_only",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346",
@@ -24625,9 +24625,52 @@
           "location"
         ],
         "notes": "Mayor's official Telegram post reports one person killed and four injured in the Russian attack. The post includes video of the burning/destroyed apartment building. No age, sex or further identity details are supplied."
+      },
+      {
+        "source_id": "POL-KREMENCHUK-OVA-TELEGRAM-2026-12-28-35822",
+        "publisher": "Poltava Regional Military Administration head Vitalii Diakivnych",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/poltavskaOVA/35822",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Official follow-up raises the toll from the Dec. 27 attack to three; one person died in hospital and rescuers recovered another body from the rubble."
+      },
+      {
+        "source_id": "POL-KREMENCHUK-INTERFAX-2026-12-28-1504",
+        "publisher": "Interfax-Ukraine, citing Poltava Regional Military Administration head Vitalii Diakivnych",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T15:04:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1258725.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the official 3-death update, including one person who died in hospital and one body recovered from rubble."
+      },
+      {
+        "source_id": "POL-KREMENCHUK-RBC-2026-12-29-0005",
+        "publisher": "RBC-Ukraine, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T00:05:00+02:00",
+        "url": "https://newsukraine.rbc.ua/news/russian-december-27-attack-on-ukraine-s-kremenchuk-1798495000.html",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "corroboration"
+        ],
+        "notes": "Reports completion of search-and-rescue operations and confirms three people killed in the Dec. 27 attack."
       }
     ],
-    "last_verified_date": "2026-12-27",
+    "last_verified_date": "2026-12-29",
     "revision_history": [
       {
         "revision_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
@@ -24637,6 +24680,20 @@
         "reason": "Added one civilian death after Kremenchuk Mayor Vitalii Maletskyi reported the fatality in his official Telegram post. The same post reports four injured; injuries are excluded. The record is classified official_only because the supplied source is the mayor's statement. No victim identity details are inferred.",
         "source_ids": [
           "POL-KREMENCHUK-MALETSKYI-TELEGRAM-2026-12-27-1346"
+        ],
+        "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "UA-POL-KREMENCHUK-2026-12-27-RESIDENTIAL-STRIKE-ONE-KILLED-REV-002",
+        "recorded_at": "2026-12-28T15:04:00+02:00",
+        "old_value": 1,
+        "new_value": 3,
+        "reason": "Revised the final toll from one to three after Poltava Regional Military Administration head Vitalii Diakivnych reported that one person had died in hospital and rescuers had recovered another body from the rubble. Interfax-Ukraine reported the official update; the State Emergency Service's final rescue update, carried by RBC-Ukraine on Dec. 29, confirmed three people killed and completion of search and rescue. The earlier death remains part of the same incident; the total is three, not four.",
+        "source_ids": [
+          "POL-KREMENCHUK-OVA-TELEGRAM-2026-12-28-35822",
+          "POL-KREMENCHUK-INTERFAX-2026-12-28-1504",
+          "POL-KREMENCHUK-RBC-2026-12-29-0005"
         ],
         "ledger_effective_at": "2026-12-27",
         "revision_type": "fatality_count"
@@ -24698,6 +24755,359 @@
           "KOVEL-UNN-2026-12-27-2024"
         ],
         "ledger_effective_at": "2026-12-27",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNE-SLAVYANSKA-2026-12-28-MOTORCYCLE-STRIKE-TWO-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Slavyanska community",
+      "district": null,
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a motorcycle carrying two men in Slavyanska community on Dec. 28. Both men, aged 37 and 39, were killed, according to Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-HANZHA-TELEGRAM-2026-12-28-34318",
+        "publisher": "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/dnipropetrovskaODA/34318",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official regional summary reports two men, aged 37 and 39, killed when an FPV drone struck their motorcycle in Slavyanska community."
+      },
+      {
+        "source_id": "DNP-INTERFAX-2026-12-28-2145",
+        "publisher": "Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:45:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1258973.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports both men killed in the motorcycle strike and gives their ages as 37 and 39."
+      },
+      {
+        "source_id": "DNP-UKRINFORM-2026-12-28-2059",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T20:59:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4199707-russian-attacks-kill-two-injure-five-in-dnipropetrovsk-region.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the two men killed when an FPV drone struck a motorcycle in Slavyanska community."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-SLAVYANSKA-2026-12-28-MOTORCYCLE-STRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths in the Dec. 28 FPV-drone strike on a motorcycle in Slavyanska community. The regional administration and Interfax-Ukraine identify the two men as aged 37 and 39; Ukrinform reports the same official account.",
+        "source_ids": [
+          "DNP-OVA-HANZHA-TELEGRAM-2026-12-28-34318",
+          "DNP-INTERFAX-2026-12-28-2145",
+          "DNP-UKRINFORM-2026-12-28-2059"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-BARVINKOVE-2026-12-28-TWO-CARS-FOUR-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Barvinkove",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike hit two civilian cars travelling along a road in Barvinkove on Dec. 28. Four people inside the vehicles—three men and one woman—were killed. Private houses and an apartment building were also damaged, according to the Kharkiv Regional Prosecutor's Office.",
+    "documented_deaths": 4,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "BARVINKOVE-PROSECUTOR-TELEGRAM-2026-12-28-31793",
+        "publisher": "Kharkiv Regional Prosecutor's Office",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/prokuratura_kharkiv/31793",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official prosecutor statement: two civilian vehicles were struck; four occupants were killed, three men and one woman."
+      },
+      {
+        "source_id": "BARVINKOVE-INTERFAX-2026-12-28-1258859",
+        "publisher": "Interfax-Ukraine, citing the Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-28",
+        "url": "https://en.interfax.com.ua/news/general/1258859-amp.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports the prosecutor's four-death account for the Barvinkove strike."
+      },
+      {
+        "source_id": "BARVINKOVE-SUSPILNE-2026-12-28",
+        "publisher": "Suspilne Kharkiv, citing the Kharkiv Regional Prosecutor's Office and local authorities",
+        "source_type": "news_report",
+        "published_at": "2026-12-28",
+        "url": "https://suspilne.media/amp/kharkiv/1470958-rosiani-vdarili-po-barvinkovomu-zaginuli-cetvero-ludej-aki-ihali-u-dvoh-avtomobilah/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports four people killed while travelling in two cars; corroborates the official account."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-BARVINKOVE-2026-12-28-TWO-CARS-FOUR-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 4,
+        "reason": "Added four civilian deaths in the Dec. 28 strike on two cars in Barvinkove. The Kharkiv Regional Prosecutor's Office identifies three men and one woman killed; Interfax-Ukraine and Suspilne report the same official account. This is distinct from the two deaths in Novopavlivka community on Dec. 26.",
+        "source_ids": [
+          "BARVINKOVE-PROSECUTOR-TELEGRAM-2026-12-28-31793",
+          "BARVINKOVE-INTERFAX-2026-12-28-1258859",
+          "BARVINKOVE-SUSPILNE-2026-12-28"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KHA-IZIUM-2026-12-28-DRONE-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Izium",
+      "district": null,
+      "region": "Kharkiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck the northern part of Izium at about 19:15 on Dec. 28, killing a 46-year-old woman. The strike damaged a commercial property, a car and four private homes; a fire broke out and electricity supply was disrupted on several streets.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "IZIUM-MVA-TELEGRAM-2026-12-28-51765",
+        "publisher": "Izium City Military Administration",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/izyum_official/51765",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official statement reports one person killed in northern Izium after a strike at about 19:15."
+      },
+      {
+        "source_id": "IZIUM-SUSPILNE-2026-12-28-1471018",
+        "publisher": "Suspilne Kharkiv, citing Izium City Military Administration and Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-28",
+        "url": "https://suspilne.media/kharkiv/1471018-rosijskij-bpla-vdariv-po-izumu-odna-ludina-zaginula-e-poraneni/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports one woman, aged 46, killed in the strike and cites the city administration and regional prosecutor's office."
+      },
+      {
+        "source_id": "IZIUM-INTERFAX-2026-12-28-2138",
+        "publisher": "Interfax-Ukraine, citing Izium City Military Administration",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:38:00+02:00",
+        "url": "https://ru.interfax.com.ua/news/general/1258968-amp.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed in the northern part of Izium in the Dec. 28 drone strike."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-28-DRONE-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death in the Dec. 28 strike on northern Izium. The city administration reported one fatality; Suspilne, citing the regional prosecutor's office, identifies the victim as a 46-year-old woman. Interfax-Ukraine corroborates the one-death report.",
+        "source_ids": [
+          "IZIUM-MVA-TELEGRAM-2026-12-28-51765",
+          "IZIUM-SUSPILNE-2026-12-28-1471018",
+          "IZIUM-INTERFAX-2026-12-28-2138"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-SUM-SHOSTKA-2026-12-28-CIVILIAN-ENTERPRISE-ONE-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Shostka",
+      "district": null,
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck a civilian enterprise in Shostka on Dec. 28, killing a 48-year-old man. Rescuers recovered his body while clearing the rubble. This is separate from the two people killed at the shelter entrance elsewhere in the city.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "SHOSTKA-OVA-TELEGRAM-2026-12-28-3849",
+        "publisher": "Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/hryhorov_oleg/3849",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official follow-up: a 48-year-old man was killed in the drone strike on a civilian enterprise; rescuers recovered his body."
+      },
+      {
+        "source_id": "SHOSTKA-INTERFAX-2026-12-28-1258963",
+        "publisher": "Interfax-Ukraine, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:32:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1258963-amp.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Identifies the third Shostka fatality as a 48-year-old man killed in a separate drone strike on a civilian enterprise."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-SUM-SHOSTKA-2026-12-28-CIVILIAN-ENTERPRISE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death at a separate civilian enterprise in Shostka. The Sumy Regional Military Administration's follow-up and Interfax-Ukraine identify the victim as a 48-year-old man whose body rescuers recovered from the rubble. This is kept separate from the two deaths at the shelter entrance.",
+        "source_ids": [
+          "SHOSTKA-OVA-TELEGRAM-2026-12-28-3849",
+          "SHOSTKA-INTERFAX-2026-12-28-1258963"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-SUM-SHOSTKA-2026-12-28-SHELTER-ENTRANCE-TWO-KILLED",
+    "incident_date": "2026-12-28",
+    "location": {
+      "settlement": "Shostka",
+      "district": null,
+      "region": "Sumy region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone struck immediately outside the entrance to a shelter at a civilian infrastructure site in Shostka on Dec. 28, killing a 52-year-old woman and a 34-year-old man. This is separate from the fatal strike on a civilian enterprise elsewhere in the city.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "SHOSTKA-OVA-TELEGRAM-2026-12-28-3848",
+        "publisher": "Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/hryhorov_oleg/3848",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official update reporting the fatal drone strike at the shelter entrance in Shostka and two deaths at that site."
+      },
+      {
+        "source_id": "SHOSTKA-KYIV-INDEPENDENT-2026-12-28",
+        "publisher": "The Kyiv Independent, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T22:12:00+02:00",
+        "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports the woman, aged 52, and a man, aged 34, killed at the shelter entrance; distinguishes a third fatality in the city."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-SUM-SHOSTKA-2026-12-28-SHELTER-ENTRANCE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths at the shelter entrance in Shostka. The official regional update and Kyiv Independent identify a 52-year-old woman and a 34-year-old man; the later Interfax citywide reconciliation identifies a third fatality at a separate enterprise, so the two sites are recorded separately.",
+        "source_ids": [
+          "SHOSTKA-OVA-TELEGRAM-2026-12-28-3848",
+          "SHOSTKA-KYIV-INDEPENDENT-2026-12-28"
+        ],
+        "ledger_effective_at": "2026-12-28",
         "revision_type": "fatality_count"
       }
     ]

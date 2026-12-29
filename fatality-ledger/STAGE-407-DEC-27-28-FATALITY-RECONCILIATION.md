@@ -64,6 +64,8 @@ Izium City Military Administration reported a fatal drone strike in northern Izi
 Sources:
 - [Izium City Military Administration, Telegram post 51765](https://t.me/izyum_official/51765)
 - [Suspilne Kharkiv, Dec. 28](https://suspilne.media/kharkiv/1471018-rosijskij-bpla-vdariv-po-izumu-odna-ludina-zaginula-e-poraneni/)
+- [Censor.NET, Dec. 28, citing the regional prosecutor](https://censor.net/en/news/4041054/russians-attack-izium-with-geran-drone-46-year-old-woman-killed-two-wounded)
+- [LB.ua, Dec. 28, citing the regional prosecutor](https://en.lb.ua/news/2026/12/28/56658_russian_strike_izium_kills_woman.html)
 - [Interfax-Ukraine, Dec. 28, 21:38](https://ru.interfax.com.ua/news/general/1258968-amp.html)
 
 ## Ledger and public-minimum effect
@@ -73,12 +75,12 @@ Sources:
 | Incident records | 341 | 346 | +5 |
 | Documented deaths (D) | 738 | 750 | +12 |
 | Wholly civilian deaths | 651 | 663 | +12 |
-| Source records | 976 | 992 | +16 |
+| Source records | 976 | 994 | +18 |
 | Revisions | 433 | 439 | +6 |
 | Public minimum (P) through Dec. 28 | ≥681 | ≥693 | +12 |
 | Raw D−P difference | 57 | 57 | 0 |
 
-Five new incident records were added: Barvinkove, two separate Shostka sites, Slavyanska community and Izium. The existing Kremenchuk incident was revised from one to three deaths. Each new record has a source-backed fatality revision. Kremenchuk adds three source records; the five new records add thirteen, for sixteen source records in total.
+Five new incident records were added: Barvinkove, two separate Shostka sites, Slavyanska community and Izium. The existing Kremenchuk incident was revised from one to three deaths. Each new record has a source-backed fatality revision. Kremenchuk adds three source records; the five new records add fifteen, for eighteen source records in total.
 
 The twelve deaths were previously marked pending and were not in the ≥681 public minimum. They are now included once in both D and P. The raw difference remains 57; no balancing adjustment has been made. P remains a selected-incident public minimum, not a complete national count. The P1 v2 accepted contribution (A) remains NOT COMPUTED. The 663 wholly civilian ledger deaths must not be substituted for A.
 

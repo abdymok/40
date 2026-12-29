@@ -25112,11 +25112,11 @@
         "notes": "Official update reporting the fatal drone strike at the shelter entrance in Shostka and two deaths at that site."
       },
       {
-        "source_id": "SHOSTKA-KYIV-INDEPENDENT-2026-12-28",
-        "publisher": "The Kyiv Independent, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_id": "SHOSTKA-SUSPILNE-2026-12-28-1471003",
+        "publisher": "Suspilne Sumy, citing Sumy Regional Military Administration head Oleh Hryhorov",
         "source_type": "news_report",
-        "published_at": "2026-12-28T22:12:00+02:00",
-        "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+        "published_at": "2026-12-28",
+        "url": "https://suspilne.media/sumy/1471003-bezpilotnik-rf-vluciv-pered-vhodom-do-ukritta-u-sostci-e-zagibli-ta-poraneni/",
         "supports": [
           "death_count",
           "incident_date",
@@ -25124,7 +25124,22 @@
           "victim_status",
           "corroboration"
         ],
-        "notes": "Reports the woman, aged 52, and a man, aged 34, killed at the shelter entrance; distinguishes a third fatality in the city."
+        "notes": "Updated report distinguishes the two people killed at the shelter entrance from the third man killed at a separate civilian enterprise; identifies the shelter victims as a 52-year-old woman and a 34-year-old man."
+      },
+      {
+        "source_id": "SHOSTKA-CENSOR-2026-12-28-2152",
+        "publisher": "Censor.NET, citing Sumy Regional Military Administration head Oleh Hryhorov",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T21:52:00+02:00",
+        "url": "https://censor.net/en/news/4041036/russian-drones-attack-shostka-two-killed-others-wounded",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Updated report confirms two deaths at the shelter entrance and clarifies that the third fatality was at a separate civilian enterprise. Supports the two shelter-site deaths only."
       }
     ],
     "last_verified_date": "2026-12-29",
@@ -25134,10 +25149,11 @@
         "recorded_at": "2026-12-29",
         "old_value": null,
         "new_value": 2,
-        "reason": "Added two civilian deaths at the shelter entrance in Shostka. The official regional update and Kyiv Independent identify a 52-year-old woman and a 34-year-old man; the later Interfax citywide reconciliation identifies a third fatality at a separate enterprise, so the two sites are recorded separately.",
+        "reason": "Added two civilian deaths at the shelter entrance in Shostka. The official regional update, updated Suspilne Sumy report and Censor.NET's updated report identify a 52-year-old woman and a 34-year-old man at the shelter site. Interfax-Ukraine and the updated regional reports distinguish a third fatality — a 48-year-old man — at a separate civilian enterprise. An early Kyiv Independent report conflated the third death with the shelter strike; it is not used for site attribution.",
         "source_ids": [
           "SHOSTKA-OVA-TELEGRAM-2026-12-28-3848",
-          "SHOSTKA-KYIV-INDEPENDENT-2026-12-28"
+          "SHOSTKA-SUSPILNE-2026-12-28-1471003",
+          "SHOSTKA-CENSOR-2026-12-28-2152"
         ],
         "ledger_effective_at": "2026-12-28",
         "revision_type": "fatality_count"

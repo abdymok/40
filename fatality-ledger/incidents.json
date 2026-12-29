@@ -25322,5 +25322,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Shevchenkivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike damaged private homes in Zaporizhia's Shevchenkivsky district on Dec. 29 and caused a fire. Rescuers recovered the body of a woman from the rubble; Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed one death. A 53-year-old man was also wounded. This is separate from the same morning's strike on an enterprise in Dniprovskyi district, which wounded four men and caused a vehicle fire.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70452",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram thread",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-29T10:08:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70452",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The supplied official OVA thread excerpts report the Shevchenkivsky-district residential strike at 09:11, confirmation of one woman killed at 10:08 after her body was recovered from rubble, and a further 53-year-old man wounded at 10:25. The supplied permalink is the 10:25 follow-up; the 10:08 fatality update is included in the same source thread as supplied. The separate Dniprovskyi-district enterprise attack wounded four men and is not part of this fatality record."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Zaporizhia Regional Military Administration head Mykhailo Semikin's 10:08 follow-up confirmed that a woman had been recovered dead from rubble after the 09:11 strike on private homes in Shevchenkivsky district. The 10:25 update reported an additional 53-year-old man wounded, not another death. The four men wounded in a separate Dniprovskyi-district enterprise strike are excluded. No age or identity is inferred for the woman.",
+        "source_ids": [
+          "ZAP-OVA-SEMIKIN-2026-12-29-70452"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

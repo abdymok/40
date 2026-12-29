@@ -38,7 +38,7 @@ Sources:
 
 ### Shostka — three across two sites
 
-The Sumy Regional Military Administration's updates and Interfax-Ukraine's 21:32 report establish three deaths at two locations. Two people — a 52-year-old woman and a 34-year-old man — were killed when a drone struck immediately outside a shelter entrance at one civilian infrastructure site. A separate drone strike on a civilian enterprise killed a 48-year-old man; rescuers recovered his body while clearing rubble.
+The Sumy Regional Military Administration's updates, the updated Suspilne Sumy and Censor.NET reports, and Interfax-Ukraine's 21:32 report establish three deaths at two locations. Two people — a 52-year-old woman and a 34-year-old man — were killed when a drone struck immediately outside a shelter entrance. A separate drone strike on a civilian enterprise killed a 48-year-old man; rescuers recovered his body while clearing rubble. An early Kyiv Independent report described all three as killed at the shelter site; later official and regional reporting clarifies the two-site split, so that early location attribution is not used here.
 
 The ledger records two incidents, not one citywide aggregate: two deaths at the shelter entrance and one at the enterprise. Interfax's citywide total of three corroborates the two records and is not added again.
 
@@ -46,7 +46,8 @@ Sources:
 - [Sumy Regional Military Administration, Telegram post 3848](https://t.me/hryhorov_oleg/3848) — shelter-site fatalities
 - [Sumy Regional Military Administration, Telegram post 3849](https://t.me/hryhorov_oleg/3849) — enterprise fatality
 - [Interfax-Ukraine, Dec. 28, 21:32](https://interfax.com.ua/news/general/1258963-amp.html)
-- [The Kyiv Independent, Dec. 28](https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/)
+- [Suspilne Sumy, updated Dec. 28](https://suspilne.media/sumy/1471003-bezpilotnik-rf-vluciv-pered-vhodom-do-ukritta-u-sostci-e-zagibli-ta-poraneni/)
+- [Censor.NET, updated Dec. 28](https://censor.net/en/news/4041036/russian-drones-attack-shostka-two-killed-others-wounded)
 
 ### Slavyanska community — two
 
@@ -75,12 +76,12 @@ Sources:
 | Incident records | 341 | 346 | +5 |
 | Documented deaths (D) | 738 | 750 | +12 |
 | Wholly civilian deaths | 651 | 663 | +12 |
-| Source records | 976 | 994 | +18 |
+| Source records | 976 | 995 | +19 |
 | Revisions | 433 | 439 | +6 |
 | Public minimum (P) through Dec. 28 | ≥681 | ≥693 | +12 |
 | Raw D−P difference | 57 | 57 | 0 |
 
-Five new incident records were added: Barvinkove, two separate Shostka sites, Slavyanska community and Izium. The existing Kremenchuk incident was revised from one to three deaths. Each new record has a source-backed fatality revision. Kremenchuk adds three source records; the five new records add fifteen, for eighteen source records in total.
+Five new incident records were added: Barvinkove, two separate Shostka sites, Slavyanska community and Izium. The existing Kremenchuk incident was revised from one to three deaths. Each new record has a source-backed fatality revision. Kremenchuk adds three source records; the five new records add sixteen, for nineteen source records in total.
 
 The twelve deaths were previously marked pending and were not in the ≥681 public minimum. They are now included once in both D and P. The raw difference remains 57; no balancing adjustment has been made. P remains a selected-incident public minimum, not a complete national count. The P1 v2 accepted contribution (A) remains NOT COMPUTED. The 663 wholly civilian ledger deaths must not be substituted for A.
 

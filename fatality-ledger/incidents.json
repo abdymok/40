@@ -25368,5 +25368,51 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovskyi district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on an enterprise in Zaporizhia's Dniprovskyi district caused a vehicle fire. Zaporizhia Regional Military Administration head Mykhailo Semikin later confirmed that two men, aged 29 and 25, were killed. The wounded toll rose to seven people (six men and one woman); earlier updates had reported four wounded men. The seven-wounded figure supersedes the earlier interim count.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram updates",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-29T10:25:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70453",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official OVA follow-up confirms two men aged 29 and 25 killed in the Dniprovskyi-district enterprise strike and raises the wounded toll to seven people, six men and one woman. Earlier OVA updates reported four wounded men. The two deaths and seven injuries belong to the same enterprise attack; the injury total supersedes the earlier interim count. Related follow-up: https://t.me/zoda_gov_ua/70455."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths after Zaporizhia Regional Military Administration head Mykhailo Semikin's official Telegram updates confirmed that two men aged 29 and 25 were killed in the Dec. 29 strike on an enterprise in Dniprovskyi district. The wounded toll rose to seven (six men and one woman); the earlier report of four wounded men is superseded. The separate Shevchenkivsky residential-strike death is recorded independently. No identities are inferred.",
+        "source_ids": [
+          "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

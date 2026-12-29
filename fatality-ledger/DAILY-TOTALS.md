@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 29, 2026.
+Position as of Dec. 29, 2026 (updated after the 10:08 Zaporizhia OVA fatality confirmation).
 
-This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **346 incident records and 750 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥693 through Dec. 28, 2026**. The ledger contains **995 source records and 439 revisions**; **663 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. Injuries and missing persons are excluded.
+This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **347 incident records and 751 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥694 through Dec. 29, 2026**. The ledger contains **996 source records and 440 revisions**; **664 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. One Dec. 29 death in Zaporizhia's Shevchenkivsky district adds one to the public minimum. Injuries and missing persons are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -90,3 +90,4 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-26 | 8 | 10 |
 | 2026-12-27 | 5 | 8 |
 | 2026-12-28 | 7 | 14 |
+| 2026-12-29 | 1 | 1 |

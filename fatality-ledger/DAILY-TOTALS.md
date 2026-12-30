@@ -87,7 +87,7 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-23 | 10 | 18 |
 | 2026-12-24 | 2 | 2 |
 | 2026-12-25 | 2 | 2 |
-| 2026-12-26 | 8 | 10 |
+| 2026-12-26 | 9 | 11 |
 | 2026-12-27 | 5 | 8 |
 | 2026-12-28 | 7 | 14 |
 | 2026-12-29 | 5 | 8 |

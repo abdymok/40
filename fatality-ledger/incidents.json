@@ -25476,5 +25476,129 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DNE-SHAKHTARSKE-2026-12-29-AERIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Shakhtarske",
+      "district": "Synelnykove district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian aerial bomb struck a five-storey apartment building in Shakhtarske on Dec. 29, partially destroying the building and damaging three floors. Ten people, including a child, were rescued. A 72-year-old woman was later found dead under the rubble. Five other people were injured, three of them hospitalised. The strike also damaged the local community centre.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-HANZHA-TELEGRAM-2026-12-29-1936",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-29T19:36:00+02:00",
+        "url": "https://t.me/s/dnipropetrovskaODA?before=34344",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha confirmed that a 72-year-old woman had been killed in the Shakhtarske apartment-building strike and that her body was found under the rubble. He said the number of injured had risen to five, three hospitalised. The linked official channel archive displays the Dec. 29, 19:36 post."
+      },
+      {
+        "source_id": "DNP-UKRINFORM-SHAKHTARSKE-2026-12-29-2200",
+        "publisher": "Ukrinform, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T22:00:00+02:00",
+        "url": "https://www.ukrinform.ua/amp/rubric-regions/4200108-aviaudar-po-sahtarskomu-pid-zavalamy-budinku-viavili-tilo-zinki-kilkist-postrazdalih-zrosla-do-pati.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports the 72-year-old woman killed in the Dec. 29 aerial strike and five injured, three hospitalised."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-SHAKHTARSKE-2026-12-29-AERIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha confirmed on Dec. 29 that a 72-year-old woman had been found dead under the rubble of the apartment building struck by an aerial bomb in Shakhtarske. The death is distinct from the later-reported hospital death in Myrove community. Five other people were injured, three hospitalised; injuries are excluded.",
+        "source_ids": [
+          "DNP-OVA-HANZHA-TELEGRAM-2026-12-29-1936",
+          "DNP-UKRINFORM-SHAKHTARSKE-2026-12-29-2200"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Myrove community",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 70-year-old man was seriously injured during a Russian attack on Myrove community on Dec. 26 and was hospitalised. He died in hospital, Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha reported on Dec. 30. The death is counted against the Dec. 26 incident, not as a new Dec. 30 attack fatality.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-30T07:30:00+02:00",
+        "url": "https://t.me/s/dnipropetrovskaODA?before=34344",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha reported that a 70-year-old man had died in hospital from severe injuries sustained during the Dec. 26 attack on Myrove community. The linked official channel archive displays the Dec. 30, 07:30 post."
+      },
+      {
+        "source_id": "DNP-INTERFAX-MYROVE-2026-12-30-0924",
+        "publisher": "Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T09:24:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1259660.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports that the 70-year-old man injured in the Dec. 26 attack on Myrove community died in hospital."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Hanzha reported on Dec. 30 that a 70-year-old man had died in hospital from severe injuries sustained in the Dec. 26 attack on Myrove community. The later death is linked to the original incident and is not counted as a separate Dec. 30 attack fatality.",
+        "source_ids": [
+          "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
+          "DNP-INTERFAX-MYROVE-2026-12-30-0924"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

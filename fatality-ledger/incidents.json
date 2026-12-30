@@ -25613,7 +25613,7 @@
     "incident_description": "Russian FPV-drone attacks on Sloviansk and the nearby settlement of Myrne on Dec. 29 killed two residents of Sloviansk and injured six people across the community, according to Sloviansk City Military Administration head Vadym Liakh. The regional administration and Interfax-Ukraine reported the two deaths; LB.ua's updated regional roundup specifies that eight FPV drones struck Sloviansk and confirms two people killed there.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "DON-SLOVIANSK-LIAKH-INTERFAX-2026-12-30-0939",
@@ -25676,7 +25676,7 @@
     "incident_description": "A Russian strike on warehouse premises in Boryspil overnight on Dec. 30 killed one person and injured another. The strike caused a fire at the warehouse site and blast damage to three residential buildings, according to Kyiv Regional Military Administration head Tymur Tkachenko.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "KYI-BORYSPIL-RBC-2026-12-30-0348",

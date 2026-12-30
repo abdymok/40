@@ -25631,10 +25631,9 @@
         "notes": "Reports two people killed in Sloviansk on Dec. 29 in FPV-drone attacks, with six injured in the community."
       },
       {
-        "source_id": "DON-SLOVIANSK-LB-2026-12-30-1025",
+        "source_id": "DON-SLOVIANSK-LB-2026-12-30",
         "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
         "source_type": "news_report",
-        "published_at": "2026-12-30T10:25:00+02:00",
         "url": "https://lb.ua/society/2026/12/30/791954_rosiyani_vbili_dvoh_lyudey.html",
         "supports": [
           "incident_identity",
@@ -25657,7 +25656,7 @@
         "reason": "Added two civilian deaths after Sloviansk City Military Administration head Vadym Liakh's report, carried by Interfax-Ukraine, and LB.ua's updated report confirmed that two residents were killed in FPV-drone attacks on Dec. 29. This is a separate incident date from the Dec. 26 Sloviansk airstrikes; the two deaths are counted once.",
         "source_ids": [
           "DON-SLOVIANSK-LIAKH-INTERFAX-2026-12-30-0939",
-          "DON-SLOVIANSK-LB-2026-12-30-1025"
+          "DON-SLOVIANSK-LB-2026-12-30"
         ],
         "ledger_effective_at": "2026-12-29",
         "revision_type": "fatality_count"
@@ -25697,7 +25696,6 @@
         "source_id": "KYI-BORYSPIL-ALJAZEERA-2026-12-30",
         "publisher": "Al Jazeera, citing Kyiv Regional Military Administration head Tymur Tkachenko",
         "source_type": "news_report",
-        "published_at": "2026-12-30T00:00:00+02:00",
         "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
         "supports": [
           "incident_identity",

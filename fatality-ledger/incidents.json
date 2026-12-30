@@ -417,12 +417,12 @@
     "incident_id": "UA-KHA-VELYKYI-BURLUK-2026-10-04-POLICE-CAPTAIN-KILLED",
     "incident_date": "2026-10-04",
     "location": {
-      "settlement": "Velykyi Burluk",
+      "settlement": "Velyky Burluk",
       "district": "Kupiansk district",
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A 56-year-old police captain, Ihor Halinzovskyi, was killed when Russian drones struck an administrative building in Velykyi Burluk. He was on duty at the time. Classified as non-combatant security personnel under the project SOP.",
+    "incident_description": "A 56-year-old police captain, Ihor Halinzovskyi, was killed when Russian drones struck an administrative building in Velyky Burluk. He was on duty at the time. Classified as non-combatant security personnel under the project SOP.",
     "documented_deaths": 1,
     "scope_classification": "non_combatant_security_personnel",
     "evidence_classification": "official_and_media",
@@ -440,7 +440,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "The official police statement says Captain Ihor Halinzovskyi, aged 56, was killed while performing his duties in the 4 October drone strike on an administrative building in Velykyi Burluk."
+        "notes": "The official police statement says Captain Ihor Halinzovskyi, aged 56, was killed while performing his duties in the 4 October drone strike on an administrative building in Velyky Burluk."
       },
       {
         "source_id": "OCT04-BURLUK-GROMADA-2026-10-04",
@@ -455,7 +455,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Corroborates the police captain's death on duty in Velykyi Burluk and the 4 October event date."
+        "notes": "Corroborates the police captain's death on duty in Velyky Burluk and the 4 October event date."
       }
     ],
     "last_verified_date": "2026-12-28",
@@ -12149,7 +12149,7 @@
     "incident_date": "2026-11-17",
     "location": {
       "settlement": "Ploske",
-      "district": "Velykyi Burluk community",
+      "district": "Velyky Burluk community",
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
@@ -21272,11 +21272,11 @@
     "incident_date": "2026-12-17",
     "location": {
       "settlement": "Ploske",
-      "district": "Velykyi Burluk community, Kupiansk district",
+      "district": "Velyky Burluk community, Kupiansk district",
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian attacks on Kharkiv and eight settlements in Kharkiv region during the preceding day killed an 86-year-old man in Ploske, Velykyi Burluk community. A 66-year-old man was injured there and a 43-year-old man in Kharkiv. Private houses, cars and a warehouse were also damaged in several settlements.",
+    "incident_description": "Russian attacks on Kharkiv and eight settlements in Kharkiv region during the preceding day killed an 86-year-old man in Ploske, Velyky Burluk community. A 66-year-old man was injured there and a 43-year-old man in Kharkiv. Private houses, cars and a warehouse were also damaged in several settlements.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",

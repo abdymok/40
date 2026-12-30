@@ -25414,5 +25414,68 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike hit a student dormitory in Zaporizhia's Voznesenivsky district on Dec. 29, damaging the upper floors and starting a fire. Two women, aged 70 and 66, were killed; their bodies were recovered from the rubble. Nine other people were injured. The State Emergency Service said search and rescue operations had concluded.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "ZAP-INTERFAX-2026-12-29-1914",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T19:14:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1259494.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports the second fatality, a 66-year-old woman, recovered from the rubble; the first victim was a 70-year-old woman. Nine people were reported injured."
+      },
+      {
+        "source_id": "ZAP-UKRINFORM-2026-12-29-2146",
+        "publisher": "Ukrinform, citing the State Emergency Service in Zaporizhia region",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T21:46:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "search_completion",
+          "corroboration"
+        ],
+        "notes": "Reports search and rescue completed at the student dormitory strike site, with two people killed and nine injured."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths after Interfax-Ukraine reported the recovery of a second victim, a 66-year-old woman, and Ukrinform reported that search and rescue had concluded with two dead and nine injured. The first victim was a 70-year-old woman. Both deaths belong to the separate Dec. 29 dormitory strike in Voznesenivsky district.",
+        "source_ids": [
+          "ZAP-INTERFAX-2026-12-29-1914",
+          "ZAP-UKRINFORM-2026-12-29-2146"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

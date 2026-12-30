@@ -294,11 +294,11 @@
     "incident_date": "2026-10-02",
     "location": {
       "settlement": "Kyiv",
-      "district": "Darnytskyi district",
+      "district": "Darnytsky district",
       "region": "Kyiv city",
       "country": "Ukraine"
     },
-    "incident_description": "A 24-year-old woman was killed when a Russian drone struck a 25-storey residential building in Kyiv's Darnytskyi district on 2 October.",
+    "incident_description": "A 24-year-old woman was killed when a Russian drone struck a 25-storey residential building in Kyiv's Darnytsky district on 2 October.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -316,7 +316,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "Police reported that officers found the body of a 24-year-old woman while inspecting the damaged residential building in Darnytskyi district."
+        "notes": "Police reported that officers found the body of a 24-year-old woman while inspecting the damaged residential building in Darnytsky district."
       },
       {
         "source_id": "OCT02-DARNYTSKYI-NV-2026-10-02",
@@ -3793,7 +3793,7 @@
       },
       {
         "source_id": "SVIATOSHYNSKY-KYIVCITY-ADMIN-2026-10-21-0918",
-        "publisher": "Kyiv City Administration, via Dniprovskyi District State Administration",
+        "publisher": "Kyiv City Administration, via Dniprovsky District State Administration",
         "source_type": "official_statement",
         "published_at": "2026-10-21T09:18:00+03:00",
         "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-21-zhovtnia",
@@ -6319,11 +6319,11 @@
     "incident_date": "2026-10-29",
     "location": {
       "settlement": "Kyiv",
-      "district": "Dniprovskyi district",
+      "district": "Dniprovsky district",
       "region": "Kyiv City",
       "country": "Ukraine"
     },
-    "incident_description": "Russian ballistic missile attack on Kyiv late on Oct. 29. A man was killed in Dniprovskyi district, where missile debris fell near a residential complex and damaged a shop building. A 35-year-old woman was injured. The Kyiv City Military Administration confirmed one death at 23:48; the city prosecutor's office and police later confirmed the fatality and identified the district.",
+    "incident_description": "Russian ballistic missile attack on Kyiv late on Oct. 29. A man was killed in Dniprovsky district, where missile debris fell near a residential complex and damaged a shop building. A 35-year-old woman was injured. The Kyiv City Military Administration confirmed one death at 23:48; the city prosecutor's office and police later confirmed the fatality and identified the district.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -6366,7 +6366,7 @@
           "incident_date",
           "corroboration"
         ],
-        "notes": "Reports one person killed and one injured in the ballistic missile and drone attacks beginning on the evening of Oct. 29. Citing Kyiv Police, it locates the fatality in Dniprovskyi district."
+        "notes": "Reports one person killed and one injured in the ballistic missile and drone attacks beginning on the evening of Oct. 29. Citing Kyiv Police, it locates the fatality in Dniprovsky district."
       },
       {
         "source_id": "KYIV-BALLISTIC-REUTERS-2026-10-29",
@@ -11814,7 +11814,7 @@
           "death_count",
           "corroboration"
         ],
-        "notes": "Source identity unresolved. The linked Zaporizhia ODA Telegram post 69071 currently resolves to a Nov. 16 bridge-closure update, not a casualty update about the Khortytskyi district fatality. Do not assign a publication date or transfer a date from this unrelated post until the correct source ID is identified. https://t.me/zoda_gov_ua/69071"
+        "notes": "Source identity unresolved. The linked Zaporizhia ODA Telegram post 69071 currently resolves to a Nov. 16 bridge-closure update, not a casualty update about the Khortytsky district fatality. Do not assign a publication date or transfer a date from this unrelated post until the correct source ID is identified. https://t.me/zoda_gov_ua/69071"
       }
     ],
     "last_verified_date": "2026-11-26",
@@ -12362,7 +12362,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Acting head of the Zaporizhzhia Regional Military Administration Mykhailo Semikin reported a combined Russian attack on industrial facilities in three city districts. A man was killed in the initial update, and a woman was later confirmed killed, bringing the incident toll to two. Injuries rose from nine to 11 at 08:52 and to 18 at 09:47. Ukrainska Pravda later reported 38 injuries across the wider attack sequence, including a separate Dniprovskyi district attack two hours later; that aggregate is not used as the injury figure for this incident.",
+    "incident_description": "Acting head of the Zaporizhzhia Regional Military Administration Mykhailo Semikin reported a combined Russian attack on industrial facilities in three city districts. A man was killed in the initial update, and a woman was later confirmed killed, bringing the incident toll to two. Injuries rose from nine to 11 at 08:52 and to 18 at 09:47. Ukrainska Pravda later reported 38 injuries across the wider attack sequence, including a separate Dniprovsky district attack two hours later; that aggregate is not used as the injury figure for this incident.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -12439,7 +12439,7 @@
           "corroboration",
           "incident_identity"
         ],
-        "notes": "Reports two deaths in the combined industrial-facility attack and traces Semikin's updates from one man killed to a second woman killed. The article's 38-injury figure is an aggregate across the wider attack sequence, including a separate Dniprovskyi district attack two hours later, and is not specific to this incident."
+        "notes": "Reports two deaths in the combined industrial-facility attack and traces Semikin's updates from one man killed to a second woman killed. The article's 38-injury figure is an aggregate across the wider attack sequence, including a separate Dniprovsky district attack two hours later, and is not specific to this incident."
       }
     ],
     "last_verified_date": "2026-12-04",
@@ -15805,7 +15805,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports one person killed in the evening attack on Dniprovskyi district and says the number of injured later rose to four, citing Semikin's Telegram posts."
+        "notes": "Reports one person killed in the evening attack on Dniprovsky district and says the number of injured later rose to four, citing Semikin's Telegram posts."
       },
       {
         "source_id": "ZAP-DNIPRO-INTERFAX-2026-11-26",
@@ -17623,7 +17623,7 @@
           "incident_identity",
           "incident_date"
         ],
-        "notes": "Direct regional-administration post recovered. Semikin confirmed two deaths at the daytime Dniprovskyi district building strike; the toll was later revised to four."
+        "notes": "Direct regional-administration post recovered. Semikin confirmed two deaths at the daytime Dniprovsky district building strike; the toll was later revised to four."
       },
       {
         "source_id": "ZAP-ZAPORIZHIA-2026-12-02-SEMIKIN-4-DEATHS-69563",
@@ -23502,11 +23502,11 @@
     "incident_date": "2026-12-23",
     "location": {
       "settlement": "Zaporizhia",
-      "district": "Dniprovskyi district",
+      "district": "Dniprovsky district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on a residential building in Zaporizhia's Dniprovskyi district on Dec. 23 killed a 34-year-old woman and her two daughters, aged 11 and 13, according to the acting regional administration head. The three deaths are recorded as one incident.",
+    "incident_description": "A Russian strike on a residential building in Zaporizhia's Dniprovsky district on Dec. 23 killed a 34-year-old woman and her two daughters, aged 11 and 13, according to the acting regional administration head. The three deaths are recorded as one incident.",
     "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
@@ -23523,7 +23523,7 @@
           "victim_status",
           "location"
         ],
-        "notes": "Reports that a 34-year-old woman and her daughters, aged 11 and 13, were killed in the Dec. 23 strike in Dniprovskyi district."
+        "notes": "Reports that a 34-year-old woman and her daughters, aged 11 and 13, were killed in the Dec. 23 strike in Dniprovsky district."
       },
       {
         "source_id": "S2-ZAP-DNIPROVSKY-2026-12-23-HROMADSKE",
@@ -23548,7 +23548,7 @@
         "recorded_at": "2026-12-23T15:00:00+02:00",
         "old_value": null,
         "new_value": 3,
-        "reason": "Added three reported civilian deaths in the Dec. 23 Dniprovskyi-district residential strike, supported by two news reports.",
+        "reason": "Added three reported civilian deaths in the Dec. 23 Dniprovsky-district residential strike, supported by two news reports.",
         "source_ids": [
           "S2-ZAP-DNIPROVSKY-2026-12-23-UP",
           "S2-ZAP-DNIPROVSKY-2026-12-23-HROMADSKE"
@@ -24270,11 +24270,11 @@
     "incident_date": "2026-12-26",
     "location": {
       "settlement": "Kyiv",
-      "district": "Dniprovskyi district",
+      "district": "Dniprovsky district",
       "region": "Kyiv",
       "country": "Ukraine"
     },
-    "incident_description": "A 52-year-old man died in hospital from injuries sustained in the Russian attack on Kyiv overnight on Dec. 26. The death was reported in the Dniprovskyi district, where a strike hit a road and damaged nearby apartment buildings and an educational institution.",
+    "incident_description": "A 52-year-old man died in hospital from injuries sustained in the Russian attack on Kyiv overnight on Dec. 26. The death was reported in the Dniprovsky district, where a strike hit a road and damaged nearby apartment buildings and an educational institution.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
@@ -24293,7 +24293,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports one fatality in Kyiv's Dniprovskyi district; its police-sourced update identifies the deceased as a 52-year-old man who died in hospital from his wounds."
+        "notes": "Reports one fatality in Kyiv's Dniprovsky district; its police-sourced update identifies the deceased as a 52-year-old man who died in hospital from his wounds."
       },
       {
         "source_id": "KYIV-DNIPROVSKYI-CENSOR-2026-12-26",
@@ -24309,7 +24309,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Independently reports that a 52-year-old man died in hospital from injuries sustained in the overnight attack in Dniprovskyi district."
+        "notes": "Independently reports that a 52-year-old man died in hospital from injuries sustained in the overnight attack in Dniprovsky district."
       }
     ],
     "last_verified_date": "2026-12-26",
@@ -24319,7 +24319,7 @@
         "recorded_at": "2026-12-26",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death after Ukrinform and Censor.NET, citing Kyiv police and the State Emergency Service, reported that a 52-year-old man died in hospital from wounds sustained in the Dec. 26 attack in Dniprovskyi district.",
+        "reason": "Added one civilian death after Ukrinform and Censor.NET, citing Kyiv police and the State Emergency Service, reported that a 52-year-old man died in hospital from wounds sustained in the Dec. 26 attack in Dniprovsky district.",
         "source_ids": [
           "KYIV-DNIPROVSKYI-UKRINFORM-2026-12-26",
           "KYIV-DNIPROVSKYI-CENSOR-2026-12-26"
@@ -24334,11 +24334,11 @@
     "incident_date": "2026-12-26",
     "location": {
       "settlement": "Zaporizhia",
-      "district": "Khortytskyi district",
+      "district": "Khortytsky district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on a nine-storey apartment building in Zaporizhia's Khortytskyi district killed one man on Dec. 26. The strike caused a fire on the upper floors. The regional administration's report was carried by Ukrinform and Ukrainska Pravda.",
+    "incident_description": "A Russian strike on a nine-storey apartment building in Zaporizhia's Khortytsky district killed one man on Dec. 26. The strike caused a fire on the upper floors. The regional administration's report was carried by Ukrinform and Ukrainska Pravda.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "media_reported",
@@ -24357,7 +24357,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports that one man was killed in the Russian strike on an apartment building in Khortytskyi district on Dec. 26, citing acting regional administration head Mykhailo Semikin."
+        "notes": "Reports that one man was killed in the Russian strike on an apartment building in Khortytsky district on Dec. 26, citing acting regional administration head Mykhailo Semikin."
       },
       {
         "source_id": "ZAP-KHORTYTSKYI-UP-2026-12-26",
@@ -24373,7 +24373,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports one man killed in the Khortytskyi district apartment-building strike; its update says Semikin reported the fatality at 10:48."
+        "notes": "Reports one man killed in the Khortytsky district apartment-building strike; its update says Semikin reported the fatality at 10:48."
       }
     ],
     "last_verified_date": "2026-12-27",
@@ -24383,7 +24383,7 @@
         "recorded_at": "2026-12-27",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death in the Dec. 26 strike on a nine-storey apartment building in Zaporizhia's Khortytskyi district. The acting regional administration head's report is carried by Ukrinform and Ukrainska Pravda. No existing Dec. 26 Zaporizhia incident record was found. The death is included in the provisional public minimum under SOP section 101; no military status is reported.",
+        "reason": "Added one civilian death in the Dec. 26 strike on a nine-storey apartment building in Zaporizhia's Khortytsky district. The acting regional administration head's report is carried by Ukrinform and Ukrainska Pravda. No existing Dec. 26 Zaporizhia incident record was found. The death is included in the provisional public minimum under SOP section 101; no military status is reported.",
         "source_ids": [
           "ZAP-KHORTYTSKYI-UKRINFORM-2026-12-26",
           "ZAP-KHORTYTSKYI-UP-2026-12-26"
@@ -24494,7 +24494,7 @@
           "incident_date",
           "location"
         ],
-        "notes": "Direct Kyiv City Military Administration Telegram post forwarding Klitschko's 13:56 update: a drone struck a five-storey residential building in Dniprovskyi district; one person was found dead and one injured. The deceased is not identified; the injured person is excluded."
+        "notes": "Direct Kyiv City Military Administration Telegram post forwarding Klitschko's 13:56 update: a drone struck a five-storey residential building in Dniprovsky district; one person was found dead and one injured. The deceased is not identified; the injured person is excluded."
       }
     ],
     "last_verified_date": "2026-12-27",
@@ -25165,11 +25165,11 @@
     "incident_date": "2026-12-28",
     "location": {
       "settlement": "Zaporizhia",
-      "district": "Dniprovskyi district",
+      "district": "Dniprovsky district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on a private house in Zaporizhia's Dniprovskyi district overnight into Dec. 28 killed three people: a woman initially reported killed, followed by a man and a woman whose bodies rescuers recovered from the rubble. The house was destroyed and neighboring homes were damaged; the fire was extinguished. Acting Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed the three deaths at 05:53 and said the search-and-rescue operation had concluded.",
+    "incident_description": "A Russian strike on a private house in Zaporizhia's Dniprovsky district overnight into Dec. 28 killed three people: a woman initially reported killed, followed by a man and a woman whose bodies rescuers recovered from the rubble. The house was destroyed and neighboring homes were damaged; the fire was extinguished. Acting Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed the three deaths at 05:53 and said the search-and-rescue operation had concluded.",
     "documented_deaths": 3,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -25187,7 +25187,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "Primary official Telegram post for the Dniprovskyi-district fatality. Interfax-Ukraine cites this post for the woman killed, private house destroyed, neighboring homes damaged, fire extinguished and two people possibly under the rubble. Exact post time and victim identity were not exposed in the accessible preview."
+        "notes": "Primary official Telegram post for the Dniprovsky-district fatality. Interfax-Ukraine cites this post for the woman killed, private house destroyed, neighboring homes damaged, fire extinguished and two people possibly under the rubble. Exact post time and victim identity were not exposed in the accessible preview."
       },
       {
         "source_id": "ZAP-UKRINFORM-2026-12-28-0241",
@@ -25202,7 +25202,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports the death of a woman in Dniprovskyi district after a Russian strike destroyed a private house. Cites Semikin's official Telegram statement; two people might remain under the rubble."
+        "notes": "Reports the death of a woman in Dniprovsky district after a Russian strike destroyed a private house. Cites Semikin's official Telegram statement; two people might remain under the rubble."
       },
       {
         "source_id": "ZAP-INTERFAX-UKRAINE-2026-12-28-0247",
@@ -25216,7 +25216,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Confirms one woman killed in Dniprovskyi district and two people possibly under rubble. Separately reports a 70-year-old woman injured in Shevchenkivskyi district; that injury is a different event and is excluded from the fatality ledger."
+        "notes": "Confirms one woman killed in Dniprovsky district and two people possibly under rubble. Separately reports a 70-year-old woman injured in Shevchenkivskyi district; that injury is a different event and is excluded from the fatality ledger."
       },
       {
         "source_id": "ZAP-TSN-2026-12-28-0317",
@@ -25230,7 +25230,7 @@
           "location",
           "corroboration"
         ],
-        "notes": "Reports the same official account: one woman killed in Dniprovskyi district, a private house destroyed and two people possibly under the rubble. This is media corroboration of the regional administration's statement, not a separate victim count."
+        "notes": "Reports the same official account: one woman killed in Dniprovsky district, a private house destroyed and two people possibly under the rubble. This is media corroboration of the regional administration's statement, not a separate victim count."
       },
       {
         "source_id": "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-0553",
@@ -25244,7 +25244,7 @@
           "incident_identity",
           "corroboration"
         ],
-        "notes": "Official OVA follow-up reply at 05:53 states the death toll from the same Dniprovskyi-district strike had risen to three; rescuers recovered the bodies of one man and one woman, and the search-and-rescue operation was complete. Telegram message permalink was not supplied; channel link retained."
+        "notes": "Official OVA follow-up reply at 05:53 states the death toll from the same Dniprovsky-district strike had risen to three; rescuers recovered the bodies of one man and one woman, and the search-and-rescue operation was complete. Telegram message permalink was not supplied; channel link retained."
       }
     ],
     "last_verified_date": "2026-12-28",
@@ -25254,7 +25254,7 @@
         "recorded_at": "2026-12-28",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in the Dec. 28 overnight strike on a private house in Dniprovskyi district. The primary official source is Telegram post 70407; Ukrinform, Interfax-Ukraine and TSN report the same fatality. Interfax distinguishes a 70-year-old woman injured in a separate Shevchenkivskyi-district attack; that injury is excluded. Two people possibly under the rubble remain unlocated and are not counted as deaths; no victim age or identity is inferred.",
+        "reason": "Added one civilian death after acting Zaporizhia Regional Military Administration head Mykhailo Semikin reported that a woman was killed in the Dec. 28 overnight strike on a private house in Dniprovsky district. The primary official source is Telegram post 70407; Ukrinform, Interfax-Ukraine and TSN report the same fatality. Interfax distinguishes a 70-year-old woman injured in a separate Shevchenkivskyi-district attack; that injury is excluded. Two people possibly under the rubble remain unlocated and are not counted as deaths; no victim age or identity is inferred.",
         "source_ids": [
           "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-70407",
           "ZAP-UKRINFORM-2026-12-28-0241",
@@ -25269,7 +25269,7 @@
         "recorded_at": "2026-12-28",
         "old_value": 1,
         "new_value": 3,
-        "reason": "Revised after Zaporizhia Regional Military Administration acting head Mykhailo Semikin's 05:53 official Telegram follow-up confirmed that rescuers recovered two more bodies (a man and a woman) from the same Dniprovskyi-district strike, bringing the toll to three and concluding search and rescue. These are added to the one woman reported killed at 02:31. The separate 70-year-old woman lightly injured in Shevchenkivskyi district is not part of this incident and injuries are excluded.",
+        "reason": "Revised after Zaporizhia Regional Military Administration acting head Mykhailo Semikin's 05:53 official Telegram follow-up confirmed that rescuers recovered two more bodies (a man and a woman) from the same Dniprovsky-district strike, bringing the toll to three and concluding search and rescue. These are added to the one woman reported killed at 02:31. The separate 70-year-old woman lightly injured in Shevchenkivskyi district is not part of this incident and injuries are excluded.",
         "source_ids": [
           "ZAP-SEMIKIN-OVA-TELEGRAM-2026-12-28-0553"
         ],
@@ -25332,7 +25332,7 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike damaged private homes in Zaporizhia's Shevchenkivsky district on Dec. 29 and caused a fire. Rescuers recovered the body of a woman from the rubble; Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed one death. A 53-year-old man was also wounded. This is separate from the same morning's strike on an enterprise in Dniprovskyi district, which wounded four men and caused a vehicle fire.",
+    "incident_description": "A Russian strike damaged private homes in Zaporizhia's Shevchenkivsky district on Dec. 29 and caused a fire. Rescuers recovered the body of a woman from the rubble; Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed one death. A 53-year-old man was also wounded. This is separate from the same morning's strike on an enterprise in Dniprovsky district, which wounded four men and caused a vehicle fire.",
     "documented_deaths": 1,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -25350,7 +25350,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "The supplied official OVA thread excerpts report the Shevchenkivsky-district residential strike at 09:11, confirmation of one woman killed at 10:08 after her body was recovered from rubble, and a further 53-year-old man wounded at 10:25. The supplied permalink is the 10:25 follow-up; the 10:08 fatality update is included in the same source thread as supplied. The separate Dniprovskyi-district enterprise attack wounded four men and is not part of this fatality record."
+        "notes": "The supplied official OVA thread excerpts report the Shevchenkivsky-district residential strike at 09:11, confirmation of one woman killed at 10:08 after her body was recovered from rubble, and a further 53-year-old man wounded at 10:25. The supplied permalink is the 10:25 follow-up; the 10:08 fatality update is included in the same source thread as supplied. The separate Dniprovsky-district enterprise attack wounded four men and is not part of this fatality record."
       }
     ],
     "last_verified_date": "2026-12-29",
@@ -25360,7 +25360,7 @@
         "recorded_at": "2026-12-29",
         "old_value": null,
         "new_value": 1,
-        "reason": "Added one civilian death after Zaporizhia Regional Military Administration head Mykhailo Semikin's 10:08 follow-up confirmed that a woman had been recovered dead from rubble after the 09:11 strike on private homes in Shevchenkivsky district. The 10:25 update reported an additional 53-year-old man wounded, not another death. The four men wounded in a separate Dniprovskyi-district enterprise strike are excluded. No age or identity is inferred for the woman.",
+        "reason": "Added one civilian death after Zaporizhia Regional Military Administration head Mykhailo Semikin's 10:08 follow-up confirmed that a woman had been recovered dead from rubble after the 09:11 strike on private homes in Shevchenkivsky district. The 10:25 update reported an additional 53-year-old man wounded, not another death. The four men wounded in a separate Dniprovsky-district enterprise strike are excluded. No age or identity is inferred for the woman.",
         "source_ids": [
           "ZAP-OVA-SEMIKIN-2026-12-29-70452"
         ],
@@ -25374,11 +25374,11 @@
     "incident_date": "2026-12-29",
     "location": {
       "settlement": "Zaporizhia",
-      "district": "Dniprovskyi district",
+      "district": "Dniprovsky district",
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian strike on an enterprise in Zaporizhia's Dniprovskyi district caused a vehicle fire. Zaporizhia Regional Military Administration head Mykhailo Semikin later confirmed that two men, aged 29 and 25, were killed. The wounded toll rose to seven people (six men and one woman); earlier updates had reported four wounded men. The seven-wounded figure supersedes the earlier interim count.",
+    "incident_description": "A Russian strike on an enterprise in Zaporizhia's Dniprovsky district caused a vehicle fire. Zaporizhia Regional Military Administration head Mykhailo Semikin later confirmed that two men, aged 29 and 25, were killed. The wounded toll rose to seven people (six men and one woman); earlier updates had reported four wounded men. The seven-wounded figure supersedes the earlier interim count.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
     "evidence_classification": "official_only",
@@ -25396,7 +25396,7 @@
           "location",
           "victim_status"
         ],
-        "notes": "Official OVA follow-up confirms two men aged 29 and 25 killed in the Dniprovskyi-district enterprise strike and raises the wounded toll to seven people, six men and one woman. Earlier OVA updates reported four wounded men. The two deaths and seven injuries belong to the same enterprise attack; the injury total supersedes the earlier interim count. Related follow-up: https://t.me/zoda_gov_ua/70455."
+        "notes": "Official OVA follow-up confirms two men aged 29 and 25 killed in the Dniprovsky-district enterprise strike and raises the wounded toll to seven people, six men and one woman. Earlier OVA updates reported four wounded men. The two deaths and seven injuries belong to the same enterprise attack; the injury total supersedes the earlier interim count. Related follow-up: https://t.me/zoda_gov_ua/70455."
       }
     ],
     "last_verified_date": "2026-12-29",
@@ -25406,7 +25406,7 @@
         "recorded_at": "2026-12-29",
         "old_value": null,
         "new_value": 2,
-        "reason": "Added two civilian deaths after Zaporizhia Regional Military Administration head Mykhailo Semikin's official Telegram updates confirmed that two men aged 29 and 25 were killed in the Dec. 29 strike on an enterprise in Dniprovskyi district. The wounded toll rose to seven (six men and one woman); the earlier report of four wounded men is superseded. The separate Shevchenkivsky residential-strike death is recorded independently. No identities are inferred.",
+        "reason": "Added two civilian deaths after Zaporizhia Regional Military Administration head Mykhailo Semikin's official Telegram updates confirmed that two men aged 29 and 25 were killed in the Dec. 29 strike on an enterprise in Dniprovsky district. The wounded toll rose to seven (six men and one woman); the earlier report of four wounded men is superseded. The separate Shevchenkivsky residential-strike death is recorded independently. No identities are inferred.",
         "source_ids": [
           "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455"
         ],

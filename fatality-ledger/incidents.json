@@ -25427,7 +25427,7 @@
     "incident_description": "A Russian strike hit a student dormitory in Zaporizhia's Voznesenivsky district on Dec. 29, damaging the upper floors and starting a fire. Two women, aged 70 and 66, were killed; their bodies were recovered from the rubble. Nine other people were injured. The State Emergency Service said search and rescue operations had concluded.",
     "documented_deaths": 2,
     "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
+    "evidence_classification": "media_reported",
     "sources": [
       {
         "source_id": "ZAP-INTERFAX-2026-12-29-1914",
@@ -25455,7 +25455,6 @@
           "incident_date",
           "location",
           "victim_status",
-          "search_completion",
           "corroboration"
         ],
         "notes": "Reports search and rescue completed at the student dormitory strike site, with two people killed and nine injured."

@@ -25600,5 +25600,131 @@
         "revision_type": "fatality_count"
       }
     ]
+  },
+  {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-29-FPV-DRONE-ATTACK-TWO-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Kramatorsk district",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian FPV-drone attacks on Sloviansk and the nearby settlement of Myrne on Dec. 29 killed two residents of Sloviansk and injured six people across the community, according to Sloviansk City Military Administration head Vadym Liakh. The regional administration and Interfax-Ukraine reported the two deaths; LB.ua's updated regional roundup specifies that eight FPV drones struck Sloviansk and confirms two people killed there.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DON-SLOVIANSK-LIAKH-INTERFAX-2026-12-30-0939",
+        "publisher": "Interfax-Ukraine, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T09:39:00+02:00",
+        "url": "https://interfax.com.ua/news/general/1259664.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports two people killed in Sloviansk on Dec. 29 in FPV-drone attacks, with six injured in the community."
+      },
+      {
+        "source_id": "DON-SLOVIANSK-LB-2026-12-30-1025",
+        "publisher": "LB.ua, citing Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T10:25:00+02:00",
+        "url": "https://lb.ua/society/2026/12/30/791954_rosiyani_vbili_dvoh_lyudey.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Updated report says two Sloviansk residents were killed on Dec. 29; its detail says eight FPV drones struck Sloviansk, killing two and injuring five, while attacks elsewhere in the region injured two more."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-29-FPV-DRONE-ATTACK-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths after Sloviansk City Military Administration head Vadym Liakh's report, carried by Interfax-Ukraine, and LB.ua's updated report confirmed that two residents were killed in FPV-drone attacks on Dec. 29. This is a separate incident date from the Dec. 26 Sloviansk airstrikes; the two deaths are counted once.",
+        "source_ids": [
+          "DON-SLOVIANSK-LIAKH-INTERFAX-2026-12-30-0939",
+          "DON-SLOVIANSK-LB-2026-12-30-1025"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-KYI-BORYSPIL-2026-12-30-WAREHOUSE-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-30",
+    "location": {
+      "settlement": "Boryspil",
+      "district": "Boryspil district",
+      "region": "Kyiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on warehouse premises in Boryspil overnight on Dec. 30 killed one person and injured another. The strike caused a fire at the warehouse site and blast damage to three residential buildings, according to Kyiv Regional Military Administration head Tymur Tkachenko.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "KYI-BORYSPIL-RBC-2026-12-30-0348",
+        "publisher": "RBC-Ukraine, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T03:48:00+02:00",
+        "url": "https://www.rbc.ua/rus/news/borispoli-pislya-udaru-rf-zaginula-lyudina-1798595321.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports one person killed and one injured in a Russian strike on warehouse premises in Boryspil overnight on Dec. 30; three residential buildings were damaged."
+      },
+      {
+        "source_id": "KYI-BORYSPIL-ALJAZEERA-2026-12-30",
+        "publisher": "Al Jazeera, citing Kyiv Regional Military Administration head Tymur Tkachenko",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T00:00:00+02:00",
+        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports one person killed and another wounded in Boryspil after a Russian attack on a warehouse; three residential buildings were damaged."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-BORYSPIL-2026-12-30-WAREHOUSE-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after RBC-Ukraine and Al Jazeera, both citing Kyiv Regional Military Administration head Tymur Tkachenko, reported one person killed in the overnight Dec. 30 strike on warehouse premises in Boryspil. One additional person was injured; injuries are excluded.",
+        "source_ids": [
+          "KYI-BORYSPIL-RBC-2026-12-30-0348",
+          "KYI-BORYSPIL-ALJAZEERA-2026-12-30"
+        ],
+        "ledger_effective_at": "2026-12-30",
+        "revision_type": "fatality_count"
+      }
+    ]
   }
 ]

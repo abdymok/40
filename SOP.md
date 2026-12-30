@@ -21,7 +21,7 @@ All times are Kyiv time.
 
 ## House style
 
-These apply to all new or edited English project text. Keep source titles and direct quotations as written.
+These apply to all English project text, including update history. Keep source titles and direct quotations as written.
 
 - Never tell Peter (the user and editor) to seek shelter, take cover or go somewhere safe. Never ask whether he is sheltering. No exceptions, including during an active alert or attack.
 - The president is `Z`.

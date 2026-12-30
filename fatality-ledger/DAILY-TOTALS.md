@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 30, 2026 (updated after confirmation of two deaths in the Dec. 29 Voznesenivsky dormitory strike).
+Position as of Dec. 30, 2026 (updated after reconciliation of the Dec. 29 Sloviansk and Dec. 30 Boryspil fatalities).
 
-This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **349 incident records and 755 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥698 through Dec. 29, 2026**. The ledger contains **999 source records and 442 revisions**; **668 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. Dec. 29 adds five deaths in Zaporizhia: one in the Shevchenkivsky-district residential strike, two in the Dniprovsky-district enterprise strike and two in the Voznesenivsky-district dormitory strike. The enterprise strike wounded seven (six men and one woman); the dormitory strike wounded nine. Injuries and missing persons are excluded.
+This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **353 incident records and 760 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥703 through Dec. 30, 2026**. The ledger contains **1,007 source records and 446 revisions**; **673 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. Dec. 29 adds five deaths in Zaporizhia (one in the Shevchenkivsky-district residential strike, two in the Dniprovsky-district enterprise strike and two in the Voznesenivsky-district dormitory strike) and two in Sloviansk. Dec. 30 adds one death in Boryspil. The enterprise strike wounded seven (six men and one woman); the dormitory strike wounded nine. Injuries and missing persons are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -91,3 +91,4 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-27 | 5 | 8 |
 | 2026-12-28 | 7 | 14 |
 | 2026-12-29 | 3 | 5 |
+| 2026-12-30 | 1 | 1 |

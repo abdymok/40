@@ -1,6 +1,44 @@
 # 40 / Kyiv infrastructure chronology — publishing SOP
 
+## Read first: final days (overrides anything that conflicts)
+
+All times are Kyiv time.
+
+| When | What happens |
+| --- | --- |
+| Until Dec. 30, 23:01 | Normal public reporting |
+| Dec. 30, 23:01 | Routine public reporting ends, whether or not the ceasefire holds. Post one last update with each figure and its cutoff |
+| Dec. 30, 23:01 to Dec. 31, 23:59:59 | Extraordinary events only |
+| Dec. 31, 23:59:59 | Record formally closes. Post the closure box |
+| Jan. 1 to Jan. 13 | No continuous monitoring. One bounded reconciliation pass |
+| Jan. 14 | Publish reconciled figures, update the closure box, tag and freeze |
+
+- Do not report ceasefire violations.
+- Extraordinary means an event such as Russian use of a nuclear weapon, or an exceptionally deadly attack that could not responsibly be ignored. The editor decides.
+- Fatality figures cover events through Dec. 30, 23:01, plus any extraordinary event. Late confirmations of those deaths are added in the January pass.
+- Kyiv alert count and duration run through Dec. 31, 23:59:59. Complete them in the January pass.
+- The proposed ceasefire ends on Jan. 1 at 23:01. That is outside the record and changes nothing here.
+
 ## House style
+
+These apply to all new or edited English project text. Keep source titles and direct quotations as written.
+
+- Never tell Peter (the user and editor) to seek shelter, take cover or go somewhere safe. Never ask whether he is sheltering. No exceptions, including during an active alert or attack.
+- The president is `Z`.
+- No `yi` transliterations. The exceptions are `Kyiv` and `Kryvyi Rih`.
+- Districts: `Obolonsky`, `Kyivsky`, `Dniprovsky`, `Podilsky`, `Shevchenkivsky`, `Solomiansky`, `Darnytsky`, `Sviatoshynsky`, `Holosiivsky`, `Novokodatsky`, `Oleksandrivsky`, `Preobrazhensky`, `Voznesenivsky`.
+- Always `Zaporizhia`, never `Zaporizhzhia`.
+- People: `Maliuk`, `Syrsky`, `Koretsky`, `Vyhivsky`, `Pyshnyy`, `Drapaty`, `Synehubov`, `Zaluzhny`, `Zhelezniak`, `Sadovy`.
+- First names end in `-y`, not `-ii`: `Serhiy`, `Oleksiy`, `Yuriy`, `Andriy`. The established exception is `Andrii Tkachov`.
+- `BES` for the Bureau of Economic Security. `SAPO` for the anti-corruption prosecutor's office.
+- Currency: `UAH` with a space before the amount, and `shah` for the subunit.
+- Headlines: one line, active voice, present tense, single quotes only.
+- Straight quotation marks and apostrophes. No semicolons in published copy without an overwhelming reason.
+- Newest first. Within each day, Kyiv first. Mark regional and national entries.
+- Never change an existing anchor or record ID, even if its spelling breaks these rules. Copy IDs exactly when linking. New anchors follow these rules.
+- 'Fix it' means repair what exists, not redesign it. 'Do it' means perform the task if the tools permit.
+- In replies to Peter, never use bold.
+
 ## Project purpose, operator authority and editorial restraint
 
 This project runs through **December 31, 2026**. Its purpose is to maintain a useful, good-faith record of Russian attacks on Kyiv and critical infrastructure, while keeping a reasonable running account of reported civilian fatalities nationwide and time spent under air alerts in Kyiv. It is not expected to be perfect or exhaustive. The standard is to be accurate where the evidence permits, transparent about uncertainty and limitations, consistent in method, and willing to correct the record when better information appears.
@@ -45,16 +83,10 @@ The chronology has reached an established editorial and visual format. Treat tha
 - `ukraine@war` and `abdymok` (with the `y` rendered red where the design calls for it) are interchangeable monikers for the same body of work, not separate brands or projects.
 - `ultra-competitive survival`, `ultra-competitive ukraine-style politics`, and `spontaeneous mass combustion` are interchangeable recurring phrases or motifs. Preserve the exact wording used in a particular context.
 - Choose the moniker or motif to suit the site, page, and piece. The wording may vary across GitHub, Substack, the Google site, and individual pages. Do not impose one universal label or “standardize” these variations unless explicitly asked.
-- In factual chronology entries and related project copy, refer to the Ukrainian president as `Z`. Preserve another form only when it appears in a source title or a direct quotation.
 
 ## Headlines
 
 - Headlines must be short enough to fit on one line in the intended layout. If a headline wraps onto a second line, shorten it; never accept a two-line headline.
-
-
-- **No `yi` transliterations anywhere in project text.** For Ukrainian place names, district names and personal names, use the project's established spellings and avoid `yi` sequences introduced by mechanical transliteration. Use the preferred district forms: `Obolonsky`, `Kyivsky`, `Dniprovsky`, `Podilsky`, `Shevchenkivsky`, `Solomiansky`, `Darnytsky`, `Sviatoshynsky`, `Holosiivsky`, `Novokodatsky`, `Oleksandrivsky`, `Preobrazhensky` and `Voznesenivsky`. Write `Obolonsky district`, never `Obolonskyi district`; likewise `Voznesenivsky district`, never `Voznesenivskyi district`. The sole established exception is `Kryvyi Rih`. Apply this rule to all English-language project text, including headlines, entries, captions, dashboard text, source descriptions and update history. Preserve existing anchor IDs and fragment links when correcting visible text.
-- For Ukrainian personal names, use the project's preferred spelling rather than mechanical transliteration. Write `Andriy Sadovy`, not `Andriy Sadovyi`; write `Oleh Synehubov`, not `Syniehubov` or `Synehobov`. Preserve established exceptions such as `Andrii Tkachov`.
-- Always write `Zaporizhia`, never `Zaporizhzhia`, in all English-language project text, including headlines, chronology entries, captions, dashboard text, and update history. This is a fixed project spelling and must not be changed to match a source's transliteration.
 
 ## Images, figures, and captions
 
@@ -67,7 +99,7 @@ The chronology has reached an established editorial and visual format. Treat tha
 
 - **Firsthand Kyiv observations are primary evidence.** For the chronology, the user's direct observations from Kyiv — what they personally hear, see, photograph or experience, including sirens and other events — outrank conflicting official statements, trackers, media reports and other secondary accounts as evidence of what the user observed. Do not require outside corroboration to establish that a firsthand observation occurred.
 - Use other sources to add context, attribute claims, establish facts beyond the user's direct observation, or help reconcile details not directly observed. They do not automatically override the user's account. If a source conflicts with a firsthand observation, preserve the observation and investigate or explain the discrepancy rather than silently substituting the published account.
-- During an active alert, respect the user's established preference: do not repeat generic instructions to seek shelter or otherwise give routine safety lectures when the user is reporting events or asking for chronology/dashboard work. Stay focused on the requested task. Offer safety guidance only when the user asks for it or when a new, specific and material danger makes concise, situation-specific guidance necessary. Do not repeatedly prompt the user to confirm that they are sheltering.
+- During an alert or attack, stay on the requested task. Never tell Peter to seek shelter (see House style).
 - Keep the boundary clear between observation and inference. A firsthand report that sirens are audible establishes the user's observation and its reported time; it does not by itself establish the alert's geographic scope, cause, weapon, impact or casualties. Attribute or verify details beyond what the user directly observed.
 - Add the newest item at the top of the chronology. Preserve older entries and anchors; do not delete or silently regress earlier material.
 - Give every chronology entry a unique, stable anchor ID. Every headline-bearing entry must link to its own anchor, and all existing links to entry anchors must continue to work when entries are reordered or moved to the archive.
@@ -104,23 +136,45 @@ The chronology has reached an established editorial and visual format. Treat tha
 - Keep the visual treatment restrained: light background by default, with an optional reader-controlled dark theme; editorial typography, minimal decoration, no unnecessary cards, gradients or animation.
 - Use concise labels and avoid redundant explanatory copy.
 
+## Close-out and post-cutoff reconciliation
 
+The times and scope are in 'Read first'. The Dec. 31 cutoff ends the event window. It is not an audit deadline. Unfinished historical checks are a stated limitation, not a reason to delay closure, and may continue afterwards without reopening daily reporting.
 
-## Close-out timetable and post-cutoff reconciliation
+### Close on Dec. 31
 
-The event-recording period closes at **Dec. 31, 2026, 23:59:59 Kyiv time**. Closing the event window does not mean that all deaths or official reports for those events will already be known. Keep the chronology, archives, ledger, Method and supporting project pages online and intact.
+- If a Kyiv alert is active at 23:59:59, count only the elapsed part, mark it 'clipped at the event-window cutoff' and state that it continued.
+- State the time through which events were actually reviewed. Label every headline figure provisional.
+- Close when the gates pass, the live page shows the intended version, every added death has its audit note, every figure shows its cutoff, every open item is fixed or listed as a limitation, and the closing commit is tagged and on GitLab. Then stop.
 
-**The reporting cutoff is not an audit-completion deadline.** Dec. 31 closes the window for recording new events; it does not require every historical calculation, fatality reconciliation, source match, facility audit, dataset export or derivative visualisation to be finished. Do not divert time or electricity from timely reporting to achieve exhaustive reconciliation before the cutoff. Those historical checks may continue after the record closes, for as long as useful, without reopening daily reporting or changing the stated event window. Their unfinished state is a limitation, not a reason to delay closure.
+### Closure box
 
-- **Dec. 17–19 — immediate reconciliation.** Correct the stale running notes and footer; align the alert start date and latest interval totals; reconcile the Krasnopillia inclusion date; verify the Southern Bridge impact count; add the missing Dec. 15 Dnipro fatality entry; repair source links and resolve the Dec. 11 Kyiv car-explosion classification.
-- **Dec. 20–24 — editorial and data audit.** Move long running update notes from the chronology to the Changes page while preserving the concise current state and all evidence links. Match every counted death to a chronology entry. Begin the grouped facility audit for the full reporting period, recording duplicate-site questions and held/unresolved candidates for completion during the Dec. 29–30 pre-close checks.
-- **Dec. 28–30 — closeout.** Each day's chronology comes first. Dec. 28: one time-boxed attempt on the 1–4 October leads. Dec. 29: turn the open-items page into a limitations page. Dec. 30: one check of unconfirmed alert intervals, reopen consequential or disputed sources, look at the page on a phone and desktop, and draft the closure notice. Anything that cannot be resolved is listed as a limitation. The full facility audit, observation inventory, crosswalk, private-register exports and derivative visualisations are not conditions of closing.
-- **Dec. 31 — event cutoff.** The event window ends at **23:59:59 Kyiv time**. Record qualifying events through that instant and stop adding events after it. If a Kyiv alert is still active, include only the elapsed portion through 23:59:59, mark the interval as **clipped at the event-window cutoff**, and state that it continued beyond the observation window. Do not include later minutes or invent an all-clear time. Reconcile as far as evidence permits, state the time through which events were actually reviewed, and label every headline figure provisional. Dec. 31 is not the final figures freeze. Close when: the gates pass and the live page shows the intended version; every added death meets the fatality rules and has its audit note; every headline figure shows its own cutoff; every open item is fixed or listed as a limitation; the short closure notice is on the chronology; and the closing commit is tagged and on GitLab. Then stop.
-- **Jan. 14, 2027 — first post-close reconciliation snapshot.** No continuous monitoring from Jan. 1. Make one bounded publication pass for late deaths, confirmations and corrections concerning events up to the cutoff, with their actual source-publication and incorporation dates. Update the headline figures, run the publication gates, update the closure notice with the snapshot/freeze date, and tag the repository. If the pass cannot be made, the Dec. 31 figures stand as the frozen baseline. This is a publication milestone, not a deadline for completing the historical audit: deeper reconciliation, recalculation, source matching, facility review, export work and independent validation may continue afterwards without a fixed end date. Keep the Jan. 14 snapshot identifiable; record any later permitted correction separately and transparently.
+There is one box, at the top of the chronology. Post it at the Dec. 31 close and update the same box on Jan. 14. Keep it short and accessible. It shows:
 
-The closed-page notice must remain short. At the top of the closed page, show: the event period; the provisional public civilian minimum; the final ledger total; a concise explanation that the arithmetic difference is a comparison of datasets with different membership, not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date the figures were frozen. Do not describe the ledger total as a count of individually identified people unless its own record structure supports that wording.
+- the event period
+- the provisional public civilian minimum (not a complete national count)
+- the ledger total, without calling it a count of identified people unless the records support that
+- a note that the difference between the two compares datasets with different membership and is not a count of unidentified people
+- the Kyiv alert count and duration, with any clipping caveat
+- the date of the figures, and on Jan. 14 the freeze date
 
-The Jan. 1 closure notice must not erase chronology entries, blank the chronology, retire any project page or remove anchors. Preserve the full record and mark it closed to new events after Dec. 31. The Jan. 14 step updates that existing notice with the frozen figures and freeze date; it does not create a second closure notice. The Jan. 14 freeze applies to the published figures and snapshot; later corrections remain visible in the dated log.
+It also notes that the wider work remains at [abdymok.github.io](https://abdymok.github.io/). Never blank the chronology or remove entries, IDs, anchors, sources, archive pointers or supporting pages.
+
+### January pass and freeze
+
+- Make one bounded pass for late deaths, confirmations and corrections about events within scope. Record actual publication and incorporation dates. Do not add events after the cutoff.
+- On Jan. 14, update figures and the closure box, run the gates, verify the live page on desktop and mobile where possible, tag and freeze.
+- If the pass cannot be made, the Dec. 31 figures stand as the frozen baseline.
+- After the pass, remove the daily alert-snapshot and nightly backup schedules. Backup on push stays.
+
+### Corrections after the Jan. 14 freeze
+
+> The event record closed on 31 December 2026. The first post-close publication snapshot is reconciled and frozen on 14 January 2027. That snapshot does not end internal historical audit work: calculations, source matching, dataset reconciliation and validation may continue indefinitely, but they do not reopen daily reporting or silently alter the frozen release. Until 31 March 2027, factual errors supported by evidence may be corrected in a dated log, at most once a month. We do not monitor for new material. After 31 March, published changes are limited to serious factual error, safety, privacy or legal need. Later audit findings that do not meet the correction policy may be documented as audit notes without changing the frozen figures.
+
+These limits apply only after the freeze, not to the January pass.
+
+- A correction shows that something published is wrong: a duplicate, misattribution, wrong date, place, status or name, or a broken key link replaceable by a preserved copy.
+- New reporting is not added: later events, detail that changes no published fact, or work to fill a declared gap.
+- Log each correction in `articles/changes.html` with old value, new value and source. Leave the tagged frozen version unchanged and put a short note beside any affected headline figure.
 
 ## Dataset releases and derived visualisations
 
@@ -157,28 +211,6 @@ For material fatality additions, exclusions and corrections, also add a concise 
 A displayed cutoff is a factual claim about the scope of the review, not a target timestamp. Do not stamp a page, dashboard, dataset or visualisation with a cutoff until the operator has checked the complete event period and relevant reports available by that cutoff. For an opening snapshot at 00:01 Kyiv time, this includes the full preceding calendar day, relevant late reports and corrections published by 00:01. If the review is incomplete, state the actual date and time reconciled and align all dependent outputs to that real cutoff; never backdate or retain a target cutoff merely because it was planned.
 
 Keep four times distinct wherever they matter: event time, source publication/report time, project incorporation time and publication cutoff. A source published after a cutoff about an earlier event belongs in a later correction/update, with its actual publication and incorporation dates preserved.
-
-## Closure notice and frozen page
-
-The event-recording window ends at **Dec. 31, 2026, 23:59:59 Kyiv time**. This closes the period for new events; it does not mean the figures are complete on Dec. 31.
-
-- From Jan. 1, hold evidence about in-period events for the single Jan. 14 pass. Do not add events that occurred after the cutoff.
-- On Jan. 14, publish any reconciled figures, tag the repository and freeze the page.
-- At the top of the closed chronology page, place one short, accessible HTML summary box containing: the observation period; the provisional public civilian minimum; the ledger total; a brief explanation that their arithmetic difference compares datasets with different membership and is not a count of unidentified people; the Kyiv alert count and cumulative duration; and the date frozen.
-- The summary box is not a replacement for the chronology. Keep the complete chronology, all entries, IDs, anchors, source links and archive pointers on the page. Mark the event record closed after Dec. 31, but do not blank the chronology, remove entries, strip evidence, or retire the page.
-- Preserve the monthly archives, ledger, Method, Changes, illustrations and all supporting project pages. The closure notice should make clear that the wider body of work remains at [abdymok.github.io](https://abdymok.github.io/), including the chronology, the Black Square, Kyiv, interrupted, the Ladder, Audio Archive and others.
-- If a Kyiv air alert remains active at the Dec. 31 cutoff, count only the portion through 23:59:59, label the interval as clipped and state that it continued beyond the observation window. The alert total and duration are frozen with that explicit caveat.
-- Label the civilian figure as a **provisional minimum**, not a complete national count. State the ledger's own unit and scope accurately; do not describe the ledger total as individually identified people unless its record structure supports that wording.
-- Before freezing, verify the final dashboard values and cutoff, the summary box, all links and anchors, the archive and evidence files, and the rendered page on desktop and mobile. Run the publication gates. Verify the deployment and the live page after publication.
-
-### Post-close corrections
-
-> The event record closed on 31 December 2026. The first post-close publication snapshot is reconciled and frozen on 14 January 2027. That snapshot does not end internal historical audit work: calculations, source matching, dataset reconciliation and validation may continue indefinitely, but they do not reopen daily reporting or silently alter the frozen release. Until 31 March 2027, factual errors supported by evidence may be corrected in a dated log, at most once a month. We do not monitor for new material. After 31 March, published changes are limited to serious factual error, safety, privacy or legal need. Later audit findings that do not meet the correction policy may be documented as audit notes without changing the frozen figures.
-
-- A correction shows that something published about an in-period event is wrong: a duplicate, a misattribution, a wrong date, place or status, a name, or a broken link to key evidence that can be replaced by a preserved copy.
-- New reporting (events after the cutoff, detail that changes no published fact, or work to fill a declared gap) is not added.
-- After the freeze, log each correction in `articles/changes.html` with the old value, corrected value and source. Leave the tagged frozen version unchanged and put a short correction note beside any affected headline figure.
-- After the Jan. 14 pass, remove the daily alert-snapshot and nightly backup schedules. Backup on push stays.
 
 ## Fatality validation before editing HTML
 
@@ -227,7 +259,6 @@ The inclusion test is: **traceable evidence of a death + identifiable incident +
 - Keep status labels at least 12px, captions at least 13px and entry body text at 17px. The main chronology and archive prose use a 34em measure, defined once by `--measure` in `articles/chronology-shared.css`; do not widen ordinary entry paragraphs when adjusting headlines, metadata, sources or media. Dashboard labels are status labels. Navigation month labels are the sole size exception and may be smaller where needed to fit the jump strip. Source links should be compact and one per line.
 - Keep CSS declarations consolidated. Avoid duplicate base and dashboard rules that can silently override the approved layout.
 - The GitHub Pages workflow (`.github/workflows/pages.yml`) publishes the committed chronology HTML as-is; it does not rewrite the reporting-period cutoff or the `Updated` stamp during the build. Keep those values accurate in source. Before Jekyll it runs the publication gates listed under Publishing authority and safeguards. `scripts/check_chronology.py` reads the latest dated entry from `article.chronology-entry` elements with date-prefixed IDs, so preserve that class and ID form. It gates on required pages, duplicate IDs, broken local fragments, missing dated entries and broken or malformed archive indexes and pointers. It warns on page size, pointer counts and headings, the reporting-period subtitle, JSON-LD `dateModified` and the visible `Updated` stamp.
-
 
 ## Final closeout handover log
 

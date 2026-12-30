@@ -1,14 +1,14 @@
 # Reconciliation resume marker — 30 December 2026
 
-This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The latest reconciliation is [Stage 410](STAGE-410-DEC-29-VOZNESENIVSKY-DORMITORY-FATALITIES.md); the preceding enterprise-strike reconciliation is [Stage 409](STAGE-409-DEC-29-ZAPORIZHIA-ENTERPRISE-FATALITIES.md); the preceding Zaporizhia residential-strike entry is [Stage 408](STAGE-408-DEC-29-ZAPORIZHIA-FATALITY.md); the preceding reconciliation is [Stage 407](STAGE-407-DEC-27-28-FATALITY-RECONCILIATION.md). The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
+This is the current handover for the `main` branch. It is a data-state marker, not a numbered Stage checkpoint. The latest reconciliation is [Stage 411](STAGE-411-DEC-29-SLOVIANSK-DEC-30-BORYSPIL.md); the preceding reconciliation is [Stage 410](STAGE-410-DEC-29-VOZNESENIVSKY-DORMITORY-FATALITIES.md); the preceding enterprise-strike reconciliation is [Stage 409](STAGE-409-DEC-29-ZAPORIZHIA-ENTERPRISE-FATALITIES.md); the preceding Zaporizhia residential-strike entry is [Stage 408](STAGE-408-DEC-29-ZAPORIZHIA-FATALITY.md); the preceding reconciliation is [Stage 407](STAGE-407-DEC-27-28-FATALITY-RECONCILIATION.md). The former Dec. 5 marker is preserved at [RESUME-2026-12-05-ARCHIVE.md](RESUME-2026-12-05-ARCHIVE.md). The detailed Dec. 23 case reconciliation remains in [Stage 398](STAGE-398-DEC-23-FATALITY-RECONCILIATION.md); the Dec. 25 reconciliation is summarized in the current [ledger README](README.md) and [Method page](../method/).
 
 ## Current reconciliation state — 30 December 2026
 
 - Canonical file: [`incidents.json`](incidents.json).
-- **349 incident records / 755 documented deaths (D) / 999 source records / 442 revisions.** Latest incident date: Dec. 29, 2026.
-- **Public minimum (P): ≥698 through Dec. 29.** This is the provisional, selected-incident public minimum, not a complete national count.
+- **353 incident records / 760 documented deaths (D) / 1,007 source records / 446 revisions.** Latest incident date: Dec. 30, 2026.
+- **Public minimum (P): ≥703 through Dec. 30.** This is the provisional, selected-incident public minimum, not a complete national count.
 - **P1 v2 accepted contribution (A): NOT COMPUTED.** Do not relabel the 668 deaths in records classed wholly civilian as A. The v2 sidecar and explicit quantity allocations have not been completed. Keep D, A and P separate.
-- The 668 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
+- The 673 deaths in wholly civilian records are a descriptive ledger subset. Eight deaths remain unresolved as to civilian status in three records, including the five residual deaths in the Dec. 22 Zaporizhia aggregate.
 - Dec. 27–28 fatality reconciliation completed on Dec. 29; the Dec. 29 Zaporizhia Shevchenkivsky residential strike, Dniprovsky enterprise strike and Voznesenivsky dormitory strike add five confirmed civilian deaths (+5 to P and D); the separate Dniprovskyi enterprise strike adds two (+2 to P and D). The separate Dniprovskyi enterprise strike wounded four men; injuries are excluded. See Stage 408. Dec. 27–28 fatality reconciliation: revised Kremenchuk from one to three deaths; added four in Barvinkove, three in Shostka across two sites, two in Slavyanska community and one in Izium. These 12 deaths raise P from ≥681 to ≥693 and D from 738 to 750; the three Dec. 29 Zaporizhia deaths raise P to ≥696 and D to 753; the raw D−P difference remains 57. The four Dec. 28 events are distinct from earlier Novopavlivka, Sloviansk and other records. No injuries or missing persons were added.
 - Ten source-backed deaths from Oct. 1–4 were added from the Stage 346 external-discovery supplement on Dec. 28; eight are civilian and two are non-combatant public-service personnel. This increases P by ten. The opening Oct. 1–10 period remains incomplete.
 - The public minimum rose from ≥640 to ≥643 through Dec. 23 (+3) after a later audit identified one woman killed in Ukrainske community, one man killed in Dnipro, and one woman who died in hospital after a drone attack in central Kherson.
@@ -200,6 +200,12 @@ This is the current handover for the `main` branch. It is a data-state marker, n
 - The 50-death arithmetic difference is a net comparison between datasets with different membership. It does not identify 50 specific people.
 - The v1.0.3 review release is immutable and pinned to 241 incidents / 567 deaths / 751 sources / 318 revisions. It is not the current main ledger.
 - PR #196 remains a conflicting draft. Do not merge or force-push it until the divergent records are reconciled.
+
+## Latest additions — 30 December
+
+- Added two civilian deaths in Sloviansk on Dec. 29 after Interfax-Ukraine and LB.ua reports. These are separate from the Dec. 26 Sloviansk airstrikes.
+- Added one civilian death in Boryspil on Dec. 30 after RBC-Ukraine and Al Jazeera reports, both citing Kyiv Regional Military Administration head Tymur Tkachenko.
+- Totals: 353 records, 760 documented deaths, 1,007 source records, 446 revisions, 673 wholly civilian deaths; public minimum ≥703 through Dec. 30. D−P remains 57.
 
 ## Validation
 

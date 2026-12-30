@@ -9,7 +9,7 @@
 ### Sloviansk — 29 December
 
 - [Interfax-Ukraine, 30 December, 09:39](https://interfax.com.ua/news/general/1259664.html): reports two people killed in Sloviansk on Dec. 29 in FPV-drone attacks, with six injured in the community, citing Sloviansk City Military Administration head Vadym Liakh.
-- [LB.ua, 30 December, 10:25](https://lb.ua/society/2026/12/30/791954_rosiyani_vbili_dvoh_lyudey.html): confirms two Sloviansk residents killed on Dec. 29; its updated report says eight FPV drones struck Sloviansk, killing two and injuring five, with attacks elsewhere in the region causing two further injuries.
+- [LB.ua, 30 December](https://lb.ua/society/2026/12/30/791954_rosiyani_vbili_dvoh_lyudey.html): confirms two Sloviansk residents killed on Dec. 29; its updated report says eight FPV drones struck Sloviansk, killing two and injuring five, with attacks elsewhere in the region causing two further injuries.
 - **Incident ID:** `UA-DON-SLOVIANSK-2026-12-29-FPV-DRONE-ATTACK-TWO-KILLED`
 - **Documented deaths:** 2, civilian.
 - The date is Dec. 29, not Dec. 26 or 27. The record is distinct from the morning and evening Dec. 26 Sloviansk airstrikes and from the one-person Dec. 24 Sloviansk fatality.

@@ -9,7 +9,7 @@ This is the updated combined public snapshot. The 23 December directory is retai
 | File | One row is | Rows |
 |---|---|---:|
 | reported-fatalities.csv | a fatal incident or a separately reported residual toll | 338 |
-| physical-damage-observations.csv | one reported observation, including grouped chronology entries | 1012 |
+| physical-damage-observations.csv | one reported observation, including grouped chronology entries | 998 |
 
 Both files are UTF-8 CSV. Multiple source URLs in one cell are separated by ` | `. Blank or "not stated" fields mean the available source did not establish the value.
 
@@ -21,7 +21,7 @@ The canonical ledger is the source for the added rows. Where the canonical ledge
 
 ## Physical damage
 
-The 956 observations in the 23 December snapshot are retained. Additional observations are drawn from chronology entries dated 24–30 December that explicitly describe physical damage. The new rows preserve the chronology's wording and source links and are marked `held for review`: several entries group multiple affected assets or locations, and have not been independently disaggregated against the private observation register. They should not be treated as a count of unique sites, facilities or attacks.
+The 956 observations in the 23 December snapshot are retained. 42 additional observations are drawn from chronology entries dated 24–30 December that explicitly describe physical damage. The new rows preserve the chronology's wording and source links and are marked `held for review`: several entries group multiple affected assets or locations, and have not been independently disaggregated against the private observation register. They should not be treated as a count of unique sites, facilities or attacks.
 
 Service interruptions alone are not physical-damage observations. A report of a strike or threat without a specific physical-damage description is not counted as confirmed damage. The chronology can describe both physical damage and service effects; only the former is represented in this CSV.
 

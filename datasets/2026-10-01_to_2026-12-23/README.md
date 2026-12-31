@@ -8,7 +8,6 @@ Correction, 23 December 2026: the National Opera fatality and 107 Kyiv-city dama
 
 These are documented, reported records. They are not a complete account of what happened and are not an independently verified national census.
 
-Kyiv city has a separate recap, calculated from the two release CSVs: [Kyiv city recap](../../articles/kyiv-city-recap-2026-12-23.html).
 
 ## Files
 

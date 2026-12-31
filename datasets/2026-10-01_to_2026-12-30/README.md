@@ -15,7 +15,7 @@ Both files are UTF-8 CSV. Multiple source URLs in one cell are separated by ` | 
 
 ## Fatalities
 
-The fatality file preserves the 23 December public snapshot and adds incident records dated 24–30 December from the canonical fatality ledger. It contains 743 documented deaths in 338 records, of which 658 are classified as civilian in the public CSV. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
+The fatality file preserves the 23 December public snapshot and adds incident records dated 24–30 December from the canonical fatality ledger. It contains 760 documented deaths in 353 records, of which 673 are classified as civilian in wholly civilian records. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
 
 The canonical ledger is the source for the added rows. Where the canonical ledger's scope classification is not a settled civilian classification, the public row is not silently described as civilian.
 

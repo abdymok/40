@@ -6,7 +6,7 @@ Updated 31 December 2026. The latest combined public release is the dated snapsh
 
 For the latest combined 30 December release, use these two snapshot files:
 
-1. [Reported fatalities](2026-10-01_to_2026-12-30/reported-fatalities.csv) — 338 incident or residual records.
+1. [Reported fatalities](2026-10-01_to_2026-12-30/reported-fatalities.csv) — 353 incident or residual records.
 2. [Physical-damage observations](2026-10-01_to_2026-12-30/physical-damage-observations.csv) — 998 observations.
 
 Their shared release notes are in [the 30 December release README](2026-10-01_to_2026-12-30/README.md). These are the 30 December snapshot CSVs, not the private canonical masters. The current fatality ledger's canonical incident master remains [fatality-ledger/incidents.json](../fatality-ledger/incidents.json). The private observation register is not a public CSV endpoint.

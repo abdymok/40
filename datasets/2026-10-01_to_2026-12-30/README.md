@@ -8,16 +8,16 @@ This is the updated combined public snapshot. The 23 December directory is retai
 
 | File | One row is | Rows |
 |---|---|---:|
-| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 338 |
+| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 353 |
 | physical-damage-observations.csv | one reported observation, including grouped chronology entries | 998 |
 
 Both files are UTF-8 CSV. Multiple source URLs in one cell are separated by ` | `. Blank or "not stated" fields mean the available source did not establish the value.
 
 ## Fatalities
 
-The fatality file preserves the 23 December public snapshot and adds incident records dated 24–30 December from the canonical fatality ledger. It contains 760 documented deaths in 353 records, of which 673 are classified as civilian in wholly civilian records. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
+The fatality file is a full export of the canonical incident ledger at the 30 December cutoff. It contains 760 documented deaths in 353 records, of which 673 are in records classified wholly as civilian. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
 
-The canonical ledger is the source for the added rows. Where the canonical ledger's scope classification is not a settled civilian classification, the public row is not silently described as civilian.
+The canonical ledger is the source for all fatality rows. Where the canonical ledger's scope classification is not a settled civilian classification, the public row is not silently described as civilian.
 
 ## Physical damage
 

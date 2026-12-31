@@ -21,7 +21,7 @@ The canonical ledger is the source for all fatality rows. Where the canonical le
 
 ## Physical damage
 
-The 956 observations in the 23 December snapshot are retained. 42 additional observations are drawn from chronology entries dated 24–30 December that explicitly describe physical damage. The new rows preserve the chronology's wording and source links and are marked `held for review`: several entries group multiple affected assets or locations, and have not been independently disaggregated against the private observation register. They should not be treated as a count of unique sites, facilities or attacks.
+The 956 observations in the 23 December snapshot were used as the baseline. Compared with that file, 43 new record IDs were added from chronology entries dated 24–30 December that explicitly describe physical damage, while one earlier observation was removed; the net increase is 42 rows, to 998. Of the 43 additions, 38 are marked `approved` and five `held for review` in this chronology-derived CSV. These are CSV review labels, not a substitute for the canonical register's asset-level review. Several entries group multiple affected assets or locations and have not been independently disaggregated against the private observation register. They should not be treated as a count of unique sites, facilities or attacks.
 
 Service interruptions alone are not physical-damage observations. A report of a strike or threat without a specific physical-damage description is not counted as confirmed damage. The chronology can describe both physical damage and service effects; only the former is represented in this CSV.
 
@@ -29,7 +29,7 @@ Service interruptions alone are not physical-damage observations. A report of a 
 
 - One fatality row is an incident or separately reported residual toll, not necessarily one person. Sum `documented_deaths` only after checking status, overlap notes and the canonical ledger.
 - A damage row is an observation, not a unique site, facility or attack. Grouped chronology entries may describe more than one asset or location.
-- All new chronology-derived damage rows remain held for review; they are transparent additions, not a claim that the underlying private register has been fully reconciled.
+- The chronology-derived CSV is a reconciliation checklist, not the canonical asset-level register. Its `approved` and `held for review` labels do not by themselves establish whether an item has been processed or approved in that register.
 - The record is incomplete. It is a source-linked reporting dataset, not a national census or independent verification of every claim.
 - Injuries are not included in the fatality CSV.
 - Blank or "not stated" fields mean the source material did not establish that value. Do not fill them by inference.

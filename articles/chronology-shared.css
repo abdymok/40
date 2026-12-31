@@ -1068,3 +1068,8 @@ body.infrastructure-page .dashboard-row-detail{display:none}
 
 /* Align timeline update text with its timestamp. */
 body.infrastructure-page .timeline-update>div{position:relative;top:-5px}
+/* Keep standalone day notes aligned with chronology entry text. */
+body.infrastructure-page #chronology > .day-note {
+  max-width: var(--measure);
+  box-sizing: border-box;
+}

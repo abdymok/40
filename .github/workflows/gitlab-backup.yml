@@ -27,7 +27,7 @@ jobs:
         env:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
-          git fetch origin '+refs/heads/main:refs/remotes/origin/main' --tags
+          git fetch origin '+refs/heads/main:refs/remotes/origin/main' '+refs/heads/kyiv-city-alert-snapshots:refs/remotes/origin/kyiv-city-alert-snapshots' --tags
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/abdymok-group/40.git"
           git fetch gitlab '+refs/heads/main:refs/remotes/gitlab/main' --tags
 
@@ -36,6 +36,18 @@ jobs:
             exit 1
           fi
 
-          # GitHub main is canonical. Side branches are intentionally not mirrored.
-          git push gitlab refs/remotes/origin/main:refs/heads/main
+          # Preserve the cited municipal alert-history snapshots as a separate branch.
+          # If the mirror already has it, require a fast-forward before pushing.
+          if git ls-remote --exit-code --heads gitlab kyiv-city-alert-snapshots >/dev/null; then
+            git fetch gitlab '+refs/heads/kyiv-city-alert-snapshots:refs/remotes/gitlab/kyiv-city-alert-snapshots'
+            if ! git merge-base --is-ancestor refs/remotes/gitlab/kyiv-city-alert-snapshots refs/remotes/origin/kyiv-city-alert-snapshots; then
+              echo "::error::GitLab alert-snapshot branch is not an ancestor of GitHub's branch. No refs were changed."
+              exit 1
+            fi
+          fi
+
+          # Push both intended branches atomically; never force-update either ref.
+          git push --atomic gitlab \
+            refs/remotes/origin/main:refs/heads/main \
+            refs/remotes/origin/kyiv-city-alert-snapshots:refs/heads/kyiv-city-alert-snapshots
           git push gitlab --tags

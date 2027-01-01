@@ -1,72 +1,81 @@
-> **Operational handoff:** [P0 merge record, exact source pins, CI runs, and P1–P3 restart instructions](https://github.com/abdymok/40/blob/main/DATA-MODEL-HANDOFF-2026-12-21.md). Read this before continuing data-model work.
+> **Historical handoff:** The [21 December P0/P1 data-model handoff](DATA-MODEL-HANDOFF-2026-12-21.md) is retained as provenance, not as a current restart instruction. The final published snapshot and post-close rules below supersede its 20 December baseline.
 
 # Data contract: ukraine@war chronology, observations and publications
 
-**Verified:** 21 December 2026  
-**Publication covered:** The Ladder release `2026-12-21-r3`, generated from the pinned 20 December source snapshot.
+**Verified:** 1 January 2027  
+**Publication covered:** The Ladder release `2026-12-31-r1`, published 31 December from the 30 December source snapshot.
 
-This document defines which records are authoritative, which are derived, and what a published count means. It does not authorize repository moves, record rewrites or changes to the project's evidence rules.
+This document defines which records are authoritative, which are derived, and what a published count means. It does not authorize repository moves, record rewrites or changes to evidence rules.
 
 ## 1. Canonical records
 
 | Data layer | Canonical source | Meaning |
 |---|---|---|
-| Chronology and source evidence | This repository's active chronology and monthly archive HTML pages | Historical record of dated, source-checked entries. |
-| Fatality incidents | [`fatality-ledger/incidents.json`](fatality-ledger/incidents.json), with [schema](fatality-ledger/incident.schema.json) | Canonical incident-level fatality records and their evidence/revision histories. |
+| Chronology and source evidence | Active chronology and monthly archive HTML pages | Historical record of dated, source-attributed entries. |
+| Fatality incidents | [`fatality-ledger/incidents.json`](fatality-ledger/incidents.json), with [schema](fatality-ledger/incident.schema.json) | Canonical incident-level records and evidence/revision histories. |
 | Infrastructure observations | Monthly observation JSONL files in the private research register | Canonical row-level classifications derived from chronology entries. |
-| Chronology source inventory | Versioned inventory JSONL in the private research register | Extracted entry text, links, IDs and source-page provenance used to validate observation rows. |
-| Public Ladder data | Versioned JSON exports in [`the-ladder/data/exports/ladder/`](https://github.com/abdymok/the-ladder/tree/main/data/exports/ladder) | Generated publication inputs. They are not independently edited canonical records. |
-| Fatality CSV | [`fatality-ledger/incident-ledger.csv`](fatality-ledger/incident-ledger.csv) | Generated convenience export; the JSON ledger remains authoritative. |
+| Chronology source inventory | Versioned inventory JSONL in the private research register | Extracted entry text, links, IDs and source-page provenance. |
+| Public Ladder data | Versioned JSON exports in [`the-ladder/data/exports/ladder/`](https://github.com/abdymok/the-ladder/tree/main/data/exports/ladder) | Generated publication inputs, not independently edited canonical records. |
+| Fatality CSV | [`fatality-ledger/incident-ledger.csv`](fatality-ledger/incident-ledger.csv) | Generated convenience export; JSON remains authoritative. |
+| Public damage CSV | [30 December dated snapshot](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) | Chronology-derived checklist, not a unique-site inventory or the private canonical asset-level register. |
 
-The observation register is a private working repository. Its existence and role do not make it a public data endpoint. The Ladder repository contains the published generated datasets and their provenance.
+The observation register is private and is not a public data endpoint. The Ladder repository contains generated publication datasets and their provenance.
 
 ## 2. Current published snapshot
 
-The current Ladder publication is **2026-12-21-r3**, generated on 21 December from the pinned **20 December** source snapshot.
+The current Ladder publication is **`2026-12-31-r1`**, published 31 December from the **30 December 2026** source snapshot. The [current pointer](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/current.json) and [manifest](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/manifest.json) are authoritative for release ID, pins, hashes and row counts.
 
 | Measure | Published snapshot |
 |---|---:|
-| Fatality incident records | 285 |
-| Documented deaths in the working ledger | 658 |
-| Accepted incident contribution in the Ladder export | 658 |
-| Public minimum | 608 through 20 December |
-| Arithmetic difference | 50 |
-| October–December infrastructure observations | 1,388 |
-| Approved infrastructure observations | 1,342 |
-| Infrastructure observations held for review | 46 |
-| December observations | 297 (261 approved; 36 review) |
-| Source inventory | 676 entries, v1.6 |
+| Fatality incident records | 353 |
+| Documented deaths (D) | 760 |
+| Accepted incident contribution (A) | NOT_COMPUTED |
+| Provisional public civilian minimum (P) | ≥703 through 30 December |
+| Arithmetic difference (D−P) | 57; not an identified list of people |
+| Private infrastructure observations | 1,537 |
+| Approved private observations | 1,448 |
+| Private observations under review | 89 |
+| Source inventory | 801 entries, v1.11 |
 
-Observation rows are not unique-site counts. Review rows remain in the data for audit but are excluded from approved-only totals. Injuries are outside the project's observation and fatality counts.
+The ledger also records 673 deaths in records classified wholly as civilian. This is a separate subtotal, not A and not a replacement for P. The 760 documented deaths include mixed, non-combatant and unresolved classifications.
 
-The 50-death arithmetic difference is not an identified list of deaths and must not be presented as one. Documented deaths, accepted ledger contribution and the historical public minimum are separate measures.
+The separate public chronology-derived damage CSV contains **998 observations** (943 approved, 55 held for review). It extends the 956-row 23 December historical snapshot with 43 new record IDs from 24–30 December and removes one earlier observation. It is a checklist derived from chronology entries, not the canonical asset-level register. Its row count must not be compared one-for-one with the private register's 1,537 observations.
 
-## 3. Snapshot boundary and freshness
+The 753 individual red marks and one aggregate symbol in The Black Square are a legacy visual display selection, not accepted v2 allocations and not a calculation of A.
 
-The Ladder release's inventory v1.6 was captured on 20 December 2026 and pins chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The Ladder release manifest records the corresponding observation JSONL blob hashes and the fatality-ledger source blob.
+## 3. Snapshot boundary and provenance
 
-The chronology in `40/main` has since changed; its 21 December head at the time of this verification is `539167e22044876df0197a4833f2f1d899df6488`. The 20 December inventory and Ladder release must therefore be treated as a dated snapshot, not as a live mirror of every later change to `40/main`. Do not quote the v1.6 entry count as the current chronology count.
+The Ladder release manifest pins:
 
-Before a later publication, refresh and validate the source inventory against the current chronology, reconcile eligible new observation rows, regenerate the exports and update the publication pointer and manifest together. A newer chronology commit alone does not silently update an older publication.
+- Fatality ledger: `abdymok/40`, branch `main`, commit `eb442a6b2a65cb093cdb0a3cb558cc0cc32d9d80`, path `fatality-ledger/incidents.json`.
+- Private observation register: `abdymok/ukraine-war-register`, branch `inventory-refresh-2026-12-31`, commit `cb1e1a21c85b2fe12fa8793587bb7dbe4b71085b`.
+- Source inventory: `data/inventory/source-inventory-v1.11.jsonl`, 801 entries, blob `cc4b44c804591ebf178ec3ad8ff791cc07fc493e`.
+- Chronology snapshot: 30 December 2026; fatality ledger and inventory source pins are recorded separately in the manifest.
+
+The Ladder release is a dated, pinned publication, not a live mirror of every later chronology change. The chronology-derived public damage CSV is a separate 30 December checklist. A newer chronology commit does not silently update either publication.
+
+The manifest records SHA-256 hashes for every served dataset and the inventory file. Use the manifest and current pointer, not a branch head alone, to identify the release actually served.
 
 ## 4. Generated publication contract
 
-The Ladder page loads versioned files from `data/exports/ladder/` and the pinned inventory from `data/inventory/`. The authoritative publication pointer is [`current.json`](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/current.json); the release manifest records source pins, dataset versions, row counts and SHA-256 hashes for served files.
+The Ladder page loads versioned files from `data/exports/ladder/` and the pinned inventory from `data/inventory/`. The authoritative publication pointer is [`current.json`](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/current.json); the release manifest records source pins, dataset versions, row counts and SHA-256 hashes.
 
-Generated files must be reproducible from their pinned canonical inputs. They must not be edited independently. A new publication receives a new release identifier; previously published files and URLs remain available as audit snapshots.
+Generated files must be reproducible from pinned canonical inputs and must not be edited independently. A new publication receives a new release identifier; previous files and URLs remain available as audit snapshots.
 
 The Ladder CI data-contract check verifies the pointer, manifest hash, file hashes, dataset counts, inventory count and page release pin. The browser smoke test separately checks the rendered page.
 
 ## 5. Stable identifiers and evidence
 
-- Chronology `entry_id`, observation `observation_id`, fatality `incident_id`, source IDs and revision IDs are stable identifiers. Corrections do not silently rename or reuse them.
-- Observation evidence text must remain traceable to the pinned chronology entry. Supplementary source material must be distinguishable from links cited directly in that entry.
-- An observation and a fatality incident are separate records. A relationship must be supported; absence of a link is not evidence that either record is missing.
+- Chronology `entry_id`, observation `observation_id`, fatality `incident_id`, source IDs and revision IDs are stable. Corrections do not silently rename or reuse them.
+- Observation evidence text remains traceable to the pinned chronology entry. Supplementary sources are distinguished from links cited directly in that entry.
+- An observation and a fatality incident are separate records. A relationship must be supported; absence of a link does not prove either record is missing.
 - Event date, report date, death date and ledger-effective date are different concepts and must not be conflated.
 - Classification uncertainty is retained for review; fields are not guessed merely to eliminate blanks.
 
-## 6. Change control through closure
+## 6. Post-close change control
 
-The daily project runs through 31 December 2026 inclusive. Until then, preserve existing repository paths, public URLs, archive pages, IDs and historical releases. Do not move or delete duplicate files as a cleanup shortcut. Any schema migration must be additive, validated, reviewable and separately approved.
+The event window closed on 31 December 2026 at 23:59:59 Kyiv time. Bounded reconciliation runs from 1–13 January 2027; the first post-close publication snapshot is scheduled for 14 January. The January pass may correct or reconcile information about events already within scope. It does not reopen daily reporting or add post-cutoff events.
 
-From 1 January 2027, the project becomes a closed historical resource. Closure does not mean deletion, blanking, or breaking the chronology, Ladder, Black Square, Kyiv, Interrupted or their published data.
+After the 14 January freeze, follow the correction policy in [SOP.md](SOP.md): factual corrections must be evidence-backed, dated and logged; they do not silently rewrite the frozen release. Preserve prior snapshots, public paths, IDs and source history. Do not delete or move duplicate files as a cleanup shortcut.
+
+A remains NOT_COMPUTED unless a separately reviewed and validated calculation is published. Do not substitute the wholly-civilian ledger subtotal or visual mark count for A.

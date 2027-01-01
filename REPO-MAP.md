@@ -1,38 +1,47 @@
-# Repository map and data handover
+# Repository map and final publication handover
 
-**Last verified:** 21 December 2026.
+**Verified:** 1 January 2027
 
-This map records the current roles of the principal repositories. It is not authorization to move, rename, delete or archive anything.
-
-For the canonical-versus-generated data rules and publication snapshot boundaries, see [DATA-CONTRACT.md](DATA-CONTRACT.md).
+This map records repository roles and source boundaries at closeout. It is not authorization to move, rename, delete or archive anything. Preserve existing public URLs and historical releases.
 
 ## Current repository roles
 
-| Repository | Role | Current rule |
+| Repository | Role | Current reference |
 |---|---|---|
-| [`40`](https://github.com/abdymok/40) | Public chronology, evidence pages and canonical fatality incident ledger | Chronology HTML and `fatality-ledger/incidents.json` are authoritative for those records. Preserve all public paths. |
-| `ukraine-war-register` | Private observation and source-inventory working register | Monthly observation JSONL and versioned source inventory are canonical for the observation layer. The repository is private and is not a public data endpoint. |
-| [`the-ladder`](https://github.com/abdymok/the-ladder) | Public Ladder illustration and generated publication data | All files under `data/exports/ladder/` are generated from pinned canonical inputs. Current publication: `2026-12-21-r3`, based on the 20 December snapshot. |
-| [`ukraine-war-roll`](https://github.com/abdymok/ukraine-war-roll) | Canonical Roll illustration | Keep separate from the chronology and source records. |
-| [`mural`](https://github.com/abdymok/mural) | The Wall — visual archive | Separate archive/navigation view; not a consumer of the Ladder observation feeds. |
-| [`ukraine_war_atlas`](https://github.com/abdymok/ukraine_war_atlas) | Geographic atlas | Keep its geographic data and publication workflow separate from the chronology and fatality ledger. |
+| [`abdymok.github.io`](https://github.com/abdymok/abdymok.github.io) | Public landing page, Collection, bibliography, audio archive and navigation | Root Pages site; `sitemap.xml` lists current destinations. |
+| [`40`](https://github.com/abdymok/40) | Public chronology, evidence pages, canonical fatality incident ledger and dated CSV snapshots | Event window closed 31 December; Jan. 1–13 bounded reconciliation; Jan. 14 publication freeze. |
+| `ukraine-war-register` | Private observation and source-inventory working register | 31 December input: v1.11, 1,537 observations (1,448 approved, 89 review), 801 inventory entries. Not a public endpoint. |
+| [`the-ladder`](https://github.com/abdymok/the-ladder) | Fatality and infrastructure register presentation with generated publication data | Current release `2026-12-31-r1`, source snapshot 30 December; A remains NOT_COMPUTED. |
+| [`the_black_square`](https://github.com/abdymok/the_black_square) | Visual artwork derived from the same source records | 2,291 selectable marks; historical visual selection, not an A certification. |
+| [`interrupted`](https://github.com/abdymok/interrupted) | Kyiv, Interrupted: daily visual record of Kyiv City air-alert intervals | 487 completed intervals through the 16:09 all-clear on 30 December; source limitations are stated on the page. |
+| [`archive_project`](https://github.com/abdymok/archive_project) | Separate annual archive of published Substack posts | Independent editorial archive; its open draft was closed without merging as part of this website closeout. |
+| `ukraine-war-roll` | Canonical Roll illustration | Separate visual project, not a chronology or fatality data source. |
+| `mural` | The Wall — visual archive | Separate archive/navigation view. |
+| `ukraine_war_atlas` | Geographic atlas | Separate geographic data and publication workflow. |
 | `abdymok-master-context` | Private cross-project context repository | Keep private; do not publish a public link. |
 
-## Snapshot boundary
+## Final Ladder publication pins
 
-The Ladder's current r3 publication uses source inventory v1.6 (676 entries), captured 20 December and pinned to chronology commit `7354d91b5a8ddfec8a708deba262c3e4d8fba594`. The chronology's `main` head has since advanced to `539167e22044876df0197a4833f2f1d899df6488`. The Ladder is therefore a dated, pinned publication snapshot, not a live mirror of every later chronology change.
+The 31 December release manifest records:
 
-The private register's current branch head may include operational updates beyond the source commit used to generate a publication. Use the manifest's exact source pins, not the branch head alone, to identify a dataset's provenance.
+- Release `2026-12-31-r1`; publication date 31 December; source snapshot date 30 December.
+- Fatality ledger: `40/main` commit `eb442a6b2a65cb093cdb0a3cb558cc0cc32d9d80`.
+- Private observation register: branch `inventory-refresh-2026-12-31`, commit `cb1e1a21c85b2fe12fa8793587bb7dbe4b71085b`.
+- Source inventory: v1.11, 801 entries.
+- Fatality measures: D=760; P≥703 through 30 December; A=NOT_COMPUTED.
+- Private observations: 1,537 rows (1,448 approved, 89 review).
+- Separate public chronology-derived damage CSV: 998 rows (943 approved, 55 held). It is a checklist, not a unique-site inventory or a row-for-row mirror of the private register.
 
-## Operating rules through 31 December 2026
+Use the [Ladder current pointer](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/current.json) and [manifest](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/manifest.json) for exact hashes and release metadata.
 
-1. Preserve current public URLs, file paths, archive pages, identifiers and historical releases.
-2. Do not rename or move repositories or datasets, consolidate repositories, or delete duplicate views before 31 December.
-3. Update canonical sources first; regenerate publication exports from pinned sources; update the manifest and current pointer together.
-4. Every public view must identify its exact release, source snapshot and date. Do not silently fetch mutable `main`.
-5. Keep working records, approved records, review records and public releases distinct.
-6. Do not infer missing evidence, casualty attribution, asset identity or geographic precision.
+## Preservation and post-close rules
 
-## Closure
+1. Keep canonical records, derived exports, visualisations and dated public snapshots distinct.
+2. Preserve established public URLs, archive pages, identifiers, source links and historical releases. Do not force-push or silently rewrite history.
+3. The event window is closed. Jan. 1–13 is bounded reconciliation for evidence-backed corrections about in-scope events, not renewed daily reporting.
+4. The first post-close publication snapshot is scheduled for 14 January 2027. After that freeze, use the dated correction policy in [`SOP.md`](SOP.md).
+5. Unresolved attribution, status, overlap and observation-review questions remain visible as limitations. Do not manufacture completeness.
 
-From 1 January 2027, daily publication work stops. The chronology, Ladder, Black Square, Kyiv, Interrupted and other project pages remain available as closed historical resources. Closure does not authorize deletion, blanking or breaking existing URLs.
+## Backup status
+
+GitHub Pages deployments and publication checks passed for the current releases. GitLab mirror backup is not verified: GitHub Actions rejected the stored `GITLAB_TOKEN` as invalid, expired or improperly scoped. Restore a valid GitLab token with `write_repository` access and rerun the backup workflows. No force-push or remote-branch overwrite was attempted.

@@ -1,3 +1,5 @@
+> **Historical handoff — superseded 1 January 2027.** This document records the 21 December P0/P1 design state and is retained for provenance. It is not a current restart instruction and does not authorize a migration. The final publication is `2026-12-31-r1`; D=760, P≥703 through 30 December, and A remains NOT_COMPUTED. Use [DATA-CONTRACT.md](DATA-CONTRACT.md), [DATASETS.md](DATASETS.md) and [SOP.md](SOP.md) for the current publication and post-close rules. The P1/P2/P3 proposals below are historical working material, not part of the frozen release.
+
 # Data-model P0 handoff — 21 December 2026
 
 **Purpose:** durable restart point for the approved P0 data-contract/documentation work and the next stages of Claude's data-model plan.

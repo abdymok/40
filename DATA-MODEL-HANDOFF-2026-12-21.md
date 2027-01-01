@@ -2,9 +2,9 @@
 
 # Data-model P0 handoff — 21 December 2026
 
-**Purpose:** durable restart point for the approved P0 data-contract/documentation work and the next stages of Claude's data-model plan.
+**Purpose:** historical record of the P0 data-contract/documentation work and the P1–P3 data-model proposals as understood on 21 December 2026.
 
-This is the operational breadcrumb. Read it before repeating an audit, re-extracting inventories, editing schemas or regenerating exports.
+This file preserves prior decisions, source pins, branch names and review notes for audit. It is not an operational restart checklist. For the current published state, use [DATA-CONTRACT.md](DATA-CONTRACT.md) and [DATASETS.md](DATASETS.md); for any post-close change, follow [SOP.md](SOP.md).
 
 ## P0 status: merged
 
@@ -46,7 +46,7 @@ Do not mark the 40 chronology or Ladder public site as deployed until the releva
 - Updated README and marked the Dec. 10 reconciliation document historical.
 - Existing served JSON paths and the page release pin were preserved. No dataset payload was regenerated.
 
-## Agreed data baseline — do not re-derive without checking source pins
+## Agreed data baseline at 21 December 2026 (historical; superseded)
 
 Current Ladder release: **`2026-12-21-r3`**, generated 21 December from the pinned **20 December** source snapshot.
 
@@ -62,7 +62,7 @@ Current Ladder release: **`2026-12-21-r3`**, generated 21 December from the pinn
 - Ladder fatality export: 658 accepted incident contribution; public minimum 608 through Dec. 20. These are distinct measures. The arithmetic difference of 50 is not an identified list of deaths.
 - The current chronology `40/main` has advanced beyond the pinned v1.6 snapshot. Never call 676 the latest chronology entry count. A new Ladder release requires a fresh inventory extraction and reconciliation.
 
-## Outstanding work — P1, P2 and P3
+## Historical proposals — P1, P2 and P3 (not part of the 31 December publication)
 
 No schema migration or semantic data-model change has been implemented. P0 is documentation and publication integrity only.
 

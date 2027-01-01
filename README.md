@@ -6,7 +6,7 @@ A source-led chronology of Russian attacks on Kyiv and critical infrastructure i
 
 ## Start here
 
-- [Repository and closeout map](REPO-MAP.md) — repository roles, final publication pins, preservation rules and the outstanding mirror-credential issue.
+- [Repository and closeout map](REPO-MAP.md) — repository roles, final publication pins, preservation rules and verified mirror status.
 - [Dataset map](DATASETS.md) — current and historical CSV releases, canonical sources, cutoffs and known discrepancies.
 - [Standard operating procedure](SOP.md) — editorial, evidence, January reconciliation and post-freeze correction rules.
 - [Live chronology](https://abdymok.github.io/40/articles/critical-infrastructure-damage.html).

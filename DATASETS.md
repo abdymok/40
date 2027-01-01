@@ -1,40 +1,50 @@
 # Dataset map
 
-**Updated:** 30 December 2026  
-**Latest combined public CSV snapshot:** 1 October–23 December 2026. The fatality ledger has since been reconciled through 29 December; its current canonical files are `fatality-ledger/incidents.json` and `fatality-ledger/incident-ledger.csv` (349 records, 755 documented deaths, 999 source records, 442 revisions; 668 deaths in wholly civilian records).
+**Verified:** 1 January 2027  
+**Current public CSV snapshot:** 1 October–30 December 2026  
+**Current Ladder publication:** `2026-12-31-r1`
 
-For a newcomer choosing the right files, start with the [dataset guide](datasets/README.md). It identifies the two current CSVs, defines every column, and labels older loose and duplicate-named files without deleting them.
+For file selection and column definitions, start with the [dataset guide](datasets/README.md).
 
-## Latest combined public CSVs — 23 December snapshot
+## Current combined public CSVs — 30 December snapshot
 
-Use these two files from the dated 23 December release directory:
+- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) — 353 incident or residual records, containing 760 documented deaths.
+- [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) — 998 chronology-derived observations: 943 approved and 55 held for review.
 
-- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) — 307 fatality incident/residual records.
-- [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) — 956 damage observations.
+The [30 December release README](datasets/2026-10-01_to_2026-12-30/README.md) records the cutoff, source basis, counts and limitations. The fatality CSV is exported from the canonical incident ledger. The damage CSV is a chronology-derived reconciliation checklist, not a unique-site count or the canonical asset-level register.
 
-The 23 December release README records that snapshot's counts, status breakdowns, decisions and limitations: [23 December 2026 release](datasets/2026-10-01_to_2026-12-23/README.md).
+The fatality ledger at the 31 December release contains 353 records, 760 documented deaths, 1,007 source records and 446 revisions, including 673 deaths in records classified wholly as civilian. The provisional public civilian minimum is at least 703 through 30 December. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal.
 
 ## Canonical records and derived exports
 
 | Layer | Canonical file or location | Notes |
 |---|---|---|
-| Chronology | Active and monthly archive HTML pages | Source-linked chronology; main branch may be newer than a dated dataset snapshot. |
-| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master; reconciled through Dec. 29 to 349 records and 755 documented deaths. |
-| Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic export of the current JSON master; 349 incident rows. |
-| Historical release fatality CSV | [23 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) | 307-row snapshot through Dec. 23; it does not include the Dec. 24 reconciliation. |
-| Damage CSV | [23 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) | Dated publication observations; not a unique-site inventory. |
-| Infrastructure observations | Monthly observation JSONL files in the private research register | Private canonical row-level register; not a public data endpoint. |
-| Source inventory | Versioned inventory JSONL in the private research register | Pins chronology text, source links, IDs and ordering for observation validation. |
-| Ladder publication | [abdymok/the-ladder](https://github.com/abdymok/the-ladder) | Separate generated, versioned publication and manifest. |
+| Chronology | Active and monthly archive HTML pages | Source-linked historical record; a dated dataset snapshot may have an earlier cutoff. |
+| Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master and revision history. |
+| Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic convenience export of the canonical JSON master. |
+| Public fatality CSV | [30 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) | 353-row dated export; not a replacement for the JSON ledger. |
+| Public damage CSV | [30 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) | 998-row chronology-derived checklist; not a unique-site inventory or the canonical asset-level register. |
+| Infrastructure observations | Monthly observation JSONL files in the private research register | Private canonical row-level register. The 31 December v1.11 snapshot contains 1,537 observations (1,448 approved, 89 review). Not a public endpoint. |
+| Source inventory | Versioned inventory JSONL in the private research register | Pins chronology text, source links, IDs and ordering. The 31 December v1.11 inventory contains 801 entries. |
+| Ladder publication | [abdymok/the-ladder](https://github.com/abdymok/the-ladder) | Generated, versioned publication; see its [current pointer](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/current.json) and [manifest](https://github.com/abdymok/the-ladder/blob/main/data/exports/ladder/manifest.json). |
 
-## Dated additions
+The public damage CSV and private observation register have different structures and purposes. Their row counts are not interchangeable. The 30 December public damage CSV extends the 956-observation 23 December snapshot with 43 new record IDs from 24–30 December and removes one earlier observation.
 
-### 23 December 2026 — publication snapshot and status vocabulary
+## Historical snapshots
 
-This dated addition records the 23 December publication state without replacing or deleting the earlier map. The public pair is `reported-fatalities.csv` (307 records) and `physical-damage-observations.csv` (956 observations). The damage status value is exactly `held for review` (43 rows), not `held`. The release README is the controlling snapshot note for counts, limitations and decisions.
+The 23 December release remains available unchanged:
 
-## Preservation and status
+- [23 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-23/reported-fatalities.csv) — 307 incident or residual records.
+- [23 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-23/physical-damage-observations.csv) — 956 observations, 50 held for review.
 
-Older loose CSVs, the “(1)” duplicate-named files, and the 20 December dated snapshot remain in place as historical working artifacts. They are not the current publication pair. Do not rename, move or delete them before or at the 31 December close; preserve existing public paths.
+The [23 December release README](datasets/2026-10-01_to_2026-12-23/README.md) controls that historical snapshot. Earlier 20 December and loose root-level files are retained for provenance; they are not the current public pair.
 
-The 23 December release contains 43 damage observations held for review. Their held status is retained; they are not promoted to approved merely to simplify publication. See the [open-items list for the 31 December close](articles/open-items-2026-12-31.html).
+## Interpretation rules
+
+- One fatality row is an incident or separately reported residual toll, not necessarily one person. Sum `documented_deaths` only after checking status, overlap notes and the canonical ledger.
+- A damage row is an observation, not a unique site, facility or attack. Grouped chronology entries may describe multiple assets or locations.
+- The 30 December damage CSV is a chronology-derived checklist. Its `approved` and `held for review` labels do not replace asset-level review in the private canonical register.
+- The Ladder's D (documented deaths), A (accepted incident contribution) and P (public minimum) are distinct. A remains NOT_COMPUTED in release `2026-12-31-r1`.
+- The release is not a complete national census or independent verification of every claim. Injuries are excluded from the fatality CSV. Blank or `not stated` fields must not be filled by inference.
+
+For geography, see the [overview](articles/overview.html#geography). For unresolved cases and declared limits retained at close, see the [31 December closeout list](articles/open-items-2026-12-31.html).

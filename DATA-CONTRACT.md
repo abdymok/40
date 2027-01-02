@@ -43,6 +43,24 @@ The separate public chronology-derived damage CSV contains **998 observations** 
 
 The 753 individual red marks and one aggregate symbol in The Black Square are a legacy visual display selection, not accepted v2 allocations and not a calculation of A.
 
+
+## 2A. January reconciliation candidate (branch only; not yet published)
+
+The 31 December release above remains the published baseline. Following source review on 2 January, the draft reconciliation on branch `reconciliation-2027-01` has the following candidate figures for the same closed event window:
+
+| Measure | January reconciliation candidate |
+|---|---:|
+| Fatality incident records | 355 |
+| Documented deaths (D) | 765 |
+| Accepted incident contribution (A) | NOT_COMPUTED |
+| Provisional public civilian minimum (P) | ≥705 through 30 December |
+| Arithmetic difference (D−P) | 60; not an identified list of people |
+| Wholly-civilian ledger subtotal | 678 |
+| Source records | 1,013 |
+| Revisions | 449 |
+
+The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P) and a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, also added to P. The Chabany backfill therefore increases D but not P. The 30 December public damage CSV and private observation-register figures are unchanged. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
+
 ## 3. Snapshot boundary and provenance
 
 The Ladder release manifest pins:

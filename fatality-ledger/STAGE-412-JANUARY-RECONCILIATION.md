@@ -28,23 +28,24 @@ The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, 
 - Novomykolaivka: +1 to D and +1 to P, effective 28 December.
 - Municipal bus: +1 to D and +1 to P, effective 12 December. The 20-death component was already in the public-minimum bridge; the 21st death was not.
 - Izium, 5 December: the victim was identified as a 46-year-old freight forwarder; reclassification from unresolved to civilian adds one to P and the wholly-civilian subtotal, effective 2 January, with no change to D.
+- Zaporizhia, 22 December: Ukrainska Pravda reported the SES updated the evening citywide aggregate from six to seven killed on 23 December. D +1; P unchanged. One 55-year-old woman is identified as civilian within the set; six deaths remain unresolved at victim level.
 - Komyshuvakha: classification correction only; no change to D or P.
-- Reconciled candidate: D = 765; P = at least 706 through 30 December; D−P = 59. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
+- Reconciled candidate: D = 766; P = at least 706 through 30 December; D−P = 60. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
 
 ### Candidate ledger totals
 
 | Measure | 31 December published baseline | 2 January reconciliation draft |
 |---|---:|---:|
 | Incident records | 353 | 355 |
-| Documented deaths (D) | 760 | 765 |
+| Documented deaths (D) | 760 | 766 |
 | Wholly-civilian record subtotal | 673 | 679 |
-| Source records | 1,007 | 1,017 |
-| Revisions | 446 | 451 |
+| Source records | 1,007 | 1,018 |
+| Revisions | 446 | 452 |
 | Public civilian minimum (P) | ≥703 | ≥706 |
-| D−P | 57 | 59 |
+| D−P | 57 | 60 |
 | Accepted incident contribution (A) | NOT_COMPUTED | NOT_COMPUTED |
 
-The three Chabany deaths, one Novomykolaivka death, one municipal-bus revision and the Izium status reclassification are each represented once. The Izium death raises P and the wholly-civilian subtotal but not D. The 72-death Komyshuvakha record is not included in the wholly-civilian subtotal.
+The three Chabany deaths, one Novomykolaivka death, one municipal-bus revision, the Izium status reclassification and the Zaporizhia aggregate revision are each represented once. The Izium death raises P and the wholly-civilian subtotal but not D; the Zaporizhia aggregate revision raises D but not P. The 72-death Komyshuvakha record is not included in the wholly-civilian subtotal.
 
 ## 3. Records reviewed and limits retained
 
@@ -71,7 +72,7 @@ All 12 were reviewed against the available ledger evidence and source notes. No 
 9. `UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL` — regional total and named-site reporting do not establish the separate site for the residual death.
 10. `UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS` — two deaths are retained for 19 December; the DSNS aggregate includes a death from 18 December and is not added again.
 11. `UA-DNE-BOHDANIVKA-2026-12-22-ATTACK-ONE-KILLED` — one reported death; civilian/military status remains unresolved.
-12. `UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED` — six-death aggregate; only one victim is identified in the reopened material and overlap with named incidents remains unresolved.
+12. `UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED` — seven-death aggregate after the 23 Dec SES update reported by Ukrainska Pravda; one 55-year-old woman is identified as civilian in the casualty set, six deaths remain unresolved at victim level, and overlap with named incidents is not used to infer an eighth death.
 
 ### Three records marked “unresolved” in the 23 December release
 
@@ -87,7 +88,7 @@ All 12 were reviewed against the available ledger evidence and source notes. No 
 - Dnipro, 29 December — regional report does not identify a distinct site beyond the already recorded incidents; no additional death added.
 - Kharkiv region, 29 December — the two Barvinkove deaths and one Izium death are represented by existing records; no extra death added.
 
-The 22 December Zaporizhia aggregate of six deaths remains unresolved. No aggregate is added on top of the separately identified incidents.
+The 22 December Zaporizhia aggregate was updated from six to seven deaths in the 23 December SES report carried by Ukrainska Pravda. One 55-year-old woman is identified as civilian within the casualty set; six deaths remain unresolved at victim level. The aggregate is not added on top of the woman, and no eighth death is inferred.
 
 ## 4. Infrastructure damage register
 
@@ -163,7 +164,7 @@ Post-edit validation passed on commit `7ecabc49aa65823e015f1e492d7993c0460106cd`
 1. Run and record all post-edit validators and Pages build/deployment checks on the final reconciliation commit.
 2. Reconcile or explicitly retain the seven uncoded damage entries; do not guess their identities.
 3. Keep the 55 public held rows and 89 private review rows visible unless new site-specific evidence satisfies the existing promotion criteria.
-4. Verify the 19 returned Save Page Now seed links against their intended targets; record the single-URL retry response and the two additional Izium-source captures, and list dead links without marking unopened links checked.
+4. Verify the 19 returned Save Page Now seed links against their intended targets; record the single-URL retry response and the two Izium plus one Ukrainska Pravda source captures, and list dead links without marking unopened links checked.
 5. Cut a new source inventory version from the final 802-entry chronology; preserve the 31 December v1.11 snapshot unchanged.
 6. GitLab backup authentication is resolved in both repositories (website run `53284501070`; chronology run `53281181597` on the reconciliation head). Preserve backup-on-push.
 7. On 14 January, after final approval, update the closure box and all public dataset notes, run the gates, verify live pages on phone and desktop, log the handover, tag and freeze, remove the daily alert-snapshot and nightly backup schedules while retaining backup-on-push, and publish Zenodo only from the frozen tag.

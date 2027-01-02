@@ -9,12 +9,12 @@ For file selection and column definitions, start with the [dataset guide](datase
 
 ## Current combined public CSVs — 30 December snapshot
 
-- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) — 355 incident or residual records, containing 765 documented deaths.
+- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) — 355 incident or residual records, containing 766 documented deaths.
 - [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) — 998 chronology-derived observations: 943 approved and 55 held for review.
 
 The [30 December release README](datasets/2026-10-01_to_2026-12-30/README.md) records the cutoff, source basis, counts and limitations. The fatality CSV is exported from the canonical incident ledger. The damage CSV is a chronology-derived reconciliation checklist, not a unique-site count or the canonical asset-level register.
 
-The 31 December published baseline contained 353 records, 760 documented deaths, 1,007 source records and 446 revisions, including 673 deaths in records classified wholly as civilian, with a provisional public minimum of at least 703 through 30 December. The 2 January reconciliation draft on branch `reconciliation-2027-01` now contains 355 records, 765 documented deaths, 1,017 source records and 451 revisions, including 679 deaths in records classified wholly as civilian; the public minimum is at least 706 through 30 December. The Dec. 5 Izium freight-forwarder death was reclassified as civilian on 2 January and added to P without changing D. The 30 December CSV is a draft reconciliation export until the 14 January publication. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal.
+The 31 December published baseline contained 353 records, 760 documented deaths, 1,007 source records and 446 revisions, including 673 deaths in records classified wholly as civilian, with a provisional public minimum of at least 703 through 30 December. The 2 January reconciliation draft on branch `reconciliation-2027-01` now contains 355 records, 766 documented deaths, 1,018 source records and 452 revisions, including 679 deaths in records classified wholly as civilian; the public minimum is at least 706 through 30 December. The Dec. 5 Izium freight-forwarder death was reclassified as civilian on 2 January and added to P without changing D. The Dec. 22 Zaporizhia aggregate was revised from six to seven deaths on the basis of the 23 December SES update reported by Ukrainska Pravda; D increases by one and P is unchanged. The 30 December CSV is a draft reconciliation export until the 14 January publication. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal.
 
 ## Canonical records and derived exports
 

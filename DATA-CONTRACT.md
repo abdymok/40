@@ -51,15 +51,15 @@ The 31 December release above remains the published baseline. Following source r
 | Measure | January reconciliation candidate |
 |---|---:|
 | Fatality incident records | 355 |
-| Documented deaths (D) | 765 |
+| Documented deaths (D) | 766 |
 | Accepted incident contribution (A) | NOT_COMPUTED |
 | Provisional public civilian minimum (P) | ≥706 through 30 December |
-| Arithmetic difference (D−P) | 59; not an identified list of people |
+| Arithmetic difference (D−P) | 60; not an identified list of people |
 | Wholly-civilian ledger subtotal | 679 |
-| Source records | 1,017 |
-| Revisions | 451 |
+| Source records | 1,018 |
+| Revisions | 452 |
 
-The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P), a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, and a Jan. 2 scope reclassification of the Dec. 5 Izium death as civilian after the prosecutor identified the victim as a 46-year-old freight forwarder. The Chabany backfill therefore increases D but not P; the Izium reclassification adds one to P and the wholly-civilian subtotal without changing D. The 30 December public damage CSV and private observation-register figures are unchanged. The current HTML chronology has 802 unique article IDs (three project notices, two contextual 30 September entries and 797 in-window event entries). The private v1.11 source inventory remains the 801-entry 31 December snapshot; generate a new inventory version from the final HTML before the 14 January release. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
+The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P), a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, and a Jan. 2 scope reclassification of the Dec. 5 Izium death as civilian after the prosecutor identified the victim as a 46-year-old freight forwarder. The Chabany backfill therefore increases D but not P; the Izium reclassification adds one to P and the wholly-civilian subtotal without changing D. The Dec. 22 Zaporizhia aggregate was revised from six to seven deaths on the basis of the 23 Dec Ukrainska Pravda report citing the State Emergency Service; this adds one to D but not P, as six of the seven deaths remain unresolved at victim level and one woman is identified as civilian within the casualty set. The 30 December public damage CSV and private observation-register figures are unchanged. The current HTML chronology has 802 unique article IDs (three project notices, two contextual 30 September entries and 797 in-window event entries). The private v1.11 source inventory remains the 801-entry 31 December snapshot; generate a new inventory version from the final HTML before the 14 January release. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
 
 ## 3. Snapshot boundary and provenance
 

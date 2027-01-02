@@ -18,6 +18,7 @@ The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, 
 | `UA-KYI-CHABANY-2026-10-20-KYIV-ODESA-ROAD-STRIKE` | No incident record | 3 deaths | +3 | 0 | Kyiv Regional Police and Suspilne independently report three killed near the Kyiv–Odesa highway in Chabany. The historical inclusion register confirms the three were already included in P at the 22 October 118→121 update. This is a ledger backfill, not a new P contribution. |
 | `UA-ZAP-NOVOMYKOLAIVKA-2026-12-27-FPV-CAR-STRIKE` | No incident record | 1 death | +1 | +1 | Zaporizhia Regional Police's 28 December 24-hour report and 5 Kanal identify a 78-year-old man killed when an FPV drone struck a car in Novomykolaivka. This is distinct from the three deaths already recorded in the 28 December Zaporizhia-city private-house strike. |
 | `UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE` | 20 deaths; 16 injured | 21 deaths; 33 injured | +1 | +1 | Zaporizhia Regional Prosecutor's Office update on 12 December (10:23) and UA4.News report. The additional death is one revision to the existing municipal-bus incident. The separate six-death minibus strike is unchanged. |
+| `UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE` | Scope: `unresolved`; 1 death | Scope: `civilian`; 1 death | 0 | +1 | Kharkiv Regional Prosecutor's Office identifies the person killed in the MAN-lorry strike as a 46-year-old freight forwarder; LB.ua corroborates. The death is now included in P. |
 | `UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB` | Scope: `mixed_non_combatant`; 72 deaths | Scope: `unresolved`; 72 deaths | 0 | 0 | OHCHR's 16 December report verifies 67 civilians and reports four military personnel also killed; AP's 18 December investigation identifies four territorial-defence personnel and one medic among the 72. The complete victim-role composition is not reconciled. The 72-death total is unchanged and remains outside P and the wholly-civilian subtotal. |
 
 ### Public-minimum bridge
@@ -26,8 +27,9 @@ The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, 
 - Chabany: +3 to D; no change to P because the three deaths were already in P at the 22 October 118→121 update.
 - Novomykolaivka: +1 to D and +1 to P, effective 28 December.
 - Municipal bus: +1 to D and +1 to P, effective 12 December. The 20-death component was already in the public-minimum bridge; the 21st death was not.
+- Izium, 5 December: the victim was identified as a 46-year-old freight forwarder; reclassification from unresolved to civilian adds one to P and the wholly-civilian subtotal, effective 2 January, with no change to D.
 - Komyshuvakha: classification correction only; no change to D or P.
-- Reconciled candidate: D = 765; P = at least 705 through 30 December; D−P = 60. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
+- Reconciled candidate: D = 765; P = at least 706 through 30 December; D−P = 59. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
 
 ### Candidate ledger totals
 
@@ -35,14 +37,14 @@ The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, 
 |---|---:|---:|
 | Incident records | 353 | 355 |
 | Documented deaths (D) | 760 | 765 |
-| Wholly-civilian record subtotal | 673 | 678 |
-| Source records | 1,007 | 1,015 |
-| Revisions | 446 | 450 |
-| Public civilian minimum (P) | ≥703 | ≥705 |
-| D−P | 57 | 60 |
+| Wholly-civilian record subtotal | 673 | 679 |
+| Source records | 1,007 | 1,017 |
+| Revisions | 446 | 451 |
+| Public civilian minimum (P) | ≥703 | ≥706 |
+| D−P | 57 | 59 |
 | Accepted incident contribution (A) | NOT_COMPUTED | NOT_COMPUTED |
 
-The three Chabany deaths, one Novomykolaivka death and one municipal-bus revision are all represented once in the ledger. The 72-death Komyshuvakha record is not included in the wholly-civilian subtotal.
+The three Chabany deaths, one Novomykolaivka death, one municipal-bus revision and the Izium status reclassification are each represented once. The Izium death raises P and the wholly-civilian subtotal but not D. The 72-death Komyshuvakha record is not included in the wholly-civilian subtotal.
 
 ## 3. Records reviewed and limits retained
 
@@ -73,7 +75,7 @@ All 12 were reviewed against the available ledger evidence and source notes. No 
 
 ### Three records marked “unresolved” in the 23 December release
 
-- `UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE` — one death; civilian or military status not established.
+- `UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE` — resolved on 2 January. The Kharkiv Regional Prosecutor's Office identified the person killed as a 46-year-old freight forwarder in a MAN lorry; LB.ua corroborates. Reclassified as civilian and included in P (+1), with D unchanged. Sources: <https://t.me/prokuratura_kharkiv/31611> and <https://en.lb.ua/news/2026/12/05/53064_man_killed_five_injured_russian.html>.
 - `UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-22-BALLISTIC-STRIKE` — one death; retain the release's unresolved status pending source-level attribution.
 - `UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL` — one residual death; no reliable named-site allocation.
 

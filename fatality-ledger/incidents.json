@@ -18417,10 +18417,10 @@
       "region": "Kharkiv region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian Lancet loitering munition struck central Izium at 14:45 on Dec. 5, killing one person and injuring two. The strike damaged a truck and windows in an apartment building. The Izium City Military Administration distinguished this from an earlier 13:15 strike that caused property damage but no reported casualties.",
+    "incident_description": "A Russian Lancet-type drone struck a MAN lorry in central Izium at about 14:40–14:45 on Dec. 5, killing a 46-year-old freight forwarder and injuring the driver and a loader. The strike damaged the truck and a nearby residential building. The Kharkiv Regional Prosecutor's Office identified the victim; this is separate from an earlier 13:15 strike that caused property damage but no reported casualties and a later attack near Mount Kremianets.",
     "documented_deaths": 1,
-    "scope_classification": "unresolved",
-    "evidence_classification": "media_reported",
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
     "sources": [
       {
         "source_id": "IZIUM-INTERFAX-2026-12-05-1624",
@@ -18450,9 +18450,40 @@
           "corroboration"
         ],
         "notes": "Suspilne reports two Lancet strikes in Izium on Dec. 5. The earlier 13:15 strike caused property damage without reported casualties. The 14:45 strike killed one person and injured two."
+      },
+      {
+        "source_id": "IZIUM-KHARKIV-PROSECUTOR-2026-12-05-1903",
+        "publisher": "Kharkiv Regional Prosecutor's Office, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-05T19:03:00+02:00",
+        "url": "https://t.me/prokuratura_kharkiv/31611",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official prosecutor's post states that at about 14:40 in Izium, a Lancet-type UAV attacked a MAN truck; a 46-year-old freight forwarder was killed, while the driver and loader were injured. This identifies the victim's civilian occupation and the vehicle involved."
+      },
+      {
+        "source_id": "IZIUM-LB-2026-12-05-2310",
+        "publisher": "LB.ua, citing Kharkiv Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-05T23:10:00+02:00",
+        "url": "https://en.lb.ua/news/2026/12/05/53064_man_killed_five_injured_russian.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Corroborates the prosecutor's statement: a 46-year-old freight forwarder was killed when a Lancet-type drone attacked a MAN lorry in Izium at about 14:40; the driver and loader were injured. It distinguishes a separate 16:20 attack near Mount Kremianets."
       }
     ],
-    "last_verified_date": "2026-12-05",
+    "last_verified_date": "2027-01-02",
     "revision_history": [
       {
         "revision_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE-REV-001",
@@ -18465,6 +18496,19 @@
           "IZIUM-SUSPILNE-2026-12-05"
         ],
         "ledger_effective_at": "2026-12-05"
+      },
+      {
+        "revision_id": "UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE-REV-002",
+        "recorded_at": "2027-01-02",
+        "old_value": "unresolved",
+        "new_value": "civilian",
+        "reason": "The Kharkiv Regional Prosecutor's Office's official post identifies the person killed in the Izium MAN-lorry strike as a 46-year-old freight forwarder; LB.ua independently reports the same identification. The driver and loader were injured. This resolves the prior victim-status gap. Under SOP section 101, the death is now included in the public civilian minimum and the wholly-civilian ledger subtotal; D is unchanged.",
+        "source_ids": [
+          "IZIUM-KHARKIV-PROSECUTOR-2026-12-05-1903",
+          "IZIUM-LB-2026-12-05-2310"
+        ],
+        "ledger_effective_at": "2027-01-02",
+        "revision_type": "scope_classification"
       }
     ]
   },

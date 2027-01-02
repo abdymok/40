@@ -131,11 +131,11 @@ The preserved Kyiv Digital municipal history snapshots retrieved on 31 December 
 - AP's direct investigation page; indexed text only.
 - Several other official Telegram posts returned unavailable or non-text page shells.
 
-No Wayback/Save Page Now captures were created in this environment. Unopened links are not marked checked. Archiving these sources remains outstanding.
+A Save Page Now submission email containing 20 source URLs was sent to `savepagenow@archive.org` on 2 January (Gmail thread `1a2d5caa19e6b00e`). No per-URL response or archived URLs have been returned yet, so no capture is counted as confirmed. Unopened links are not marked checked. Verify the response and record each returned capture URL; retry only failed URLs.
 
 ## 7. GitLab backup
 
-- `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token.
+- `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token. The latest branch backup run `53280145723` completed successfully for commit `7ecabc49aa65823e015f1e492d7993c0460106cd`.
 - `abdymok/abdymok.github.io`: the latest observed run (`53274565582`, 2 January) still failed at `git ls-remote --heads` with GitLab HTTP Basic authentication denied. The job is reaching GitLab but the credential is rejected for target `abdymok-group/abdymok-github-io`. The token value and repository secret cannot be inspected or changed through the available GitHub connector. The remaining possibilities are that the website repository's `GITLAB_TOKEN` secret was not updated, or the token's project/group access does not include the website mirror. Do not create another token until the existing secret and target-project scope are checked. The `abdymok/40` backup is not the failing workflow.
 - Keep backup-on-push. Remove the daily alert-snapshot and nightly backup schedules only after the 14 January approval and freeze sequence.
 
@@ -154,7 +154,7 @@ The baseline GitLab backup run `53271704010` succeeded for `abdymok/40`.
 
 ### After editing
 
-Post-edit validation and live deployment have not yet been confirmed in this Stage 412 note. The canonical JSON, incident CSV, daily totals and dated public fatality CSV have been regenerated or updated on the reconciliation branch; final CI must verify them. Do not merge to `main`, tag, freeze or publish Zenodo until the post-edit gates pass and the live phone/desktop checks are recorded.
+Post-edit validation passed on commit `7ecabc49aa65823e015f1e492d7993c0460106cd` in PR workflow run `53280151035`: fatality-ledger/CSV gate PASS; key-pages/headline-minimum gate PASS; chronology anchors/archive-pointers gate PASS; Jekyll build PASS; advisory cross-page figure and ledger review PASS; emergency bypass skipped. The deploy job was skipped because this is a pull-request build, not a merge to main. The canonical JSON, incident CSV, daily totals and dated public fatality CSV were regenerated or updated on the branch. Do not merge to `main`, tag, freeze or publish Zenodo until the live phone/desktop checks and remaining external handover items are recorded.
 
 ## 9. Remaining work before 14 January
 

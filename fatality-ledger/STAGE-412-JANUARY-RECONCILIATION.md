@@ -136,7 +136,7 @@ A Save Page Now submission email containing 20 source URLs was sent to `savepage
 ## 7. GitLab backup
 
 - `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token. The latest completed branch backup before this note update was run `53281071158`, which successfully backed up commit `676a4281c5b2f7b2f85ec067d8b2687862720b01`. Subsequent documentation commits continue to trigger the same push backup workflow.
-- `abdymok/abdymok.github.io`: the latest observed run (`53274565582`, 2 January) still failed at `git ls-remote --heads` with GitLab HTTP Basic authentication denied. The job is reaching GitLab but the credential is rejected for target `abdymok-group/abdymok-github-io`. The token value and repository secret cannot be inspected or changed through the available GitHub connector. The remaining possibilities are that the website repository's `GITLAB_TOKEN` secret was not updated, or the token's project/group access does not include the website mirror. Do not create another token until the existing secret and target-project scope are checked. The `abdymok/40` backup is not the failing workflow.
+- `abdymok/abdymok.github.io`: the backup workflow completed successfully in run `53284501070` on commit `58927c55e32264700fefd2f8634bab72b84a9538` after the repository's `GITLAB_TOKEN` secret was replaced. The prior authentication failure in run `53274565582` is resolved. Both `abdymok/40` and `abdymok/abdymok.github.io` GitLab backup workflows are now green. No remaining GitLab credential or mirror issue is recorded.
 - Keep backup-on-push. Remove the daily alert-snapshot and nightly backup schedules only after the 14 January approval and freeze sequence.
 
 ## 8. Validation and publication state
@@ -163,7 +163,7 @@ Post-edit validation passed on commit `7ecabc49aa65823e015f1e492d7993c0460106cd`
 3. Keep the 55 public held rows and 89 private review rows visible unless new site-specific evidence satisfies the existing promotion criteria.
 4. Archive accessible source pages in Wayback/Save Page Now; list any remaining dead links and do not mark unopened links checked.
 5. Cut a new source inventory version from the final 802-entry chronology; preserve the 31 December v1.11 snapshot unchanged.
-6. Resolve the website repository's GitLab secret/target-project access and confirm a successful mirror run; preserve backup-on-push.
+6. GitLab backup authentication is resolved in both repositories (website run `53284501070`; chronology run `53281181597` on the reconciliation head). Preserve backup-on-push.
 7. On 14 January, after final approval, update the closure box and all public dataset notes, run the gates, verify live pages on phone and desktop, log the handover, tag and freeze, remove the daily alert-snapshot and nightly backup schedules while retaining backup-on-push, and publish Zenodo only from the frozen tag.
 8. Refresh the bibliography appendix and posters only from the approved frozen figures.
 

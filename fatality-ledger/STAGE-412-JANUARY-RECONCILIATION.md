@@ -135,7 +135,7 @@ A Save Page Now submission email containing 20 source URLs was sent to `savepage
 
 ## 7. GitLab backup
 
-- `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token. The latest branch backup run `53280145723` completed successfully for commit `7ecabc49aa65823e015f1e492d7993c0460106cd`.
+- `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token. The latest completed branch backup before this note update was run `53281071158`, which successfully backed up commit `676a4281c5b2f7b2f85ec067d8b2687862720b01`. Subsequent documentation commits continue to trigger the same push backup workflow.
 - `abdymok/abdymok.github.io`: the latest observed run (`53274565582`, 2 January) still failed at `git ls-remote --heads` with GitLab HTTP Basic authentication denied. The job is reaching GitLab but the credential is rejected for target `abdymok-group/abdymok-github-io`. The token value and repository secret cannot be inspected or changed through the available GitHub connector. The remaining possibilities are that the website repository's `GITLAB_TOKEN` secret was not updated, or the token's project/group access does not include the website mirror. Do not create another token until the existing secret and target-project scope are checked. The `abdymok/40` backup is not the failing workflow.
 - Keep backup-on-push. Remove the daily alert-snapshot and nightly backup schedules only after the 14 January approval and freeze sequence.
 

@@ -9,12 +9,12 @@ For file selection and column definitions, start with the [dataset guide](datase
 
 ## Current combined public CSVs — 30 December snapshot
 
-- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) — 353 incident or residual records, containing 760 documented deaths.
+- [reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) — 355 incident or residual records, containing 765 documented deaths.
 - [physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) — 998 chronology-derived observations: 943 approved and 55 held for review.
 
 The [30 December release README](datasets/2026-10-01_to_2026-12-30/README.md) records the cutoff, source basis, counts and limitations. The fatality CSV is exported from the canonical incident ledger. The damage CSV is a chronology-derived reconciliation checklist, not a unique-site count or the canonical asset-level register.
 
-The fatality ledger at the 31 December release contains 353 records, 760 documented deaths, 1,007 source records and 446 revisions, including 673 deaths in records classified wholly as civilian. The provisional public civilian minimum is at least 703 through 30 December. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal.
+The 31 December published baseline contained 353 records, 760 documented deaths, 1,007 source records and 446 revisions, including 673 deaths in records classified wholly as civilian, with a provisional public minimum of at least 703 through 30 December. The 2 January reconciliation draft on branch `reconciliation-2027-01` now contains 355 records, 765 documented deaths, 1,013 source records and 449 revisions, including 678 deaths in records classified wholly as civilian; the public minimum is at least 705 through 30 December. The 30 December CSV is a draft reconciliation export until the 14 January publication. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal. Accepted incident contribution A remains NOT_COMPUTED; do not infer it from the visual mark count or the wholly-civilian subtotal.
 
 ## Canonical records and derived exports
 
@@ -23,7 +23,7 @@ The fatality ledger at the 31 December release contains 353 records, 760 documen
 | Chronology | Active and monthly archive HTML pages | Source-linked historical record; a dated dataset snapshot may have an earlier cutoff. |
 | Fatality ledger | [fatality-ledger/incidents.json](fatality-ledger/incidents.json) | Canonical incident-level JSON master and revision history. |
 | Current ledger CSV | [fatality-ledger/incident-ledger.csv](fatality-ledger/incident-ledger.csv) | Deterministic convenience export of the canonical JSON master. |
-| Public fatality CSV | [30 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) | 353-row dated export; not a replacement for the JSON ledger. |
+| Public fatality CSV | [30 December reported-fatalities.csv](datasets/2026-10-01_to_2026-12-30/reported-fatalities.csv) | 355-row reconciled draft export; not a replacement for the JSON ledger. |
 | Public damage CSV | [30 December physical-damage-observations.csv](datasets/2026-10-01_to_2026-12-30/physical-damage-observations.csv) | 998-row chronology-derived checklist; not a unique-site inventory or the canonical asset-level register. |
 | Infrastructure observations | Monthly observation JSONL files in the private research register | Private canonical row-level register. The 31 December v1.11 snapshot contains 1,537 observations (1,448 approved, 89 review). It is currently pinned to the [inventory-refresh-2026-12-31 branch](https://github.com/abdymok/ukraine-war-register/tree/inventory-refresh-2026-12-31); repository main still has older v1.6 documentation/data. Not a public endpoint. |
 | Source inventory | Versioned inventory JSONL in the private research register | Pins chronology text, source links, IDs and ordering. The 31 December v1.11 inventory contains 801 entries on the [inventory-refresh-2026-12-31 branch](https://github.com/abdymok/ukraine-war-register/tree/inventory-refresh-2026-12-31). This is distinct from the independently counted 801 HTML chronology entries. |

@@ -3372,7 +3372,7 @@
     "revision_history": [
       {
         "revision_id": "UA-KYI-CHABANY-2026-10-20-KYIV-ODESA-ROAD-STRIKE-REV-001",
-        "recorded_at": "2027-01-02T11:30:00+02:00",
+        "recorded_at": "2027-01-02",
         "old_value": null,
         "new_value": 3,
         "reason": "Recovered the incident-level source record for the three Chabany deaths. Kyiv Regional Police and Suspilne independently report three people killed in the Oct. 20 drone strike. The historical inclusion register establishes that these three deaths were included in the public minimum at 118→121 on Oct. 22; adding the incident record closes the ledger gap but does not increase P again.",
@@ -7945,7 +7945,7 @@
       },
       {
         "revision_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB-REV-002",
-        "recorded_at": "2027-01-02T12:30:00+02:00",
+        "recorded_at": "2027-01-02",
         "old_value": "mixed_non_combatant",
         "new_value": "unresolved",
         "reason": "The OHCHR November 2026 report verifies 67 civilians and says Ukrainian authorities reported four military personnel also killed. AP's Dec. 18 investigation reports four territorial-defense personnel and one medic among the 72. The record's complete victim-role composition is not reconciled to the official final total, and the previous mixed_non_combatant label does not adequately represent the reported military personnel. Reclassify the 72-death record as unresolved pending a defensible full composition. The total of 72 is unchanged; no additional death is inferred and none is added to the public minimum or wholly-civilian subtotal.",
@@ -7953,7 +7953,7 @@
           "KOMYSH-OHCHR-2026-12-16",
           "KOMYSH-AP-INVESTIGATION-2026-12-18"
         ],
-        "ledger_effective_at": "2026-11-16",
+        "ledger_effective_at": null,
         "revision_type": "scope_classification"
       }
     ]
@@ -25010,7 +25010,7 @@
     "revision_history": [
       {
         "revision_id": "UA-ZAP-NOVOMYKOLAIVKA-2026-12-27-FPV-CAR-STRIKE-REV-001",
-        "recorded_at": "2027-01-02T11:30:00+02:00",
+        "recorded_at": "2027-01-02",
         "old_value": null,
         "new_value": 1,
         "reason": "Added the separately reported death of a 78-year-old man in Novomykolaivka. The Dec. 28 Zaporizhia Regional Police 24-hour summary and 5 Kanal's same-day report identify this as a separate FPV-drone attack on a car, distinct from the three deaths in Zaporizhia city's Dniprovsky-district private-house strike. The death is included once in the public minimum.",

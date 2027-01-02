@@ -168,3 +168,8 @@ Post-edit validation passed on commit `7ecabc49aa65823e015f1e492d7993c0460106cd`
 8. Refresh the bibliography appendix and posters only from the approved frozen figures.
 
 The 31 December published figures remain the served baseline until the reconciliation branch passes final validation and is approved for publication.
+
+
+### Latest branch verification — 2 January, 10:31 UTC
+
+After the Save Page Now result log and the GitLab backup closeout were updated, the current PR head `dbb8b6bdddc24c15a2a7e0c13319adb519915e3d` passed the full Pages workflow build in run `53284944038`: fatality ledger/CSV, key pages/headline minimum, chronology anchors/archive pointers, Jekyll build and advisory cross-page review all passed. The deploy job was skipped because the change is still in a pull request. The GitLab backup for the same head passed in run `53284937649`. The branch remains unmerged and unpublished.

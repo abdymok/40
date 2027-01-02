@@ -186,3 +186,8 @@ Pages workflow run `53285777315` on commit `7bc85177fae2650a912e2cc58fcae67fc74c
 ### Validation follow-up — 2 January 2027, 10:40 UTC
 
 Pages workflow run `53285918086` on commit `e11296e162cf9dc748e202781bce1431ee8dcecb` passed the fatality ledger and deterministic CSV export gates, then failed the key-pages/headline-minimum gate because the active chronology dashboard still showed `≥705` while the overview had been updated to `≥706`. The active chronology dashboard and its detail preview are now aligned to `≥706`, with the Izium reclassification explained. The next Pages run is the verification. The GitLab backup for commit `e11296e162cf9dc748e202781bce1431ee8dcecb` was still running at this note's preparation.
+
+
+### Latest validation — 2 January 2027, 10:48 UTC
+
+Pages workflow run `53286677672` on commit `14e314c74732460b804d2fbe79f61ed407b88592` completed successfully: fatality ledger/CSV gate, key-pages/headline-minimum gate, chronology anchors/archive pointers, Jekyll build, advisory cross-page review and artifact upload all passed. The deploy step was skipped because this remains a pull request. GitLab backup run `53286674524` for the same commit also succeeded. The PR remains open, unmerged and unpublished.

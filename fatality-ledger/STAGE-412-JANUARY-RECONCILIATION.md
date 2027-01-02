@@ -28,7 +28,7 @@ The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, 
 - Novomykolaivka: +1 to D and +1 to P, effective 28 December.
 - Municipal bus: +1 to D and +1 to P, effective 12 December. The 20-death component was already in the public-minimum bridge; the 21st death was not.
 - Izium, 5 December: the victim was identified as a 46-year-old freight forwarder; reclassification from unresolved to civilian adds one to P and the wholly-civilian subtotal, effective 2 January, with no change to D.
-- Zaporizhia, 22 December: Ukrainska Pravda reported the SES updated the evening citywide aggregate from six to seven killed on 23 December. D +1; P unchanged. One 55-year-old woman is identified as civilian within the set; six deaths remain unresolved at victim level.
+- Zaporizhia, 22 December: Ukrainska Pravda reported the SES updated the evening citywide aggregate from six to seven killed on 23 December. D +1; P unchanged. A separate official-source report identifies a 55-year-old civilian woman in the same evening's casualty set, but available sources do not establish whether she is included in the seven-death aggregate. She is counted once in P; no eighth death is inferred. The aggregate's victim-level composition remains unresolved.
 - Komyshuvakha: classification correction only; no change to D or P.
 - Reconciled candidate: D = 766; P = at least 706 through 30 December; D−P = 60. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
 
@@ -72,7 +72,7 @@ All 12 were reviewed against the available ledger evidence and source notes. No 
 9. `UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL` — regional total and named-site reporting do not establish the separate site for the residual death.
 10. `UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS` — two deaths are retained for 19 December; the DSNS aggregate includes a death from 18 December and is not added again.
 11. `UA-DNE-BOHDANIVKA-2026-12-22-ATTACK-ONE-KILLED` — one reported death; civilian/military status remains unresolved.
-12. `UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED` — seven-death aggregate after the 23 Dec SES update reported by Ukrainska Pravda; one 55-year-old woman is identified as civilian in the casualty set, six deaths remain unresolved at victim level, and overlap with named incidents is not used to infer an eighth death.
+12. `UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED` — seven-death aggregate after the 23 Dec SES update reported by Ukrainska Pravda; a separate report identifies a 55-year-old civilian woman in the same evening's casualty set, but her inclusion in the seven-death aggregate is not established; she is counted once in P and no eighth death is inferred. The aggregate's victim-level composition remains unresolved.
 
 ### Three records marked “unresolved” in the 23 December release
 
@@ -88,7 +88,7 @@ All 12 were reviewed against the available ledger evidence and source notes. No 
 - Dnipro, 29 December — regional report does not identify a distinct site beyond the already recorded incidents; no additional death added.
 - Kharkiv region, 29 December — the two Barvinkove deaths and one Izium death are represented by existing records; no extra death added.
 
-The 22 December Zaporizhia aggregate was updated from six to seven deaths in the 23 December SES report carried by Ukrainska Pravda. One 55-year-old woman is identified as civilian within the casualty set; six deaths remain unresolved at victim level. The aggregate is not added on top of the woman, and no eighth death is inferred.
+The 22 December Zaporizhia aggregate was updated from six to seven deaths in the 23 December SES report carried by Ukrainska Pravda. A separate official-source report identifies a 55-year-old civilian woman in the same evening's casualty set, but available sources do not establish whether she is included in the seven-death aggregate. She is counted once in P; the aggregate remains seven, and no eighth death is inferred. Its victim-level composition remains unresolved.
 
 ## 4. Infrastructure damage register
 
@@ -191,3 +191,8 @@ Pages workflow run `53285918086` on commit `e11296e162cf9dc748e202781bce1431ee8d
 ### Latest validation — 2 January 2027, 10:48 UTC
 
 Pages workflow run `53286677672` on commit `14e314c74732460b804d2fbe79f61ed407b88592` completed successfully: fatality ledger/CSV gate, key-pages/headline-minimum gate, chronology anchors/archive pointers, Jekyll build, advisory cross-page review and artifact upload all passed. The deploy step was skipped because this remains a pull request. GitLab backup run `53286674524` for the same commit also succeeded. The PR remains open, unmerged and unpublished.
+
+
+### Validation and archive-log follow-up — 2 January 2027, 11:00 UTC
+
+Pages workflow run `53287721064` on commit `5d7b121181c483ee98be40e19d86358ba62ea947` completed successfully; the fatality ledger/CSV, key-pages/headline-minimum, chronology anchor/archive-pointer gates, Jekyll build, advisory review and artifact upload passed. GitLab backup run `53287714778` also succeeded. The Save Page Now request log now parses as 23 rows with six columns each: 19 original URLs reported saved, one original URL still in error, and three additional source requests submitted. The second Chabany retry and three new-source responses remain pending.

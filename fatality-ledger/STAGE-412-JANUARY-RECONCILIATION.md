@@ -180,3 +180,8 @@ After the Save Page Now result log and the GitLab backup closeout were updated, 
 ### Validation follow-up — 2 January 2027
 
 Pages workflow run `53285777315` on commit `7bc85177fae2650a912e2cc58fcae67fc74cacee` failed at the fatality ledger/CSV gate. The canonical JSON validation passed (355 records, 765 deaths, 1,017 source records); the deterministic exporter check found the manually edited `incident-ledger.csv` stale because its publisher field did not exactly match the canonical source record. The CSV is now regenerated from `incidents.json` using the exporter's exact ordering and field rules; the next workflow run is the verification. GitLab backup run `53285772936` succeeded. The PR remains unmerged and unpublished.
+
+
+### Validation follow-up — 2 January 2027, 10:40 UTC
+
+Pages workflow run `53285918086` on commit `e11296e162cf9dc748e202781bce1431ee8dcecb` passed the fatality ledger and deterministic CSV export gates, then failed the key-pages/headline-minimum gate because the active chronology dashboard still showed `≥705` while the overview had been updated to `≥706`. The active chronology dashboard and its detail preview are now aligned to `≥706`, with the Izium reclassification explained. The next Pages run is the verification. The GitLab backup for commit `e11296e162cf9dc748e202781bce1431ee8dcecb` was still running at this note's preparation.

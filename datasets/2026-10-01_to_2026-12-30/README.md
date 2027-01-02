@@ -15,7 +15,7 @@ Both files are UTF-8 CSV. Multiple source URLs in one cell are separated by ` | 
 
 ## Fatalities
 
-The fatality file is a full export of the canonical incident ledger at the 30 December cutoff. It contains 760 documented deaths in 353 records, of which 673 are in records classified wholly as civilian. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
+The fatality file is a full export of the canonical incident ledger at the 30 December cutoff, refreshed in the 2 January reconciliation draft. The Chabany three-death record is a ledger backfill for deaths already present in the public minimum; the Novomykolaivka death and Dec. 11 municipal-bus toll revision each add one to the public minimum. It contains 765 documented deaths in 353 records, of which 678 are in records classified wholly as civilian. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
 
 The canonical ledger is the source for all fatality rows. Where the canonical ledger's scope classification is not a settled civilian classification, the public row is not silently described as civilian.
 

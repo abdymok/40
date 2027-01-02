@@ -131,7 +131,7 @@ The preserved Kyiv Digital municipal history snapshots retrieved on 31 December 
 - AP's direct investigation page; indexed text only.
 - Several other official Telegram posts returned unavailable or non-text page shells.
 
-A Save Page Now submission email containing 20 source URLs was sent to `savepagenow@archive.org` on 2 January. The per-URL request log is [save-page-now-request-2027-01-02.csv](../reconciliation/save-page-now-request-2027-01-02.csv). No per-URL response or archived URLs have been returned yet, so no capture is counted as confirmed. Unopened links are not marked checked. Verify the response and record each returned capture URL; retry only failed URLs.
+A Save Page Now submission email containing 20 source URLs was sent to `savepagenow@archive.org` on 2 January. The per-URL request log is [save-page-now-request-2027-01-02.csv](../reconciliation/save-page-now-request-2027-01-02.csv). No per-URL response or archived URLs have been returned yet, so no capture is counted as confirmed. The private register's automated archive workflow remains hardcoded to the historical v1.4 queue; its capture mode requires repository Actions secrets and a manual workflow dispatch. That workflow was not dispatched here. Unopened links are not marked checked. Verify the email response and record each returned capture URL; retry only failed URLs.
 
 ## 7. GitLab backup
 

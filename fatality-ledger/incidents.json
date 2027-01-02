@@ -23120,8 +23120,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "The State Emergency Service reported six people killed in Russian attacks on Zaporizhia on the evening of Dec. 22. The aggregate report also recorded nine injured, including a child; injuries are excluded. A separate official-source report identifies a 55-year-old civilian woman who died in hospital after an FPV drone struck her apartment in Kosmichnyi district that evening. She is counted once as one identified civilian death in the Dec. 22 Zaporizhia casualty set; the available reports do not establish whether she is included in the six-death aggregate. The aggregate is not added separately, and no seventh death is inferred. The remaining five deaths are unresolved as to victim-level civilian status.",
-    "documented_deaths": 6,
+    "incident_description": "The State Emergency Service reported six people killed and nine injured in Russian attacks on Zaporizhia on the evening of Dec. 22; on Dec. 23 it updated the citywide toll to seven killed and nine injured. The later seven-death aggregate supersedes the earlier six-death report. A separate official-source report identifies a 55-year-old civilian woman who died in hospital after an FPV drone struck her apartment in Kosmichnyi district that evening. The available reports do not establish whether she is included in the earlier six or the later seven. The aggregate is not added separately; no eighth death is inferred. Six of the seven deaths remain unresolved as to victim-level civilian status.",
+    "documented_deaths": 7,
     "scope_classification": "unresolved",
     "evidence_classification": "media_reported",
     "sources": [
@@ -23165,9 +23165,23 @@
           "victim_status"
         ],
         "notes": "Reports that a 55-year-old woman died in hospital after an FPV drone struck her apartment in Kosmichnyi district on the evening of Dec. 22, citing acting regional administration head Mykhailo Semikin. This establishes one identified civilian death in the Dec. 22 Zaporizhia casualty set. The available reporting does not establish whether she is included in the DSNS six-death aggregate. Count her once in the public minimum; do not add the six-death aggregate on top or treat her as a seventh death."
+      },
+      {
+        "source_id": "ZAP-ZAPORIZHIA-2026-12-23-UP-SEVEN-DEAD",
+        "publisher": "Ukrainska Pravda, citing the State Emergency Service of Ukraine",
+        "source_type": "news_report",
+        "published_at": "2026-12-23",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8068996/index.amp",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Published 23 December 2026 at 07:54; reports that the State Emergency Service updated the citywide toll from six to seven killed and nine injured in the evening attacks of 22 December. The article links to the SES Facebook post quoting seven killed. No victim-level identities are supplied for the additional death; the 55-year-old woman in Kosmichnyi remains the one identified civilian death in the set and is not added separately."
       }
     ],
-    "last_verified_date": "2026-12-23",
+    "last_verified_date": "2027-01-02",
     "revision_history": [
       {
         "revision_id": "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-REV-001",
@@ -23180,6 +23194,18 @@
           "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-S2"
         ],
         "ledger_effective_at": "2026-12-22",
+        "revision_type": "fatality_count"
+      },
+      {
+        "revision_id": "S2-UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED-REV-002",
+        "recorded_at": "2027-01-02",
+        "old_value": 6,
+        "new_value": 7,
+        "reason": "Ukrainska Pravda reported on 23 December at 07:54 that the State Emergency Service had updated the citywide toll for the 22 December evening attacks from six to seven killed, with nine injured. This supersedes the earlier six-death aggregate. The 55-year-old woman killed after the Kosmichnyi FPV strike remains one identified civilian death in the casualty set; the reports do not establish her relation to the earlier six or later seven. The aggregate is not added on top of her, no eighth death is inferred, D increases by one and P is unchanged. Six of the seven deaths remain unresolved as to victim-level civilian status.",
+        "source_ids": [
+          "ZAP-ZAPORIZHIA-2026-12-23-UP-SEVEN-DEAD"
+        ],
+        "ledger_effective_at": null,
         "revision_type": "fatality_count"
       }
     ]

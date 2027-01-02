@@ -59,7 +59,7 @@ The 31 December release above remains the published baseline. Following source r
 | Source records | 1,015 |
 | Revisions | 450 |
 
-The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P) and a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, also added to P. The Chabany backfill therefore increases D but not P. The 30 December public damage CSV and private observation-register figures are unchanged. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
+The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P) and a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, also added to P. The Chabany backfill therefore increases D but not P. The 30 December public damage CSV and private observation-register figures are unchanged. The current HTML chronology has 802 unique article IDs (three project notices, two contextual 30 September entries and 797 in-window event entries). The private v1.11 source inventory remains the 801-entry 31 December snapshot; generate a new inventory version from the final HTML before the 14 January release. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
 
 ## 3. Snapshot boundary and provenance
 

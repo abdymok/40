@@ -23,7 +23,7 @@ It is not the canonical home for every illustration or atlas, and its monthly ch
 
 ## Stability
 
-The event window is closed. Preserve established repository paths, public URLs, archive pages, identifiers and historical releases. Do not force-push, silently replace historical source material or delete duplicate files as a cleanup shortcut. Any post-close correction must follow [SOP.md](SOP.md), cite evidence and remain traceable through commits and the change log.
+The event window is closed. The Kyiv alert series is frozen at 31 December 2026, 23:59:59 Kyiv time; later January intervals are excluded. Preserve established repository paths, public URLs, archive pages, identifiers and historical releases. Do not force-push, silently replace historical source material or delete duplicate files as a cleanup shortcut. Any post-close correction must follow [SOP.md](SOP.md), cite evidence and remain traceable through commits and the change log.
 
 ## Legacy mural notes
 

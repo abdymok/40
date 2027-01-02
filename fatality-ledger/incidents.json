@@ -1236,7 +1236,7 @@
       "region": "Donetsk region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian UMPB D-30 SN guided bomb struck a street in central Kramatorsk as two passenger buses were carrying civilians. The later Kramatorsk City Council incident-by-incident recap and an Oct. 26 police response reported 30 people killed and 20 injured in the bus strike. An earlier Oct. 8 regional report gave 33 deaths for the bus attack; the later local breakdown separately identifies three deaths in Bilenke and two in an evening FPV strike on a civilian car. The Oct. 11 selected-subtotal row labels 33 deaths as the bus strike, matching the disputed State Emergency Service figure. It does not establish whether the separate Bilenke or car deaths were also included in the subtotal.",
+    "incident_description": "A Russian UMPB D-30 SN guided bomb struck a street in central Kramatorsk as two passenger buses were carrying civilians. The later Kramatorsk City Council incident-by-incident recap and an Oct. 26 police response reported 30 people killed and 20 injured in the bus strike. An earlier Oct. 8 State Emergency Service report, carried by Interfax at 13:21, explicitly reported 33 people killed in the bus strike and then separately reported three people killed in Bilenke; the 33 figure is not simply a combined total including Bilenke. The later police response obtained by Suspilne gives 30 killed and 20 injured. The three-death difference remains unresolved. Separate deaths in Bilenke and the later evening FPV strike on a civilian car are not reassigned to the bus incident.",
     "documented_deaths": 30,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
@@ -1290,7 +1290,7 @@
           "count_revision",
           "corroboration"
         ],
-        "notes": "Suspilne Donbas published this report at 20:39 Kyiv time on Oct. 27, quoting a Kramatorsk District Police response dated Oct. 26. Police state that 30 people were killed and 20 injured in the bus attack; some victims remained unidentified. This independently supports the 30-death bus toll, not the earlier 33-death SES report."
+        "notes": "Reopened 2 Jan. Suspilne reproduces the Kramatorsk District Police response dated Oct. 26: 30 killed and 20 injured in the bus strike; some victims remained unidentified. This is the later local police figure and conflicts with the Oct. 8 SES/Interfax report of 33 killed."
       },
       {
         "source_id": "KRAMATORSK-BUS-INTERFAX-2026-10-08",
@@ -1303,10 +1303,10 @@
           "death_count",
           "count_revision"
         ],
-        "notes": "Interfax reports the SES statement that 33 people were killed in the bus strike and separately reports three killed in Bilenke. It notes that 30 had previously been reported killed in the bus strike. Later City Council itemization and an Oct. 26 police response establish 30 bus deaths. This source documents the conflicting SES figure, not an additional casualty count."
+        "notes": "Reopened 2 Jan. The 13:21 Oct. 8 Interfax report says 33 people were killed in the scheduled bus strike and then separately reports three people killed in Bilenke. It therefore does not support explaining the 33 as a combined bus-plus-Bilenke total. The later police response obtained by Suspilne says 30 killed and 20 injured; the three-death discrepancy remains unresolved."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2027-01-02",
     "revision_history": [
       {
         "revision_id": "UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE-REV-001",
@@ -7408,9 +7408,9 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "Russian guided aerial bombs struck a former school in Komyshuvakha used as a humanitarian aid distribution point and shelter. A second strike hit the shelter after emergency services arrived. The final confirmed toll after a two-week search-and-rescue operation was 72 deaths. The victims included civilians, police officers, rescuers, school and administrative-services-centre staff, municipal workers and medical personnel. Four people remained missing at the conclusion of the operation and are excluded.",
+    "incident_description": "Russian guided aerial bombs struck a former school in Komyshuvakha used as a humanitarian aid distribution point and shelter. A second strike hit the shelter after emergency services arrived. The final official toll after a two-week search-and-rescue operation was 72 deaths; four people remained missing and are excluded. OHCHR's December report verifies 67 civilian deaths and says Ukrainian authorities reported four military personnel also killed. AP's Dec. 18 investigation reports four territorial-defense personnel and one medic among the 72, reportedly helping people wounded in the initial strike. The complete victim-role composition is not reconciled to the official total; the record is therefore classified unresolved rather than wholly civilian or mixed non-combatant.",
     "documented_deaths": 72,
-    "scope_classification": "mixed_non_combatant",
+    "scope_classification": "unresolved",
     "evidence_classification": "official_and_media",
     "sources": [
       {
@@ -7732,9 +7732,37 @@
           "incident_identity"
         ],
         "notes": "The official presidential address, published at 21:23 Kyiv time, reported 26 deaths and five people in hospital."
+      },
+      {
+        "source_id": "KOMYSH-OHCHR-2026-12-16",
+        "publisher": "UN Human Rights Monitoring Mission in Ukraine (OHCHR), Protection of Civilians in Armed Conflict — November 2026 Update",
+        "source_type": "international_monitoring_report",
+        "published_at": "2026-12-16",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "verification_status",
+          "corroboration"
+        ],
+        "notes": "The 16 Dec. 2026 report verifies 67 civilian deaths (38 women and 29 men), including four police officers and two emergency workers. It states Ukrainian authorities reported four military personnel also killed. Four people remained missing and are excluded. The report does not reconcile the verified civilian and reported military figures to the official final total of 72."
+      },
+      {
+        "source_id": "KOMYSH-AP-INVESTIGATION-2026-12-18",
+        "publisher": "Associated Press, investigative report",
+        "source_type": "news_report",
+        "published_at": "2026-12-18T09:19:57Z",
+        "url": "https://apnews.com/article/31c0a6af2f8dd4f018488689757d9103",
+        "supports": [
+          "death_count",
+          "victim_status",
+          "corroboration",
+          "verification_status"
+        ],
+        "notes": "AP's 18 Dec. investigation reports the final total of 72. It identifies four territorial-defense personnel and one medic among those killed, reportedly helping people wounded in the initial strike, and says it found no evidence that the compound was used for military operations. The source was retrieved via the AP article's search-indexed text; the direct article page did not open in the browser. It is not represented as a direct-page reopen."
       }
     ],
-    "last_verified_date": "2026-12-04",
+    "last_verified_date": "2027-01-02",
     "revision_history": [
       {
         "revision_id": "KOMYSH-REV-001",
@@ -7914,6 +7942,19 @@
           "KOMYSH-UP-2026-11-16-72"
         ],
         "ledger_effective_at": "2026-11-16"
+      },
+      {
+        "revision_id": "UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB-REV-002",
+        "recorded_at": "2027-01-02T12:30:00+02:00",
+        "old_value": "mixed_non_combatant",
+        "new_value": "unresolved",
+        "reason": "The OHCHR November 2026 report verifies 67 civilians and says Ukrainian authorities reported four military personnel also killed. AP's Dec. 18 investigation reports four territorial-defense personnel and one medic among the 72. The record's complete victim-role composition is not reconciled to the official final total, and the previous mixed_non_combatant label does not adequately represent the reported military personnel. Reclassify the 72-death record as unresolved pending a defensible full composition. The total of 72 is unchanged; no additional death is inferred and none is added to the public minimum or wholly-civilian subtotal.",
+        "source_ids": [
+          "KOMYSH-OHCHR-2026-12-16",
+          "KOMYSH-AP-INVESTIGATION-2026-12-18"
+        ],
+        "ledger_effective_at": "2026-11-16",
+        "revision_type": "scope_classification"
       }
     ]
   },

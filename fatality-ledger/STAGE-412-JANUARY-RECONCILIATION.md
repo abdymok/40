@@ -1,0 +1,170 @@
+# Stage 412 — January reconciliation and source review
+
+**Recorded:** 2 January 2027  
+**Branch:** `reconciliation-2027-01`  
+**Base:** `main` at `e5096e24b74aeb1266c8aede4db69ad72b453c90`  
+**Status:** draft reconciliation; not merged or published
+
+## 1. Governing cutoffs and approval
+
+Peter approved the remaining corrections on 2 January. Work remains on the reconciliation branch; approval to make corrections is not treated as approval to merge or publish before final validation.
+
+The record remains closed. No event after 31 December 2026, 23:59:59 Kyiv time, is added. The SOP's more specific fatality rule governs: routine fatality coverage ends at 30 December, 23:01, with only extraordinary events between then and 31 December, 23:59:59 eligible. The general event window through 31 December does not authorize ordinary 31 December fatality additions. No January event or report that changes no published fact is added.
+
+## 2. Fatality change table
+
+| Record ID | Previous value | Reconciled value | Effect on D | Effect on P | Evidence / reason |
+|---|---:|---:|---:|---:|---|
+| `UA-KYI-CHABANY-2026-10-20-KYIV-ODESA-ROAD-STRIKE` | No incident record | 3 deaths | +3 | 0 | Kyiv Regional Police and Suspilne independently report three killed near the Kyiv–Odesa highway in Chabany. The historical inclusion register confirms the three were already included in P at the 22 October 118→121 update. This is a ledger backfill, not a new P contribution. |
+| `UA-ZAP-NOVOMYKOLAIVKA-2026-12-27-FPV-CAR-STRIKE` | No incident record | 1 death | +1 | +1 | Zaporizhia Regional Police's 28 December 24-hour report and 5 Kanal identify a 78-year-old man killed when an FPV drone struck a car in Novomykolaivka. This is distinct from the three deaths already recorded in the 28 December Zaporizhia-city private-house strike. |
+| `UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE` | 20 deaths; 16 injured | 21 deaths; 33 injured | +1 | +1 | Zaporizhia Regional Prosecutor's Office update on 12 December (10:23) and UA4.News report. The additional death is one revision to the existing municipal-bus incident. The separate six-death minibus strike is unchanged. |
+| `UA-ZAP-KOMYSHUVAKHA-2026-11-02-HUMANITARIAN-HUB` | Scope: `mixed_non_combatant`; 72 deaths | Scope: `unresolved`; 72 deaths | 0 | 0 | OHCHR's 16 December report verifies 67 civilians and reports four military personnel also killed; AP's 18 December investigation identifies four territorial-defence personnel and one medic among the 72. The complete victim-role composition is not reconciled. The 72-death total is unchanged and remains outside P and the wholly-civilian subtotal. |
+
+### Public-minimum bridge
+
+- Published baseline: D = 760; P = at least 703 through 30 December; D−P = 57.
+- Chabany: +3 to D; no change to P because the three deaths were already in P at the 22 October 118→121 update.
+- Novomykolaivka: +1 to D and +1 to P, effective 28 December.
+- Municipal bus: +1 to D and +1 to P, effective 12 December. The 20-death component was already in the public-minimum bridge; the 21st death was not.
+- Komyshuvakha: classification correction only; no change to D or P.
+- Reconciled candidate: D = 765; P = at least 705 through 30 December; D−P = 60. The arithmetic difference is not an identified list of people and is not forced to zero. A remains `NOT_COMPUTED`.
+
+### Candidate ledger totals
+
+| Measure | 31 December published baseline | 2 January reconciliation draft |
+|---|---:|---:|
+| Incident records | 353 | 355 |
+| Documented deaths (D) | 760 | 765 |
+| Wholly-civilian record subtotal | 673 | 678 |
+| Source records | 1,007 | 1,015 |
+| Revisions | 446 | 450 |
+| Public civilian minimum (P) | ≥703 | ≥705 |
+| D−P | 57 | 60 |
+| Accepted incident contribution (A) | NOT_COMPUTED | NOT_COMPUTED |
+
+The three Chabany deaths, one Novomykolaivka death and one municipal-bus revision are all represented once in the ledger. The 72-death Komyshuvakha record is not included in the wholly-civilian subtotal.
+
+## 3. Records reviewed and limits retained
+
+### Large records (20 or more deaths)
+
+- Pryluky, 7 October — 22 deaths. The OHCHR October report corroborates the 22-death total. No toll change.
+- Kramatorsk bus strike, 8 October — retained at 30 deaths. The later City Council recap and the 26 October police response reported 30 killed and 20 injured. The earlier 8 October SES report carried by Interfax explicitly reported 33 killed in the bus strike and then separately reported three killed in Bilenke; the 33 is not explained by simply adding Bilenke. OHCHR verified 11 civilians and said 19 further reported deaths were pending identification. The three-death discrepancy remains unresolved; no deaths are reassigned to Bilenke or another incident.
+- Zaporizhia residential strike, 10 October — retained at 23 deaths on the local final count. OHCHR's October report verifies 21 civilian deaths; the two-count difference is disclosed, not subtracted or reassigned.
+- Komyshuvakha humanitarian hub, 2 November — retained at 72 deaths; four people reported missing remain excluded. OHCHR verifies 67 civilians and reports four military personnel also killed; AP's investigation identifies four territorial-defence personnel and one medic among the 72. The total composition is not reconciled; scope is now `unresolved`, not wholly civilian or `mixed_non_combatant`. AP's direct page did not open; search-indexed AP investigation text was available and is recorded as such, not as a direct-page reopen.
+- Zaporizhia municipal bus, 11 December — revised to 21 deaths and 33 injured, as above. The six-death Oleksandrivsky-district minibus strike remains a separate incident.
+
+### Twelve records marked “check” in the 23 December public release
+
+All 12 were reviewed against the available ledger evidence and source notes. No unsupported toll change, victim-status assignment, or overlap resolution was made. The unresolved reasons remain:
+
+1. `UA-DON-KRAMATORSK-2026-10-08-TWO-BUSES-STRIKE` — 30 local police/city vs 33 earlier SES deaths; difference unresolved.
+2. `UA-KYI-KYIV-2026-10-08-MORNING-ATTACK-UNALLOCATED` — the morning citywide death cannot be reliably assigned to the named Holosiivsky debris site; historical P membership remains indeterminate.
+3. `UA-KHA-LOZOVA-2026-10-22-CENTRAL-MARKET` — local sources report five deaths; OHCHR verifies four civilians. The fifth reported death is not independently reconciled.
+4. `UA-DNE-DNIPRO-2026-11-16-UNIDENTIFIED-SECOND-DEATH` — the additional regional death is not tied to a specific site or incident.
+5. `UA-KYI-KYIV-2026-12-02-CITYWIDE-RESIDUAL` — citywide totals differ by one; no additional site or person can be isolated.
+6. `UA-KYI-KYIV-HOLOSIIVSKY-2026-12-02-DISTRICT-RESIDUAL` — district total exceeds the named-site count by one; location remains unknown.
+7. `UA-KYI-KYIV-2026-12-03-CITYWIDE-RESIDUAL` — five citywide deaths, four attributed to the Oasis site; the fifth remains unallocated.
+8. `ADD-2026-12-07-SLOVIANSK` — one media-reported death retained; the direct official Telegram post was not retrievable in this review.
+9. `UA-DON-SLOVIANSK-2026-12-09-CITYWIDE-RESIDUAL` — regional total and named-site reporting do not establish the separate site for the residual death.
+10. `UA-ZAP-ZAPORIZHIA-2026-12-19-SATURDAY-ATTACKS` — two deaths are retained for 19 December; the DSNS aggregate includes a death from 18 December and is not added again.
+11. `UA-DNE-BOHDANIVKA-2026-12-22-ATTACK-ONE-KILLED` — one reported death; civilian/military status remains unresolved.
+12. `UA-ZAP-ZAPORIZHIA-2026-12-22-EVENING-ATTACK-SIX-KILLED` — six-death aggregate; only one victim is identified in the reopened material and overlap with named incidents remains unresolved.
+
+### Three records marked “unresolved” in the 23 December release
+
+- `UA-KHA-IZIUM-2026-12-05-LANCET-STRIKE` — one death; civilian or military status not established.
+- `UA-KYI-KYIV-SVIATOSHYNSKY-2026-12-22-BALLISTIC-STRIKE` — one death; retain the release's unresolved status pending source-level attribution.
+- `UA-KYI-KYIV-2026-12-22-BALLISTIC-ATTACK-ADDITIONAL-RESIDUAL` — one residual death; no reliable named-site allocation.
+
+### Late fatality leads
+
+- Chabany — resolved and ledgered as above; P unchanged.
+- Zaporizhia region, 27 December — resolved: three city deaths are already in the 28 December Dniprovsky private-house record; the separate Novomykolaivka death is now ledgered and added once to P.
+- Sloviansk, 27 December — one late report remains under overlap review against the 26 December evening incident; no additional death added.
+- Dnipro, 29 December — regional report does not identify a distinct site beyond the already recorded incidents; no additional death added.
+- Kharkiv region, 29 December — the two Barvinkove deaths and one Izium death are represented by existing records; no extra death added.
+
+The 22 December Zaporizhia aggregate of six deaths remains unresolved. No aggregate is added on top of the separately identified incidents.
+
+## 4. Infrastructure damage register
+
+- Public chronology-derived damage CSV: 998 observations (943 approved, 55 held for review).
+- Private register v1.11: 1,537 observations (1,448 approved, 89 review); source inventory: 801 entries on the 31 December snapshot branch.
+- The 44 public follow-up report IDs were cross-checked against the private register: 43 exact ID matches; one alias remains. Public `obs-2026-12-21-zaporizhia-dniprohes-road-overpass` maps to private `obs-2026-12-21-zaporizhia-dniprohes-overpass`. Preserve both identifiers; this is one follow-up, not a new site.
+- All four Zaporizhia Dnipro-crossing follow-up observations remain held pending current official confirmation and a site-specific physical-damage/usability assessment. Kremenchuk and Kyiv North Bridge reports also lack an adequate physical-damage assessment. No held row is promoted.
+- The seven-entry coding gap disclosed in the 23 December release cannot be safely enumerated from the available crosswalk. Broad text/source matching produces false positives; retain the gap rather than guess.
+- The private v1.11 source inventory is a 31 December snapshot with 801 entries. The current HTML chronology now has 802 article elements after the new Novomykolaivka entry; a new source-inventory version should be cut from the frozen final HTML before the 14 January release. The v1.11 baseline is not silently relabelled.
+
+No damage observation is added for the Novomykolaivka fatality: the report establishes a death but no physical infrastructure damage.
+
+## 5. Chronology and alerts
+
+### Chronology
+
+The active page and three monthly archives contain 802 article elements: active page 92, October archive 232, November archive 310, December archive 168. All 802 article IDs are unique. The total comprises three project notices, two contextual 30 September entries and 797 event entries in the 1 October–31 December window. The Chabany deaths remain in the 20 October day summary, now linked to the police and Suspilne sources; the new Novomykolaivka fatality has one new chronology entry. No existing ID or anchor was reused or deleted.
+
+### Kyiv air alerts
+
+The closed record is frozen at 31 December 2026, 23:59:59 Kyiv time: 552 completed citywide intervals and 18 days, 0 hours, 28 minutes, 52 seconds under alert.
+
+The preserved Kyiv Digital municipal history snapshots retrieved on 31 December 14:17:50 and 1 January 14:46:15 are byte-identical; both report the latest state change as 30 December, 21:36:53, and neither contains a 31 December interval. The two completed January intervals shown in later live history (1 January 23:00–23:13; 2 January 04:27–04:37) are out of scope and excluded. Telegram's 1 January endpoint is one minute later than Kyiv Digital; Tryvoha's 2 January all-clear is one minute later. The 30 December Air Alert Stat aggregate remains 8 hours 34 minutes versus 8 hours 28 minutes 42 seconds summed from the eleven municipal source-reported durations; the 5 minutes 18 seconds discrepancy is disclosed and not added.
+
+## 6. Sources reopened, inaccessible and not archived
+
+### Reopened or retrieved in this pass
+
+- Kyiv Regional Police and Suspilne, Chabany (20 October).
+- Zaporizhia Regional Police and 5 Kanal, Novomykolaivka (28 December).
+- Zaporizhia Regional Prosecutor's Office Telegram update and UA4.News, municipal bus (12 December).
+- OHCHR October 2026 protection-of-civilians report; OHCHR November 2026 protection-of-civilians report.
+- Interfax-Ukraine and Suspilne, Kramatorsk bus toll discrepancy.
+- Interfax-Ukraine, Sloviansk 7 December fatality.
+- Ukrinform, Zaporizhia 22 December aggregate (search/open returned the report text).
+- AP's 18 December Komyshuvakha investigation was available through search-indexed text; the direct AP article page did not open and is not described as a direct-page reopen.
+
+### Inaccessible or not text-retrievable
+
+- Early Ukrinform Kramatorsk 33-death report and the Kramatorsk City Council recap.
+- SFG Media and ISW bridge assessments.
+- Direct Telegram posts from Zaporizhia regional administration, police and prosecutor, and several Kyiv municipal posts.
+- AP's direct investigation page; indexed text only.
+- Several other official Telegram posts returned unavailable or non-text page shells.
+
+No Wayback/Save Page Now captures were created in this environment. Unopened links are not marked checked. Archiving these sources remains outstanding.
+
+## 7. GitLab backup
+
+- `abdymok/40`: the GitLab mirror workflow succeeded on the baseline; subsequent reconciliation-branch backup runs also succeeded with the new `github-actions-mirror` token.
+- `abdymok/abdymok.github.io`: the latest observed run (`53274565582`, 2 January) still failed at `git ls-remote --heads` with GitLab HTTP Basic authentication denied. The job is reaching GitLab but the credential is rejected for target `abdymok-group/abdymok-github-io`. The token value and repository secret cannot be inspected or changed through the available GitHub connector. The remaining possibilities are that the website repository's `GITLAB_TOKEN` secret was not updated, or the token's project/group access does not include the website mirror. Do not create another token until the existing secret and target-project scope are checked. The `abdymok/40` backup is not the failing workflow.
+- Keep backup-on-push. Remove the daily alert-snapshot and nightly backup schedules only after the 14 January approval and freeze sequence.
+
+## 8. Validation and publication state
+
+### Before editing
+
+Baseline commit: `e5096e24b74aeb1266c8aede4db69ad72b453c90`. Existing main-branch workflow run `53258172360` passed:
+- `scripts/validate_fatality_ledger.py`
+- `scripts/export_fatality_ledger.py --check`
+- `scripts/check_publication.py`
+- `scripts/check_chronology.py`
+- Jekyll build and Pages deployment
+
+The baseline GitLab backup run `53271704010` succeeded for `abdymok/40`.
+
+### After editing
+
+Post-edit validation and live deployment have not yet been confirmed in this Stage 412 note. The canonical JSON, incident CSV, daily totals and dated public fatality CSV have been regenerated or updated on the reconciliation branch; final CI must verify them. Do not merge to `main`, tag, freeze or publish Zenodo until the post-edit gates pass and the live phone/desktop checks are recorded.
+
+## 9. Remaining work before 14 January
+
+1. Run and record all post-edit validators and Pages build/deployment checks on the final reconciliation commit.
+2. Reconcile or explicitly retain the seven uncoded damage entries; do not guess their identities.
+3. Keep the 55 public held rows and 89 private review rows visible unless new site-specific evidence satisfies the existing promotion criteria.
+4. Archive accessible source pages in Wayback/Save Page Now; list any remaining dead links and do not mark unopened links checked.
+5. Cut a new source inventory version from the final 802-entry chronology; preserve the 31 December v1.11 snapshot unchanged.
+6. Resolve the website repository's GitLab secret/target-project access and confirm a successful mirror run; preserve backup-on-push.
+7. On 14 January, after final approval, update the closure box and all public dataset notes, run the gates, verify live pages on phone and desktop, log the handover, tag and freeze, remove the daily alert-snapshot and nightly backup schedules while retaining backup-on-push, and publish Zenodo only from the frozen tag.
+8. Refresh the bibliography appendix and posters only from the approved frozen figures.
+
+The 31 December published figures remain the served baseline until the reconciliation branch passes final validation and is approved for publication.

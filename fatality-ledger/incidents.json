@@ -25094,6 +25094,115 @@
     ]
   },
   {
+    "incident_id": "UA-DON-SLOVIANSK-2026-12-27-AIRSTRIKES-TWO-KILLED",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Sloviansk",
+      "district": "Sloviansk community",
+      "region": "Donetsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "Russian airstrikes hit multiple locations in Sloviansk on Dec. 27. On Dec. 28, the city military administration reported one man killed and eight injured while search operations continued at three damaged apartment-building sites; it also reported that one body had been recovered. On Dec. 31, the city administration reported the recovery of another resident's body. Interfax-Ukraine and Ukrainska Pravda identified this as another person killed in the Dec. 27 attacks; Ukrainska Pravda's background distinguishes the man killed from the additional body recovered. The later-reported death is recorded here as a two-death incident, separate from the three deaths in the Dec. 26 morning and evening attacks, which have their own records. Individual victim-level status remains unresolved.",
+    "documented_deaths": 2,
+    "scope_classification": "unresolved",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "SLOVIANSK-ADMIN-2026-12-28-LIAKH",
+        "publisher": "Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/slv_vca/42098",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Liakh's Dec. 28 update reports one man killed and eight injured, says searches continue at three apartment-building sites, and notes that one body had been recovered. It is treated as the interim update before the later recovery."
+      },
+      {
+        "source_id": "SLOVIANSK-ADMIN-2026-12-28-FILASHKIN",
+        "publisher": "Donetsk Regional Military Administration head Vadym Filashkin",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/VadymFilashkin/20368",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The regional administration's Dec. 28 operational update reports one person killed and eight injured in Sloviansk during the previous day's attacks."
+      },
+      {
+        "source_id": "SLOVIANSK-POLICE-2026-12-28",
+        "publisher": "National Police of Ukraine",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-28",
+        "url": "https://t.me/UA_National_Police/85366",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "The National Police's Dec. 28 regional update reports one person killed and eight injured in Sloviansk after 11 strikes, including six aerial bombs."
+      },
+      {
+        "source_id": "SLOVIANSK-INTERFAX-2026-12-31",
+        "publisher": "Interfax-Ukraine, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-31T19:52:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1260647.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports that the body of another local resident killed in the Dec. 27 airstrike was recovered on Dec. 31. Liakh said searches continued at all three sites where apartment buildings had been destroyed."
+      },
+      {
+        "source_id": "SLOVIANSK-UP-2026-12-31",
+        "publisher": "Ukrainska Pravda, citing Sloviansk City Military Administration head Vadym Liakh",
+        "source_type": "news_report",
+        "published_at": "2026-12-31T18:18:00+02:00",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070278/",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "count_revision",
+          "corroboration"
+        ],
+        "notes": "Reports the Dec. 31 recovery of another resident's body. Its background distinguishes the man killed in the Dec. 27 strikes from the body of another person recovered from one of the destroyed buildings, supporting a two-death toll for the Dec. 27 incident."
+      }
+    ],
+    "last_verified_date": "2027-01-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-DON-SLOVIANSK-2026-12-27-AIRSTRIKES-TWO-KILLED-REV-001",
+        "recorded_at": "2027-01-02",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two deaths from the Dec. 27 Sloviansk attacks after the Dec. 31 follow-up reported recovery of another resident's body. The Dec. 28 city administration reported one man killed and a body recovered; Interfax-Ukraine and Ukrainska Pravda's Dec. 31 reports distinguish the man killed from the additional person whose body was recovered. The two deaths are separate from the three deaths in the Dec. 26 morning and evening incidents. The record remains unresolved at victim level; no individual civilian-status finding is made.",
+        "source_ids": [
+          "SLOVIANSK-ADMIN-2026-12-28-LIAKH",
+          "SLOVIANSK-ADMIN-2026-12-28-FILASHKIN",
+          "SLOVIANSK-POLICE-2026-12-28",
+          "SLOVIANSK-INTERFAX-2026-12-31",
+          "SLOVIANSK-UP-2026-12-31"
+        ],
+        "ledger_effective_at": null,
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-SLAVYANSKA-2026-12-28-MOTORCYCLE-STRIKE-TWO-KILLED",
     "incident_date": "2026-12-28",
     "location": {

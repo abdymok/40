@@ -1,8 +1,9 @@
 # Dataset map
 
-**Verified:** 1 January 2027  
+**Verified:** 2 January 2027  
 **Current public CSV snapshot:** 1 October–30 December 2026  
 **Current Ladder publication:** `2026-12-31-r1`
+**Kyiv alert cutoff:** 31 December 2026, 23:59:59 Kyiv time — 552 completed intervals; 18 days, 0 hours, 28 minutes, 52 seconds. Later January intervals are excluded.
 
 For file selection and column definitions, start with the [dataset guide](datasets/README.md).
 

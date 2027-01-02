@@ -1,8 +1,8 @@
 # Daily incident-ledger totals
 
-Position as of Dec. 30, 2026 (updated after reconciliation of the Dec. 29 Sloviansk and Dec. 30 Boryspil fatalities).
+Position as of 2 January 2027; the event cutoff remains 30 December 2026 for routine fatalities, with the December 31 extraordinary-event exception retained under the SOP.
 
-This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **353 incident records and 760 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥703 through Dec. 30, 2026**. The ledger contains **1,007 source records and 446 revisions**; **673 deaths** are in records classed wholly civilian. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥681 to ≥693. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. Dec. 29 adds five deaths in Zaporizhia (one in the Shevchenkivsky-district residential strike, two in the Dniprovsky-district enterprise strike and two in the Voznesenivsky-district dormitory strike), two in Sloviansk and one in Shakhtarske. Dec. 30 adds one death in Boryspil. The enterprise strike wounded seven (six men and one woman); the dormitory strike wounded nine. Injuries and missing persons are excluded.
+This table aggregates final documented-death values in the canonical `incidents.json` by incident date. It covers **356 incident records and 768 documented deaths**. This is the incident-ledger total, not the public civilian fatality minimum. The provisional public minimum is **≥709 through Dec. 30, 2026**. The ledger contains **1,023 source records and 453 revisions**; **679 deaths** are in records classed wholly civilian. The January reconciliation added the three Chabany deaths to the ledger without changing P because they were already included in the Oct. 22 118→121 public-minimum update; added one separately reported Dec. 27 death in Novomykolaivka to both D and P; revised the Dec. 11 Zaporizhia municipal-bus toll from 20 to 21, adding one to both D and P; reclassified the Dec. 5 Izium death as civilian, adding one to P and the wholly-civilian subtotal without changing D; the Dec. 22 Bohdanivka death adds one to P under SOP section 101 without changing D; and updated the Dec. 22 Zaporizhia citywide aggregate from six to seven deaths on the basis of the 23 Dec Ukrainska Pravda report citing the State Emergency Service, adding one to D but not P. D−P is now 59; A remains NOT_COMPUTED. The Dec. 27 Sloviansk airstrike record adds two deaths after the late recovery of another resident's body; both are included in P under SOP section 101, while individual status remains unresolved. The Dec. 27 Kremenchuk record is revised from one to three deaths (+2). Dec. 28 additions are four deaths in Barvinkove, three in Shostka across two distinct sites, two in Slavyanska community and one in Izium (+10). Together, the 12 reconciled deaths raise the public minimum from ≥683 to ≥695. The Dec. 27 Ivano-Frankivsk death is already recorded in both the ledger and public minimum; it is not part of the 12 additions. Dec. 29 adds five deaths in Zaporizhia (one in the Shevchenkivsky-district residential strike, two in the Dniprovsky-district enterprise strike and two in the Voznesenivsky-district dormitory strike), two in Sloviansk and one in Shakhtarske. Dec. 30 adds one death in Boryspil. The enterprise strike wounded seven (six men and one woman); the dormitory strike wounded nine. Injuries and missing persons are excluded.
 
 | Incident date | Records | Ledger deaths |
 |---|---:|---:|
@@ -22,7 +22,7 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-10-16 | 1 | 2 |
 | 2026-10-17 | 3 | 14 |
 | 2026-10-19 | 2 | 7 |
-| 2026-10-20 | 2 | 4 |
+| 2026-10-20 | 3 | 7 |
 | 2026-10-21 | 7 | 10 |
 | 2026-10-22 | 5 | 11 |
 | 2026-10-23 | 4 | 4 |
@@ -73,7 +73,7 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-08 | 2 | 4 |
 | 2026-12-09 | 4 | 4 |
 | 2026-12-10 | 1 | 2 |
-| 2026-12-11 | 4 | 31 |
+| 2026-12-11 | 4 | 32 |
 | 2026-12-13 | 2 | 3 |
 | 2026-12-14 | 5 | 6 |
 | 2026-12-15 | 5 | 11 |
@@ -88,7 +88,8 @@ This table aggregates final documented-death values in the canonical `incidents.
 | 2026-12-24 | 2 | 2 |
 | 2026-12-25 | 2 | 2 |
 | 2026-12-26 | 9 | 11 |
-| 2026-12-27 | 5 | 8 |
+| 2026-12-27 | 8 | 10 |
 | 2026-12-28 | 7 | 14 |
 | 2026-12-29 | 5 | 8 |
 | 2026-12-30 | 1 | 1 |
+| **Total** | **356** | **768** |

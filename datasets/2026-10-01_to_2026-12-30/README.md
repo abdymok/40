@@ -1,6 +1,6 @@
 # Ukraine, 1 October to 30 December 2026: reported deaths and physical damage
 
-Prepared 31 December 2026 from the published ukraine@war chronology, the canonical fatality ledger and the 23 December physical-damage snapshot, extended with chronology observations published through 30 December.
+Prepared 31 December 2026 from the published ukraine@war chronology, the canonical fatality ledger and the 23 December physical-damage snapshot, extended with chronology observations published through 30 December; refreshed as a 2 January 2027 reconciliation draft.
 
 This is the updated combined public snapshot. The 23 December directory is retained unchanged as a historical release.
 
@@ -8,14 +8,14 @@ This is the updated combined public snapshot. The 23 December directory is retai
 
 | File | One row is | Rows |
 |---|---|---:|
-| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 353 |
+| reported-fatalities.csv | a fatal incident or a separately reported residual toll | 356 |
 | physical-damage-observations.csv | one reported observation, including grouped chronology entries | 998 |
 
 Both files are UTF-8 CSV. Multiple source URLs in one cell are separated by ` | `. Blank or "not stated" fields mean the available source did not establish the value.
 
 ## Fatalities
 
-The fatality file is a full export of the canonical incident ledger at the 30 December cutoff. It contains 760 documented deaths in 353 records, of which 673 are in records classified wholly as civilian. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
+The fatality file is a full export of the canonical incident ledger at the 30 December cutoff, refreshed in the 2 January reconciliation draft. The Chabany three-death record is a ledger backfill for deaths already present in the public minimum; the Novomykolaivka death and Dec. 11 municipal-bus toll revision each add one to the public minimum; the Dec. 27 Sloviansk airstrikes add two deaths after the late recovery of another resident's body. On 2 January, the Dec. 5 Izium death was reclassified as civilian after the prosecutor identified the victim as a 46-year-old freight forwarder; this adds one to P and the wholly-civilian subtotal without changing D. It contains 768 documented deaths in 356 records, of which 679 are in records classified wholly as civilian. These are reported project records, not a complete or independently verified national death toll. Injuries are excluded. Incident dates, not publication dates, determine the period.
 
 The canonical ledger is the source for all fatality rows. Where the canonical ledger's scope classification is not a settled civilian classification, the public row is not silently described as civilian.
 

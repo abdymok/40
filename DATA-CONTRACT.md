@@ -35,13 +35,31 @@ The current Ladder publication is **`2026-12-31-r1`**, published 31 December fro
 | Private infrastructure observations | 1,537 |
 | Approved private observations | 1,448 |
 | Private observations under review | 89 |
-| Source inventory | 801 entries, v1.11 |
+| Source inventory | v1.11 immutable: 801 entries; v1.12 candidate: 802 entries, not frozen |
 
 The ledger also records 673 deaths in records classified wholly as civilian. This is a separate subtotal, not A and not a replacement for P. The 760 documented deaths include mixed, non-combatant and unresolved classifications.
 
 The separate public chronology-derived damage CSV contains **998 observations** (943 approved, 55 held for review). It extends the 956-row 23 December historical snapshot with 43 new record IDs from 24–30 December and removes one earlier observation. It is a checklist derived from chronology entries, not the canonical asset-level register. Its row count must not be compared one-for-one with the private register's 1,537 observations.
 
 The 753 individual red marks and one aggregate symbol in The Black Square are a legacy visual display selection, not accepted v2 allocations and not a calculation of A.
+
+
+## 2A. January reconciliation candidate (branch only; not yet published)
+
+The 31 December release above remains the published baseline. Following source review on 2 January, the draft reconciliation on branch `reconciliation-2027-01` has the following candidate figures for the same closed event window:
+
+| Measure | January reconciliation candidate |
+|---|---:|
+| Fatality incident records | 356 |
+| Documented deaths (D) | 768 |
+| Accepted incident contribution (A) | NOT_COMPUTED |
+| Provisional public civilian minimum (P) | ≥709 through 30 December |
+| Arithmetic difference (D−P) | 59; not an identified list of people |
+| Wholly-civilian ledger subtotal | 679 |
+| Source records | 1,023 |
+| Revisions | 453 |
+
+The change from the published baseline consists of three new incident records (three Chabany deaths already included in P, one Dec. 27 Novomykolaivka death added to P, and two Dec. 27 Sloviansk deaths added to P), a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, and a Jan. 2 scope reclassification of the Dec. 5 Izium death as civilian after the prosecutor identified the victim as a 46-year-old freight forwarder. The Chabany backfill therefore increases D but not P; the Izium reclassification adds one to P and the wholly-civilian subtotal without changing D. The Dec. 22 Zaporizhia aggregate was revised from six to seven deaths on the basis of the 23 Dec Ukrainska Pravda report citing the State Emergency Service; this adds one to D but not P. A separate report identifies a 55-year-old civilian woman in the same evening's casualty set, but her inclusion in the seven-death aggregate is unresolved. She is counted once in P; no eighth death is inferred. The Bohdanivka death is included in P under SOP section 101 because the sources report one death and do not identify the person as military; the victim-level status remains unresolved. The 30 December public damage CSV and private observation-register figures are unchanged. The current HTML chronology has 803 unique article IDs (three project notices, two contextual 30 September entries and 798 in-window event entries). The private v1.11 source inventory remains the immutable 801-entry 31 December snapshot. A v1.12 candidate with 802 entries is prepared on the [inventory-refresh-2027-01-02 branch](https://github.com/abdymok/ukraine-war-register/tree/inventory-refresh-2027-01-02); it preserves all 801 prior IDs/source-order values, adds the Novomykolaivka entry and refreshes three entry payloads. No observation rows changed. It is not frozen; recut from final approved main-branch HTML before 14 January. The Bohdanivka death is included in P under SOP section 101 because no source identifies the person as military; victim-level status remains unresolved. The two Sloviansk deaths are included under SOP section 101 after the 31 December recovery report; individual victim-level status remains unresolved. See [Stage 414](fatality-ledger/STAGE-414-SLOVIANSK-LATE-FATALITY-2027-01-02.md) and [Stage 413](fatality-ledger/STAGE-413-BOHDANIVKA-COUNTING-RULE-2027-01-02.md). These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
 
 ## 3. Snapshot boundary and provenance
 

@@ -6,7 +6,7 @@ Updated 2 January 2027 (January reconciliation draft). The latest combined publi
 
 For the latest combined 30 December release, use these two snapshot files:
 
-1. [Reported fatalities](2026-10-01_to_2026-12-30/reported-fatalities.csv) — 355 incident or residual records, containing 765 documented deaths.
+1. [Reported fatalities](2026-10-01_to_2026-12-30/reported-fatalities.csv) — 356 incident or residual records, containing 768 documented deaths.
 2. [Physical-damage observations](2026-10-01_to_2026-12-30/physical-damage-observations.csv) — 998 observations.
 
 Their shared release notes are in [the 30 December release README](2026-10-01_to_2026-12-30/README.md). These are the 30 December cutoff CSVs refreshed on the January reconciliation branch; the reconciled figures are a draft until the 14 January publication. They are not the private canonical masters. The current fatality ledger's canonical incident master remains [fatality-ledger/incidents.json](../fatality-ledger/incidents.json). The private observation register is not a public CSV endpoint.

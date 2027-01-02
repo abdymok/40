@@ -131,7 +131,7 @@ The preserved Kyiv Digital municipal history snapshots retrieved on 31 December 
 - AP's direct investigation page; indexed text only.
 - Several other official Telegram posts returned unavailable or non-text page shells.
 
-A Save Page Now submission email containing 20 source URLs was sent to `savepagenow@archive.org` on 2 January. The per-URL request log is [save-page-now-request-2027-01-02.csv](../reconciliation/save-page-now-request-2027-01-02.csv). No per-URL response or archived URLs have been returned yet, so no capture is counted as confirmed. The private register's automated archive workflow remains hardcoded to the historical v1.4 queue; its capture mode requires repository Actions secrets and a manual workflow dispatch. That workflow was not dispatched here. Unopened links are not marked checked. Verify the email response and record each returned capture URL; retry only failed URLs.
+Save Page Now's response arrived on 2 January at 10:07:52 UTC: 20 URLs found, 15 reported saved, five errors, and 30 captured embeds. The per-URL request log records all 15 returned links exactly as supplied; each is labelled "First Archive Seed URL". Retain those exact seed links, but verify that each resolves to the intended target-page snapshot before using it as a canonical archive citation. The five failures were Suspilne Chabany (job failed), Zaporizhia Regional Police/Novomykolaivka (job failed), the OHCHR November report (capture timed out), Interfax-Ukraine/Sloviansk (capture timed out), and Ukrinform/Zaporizhia 22 December aggregate (job failed). A retry email containing only those five URLs was sent to `savepagenow@archive.org` on 2 January; per-URL retry results remain pending. The private register's automated archive workflow remains hardcoded to the historical v1.4 queue; its capture mode requires repository Actions secrets and a manual workflow dispatch. That workflow was not dispatched here. Unopened links are not marked checked.
 
 ## 7. GitLab backup
 
@@ -161,7 +161,7 @@ Post-edit validation passed on commit `7ecabc49aa65823e015f1e492d7993c0460106cd`
 1. Run and record all post-edit validators and Pages build/deployment checks on the final reconciliation commit.
 2. Reconcile or explicitly retain the seven uncoded damage entries; do not guess their identities.
 3. Keep the 55 public held rows and 89 private review rows visible unless new site-specific evidence satisfies the existing promotion criteria.
-4. Archive accessible source pages in Wayback/Save Page Now; list any remaining dead links and do not mark unopened links checked.
+4. Verify the 15 returned Save Page Now seed links against their intended targets; record the five-URL retry response, retry only any remaining failures, and list dead links without marking unopened links checked.
 5. Cut a new source inventory version from the final 802-entry chronology; preserve the 31 December v1.11 snapshot unchanged.
 6. GitLab backup authentication is resolved in both repositories (website run `53284501070`; chronology run `53281181597` on the reconciliation head). Preserve backup-on-push.
 7. On 14 January, after final approval, update the closure box and all public dataset notes, run the gates, verify live pages on phone and desktop, log the handover, tag and freeze, remove the daily alert-snapshot and nightly backup schedules while retaining backup-on-push, and publish Zenodo only from the frozen tag.

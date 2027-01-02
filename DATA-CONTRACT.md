@@ -56,8 +56,8 @@ The 31 December release above remains the published baseline. Following source r
 | Provisional public civilian minimum (P) | ≥705 through 30 December |
 | Arithmetic difference (D−P) | 60; not an identified list of people |
 | Wholly-civilian ledger subtotal | 678 |
-| Source records | 1,013 |
-| Revisions | 449 |
+| Source records | 1,015 |
+| Revisions | 450 |
 
 The change from the published baseline consists of two new incident records (three Chabany deaths already included in P, plus one Dec. 27 Novomykolaivka death added to P) and a one-death upward revision to the Dec. 11 Zaporizhia municipal-bus incident, also added to P. The Chabany backfill therefore increases D but not P. The 30 December public damage CSV and private observation-register figures are unchanged. These candidate values are not the served Ladder release; publication remains scheduled for 14 January after the final gates.
 

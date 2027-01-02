@@ -3325,6 +3325,67 @@
     ]
   },
   {
+    "incident_id": "UA-KYI-CHABANY-2026-10-20-KYIV-ODESA-ROAD-STRIKE",
+    "incident_date": "2026-10-20",
+    "location": {
+      "settlement": "Chabany",
+      "district": "Fastiv district",
+      "region": "Kyiv region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian drone strike near the Kyiv–Odesa highway in Chabany, Fastiv district, on Oct. 20 killed three people and injured at least four. Kyiv Regional Police and Suspilne reported the three deaths. The sources used here do not identify the victims.",
+    "documented_deaths": 3,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "CHABANY-KYIV-POLICE-2026-10-20-1030",
+        "publisher": "Kyiv Regional Police",
+        "source_type": "official_statement",
+        "published_at": "2026-10-20T10:30:00+03:00",
+        "url": "https://kv.npu.gov.ua/news/troie-liudei-zahynuly-chetvero-postrazhdaly-politsiia-kyivshchyny-dokumentuie-naslidky-vorozhoho-udaru-po-trasi-u-chabanakh",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location"
+        ],
+        "notes": "Official police report published at 10:30 on Oct. 20 states that three people were killed and four injured in the strike on the road near Chabany in Fastiv district. It opens a war-crimes investigation."
+      },
+      {
+        "source_id": "CHABANY-SUSPILNE-KYIV-2026-10-20",
+        "publisher": "Suspilne Kyiv",
+        "source_type": "news_report",
+        "published_at": "2026-10-20",
+        "url": "https://suspilne.media/kyiv/1431889-e-zagibli-ta-travmovani-u-cabanah-na-kiivsini-vnaslidok-obstrilu-rf-zagorilisa-avtivki/",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports three killed and at least four injured after a Russian drone struck near the Kyiv–Odesa highway in Chabany on Oct. 20, citing Kyiv Regional Military Administration and the regional prosecutor. It corroborates the official police account."
+      }
+    ],
+    "last_verified_date": "2027-01-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-KYI-CHABANY-2026-10-20-KYIV-ODESA-ROAD-STRIKE-REV-001",
+        "recorded_at": "2027-01-02T11:30:00+02:00",
+        "old_value": null,
+        "new_value": 3,
+        "reason": "Recovered the incident-level source record for the three Chabany deaths. Kyiv Regional Police and Suspilne independently report three people killed in the Oct. 20 drone strike. The historical inclusion register establishes that these three deaths were included in the public minimum at 118→121 on Oct. 22; adding the incident record closes the ledger gap but does not increase P again.",
+        "source_ids": [
+          "CHABANY-KYIV-POLICE-2026-10-20-1030",
+          "CHABANY-SUSPILNE-KYIV-2026-10-20"
+        ],
+        "ledger_effective_at": "2026-10-22",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-KYI-KYIV-HOLOSIIVSKY-2026-10-20-UAV-FALL",
     "incident_date": "2026-10-20",
     "location": {
@@ -19466,8 +19527,8 @@
       "region": "Zaporizhia region",
       "country": "Ukraine"
     },
-    "incident_description": "A Russian attack on a municipal bus in Zaporizhia on Dec. 11 killed 20 people and injured 16, including a child. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin reported the 20-death toll at 15:56. The injury count was later raised from 11 to 16. This attack was separate from an earlier strike on a minibus in Oleksandrivskyi district, which killed six people. The district of the municipal-bus strike is not identified in the reports reviewed.",
-    "documented_deaths": 20,
+    "incident_description": "A Russian attack on a municipal bus in Zaporizhia on Dec. 11 killed 21 people and injured 33, including a 17-year-old boy. Acting head of Zaporizhia Regional Military Administration Mykhailo Semikin initially reported 20 killed and 11 injured at 15:56 on Dec. 11. The Zaporizhia Regional Prosecutor's Office raised the death toll to 21 and the injury toll to 33 in its Dec. 12 update. This attack was separate from an earlier strike on a minibus in Oleksandrivsky district, which killed six people. The district of the municipal-bus strike is not identified in the reports reviewed.",
+    "documented_deaths": 21,
     "scope_classification": "civilian",
     "evidence_classification": "official_and_media",
     "sources": [
@@ -19519,9 +19580,34 @@
           "corroboration"
         ],
         "notes": "Ukrinform's 17:05 update reports that Semikin raised the number of injured from 11 to 16. The report does not identify a district for the municipal-bus strike."
+      },
+      {
+        "source_id": "ZAP-PROSECUTOR-MUNICIPAL-BUS-2026-12-12-1023",
+        "publisher": "Zaporizhia Regional Prosecutor's Office, official Telegram update",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-12",
+        "url": "https://t.me/zap_gp_gov_ua/5397",
+        "supports": [
+          "death_count",
+          "count_revision",
+          "victim_status"
+        ],
+        "notes": "Direct Prosecutor's Office update reports 21 people killed and 33 injured in the Dec. 11 municipal-bus strike, as of 10:23 on Dec. 12. This supersedes the prior 20-death and 16-injury figures."
+      },
+      {
+        "source_id": "ZAP-MUNICIPAL-BUS-UA4-2026-12-12-1258",
+        "publisher": "UA4.News, citing the Zaporizhia Regional Prosecutor's Office",
+        "source_type": "news_report",
+        "published_at": "2026-12-12T12:58:00+02:00",
+        "url": "https://ua4.news/en/news/2026/12/zaporizhzhia-municipal-bus-strike-death-toll-rises-to-21/",
+        "supports": [
+          "death_count",
+          "count_revision"
+        ],
+        "notes": "Reports the Prosecutor's Office update of 21 killed and 33 injured as of 10:23 on Dec. 12, following the previous day's 20 deaths and 16 injuries."
       }
     ],
-    "last_verified_date": "2026-12-12",
+    "last_verified_date": "2027-01-02",
     "revision_history": [
       {
         "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE-REV-001",
@@ -19534,6 +19620,19 @@
           "SUSPILNE-ZAPORIZHIA-MUNICIPAL-BUS-2026-12-11-1602"
         ],
         "ledger_effective_at": "2026-12-11"
+      },
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-11-MUNICIPAL-BUS-STRIKE-REV-002",
+        "recorded_at": "2026-12-12T10:23:00+02:00",
+        "old_value": 20,
+        "new_value": 21,
+        "reason": "The Zaporizhia Regional Prosecutor's Office's Dec. 12 update raised the municipal-bus death toll from 20 to 21 and the injury toll from 16 to 33. The additional death is included once in the incident total. The separate Dec. 11 minibus strike remains a distinct six-death incident.",
+        "source_ids": [
+          "ZAP-PROSECUTOR-MUNICIPAL-BUS-2026-12-12-1023",
+          "ZAP-MUNICIPAL-BUS-UA4-2026-12-12-1258"
+        ],
+        "ledger_effective_at": "2026-12-12",
+        "revision_type": "fatality_count"
       }
     ]
   },
@@ -23928,6 +24027,68 @@
     ]
   },
   {
+    "incident_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL",
+    "incident_date": "2026-12-26",
+    "location": {
+      "settlement": "Myrove community",
+      "district": "Nikopol district",
+      "region": "Dnipropetrovsk region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A 70-year-old man was seriously injured during a Russian attack on Myrove community on Dec. 26 and was hospitalised. He died in hospital, Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha reported on Dec. 30. The death is counted against the Dec. 26 incident, not as a new Dec. 30 attack fatality.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
+        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration, official Telegram channel",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-30T07:30:00+02:00",
+        "url": "https://t.me/s/dnipropetrovskaODA?before=34344",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Hanzha reported that a 70-year-old man had died in hospital from severe injuries sustained during the Dec. 26 attack on Myrove community. The linked official channel archive displays the Dec. 30, 07:30 post."
+      },
+      {
+        "source_id": "DNP-INTERFAX-MYROVE-2026-12-30-0924",
+        "publisher": "Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
+        "source_type": "news_report",
+        "published_at": "2026-12-30T09:24:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1259660.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports that the 70-year-old man injured in the Dec. 26 attack on Myrove community died in hospital."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Hanzha reported on Dec. 30 that a 70-year-old man had died in hospital from severe injuries sustained in the Dec. 26 attack on Myrove community. The later death is linked to the original incident and is not counted as a separate Dec. 30 attack fatality.",
+        "source_ids": [
+          "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
+          "DNP-INTERFAX-MYROVE-2026-12-30-0924"
+        ],
+        "ledger_effective_at": "2026-12-26",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DON-DRUZHKIVKA-2026-12-26-FPV-STRIKE-ONE-KILLED",
     "incident_date": "2026-12-26",
     "location": {
@@ -24760,6 +24921,68 @@
     ]
   },
   {
+    "incident_id": "UA-ZAP-NOVOMYKOLAIVKA-2026-12-27-FPV-CAR-STRIKE",
+    "incident_date": "2026-12-27",
+    "location": {
+      "settlement": "Novomykolaivka",
+      "district": null,
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian FPV drone struck a car in Novomykolaivka on Dec. 27, killing a 78-year-old man. The Zaporizhia Regional Police reported the death in its Dec. 28 summary of attacks during the preceding day; 5 Kanal separately reported the same incident. This is distinct from the three people killed in a separate private-house strike in Zaporizhia city.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_and_media",
+    "sources": [
+      {
+        "source_id": "NOVOMYKOLAIVKA-ZAP-POLICE-2026-12-28-0947",
+        "publisher": "Zaporizhia Regional Police",
+        "source_type": "official_statement",
+        "published_at": "2026-12-28T09:47:00+02:00",
+        "url": "https://zp.npu.gov.ua/news/na-zaporizhzhi-vnaslidok-rosiiskykh-obstriliv-zahynulo-chetvero-liudei-shche-piatero-otrymaly-poranennia-politsiia-dokumentuie-voienni-zlochyny-rosiian",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official police summary published Dec. 28 at 09:47 reports that an FPV drone struck a car in Novomykolaivka and killed a 78-year-old man. The report covers the preceding day's attacks; the event is dated Dec. 27. It separately reports three deaths in Zaporizhia city, which are already represented by the Dniprovsky private-house incident."
+      },
+      {
+        "source_id": "NOVOMYKOLAIVKA-5KANAL-2026-12-28-1252",
+        "publisher": "5 Kanal",
+        "source_type": "news_report",
+        "published_at": "2026-12-28T12:52:00+02:00",
+        "url": "https://www.5.ua/regiony/chetvero-zahyblykh-i-piatero-poranenykh-naslidky-obstriliv-zaporizkoi-oblasti-388325.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "corroboration"
+        ],
+        "notes": "Reports four people killed across Zaporizhia region in the preceding day, identifying three killed in Zaporizhia city and a separate 78-year-old man killed when an FPV drone struck a car in Novomykolaivka. This distinguishes the Novomykolaivka death from the three already recorded in Zaporizhia city."
+      }
+    ],
+    "last_verified_date": "2027-01-02",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-NOVOMYKOLAIVKA-2026-12-27-FPV-CAR-STRIKE-REV-001",
+        "recorded_at": "2027-01-02T11:30:00+02:00",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added the separately reported death of a 78-year-old man in Novomykolaivka. The Dec. 28 Zaporizhia Regional Police 24-hour summary and 5 Kanal's same-day report identify this as a separate FPV-drone attack on a car, distinct from the three deaths in Zaporizhia city's Dniprovsky-district private-house strike. The death is included once in the public minimum.",
+        "source_ids": [
+          "NOVOMYKOLAIVKA-ZAP-POLICE-2026-12-28-0947",
+          "NOVOMYKOLAIVKA-5KANAL-2026-12-28-1252"
+        ],
+        "ledger_effective_at": "2026-12-28",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
     "incident_id": "UA-DNE-SLAVYANSKA-2026-12-28-MOTORCYCLE-STRIKE-TWO-KILLED",
     "incident_date": "2026-12-28",
     "location": {
@@ -25324,160 +25547,6 @@
     ]
   },
   {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED",
-    "incident_date": "2026-12-29",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": "Shevchenkivsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian strike damaged private homes in Zaporizhia's Shevchenkivsky district on Dec. 29 and caused a fire. Rescuers recovered the body of a woman from the rubble; Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed one death. A 53-year-old man was also wounded. This is separate from the same morning's strike on an enterprise in Dniprovsky district, which wounded four men and caused a vehicle fire.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70452",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram thread",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-29T10:08:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/70452",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "The supplied official OVA thread excerpts report the Shevchenkivsky-district residential strike at 09:11, confirmation of one woman killed at 10:08 after her body was recovered from rubble, and a further 53-year-old man wounded at 10:25. The supplied permalink is the 10:25 follow-up; the 10:08 fatality update is included in the same source thread as supplied. The separate Dniprovsky-district enterprise attack wounded four men and is not part of this fatality record."
-      }
-    ],
-    "last_verified_date": "2026-12-29",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
-        "recorded_at": "2026-12-29",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after Zaporizhia Regional Military Administration head Mykhailo Semikin's 10:08 follow-up confirmed that a woman had been recovered dead from rubble after the 09:11 strike on private homes in Shevchenkivsky district. The 10:25 update reported an additional 53-year-old man wounded, not another death. The four men wounded in a separate Dniprovsky-district enterprise strike are excluded. No age or identity is inferred for the woman.",
-        "source_ids": [
-          "ZAP-OVA-SEMIKIN-2026-12-29-70452"
-        ],
-        "ledger_effective_at": "2026-12-29",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED",
-    "incident_date": "2026-12-29",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": "Dniprovsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian strike on an enterprise in Zaporizhia's Dniprovsky district caused a vehicle fire. Zaporizhia Regional Military Administration head Mykhailo Semikin later confirmed that two men, aged 29 and 25, were killed. The wounded toll rose to seven people (six men and one woman); earlier updates had reported four wounded men. The seven-wounded figure supersedes the earlier interim count.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_only",
-    "sources": [
-      {
-        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455",
-        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram updates",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-29T10:25:00+02:00",
-        "url": "https://t.me/zoda_gov_ua/70453",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Official OVA follow-up confirms two men aged 29 and 25 killed in the Dniprovsky-district enterprise strike and raises the wounded toll to seven people, six men and one woman. Earlier OVA updates reported four wounded men. The two deaths and seven injuries belong to the same enterprise attack; the injury total supersedes the earlier interim count. Related follow-up: https://t.me/zoda_gov_ua/70455."
-      }
-    ],
-    "last_verified_date": "2026-12-29",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-29",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Added two civilian deaths after Zaporizhia Regional Military Administration head Mykhailo Semikin's official Telegram updates confirmed that two men aged 29 and 25 were killed in the Dec. 29 strike on an enterprise in Dniprovsky district. The wounded toll rose to seven (six men and one woman); the earlier report of four wounded men is superseded. The separate Shevchenkivsky residential-strike death is recorded independently. No identities are inferred.",
-        "source_ids": [
-          "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455"
-        ],
-        "ledger_effective_at": "2026-12-29",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
-    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED",
-    "incident_date": "2026-12-29",
-    "location": {
-      "settlement": "Zaporizhia",
-      "district": "Voznesenivsky district",
-      "region": "Zaporizhia region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A Russian strike hit a student dormitory in Zaporizhia's Voznesenivsky district on Dec. 29, damaging the upper floors and starting a fire. Two women, aged 70 and 66, were killed; their bodies were recovered from the rubble. Nine other people were injured. The State Emergency Service said search and rescue operations had concluded.",
-    "documented_deaths": 2,
-    "scope_classification": "civilian",
-    "evidence_classification": "media_reported",
-    "sources": [
-      {
-        "source_id": "ZAP-INTERFAX-2026-12-29-1914",
-        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
-        "source_type": "news_report",
-        "published_at": "2026-12-29T19:14:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1259494.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Reports the second fatality, a 66-year-old woman, recovered from the rubble; the first victim was a 70-year-old woman. Nine people were reported injured."
-      },
-      {
-        "source_id": "ZAP-UKRINFORM-2026-12-29-2146",
-        "publisher": "Ukrinform, citing the State Emergency Service in Zaporizhia region",
-        "source_type": "news_report",
-        "published_at": "2026-12-29T21:46:00+02:00",
-        "url": "https://www.ukrinform.net/amp/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html",
-        "supports": [
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status",
-          "corroboration"
-        ],
-        "notes": "Reports search and rescue completed at the student dormitory strike site, with two people killed and nine injured."
-      }
-    ],
-    "last_verified_date": "2026-12-30",
-    "revision_history": [
-      {
-        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED-REV-001",
-        "recorded_at": "2026-12-30",
-        "old_value": null,
-        "new_value": 2,
-        "reason": "Added two civilian deaths after Interfax-Ukraine reported the recovery of a second victim, a 66-year-old woman, and Ukrinform reported that search and rescue had concluded with two dead and nine injured. The first victim was a 70-year-old woman. Both deaths belong to the separate Dec. 29 dormitory strike in Voznesenivsky district.",
-        "source_ids": [
-          "ZAP-INTERFAX-2026-12-29-1914",
-          "ZAP-UKRINFORM-2026-12-29-2146"
-        ],
-        "ledger_effective_at": "2026-12-29",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-DNE-SHAKHTARSKE-2026-12-29-AERIAL-STRIKE-ONE-KILLED",
     "incident_date": "2026-12-29",
     "location": {
@@ -25540,68 +25609,6 @@
     ]
   },
   {
-    "incident_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL",
-    "incident_date": "2026-12-26",
-    "location": {
-      "settlement": "Myrove community",
-      "district": "Nikopol district",
-      "region": "Dnipropetrovsk region",
-      "country": "Ukraine"
-    },
-    "incident_description": "A 70-year-old man was seriously injured during a Russian attack on Myrove community on Dec. 26 and was hospitalised. He died in hospital, Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha reported on Dec. 30. The death is counted against the Dec. 26 incident, not as a new Dec. 30 attack fatality.",
-    "documented_deaths": 1,
-    "scope_classification": "civilian",
-    "evidence_classification": "official_and_media",
-    "sources": [
-      {
-        "source_id": "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
-        "publisher": "Oleksandr Hanzha, Head of Dnipropetrovsk Regional Military Administration, official Telegram channel",
-        "source_type": "official_social_post",
-        "published_at": "2026-12-30T07:30:00+02:00",
-        "url": "https://t.me/s/dnipropetrovskaODA?before=34344",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Hanzha reported that a 70-year-old man had died in hospital from severe injuries sustained during the Dec. 26 attack on Myrove community. The linked official channel archive displays the Dec. 30, 07:30 post."
-      },
-      {
-        "source_id": "DNP-INTERFAX-MYROVE-2026-12-30-0924",
-        "publisher": "Interfax-Ukraine, citing Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha",
-        "source_type": "news_report",
-        "published_at": "2026-12-30T09:24:00+02:00",
-        "url": "https://en.interfax.com.ua/news/general/1259660.html",
-        "supports": [
-          "incident_identity",
-          "death_count",
-          "incident_date",
-          "location",
-          "victim_status"
-        ],
-        "notes": "Reports that the 70-year-old man injured in the Dec. 26 attack on Myrove community died in hospital."
-      }
-    ],
-    "last_verified_date": "2026-12-30",
-    "revision_history": [
-      {
-        "revision_id": "UA-DNE-MYROVE-COMMUNITY-2026-12-26-ATTACK-ONE-DIED-IN-HOSPITAL-REV-001",
-        "recorded_at": "2026-12-30",
-        "old_value": null,
-        "new_value": 1,
-        "reason": "Added one civilian death after Hanzha reported on Dec. 30 that a 70-year-old man had died in hospital from severe injuries sustained in the Dec. 26 attack on Myrove community. The later death is linked to the original incident and is not counted as a separate Dec. 30 attack fatality.",
-        "source_ids": [
-          "DNP-OVA-HANZHA-TELEGRAM-2026-12-30-0730",
-          "DNP-INTERFAX-MYROVE-2026-12-30-0924"
-        ],
-        "ledger_effective_at": "2026-12-26",
-        "revision_type": "fatality_count"
-      }
-    ]
-  },
-  {
     "incident_id": "UA-DON-SLOVIANSK-2026-12-29-FPV-DRONE-ATTACK-TWO-KILLED",
     "incident_date": "2026-12-29",
     "location": {
@@ -25657,6 +25664,160 @@
         "source_ids": [
           "DON-SLOVIANSK-LIAKH-INTERFAX-2026-12-30-0939",
           "DON-SLOVIANSK-LB-2026-12-30"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Dniprovsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike on an enterprise in Zaporizhia's Dniprovsky district caused a vehicle fire. Zaporizhia Regional Military Administration head Mykhailo Semikin later confirmed that two men, aged 29 and 25, were killed. The wounded toll rose to seven people (six men and one woman); earlier updates had reported four wounded men. The seven-wounded figure supersedes the earlier interim count.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram updates",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-29T10:25:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70453",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Official OVA follow-up confirms two men aged 29 and 25 killed in the Dniprovsky-district enterprise strike and raises the wounded toll to seven people, six men and one woman. Earlier OVA updates reported four wounded men. The two deaths and seven injuries belong to the same enterprise attack; the injury total supersedes the earlier interim count. Related follow-up: https://t.me/zoda_gov_ua/70455."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-DNIPROVSKYI-ENTERPRISE-STRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths after Zaporizhia Regional Military Administration head Mykhailo Semikin's official Telegram updates confirmed that two men aged 29 and 25 were killed in the Dec. 29 strike on an enterprise in Dniprovsky district. The wounded toll rose to seven (six men and one woman); the earlier report of four wounded men is superseded. The separate Shevchenkivsky residential-strike death is recorded independently. No identities are inferred.",
+        "source_ids": [
+          "ZAP-OVA-SEMIKIN-2026-12-29-70453-70455"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Shevchenkivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike damaged private homes in Zaporizhia's Shevchenkivsky district on Dec. 29 and caused a fire. Rescuers recovered the body of a woman from the rubble; Zaporizhia Regional Military Administration head Mykhailo Semikin confirmed one death. A 53-year-old man was also wounded. This is separate from the same morning's strike on an enterprise in Dniprovsky district, which wounded four men and caused a vehicle fire.",
+    "documented_deaths": 1,
+    "scope_classification": "civilian",
+    "evidence_classification": "official_only",
+    "sources": [
+      {
+        "source_id": "ZAP-OVA-SEMIKIN-2026-12-29-70452",
+        "publisher": "Zaporizhia Regional Military Administration head Mykhailo Semikin, official Telegram thread",
+        "source_type": "official_social_post",
+        "published_at": "2026-12-29T10:08:00+02:00",
+        "url": "https://t.me/zoda_gov_ua/70452",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "The supplied official OVA thread excerpts report the Shevchenkivsky-district residential strike at 09:11, confirmation of one woman killed at 10:08 after her body was recovered from rubble, and a further 53-year-old man wounded at 10:25. The supplied permalink is the 10:25 follow-up; the 10:08 fatality update is included in the same source thread as supplied. The separate Dniprovsky-district enterprise attack wounded four men and is not part of this fatality record."
+      }
+    ],
+    "last_verified_date": "2026-12-29",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-SHEVCHENKIVSKY-RESIDENTIAL-STRIKE-ONE-KILLED-REV-001",
+        "recorded_at": "2026-12-29",
+        "old_value": null,
+        "new_value": 1,
+        "reason": "Added one civilian death after Zaporizhia Regional Military Administration head Mykhailo Semikin's 10:08 follow-up confirmed that a woman had been recovered dead from rubble after the 09:11 strike on private homes in Shevchenkivsky district. The 10:25 update reported an additional 53-year-old man wounded, not another death. The four men wounded in a separate Dniprovsky-district enterprise strike are excluded. No age or identity is inferred for the woman.",
+        "source_ids": [
+          "ZAP-OVA-SEMIKIN-2026-12-29-70452"
+        ],
+        "ledger_effective_at": "2026-12-29",
+        "revision_type": "fatality_count"
+      }
+    ]
+  },
+  {
+    "incident_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED",
+    "incident_date": "2026-12-29",
+    "location": {
+      "settlement": "Zaporizhia",
+      "district": "Voznesenivsky district",
+      "region": "Zaporizhia region",
+      "country": "Ukraine"
+    },
+    "incident_description": "A Russian strike hit a student dormitory in Zaporizhia's Voznesenivsky district on Dec. 29, damaging the upper floors and starting a fire. Two women, aged 70 and 66, were killed; their bodies were recovered from the rubble. Nine other people were injured. The State Emergency Service said search and rescue operations had concluded.",
+    "documented_deaths": 2,
+    "scope_classification": "civilian",
+    "evidence_classification": "media_reported",
+    "sources": [
+      {
+        "source_id": "ZAP-INTERFAX-2026-12-29-1914",
+        "publisher": "Interfax-Ukraine, citing Zaporizhia Regional Military Administration head Mykhailo Semikin",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T19:14:00+02:00",
+        "url": "https://en.interfax.com.ua/news/general/1259494.html",
+        "supports": [
+          "incident_identity",
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status"
+        ],
+        "notes": "Reports the second fatality, a 66-year-old woman, recovered from the rubble; the first victim was a 70-year-old woman. Nine people were reported injured."
+      },
+      {
+        "source_id": "ZAP-UKRINFORM-2026-12-29-2146",
+        "publisher": "Ukrinform, citing the State Emergency Service in Zaporizhia region",
+        "source_type": "news_report",
+        "published_at": "2026-12-29T21:46:00+02:00",
+        "url": "https://www.ukrinform.net/amp/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html",
+        "supports": [
+          "death_count",
+          "incident_date",
+          "location",
+          "victim_status",
+          "corroboration"
+        ],
+        "notes": "Reports search and rescue completed at the student dormitory strike site, with two people killed and nine injured."
+      }
+    ],
+    "last_verified_date": "2026-12-30",
+    "revision_history": [
+      {
+        "revision_id": "UA-ZAP-ZAPORIZHIA-2026-12-29-VOZNESENIVSKY-DORMITORY-STRIKE-TWO-KILLED-REV-001",
+        "recorded_at": "2026-12-30",
+        "old_value": null,
+        "new_value": 2,
+        "reason": "Added two civilian deaths after Interfax-Ukraine reported the recovery of a second victim, a 66-year-old woman, and Ukrinform reported that search and rescue had concluded with two dead and nine injured. The first victim was a 70-year-old woman. Both deaths belong to the separate Dec. 29 dormitory strike in Voznesenivsky district.",
+        "source_ids": [
+          "ZAP-INTERFAX-2026-12-29-1914",
+          "ZAP-UKRINFORM-2026-12-29-2146"
         ],
         "ledger_effective_at": "2026-12-29",
         "revision_type": "fatality_count"
